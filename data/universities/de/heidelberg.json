@@ -45,7 +45,7 @@
     "note": "Program sayfasına göre ücret ve katkılar 189,80 €/dönem; AB dışı öğrenci ayrıca 1.500 €/dönem öder."
   },
   "scholarships": [],
-  "admissionsSummary": "Mathematics of Machine Learning and Data Science (İngilizce, kış, 1 Şubat – 15 Mart) yalnızca matematik (veya bilimsel hesaplama, fizik) lisansı ve ≤ 2,3 notla kabul ettiği için eklenmedi.",
+  "admissionsSummary": "Mathematics of Machine Learning and Data Science bir matematik programı: CS mezunu başvurabilir ama analiz, lineer cebir ve beş ileri matematik alanından üçünü (her biri 8 ECTS, matematik lisansı düzeyinde) belgelemeli.",
   "people": [],
   "links": [],
   "sources": [
@@ -251,6 +251,109 @@
         {
           "label": "DAAD kaydı",
           "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4443/"
+        }
+      ]
+    },
+    {
+      "id": "mmlds",
+      "name": "Mathematics of Machine Learning and Data Science",
+      "degree": "M.Sc.",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "ects": 120,
+      "intakes": [
+        {
+          "term": "winter",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "normal",
+              "open": "2027-02-01",
+              "deadline": "2027-03-15",
+              "audience": "all"
+            }
+          ],
+          "status": "kesin",
+          "note": "Seçme yönetmeliği 15 Mart'ı her yıl için kesin son gün (Ausschlussfrist) olarak koyuyor; 1 Şubat açılışı üniversitenin merkezi tarih tablosundan. Program sayfası 2026/27 için 1 Şubat – 15 Mart 2026 yazıyor."
+        },
+        {
+          "term": "summer",
+          "cycle": "2028",
+          "offered": "no",
+          "rounds": [],
+          "status": "kesin",
+          "note": "Yalnızca kış döneminde başlanıyor (program SSS'si ve yönetmelik)."
+        }
+      ],
+      "requirements": {
+        "gpa": {
+          "deMax": 2.3,
+          "note": "Yönetmelik: \"ortalamanın üstünde\" lisans, en az 2,3. Bavyera formülüyle 2,75/4 → 2,25, sınırın hemen altı; bağlayıcı dönüşümü üniversite yapar. Not seçme puanına girmiyor, yalnızca eşik."
+        },
+        "english": {
+          "ielts": 5.5,
+          "toefl": 72,
+          "cambridge": "English Scale 160 (B2)",
+          "moiAccepted": true,
+          "note": "B2. Belge beş yıldan eski olmamalı. SSS: İngilizce ya da ağırlıklı İngilizce öğretilen bir lisans yeterli kanıt."
+        },
+        "ects": {
+          "areas": [
+            {
+              "area": "Analiz",
+              "min": 8
+            },
+            {
+              "area": "Lineer cebir",
+              "min": 8
+            },
+            {
+              "area": "Şu beş alandan üçü, her biri 8: fonksiyonel analiz, diferansiyel geometri, optimizasyon, istatistik ve olasılık, sayısal analiz",
+              "min": 24
+            }
+          ],
+          "note": "Lisans matematik, fizik veya \"benzeri\" olmalı; matematik dersleri bu alanları karşılayan başka lisanslar da kabul ediliyor (SSS: CS mezunu ilke olarak başvurabilir). Başvuru formundaki beceri listeleri matematik lisansı düzeyinde: ölçü kuramına dayalı olasılık (Radon-Nikodym, martingaller, Markov zincirleri), Banach/Hilbert uzayları, konveks dualite ve KKT, LU/QR/SVD ve ODE yöntemleri. Tipik bir CS lisansındaki olasılık-istatistik ve kalkülüs dersleri bunları karşılamaz; en büyük risk bu."
+        },
+        "documents": [
+          "MMLDS başvuru formu (tarayıcıda doldurulup dosya olarak heiCO'ya yüklenir): matematik dersleri ve ders tanımları, programlama becerileri, 5 kısa motivasyon sorusu",
+          "Matematik derslerinin resmi ders tanımları (modül el kitabı, İngilizceye çevrilmiş)",
+          "Transkript ve diploma (veya ilk 5 döneme ait geçici belge)",
+          "Sınav hakkını kaybetmediğine dair beyan",
+          "İsteğe bağlı: programlama becerisi kanıtı (ders, açık kaynak katkısı, kurs sertifikası)"
+        ],
+        "portal": "heiCO",
+        "interview": "Ön elemede sıralamaya göre kontenjanın en az 3 katı aday çevrim içi, İngilizce seçme mülakatına çağrılır (genelde 3 kişilik grup, kişi başı yaklaşık 10 dakika); bir alan problemini çözümleme ve tartışma üzerinden puanlanır. Mülakat 24 puanın 9'u.",
+        "note": "Seçim: ön eleme 15 puan (matematik bilgisi 0–9, programlama 0–3, motivasyon 0–3), sonra mülakat 9 puan."
+      },
+      "quota": "Kontenjanlı (yerel seçim)",
+      "notes": "Matematik fakültesinin araştırma odaklı programı; matematik lisansı üzerine kurulu. Zorunlu: Ringvorlesung, Data Science Lab, ML ve DS semineri. Seçmeli çekirdek (5'ten 3'ü): ML için geometrik yöntemler, yüksek boyutlu sayısal yöntemler, KDD ve örüntü oluşumu, istatistiksel öğrenme ve ampirik süreçler, varyasyonel yöntemler ve sayısal optimizasyon. Almanca gerekmiyor.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.mathinf.uni-heidelberg.de/en/studies/programs/master-mmlds"
+        },
+        {
+          "label": "Başvuru formu (beceriler ve motivasyon)",
+          "url": "https://mathinf-hd.github.io/mmlds-application"
+        },
+        {
+          "label": "SSS",
+          "url": "https://www.mathinf.uni-heidelberg.de/en/faqs-mmlds"
+        },
+        {
+          "label": "Seçme yönetmeliği (Mitteilungsblatt 7/2025, Almanca)",
+          "url": "https://backend.uni-heidelberg.de/de/dokumente/mitteilungsblatt-nr-072025-vom-26052025/download"
         }
       ]
     }
