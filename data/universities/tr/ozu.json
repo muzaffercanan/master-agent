@@ -176,6 +176,10 @@
     }
   ],
   "requirements": {
+    "english": {
+      "moiAccepted": true,
+      "note": "Fen Bilimleri Enstitüsü başvuru sayfası (30 Ekim 2026): bir yükseköğretim kurumunun İngilizce programından, kayıt tarihinden önceki iki yıl içinde mezun olanlar İngilizce şartından muaf. Yalnızca yüksek lisans için; doktora adayları sınav sonucu verir. Gerekirse ÖzÜ İngilizce sınavına (TRACE) alınabilirsin."
+    },
     "interview": "Sözlü mülakat zorunlu. Gerekirse ÖzÜ İngilizce sınavına (TRACE) da alınabilirsin."
   }
 }

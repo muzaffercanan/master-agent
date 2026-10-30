@@ -112,7 +112,10 @@
           "note": "Yabancı diplomada denklik için en az 70 ECTS bilişim, matematik veya istatistik."
         },
         "english": {
-          "note": "İngilizce belgesi gerekli; 15 Ağustos / 15 Ocak'a kadar verilebilir."
+          "ielts": 6,
+          "toefl": 72,
+          "moiAccepted": true,
+          "note": "İngilizce belgesi gerekli; 15 Ağustos / 15 Ocak'a kadar verilebilir. Resmi dil şartları sayfası (30 Ekim 2026): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli. Sınav yolu: TOEFL iBT 72, IELTS 6.0, FCE C, CAE, CPE; GRE de (GMAT 500 karşılığı) İngilizce belgesi sayılıyor."
         }
       },
       "costs": {
@@ -212,7 +215,9 @@
           "note": "Hazırlık dersiyle kredi tamamlama imkânı yok. CS mezunlarında 30 ECTS işletme kredisi genelde eksik olur; transkriptini kontrol et."
         },
         "english": {
-          "note": "İngilizce belgesi gerekli; 15 Ağustos / 15 Ocak'a kadar verilebilir."
+          "toefl": 72,
+          "moiAccepted": true,
+          "note": "İngilizce belgesi gerekli; 15 Ağustos / 15 Ocak'a kadar verilebilir. Resmi dil şartları sayfası (30 Ekim 2026): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli; sınav yolunda TOEFL iBT 72."
         }
       },
       "costs": {

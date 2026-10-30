@@ -176,7 +176,10 @@
       ],
       "requirements": {
         "english": {
-          "note": "Dil sertifikasıyla kanıtlanmış iyi İngilizce; kabul edilen sertifikalar program sitesinde."
+          "ielts": 7,
+          "toefl": 95,
+          "moiAccepted": false,
+          "note": "INFOTECH SSS'si (30 Ekim 2026, arama özetinden): IELTS Academic 7,0, TOEFL iBT 95 (2026'dan itibaren 5), Cambridge C1/C2, PTE 76. Lisansın İngilizce okunduğunu gösteren yazı kabul edilmiyor; belge başvuru anında verilmeli. Eski 'requirements' sayfası hâlâ MOI'yi sayıyor, SSS daha yeni."
         },
         "interview": "Enstitüye özel seçme süreci (raporda 'açık kabul' denmişti; resmi sayfa seçme süreci olduğunu söylüyor). Program çok rekabetçi.",
         "note": "Bilgisayar bilimi, yazılım müh., elektrik müh. veya bilişim lisansı."

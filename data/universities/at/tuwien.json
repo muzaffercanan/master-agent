@@ -32,7 +32,7 @@
     }
   ],
   "requirements": {
-    "english": { "ielts": 6.5, "toefl": 87, "cambridge": "C1 Advanced (160)", "note": "İngilizce programlar için B2. TOEFL yeni ölçekte 4,5." },
+    "english": { "ielts": 6.5, "toefl": 87, "cambridge": "C1 Advanced (160)", "moiAccepted": false, "note": "İngilizce programlar için B2. TOEFL yeni ölçekte 4,5. İngilizce okunmuş en az üç yıllık lisans yalnızca AB/AEA, İsviçre, Birleşik Krallık, ABD, Kanada, Avustralya veya Yeni Zelanda'daki bir kurumdansa geçerli; Türkiye'deki İngilizce lisans sayılmıyor (resmi sayfa, 30 Ekim 2026)." },
     "ects": { "areas": [], "note": "Lisans müfredatı TU Wien'deki karşılığıyla karşılaştırılır; fark en fazla 30 ECTS ise ek derslerle kabul edilebilir (müfredat §4, Almanca)." },
     "portal": "TU Wien online başvuru (TISS); belgeler postayla istenebilir"
   },

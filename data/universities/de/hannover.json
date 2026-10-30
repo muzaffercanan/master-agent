@@ -98,7 +98,8 @@
       "requirements": {
         "english": {
           "ielts": 7,
-          "note": "İngilizce yolu seçilirse C1: IELTS Academic 7, UNIcert III, telc C1, PTE 76, TOEFL iBT yeni ölçekte 5 (DAAD kaydı). Almanca yolu seçilirse İngilizce yerine Almanca C1 (DSH-2, TestDaF 4×4 …)."
+          "moiAccepted": false,
+          "note": "İngilizce yolu seçilirse C1: IELTS Academic 7, UNIcert III, telc C1, PTE 76, TOEFL iBT yeni ölçekte 5 (DAAD kaydı). Almanca yolu seçilirse İngilizce yerine Almanca C1 (DSH-2, TestDaF 4×4 …). Üniversitenin SSS'si: lisansın İngilizce okunduğunu gösteren yazı yerine kabul edilen bir dil sınavı belgesi isteniyor (arama özetinden, 30 Ekim 2026)."
         },
         "ects": {
           "areas": [

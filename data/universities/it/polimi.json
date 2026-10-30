@@ -67,8 +67,8 @@
       "durationSemesters": 4,
       "ects": 120,
       "requirements": {
-        "english": { "ielts": 6, "note": "IELTS 6.0 üçüncü taraf kaynaklardan; resmi çağrıdan doğrula." },
-        "gpa": { "note": "Üçüncü taraf kaynaklara göre 4 yıllık lisansta yaklaşık %70 ortalama." },
+        "english": { "ielts": 6, "moiAccepted": true, "note": "IELTS 6.0 üçüncü taraf kaynaklardan; resmi çağrıdan doğrula. Resmi 'Foreign qualification – Requirements' sayfası (30 Ekim 2026): Türkiye'den İngilizce lisans mezunları, derslerin en az %75'inin İngilizce olduğunu gösteren resmi üniversite belgesiyle dil sertifikasından muaf." },
+        "gpa": { "min": 3, "scale": 4, "note": "Resmi 'Foreign qualification – Requirements' sayfası, Türkiye satırı (30 Ekim 2026): başvuru için asgari GNO 3,00/4. Eski kayıttaki '%70 civarı' üçüncü taraf bilgisiydi." },
         "note": "Program sayfası (Ekim 2026): yabancı Computer Science and Engineering lisansıyla kabul şansı iyi ama genelde ek şartlar (zorunlu telafi dersleri) veriliyor; ayrıntı akademik yönetmeliğin 6. bölümünde. Sayfada mülakat veya giriş sınavı geçmiyor."
       },
       "scholarships": [],

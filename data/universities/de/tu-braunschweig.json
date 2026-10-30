@@ -92,7 +92,8 @@
         "english": {
           "ielts": 6.5,
           "toefl": 95,
-          "note": "C1. DAAD kaydına göre IELTS Academic 6.5 veya TOEFL iBT 95 (okuma 24, dinleme 22, konuşma 25, yazma 24). Muafiyetler program sitesinde."
+          "moiAccepted": true,
+          "note": "C1. DAAD kaydına göre IELTS Academic 6.5 veya TOEFL iBT 95 (okuma 24, dinleme 22, konuşma 25, yazma 24). Kabul yönetmeliği: son üç yıl içinde tamamen İngilizce okunmuş, en az iki yıllık bir program bitirenler talep ederse sınav belgesinden muaf tutulabilir (otomatik değil)."
         },
         "ects": {
           "areas": [
