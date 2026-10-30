@@ -86,7 +86,8 @@
         },
         "english": {
           "ielts": 7,
-          "note": "C1 seviyesi. İngilizce eğitim belgesi (MOI) KABUL EDİLMİYOR."
+          "note": "C1 seviyesi. İngilizce eğitim belgesi (MOI) KABUL EDİLMİYOR. SIC başvuru rehberi (30 Ekim 2026, arama özeti): IELTS Academic 7,0, TOEFL iBT 95, TOEFL PBT 600, Cambridge CAE/CPE, PTE 76.",
+          "toefl": 95
         },
         "documents": [
           "Kişisel beyan",

@@ -23,7 +23,7 @@
   "people": [],
   "links": [{ "label": "Artificial Intelligence: kayıt şartları", "url": "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol" }],
   "sources": [],
-  "verifiedAt": "2026-10-24",
+  "verifiedAt": "2026-10-30",
   "programs": [
     {
       "id": "artificial-intelligence",
@@ -45,7 +45,7 @@
         }
       ],
       "requirements": {
-        "english": { "note": "Resmi sayfa programa göre IELTS 5.5–6.5 aralığı veriyor; bu program için çağrı belgesinden doğrula." },
+        "english": { "ielts": 5.5, "toefl": 80, "moiAccepted": false, "note": "Program sayfası, 'Knowledge of the English language' (30 Ekim 2026): B2, belge 3 yıldan eski olmamalı. IELTS 5,5; TOEFL iBT 80; Cambridge First; PTE Academic 51; TOEIC ve Trinity ISE II de var. Yabancı üniversitelerin İngilizce yeterlik veya MOI yazıları kabul edilmiyor; muafiyet yalnızca listedeki İngilizce konuşulan ülkelerde okunan dereceler için." },
         "ects": { "areas": [], "note": "Bilgisayar bilimi, mühendislik veya matematik gibi listelenen bir alanda lisans gerekli." },
         "documents": ["Transkript", "Diploma", "CV", "Lisans derslerinin özeti (syllabus, en fazla 4–5 sayfa)", "İngilizce belgesi"],
         "gpa": { "note": "Kişisel yeterlik dosya üzerinden değerlendiriliyor: 110/110 (veya yabancı eşdeğeri) otomatik yeterli; diğerlerinde akademik başarı göstergesi en az 26/30 ve en az 18 bilgisayar bilimi kredisi, ya da en az 25,5/30 ve en az 48 kredi. Sınırdaki adayları kurul ayrıca inceliyor. Program sayfasında mülakat veya yazılı sınav geçmiyor (önceki kayıttaki 'gerekirse görüşme' resmi sayfada yok)." },

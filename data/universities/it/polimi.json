@@ -55,7 +55,7 @@
     { "label": "Öğrenim ücretleri", "url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees" }
   ],
   "sources": [],
-  "verifiedAt": "2026-10-24",
+  "verifiedAt": "2026-10-30",
   "programs": [
     {
       "id": "computer-science-and-engineering",
@@ -67,7 +67,7 @@
       "durationSemesters": 4,
       "ects": 120,
       "requirements": {
-        "english": { "ielts": 6, "moiAccepted": true, "note": "IELTS 6.0 üçüncü taraf kaynaklardan; resmi çağrıdan doğrula. Resmi 'Foreign qualification – Requirements' sayfası (30 Ekim 2026): Türkiye'den İngilizce lisans mezunları, derslerin en az %75'inin İngilizce olduğunu gösteren resmi üniversite belgesiyle dil sertifikasından muaf." },
+        "english": { "ielts": 6, "toefl": 78, "moiAccepted": true, "note": "Resmi dil şartları sayfası, 2026/27 (30 Ekim 2026): TOEFL iBT ≥ 78 veya yeni ölçekte ≥ 4,5 (ETS'nin 78 için önerdiği 4'ten yüksek); IELTS Academic veya General Training ≥ 6; Cambridge B2 First B, PTE 59. Kayıtlı sertifika program için süresiz geçerli. Resmi 'Foreign qualification – Requirements' sayfası: Türkiye'den İngilizce lisans mezunları, derslerin en az %75'inin İngilizce olduğunu gösteren resmi üniversite belgesiyle dil sertifikasından muaf." },
         "gpa": { "min": 3, "scale": 4, "note": "Resmi 'Foreign qualification – Requirements' sayfası, Türkiye satırı (30 Ekim 2026): başvuru için asgari GNO 3,00/4. Eski kayıttaki '%70 civarı' üçüncü taraf bilgisiydi." },
         "note": "Program sayfası (Ekim 2026): yabancı Computer Science and Engineering lisansıyla kabul şansı iyi ama genelde ek şartlar (zorunlu telafi dersleri) veriliyor; ayrıntı akademik yönetmeliğin 6. bölümünde. Sayfada mülakat veya giriş sınavı geçmiyor."
       },

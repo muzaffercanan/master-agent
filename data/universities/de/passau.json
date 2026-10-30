@@ -97,7 +97,8 @@
         "english": {
           "ielts": 5.5,
           "moiAccepted": true,
-          "note": "B2; tamamen İngilizce tamamlanan lisans da kabul."
+          "note": "B2; tamamen İngilizce tamamlanan lisans da kabul. Passau 'English as an admission requirement' sayfası (30 Ekim 2026, arama özeti): B2 için TOEFL iBT 72–94, TOEFL@home edition dahil; belge başvuruda 2 yıldan eski olmamalı.",
+          "toefl": 72
         },
         "ects": {
           "areas": [
