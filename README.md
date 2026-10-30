@@ -11,6 +11,8 @@ npm install      # ilk seferde
 npm run dev      # http://localhost:5173
 ```
 
+Windows'ta `baslat.bat` dosyasına çift tıklamak yeterli: ilk seferde `npm install` yapar, sunucuyu başlatır ve tarayıcıyı açar. Sunucu zaten çalışıyorsa yalnızca tarayıcıyı açar. Durdurmak için açılan pencereyi kapat.
+
 | Komut | Ne yapar |
 |---|---|
 | `npm run dev` | Geliştirme sunucusu; dosya kaydedince sayfa kendini günceller |
