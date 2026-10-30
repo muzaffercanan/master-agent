@@ -52,7 +52,7 @@
       "note": "2026-27 güz: 2 Mart – 29 Nisan 2026 (normal), geç başvuru 5 Temmuz 2026'ya kadar."
     }
   ],
-  "admissionsSummary": "ALES veya GRE. TOEFL, IELTS veya eşdeğeri; İngilizce eğitimli programlardan mezunlar muaf olabilir. Sözlü mülakat zorunlu.",
+  "admissionsSummary": "ALES veya GRE. İngilizce: TOEFL iBT 66, YDS/e-YDS/YÖKDİL 55 veya ÖzÜ İngilizce sınavı 50 (IELTS listede yok); İngilizce programdan son iki yıl içinde mezun olanlar YL'de muaf. Sözlü mülakat zorunlu.",
   "fundingSummary": "Tam zamanlı tezli YL ve doktora öğrencilerine genelde %100 ücret muafiyeti. Çoğuna ek olarak OzU veya proje kaynaklı burs.",
   "scholarships": [
     {
@@ -177,6 +177,8 @@
   ],
   "requirements": {
     "english": {
+      "toefl": 66,
+      "yds": 55,
       "moiAccepted": true,
       "note": "Fen Bilimleri Enstitüsü başvuru sayfası (30 Ekim 2026): bir yükseköğretim kurumunun İngilizce programından, kayıt tarihinden önceki iki yıl içinde mezun olanlar İngilizce şartından muaf. Yalnızca yüksek lisans için; doktora adayları sınav sonucu verir. Gerekirse ÖzÜ İngilizce sınavına (TRACE) alınabilirsin."
     },
