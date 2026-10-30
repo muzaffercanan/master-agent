@@ -288,9 +288,9 @@ export const QA_2026_10_30: QaEntry[] = [
         <h3>İtalya ve Avusturya</h3>
         <ul>
           <li><P k="polimi/computer-science-and-engineering">PoliMi</P>: {yes}. Türkiye satırı: derslerin en az %75'inin İngilizce olduğunu gösteren resmi belge yeterli. <b>Ama aynı satır başvuru için asgari GNO 3,00/4 istiyor; senin 2,75'in bu eşiğin altında.</b> Uygulamadaki kayıt bunu "%70 civarı" diye yazıyordu; düzelttim.</li>
-          <li><P k="unibo/artificial-intelligence">UniBo AI</P>: {maybe("Belirsiz")}. B2 sertifikası zorunlu, sertifikasız başvuru değerlendirilmiyor; İngilizce lisans muafiyeti bu program için yazılmamış.</li>
+          <li><P k="unibo/artificial-intelligence">UniBo AI</P>: {no}. Program sayfası yabancı üniversitelerin İngilizce eğitim (MOI) yazısını açıkça kabul etmiyor; muafiyet yalnızca İngilizce konuşulan ülkelerde okunan dereceler için. IELTS 5,5 / TOEFL iBT 80, belge 3 yıldan eski olmamalı.</li>
           <li><P k="tuwien/data-science">TU Wien</P>: {no}. İngilizce lisans yalnızca AB/AEA, İsviçre, Birleşik Krallık, ABD, Kanada, Avustralya veya Yeni Zelanda'da okunduysa sayılıyor. IELTS 6,5 / TOEFL 87.</li>
-          <li><P k="jku/artificial-intelligence">JKU AI</P>: {maybe("Bilinmiyor")}. Program sayfasında bulamadım.</li>
+          <li><P k="jku/artificial-intelligence">JKU AI</P>: {no}. İngilizce okunmuş en az 4 dönem yalnızca AB/AEA, İsviçre, BK, ABD, Avustralya, YZ veya Kanada'daysa sayılıyor. IELTS 6,5 / TOEFL 4,5 (8. soruda eklendi; sayfa özetleyiciyle okundu).</li>
         </ul>
       </>
     ),
@@ -298,7 +298,7 @@ export const QA_2026_10_30: QaEntry[] = [
       "Hacettepe Fen Bilimleri Enstitüsü sayfası açılmadı; muafiyet kuralı bilinmiyor.",
       "Stuttgart INFOTECH SSS'si ve Hannover SSS'si arama özetinden okundu, sayfaların kendisi açılmadı.",
       "PoliMi Türkiye satırı resmi sayfadan okundu; ancak program sayfası bot engelli, IELTS 6,0 eşiği hâlâ üçüncü taraf bilgisi.",
-      "Almanya'da 'Belirsiz' satırındaki programlar ve JKU.",
+      "Almanya'da 'Belirsiz' satırındaki programlar.",
     ],
     sources: [
       { label: "Özyeğin FBE – Application and Admission", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
@@ -439,7 +439,7 @@ export const QA_2026_10_30: QaEntry[] = [
             <thead><tr><th>Tür</th><th>Ne için</th><th>Senin için</th></tr></thead>
             <tbody>
               <tr><td><b>IELTS Academic</b><span className="sub">Sınav merkezinde, kâğıtla veya bilgisayarla</span></td><td>Üniversite başvurusu</td><td>{yes}. IELTS kabul eden her okul bunu kabul ediyor. Bilkent bilgisayarlı ve kâğıt sınavı açıkça kabul ediyor.</td></tr>
-              <tr><td>IELTS General Training</td><td>Göç ve iş başvurusu</td><td>{no}. Hiçbir okul kabul etmiyor; CoDaS ve RWTH açıkça reddediyor.</td></tr>
+              <tr><td>IELTS General Training</td><td>Göç ve iş başvurusu</td><td>{no}. CoDaS ve RWTH açıkça reddediyor; listende yalnızca PoliMi kabul ediyor. Academic'e gir.</td></tr>
               <tr><td>IELTS Academic Online</td><td>Evden, gözetmenli</td><td>{maybe("Riskli")}. TU Berlin, TU Wien, AISS, CoDaS ve IMLEX kabul ediyor; EDISS kabul etmiyor; çoğu okul yazmıyor.</td></tr>
               <tr><td>One Skill Retake</td><td>Tek bölümü yeniden alma</td><td>{maybe("Riskli")}. IMLEX kabul ediyor, Bilkent kabul etmiyor; çoğu okul yazmıyor.</td></tr>
               <tr><td>IELTS for UKVI (Academic)</td><td>İngiltere vizesi</td><td>{maybe("Gerek yok")}. Aynı sınav, daha pahalı. CoDaS ve IMLEX kabul ediyor; başka bir sebebin yoksa normal Academic'e gir.</td></tr>
@@ -473,7 +473,7 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr><td>IMLEX</td><td>Academic, Online, UKVI ve One Skill Retake</td><td className="num">6,5</td><td><Src k="resmi" /></td></tr>
               <tr><td>AISS</td><td>Academic veya Academic Online</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
               <tr><td>CYBERSURE</td><td>Academic; 16 Kasım 2024'ten sonra alınmış olmalı</td><td className="num">6,5, yazma ≥ 6,0</td><td><Src k="resmi" /></td></tr>
-              <tr><td>EMAI</td><td>Academic</td><td className="num">6,5, her bölüm ≥ 6,5</td><td><Src k="ozet" /></td></tr>
+              <tr><td>EMAI</td><td>Academic</td><td className="num">6,5, her bölüm ≥ 6,5</td><td><Src k="resmi" /></td></tr>
               <tr><td>MULTICOM</td><td>IELTS</td><td className="num">7,5</td><td><Src k="resmi" /></td></tr>
               <tr><td>SMACCs</td><td>IELTS; eski evden sınav IELTS Indicator da kabul</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
               <tr><td>NeuroData, Imaging, DEAI</td><td>Academic</td><td className="num">6,5 · 6 · 5,5</td><td><Src k="resmi" /></td></tr>
@@ -499,7 +499,6 @@ export const QA_2026_10_30: QaEntry[] = [
       "Boğaziçi'nin IELTS şartı 2015 tarihli Senato belgesinden; 2026-27 bahar ilanı henüz yayımlanmadı.",
       "RWTH: General Training'in kabul edilmediği uygulamadaki eski kayıttan; RO ID 171729 bir RWTH sayfasının arama özetinden.",
       "Freiburg, Hannover ve Stuttgart INFOTECH'in IELTS türü uygulamadaki kayıtlardan ve arama özetinden; Online ve One Skill Retake kuralı yazmıyor.",
-      "EMAI'nin 'her bölüm 6,5' şartı önceki oturumun kaydından; bugün resmi şart sayfası açılmadı.",
       "ÖSYM eşdeğerlik belgesi ÖSYM sunucusundan indirilemedi; aynı dosyanın Akdeniz Üniversitesi'ndeki kopyası okundu. 11 Mart 2025'ten yeni bir sürüm olup olmadığı bilinmiyor.",
       "Çoğu Alman ve Erasmus Mundus programı IELTS Online ve One Skill Retake hakkında bir şey yazmıyor; 'riskli' değerlendirmesi bu sessizliğe dayanıyor.",
     ],
@@ -522,6 +521,105 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "IMLEX – Admission criteria", url: "https://imlex.org/how-to-apply/admission-criteria/" },
       { label: "Tallinn Üniversitesi – English language proficiency (AISS)", url: "https://www.tlu.ee/en/dt/english-language-proficiency" },
       { label: "CYBERSURE – Admission", url: "https://www.cybersure-master.eu/admission" },
+      { label: "UPF – Master's admission requirements (EMAI bölümü)", url: "https://www.upf.edu/web/masters/1_requisits" },
+    ],
+  },
+  {
+    id: "toefl-mi",
+    q: "IELTS yerine TOEFL'a girmem mantıklı mı? TOEFL'ı kabul etmeyecek okullar var mı?",
+    topic: "Dil şartı",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "Evet, mantıklı. Baktığım okulların hiçbiri TOEFL iBT'yi reddetmiyor, Türkiye'de ise IELTS'ten çok daha fazla yerde geçiyor. Dikkat edeceğin iki şey var: evden yapılan Home Edition'ı Türk okulları ve EMAI kabul etmiyor; birkaç sınavın en iyi bölümlerini birleştiren MyBest puanını TU Berlin ve Bilkent saymıyor. Sınava Türkiye'de devlet üniversitesindeki bir merkezde gir. Hedef: yeni ölçekte genel 5,0 ve her bölüm en az 4,5.",
+    body: () => (
+      <>
+        <h3>Neden TOEFL?</h3>
+        <ul>
+          <li><b>Türkiye:</b> Türk üniversiteleri ÖSYM'nin eşdeğerlik listesine bakıyor; listede TOEFL iBT var, IELTS yok. Bu yüzden 10 okulun 8'i IELTS'i kabul etmiyor ama TOEFL'ı kabul ediyor. IELTS'i yalnızca Bilkent ve Boğaziçi alıyor, onlar da TOEFL'ı alıyor.</li>
+          <li><b>Yurt dışı:</b> Almanya, Avusturya, İtalya ve Erasmus Mundus'ta kuralını okuyabildiğim her program TOEFL iBT'yi kabul ediyor. Saarland ve Passau'nun uygulamadaki kaydında yalnızca IELTS yazıyordu; ikisinin resmi listesinde de TOEFL var, kayıtları düzelttim.</li>
+          <li>TOEFL ITP ve TOEFL Essentials başka sınavlardır. Bilkent, KIT ve EMAI açıkça "TOEFL iBT" diyor, ÖSYM listesinde de yalnızca iBT var. <b>iBT'ye gir.</b></li>
+        </ul>
+
+        <h3>Okul okul TOEFL kuralı</h3>
+        <p>"Eşik" sütununda önce eski 0–120 ölçeği, sonra okulun yazdığı yeni 1–6 karşılığı var. Okul yeni ölçek yazmamışsa yalnızca eski puan var.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Okul / program</th><th>Eşik</th><th>Home Edition</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr className="qa-group"><td colSpan={4}>Türkiye</td></tr>
+              <tr><td><U id="odtu" /></td><td className="num">79 (EPE 65 karşılığı)</td><td>{no}. Türkiye'de devlet üniversitesi binasında yapılmış olmalı. 2026 sonrası belgelerde 120'lik puana bakılıyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="itu" /></td><td className="num">78 / 4</td><td>{no}. Senato kararıyla 2022-23 baharından beri kabul edilmiyor; sınav devlet üniversitesindeki merkezde alınmış olmalı.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="bilkent" /></td><td className="num">87 / 4,5</td><td>{no}. MyBest puanı da kabul edilmiyor. TOEFL kodu 0620.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="boun" /></td><td className="num">79, yazma ≥ 22</td><td>{maybe("Yazmıyor")}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="koc" /> · <U id="sabanci" /> · <U id="gsu" /></td><td className="num">80 / 4 · 78 · 84</td><td rowSpan={2}>{maybe("Büyük ihtimalle hayır")}. ÖSYM kuralına göre Türkiye'de alınan sınav devlet üniversitesi binasında yapılmış olmalı; evden sınav bu şartı karşılamaz. Okulların sayfasında ayrıca yazdığını görmedim.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="ozu" /> · <U id="tobb" /> · <U id="hacettepe" /></td><td className="num">66 · YDS karşılığı · YDS karşılığı</td><td><Src k="resmi" /></td></tr>
+              <tr className="qa-group"><td colSpan={4}>Almanya ve Avusturya</td></tr>
+              <tr><td><P k="tu-berlin/computer-science">TU Berlin</P></td><td className="num">86 / 4,5</td><td>{yes}. MyBest kabul edilmiyor, tek oturumdaki puan sayılıyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="tuwien/data-science">TU Wien</P></td><td className="num">87 / 4,5</td><td>{yes}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="jku/artificial-intelligence">JKU AI</P></td><td className="num">88 / 4,5 (konuşma ≥ 4, diğerleri ≥ 4,5)</td><td>{yes}</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="passau/computer-science">Passau</P></td><td className="num">B2: 72–94</td><td>{yes} (TOEFL@home)</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="kit/computer-science">KIT</P></td><td className="num">90</td><td>{maybe("Yazmıyor")}. Puan süresiz geçerli sayılıyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="bonn/computer-science">Bonn</P></td><td className="num">95 / 5</td><td>{maybe("Yazmıyor")}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="saarland/computer-science">Saarland</P></td><td className="num">95</td><td>{maybe("Yazmıyor")}</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="tuebingen/machine-learning">Tübingen ML</P> · <P k="tu-dresden/computer-science">TU Dresden CS</P></td><td className="num">100 / 5 (Dresden: bölümler ≥ 20 / 4)</td><td>{maybe("Yazmıyor")}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="rwth/data-science">RWTH</P></td><td className="num">B2: 90 · C1: 100 / 5</td><td>{maybe("Yazmıyor")}. Sınavda RWTH kodu 8504 seçilmeli.</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="mannheim/data-science">Mannheim Data Science</P></td><td className="num">72</td><td>{maybe("Yazmıyor")}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="wuerzburg/computer-science">Würzburg CS</P></td><td>Eşik yazmıyor; örnek olarak yalnızca IELTS geçiyor.</td><td>—</td><td><Src k="yok" /></td></tr>
+              <tr className="qa-group"><td colSpan={4}>İtalya</td></tr>
+              <tr><td><P k="polimi/computer-science-and-engineering">PoliMi</P></td><td className="num">78 / <b>4,5</b></td><td>{maybe("Yazmıyor")}. Yeni ölçekte ETS'nin önerdiği 4 değil, 4,5 istiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="unibo/artificial-intelligence">UniBo AI</P></td><td className="num">80</td><td>{maybe("Yazmıyor")}. Belge 3 yıldan eski olmamalı.</td><td><Src k="resmi" /></td></tr>
+              <tr className="qa-group"><td colSpan={4}>Erasmus Mundus</td></tr>
+              <tr><td>EMAI</td><td className="num">90, her bölüm ≥ 22</td><td>{no}. Açıkça kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>EDISS · CYBERSURE · CoDaS · IMLEX</td><td className="num">93 / 4,5 · 92 / 4,5 · 92 / 4,5 · 92 / 4,5</td><td>{maybe("Bu oturumda bakılmadı")}</td><td><Src k="resmi" /></td></tr>
+              <tr><td>AISS · MIR · SMACCs · NeuroData</td><td className="num">92 / 4 · 90 · 90 · 85</td><td>{maybe("Bu oturumda bakılmadı")}</td><td><Src k="resmi" /></td></tr>
+              <tr><td>MATHS-DISC · Imaging · DEAI · MULTICOM</td><td className="num">80 · 78 · 72 · 105</td><td>{maybe("Bu oturumda bakılmadı")}</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p className="callout">
+          <b>TOEFL 21 Ocak 2026'da değişti.</b> Puan artık 1–6 arası, yarım puan adımlarla. Genel puan, dört bölümün ortalaması en yakın yarım puana yuvarlanarak bulunuyor. Ocak 2028'e kadar sonuç belgesinde eski 0–120 ölçeğinde bir karşılık da yazıyor. ETS'nin önerdiği dönüşüm: 100 → 5, 90 → 4,5, 80 → 4, 70 → 3,5. Yeni ölçekte 5, eski ölçekte 95–106 aralığına denk geliyor. IELTS karşılığı: IELTS 7,0 ≈ TOEFL 5, IELTS 6,5 ≈ TOEFL 4,5. Okullar bu dönüşümü farklı uyguluyor: PoliMi eski 78'e karşılık 4,5 istiyor, ODTÜ belgedeki 120'lik puana bakıyor. Eşik yalnızca eski ölçekte yazıyorsa belgendeki 0–120 karşılığına bak.
+        </p>
+
+        <h3>Ne yapmalısın?</h3>
+        <ul>
+          <li><b>Sınav türü:</b> TOEFL iBT, test merkezinde. Türkiye'de devlet üniversitesi binasındaki bir merkezi seç; ÖSYM ve İTÜ bunu şart koşuyor, ODTÜ de aynı kuralı yazıyor. Home Edition'a girme: TU Berlin, TU Wien, JKU ve Passau kabul etse de Türk okulları ve EMAI kabul etmiyor.</li>
+          <li><b>Hedef puan:</b> Genel 5,0 ve her bölüm en az 4,5. Bu, Tübingen, TU Dresden ve Bonn (5) dahil listendeki eşikleri karşılıyor; yalnızca MULTICOM'un 105'i (yaklaşık 5,5) dışarıda kalıyor. EMAI'nin "her bölüm ≥ 22" şartı eski ölçekte; ETS tablosuna göre 22 okumada 4,5, dinlemede 5, yazmada 4,5, konuşmada 4'e denk geliyor. EMAI yeni ölçekteki karşılığı yazmamış, emin olmak için sor.</li>
+          <li><b>MyBest'e güvenme:</b> Farklı sınavların en iyi bölümlerini birleştiren MyBest puanını TU Berlin ve Bilkent kabul etmiyor. Eşiği tek oturumda geçmeyi hedefle.</li>
+          <li><b>Geçerlilik:</b> Çoğu yerde 2 yıl (ODTÜ, İTÜ, Bilkent, Boğaziçi, JKU, Passau). UniBo 3 yıl, KIT ve PoliMi süresiz sayıyor. Bahar ve güz 2027 başvurularına aynı sınavla girebilirsin.</li>
+          <li><b>Zamanlama:</b> Erasmus Mundus burs turları Ocak 2027'de kapanıyor; sınava en geç Aralık başında gir.</li>
+          <li><b>Gerekmeyebilir:</b> Özyeğin'de İngilizce lisans muafiyeti var (bkz. 4. soru). Yalnızca Özyeğin'e başvuracaksan sınava gerek yok.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "ÖSYM'nin yeni 1–6 ölçeği için tablo yayımlayıp yayımlamadığı bilinmiyor; okunan 11 Mart 2025 belgesi yalnızca 0–120 ölçeğini içeriyor.",
+      "Koç, Sabancı, GSÜ, Özyeğin, TOBB ETÜ ve Hacettepe'nin Home Edition'ı kabul etmediği ÖSYM'nin 'devlet üniversitesi binası' kuralından çıkarım; okulların sayfalarında açıkça okunmadı. Bu okulların eşikleri önceki cevaplardan, bugün yeniden açılmadı.",
+      "Boğaziçi'nin TOEFL eşiği 2015 tarihli Senato belgesinden; Home Edition kuralı yazmıyor.",
+      "JKU sayfası tarayıcıda açılmadı, sayfa özetleyiciyle okundu. Passau, Saarland ve RWTH eşikleri resmi sayfaların arama özetinden.",
+      "KIT, Bonn, Saarland, Tübingen, TU Dresden, RWTH, Mannheim, PoliMi, UniBo ve EMAI dışındaki Erasmus Mundus programları Home Edition hakkında bir şey yazmıyor ya da bu oturumda bakılmadı.",
+      "Würzburg CS sayfasında TOEFL eşiği yok. Heidelberg, Stuttgart CS, LMU, FAU, TH Deggendorf, Frankfurt UAS, TU Dresden CMS, Goethe, Mannheim Social Data Science ile CDE, CyberMACS, CYBERUS ve EMECS'in TOEFL kuralına bakılmadı.",
+      "EMAI'nin 'her bölüm ≥ 22' şartının yeni ölçekteki karşılığı programın sayfasında yazmıyor.",
+    ],
+    sources: [
+      { label: "ETS – TOEFL Score Scale Update: A Guide for Institutions", url: "https://www.ets.org/toefl/institutions/ibt/score-scale-update.html" },
+      { label: "ETS – Understanding TOEFL iBT Score Displays in 2026", url: "https://www.ets.org/toefl/blog/understanding-toefl-ibt-score-displays.html" },
+      { label: "ÖSYM – Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri, 11.03.2025 (Akdeniz Üniv. kopyası)", url: "https://webis.akdeniz.edu.tr/uploads/1053/content/esdegerlikdokuman_14032025.pdf" },
+      { label: "ODTÜ – English exam equivalence table", url: "https://oidb.metu.edu.tr/en/equivalence-table-english-language-exams-recognized-metu-undergraduate-and-graduate-students" },
+      { label: "İTÜ – Geçerli İngilizce Sınavlar ve Minimum Puanları", url: "https://www.sis.itu.edu.tr/TR/mevzuat/ingilizce-gecerli-sinavlar.php" },
+      { label: "Bilkent MFBE – Application Requirements", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
+      { label: "Boğaziçi – Senato tarafından kabul edilen dil yeterlik sınavları (DOCX)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/Assets/Documents/Dosyalar/senato_tarafindan_kabul_edilen_dil_yeterlik_sinavlari.docx" },
+      { label: "TU Berlin – English proficiency FAC IV", url: "https://www.tu.berlin/en/eecs/academics-teaching/study-offer/masters-programs/english-proficiency-fac-iv-masters-programs" },
+      { label: "TU Wien – Competence in English", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
+      { label: "JKU – Language Proficiency in English", url: "https://www.jku.at/en/degree-programs/students/start-your-studies/proof-of-language-proficiency/language-proficiency-in-english/" },
+      { label: "Passau – English as an admission requirement", url: "https://www.uni-passau.de/en/apply/requirements-for-study/english" },
+      { label: "KIT – Master Computer Science", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "Bonn Informatik – Master program application", url: "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application" },
+      { label: "Saarland Informatics Campus – Application Guide", url: "https://sic-playground.cs.uni-saarland.de/en/?p=19117" },
+      { label: "PoliMi – Language requirements, Laurea Magistrale 2026/27", url: "https://www.polimi.it/en/students/language-requirements/students-of-laurea-magistrale-study-programmes" },
+      { label: "UniBo AI – How to enrol", url: "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol" },
+      { label: "UPF – Master's admission requirements (EMAI bölümü)", url: "https://www.upf.edu/web/masters/1_requisits" },
     ],
   },
 ];

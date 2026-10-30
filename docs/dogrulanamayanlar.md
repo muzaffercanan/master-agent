@@ -86,10 +86,10 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
   - TU Dresden Computational Modeling and Simulation.
   - RPTU Actuarial and Financial Mathematics.
   - Mannheim Business Informatics'in IELTS eşiği (sayfada yalnızca TOEFL 72 okunabildi).
-- [ ] **İtalya ve Avusturya**
-  - UniBo AI: B2 sertifikası zorunlu; İngilizce lisansın yerine geçip geçmediği yazmıyor.
-  - JKU AI: program sayfası okunamadı.
-  - PoliMi CSE IELTS 6,0 eşiği hâlâ üçüncü taraf bilgisi. GNO 3,00 ve %75 İngilizce kuralı ise resmi sayfadan okundu.
+- [x] **İtalya ve Avusturya** (30 Ekim 2026, 8. soruda kapatıldı)
+  - UniBo AI: program sayfası MOI'yi açıkça kabul etmiyor; IELTS 5,5 / TOEFL 80. Veri güncellendi.
+  - JKU AI: İngilizce lisans yalnızca listedeki ülkelerde okunduysa sayılıyor; IELTS 6,5 / TOEFL 4,5. Sayfa yine yalnızca özetleyiciyle okundu (aşağıdaki TOEFL bölümüne bak).
+  - PoliMi CSE: IELTS 6,0 ve TOEFL 78 / 4,5 resmi dil şartları sayfasından okundu.
 - [ ] **RWTH Informatik: "lisans tezi İngilizce yazıldıysa sınav kurulu İngilizceyi yeterli sayabilir"**
   - Neden: resmi SSS'den okundu ama "sayabilir" ifadesi bir hak değil, takdir. Türk diploması için uygulanıp uygulanmadığı belli değil.
 
@@ -127,14 +127,34 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
   - Nereden: RWTH International Office "English language requirements" sayfası.
 - [ ] **Freiburg, Hannover, Stuttgart INFOTECH: IELTS Online ve One Skill Retake kabul ediliyor mu?**
   - Neden: sayfalar yalnızca "IELTS Academic 7,0" diyor; online ve tekrar sürümleri hakkında bir şey yok. Hannover ve INFOTECH bilgisi arama özetinden.
-- [ ] **EMAI: "her bölüm 6,5" şartı**
-  - Neden: önceki oturumun kaydından; bugün resmi şart sayfası açılmadı (upf.edu/web/emai/admission boş döndü).
+- [x] **EMAI: "her bölüm 6,5" şartı**: 30 Ekim 2026'da UPF'nin yüksek lisans kabul sayfasındaki EMAI bölümünden doğrulandı (IELTS Academic 6,5, her bölüm 6,5; TOEFL iBT 90, her bölüm 22; Home Edition kabul edilmiyor).
 - [ ] **ÖSYM eşdeğerlik belgesinin güncel sürümü**
   - Neden: dokuman.osym.gov.tr indirmeyi engelledi, osym.gov.tr sayfası 404 verdi. Aynı dosyanın (11.03.2025) Akdeniz Üniversitesi'ndeki kopyası okundu; daha yeni bir sürüm olup olmadığı bilinmiyor.
   - Şu an: Soru-Cevap'ta "11 Mart 2025 belgesinde IELTS yok" yazıyor.
 - [ ] **Çoğu Alman ve Erasmus Mundus programında IELTS Online ve One Skill Retake**
   - Neden: KIT, Bonn, Tübingen, TU Dresden, Mannheim, CYBERSURE, Imaging, NeuroData, MULTICOM, DEAI sayfaları bu sürümler hakkında bir şey yazmıyor; "riskli" değerlendirmesi bu sessizliğe dayanıyor.
   - Nereden: sınava girmeden önce hedef programlara e-postayla sor.
+
+### TOEFL mı IELTS mi (`/soru-cevap?s=toefl-mi`)
+
+- [ ] **ÖSYM'nin yeni TOEFL ölçeği (1–6) için eşdeğerlik tablosu**
+  - Neden: okunan ÖSYM belgesi 11 Mart 2025 tarihli ve yalnızca 0–120 ölçeğini içeriyor. 2026'da güncellenip güncellenmediği bulunamadı.
+  - Şu an: Soru-Cevap'ta "belgedeki 0–120 karşılığına bak" yazıyor.
+  - Nereden: ÖSYM "Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri" sayfası.
+- [ ] **Koç, Sabancı, GSÜ, Özyeğin, TOBB ETÜ, Hacettepe: TOEFL Home Edition**
+  - Neden: "kabul edilmez" sonucu ÖSYM'nin "Türkiye'deki oturumlar devlet üniversitesi binasında yapılmalı" kuralından çıkarım; okulların sayfalarında açıkça okunmadı. Bu okulların TOEFL eşikleri önceki cevaplardan, bugün yeniden açılmadı.
+  - Nereden: her okulun lisansüstü başvuru sayfası veya enstitüsü.
+- [ ] **Boğaziçi: TOEFL iBT 79, yazma 22; Home Edition kuralı**
+  - Neden: kaynak 2015 tarihli Senato belgesi; Home Edition hakkında bir şey yazmıyor.
+- [ ] **JKU, Passau, Saarland, RWTH TOEFL eşikleri**
+  - Neden: JKU sayfası tarayıcıda açılmadı (yalnızca WebFetch özeti); Passau, Saarland ve RWTH resmi sayfaların arama özetinden. Passau 72–94 (B2, TOEFL@home dahil), Saarland 95, RWTH B2 90 / C1 100 veya 5, RWTH kodu 8504.
+  - Şu an: Saarland, Passau ve JKU verisine TOEFL eklendi; RWTH verisine eklenmedi.
+- [ ] **Home Edition hakkında yazmayan programlar**
+  - KIT, Bonn, Saarland, Tübingen, TU Dresden, RWTH, Mannheim, PoliMi, UniBo AI. EMAI dışındaki Erasmus Mundus programlarına bu oturumda bakılmadı.
+- [ ] **TOEFL kuralına hiç bakılmayan programlar**
+  - Würzburg CS (sayfada eşik yok, örnek olarak yalnızca IELTS), Heidelberg DCS ve Scientific Computing, Stuttgart CS, LMU, FAU, TH Deggendorf, Frankfurt UAS, TU Dresden CMS, Goethe MSQ, Mannheim Social Data Science, CDE, CyberMACS, CYBERUS, EMECS.
+- [ ] **EMAI'nin "her bölüm ≥ 22" şartının yeni ölçekteki karşılığı**
+  - Neden: program yalnızca eski ölçeği yazıyor. ETS tablosuna göre 22 = okuma 4,5, dinleme 5, yazma 4,5, konuşma 4; EMAI'nin bu dönüşümü kullanıp kullanmadığı bilinmiyor.
 
 ---
 
