@@ -132,6 +132,7 @@ Kullanıcının Almanya raporu doğrulanınca şu hatalar çıktı. Yeni bir rap
 - Bir sayfa yüklenmezse (PDF, bot engeli) o veriyi "doğrulanmadı" diye işaretle; eski/ezber sayıyla doldurma. `WebFetch` kısa özet verir ve hata yapabilir; kritik sayıları (ücret, son gün) sayfanın kendisinden teyit et.
 - PDF için: `curl` ile indirip `pypdf` ile metne çevirmek işe yarıyor (`PYTHONIOENCODING=utf-8`).
 - Kullanıcıya özet verirken doğrulanamayanları ayrıca say.
+- **Doğrulanamayan her bilgiyi `docs/dogrulanamayanlar.md`'ye ekle** (kullanıcının isteği, 30 Ekim 2026). Hangi iş olursa olsun (veri, Soru-Cevap, rapor kontrolü) madde olarak yaz: ne, neden doğrulanamadı (sayfa açılmadı / yalnızca arama özeti / üçüncü taraf / henüz yayımlanmadı), uygulamada şu an ne yazıyor ve nerede, nereden doğrulanabilir. Sonra doğrulanırsa `[x]` yap, tarihi ve sonucu yaz, kaydı güncelle.
 
 ### 6.4 `npm run links` hakkında
 
