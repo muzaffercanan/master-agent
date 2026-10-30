@@ -1,0 +1,426 @@
+// Questions asked on 30 Oct 2026. Every figure was read from the page named in `sources`
+// on that day unless the row or the `unverified` list says otherwise.
+import { Link } from "react-router-dom";
+import type { QaEntry } from "./index";
+import { P, U } from "./links";
+
+/** How a row was checked: official page read in full, search excerpt of an official page, or not confirmed. */
+function Src({ k }: { k: "resmi" | "ozet" | "yok" }) {
+  if (k === "resmi") return <span className="pill kesin" title="Resmi sayfa okundu">resmi</span>;
+  if (k === "ozet") return <span className="pill tahmin" title="Resmi sayfanın arama özeti okundu; sayfanın kendisi açılamadı">özet</span>;
+  return <span className="pill na" title="Resmi kaynaktan teyit edilemedi">doğrulanamadı</span>;
+}
+
+const yes = <b className="qa-yes">Evet</b>;
+const no = <b className="qa-no">Hayır</b>;
+const maybe = (t: string) => <b className="qa-maybe">{t}</b>;
+
+export const QA_2026_10_30: QaEntry[] = [
+  {
+    id: "istanbul-yurt-burs",
+    q: "İstanbul'da yüksek lisans yapacaksam hangi okullar yurt karşılıyor ve burs veriyor?",
+    topic: "Türkiye",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "Listedeki İstanbul okullarından yurt ile aylık bursu birlikte veren üç vakıf okulu var: Sabancı, Özyeğin ve Koç. Boğaziçi, İTÜ ve GSÜ devlet okulu; aylık burs vermiyorlar, yurtları ücretli ve sosyo-ekonomik puanla dağıtılıyor.",
+    body: () => (
+      <>
+        <p>
+          Bu paketler <b>tam zamanlı tezli yüksek lisans</b> içindir; tezsiz programlarda burs yok. Bursu jüri kabul sırasında verir, otomatik değildir. Rakamlar 2026–27 yılı içindir.
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Okul</th><th>Ücret</th><th>Aylık burs (tezli YL)</th><th>Yurt</th><th>Kaynak</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><U id="sabanci" /><span className="sub">Vakıf · Tuzla</span></td>
+                <td>%100 muafiyet <span className="sub">Liste ücreti 1.499.500 TL/yıl</span></td>
+                <td className="num">43.500 TL × 10 ay<span className="sub">TÜBİTAK projesinde en az 47.850 TL; TÜBİTAK 2210 bursluya +5.000 TL</span></td>
+                <td><b>Ücretsiz iki kişilik oda.</b> Yurtta kalmayana 10.000 TL/ay ulaşım desteği.<span className="sub">Ayrıca özel sağlık sigortası ve dizüstü bilgisayar.</span></td>
+                <td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><U id="ozu" /><span className="sub">Vakıf · Çekmeköy</span></td>
+                <td>%100 muafiyet</td>
+                <td className="num">A: 45.000 · B: 36.000 · C: 27.000 TL<span className="sub">12 ay</span></td>
+                <td><b>Ücretsiz tek veya çift kişilik oda (yer varsa)</b> ya da 12.000 TL/ay ulaşım desteği.<span className="sub">Özel sağlık sigortası, bilgisayar, tez bildirisi için konferans desteği.</span></td>
+                <td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><U id="koc" /><span className="sub">Vakıf · Sarıyer (Rumelifeneri)</span></td>
+                <td>%100 muafiyet <span className="sub">Liste ücreti yaklaşık 25.000 $/yıl</span></td>
+                <td className="num">39.000 TL<span className="sub">KU Graduate Fellowship. Presidential MS Fellowship: 57.500 TL.</span></td>
+                <td><b>YL'de oda sınırlı sayıda öğrenciye;</b> verilmezse 6.700 TL/ay konut yardımı. Presidential bursunda oda ücretsiz (veya 6.700 TL).<span className="sub">Yemek kartı, sınırlı sağlık sigortası. Ekim 2026'dan geçerli.</span></td>
+                <td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><U id="boun" /><span className="sub">Devlet · Bebek / Sarıyer</span></td>
+                <td>Devlet okulu</td>
+                <td>Okulun otomatik YL bursu yok<span className="sub">Burs Ofisi'nin ihtiyaç bursları, TÜBİTAK 2210, proje bursiyerliği, araştırma görevliliği</span></td>
+                <td>Lisansüstüne açık, ücretli. Başvuru YBS'den, aile geliri belgeleriyle puanlanıyor. 2026–27 için 19 Ekim'de 4. ek tur sonucu bile ilan edildi.<span className="sub">Aylık kişi başı yaklaşık 3.500–9.000 TL (oda tipine göre; lisansüstü ayrı sütunda).</span></td>
+                <td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><U id="itu" /><span className="sub">Devlet · Maslak</span></td>
+                <td>Devlet okulu</td>
+                <td>Okulun otomatik YL bursu yok<span className="sub">TÜBİTAK 2210, proje, araştırma görevliliği</span></td>
+                <td>Lisans ve lisansüstü öğrencilere açık, ücretli. Ayazağa, Gümüşsuyu ve Tuzla'da 13 yurt, yaklaşık 3.683 yatak.<span className="sub">Ücret tablosu Burslar ve Yurtlar Koordinatörlüğü'nde; açılamadı.</span></td>
+                <td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><U id="gsu" /><span className="sub">Devlet · Ortaköy</span></td>
+                <td>Devlet okulu</td>
+                <td>Okulun otomatik YL bursu yok</td>
+                <td>Kendi yurdu olduğuna dair bir sayfa bulamadım; KYK yoluna bak.</td>
+                <td><Src k="yok" /></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Devlet okulları için yurt yolu</h3>
+        <ul>
+          <li><b>Okulun kendi yurdu:</b> Boğaziçi ve İTÜ'de lisansüstü öğrenci başvurabiliyor. Yer az, aile geliri belgeleri isteniyor.</li>
+          <li><b>KYK (GSB) yurtları:</b> haberlere göre lisansüstü öğrenciler ana dönemde (25–29 Ağustos 2026) değil, kayıtlardan sonra açılan ek dönemde başvuruyor. GSB'nin kendi duyurusunu okumadım.</li>
+          <li><b>Burs:</b> devlet okulunda aylık gelir için gerçekçi yollar <Link to="/burs/tubitak-2210">TÜBİTAK 2210-A</Link>, bir hocanın projesinde bursiyerlik veya araştırma görevliliği.</li>
+        </ul>
+        <h3>Senin için</h3>
+        <ul>
+          <li>Yurt ve burs birlikte en net Sabancı'da: tam burslu YL öğrencisine iki kişilik oda ücretsiz. Kampüs Tuzla'da, şehre uzak.</li>
+          <li>Özyeğin kendi okulun; aynı enstitüde tanıdık hocaların var ve İngilizce sınavından muaf olabilirsin (4. soruya bak). Oda "yer varsa".</li>
+          <li>Koç'ta burs en yüksek değil ama ücret muafiyeti büyük; YL'de oda garanti değil, yerine 6.700 TL konut yardımı var.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "Galatasaray'ın kendi yurdu olup olmadığı.",
+      "İTÜ yurt ücretleri (Burslar ve Yurtlar Koordinatörlüğü sayfası açılamadı).",
+      "KYK'nın lisansüstü ek başvuru tarihleri; yalnızca haber sitelerinde gördüm.",
+      "Boğaziçi ücret tablosu PDF'ten metin olarak bozuk çıktı; 3.500–9.000 TL aralığı tablodaki sayılardan.",
+    ],
+    sources: [
+      { label: "Sabancı – Graduate Scholarships 2026-27", url: "https://www.sabanciuniv.edu/en/graduate-scholarships" },
+      { label: "Özyeğin FBE – Scholarship Opportunities 2026-27", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/scholarship-opportunities" },
+      { label: "Koç GSSE – Financial Aid Packages", url: "https://gsse.ku.edu.tr/en/application/financial-aid-packages/" },
+      { label: "Boğaziçi Yurtlar – duyurular ve 2026-27 ücretleri", url: "https://yurtlar.bogazici.edu.tr/tr" },
+      { label: "Boğaziçi – Öğrenci Yurtları Başvuru Kılavuzu (PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T122608-ogrenci_yurtlari_basvuru_kilavuzu.pdf" },
+      { label: "İTÜ SKS – Barınma Hizmetleri", url: "https://sks.itu.edu.tr/hizmetlerimiz/barinma-hizmetleri" },
+    ],
+  },
+  {
+    id: "almanya-sehirler",
+    q: "Almanya'da hangi şehirlerde okumak mantıklı, hangisinde değil? Okul iyi olsa bile tavsiye edilmeyen şehirler var mı?",
+    topic: "Almanya",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "Okul iyiyse 'gitme' denecek şehir yok, ama üç tuzak var: Münih'in kirası (WG odası medyanı 850 €), Baden-Württemberg'in AB dışı ücreti (1.500 €/dönem) ve küçük şehirlerde İngilizce iş/staj azlığı. Saksonya gibi doğu eyaletlerinde ırkçı saldırı kayıtları daha yüksek; bu da bir etken.",
+    body: () => (
+      <>
+        <p>Bir şehri seçerken dört şeye bak: kira, ek ücret, staj/iş imkânı ve Almanca ihtiyacı. Aşağıdaki tablo uygulamadaki Alman okullarının şehirlerini kapsıyor.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Şehir</th><th>WG odası, aylık</th><th>Ek ücret</th><th>Değerlendirme</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Münih <span className="sub"><U id="tum" />, <U id="lmu" /></span></td><td className="num">850 €</td><td>TUM: 6.800 €/dönem (2027/28'den)</td><td>En pahalı şehir, en yüksek maaşlar. Ancak iş hedefin Münih'se mantıklı.</td></tr>
+              <tr><td>Berlin <span className="sub"><U id="tu-berlin" />, <U id="fu-berlin" /></span></td><td className="num">650 €</td><td>—</td><td>Kira yüksek, ev ve adres kaydı (Anmeldung) bulmak zor. İngilizce çalışılan iş en çok burada.</td></tr>
+              <tr><td>Frankfurt <span className="sub"><U id="goethe" />, <U id="frankfurt-uas" /></span></td><td className="num">630 €</td><td>—</td><td>Finans ve fintech merkezi; quant hedefi için tek gerçek seçenek.</td></tr>
+              <tr><td>Bonn <span className="sub"><U id="bonn" /></span></td><td className="num">565 €</td><td>—</td><td>Köln–Düsseldorf bölgesine yakın; orta pahalı.</td></tr>
+              <tr><td>Stuttgart <span className="sub"><U id="stuttgart" /></span></td><td className="num">≈ 580 €</td><td>BW: 1.500 €/dönem</td><td>Otomotiv yazılımı (Bosch, Mercedes, Porsche) güçlü ama Almanca beklentisi yüksek. Ücret + kira birlikte ağır.</td></tr>
+              <tr><td>Heidelberg, Mannheim, Karlsruhe <span className="sub"><U id="heidelberg" />, <U id="mannheim" />, <U id="kit" /></span></td><td className="num">≈ 490–520 €</td><td>BW: 1.500 €/dönem</td><td>SAP (Walldorf) bölgesi. Okullar çok iyi; dört dönemde 6.000 € ek ücreti hesaba kat.</td></tr>
+              <tr><td>Freiburg, Tübingen <span className="sub"><U id="freiburg" />, <U id="tuebingen" /></span></td><td className="num">≈ 480–500 €</td><td>BW: 1.500 €/dönem</td><td>Araştırma için iyi (Tübingen'de yapay zekâ), ama sanayi işi az; mezuniyette taşınman gerekebilir.</td></tr>
+              <tr><td>Darmstadt <span className="sub"><U id="tu-darmstadt" /></span></td><td className="num">≈ 480 €</td><td>—</td><td>Frankfurt'a 20–30 dakika; ücret yok. Dengeli seçenek.</td></tr>
+              <tr><td>Erlangen–Nürnberg <span className="sub"><U id="fau" /></span></td><td className="num">≈ 470 €</td><td>FAU: bazı programlarda AB dışına 4.000 €/dönem (yaz 2027'den)</td><td>Siemens ve Siemens Healthineers çevresi. Ücretli programlara dikkat.</td></tr>
+              <tr><td>Aachen, Hannover, Braunschweig <span className="sub"><U id="rwth" />, <U id="hannover" />, <U id="tu-braunschweig" /></span></td><td className="num">≈ 410–470 €</td><td>—</td><td>Mühendislik ağırlıklı şehirler; kira makul. İngilizce iş sınırlı, Almanca öğrenmek gerekir.</td></tr>
+              <tr><td>Würzburg, Passau, Deggendorf, Saarbrücken, Kaiserslautern <span className="sub"><U id="wuerzburg" />, <U id="passau" />, <U id="th-deggendorf" />, <U id="saarland" />, <U id="rptu" /></span></td><td className="num">≈ 400–450 €</td><td>Deggendorf: AB dışına 500 €/dönem</td><td>Ucuz ve sakin. Werkstudent ve staj için İngilizce iş çok az; büyük şehre taşınmayı ya da uzaktan çalışmayı baştan planla. Saarbrücken (Saarland) güçlü bir CS okulu, istisna sayılabilir.</td></tr>
+              <tr><td>Dresden <span className="sub"><U id="tu-dresden" /></span></td><td className="num">≈ 390 €</td><td>—</td><td>Ucuz; yarı iletken sanayisi güçlü (Infineon, GlobalFoundries, Bosch). Aşağıdaki güvenlik notunu oku.</td></tr>
+              <tr><td>Bochum <span className="sub"><U id="bochum" /></span></td><td className="num">385 €</td><td>—</td><td>Ruhr bölgesinde ucuz; siber güvenlik (Horst Görtz Enstitüsü) güçlü.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="hint">
+          Kira: Moses Mendelssohn Enstitüsü ve WG-Gesucht'un Kış 2026/27 bülteni (Münih, Berlin, Frankfurt, Bonn medyanı). "≈" işaretliler Studis Online'ın aynı enstitünün Sonbahar 2024 verisini yüzde ile güncellediği tahminlerdir; Bochum Bahar 2026. Rakamlar oda + yan giderler (sıcak kira). Yurt (Studierendenwerk) odası genelde daha ucuz ama bekleme listesi uzun.
+        </p>
+        <h3>Tavsiye edilmeyen durumlar</h3>
+        <ul>
+          <li><b>Münih + ücretli okul:</b> TUM'u ücret yüzünden zaten eledin. LMU ücretsiz ama 850 €'luk oda, bloke hesaptan çekebileceğin 992 €/ayın %85'ini yer.</li>
+          <li><b>Baden-Württemberg:</b> Stuttgart, Mannheim, Karlsruhe, Heidelberg, Freiburg, Tübingen'de AB dışı öğrenci dönem başına 1.500 € öder; iki yılda 6.000 €. Bursun yoksa bu okulları yalnızca belirgin bir avantaj varsa seç.</li>
+          <li><b>Küçük şehir + Almanca yok:</b> Passau, Deggendorf, Kaiserslautern gibi yerlerde okul iyi olsa da yarı zamanlı iş ve staj bulmak zor. Ders dışı gelir planın varsa sorun olur.</li>
+          <li>
+            <b>Güvenlik:</b> Irkçı şiddet mağdurlarına danışmanlık veren VBRG'nin 2025 raporu, saldırıların özellikle doğu eyaletlerinde ve Berlin'de yüksek olduğunu yazıyor. Büyük üniversite şehirlerinde günlük hayatta bu genelde hissedilmez; risk kırsal ve küçük doğu kasabalarında daha yüksek. Uygulamadaki okullardan doğu eyaletinde olan yalnızca TU Dresden. Eyalet bazında kişi başı rakama ulaşamadım.
+          </li>
+        </ul>
+        <h3>Kısaca</h3>
+        <p>
+          Kira, ücret ve iş dengesi en iyi olanlar: Darmstadt (Frankfurt'a yakın), Berlin (iş için), Aachen/Hannover (ucuz, Almanca öğrenirsen). Okul çok iyiyse BW ve küçük şehirler de olur; sadece ek ücreti ve mezuniyet sonrası taşınmayı hesaba kat.
+        </p>
+      </>
+    ),
+    unverified: [
+      "Stuttgart, Heidelberg, Mannheim, Karlsruhe, Freiburg, Tübingen, Darmstadt, Erlangen, Aachen, Hannover, Braunschweig, Würzburg, Passau, Deggendorf, Saarbrücken, Kaiserslautern ve Dresden kiraları Studis Online tahminleri; enstitünün şehir bazlı Kış 2026/27 verisi yalnızca basına veriliyor.",
+      "VBRG raporunda eyalet başına, nüfusa oranlanmış sayılar grafiklerde; metin olarak çıkaramadım.",
+      "Şehirlerdeki şirket isimleri genel bilgi; kariyer sayfalarından tek tek doğrulanmadı.",
+    ],
+    sources: [
+      { label: "Moses Mendelssohn Institut – Studentische Wohnkosten WiSe 2026/27", url: "https://www.moses-mendelssohn-institut.de/aktuelles/WiSe2026" },
+      { label: "Studis Online – WG-Zimmer-Kostenranking (Eylül 2026)", url: "https://www.studis-online.de/studienkosten/wg-zimmer-mietspiegel.php" },
+      { label: "VBRG – Jahresbilanz 2025 (kısa özet, PDF)", url: "https://verband-brg.de/wp-content/uploads/2026/07/Kurzfassung-Jahresbericht-2025_final.pdf" },
+    ],
+  },
+  {
+    id: "almanya-is-sehirleri",
+    q: "İş fırsatları konusunda en iyi şehirler hangileri, uluslararası firmalar en çok nerede?",
+    topic: "Almanya",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "Yazılım işi için Münih (en yüksek maaş, ABD teknoloji firmalarının büyük ofisleri) ve Berlin (girişimler, İngilizce çalışan ekipler) öne çıkıyor. Finans/quant için Frankfurt, otomotiv yazılımı için Stuttgart, kurumsal yazılım için SAP'nin Walldorf'u, yarı iletken için Dresden.",
+    body: () => (
+      <>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Bölge</th><th>Öne çıkan işverenler</th><th>İngilizce yeter mi?</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Münih</td><td>Siemens, BMW, Allianz, Infineon merkezleri; Google, Microsoft, Apple, Amazon gibi ABD firmalarının büyük ofisleri; Celonis, Personio, Helsing gibi büyük girişimler.</td><td>Büyük teknoloji ofislerinde evet; geleneksel sanayide Almanca beklenir.</td></tr>
+              <tr><td>Berlin</td><td>Zalando, Delivery Hero, N26, Trade Republic gibi girişim merkezleri; çok sayıda erken aşama girişim.</td><td>En rahat şehir: ekiplerin çoğunda çalışma dili İngilizce. Maaşlar Münih'ten düşük.</td></tr>
+              <tr><td>Hamburg</td><td>Airbus, Otto Group, lojistik ve medya; Google ve Meta'nın Almanya şirket merkezleri.</td><td>Kısmen.</td></tr>
+              <tr><td>Frankfurt</td><td>Avrupa Merkez Bankası, Deutsche Bank, Commerzbank, Deutsche Börse, fintech'ler.</td><td>Bankalarda teknik rollerde çoğu zaman evet.</td></tr>
+              <tr><td>Köln – Bonn – Düsseldorf</td><td>Deutsche Telekom (Bonn), DeepL (Köln), Vodafone Almanya (Düsseldorf).</td><td>Kısmen.</td></tr>
+              <tr><td>Stuttgart</td><td>Bosch, Mercedes-Benz, Porsche ve tedarikçileri: gömülü sistem, otomotiv yazılımı.</td><td>Çoğunlukla Almanca istenir.</td></tr>
+              <tr><td>Ren-Neckar (Heidelberg, Mannheim, Karlsruhe)</td><td>SAP (Walldorf), bölgedeki yazılım ve araştırma şirketleri.</td><td>SAP'de evet; küçük firmalarda Almanca.</td></tr>
+              <tr><td>Dresden</td><td>Infineon, GlobalFoundries, Bosch fabrikaları ("Silicon Saxony").</td><td>Mühendislik rollerinde kısmen.</td></tr>
+              <tr><td>Erlangen – Nürnberg</td><td>Siemens Healthineers, Siemens, DATEV.</td><td>Kısmen.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Kalma ve çalışma kuralları</h3>
+        <ul>
+          <li><b>Mezuniyet sonrası:</b> 18 aylık iş arama izni (§20 AufenthG). Bu sürede iş bulup Mavi Kart'a geçmen gerekir.</li>
+          <li>
+            <b>Mavi Kart 2026 maaş eşiği:</b> genel 50.700 € brüt/yıl. Son üç yıl içinde mezun olanlar ve darboğaz meslekleri (BT dahil) için 45.934,20 €; bu düşük eşikte Federal İş Ajansı onayı gerekir. Eşik her yıl güncellenir.
+          </li>
+          <li><b>Piyasa:</b> Bitkom'un Eylül 2026 anketine göre Almanya'da yaklaşık 79.000 boş BT pozisyonu var (2025'te 109.000). Talep sürüyor ama rekabet arttı; yeni mezun için Almanca (en az B1) belirgin avantaj.</li>
+        </ul>
+        <p>
+          <b>Kısaca:</b> Almancan zayıfken iş bulma ihtimali en yüksek şehirler Berlin ve Münih. Bu iki şehre yakın ve ucuz okullar (ör. <U id="tu-darmstadt" /> Frankfurt için, <U id="tu-berlin" /> Berlin'in kendisi) staj ve Werkstudent işi için de avantaj sağlar.
+        </p>
+      </>
+    ),
+    unverified: [
+      "Şirket konumları genel bilgi; kariyer sayfalarından tek tek doğrulanmadı.",
+      "Şehir başına İngilizce iş ilanı sayısını veren güvenilir bir çalışma bulamadım; iş ilan sitelerinin sayıları anlık ve birbirini tutmuyor.",
+      "Mavi Kart rakamları Federal İçişleri Bakanlığı'nın Bundesanzeiger'deki 2 Aralık 2025 tarihli duyurusunun arama özetinden; make-it-in-germany.com bot doğrulaması istediği için açılamadı.",
+    ],
+    sources: [
+      { label: "Bundesanzeiger – BMI Bekanntmachung zu § 18g AufenthG (2026)", url: "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf?inline=" },
+      { label: "Arbeitsagentur – Blaue Karte EU (2026)", url: "https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/newsletter-iss/03-2026/blaue-karte" },
+      { label: "BAMF – The EU Blue Card", url: "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html" },
+    ],
+  },
+  {
+    id: "ielts-muafiyet",
+    q: "Hangi okullar yüzde yüz İngilizce eğitim görmemden ötürü IELTS'e girmeden beni kabul eder, hangileri etmez?",
+    topic: "Dil şartı",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "Türkiye'de yalnızca Özyeğin, İngilizce lisansla (mezuniyetten sonraki 2 yıl) sınavsız kabul ediyor; diğerleri kendi mezunlarını muaf tutuyor ama çoğu IELTS yerine YDS veya kendi sınavını kabul ediyor. Almanya'da KIT, LMU, Passau, Würzburg, FAU, Mannheim ve Heidelberg MMLDS kabul ediyor; TU Berlin, Bonn, Freiburg, Tübingen, Saarland, Hannover kabul etmiyor. PoliMi kabul ediyor ama Türk adaydan GNO 3,00 istiyor.",
+    body: () => (
+      <>
+        <p>
+          "İngilizce eğitim belgesi" (Medium of Instruction, MOI): üniversitenin, lisansın İngilizce okutulduğunu yazan resmi yazısı. Özyeğin'den alırsın; transkriptte veya Diploma Supplement'te İngilizce yazması işini kolaylaştırır.
+        </p>
+        <h3>Türkiye</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Okul</th><th>MOI yeter mi?</th><th>IELTS'siz başka yol</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td><U id="ozu" /></td><td>{yes}. Bir yükseköğretim kurumunun İngilizce programından, kayda göre son 2 yıl içinde mezun olan YL adayı muaf. Temmuz 2026 mezunusun, yani 2028 yazına kadar geçerli.</td><td>Gerekirse ÖzÜ'nün TRACE sınavı.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="sabanci" /></td><td>{no}. Yalnızca Sabancı mezunları (2 yıl içinde) muaf.</td><td>YDS/e-YDS/YÖKDİL 65 veya TOEFL 78. Belgesizse başvuru bitiminde yapılan Sabancı ELAE sınavı.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="koc" /></td><td>{no}</td><td>YDS/e-YDS/YÖKDİL 80 veya TOEFL iBT 80 (yeni ölçekte 4). Fen Bilimleri sayfasında IELTS hiç geçmiyor. Belgesiz başvurulabilir, kayıtta istenir.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="bilkent" /></td><td>{no}</td><td>Bilkent'in kendi sınavı PAE (en az C) veya TOEFL 87 / 4,5. YDS listede yok.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="odtu" /></td><td>{no}. Yalnızca son 4 dönemde ODTÜ'den mezun olanlar ve İngilizce resmi dil olan ülke vatandaşları muaf.</td><td>ODTÜ'nün kendi sınavı EPE (başvuru döneminde yapılır). YDS ve e-YDS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="boun" /></td><td>{no}. Yönetmelikte MOI muafiyeti yok.</td><td>Boğaziçi'nin kendi sınavı BUEPT (bahar için 24 Aralık 2026).</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="itu" /></td><td>{no}. Yalnızca İTÜ lisans mezunları, mezuniyetten sonraki 2 yarıyıl içinde başvurursa muaf.</td><td>YDS 65 / TOEFL 78 veya İTÜ İngilizce Yeterlik Sınavı (YL için).</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="tobb" /></td><td>{no}</td><td>Yalnızca YDS, e-YDS, YÖKDİL, TOEFL iBT ve TOBB ETÜ sınavı geçerli; IELTS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="gsu" /></td><td>{no}</td><td>YDS/YÖKDİL 70, TOEFL iBT 84 veya DALF C1. IELTS listede yok.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="hacettepe" /></td><td>{maybe("Bilinmiyor")}</td><td>Bilgisayar Müh. (İng.): YDS/e-YDS/YÖKDİL veya TOEFL iBT. Bilişim Enstitüsü'nün Türkçe programlarında dil şartı yok.</td><td><Src k="yok" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="callout">
+          Türkiye için pratik sonuç: IELTS'e neredeyse hiç gerek yok. Özyeğin dışındaki okulların çoğu ÖSYM'nin <b>YDS / e-YDS</b> sınavını kabul ediyor (Bilkent ve ODTÜ hariç; onlar kendi sınavlarını yapıyor).
+        </p>
+        <h3>Almanya</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Durum</th><th>Programlar</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>{yes}</td>
+                <td>
+                  <P k="kit/computer-science">KIT CS</P> ve <P k="kit/computational-and-data-science">KIT CDS</P> (İngilizce eğitim Diploma Supplement, transkript veya diplomada açıkça yazmalı) · <P k="lmu/statistics-and-data-science">LMU Statistics and DS</P> · <P k="passau/computer-science">Passau CS</P> · <P k="wuerzburg/computer-science">Würzburg CS</P> · <P k="fau/artificial-intelligence">FAU AI</P> · <P k="fau/data-science">FAU Data Science</P> (belge istenmiyor, sınav öneriliyor) · <P k="heidelberg/mmlds">Heidelberg MMLDS</P> · <P k="mannheim/data-science">Mannheim Data Science</P>, <P k="mannheim/business-informatics">Business Informatics</P>, <P k="mannheim/social-data-science">Social Data Science</P> (derslerin en az %50'si İngilizce yeter; Data Science'ta zaten istenen GRE de İngilizce belgesi sayılıyor)
+                </td>
+              </tr>
+              <tr>
+                <td>{maybe("Talep üzerine")}</td>
+                <td><P k="tu-braunschweig/data-science">TU Braunschweig Data Science</P>: son 3 yılda tamamen İngilizce, en az 2 yıllık programı bitirenler isterse muaf tutulabilir. <P k="rwth/computer-science">RWTH Informatik</P>: lisans tezi İngilizce yazıldıysa sınav kurulu İngilizceyi yeterli sayabilir (bu programda ayrıca Almanca gerekir).</td>
+              </tr>
+              <tr>
+                <td>{no}</td>
+                <td>
+                  <P k="tu-berlin/computer-science">TU Berlin</P> (yalnızca İngilizce konuşulan ülkede okunan lisans sayılıyor; TOEFL 86 / IELTS 6,5) · <P k="bonn/computer-science">Bonn</P> · <P k="freiburg/computer-science">Freiburg</P> · <P k="tuebingen/machine-learning">Tübingen ML</P> · <P k="saarland/computer-science">Saarland</P> · <P k="bochum/computer-science">Bochum</P> · <P k="tu-dresden/computer-science">TU Dresden CS</P> · <P k="hannover/computer-science">Hannover CS</P> · <P k="stuttgart/infotech">Stuttgart INFOTECH</P> (IELTS 7 / TOEFL 95)
+                </td>
+              </tr>
+              <tr>
+                <td>{maybe("Belirsiz")}</td>
+                <td><P k="rwth/data-science">RWTH Data Science</P> ve diğer RWTH programları (kayıtta "genelde kabul edilmez") · <P k="tu-darmstadt/computer-science">TU Darmstadt</P> (sayfada MOI geçmiyor) · <P k="stuttgart/computer-science">Stuttgart CS</P> · FU Berlin · Goethe MSQ · Frankfurt UAS · TH Deggendorf · Heidelberg DCS ve Scientific Computing · TU Dresden CMS · RPTU</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>İtalya ve Avusturya</h3>
+        <ul>
+          <li><P k="polimi/computer-science-and-engineering">PoliMi</P>: {yes}. Türkiye satırı: derslerin en az %75'inin İngilizce olduğunu gösteren resmi belge yeterli. <b>Ama aynı satır başvuru için asgari GNO 3,00/4 istiyor; senin 2,75'in bu eşiğin altında.</b> Uygulamadaki kayıt bunu "%70 civarı" diye yazıyordu; düzelttim.</li>
+          <li><P k="unibo/artificial-intelligence">UniBo AI</P>: {maybe("Belirsiz")}. B2 sertifikası zorunlu, sertifikasız başvuru değerlendirilmiyor; İngilizce lisans muafiyeti bu program için yazılmamış.</li>
+          <li><P k="tuwien/data-science">TU Wien</P>: {no}. İngilizce lisans yalnızca AB/AEA, İsviçre, Birleşik Krallık, ABD, Kanada, Avustralya veya Yeni Zelanda'da okunduysa sayılıyor. IELTS 6,5 / TOEFL 87.</li>
+          <li><P k="jku/artificial-intelligence">JKU AI</P>: {maybe("Bilinmiyor")}. Program sayfasında bulamadım.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "Hacettepe Fen Bilimleri Enstitüsü sayfası açılmadı; muafiyet kuralı bilinmiyor.",
+      "Stuttgart INFOTECH SSS'si ve Hannover SSS'si arama özetinden okundu, sayfaların kendisi açılmadı.",
+      "PoliMi Türkiye satırı resmi sayfadan okundu; ancak program sayfası bot engelli, IELTS 6,0 eşiği hâlâ üçüncü taraf bilgisi.",
+      "Almanya'da 'Belirsiz' satırındaki programlar ve JKU.",
+    ],
+    sources: [
+      { label: "Özyeğin FBE – Application and Admission", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
+      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/admission-to-graduate-programs" },
+      { label: "Koç GSSE – Application Requirements", url: "https://gsse.ku.edu.tr/en/application/application-requirements/" },
+      { label: "Bilkent MFBE – Application Requirements & Dates", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
+      { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
+      { label: "Boğaziçi – Lisansüstü Eğitim ve Öğretim Yönetmeliği (PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/upload/sayfalar/62-bogazici-universitesi-lisansustu-egitim-ve-og-20260105-113532.pdf" },
+      { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/duyuru_ekler/lisansustu/202710/lu-basvurular/tc-vatandasi.php" },
+      { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
+      { label: "GSÜ FBE – Bilgisayar Müh. YL", url: "https://fbe.gsu.edu.tr/tr/bm-ylisans" },
+      { label: "TU Berlin – English proficiency FAC IV", url: "https://www.tu.berlin/en/eecs/academics-teaching/study-offer/masters-programs/english-proficiency-fac-iv-masters-programs" },
+      { label: "Mannheim – Master's foreign language requirements", url: "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/the-a-to-z-of-applying/masters-programs-foreign-language-requirements/" },
+      { label: "RWTH Studiencenter Informatik – FAQ", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/informatik/faq/" },
+      { label: "TU Braunschweig – Data Science admission regulations (PDF)", url: "https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Fakultaeten/FK1/Data_Science/Admission_Regulations_Master_Data_Science_en_web.pdf" },
+      { label: "Stuttgart INFOTECH – FAQ", url: "https://www.infotech.uni-stuttgart.de/support/faq/" },
+      { label: "PoliMi – Foreign qualification requirements", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements" },
+      { label: "UniBo AI – How to enrol", url: "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol" },
+      { label: "TU Wien – Competence in English", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
+    ],
+  },
+  {
+    id: "erasmus-mundus-ielts",
+    q: "Erasmus Mundus programlarında okulumun İngilizce olmasından ötürü IELTS'e girmeme gerek var mı?",
+    topic: "Erasmus Mundus",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "Çoğunda evet, sınav gerekiyor: 14 programın 8'i İngilizce lisansı yalnızca AB/AEA veya İngilizce konuşulan ülkelerden kabul ediyor, Türkiye bu listelerde yok. DEAI, MIR, IFROS, MATHS-DISC, SMACCs ve NeuroData Türkiye'deki İngilizce lisansı resmi yazıyla kabul ediyor.",
+    body: () => (
+      <>
+        <p>
+          Liste uygulamadaki <Link to="/burs/erasmus-mundus">Erasmus Mundus kayıtları</Link>. "MOI" sütunu, Özyeğin'in "lisans İngilizce okutuldu" yazısının sınav yerine geçip geçmediği.
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program</th><th>Türkiye'den MOI</th><th>Sınav eşiği</th><th>GRE</th></tr></thead>
+            <tbody>
+              <tr><td>DEAI</td><td>{yes}. Üniversite yazısı yeterli; sınav "tercih edilir".</td><td className="num">B2: IELTS 5,5 · TOEFL iBT 72</td><td>Yok</td></tr>
+              <tr><td>MIR</td><td>{yes}. Tamamen İngilizce lisans, mezuniyet 3 yıldan yeni, resmi belge.</td><td className="num">IELTS 6,5 · TOEFL 90 · B2 First 173</td><td>Yok</td></tr>
+              <tr><td>IFROS</td><td>{yes}. %100 İngilizce lisans + resmi belge.</td><td>Puan yazmıyor (TOEIC, TOEFL, IELTS, Cambridge)</td><td>Yok</td></tr>
+              <tr><td>MATHS-DISC</td><td>{yes}. İngilizce okuyanlar üniversite yazısıyla; ülke sınırı yok.</td><td className="num">IELTS 6,5 · TOEFL iBT 80 · C1 Adv. 160</td><td>Yok</td></tr>
+              <tr><td>SMACCs</td><td>{maybe("Genelde")}. Resmi yazıyla "genelde kabul"; otomatik muafiyet yalnızca 6 İngilizce ülke için.</td><td className="num">IELTS 6,5 (bölüm ≥ 5,5) · TOEFL 90</td><td>Yok</td></tr>
+              <tr><td>NeuroData</td><td>{yes}. Tamamen İngilizce okunan derece.</td><td className="num">IELTS 6,5 · TOEFL 85</td><td>Yok</td></tr>
+              <tr><td>EDISS</td><td>{no}. Yalnızca AB/AEA, İsviçre, BK, ABD, Kanada, Avustralya, YZ.</td><td className="num">IELTS 6,5 (bölüm ≥ 6) · TOEFL 93 / 4,5</td><td>Yok</td></tr>
+              <tr><td>CYBERSURE</td><td>{no}. Yalnızca AB/AEA, İsviçre, BK, ABD, Kanada, Avustralya, YZ.</td><td className="num">IELTS 6,5 (yazma 6) · TOEFL 92 / 4,5</td><td>"Varsa" yükle</td></tr>
+              <tr><td>EMAI</td><td>{no}. Lisans listedeki ülkelerden değilse sertifika şart.</td><td className="num">IELTS 6,5 (her bölüm 6,5)</td><td>Yok</td></tr>
+              <tr><td>AISS</td><td>{no}. Tallinn: yalnızca ABD, Kanada, Avustralya, YZ, BK, İsviçre, AB/AEA. Ayrıca İngilizce mülakat.</td><td className="num">IELTS 6,5 (bölüm ≥ 5,5) · TOEFL 92 / 4</td><td>Yok</td></tr>
+              <tr><td>CoDaS</td><td>{no}. AB/AEA ve sayılı ülkeler; o ülkede yaşayarak okunmuş olmalı.</td><td className="num">IELTS 6,5 (yazma 6) · TOEFL 92 / 4,5; sınav 1 Aralık 2024'ten sonra</td><td>Yok</td></tr>
+              <tr><td>IMLEX</td><td>{no}. AB/AEA ve 35 ülkelik liste; Türkiye yok.</td><td className="num">IELTS 6,5 · TOEFL 92 / 4,5 · PTE 68</td><td>Yok</td></tr>
+              <tr><td>Imaging</td><td>{no}. AB/AEA, İsviçre, ABD, Kanada, BK, İrlanda, Avustralya, YZ.</td><td className="num">IELTS 6 · TOEFL iBT 78</td><td>Yok</td></tr>
+              <tr><td>MULTICOM</td><td>{no}. Yalnızca ABD, BK, Kanada, İrlanda, Avustralya, YZ, Singapur. Yerine 5 yıl tamamen İngilizce iş deneyimi sayılabiliyor.</td><td className="num">IELTS 7,5 · TOEFL 105</td><td>GMAT 570 dil belgesi sayılıyor</td></tr>
+              <tr><td>CDE, CyberMACS, CYBERUS, EMECS</td><td>{maybe("Bilinmiyor")}</td><td colSpan={2}>Siteler açılmadı veya kural yazmıyor; CYBERUS 2027'de yeni adla açılacak.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="callout">
+          IELTS'e girmeden başvurabileceğin en güçlü seçenek <b>DEAI</b> (bilgisayar bilimi lisansı istiyor, Türk adaya bursuz ücret 4.500 €/yıl). Ama hedef listende EDISS, CYBERSURE, EMAI, AISS gibi programlar varsa sınav kaçınılmaz. Burs turları çoğunlukla Ocak 2027'de kapanıyor (CYBERSURE 4 Ocak, CoDaS 5 Ocak, EDISS 12 Ocak; AISS 2 Şubat), CYBERSURE sınav sonucunu da 18 Ocak'a kadar istiyor; sınava en geç Aralık'ta gir. TOEFL 21 Ocak 2026'dan beri 1–6 ölçeğinde; eski ölçekteki eşikler (92 gibi) yeni ölçekte 4–4,5'e karşılık geliyor.
+        </p>
+      </>
+    ),
+    unverified: [
+      "CDE (sayfa yüklenmedi), CyberMACS (site kapalı), CYBERUS (2027 şartları yayımlanmadı), EMECS (site bağlantıyı reddetti).",
+      "EMAI'de GRE: resmi SSS'de geçmiyor; 'gerekmez' bilgisi MastersPortal'dan.",
+      "IFROS asgari puanları sayfada yazmıyor.",
+    ],
+    sources: [
+      { label: "DEAI – Application manual (PDF)", url: "https://deai.ulb.be/files/application_manual_deai.pdf" },
+      { label: "MIR – Admission", url: "https://www.master-mir.eu/admission/" },
+      { label: "IFROS – Applicants", url: "https://ifrosmaster.org/ifros-applicants" },
+      { label: "MATHS-DISC – How to apply", url: "https://www.mathsdisc.eu/admission/how-to-apply/" },
+      { label: "SMACCs – Admission", url: "https://www.smaccs.eu/practical/admission/" },
+      { label: "NeuroData – Application requirements", url: "https://www.neurodata-master.org/application-requirments" },
+      { label: "EDISS – Admission requirements", url: "https://www.master-ediss.eu/admission-requirements/" },
+      { label: "CYBERSURE – Admission", url: "https://www.cybersure-master.eu/admission" },
+      { label: "EMAI – FAQ", url: "https://www.upf.edu/web/emai/faqs" },
+      { label: "Tallinn Üniversitesi – English language proficiency (AISS)", url: "https://www.tlu.ee/en/dt/english-language-proficiency" },
+      { label: "CoDaS – Admission", url: "https://www.unite-codas-master.eu/admission.html" },
+      { label: "IMLEX – Admission criteria", url: "https://imlex.org/how-to-apply/admission-criteria/" },
+      { label: "Imaging – Application and admission", url: "https://www.emjm-imaging.eu/application-and-admission/" },
+      { label: "MULTICOM – How to apply", url: "https://multicom-em.eu/how-to-apply/" },
+    ],
+  },
+  {
+    id: "erasmus-mundus-gre",
+    q: "Erasmus Mundus için GRE gerekiyor mu? Tek tek programlara bak.",
+    topic: "Erasmus Mundus",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "Hayır. Kabul sayfasını okuyabildiğim 14 programın hiçbiri GRE istemiyor. CYBERSURE 'varsa' yüklemeni istiyor, MULTICOM GMAT 570'i İngilizce kanıtı sayıyor. GRE'nin zorunlu olduğu yerler Almanya'da Mannheim Data Science ve RWTH.",
+    body: () => (
+      <>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program</th><th>GRE / GMAT</th></tr></thead>
+            <tbody>
+              <tr><td>DEAI, MIR, IFROS, MATHS-DISC, SMACCs, NeuroData, EDISS, AISS, CoDaS, IMLEX, Imaging</td><td>Kabul sayfasında ve (DEAI için) başvuru kılavuzunda geçmiyor. İstenmiyor.</td></tr>
+              <tr><td>EMAI</td><td>Resmi sayfalarda geçmiyor; MastersPortal da şart olmadığını yazıyor.</td></tr>
+              <tr><td>CYBERSURE</td><td>"GMAT or GRE test result (if available)": zorunlu değil, varsa avantaj.</td></tr>
+              <tr><td>MULTICOM</td><td>GRE yok. GMAT 570, İngilizce yeterliği kanıtlamanın yollarından biri olarak sayılıyor.</td></tr>
+              <tr><td>CDE, CyberMACS, CYBERUS, EMECS</td><td>Doğrulanamadı.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>GRE yine de işine yarar mı?</h3>
+        <ul>
+          <li>
+            Almanya'da zorunlu olanlar: <P k="mannheim/data-science">Mannheim Data Science</P> (AB dışı adaylar için Quant ≥ 162, Verbal ≥ 151; seçim yalnızca GRE ile) ve uygulamada GRE'yi zorunlu gösteren <P k="rwth/data-science">RWTH programları</P>. Mannheim'da aynı GRE İngilizce belgesi olarak da sayılıyor.
+          </li>
+          <li>Türkiye'de Koç (GRE 155), Sabancı, ODTÜ ve İTÜ ALES yerine GRE kabul ediyor; böylece tek sınavla iki ülkeye başvurabilirsin. Bilkent ve TOBB ETÜ'de GRE yolu yurt dışında yaşayan veya yabancı uyruklu adaylar için yazılmış; Türkiye'de yaşayana ALES gerekiyor.</li>
+          <li>Erasmus Mundus'ta sıralamayı GNO, ilgili dersler, motivasyon ve referanslar belirliyor. GNO'n 2,75 olduğu için CYBERSURE gibi "varsa" diyen programlarda iyi bir GRE Quant puanı zayıf notu biraz dengeleyebilir; ama bu bir tahmin, programlar ağırlık yazmıyor.</li>
+        </ul>
+      </>
+    ),
+    unverified: ["CDE, CyberMACS, CYBERUS ve EMECS sayfaları açılmadı veya şart yazmıyor."],
+    sources: [
+      { label: "CYBERSURE – Admission", url: "https://www.cybersure-master.eu/admission" },
+      { label: "MULTICOM – How to apply", url: "https://multicom-em.eu/how-to-apply/" },
+      { label: "DEAI – Application manual (PDF)", url: "https://deai.ulb.be/files/application_manual_deai.pdf" },
+      { label: "Bilkent MFBE – Application Requirements", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
+      { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
+    ],
+  },
+];

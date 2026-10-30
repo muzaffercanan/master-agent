@@ -67,6 +67,7 @@ export function Layout() {
             {/* the to-do list lives under Takip, so it keeps this tab lit */}
             <NavLink to="/takip" className={({ isActive }) => (isActive || loc.pathname === "/yapilacaklar" ? "active" : "")}>Takip{n(Object.keys(tracker).length)}</NavLink>
             <NavLink to="/notlar">Notlar{n(notes.filter(x => !x.deleted).length)}</NavLink>
+            <NavLink to="/soru-cevap">Soru-Cevap</NavLink>
             <NavLink to="/profil">Profil</NavLink>
           </nav>
           <form className="searchbox" onSubmit={submit} role="search">

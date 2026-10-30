@@ -1,0 +1,30 @@
+// Questions the user asked in chat, answered after research. Each day's batch lives in its own
+// file and is listed in QA below, newest batch first.
+import type { ReactNode } from "react";
+import { QA_2026_10_30 } from "./2026-10-30";
+
+export interface QaSource {
+  label: string;
+  url: string;
+}
+
+export interface QaEntry {
+  /** URL slug, unique across all batches */
+  id: string;
+  /** the question as the user asked it */
+  q: string;
+  /** short topic label shown in the list */
+  topic: string;
+  /** YYYY-MM-DD the question was asked */
+  asked: string;
+  /** YYYY-MM-DD the sources were last read */
+  checked: string;
+  /** one- or two-sentence answer, shown in the list and above the details */
+  short: string;
+  body: () => ReactNode;
+  /** things that could not be confirmed from an official source */
+  unverified: string[];
+  sources: QaSource[];
+}
+
+export const QA: QaEntry[] = [...QA_2026_10_30];

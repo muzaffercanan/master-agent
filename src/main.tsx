@@ -17,6 +17,7 @@ import { ComparePage } from "./pages/Compare";
 import { TrackerPage } from "./pages/Tracker";
 import { ChecklistPage } from "./pages/Checklist";
 import { NotesPage } from "./pages/Notes";
+import { QAPage } from "./pages/QA";
 import { NotFound } from "./pages/NotFound";
 import { ErrorPage } from "./pages/ErrorPage";
 import "./styles/base.css";
@@ -45,6 +46,7 @@ const router = createHashRouter([
       { path: "/takip", element: <TrackerPage /> },
       { path: "/yapilacaklar", element: <ChecklistPage /> },
       { path: "/notlar", element: <NotesPage /> },
+      { path: "/soru-cevap", element: <QAPage /> },
       { path: "*", element: <NotFound /> },
     ],
   },

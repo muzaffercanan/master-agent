@@ -20,16 +20,15 @@
 .mainnav a:focus-visible{outline-offset:-2px}
 
 .searchbox{position:relative;flex:1 1 200px;max-width:330px;margin-left:auto}
-/* one row on desktop: the search box gives way before anything wraps */
-@media (min-width:1100px){
+/* one row on desktop: the search box gives way before anything wraps. Twelve tabs only fit
+   in the 1240px wrap if the brand shows just its mark. */
+@media (min-width:1140px){
   .topbar .wrap{flex-wrap:nowrap}
-  .searchbox{flex:1 1 150px;min-width:130px}
-}
-@media (min-width:1100px) and (max-width:1279px){
-  .mainnav a{padding:6px 8px;font-size:.85rem}
-  .brand{margin-right:0}
+  .searchbox{flex:1 1 150px;min-width:90px}
   .mainnav{flex-shrink:0}
-  .searchbox{min-width:90px}
+  .mainnav a{padding:6px 7px;font-size:.85rem}
+  .brand{margin-right:0}
+  .brand .full{display:none}
 }
 .searchbox input[type=search]{width:100%;font:inherit;font-size:.87rem;height:34px;padding:0 12px 0 33px;border:1px solid var(--line-2);border-radius:7px;background:var(--bg);color:var(--ink)}
 .searchbox input[type=search]::placeholder{color:var(--muted)}
@@ -43,8 +42,8 @@
 .iconbtn .n{font-family:var(--mono);font-size:.74rem;line-height:1;color:var(--ink)}
 .iconbtn:hover .n{color:inherit}
 
-/* below ~1100px the nav moves to its own scrollable row */
-@media (max-width:1099px){
+/* below ~1140px the nav moves to its own scrollable row */
+@media (max-width:1139px){
   :root{--topbar-h:97px}
   .topbar .wrap{gap:0 8px}
   .brand{padding-block:10px}
@@ -523,6 +522,34 @@ section.todo-sec{padding:0;border:0;display:grid;gap:14px}
 @media (max-width:900px){
   .notes{grid-template-columns:minmax(0,1fr)}
   .nlist{position:static;max-height:none}
-  .notes.has-sel .neditor{order:-1}
+  .notes.has-sel .neditor,.qa.has-sel .qa-answer{order:-1}
   .nplace{display:none}
 }
+
+/* ---------- Q&A (/soru-cevap) — reuses the notes list layout ---------- */
+.qa .nitem .qa-nt{white-space:normal;font-weight:500;font-size:.88rem}
+.qa .nitem[aria-current="true"] .qa-nt{font-weight:600}
+.qa-answer{gap:16px;padding-top:18px}
+.qa-head{display:grid;gap:6px}
+.qa-head h2{font-size:clamp(1.25rem,1.05rem + .8vw,1.55rem);max-width:60ch}
+.qa-short{border-left:3px solid var(--accent);padding:2px 0 2px 14px;display:grid;gap:4px}
+.qa-short p{margin:0;font-size:.98rem;line-height:1.6;color:var(--ink);max-width:80ch}
+.qa-label{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.qa-body{display:grid;gap:12px;min-width:0}
+.qa-body > p,.qa-body > ul{margin:0;max-width:84ch;line-height:1.6;color:var(--ink-2);font-size:.94rem}
+.qa-body > ul{padding-left:20px;display:grid;gap:7px}
+.qa-body > ul li::marker{color:var(--muted)}
+.qa-body h3{margin-top:8px}
+.qa-body .callout{margin:0;line-height:1.55}
+.qa-table{min-width:640px}
+.qa-table td{line-height:1.45}
+.qa-table td.num{font-family:var(--mono);font-size:.8rem;font-variant-numeric:tabular-nums}
+.qa-table td.num .sub{font-family:var(--sans)}
+.qa-yes{color:var(--ok)}
+.qa-no{color:var(--bad)}
+.qa-maybe{color:var(--warn)}
+.qa-missing{text-decoration:underline wavy var(--bad)}
+.qa-unverified ul{margin:6px 0 0;padding-left:18px;display:grid;gap:4px;font-size:.88rem}
+.qa-sources{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}
+.qa-sources h3{font-size:.98rem}
+.qa-sources ol{margin:0;padding-left:20px;display:grid;gap:4px;font-size:.86rem;overflow-wrap:anywhere}
