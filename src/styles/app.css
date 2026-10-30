@@ -545,6 +545,7 @@ section.todo-sec{padding:0;border:0;display:grid;gap:14px}
 .qa-table td{line-height:1.45}
 .qa-table td.num{font-family:var(--mono);font-size:.8rem;font-variant-numeric:tabular-nums}
 .qa-table td.num .sub{font-family:var(--sans)}
+.qa-table tr.qa-group td{background:var(--sunk);font-family:var(--mono);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-block:6px}
 .qa-yes{color:var(--ok)}
 .qa-no{color:var(--bad)}
 .qa-maybe{color:var(--warn)}

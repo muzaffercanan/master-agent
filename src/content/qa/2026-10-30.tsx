@@ -245,7 +245,7 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr><td><U id="sabanci" /></td><td>{no}. Yalnızca Sabancı mezunları (2 yıl içinde) muaf.</td><td>YDS/e-YDS/YÖKDİL 65 veya TOEFL 78. Belgesizse başvuru bitiminde yapılan Sabancı ELAE sınavı.</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="koc" /></td><td>{no}</td><td>YDS/e-YDS/YÖKDİL 80 veya TOEFL iBT 80 (yeni ölçekte 4). Fen Bilimleri sayfasında IELTS hiç geçmiyor. Belgesiz başvurulabilir, kayıtta istenir.</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="bilkent" /></td><td>{no}</td><td>Bilkent'in kendi sınavı PAE (en az C) veya TOEFL 87 / 4,5. YDS listede yok.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="odtu" /></td><td>{no}. Yalnızca son 4 dönemde ODTÜ'den mezun olanlar ve İngilizce resmi dil olan ülke vatandaşları muaf.</td><td>ODTÜ'nün kendi sınavı EPE (başvuru döneminde yapılır). YDS ve e-YDS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="odtu" /></td><td>{no}. Yalnızca son 4 dönemde ODTÜ'den mezun olanlar ve İngilizce resmi dil olan ülke vatandaşları muaf.</td><td>ODTÜ'nün kendi sınavı EPE (başvuru döneminde yapılır), TOEFL iBT veya PTE Academic. YDS, e-YDS ve IELTS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="boun" /></td><td>{no}. Yönetmelikte MOI muafiyeti yok.</td><td>Boğaziçi'nin kendi sınavı BUEPT (bahar için 24 Aralık 2026).</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="itu" /></td><td>{no}. Yalnızca İTÜ lisans mezunları, mezuniyetten sonraki 2 yarıyıl içinde başvurursa muaf.</td><td>YDS 65 / TOEFL 78 veya İTÜ İngilizce Yeterlik Sınavı (YL için).</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="tobb" /></td><td>{no}</td><td>Yalnızca YDS, e-YDS, YÖKDİL, TOEFL iBT ve TOBB ETÜ sınavı geçerli; IELTS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
@@ -421,6 +421,107 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "DEAI – Application manual (PDF)", url: "https://deai.ulb.be/files/application_manual_deai.pdf" },
       { label: "Bilkent MFBE – Application Requirements", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
       { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
+    ],
+  },
+  {
+    id: "ielts-turu",
+    q: "IELTS isteyen okullar için hangi tür IELTS'e girmem lazım?",
+    topic: "Dil şartı",
+    asked: "2026-10-30",
+    checked: "2026-10-30",
+    short:
+      "IELTS Academic'e gir (General Training'e değil), bir sınav merkezinde; kâğıt ya da bilgisayar fark etmez. Evden yapılan IELTS Online'ı ve tek bölüm tekrarını (One Skill Retake) seçme, bazı okullar kabul etmiyor. Hedef puan genel 7,0 ve her bölüm en az 6,5. Türkiye'de IELTS'i yalnızca Bilkent ve Boğaziçi kabul ediyor; Türkiye'ye de başvuracaksan TOEFL iBT daha çok yerde geçiyor.",
+    body: () => (
+      <>
+        <h3>IELTS türleri</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Tür</th><th>Ne için</th><th>Senin için</th></tr></thead>
+            <tbody>
+              <tr><td><b>IELTS Academic</b><span className="sub">Sınav merkezinde, kâğıtla veya bilgisayarla</span></td><td>Üniversite başvurusu</td><td>{yes}. IELTS kabul eden her okul bunu kabul ediyor. Bilkent bilgisayarlı ve kâğıt sınavı açıkça kabul ediyor.</td></tr>
+              <tr><td>IELTS General Training</td><td>Göç ve iş başvurusu</td><td>{no}. Hiçbir okul kabul etmiyor; CoDaS ve RWTH açıkça reddediyor.</td></tr>
+              <tr><td>IELTS Academic Online</td><td>Evden, gözetmenli</td><td>{maybe("Riskli")}. TU Berlin, TU Wien, AISS, CoDaS ve IMLEX kabul ediyor; EDISS kabul etmiyor; çoğu okul yazmıyor.</td></tr>
+              <tr><td>One Skill Retake</td><td>Tek bölümü yeniden alma</td><td>{maybe("Riskli")}. IMLEX kabul ediyor, Bilkent kabul etmiyor; çoğu okul yazmıyor.</td></tr>
+              <tr><td>IELTS for UKVI (Academic)</td><td>İngiltere vizesi</td><td>{maybe("Gerek yok")}. Aynı sınav, daha pahalı. CoDaS ve IMLEX kabul ediyor; başka bir sebebin yoksa normal Academic'e gir.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Okul okul IELTS kuralı</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Okul / program</th><th>Kabul edilen</th><th>Eşik</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr className="qa-group"><td colSpan={4}>Türkiye</td></tr>
+              <tr><td><U id="bilkent" /></td><td>Academic, bilgisayarlı veya kâğıt. One Skill Retake kabul edilmiyor.</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="boun" /></td><td>Academic</td><td className="num">6,5 ve Academic Writing 6,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="odtu" /></td><td>{no}. Eşdeğerlik tablosunda yok; sayfa, 23 Aralık 2022'den sonra alınan IELTS'i geçersiz sayıyor.</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="itu" />, <U id="koc" />, <U id="sabanci" />, <U id="ozu" />, <U id="tobb" />, <U id="gsu" />, <U id="hacettepe" /></td><td>{no}. Kabul edilen sınav listelerinde IELTS yok.</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr className="qa-group"><td colSpan={4}>Almanya ve Avusturya</td></tr>
+              <tr><td><P k="tu-berlin/computer-science">TU Berlin</P></td><td>Academic veya Academic Online</td><td className="num">6,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="tuwien/data-science">TU Wien</P></td><td>Academic veya Academic Online</td><td className="num">6,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="bonn/computer-science">Bonn</P></td><td>Academic; online sürüm yazmıyor</td><td className="num">7,0</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="tuebingen/machine-learning">Tübingen ML</P></td><td>Academic</td><td className="num">7,0</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="tu-dresden/computer-science">TU Dresden CS</P></td><td>"IELTS" (tür yazmıyor)</td><td className="num">7,0, her bölüm ≥ 6,0</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="kit/computer-science">KIT</P></td><td>"IELTS" (tür yazmıyor); süresiz geçerli sayılıyor</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="mannheim/data-science">Mannheim Data Science</P></td><td>Academic</td><td className="num">6,0</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="rwth/data-science">RWTH</P></td><td>Academic; General kabul edilmiyor. Sınavı ayarlarken RWTH'nin kurum numarasını seçmen isteniyor (RO ID 171729).</td><td className="num">Programa göre</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="freiburg/computer-science">Freiburg</P>, <P k="hannover/computer-science">Hannover</P>, <P k="stuttgart/infotech">Stuttgart INFOTECH</P></td><td>Academic</td><td className="num">7,0</td><td><Src k="ozet" /></td></tr>
+              <tr className="qa-group"><td colSpan={4}>Erasmus Mundus</td></tr>
+              <tr><td>EDISS</td><td>Academic; <b>Online kabul edilmiyor</b></td><td className="num">6,5, her bölüm ≥ 6</td><td><Src k="resmi" /></td></tr>
+              <tr><td>CoDaS</td><td>Academic, Academic Online, UKVI Academic; General kabul edilmiyor. 1 Aralık 2024'ten sonra alınmış olmalı.</td><td className="num">6,5, yazma ≥ 6</td><td><Src k="resmi" /></td></tr>
+              <tr><td>IMLEX</td><td>Academic, Online, UKVI ve One Skill Retake</td><td className="num">6,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td>AISS</td><td>Academic veya Academic Online</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td>CYBERSURE</td><td>Academic; 16 Kasım 2024'ten sonra alınmış olmalı</td><td className="num">6,5, yazma ≥ 6,0</td><td><Src k="resmi" /></td></tr>
+              <tr><td>EMAI</td><td>Academic</td><td className="num">6,5, her bölüm ≥ 6,5</td><td><Src k="ozet" /></td></tr>
+              <tr><td>MULTICOM</td><td>IELTS</td><td className="num">7,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td>SMACCs</td><td>IELTS; eski evden sınav IELTS Indicator da kabul</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td>NeuroData, Imaging, DEAI</td><td>Academic</td><td className="num">6,5 · 6 · 5,5</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p className="callout">
+          <b>Türkiye'de IELTS neden geçmiyor?</b> Türk üniversiteleri lisansüstü dil şartında ÖSYM'nin eşdeğerlik listesine bakıyor. ÖSYM'nin 11 Mart 2025 tarihli belgesinde TOEFL iBT, PTE Academic ve Cambridge C1/C2 var, IELTS yok. Bu sınavlar Türkiye'de alınıyorsa devlet üniversitesi binasında yapılmış olmalı. Bilkent ve Boğaziçi IELTS'i kendi senato kararlarıyla kabul ediyor; Bilkent doktora adaylarından IELTS'in yanında ayrıca YDS istiyor.
+        </p>
+
+        <h3>Ne yapmalısın?</h3>
+        <ul>
+          <li><b>Yalnızca yurt dışına başvuracaksan:</b> IELTS Academic, sınav merkezinde. Hedef genel 7,0 ve her bölüm en az 6,5; bu, MULTICOM (7,5) dışında listendeki her eşiği karşılar. Yazma bölümü ayrıca isteniyor (Boğaziçi 6,5, CoDaS ve CYBERSURE 6), onu ihmal etme.</li>
+          <li><b>Türkiye'ye de başvuracaksan:</b> TOEFL iBT tek sınavla iki tarafı kapsar. ODTÜ, İTÜ, Koç, Sabancı ve Özyeğin TOEFL'ı kabul ediyor, IELTS'i etmiyor; baktığım yurt dışı programların hepsi de TOEFL kabul ediyor. TOEFL'ı devlet üniversitesindeki bir merkezde al, Home Edition'a girme. 21 Ocak 2026'dan beri TOEFL 1–6 ölçeğinde; ODTÜ değerlendirmede belgedeki eski 120'lik puanı kullanıyor.</li>
+          <li><b>Zamanlama:</b> Erasmus Mundus burs turları Ocak 2027'de kapanıyor; sonucun elinde olsun diye sınava en geç Aralık başında gir. Çoğu yerde sonuç iki yıl geçerli.</li>
+          <li><b>Sonuç gönderimi:</b> EDISS sonucu Åbo Akademi'ye, RWTH kendi kurum numarasına gönderilmesini istiyor; başvurduğun programın sayfasında bu satıra bak.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "IELTS türlerinin tanımları (Academic, General Training, Online, One Skill Retake, UKVI) ve 'UKVI daha pahalı' bilgisi genel bilgi; ielts.org bu oturumda okunmadı.",
+      "Boğaziçi'nin IELTS şartı 2015 tarihli Senato belgesinden; 2026-27 bahar ilanı henüz yayımlanmadı.",
+      "RWTH: General Training'in kabul edilmediği uygulamadaki eski kayıttan; RO ID 171729 bir RWTH sayfasının arama özetinden.",
+      "Freiburg, Hannover ve Stuttgart INFOTECH'in IELTS türü uygulamadaki kayıtlardan ve arama özetinden; Online ve One Skill Retake kuralı yazmıyor.",
+      "EMAI'nin 'her bölüm 6,5' şartı önceki oturumun kaydından; bugün resmi şart sayfası açılmadı.",
+      "ÖSYM eşdeğerlik belgesi ÖSYM sunucusundan indirilemedi; aynı dosyanın Akdeniz Üniversitesi'ndeki kopyası okundu. 11 Mart 2025'ten yeni bir sürüm olup olmadığı bilinmiyor.",
+      "Çoğu Alman ve Erasmus Mundus programı IELTS Online ve One Skill Retake hakkında bir şey yazmıyor; 'riskli' değerlendirmesi bu sessizliğe dayanıyor.",
+    ],
+    sources: [
+      { label: "ÖSYM – Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri, 11.03.2025 (Akdeniz Üniv. kopyası)", url: "https://webis.akdeniz.edu.tr/uploads/1053/content/esdegerlikdokuman_14032025.pdf" },
+      { label: "Bilkent MFBE – Application Requirements", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
+      { label: "Boğaziçi – Senato tarafından kabul edilen dil yeterlik sınavları (DOCX)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/Assets/Documents/Dosyalar/senato_tarafindan_kabul_edilen_dil_yeterlik_sinavlari.docx" },
+      { label: "ODTÜ – English exam equivalence table", url: "https://oidb.metu.edu.tr/en/equivalence-table-english-language-exams-recognized-metu-undergraduate-and-graduate-students" },
+      { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
+      { label: "İTÜ – Geçerli İngilizce Sınavlar ve Minimum Puanları", url: "https://www.sis.itu.edu.tr/TR/mevzuat/ingilizce-gecerli-sinavlar.php" },
+      { label: "Özyeğin FBE – Application and Admission (sınav tablosu görseli)", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
+      { label: "TU Berlin – English proficiency FAC IV", url: "https://www.tu.berlin/en/eecs/academics-teaching/study-offer/masters-programs/english-proficiency-fac-iv-masters-programs" },
+      { label: "TU Wien – Competence in English", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
+      { label: "Bonn Informatik – Master program application", url: "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application" },
+      { label: "Tübingen – Machine Learning admission", url: "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/studium/studierende/lehre-studienorganisation/studiengaenge/machine-learning/admission-and-application/" },
+      { label: "TU Dresden – M.Sc. Computer Science admission", url: "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en" },
+      { label: "KIT – Master Computer Science", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "EDISS – Admission requirements", url: "https://www.master-ediss.eu/admission-requirements/" },
+      { label: "CoDaS – Admission", url: "https://www.unite-codas-master.eu/admission.html" },
+      { label: "IMLEX – Admission criteria", url: "https://imlex.org/how-to-apply/admission-criteria/" },
+      { label: "Tallinn Üniversitesi – English language proficiency (AISS)", url: "https://www.tlu.ee/en/dt/english-language-proficiency" },
+      { label: "CYBERSURE – Admission", url: "https://www.cybersure-master.eu/admission" },
     ],
   },
 ];

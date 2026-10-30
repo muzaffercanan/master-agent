@@ -112,6 +112,30 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 - [ ] **SMACCs: İngilizce lisans "genelde kabul" ediliyor**
   - Neden: sayfa otomatik değil, takdire bağlı diyor; Türkiye için uygulanıp uygulanmadığı programa sorulmalı.
 
+### IELTS türü (`/soru-cevap?s=ielts-turu`)
+
+- [ ] **IELTS türlerinin tanımları ve "UKVI daha pahalı" bilgisi**
+  - Neden: genel bilgi; ielts.org bu oturumda okunmadı.
+  - Şu an: Soru-Cevap'taki "IELTS türleri" tablosu.
+  - Nereden: ielts.org ve British Council / IDP Türkiye sayfaları (sınav türleri, ücretler).
+- [ ] **Boğaziçi IELTS şartı (Academic 6,5, Academic Writing 6,5)**
+  - Neden: kaynak 2015 tarihli Senato belgesi (DOCX); 2026-27 bahar ilanında programların şartları henüz yayımlanmadı.
+  - Şu an: veride ve Soru-Cevap'ta IELTS 6,5.
+  - Nereden: adaylar.bogazici.edu.tr bahar 2026-27 ilanı (14 Aralık 2026'dan önce yayımlanır).
+- [ ] **RWTH: IELTS General kabul edilmiyor; sınavda RO ID 171729 seçilmeli**
+  - Neden: birincisi uygulamadaki eski kayıttan (kaynağı belirsiz), ikincisi bir RWTH sayfasının arama özetinden.
+  - Nereden: RWTH International Office "English language requirements" sayfası.
+- [ ] **Freiburg, Hannover, Stuttgart INFOTECH: IELTS Online ve One Skill Retake kabul ediliyor mu?**
+  - Neden: sayfalar yalnızca "IELTS Academic 7,0" diyor; online ve tekrar sürümleri hakkında bir şey yok. Hannover ve INFOTECH bilgisi arama özetinden.
+- [ ] **EMAI: "her bölüm 6,5" şartı**
+  - Neden: önceki oturumun kaydından; bugün resmi şart sayfası açılmadı (upf.edu/web/emai/admission boş döndü).
+- [ ] **ÖSYM eşdeğerlik belgesinin güncel sürümü**
+  - Neden: dokuman.osym.gov.tr indirmeyi engelledi, osym.gov.tr sayfası 404 verdi. Aynı dosyanın (11.03.2025) Akdeniz Üniversitesi'ndeki kopyası okundu; daha yeni bir sürüm olup olmadığı bilinmiyor.
+  - Şu an: Soru-Cevap'ta "11 Mart 2025 belgesinde IELTS yok" yazıyor.
+- [ ] **Çoğu Alman ve Erasmus Mundus programında IELTS Online ve One Skill Retake**
+  - Neden: KIT, Bonn, Tübingen, TU Dresden, Mannheim, CYBERSURE, Imaging, NeuroData, MULTICOM, DEAI sayfaları bu sürümler hakkında bir şey yazmıyor; "riskli" değerlendirmesi bu sessizliğe dayanıyor.
+  - Nereden: sınava girmeden önce hedef programlara e-postayla sor.
+
 ---
 
 ## Önceki oturumlardan açık kalanlar
