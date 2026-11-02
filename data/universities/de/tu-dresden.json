@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "full",
+      "status": "kesin",
+      "note": "uni-assist sayfası: TU Dresden standart yöntemde; başvuru uni-assist üzerinden okula iletilir. Fakültenin yetenek değerlendirmesi için ayrıca bölüm portalına başvurulur.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/158/"
+    }
+  },
   "costs": {
     "tuition": {
       "kind": "free",

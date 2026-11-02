@@ -12,6 +12,14 @@
   ],
   "rankings": {},
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "full",
+      "status": "kesin",
+      "note": "uni-assist sayfası: Frankfurt UAS standart yöntemde; başvuru uni-assist üzerinden okula iletilir.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/83/"
+    }
+  },
   "scholarships": [],
   "people": [],
   "admissionsSummary": "Uygulamalı bilimler üniversitesi (Hochschule). Uluslararası başvurular uni-assist üzerinden; şartlı kabul verilmiyor.",

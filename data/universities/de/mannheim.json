@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "no",
+      "status": "kesin",
+      "note": "uni-assist'in üye listesinde yok (2 Kasım 2026); başvuru doğrudan okulun kendi portalından.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/"
+    }
+  },
   "scholarships": [],
   "people": [],
   "admissionsSummary": "Programlar Eylül (güz) ve Şubat (bahar) başlıyor. Bahar 2027 için başvurular 15 Ekim – 15 Kasım 2026 arasında açık. İngilizce belgesi 15 Ağustos / 15 Ocak'a kadar sonradan verilebilir.",

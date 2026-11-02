@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "vpd",
+      "status": "kesin",
+      "note": "uni-assist sayfası: TUM için VPD hazırlanır, başvuru TUMonline üzerinden okula yapılır.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/32/"
+    }
+  },
   "scholarships": [],
   "admissionsSummary": "AB dışı yeni öğrenciler öğrenim ücreti öder: yüksek lisansta 4.000 veya 6.000 €/dönem; 2027/28 kışından itibaren yeni başlayanlar için 4.600 veya 6.800 €. Bu listedeki programların hepsi 6.000 € kademesinde (Heilbronn'daki Information Engineering hariç). Türk vatandaşları için muafiyet yalnızca bir ebeveyn Almanya'da en az 1 yıl yasal olarak çalışmış ve öğrenci onunla Almanya'da kayıtlı yaşıyorsa. TUM, performans ve maddi duruma göre dönem başına 500–1.800 € tek seferlik burs veriyor. Başvuru pencereleri: yaz için 1 Ekim – 30 Kasım, kış için 1 Şubat – 31 Mayıs. Computational Science and Engineering sayfası TUM sitesinde bulunamadı (404), eklenmedi.",
   "people": [],

@@ -20,6 +20,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "vpd",
+      "status": "tahmin",
+      "note": "Saarland uni-assist üyesi (VPD). Üniversitenin uni-assist sayfası bunu ilk dönem (lisans) başvuruları için anlatıyor; yüksek lisanslar programa göre değişir.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/154/"
+    }
+  },
   "scholarships": [],
   "people": [],
   "links": [
@@ -98,6 +106,12 @@
           "İngilizce belgesi (C1)"
         ],
         "portal": "Doğrudan üniversiteye",
+        "uniAssist": {
+          "mode": "no",
+          "status": "tahmin",
+          "note": "Başvuru bilgisayar bölümünün sisteminden (apply.cs.uni-saarland.de). Başvuru rehberinde uni-assist veya VPD hiç geçmiyor; açıkça 'gerekmez' diyen bir cümle de bulunamadı.",
+          "source": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/"
+        },
         "gre": {
           "policy": "no",
           "note": "AEA (EHEA), İsviçre veya İngiltere dışından diplomayla başvuranlara GRE General veya GATE zorunlu (asgari puan yok). Türkiye AEA üyesi."

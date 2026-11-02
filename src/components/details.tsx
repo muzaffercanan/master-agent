@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { Country, Intake, Requirements, Scholarship } from "../schema";
 import type { CheckResult } from "../lib/eligibility";
@@ -5,6 +6,7 @@ import type { CostSummary } from "../lib/cost";
 import { fmt, fmtRange } from "../lib/dates";
 import { fmtAmount, fmtMoney } from "../lib/money";
 import { TERM_LABEL } from "../lib/text";
+import { UA_LABEL } from "../lib/apply";
 import { Countdown, EligBadge, StatusPill } from "./bits";
 
 const AUD: Record<string, string> = { all: "", eu: "AB vatandaşları", "non-eu": "AB dışı (Türk vatandaşları)", tr: "T.C. vatandaşları" };
@@ -42,7 +44,7 @@ export function IntakeList({ intakes, country }: { intakes: Intake[]; country: C
 /** Requirements as a list; when a check result is passed, each row shows the applicant's status. */
 export function RequirementList({ req, check }: { req: Requirements; check?: CheckResult }) {
   const status = (key: string) => check?.items.find(i => i.key === key);
-  const rows: [string, string, string?][] = [];
+  const rows: [string, ReactNode, string?][] = [];
   if (req.gpa) {
     const parts = [req.gpa.min != null ? `en az ${req.gpa.min}/${req.gpa.scale ?? 4}` : null, req.gpa.deMax != null ? `Alman notu en kötü ${req.gpa.deMax}` : null, req.gpa.note].filter(Boolean);
     rows.push(["GNO", parts.join(" · "), "gpa"]);
@@ -64,6 +66,15 @@ export function RequirementList({ req, check }: { req: Requirements; check?: Che
   if (req.interview) rows.push(["Mülakat / sınav", req.interview]);
   if (req.workExperience) rows.push(["İş deneyimi", req.workExperience]);
   if (req.portal) rows.push(["Başvuru yolu", req.portal]);
+  if (req.uniAssist)
+    rows.push([
+      "uni-assist",
+      <>
+        <b className={`ua-sign ${req.uniAssist.mode}`}>{req.uniAssist.mode === "no" ? "−" : "+"}</b> {UA_LABEL[req.uniAssist.mode]} {req.uniAssist.status === "tahmin" && <StatusPill k="tahmin" />}
+        {req.uniAssist.note && <span className="muted small"> · {req.uniAssist.note}</span>}
+        {req.uniAssist.source && <> · <a className="small" href={req.uniAssist.source} target="_blank" rel="noopener noreferrer">kaynak</a></>}
+      </>,
+    ]);
   if (req.documents?.length) rows.push(["Belgeler", req.documents.join(" · ")]);
   if (req.note) rows.push(["Not", req.note]);
   if (!rows.length) return <p className="muted small">Bu program için şart verisi henüz girilmedi. Okul genel şartlarına bak.</p>;

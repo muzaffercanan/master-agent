@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "full",
+      "status": "kesin",
+      "note": "uni-assist sayfası: RPTU standart yöntemde. Program bazında değişebilir.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/769/"
+    }
+  },
   "scholarships": [],
   "people": [],
   "links": [
@@ -109,7 +117,13 @@
           "Onaylı diploma",
           "Transkript",
           "Motivasyon mektubu"
-        ]
+        ],
+        "uniAssist": {
+          "mode": "no",
+          "status": "tahmin",
+          "note": "Matematik bölümünün başvuru sayfası başvuru formu, belgeler ve 60 € ücretin doğrudan bölüme gönderilmesini anlatıyor; uni-assist hiç geçmiyor. Açıkça 'gerekmez' diyen bir cümle bulunamadı.",
+          "source": "https://math.rptu.de/en/studies/study-programmes/msc/application-master"
+        }
       },
       "costs": {
         "tuition": {

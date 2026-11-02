@@ -554,3 +554,40 @@ section.todo-sec{padding:0;border:0;display:grid;gap:14px}
 .qa-sources{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}
 .qa-sources h3{font-size:.98rem}
 .qa-sources ol{margin:0;padding-left:20px;display:grid;gap:4px;font-size:.86rem;overflow-wrap:anywhere}
+
+/* ---------- uni-assist badge ---------- */
+.ua{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;line-height:1.2;white-space:nowrap;vertical-align:middle}
+.ua-s{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border-radius:4px;font-family:var(--mono);font-size:.8rem;font-weight:600}
+.ua.yes .ua-s{background:var(--warn-soft);color:var(--warn)}
+.ua.no .ua-s{background:var(--ok-soft);color:var(--ok)}
+.ua.mixed .ua-s{background:var(--accent-soft);color:var(--accent)}
+.ua.maybe .ua-s{background:transparent;color:var(--warn);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--warn) 55%,transparent)}
+.ua-t{color:var(--ink-2)}
+.ua-q{font-family:var(--mono);font-size:.62rem;color:var(--muted);border:1px dashed var(--line-2);border-radius:3px;padding:1px 4px}
+.ua-sign{font-family:var(--mono)}
+.ua-sign.no{color:var(--ok)}
+.ua-sign.vpd,.ua-sign.full{color:var(--warn)}
+.rk-table .rk-ua{text-align:left;min-width:150px;padding-left:12px;box-shadow:inset -1px 0 0 var(--line)}
+.rk-table thead .rk-ua{vertical-align:bottom;font-family:var(--mono);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.rk-ua-legend{max-width:110ch;line-height:1.7;margin-top:6px}
+
+/* ---------- universities list ---------- */
+.unilist{list-style:none;margin:0;padding:0;display:grid;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden}
+.unilist > li + li{border-top:1px solid var(--line)}
+.unirow{display:grid;grid-template-columns:minmax(180px,1.5fr) minmax(90px,.7fr) minmax(0,1.6fr) minmax(0,1fr) auto;grid-template-areas:"name city meta terms ua";gap:6px 18px;align-items:center;padding:11px 16px;text-decoration:none;color:inherit}
+.unirow:hover{background:color-mix(in srgb,var(--accent) 5%,var(--paper))}
+.unirow:hover .u-name b{color:var(--accent)}
+.u-name{grid-area:name;display:grid;gap:1px;min-width:0}
+.u-name b{font-weight:600;color:var(--ink)}
+.unirow .sub{display:block;font-size:.78rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis}
+.u-city{grid-area:city;font-size:.86rem;color:var(--ink-2);min-width:0}
+.u-meta{grid-area:meta;display:flex;flex-wrap:wrap;gap:5px;align-items:center;min-width:0}
+.u-terms{grid-area:terms;min-width:0}
+.u-ua{grid-area:ua;justify-self:end}
+.u-stale{grid-column:1 / -1}
+.u-stale:empty{display:none}
+@media (max-width:900px){
+  .unirow{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name ua" "city city" "meta meta" "terms terms";gap:5px 12px}
+  .u-city{font-size:.8rem}
+  .u-city .sub{display:inline;margin-left:6px}
+}

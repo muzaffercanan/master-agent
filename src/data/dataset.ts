@@ -74,6 +74,9 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
       for (const i of p.intakes ?? []) checkIntake(`${where} → ${p.id}`, i, errors);
       checkMoney(`${where} → ${p.id}`, p.costs, fx, errors);
       checkAles(`${where} → ${p.id}`, p.requirements?.ales?.min, errors);
+      // every German program must say whether uni-assist is involved (own value or the school's)
+      if (u.country === "de" && !(p.requirements?.uniAssist ?? u.requirements?.uniAssist)) errors.push(`${where} → ${p.id}: uniAssist (vpd/full/no) eksik`);
+      if (u.country !== "de" && p.requirements?.uniAssist) errors.push(`${where} → ${p.id}: uniAssist yalnızca Alman okulları için`);
     }
     for (const i of u.intakes) checkIntake(where, i, errors);
     checkMoney(where, u.costs, fx, errors);

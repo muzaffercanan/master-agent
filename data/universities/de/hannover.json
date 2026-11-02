@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "vpd",
+      "status": "kesin",
+      "note": "uni-assist sayfası: LUH için VPD hazırlanır, başvuru LUH portalından yapılır.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/105/"
+    }
+  },
   "costs": {
     "tuition": {
       "kind": "free",

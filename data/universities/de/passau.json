@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "full",
+      "status": "kesin",
+      "note": "uni-assist sayfası: Passau standart yöntemde. Yüksek lisansta yolu ilk diplomanın alındığı ülke belirler.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/35/"
+    }
+  },
   "scholarships": [],
   "people": [],
   "links": [
@@ -115,7 +123,13 @@
           "Diploma",
           "İngilizce belgesi"
         ],
-        "note": "Üniversitenin anabin'de 'H+' statüsünde olması gerekiyor."
+        "note": "Üniversitenin anabin'de 'H+' statüsünde olması gerekiyor.",
+        "uniAssist": {
+          "mode": "no",
+          "status": "kesin",
+          "note": "Passau'nun başvuru yolları sayfası: M.Sc. Computer Science için listedeki ülkelerden (Türkiye dahil) mezun olanlar doğrudan Passau portalından başvurur; diğer AB dışı mezunlar uni-assist kullanır.",
+          "source": "https://www.uni-passau.de/en/apply/application-methods"
+        }
       },
       "costs": {
         "tuition": {

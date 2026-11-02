@@ -229,3 +229,4 @@ section > *{min-width:0}
 .panel .tl-item .s{grid-column:2;grid-row:1}
 .panel .tl-item .x{grid-column:1 / -1}
 .panel .tl-month .m{color:var(--muted)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}

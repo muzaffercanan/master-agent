@@ -49,6 +49,14 @@ export const AlesMin = z.union([
   }),
 ]);
 
+export const UniAssistMode = z.enum(["vpd", "full", "no"]);
+export const UniAssist = z.object({
+  mode: UniAssistMode,
+  status: Status.default("kesin"),
+  note: z.string().optional(),
+  source: z.string().url().optional(),
+});
+
 export const Requirements = z.object({
   gpa: z
     .object({
@@ -91,6 +99,12 @@ export const Requirements = z.object({
   documents: z.array(z.string()).optional(),
   /** where to apply: direct, uni-assist, Universitaly, … */
   portal: z.string().optional(),
+  /**
+   * German schools only: the uni-assist step for an applicant with a Turkish bachelor's degree.
+   * "vpd" = uni-assist preliminary review, then apply on the university portal; "full" = apply through
+   * uni-assist, which forwards the file; "no" = apply to the university directly.
+   */
+  uniAssist: UniAssist.optional(),
   interview: z.string().optional(),
   workExperience: z.string().optional(),
   advisorLetter: z.enum(["required", "recommended"]).optional(),
@@ -377,6 +391,8 @@ export const RankingEntry = z.object({
   /** id of the school in data/universities, when the atlas covers it */
   uni: z.string().optional(),
   note: z.string().optional(),
+  /** university-wide procedure on uni-assist's member list; absent from the list = "no". Programs may differ. */
+  uniAssist: UniAssistMode.optional(),
   /** source id → rank text as published: "25", "=143", "301–325", "1401+" */
   ranks: z.record(z.string(), z.string()),
 });
@@ -386,6 +402,8 @@ export const RankingTable = z.object({
   country: z.string(),
   sources: z.array(RankingSource).min(1),
   entries: z.array(RankingEntry),
+  /** where the entries' uniAssist values come from */
+  uniAssistSource: z.object({ url: z.string().url(), retrievedAt: DateStr }).optional(),
 });
 
 export type Status = z.infer<typeof Status>;
@@ -398,6 +416,8 @@ export type Round = z.infer<typeof Round>;
 export type Intake = z.infer<typeof Intake>;
 export type AlesMin = z.infer<typeof AlesMin>;
 export type Requirements = z.infer<typeof Requirements>;
+export type UniAssist = z.infer<typeof UniAssist>;
+export type UniAssistMode = z.infer<typeof UniAssistMode>;
 export type Costs = z.infer<typeof Costs>;
 export type Scholarship = z.infer<typeof Scholarship>;
 export type Program = z.infer<typeof Program>;

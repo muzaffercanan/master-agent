@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "vpd",
+      "status": "kesin",
+      "note": "uni-assist sayfası: FU Berlin için VPD hazırlanır, başvuru FU portalından yapılır.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/48/"
+    }
+  },
   "costs": {
     "tuition": {
       "kind": "free",

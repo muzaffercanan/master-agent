@@ -1,8 +1,27 @@
 import { useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { countries, data } from "../state/data";
+import { countries, data, views } from "../state/data";
 import { norm, TYPE_LABEL } from "../lib/text";
-import { Flag, StaleBadge, TermTags, WorldRank } from "../components/bits";
+import { UA_LABEL, UA_SHORT, uniAssistSummary } from "../lib/apply";
+import type { Intake, University } from "../schema";
+import { Flag, StaleBadge, TermTags, UaBadge, WorldRank } from "../components/bits";
+
+/** uni-assist sign for a German school, worked out from each program's own value. */
+function SchoolUa({ u }: { u: University }) {
+  const vs = views.filter(v => v.uni.id === u.id);
+  const s = uniAssistSummary(vs.map(v => v.requirements.uniAssist));
+  const text = s.sign === "±" ? "programa göre" : s.modes.length === 1 ? UA_SHORT[s.modes[0]] : "bilinmiyor";
+  const title = vs.map(v => `${v.program.name}: ${v.requirements.uniAssist ? UA_LABEL[v.requirements.uniAssist.mode] : "bilinmiyor"}`).join("\n");
+  return <UaBadge sign={s.sign} text={text} title={title} tahmin={s.tahmin} />;
+}
+
+/** The school calendar, or the programs' own calendars when the school has none (a term open anywhere counts as open). */
+function schoolIntakes(u: University): Intake[] {
+  if (u.intakes.length) return u.intakes;
+  const all = views.filter(v => v.uni.id === u.id).flatMap(v => v.intakes);
+  const open = new Set(all.filter(i => i.offered === "yes").map(i => i.term));
+  return all.filter(i => i.offered === "yes" || !open.has(i.term));
+}
 
 export function UniversitiesPage() {
   const [sp, setSp] = useSearchParams();
@@ -15,7 +34,10 @@ export function UniversitiesPage() {
     setSp(n, { replace: true });
   };
   const list = useMemo(
-    () => data.universities.filter(u => (!c || u.country === c) && (!q || norm(`${u.name} ${u.short} ${u.city} ${u.region ?? ""}`).includes(norm(q)))),
+    () =>
+      data.universities
+        .filter(u => (!c || u.country === c) && (!q || norm(`${u.name} ${u.short} ${u.city} ${u.region ?? ""}`).includes(norm(q))))
+        .sort((a, b) => a.city.localeCompare(b.city, "tr") || a.short.localeCompare(b.short, "tr")),
     [c, q],
   );
 
@@ -24,7 +46,7 @@ export function UniversitiesPage() {
       <div className="page-head">
         <div className="eyebrow">Okul okul</div>
         <h1>Okullar</h1>
-        <p className="lede">Ülke ve şehre göre gruplu. Okula tıkla: bütün programları, genel şartları, takvimi, ücret ve bursları tek sayfada.</p>
+        <p className="lede">Her satır bir okul; ülkeye göre gruplu, şehre göre sıralı. Okula tıkla: bütün programları, genel şartları, takvimi, ücret ve bursları tek sayfada.</p>
       </div>
       <div className="toolbar">
         <div className="chips">
@@ -40,32 +62,38 @@ export function UniversitiesPage() {
 
       {countries.filter(k => list.some(u => u.country === k.code)).map(k => {
         const inC = list.filter(u => u.country === k.code);
-        const cities = [...new Set(inC.map(u => u.city))];
+        const de = k.code === "de";
         return (
           <section key={k.code} className="country-group">
             <div className="city-title"><h3><Flag c={k} /> {k.name}</h3><span className="eyebrow">{inC.length} okul</span></div>
-            {cities.map(city => (
-              <div key={city} className="city-group">
-                <span className="eyebrow" style={{ color: "var(--muted)" }}>{city}</span>
-                <div className="cards">
-                  {inC.filter(u => u.city === city).map(u => (
-                    <Link key={u.id} to={`/okul/${u.id}`} className="card">
-                      <h3>{u.short}</h3>
-                      <span className="small muted">{u.name}</span>
-                      <div className="btnrow">
-                        <span className="chip">{TYPE_LABEL[u.type]}</span>
-                        <span className="chip">{u.programs.length} program</span>
-                        <WorldRank r={u.rankings.theWorld} />
-                        {u.rankings.yok && <span className="pill kesin">YÖK {u.rankings.yok}</span>}
-                        {u.rankings.theCs && <span className="pill na">THE CS {u.rankings.theCs.rank}</span>}
-                      </div>
-                      <TermTags intakes={u.intakes} labels={k.terms} />
-                      <StaleBadge verifiedAt={u.verifiedAt} />
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
+            {de && (
+              <p className="hint">
+                <b>uni-assist</b>: <b>+</b> başvuruda uni-assist adımı var (tam başvuru ya da VPD), <b>−</b> doğrudan okula başvuruluyor, <b>±</b> okulun programlarına göre değişiyor. Değerler Türkiye'de alınmış bir lisans diploması içindir; ayrıntı program sayfasında.
+              </p>
+            )}
+            <ul className="unilist">
+              {inC.map(u => (
+                <li key={u.id}>
+                  <Link to={`/okul/${u.id}`} className="unirow">
+                    <span className="u-name">
+                      <b>{u.short}</b>
+                      <span className="sub">{u.name}</span>
+                    </span>
+                    <span className="u-city">{u.city}{u.region && u.region !== u.city && k.code !== "tr" ? <span className="sub">{u.region}</span> : null}</span>
+                    <span className="u-meta">
+                      <span className="chip">{TYPE_LABEL[u.type]}</span>
+                      <span className="chip">{u.programs.length} program</span>
+                      <WorldRank r={u.rankings.theWorld} />
+                      {u.rankings.yok && <span className="pill kesin">YÖK {u.rankings.yok}</span>}
+                      {u.rankings.theCs && <span className="pill na">THE CS {u.rankings.theCs.rank}</span>}
+                    </span>
+                    <span className="u-terms"><TermTags intakes={schoolIntakes(u)} labels={k.terms} /></span>
+                    {de && <span className="u-ua"><SchoolUa u={u} /></span>}
+                    <span className="u-stale"><StaleBadge verifiedAt={u.verifiedAt} /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </section>
         );
       })}

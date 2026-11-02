@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "full",
+      "status": "tahmin",
+      "note": "Goethe uni-assist üyesi (standart yöntem). Hangi yüksek lisansların uni-assist'ten geçtiği programa göre değişir; programın kendi sayfasına bak.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/85/"
+    }
+  },
   "scholarships": [],
   "people": [],
   "links": [
@@ -83,7 +91,13 @@
           "Değerlendirme (referans) mektupları",
           "İngilizce olmayan belgelerin onaylı çevirisi"
         ],
-        "note": "Araştırma / doktora odaklı."
+        "note": "Araştırma / doktora odaklı.",
+        "uniAssist": {
+          "mode": "no",
+          "status": "kesin",
+          "note": "GSEFM: bütün başvurular Goethe'nin çevrimiçi başvuru portalından yapılır, başka biçimde gelen başvuru değerlendirilmez. uni-assist geçmiyor.",
+          "source": "https://www.gsefm.eu/applicants/how-to-apply.html"
+        }
       },
       "costs": {
         "tuition": {

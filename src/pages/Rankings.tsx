@@ -1,10 +1,11 @@
 import type { ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { countryByCode, data } from "../state/data";
+import { countryByCode, data, views } from "../state/data";
 import type { RankingSource, RankingTable } from "../schema";
 import { rankingRows, rankPos, rankTier, sortRankingRows } from "../lib/rank";
 import { fmt } from "../lib/dates";
-import { Flag } from "../components/bits";
+import { Flag, UaBadge } from "../components/bits";
+import { memberSign, UA_LABEL, UA_SHORT, uniAssistSummary } from "../lib/apply";
 
 type View = "all" | "overall" | "cs";
 const VIEWS: [View, string][] = [["all", "Hepsi"], ["overall", "Genel"], ["cs", "Bilgisayar bilimi"]];
@@ -26,6 +27,22 @@ function RankCell({ r, src, split }: { r?: string; src: RankingSource; split: bo
   }
   const tier = (rankPos(r) ?? 0) > 500 ? "beyond" : rankTier(r) ?? "";
   return <td className={cls}><span className={`rk-v ${tier}`} title={`${src.short} ${src.edition}: ${r}`}><RankText r={r} /></span></td>;
+}
+
+const MEMBER_TEXT = { vpd: "üye · VPD", full: "üye · standart", no: "üye değil" } as const;
+
+/** Atlas schools: from their programs. Others: only uni-assist's member list, which master's programs may not follow. */
+function UaCell({ e }: { e: RankingTable["entries"][number] }) {
+  if (e.uni) {
+    const vs = views.filter(v => v.uni.id === e.uni);
+    const s = uniAssistSummary(vs.map(v => v.requirements.uniAssist));
+    const text = s.sign === "±" ? "programa göre" : s.modes.length === 1 ? UA_SHORT[s.modes[0]] : "";
+    const title = vs.map(v => `${v.program.name}: ${v.requirements.uniAssist ? UA_LABEL[v.requirements.uniAssist.mode] : "bilinmiyor"}`).join("\n");
+    return <td className="rk-ua"><UaBadge sign={s.sign} text={text} title={title} tahmin={s.tahmin} /></td>;
+  }
+  const sign = memberSign(e.uniAssist);
+  const title = e.uniAssist === "no" ? "uni-assist üye listesinde yok: başvuru doğrudan okula" : e.uniAssist ? `uni-assist üyesi (${e.uniAssist === "vpd" ? "VPD" : "standart yöntem"}). Okul atlasta yok; yüksek lisans programları uni-assist'ten muaf olabilir.` : "Bilgi yok";
+  return <td className="rk-ua"><UaBadge sign={sign} text={e.uniAssist ? MEMBER_TEXT[e.uniAssist] : ""} title={title} /></td>;
 }
 
 function RankTable({ table }: { table: RankingTable }) {
@@ -50,6 +67,8 @@ function RankTable({ table }: { table: RankingTable }) {
     ),
     by,
   );
+  // the uni-assist column only makes sense for German tables
+  const ua = table.country === "de";
   const groups = (["overall", "cs"] as const).map(k => ({ k, n: sources.filter(s => s.kind === k).length })).filter(g => g.n);
   const sortBtn = (id: string | null, label: ReactNode, active: boolean) => (
     <button type="button" className="rk-sort" aria-pressed={active} onClick={() => set({ s: id })} title="Bu sütuna göre sırala">
@@ -79,6 +98,7 @@ function RankTable({ table }: { table: RankingTable }) {
             <thead>
               <tr className="rk-groups">
                 <th rowSpan={2} scope="col" className="rk-name">Kurum</th>
+                {ua && <th rowSpan={2} scope="col" className="rk-ua" title="Türkiye'den lisans diplomasıyla başvuruda uni-assist adımı">uni-assist</th>}
                 {groups.map(g => <th key={g.k} colSpan={g.n} scope="colgroup" className={`rk-group ${g.k}`}>{KIND_LABEL[g.k]}</th>)}
                 <th rowSpan={2} scope="col" className="rk-med" aria-sort={by === "median" ? "ascending" : undefined} title="Gösterilen listelerdeki sıraların ortancası; bantlar orta noktasıyla sayılır">{sortBtn(null, "Ortanca", by === "median")}</th>
               </tr>
@@ -103,6 +123,7 @@ function RankTable({ table }: { table: RankingTable }) {
                       </div>
                     </div>
                   </th>
+                  {ua && <UaCell e={r.entry} />}
                   {sources.map((s, i) => <RankCell key={s.id} r={r.ranks[i]} src={s} split={i > 0 && sources[i - 1].kind !== s.kind} />)}
                   <td className="rk-med">
                     <b>{r.median != null ? Math.round(r.median) : "—"}</b>
@@ -128,6 +149,13 @@ function RankTable({ table }: { table: RankingTable }) {
         <span className="item"><span className="num">=</span> eşit sıra</span>
         <span className="item"><span className="rk-cover"><i className="on" /><i className="on" /><i /></span> ortancanın dayandığı listeler</span>
       </div>
+      {ua && (
+        <p className="hint rk-ua-legend">
+          <b>uni-assist</b> sütunu Türkiye'de alınmış bir lisans diplomasıyla yüksek lisans başvurusu içindir. <UaBadge sign="+" /> başvuruda uni-assist adımı var (tam başvuru ya da VPD), <UaBadge sign="−" /> doğrudan okula, <UaBadge sign="±" /> atlastaki programlarına göre değişiyor.
+          Atlasta olmayan okullarda yalnızca uni-assist'in üye listesi biliniyor: <UaBadge sign="+?" /> üye, ama yüksek lisansları muaf olabilir (LMU ve Saarland'da olduğu gibi); program sayfasından doğrula.
+          {table.uniAssistSource && <> Kaynak: <a href={table.uniAssistSource.url} target="_blank" rel="noopener noreferrer">uni-assist üye listesi</a>, {fmt(table.uniAssistSource.retrievedAt)}.</>}
+        </p>
+      )}
     </>
   );
 }

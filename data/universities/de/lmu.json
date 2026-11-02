@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "no",
+      "status": "kesin",
+      "note": "LMU uni-assist üyesi (VPD) ama LMU'nun kendi sayfası yüksek lisans ve doktora başvurularını VPD'den muaf sayıyor: önce bölüme, sonra LMU başvuru portalına (International Office).",
+      "source": "https://www.lmu.de/en/study/admissions/university-entrance-qualification/uni-assist/"
+    }
+  },
   "costs": {
     "tuition": {
       "kind": "free",

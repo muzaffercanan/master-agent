@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "vpd",
+      "status": "kesin",
+      "note": "uni-assist sayfası: TU Berlin için VPD hazırlanır, başvuru tuPORT üzerinden yapılır.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/58/"
+    }
+  },
   "costs": {
     "tuition": {
       "kind": "free",

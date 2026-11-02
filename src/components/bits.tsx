@@ -121,3 +121,16 @@ export function DeadlineBar({ open, deadline }: { open?: string; deadline: strin
     </span>
   );
 }
+
+/** "+", "−", "±" or "+?" for the uni-assist step, with the procedure spelled out next to it. */
+export function UaBadge({ sign, text, title, tahmin }: { sign: string; text?: string; title?: string; tahmin?: boolean }) {
+  const cls = sign === "+" ? "yes" : sign === "−" ? "no" : sign === "±" ? "mixed" : "maybe";
+  return (
+    <span className={`ua ${cls}`} title={title}>
+      <b className="ua-s" aria-hidden="true">{sign}</b>
+      {text && <span className="ua-t">{text}</span>}
+      {tahmin && <span className="ua-q" title="En az bir değer tahmin">tahmin</span>}
+      <span className="sr-only">{title}</span>
+    </span>
+  );
+}

@@ -21,6 +21,14 @@
     }
   },
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "no",
+      "status": "kesin",
+      "note": "uni-assist'in üye listesinde yok (2 Kasım 2026); başvuru doğrudan okulun kendi portalından.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/"
+    }
+  },
   "scholarships": [],
   "admissionsSummary": "FAU yaz 2027'den itibaren AB dışı yeni öğrencilerden öğrenim ücreti alıyor (programa göre 1.000–6.000 €/dönem; bu listedeki üç program 4.000 €). 'Informatik' M.Sc. Almanca (DSH 2) olduğu için eklenmedi; Computational Engineering (4.000 €), Autonomy Technologies (2.000 €), ICT ve CME (2.000 €) bu listeye alınmadı.",
   "people": [],

@@ -143,11 +143,17 @@ export function checklistHint(kind: HintKind, codes: string[], ctx: HintCtx): Hi
     }
     case "portal": {
       if (!vs.length) return none;
-      const portal = (v: ProgramView) => v.requirements.portal ?? "";
-      const vpd = vs.filter(v => /VPD/.test(portal(v)));
-      const ua = vs.filter(v => /uni-assist/i.test(portal(v)) && !vpd.includes(v));
-      const own = vs.filter(v => portal(v) && !ua.includes(v) && !vpd.includes(v));
-      const unknown = vs.filter(v => !portal(v));
+      // the structured uni-assist value wins; the free-text portal is the fallback
+      const route = (v: ProgramView): "vpd" | "full" | "no" | "" => {
+        const ua = v.requirements.uniAssist?.mode;
+        if (ua) return ua;
+        const p = v.requirements.portal ?? "";
+        return /VPD/.test(p) ? "vpd" : /uni-assist/i.test(p) ? "full" : p ? "no" : "";
+      };
+      const vpd = vs.filter(v => route(v) === "vpd");
+      const ua = vs.filter(v => route(v) === "full");
+      const own = vs.filter(v => route(v) === "no");
+      const unknown = vs.filter(v => !route(v));
       const lines: HintLine[] = [];
       if (vpd.length) lines.push({ text: `Önce uni-assist VPD, sonra okulun portalı: ${list(vpd)}.`, tone: "near" });
       if (ua.length) lines.push({ text: `uni-assist üzerinden: ${list(ua)}.`, tone: "near" });

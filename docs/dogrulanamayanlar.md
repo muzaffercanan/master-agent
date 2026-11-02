@@ -14,6 +14,23 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 2 Kasım 2026: uni-assist başvuru yolu (Okullar, Rankingler, program sayfaları)
+
+- [ ] **Saarland Computer Science: uni-assist yok (doğrudan bölüm portalı)**
+  - Neden: bölümün başvuru rehberi uni-assist'i ya da VPD'yi hiç anmıyor, ama "gerekmez" diyen açık bir cümle de yok. Saarland uni-assist üyesi (VPD); üniversitenin uni-assist sayfası bunu ilk dönem (lisans) başvuruları için anlatıyor.
+  - Şu an: `data/universities/de/saarland.json` → `computer-science.requirements.uniAssist` = `no`, `tahmin`.
+  - Nereden: master@cs.uni-saarland.de'ye sor ya da https://apply.cs.uni-saarland.de başvuru adımlarına bak.
+
+- [ ] **RPTU Actuarial and Financial Mathematics: uni-assist yok (form ve belgeler doğrudan bölüme)**
+  - Neden: matematik bölümünün başvuru sayfası (özet araçla okundu) form, belgeler ve 60 € ücretin bölüme gönderilmesini anlatıyor, uni-assist'i hiç anmıyor. RPTU uni-assist üyesi (standart yöntem).
+  - Şu an: `data/universities/de/rptu.json` → `actuarial-and-financial-mathematics.requirements.uniAssist` = `no`, `tahmin`.
+  - Nereden: https://math.rptu.de/en/studies/study-programmes/msc/application-master ve oradaki başvuru formu PDF'i.
+
+- [ ] **Rankingler tablosunda atlasta olmayan 40 okulun yüksek lisans yolu**
+  - Neden: bu okullar için yalnızca uni-assist'in üye listesine ve okul detay sayfalarına bakıldı (curl ile ham sayfa, 2 Kasım 2026). Üyelik okulun bütünü içindir; yüksek lisanslar muaf olabilir (LMU ve Saarland örneği).
+  - Şu an: `data/rankings/de.json` → `entries[].uniAssist`; tabloda üyeler "+?" olarak görünüyor. Üye olmayanlar "−" ve bu kesin (üye olmayan okul uni-assist kullanamaz).
+  - Nereden: her okulun ilgili yüksek lisans programının başvuru sayfası.
+
 ## 30 Ekim 2026: Soru-Cevap araştırması
 
 ### İstanbul: yurt ve burs (`/soru-cevap?s=istanbul-yurt-burs`)

@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
 import { bavarian, checkRequirements, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
 import { nextDeadline, singleTermOnly } from "./programs";
@@ -336,6 +337,9 @@ describe("application checklist", () => {
   it("tells a VPD-then-portal route apart from a plain uni-assist one", () => {
     const sl = [pv("de", { portal: "TUMonline (+ uni-assist VPD)" }), pv("de", { portal: "uni-assist" }), pv("de", { portal: "KIT başvuru portalı" })];
     expect(checklistHint("portal", ["de"], ctx(sl)).map(h => h.text.split(":")[0])).toEqual(["Önce uni-assist VPD, sonra okulun portalı", "uni-assist üzerinden", "Okulun kendi portalı"]);
+    // a structured uniAssist value overrides what the portal text suggests
+    const direct = [pv("de", { portal: "uni-assist", uniAssist: { mode: "no", status: "kesin" } })];
+    expect(checklistHint("portal", ["de"], ctx(direct)).map(h => h.text.split(":")[0])).toEqual(["Okulun kendi portalı"]);
   });
   it("lists program-specific extra documents, MOI acceptance and interviews", () => {
     const sl = [
@@ -401,5 +405,23 @@ describe("notes", () => {
     expect(noteTitle(n("a", "t", { title: " ", body: "İlk satır\nikinci" }))).toBe("İlk satır");
     expect(noteTitle(n("a", "t", { title: "", body: "" }))).toBe("Başlıksız not");
     expect(notesMarkdown([n("a", "2026-10-28T10:00:00Z", { body: "x" }), n("b", "t", { deleted: true })])).toContain("## a");
+  });
+});
+
+describe("uni-assist summary", () => {
+  const vpd = { mode: "vpd" as const, status: "kesin" as const };
+  const no = { mode: "no" as const, status: "kesin" as const };
+  it("signs a school by its programs", () => {
+    expect(uniAssistSummary([vpd, vpd]).sign).toBe("+");
+    expect(uniAssistSummary([no]).sign).toBe("−");
+    expect(uniAssistSummary([vpd, no])).toEqual({ sign: "±", modes: ["vpd", "no"], tahmin: false });
+    expect(uniAssistSummary([undefined]).sign).toBe("?");
+    expect(uniAssistSummary([vpd, undefined]).sign).toBe("±");
+    expect(uniAssistSummary([{ mode: "no", status: "tahmin" }]).tahmin).toBe(true);
+  });
+  it("hedges member-list-only schools", () => {
+    expect(memberSign("full")).toBe("+?");
+    expect(memberSign("no")).toBe("−");
+    expect(memberSign(undefined)).toBe("?");
   });
 });

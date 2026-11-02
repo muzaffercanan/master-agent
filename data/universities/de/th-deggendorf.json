@@ -12,6 +12,14 @@
   ],
   "rankings": {},
   "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "no",
+      "status": "kesin",
+      "note": "uni-assist'in üye listesinde yok (2 Kasım 2026); başvuru doğrudan okulun kendi portalından.",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/"
+    }
+  },
   "scholarships": [],
   "people": [],
   "admissionsSummary": "Uygulamalı bilimler üniversitesi (Hochschule). AB dışı öğrencilere dönem başına 500 € servis ücreti ve 60 € başvuru ücreti uygulanıyor (2025/26 kışından beri).",

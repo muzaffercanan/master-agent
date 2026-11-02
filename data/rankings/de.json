@@ -110,6 +110,7 @@
       "short": "TUM",
       "city": "Münih",
       "uni": "tum",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "25",
         "qs": "25",
@@ -128,6 +129,7 @@
       "short": "LMU München",
       "city": "Münih",
       "uni": "lmu",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "41",
         "qs": "61",
@@ -146,6 +148,7 @@
       "short": "Heidelberg Üni.",
       "city": "Heidelberg",
       "uni": "heidelberg",
+      "uniAssist": "no",
       "ranks": {
         "the": "=45",
         "qs": "86",
@@ -164,6 +167,7 @@
       "short": "Bonn Üni.",
       "city": "Bonn",
       "uni": "bonn",
+      "uniAssist": "no",
       "ranks": {
         "the": "89",
         "qs": "=209",
@@ -182,6 +186,7 @@
       "short": "RWTH Aachen",
       "city": "Aachen",
       "uni": "rwth",
+      "uniAssist": "no",
       "ranks": {
         "the": "90",
         "qs": "104",
@@ -199,6 +204,7 @@
       "name": "Humboldt-Universität zu Berlin",
       "short": "HU Berlin",
       "city": "Berlin",
+      "uniAssist": "full",
       "ranks": {
         "the": "91",
         "qs": "=140",
@@ -216,6 +222,7 @@
       "short": "Charité",
       "city": "Berlin",
       "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "uniAssist": "full",
       "ranks": {
         "the": "94"
       }
@@ -226,6 +233,7 @@
       "short": "Tübingen Üni.",
       "city": "Tübingen",
       "uni": "tuebingen",
+      "uniAssist": "no",
       "ranks": {
         "the": "=101",
         "qs": "=230",
@@ -244,6 +252,7 @@
       "short": "FU Berlin",
       "city": "Berlin",
       "uni": "fu-berlin",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "=113",
         "qs": "=98",
@@ -260,6 +269,7 @@
       "name": "Universität Hamburg",
       "short": "Hamburg Üni.",
       "city": "Hamburg",
+      "uniAssist": "no",
       "ranks": {
         "the": "=129",
         "qs": "=209",
@@ -277,6 +287,7 @@
       "name": "Georg-August-Universität Göttingen",
       "short": "Göttingen Üni.",
       "city": "Göttingen",
+      "uniAssist": "no",
       "ranks": {
         "the": "=133",
         "qs": "=261",
@@ -294,6 +305,7 @@
       "short": "Freiburg Üni.",
       "city": "Freiburg",
       "uni": "freiburg",
+      "uniAssist": "no",
       "ranks": {
         "the": "=139",
         "qs": "245",
@@ -311,6 +323,7 @@
       "short": "KIT",
       "city": "Karlsruhe",
       "uni": "kit",
+      "uniAssist": "no",
       "ranks": {
         "the": "=143",
         "qs": "110",
@@ -328,6 +341,7 @@
       "name": "Universität zu Köln",
       "short": "Köln Üni.",
       "city": "Köln",
+      "uniAssist": "full",
       "ranks": {
         "the": "=163",
         "qs": "269",
@@ -345,6 +359,7 @@
       "short": "TU Dresden",
       "city": "Dresden",
       "uni": "tu-dresden",
+      "uniAssist": "full",
       "ranks": {
         "the": "=168",
         "qs": "=185",
@@ -363,6 +378,7 @@
       "short": "TU Berlin",
       "city": "Berlin",
       "uni": "tu-berlin",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "=171",
         "qs": "=158",
@@ -381,6 +397,7 @@
       "short": "Würzburg Üni.",
       "city": "Würzburg",
       "uni": "wuerzburg",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "182",
         "qs": "430",
@@ -398,6 +415,7 @@
       "short": "Goethe Üni.",
       "city": "Frankfurt",
       "uni": "goethe",
+      "uniAssist": "full",
       "ranks": {
         "the": "193",
         "qs": "=376",
@@ -413,6 +431,7 @@
       "name": "Universität Münster",
       "short": "Münster Üni.",
       "city": "Münster",
+      "uniAssist": "no",
       "ranks": {
         "the": "=194",
         "qs": "=370",
@@ -430,6 +449,7 @@
       "short": "FAU",
       "city": "Erlangen",
       "uni": "fau",
+      "uniAssist": "no",
       "ranks": {
         "the": "=201",
         "qs": "=218",
@@ -447,6 +467,7 @@
       "name": "Friedrich-Schiller-Universität Jena",
       "short": "Jena Üni.",
       "city": "Jena",
+      "uniAssist": "no",
       "ranks": {
         "the": "217",
         "qs": "=567",
@@ -462,6 +483,7 @@
       "short": "Mannheim Üni.",
       "city": "Mannheim",
       "uni": "mannheim",
+      "uniAssist": "no",
       "ranks": {
         "the": "=224",
         "qs": "=425",
@@ -477,6 +499,7 @@
       "name": "Universität Ulm",
       "short": "Ulm Üni.",
       "city": "Ulm",
+      "uniAssist": "full",
       "ranks": {
         "the": "=239",
         "qs": "=575",
@@ -493,6 +516,7 @@
       "name": "Universität Potsdam",
       "short": "Potsdam Üni.",
       "city": "Potsdam",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "=247",
         "qs": "=500",
@@ -511,6 +535,7 @@
       "short": "RUB Bochum",
       "city": "Bochum",
       "uni": "bochum",
+      "uniAssist": "no",
       "ranks": {
         "the": "=261",
         "qs": "=402",
@@ -528,6 +553,7 @@
       "name": "Universität Konstanz",
       "short": "Konstanz Üni.",
       "city": "Konstanz",
+      "uniAssist": "no",
       "ranks": {
         "the": "=275",
         "qs": "=425",
@@ -543,6 +569,7 @@
       "name": "Heinrich-Heine-Universität Düsseldorf",
       "short": "Düsseldorf Üni.",
       "city": "Düsseldorf",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "=284",
         "qs": "951–1000",
@@ -558,6 +585,7 @@
       "short": "TU Darmstadt",
       "city": "Darmstadt",
       "uni": "tu-darmstadt",
+      "uniAssist": "no",
       "ranks": {
         "the": "=284",
         "qs": "250",
@@ -575,6 +603,7 @@
       "name": "Universität Duisburg-Essen",
       "short": "Duisburg-Essen",
       "city": "Essen",
+      "uniAssist": "full",
       "ranks": {
         "the": "=292",
         "qs": "801–850",
@@ -591,6 +620,7 @@
       "name": "Johannes Gutenberg-Universität Mainz",
       "short": "Mainz Üni.",
       "city": "Mainz",
+      "uniAssist": "no",
       "ranks": {
         "the": "=296",
         "qs": "=500",
@@ -605,6 +635,7 @@
       "name": "Universität Bayreuth",
       "short": "Bayreuth Üni.",
       "city": "Bayreuth",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "301–325",
         "qs": "472",
@@ -621,6 +652,7 @@
       "short": "Stuttgart Üni.",
       "city": "Stuttgart",
       "uni": "stuttgart",
+      "uniAssist": "no",
       "ranks": {
         "the": "301–325",
         "qs": "=318",
@@ -639,6 +671,7 @@
       "short": "Hannover (LUH)",
       "city": "Hannover",
       "uni": "hannover",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "351–375",
         "qs": "=470",
@@ -656,6 +689,7 @@
       "name": "Universität Bremen",
       "short": "Bremen Üni.",
       "city": "Bremen",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "351–375",
         "qs": "=581",
@@ -674,6 +708,7 @@
       "short": "Constructor",
       "city": "Bremen",
       "note": "Özel üniversite (eski adı Jacobs University); öğrenim ücretli. U.S. News ve CSRankings eski adıyla listeliyor.",
+      "uniAssist": "no",
       "ranks": {
         "the": "376–400",
         "usn": "=1770",
@@ -685,6 +720,7 @@
       "name": "Universität Hohenheim",
       "short": "Hohenheim Üni.",
       "city": "Stuttgart",
+      "uniAssist": "no",
       "ranks": {
         "the": "376–400",
         "qs": "771–780",
@@ -697,6 +733,7 @@
       "name": "Philipps-Universität Marburg",
       "short": "Marburg Üni.",
       "city": "Marburg",
+      "uniAssist": "full",
       "ranks": {
         "the": "376–400",
         "qs": "951–1000",
@@ -711,6 +748,7 @@
       "name": "Justus-Liebig-Universität Gießen",
       "short": "Gießen Üni.",
       "city": "Gießen",
+      "uniAssist": "full",
       "ranks": {
         "the": "401–450",
         "qs": "=521",
@@ -724,6 +762,7 @@
       "short": "Saarland Üni.",
       "city": "Saarbrücken",
       "uni": "saarland",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "401–450",
         "qs": "=588",
@@ -741,6 +780,7 @@
       "name": "Christian-Albrechts-Universität zu Kiel",
       "short": "Kiel Üni.",
       "city": "Kiel",
+      "uniAssist": "full",
       "ranks": {
         "the": "401–450",
         "qs": "=620",
@@ -756,6 +796,7 @@
       "name": "Technische Universität Dortmund",
       "short": "TU Dortmund",
       "city": "Dortmund",
+      "uniAssist": "full",
       "ranks": {
         "the": "451–500",
         "qs": "=691",
@@ -773,6 +814,7 @@
       "name": "Universität Regensburg",
       "short": "Regensburg Üni.",
       "city": "Regensburg",
+      "uniAssist": "vpd",
       "ranks": {
         "the": "451–500",
         "qs": "=696",
@@ -787,6 +829,7 @@
       "name": "Universität Leipzig",
       "short": "Leipzig Üni.",
       "city": "Leipzig",
+      "uniAssist": "full",
       "ranks": {
         "qs": "=540",
         "arwu": "201–300",
@@ -800,6 +843,7 @@
       "name": "Martin-Luther-Universität Halle-Wittenberg",
       "short": "Halle Üni.",
       "city": "Halle",
+      "uniAssist": "full",
       "ranks": {
         "qs": "801–850",
         "arwu": "401–500",
@@ -812,6 +856,7 @@
       "short": "MHH",
       "city": "Hannover",
       "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "uniAssist": "full",
       "ranks": {
         "arwu": "501–600",
         "usn": "=476"
@@ -822,6 +867,7 @@
       "name": "Universität zu Lübeck",
       "short": "Lübeck Üni.",
       "city": "Lübeck",
+      "uniAssist": "full",
       "ranks": {
         "arwu": "501–600",
         "usn": "=701",
@@ -834,6 +880,7 @@
       "short": "TU Braunschweig",
       "city": "Braunschweig",
       "uni": "tu-braunschweig",
+      "uniAssist": "no",
       "ranks": {
         "the": "651–700",
         "qs": "781–790",
@@ -851,6 +898,7 @@
       "name": "Universität Paderborn",
       "short": "Paderborn Üni.",
       "city": "Paderborn",
+      "uniAssist": "full",
       "ranks": {
         "the": "601–650",
         "qs": "1201–1400",
@@ -869,6 +917,7 @@
       "city": "Kaiserslautern",
       "uni": "rptu",
       "note": "U.S. News ve CSRankings eski Kaiserslautern kaydını kullanıyor (U.S. News ayrıca Koblenz-Landau'yu =1679 olarak listeliyor).",
+      "uniAssist": "full",
       "ranks": {
         "the": "601–650",
         "qs": "1401+",
@@ -885,6 +934,7 @@
       "short": "Passau",
       "city": "Passau",
       "uni": "passau",
+      "uniAssist": "full",
       "ranks": {
         "the": "601–650",
         "qs": "1201–1400",
@@ -897,6 +947,7 @@
       "name": "Universität Siegen",
       "short": "Siegen Üni.",
       "city": "Siegen",
+      "uniAssist": "no",
       "ranks": {
         "the": "501–550",
         "qs": "1201–1400",
@@ -910,6 +961,7 @@
       "name": "Otto-von-Guericke-Universität Magdeburg",
       "short": "Magdeburg Üni.",
       "city": "Magdeburg",
+      "uniAssist": "full",
       "ranks": {
         "the": "651–700",
         "qs": "=646",
@@ -925,6 +977,7 @@
       "name": "Carl von Ossietzky Universität Oldenburg",
       "short": "Oldenburg Üni.",
       "city": "Oldenburg",
+      "uniAssist": "full",
       "ranks": {
         "qs": "1001–1200",
         "arwu": "501–600",
@@ -937,6 +990,7 @@
       "name": "Universität Augsburg",
       "short": "Augsburg Üni.",
       "city": "Augsburg",
+      "uniAssist": "vpd",
       "ranks": {
         "qs": "1401+",
         "arwu": "601–700",
@@ -949,6 +1003,7 @@
       "name": "Universität Bielefeld",
       "short": "Bielefeld Üni.",
       "city": "Bielefeld",
+      "uniAssist": "vpd",
       "ranks": {
         "qs": "1001–1200",
         "arwu": "801–900",
@@ -961,6 +1016,7 @@
       "name": "Bauhaus-Universität Weimar",
       "short": "Bauhaus Weimar",
       "city": "Weimar",
+      "uniAssist": "full",
       "ranks": {
         "csr": "393"
       }
@@ -970,6 +1026,7 @@
       "name": "Technische Universität Clausthal",
       "short": "TU Clausthal",
       "city": "Clausthal-Zellerfeld",
+      "uniAssist": "no",
       "ranks": {
         "the": "1001–1200",
         "usn": "=2123",
@@ -982,6 +1039,7 @@
       "short": "HPI",
       "city": "Potsdam",
       "note": "Potsdam Üniversitesi'nin Digital Engineering fakültesi; dereceyi Potsdam Üniversitesi verir. Yalnızca CSRankings ayrı sıralıyor.",
+      "uniAssist": "no",
       "ranks": {
         "csr": "186"
       }
@@ -991,6 +1049,7 @@
       "name": "Technische Universität Hamburg",
       "short": "TUHH",
       "city": "Hamburg",
+      "uniAssist": "no",
       "ranks": {
         "the": "551–600",
         "qs": "721–730",
@@ -1004,6 +1063,7 @@
       "name": "Technische Universität Chemnitz",
       "short": "TU Chemnitz",
       "city": "Chemnitz",
+      "uniAssist": "full",
       "ranks": {
         "qs": "1001–1200",
         "usn": "=1661",
@@ -1015,6 +1075,7 @@
       "name": "Technische Universität Ilmenau",
       "short": "TU Ilmenau",
       "city": "Ilmenau",
+      "uniAssist": "full",
       "ranks": {
         "usn": "=1950",
         "the-cs": "601–800",
@@ -1026,6 +1087,7 @@
       "name": "Universität Kassel",
       "short": "Kassel Üni.",
       "city": "Kassel",
+      "uniAssist": "full",
       "ranks": {
         "qs": "1201–1400",
         "arwu": "801–900",
@@ -1038,6 +1100,7 @@
       "name": "Bergische Universität Wuppertal",
       "short": "Wuppertal Üni.",
       "city": "Wuppertal",
+      "uniAssist": "full",
       "ranks": {
         "the": "601–650",
         "qs": "1001–1200",
@@ -1046,5 +1109,9 @@
         "csr": "451"
       }
     }
-  ]
+  ],
+  "uniAssistSource": {
+    "url": "https://www.uni-assist.de/tools/uni-assist-hochschulen/",
+    "retrievedAt": "2026-11-02"
+  }
 }
