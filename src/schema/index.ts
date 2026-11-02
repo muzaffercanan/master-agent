@@ -265,6 +265,37 @@ export const FundingCall = z.object({
   note: z.string().optional(),
 });
 
+/** A labelled line of text, e.g. { k: "Akademik başarı", v: "0–70 puan…" }. */
+export const Fact = z.object({ k: z.string(), v: z.string() });
+
+/** Researched detail of one funded programme, shown on its own page (/burs/:id/:prog). */
+export const ProgramDetail = z.object({
+  about: z.string(),
+  /** length, credits and start, e.g. "2 yıl, 120 ECTS. Ağustos 2027'de başlar." */
+  duration: z.string(),
+  /** diplomas awarded */
+  degree: z.string(),
+  /** study path, one row per semester or year */
+  path: z.array(z.object({ when: z.string(), where: z.string(), what: z.string() })).min(1),
+  /** specialisation tracks or second-year schools */
+  tracks: z.array(z.object({ name: z.string(), where: z.string(), note: z.string().optional() })).default([]),
+  /** who may apply: degree, courses, graduation date */
+  eligibility: z.array(z.string()).default([]),
+  /** how applicants are ranked */
+  selection: z.array(Fact).default([]),
+  funding: z.array(Fact).default([]),
+  /** monthly living costs per city */
+  living: z.array(Fact).default([]),
+  careers: z.string().optional(),
+  /** what matters for an applicant with a Turkish degree and passport */
+  forTurkey: z.array(z.string()).default([]),
+  contact: z.string().optional(),
+  /** what could not be confirmed from the official pages */
+  unverified: z.array(z.string()).default([]),
+  sources: z.array(Link).min(1),
+  verifiedAt: DateStr,
+});
+
 /** One degree programme inside an umbrella scheme (an Erasmus Mundus joint master, an AI school). */
 export const FundedProgram = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
@@ -280,8 +311,11 @@ export const FundedProgram = z.object({
   /** fee for students admitted without the scholarship */
   selfFundedFee: Money.optional(),
   requirements: z.string().optional(),
+  /** structured entry requirements, checked against the profile */
+  admission: Requirements.optional(),
   note: z.string().optional(),
   link: z.string().url(),
+  detail: ProgramDetail.optional(),
 });
 
 export const Funding = z.object({
@@ -427,6 +461,8 @@ export type Country = z.infer<typeof Country>;
 export type FundingCategory = z.infer<typeof FundingCategory>;
 export type FundingCall = z.infer<typeof FundingCall>;
 export type FundedProgram = z.infer<typeof FundedProgram>;
+export type ProgramDetail = z.infer<typeof ProgramDetail>;
+export type Fact = z.infer<typeof Fact>;
 export type Funding = z.infer<typeof Funding>;
 export type Field = z.infer<typeof Field>;
 export type Fx = z.infer<typeof Fx>;

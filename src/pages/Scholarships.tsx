@@ -1,11 +1,11 @@
-import { useMemo, useState, type ReactNode } from "react";
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { useMemo, useState, type MouseEvent, type ReactNode } from "react";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { countries, countryByCode, data, fundingById } from "../state/data";
 import { useStore } from "../state/store";
-import type { FundedProgram, Funding, FundingCall } from "../schema";
+import type { Fact, FundedProgram, Funding, FundingCall, Money } from "../schema";
 import {
   BLOCKED_LABEL, CATEGORY_LABEL, CATEGORY_ORDER, CS_LABEL, DEFAULT_FUNDING_FILTERS, LEVEL_LABEL, PROGRAM_SCHOL_LABEL, TUITION_LABEL, TURKISH_LABEL,
-  eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, serializeFundingFilters, sortFundings, type FundingFilters,
+  eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings, type FundingFilters,
 } from "../lib/scholarships";
 import { isProfileEmpty } from "../lib/eligibility";
 import { fmt, fmtRange, today } from "../lib/dates";
@@ -199,17 +199,26 @@ function CallList({ calls }: { calls: { call: FundingCall; program?: FundedProgr
 
 const fieldShort = (k: string) => data.fields[k]?.n.split(" / ")[0] ?? k;
 
+const SCHOL_TONE: Record<FundedProgram["scholarships"], string> = { yes: "ok", no: "bad", unknown: "na" };
+
 function ProgramTable({ f }: { f: Funding }) {
   const [field, setField] = useState("");
   const [onlyFunded, setOnlyFunded] = useState(false);
+  const navigate = useNavigate();
+  const { profile } = useStore();
   const T = today();
+  // The whole row opens the program page; links inside it and text selection keep their own behaviour.
+  const openRow = (e: MouseEvent, p: FundedProgram) => {
+    if ((e.target as HTMLElement).closest("a, button") || window.getSelection()?.toString()) return;
+    navigate(programPath(f, p));
+  };
   const fieldKeys = [...new Set(f.programs.flatMap(p => p.fields))];
   const rows = f.programs.filter(p => (!field || p.fields.includes(field)) && (!onlyFunded || p.scholarships === "yes"));
   return (
     <div className="panel">
       <div className="panel-head">
         <h3>Programlar ({f.programs.length})</h3>
-        <span className="hint">Bilgisayar bilimiyle ilgili olanlar; ortak okullar ve 2027 alımı</span>
+        <span className="hint">Satıra tıkla: ayrıntı sayfası. Kısa ada tıkla: programın resmi sitesi.</span>
       </div>
       <div className="btnrow">
         <div className="chips" role="group" aria-label="Alan">
@@ -226,18 +235,23 @@ function ProgramTable({ f }: { f: Funding }) {
           <tbody>
             {rows.map(p => {
               const n = nextCall({ ...f, calls: [], programs: [p] }, T);
+              const check = programCheck(p, profile);
               return (
-                <tr key={p.id}>
+                <tr key={p.id} className="rowlink" onClick={e => openRow(e, p)}>
                   <td>
-                    <a href={p.link} target="_blank" rel="noopener noreferrer"><b>{p.short}</b></a>
+                    <a href={p.link} target="_blank" rel="noopener noreferrer" title="Programın resmi sitesi"><b>{p.short}</b></a>
                     <span className="sub">{p.name}</span>
                     <span className="sub">{p.fields.map(fieldShort).join(", ")}</span>
+                    <Link className="more" to={programPath(f, p)}>Ayrıntılar →</Link>
                   </td>
                   <td>
                     <Hosts codes={p.countries} />
                     <span className="sub">{p.partners}</span>
                   </td>
-                  <td className="nowrap"><span className={`pill ${p.scholarships === "yes" ? "ok" : p.scholarships === "no" ? "bad" : "na"}`}>{PROGRAM_SCHOL_LABEL[p.scholarships]}</span></td>
+                  <td className="nowrap">
+                    <span className={`pill ${SCHOL_TONE[p.scholarships]}`}>{PROGRAM_SCHOL_LABEL[p.scholarships]}</span>
+                    {check.overall !== "none" && <span className="sub"><EligBadge s={check.overall} short /></span>}
+                  </td>
                   <td>
                     {p.calls.length ? (
                       p.calls.map((c, i) => (
@@ -354,6 +368,192 @@ export function ScholarshipPage() {
         </div>
       </div>
       {f.programs.length > 0 && <ProgramTable f={f} />}
+    </>
+  );
+}
+
+function FactList({ items }: { items: Fact[] }) {
+  return (
+    <dl className="kvgrid">
+      {items.map(x => (
+        <div key={x.k} style={{ display: "contents" }}>
+          <dt>{x.k}</dt>
+          <dd>{x.v}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+/** Fee for students without the scholarship, with the yearly euro amount when billed otherwise. */
+function FeeText({ m }: { m: Money }) {
+  if (m.amount === 0) return <span>Yok (seçilen herkese muafiyet)</span>;
+  const y = perYear(m);
+  const eur = y == null ? null : convert(y, m.currency, "EUR", data.fx);
+  return (
+    <span>
+      <b className="num">{fmtMoney(m)}</b>
+      {(m.per !== "year" || m.currency !== "EUR") && eur != null && <span className="muted small num"> · yılda {fmtAmount(Math.round(eur), "EUR")}</span>}
+    </span>
+  );
+}
+
+/** One program of an umbrella scheme (an Erasmus Mundus joint master): researched detail, calls and the profile check. */
+export function FundedProgramPage() {
+  const { id, prog } = useParams();
+  const f = id ? fundingById.get(id) : undefined;
+  const p = f?.programs.find(x => x.id === prog);
+  const { profile } = useStore();
+  if (!f || !p) return <NotFound what="Program" />;
+  const d = p.detail;
+  const check = programCheck(p, profile);
+  // documents get their own list; the rest of the requirements stay in the profile check
+  const { documents = [], ...req } = p.admission ?? {};
+  const i = f.programs.indexOf(p);
+  const prev = f.programs[i - 1];
+  const next = f.programs[i + 1];
+  const summary: [string, ReactNode][] = [];
+  if (d) summary.push(["Süre", d.duration], ["Diploma", d.degree]);
+  summary.push(["Okullar", p.partners]);
+  summary.push(["Aylık burs", p.stipend ? <Stipend f={p} /> : <span className="muted">Yazılmadı</span>]);
+  summary.push(["Bursuz ücret", p.selfFundedFee ? <FeeText m={p.selfFundedFee} /> : <span className="muted">Resmi sayfada yok</span>]);
+  if (d?.contact) summary.push(["İletişim", d.contact]);
+
+  return (
+    <>
+      <div className="page-head">
+        <nav className="crumbs" aria-label="Konum"><Link to="/burslar">Burslar</Link>›<Link to={`/burs/${f.id}`}>{f.name}</Link>›<span>{p.short}</span></nav>
+        <div className="eyebrow">{p.short}</div>
+        <h1>{p.name}</h1>
+        {d && <p className="lede">{d.about}</p>}
+        <div className="btnrow">
+          <span className={`pill ${SCHOL_TONE[p.scholarships]}`}>{PROGRAM_SCHOL_LABEL[p.scholarships]}</span>
+          <span className="small"><Hosts codes={p.countries} /></span>
+          <span className="small muted">{p.fields.map(fieldShort).join(" · ")}</span>
+          {d && <StaleBadge verifiedAt={d.verifiedAt} />}
+          <a className="btn sm" href={p.link} target="_blank" rel="noopener noreferrer">Resmi site ↗</a>
+        </div>
+      </div>
+
+      {p.note && <p className={`callout${p.scholarships === "yes" ? "" : " warn"}`}>{p.note}</p>}
+      {!d && <p className="hint">Bu program için ayrıntılı araştırma henüz yapılmadı; aşağıda yalnızca listedeki bilgiler var.</p>}
+
+      <div className="detail">
+        <div className="stack">
+          <div className="panel">
+            <h3>Özet</h3>
+            <dl className="kvgrid">
+              {summary.map(([k, v]) => (
+                <div key={k} style={{ display: "contents" }}>
+                  <dt>{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <div className="panel">
+            <h3>Başvuru takvimi</h3>
+            <CallList calls={p.calls.map(call => ({ call }))} />
+          </div>
+          {d && (
+            <div className="panel">
+              <h3>Program nasıl ilerliyor</h3>
+              <ul className="reqlist">
+                {d.path.map(s => (
+                  <li key={s.when + s.where}>
+                    <span className="rk">{s.when}</span>
+                    <span><b>{s.where}</b><span className="small muted" style={{ display: "block" }}>{s.what}</span></span>
+                    <span />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {d && d.tracks.length > 0 && (
+            <div className="panel">
+              <h3>Uzmanlık ve okul seçenekleri</h3>
+              <ul className="steps">
+                {d.tracks.map(t => (
+                  <li key={t.name}>
+                    <b>{t.name}</b> · {t.where}
+                    {t.note && <span className="small muted" style={{ display: "block" }}>{t.note}</span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {d && d.eligibility.length > 0 && (
+            <div className="panel">
+              <h3>Kimler başvurabilir</h3>
+              <ul className="steps">{d.eligibility.map(s => <li key={s}>{s}</li>)}</ul>
+            </div>
+          )}
+          {documents.length > 0 && (
+            <div className="panel">
+              <h3>İstenen belgeler</h3>
+              <ul className="steps">{documents.map(s => <li key={s}>{s}</li>)}</ul>
+            </div>
+          )}
+          {d && d.selection.length > 0 && (
+            <div className="panel">
+              <h3>Nasıl seçiliyor</h3>
+              <FactList items={d.selection} />
+            </div>
+          )}
+        </div>
+
+        <div className="stack">
+          <div className="panel">
+            <div className="panel-head">
+              <h3>Senin için</h3>
+              {check.overall !== "none" && <EligBadge s={check.overall} />}
+            </div>
+            {p.admission ? <RequirementList req={req} check={check} /> : <p className="muted small">{p.requirements ?? "Bu program için şart verisi girilmedi."}</p>}
+            {isProfileEmpty(profile) && p.admission && <p className="hint">Uygunluk için <Link to="/profil">profilini</Link> doldur.</p>}
+          </div>
+          {d && d.forTurkey.length > 0 && (
+            <div className="panel">
+              <h3>Türkiye'den başvuranlar için</h3>
+              <ul className="steps">{d.forTurkey.map(s => <li key={s}>{s}</li>)}</ul>
+            </div>
+          )}
+          {d && d.funding.length > 0 && (
+            <div className="panel">
+              <h3>Burs ve ücret</h3>
+              <FactList items={d.funding} />
+            </div>
+          )}
+          {d && d.living.length > 0 && (
+            <div className="panel">
+              <h3>Yaşam maliyeti</h3>
+              <FactList items={d.living} />
+            </div>
+          )}
+          {d?.careers && (
+            <div className="panel">
+              <h3>Mezunlar ne iş yapıyor</h3>
+              <p className="small">{d.careers}</p>
+            </div>
+          )}
+          {d && d.unverified.length > 0 && (
+            <div className="panel">
+              <h3>Doğrulanamayanlar</h3>
+              <ul className="steps">{d.unverified.map(s => <li key={s}>{s}</li>)}</ul>
+            </div>
+          )}
+          <div className="panel">
+            <h3>Kaynaklar</h3>
+            <ExtLinks links={d ? d.sources : [{ label: "Program sayfası", url: p.link }]} />
+            {d && <p className="hint">Resmi sayfalardan okundu: {fmt(d.verifiedAt)}</p>}
+          </div>
+        </div>
+      </div>
+
+      <nav className="pager" aria-label="Diğer programlar">
+        {prev ? <Link to={programPath(f, prev)}>← {prev.short}</Link> : <span />}
+        <Link to={`/burs/${f.id}`}>Tüm programlar</Link>
+        {next ? <Link to={programPath(f, next)}>{next.short} →</Link> : <span />}
+      </nav>
     </>
   );
 }

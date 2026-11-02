@@ -9,7 +9,7 @@ import { countdown, parseD, urgency, windowProgress } from "./dates";
 import { checklistHint, progress, sectionOf } from "./checklist";
 import { median, rankingRows, rankTier, rankValue, sortRankingRows } from "./rank";
 import { DEFAULT_FILTERS, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
-import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, serializeFundingFilters, sortFundings } from "./scholarships";
+import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
 import { scholarshipEvents } from "./calendar";
 import { locative, norm } from "./text";
 import { fmtMoney } from "./money";
@@ -230,6 +230,13 @@ describe("scholarships", () => {
   });
   it("collects the study countries of all programs", () => {
     expect(hostsOf(em).sort()).toEqual(["fi", "it", "no", "se"]);
+  });
+  it("checks a program's own requirements and builds its page path", () => {
+    const p = { ...em.programs[0], admission: { english: { ielts: 6.5 } } };
+    expect(programCheck(p, { ...EMPTY_PROFILE, ielts: 7 }).overall).toBe("ok");
+    expect(programCheck(p, { ...EMPTY_PROFILE, ielts: 6 }).overall).toBe("near");
+    expect(programCheck(em.programs[1], { ...EMPTY_PROFILE, ielts: 7 }).overall).toBe("none");
+    expect(programPath(em, em.programs[0])).toBe("/burs/em/a");
   });
   it("filters by blocked account, full funding, country, search and open calls", () => {
     const tev = { ...base, id: "tev", blockedAccount: "replaces" as const };

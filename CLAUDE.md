@@ -47,7 +47,7 @@ Gerekli: Node.js 20+. Proje klasörü: `C:\Users\muzca\Desktop\muzo-genel\DEV\ma
 data/
   countries/{tr,de,it,at}.json         ülke düzeyi bilgi, bölgesel ücretler, ulusal burslar, geçim kanıtı (proofOfFunds), takvim (sınavlar)
   universities/{ülke}/{okul-id}.json   okul + programları (okul başına bir dosya)
-  scholarships/{id}.json               burs kayıtları (Funding): kapsam, bloke hesap, çağrılar, alt programlar (Erasmus Mundus)
+  scholarships/{id}.json               burs kayıtları (Funding): kapsam, bloke hesap, çağrılar, alt programlar (Erasmus Mundus); alt programın `admission` + `detail` alanları /burs/:id/:prog ayrıntı sayfasını besler
   checklist.json                       /yapilacaklar: başvuru adımları (aşama, ülke veya iz [tracks: Erasmus Mundus = "em"], ipucu türü); ipuçları src/lib/checklist.ts'te kısa liste + profilden hesaplanır
   rankings/{ülke}.json                 /rankingler tablosu: o ülkenin okulları × sıralama listeleri (THE, QS, ARWU, U.S. News, CS konu sıralamaları, CSRankings)
   fields.json                          alan sözlüğü

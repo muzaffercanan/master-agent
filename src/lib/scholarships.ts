@@ -75,6 +75,14 @@ export function fundingCheck(f: Funding, p: Profile): CheckResult {
   return checkRequirements(f.requirements ?? {}, p);
 }
 
+/** A program's own entry requirements against the profile; "none" when the program lists no scores. */
+export function programCheck(prog: FundedProgram, p: Profile): CheckResult {
+  return checkRequirements(prog.admission ?? {}, p);
+}
+
+/** In-app address of a program's detail page. */
+export const programPath = (f: Funding, prog: FundedProgram) => `/burs/${f.id}/${prog.id}`;
+
 export interface FundingFilters {
   q: string;
   cat: FundingCategory | "";

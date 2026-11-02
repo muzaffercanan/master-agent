@@ -11,7 +11,7 @@ import { ProgramPage } from "./pages/Program";
 import { CountriesPage, CountryPage } from "./pages/Country";
 import { CalendarPage } from "./pages/Calendar";
 import { RankingsPage } from "./pages/Rankings";
-import { BlockedAccountPage, ScholarshipPage, ScholarshipsPage } from "./pages/Scholarships";
+import { BlockedAccountPage, FundedProgramPage, ScholarshipPage, ScholarshipsPage } from "./pages/Scholarships";
 import { ProfilePage } from "./pages/Profile";
 import { ComparePage } from "./pages/Compare";
 import { TrackerPage } from "./pages/Tracker";
@@ -39,6 +39,7 @@ const router = createHashRouter([
       { path: "/burslar", element: <ScholarshipsPage /> },
       { path: "/burslar/bloke-hesap", element: <BlockedAccountPage /> },
       { path: "/burs/:id", element: <ScholarshipPage /> },
+      { path: "/burs/:id/:prog", element: <FundedProgramPage /> },
       { path: "/takvim", element: <CalendarPage /> },
       { path: "/rankingler", element: <RankingsPage /> },
       { path: "/profil", element: <ProfilePage /> },
