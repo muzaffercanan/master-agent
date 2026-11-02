@@ -148,13 +148,13 @@
               "min": 25
             }
           ],
-          "note": "Bu kredileri sağlayan doğrudan seçime girer. Dört alandan üçünde en az 15 / 20 / 6 / 20 CP olan aday İngilizce seçim mülakatıyla da girebilir. En az 3 yıllık, 180 ECTS'lik lisans gerekiyor."
+          "note": "Bu kredileri sağlayan doğrudan seçime girer. Dört alandan üçünde en az 15 / 20 / 6 / 20 CP olan aday İngilizce seçim mülakatıyla da girebilir; bölümün kendi sayfası davet için ayrıca üniversiteden 'yılın en iyi %10'unda' belgesi istiyor (mülakat alanına bak). En az 3 yıllık, 180 ECTS'lik lisans gerekiyor."
         },
         "gpa": {
           "note": "Asgari not yok ama sıralamada en çok ağırlık nottaki: 190 puanın 70'i lisans notundan, kalanı teorik (20), pratik (50), bilgisayar müh. (10) ve matematik (40) kredilerinden."
         },
         "portal": "KIT başvuru portalı (doğrudan)",
-        "interview": "Dört kredi alanından birinde eksik varsa (diğer üçünde asgari kredi tutuyorsa) seçime İngilizce uygunluk mülakatıyla girilebilir; istisnai durumda Zoom."
+        "interview": "Dört kredi alanından birinde eksik varsa (diğer üçünde asgari kredi tutuyorsa) seçime İngilizce uygunluk mülakatıyla girilebilir; istisnai durumda Zoom. Kaynaklar çelişiyor: program sayfası (sle.kit.edu) yalnızca kredi şartını yazıyor; bölümün kendi sayfası (informatik.kit.edu, 2 Kasım 2026) davet için ek olarak üniversiteden 'yılın en iyi %10'unda' olduğuna dair belge istiyor. Seçim yönetmeliği okunmadı; güvenli tarafta kalıp belgeyi gerekli say. Mülakat 0–60 puan, 30'un altı başarısız."
       },
       "quota": "Yılda 100 kişi (kontenjanlı, sıralamayla)",
       "notes": "Tamamen İngilizce program. Zorunlu ders yok; dokuz uzmanlık alanından ikisi seçiliyor (veri bilimi, kriptografi ve güvenlik, robotik, insan merkezli makine zekâsı …). KIT'in Almanca 'Informatik M.Sc.' programı ayrıdır.",

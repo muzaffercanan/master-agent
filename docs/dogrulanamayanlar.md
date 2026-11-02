@@ -31,6 +31,145 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
   - Şu an: `data/rankings/de.json` → `entries[].uniAssist`; tabloda üyeler "+?" olarak görünüyor. Üye olmayanlar "−" ve bu kesin (üye olmayan okul uni-assist kullanamaz).
   - Nereden: her okulun ilgili yüksek lisans programının başvuru sayfası.
 
+## 2 Kasım 2026: Referans mektubu (Soru-Cevap `referans-mektubu`)
+
+- [ ] **Özyeğin, Boğaziçi, Galatasaray, diğer Alman okulları, İtalya ve Avusturya programlarının referans şartı**
+  - Neden: okul kayıtlarında referans bilgisi yok; sayfalar açılmadı.
+  - Şu an: Soru-Cevap tablosunda "kayıtta referans şartı yok; bakılmadı".
+  - Nereden: her programın resmi başvuru sayfası.
+
+- [ ] **Referans sayılarının güncelliği (Bilkent, ODTÜ, Hacettepe, TOBB ETÜ, Sabancı, İTÜ, Koç, Saarland, Goethe MSQ, Bochum)**
+  - Neden: sayılar okul kayıtlarından alındı (`verifiedAt` 26 Eylül ve 24 Ekim 2026); bu soru için sayfalar yeniden açılmadı.
+  - Şu an: Soru-Cevap tablosu ve okul JSON'larındaki `admissionsSummary` / `documents`.
+  - Nereden: okulların resmi başvuru sayfaları.
+
+- [ ] **Türk okullarının Türkçe referans mektubu kabul edip etmediği**
+  - Neden: kayıtlarda yok, bakılmadı.
+  - Şu an: Soru-Cevap cevabı "İngilizce iste" diyor.
+  - Nereden: enstitü başvuru kılavuzları, enstitü sekreterliği.
+
+### Referans mektubunun zamanlaması (Soru-Cevap `referans-ne-zaman`)
+
+- [ ] **Bahar 2026-27 son günleri: Özyeğin 22 Kasım, Sabancı 27 Kasım, Koç 5 Aralık, Boğaziçi 21 Aralık (`kesin`); ODTÜ 19 Aralık, Hacettepe 25 Ocak, İTÜ 26 Ocak (`tahmin`)**
+  - Neden: tarihler okul kayıtlarından; bu soru için resmi sayfalar yeniden açılmadı.
+  - Şu an: okul JSON'larındaki `intakes` ve Soru-Cevap tablosu.
+  - Nereden: her okulun bahar başvuru duyurusu.
+
+- [ ] **Portalların, referans verenin e-postası girilir girilmez hocaya davet yollayıp yollamadığı**
+  - Neden: genel pratik; hiçbir okulun portalına bakılmadı.
+  - Şu an: Soru-Cevap cevabı "çoğu sistem girer girmez davet yollar" diyor.
+  - Nereden: portalların başvuru kılavuzları (uni-assist, Bochum CS portalı, Erasmus Mundus portalları).
+
+- [ ] **Okulların programa özel olmayan (genel) referans mektubunu kabul edip etmediği; Saarland formunun işleyişi**
+  - Neden: bakılmadı.
+  - Şu an: Soru-Cevap cevabı genel mektubu öneriyor, Saarland için ayrı form olduğunu yazıyor.
+  - Nereden: Saarland Informatics Campus başvuru kılavuzu; diğer okulların başvuru sayfaları.
+
+## 1 Kasım 2026: İtalya genişletmesi
+
+### Yeni eklenen İtalyan üniversitelerinin program ayrıntıları
+
+- [ ] **Sapienza – Computer Science MSc şartları, son günleri, ücreti**
+  - Neden: temel kayıt eklendi; program sayfası açılmadı.
+  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var.
+  - Nereden: `corsidilaurea.uniroma1.it/en/corso/2024/29932/home`
+
+- [ ] **PoliTo – Computer Engineering MSc şartları, son günleri, ücreti**
+  - Neden: temel kayıt eklendi; program sayfası açılmadı.
+  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var.
+  - Nereden: `polito.it/en/education/master-of-science-programmes/computer-engineering`; ayrıca PoliTo'nun IYT ortağı olarak özel son günü olabilir.
+
+- [ ] **Padova – Computer Science MSc şartları, son günleri, ücreti**
+  - Neden: temel kayıt eklendi; program sayfası açılmadı.
+  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var; Padova Excellence Scholarship ile ilişkisi var.
+  - Nereden: Padova bando sayfası (İngilizce programlar, 2027-28 çağrısı).
+
+- [ ] **UniPi (Pisa) – Computer Science MSc şartları, son günleri, ücreti, İngilizce oranı**
+  - Neden: temel kayıt eklendi; program sayfası açılmadı. Pisa'nın CS MSc'sinin tamamen İngilizce mi yoksa kısmen İtalyanca mı olduğu bilinmiyor.
+  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var.
+  - Nereden: `di.unipi.it/en/didattica/corsi-di-studio/ms-computer-science`
+
+- [ ] **UniTn (Trento) – Artificial Intelligence Systems MSc şartları, son günleri, ücreti**
+  - Neden: temel kayıt eklendi; program sayfası açılmadı.
+  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var; IYT ortağı.
+  - Nereden: `unitn.it/en/disi/master-degree-programs/artificial-intelligence-systems`
+
+### Rankings/it.json kaynakları
+
+- [ ] **QS CS 2026 sıralarının doğrulanması**
+  - Neden: QS'nin kendi sitesi bot engelliyor; veriler FindAMasters ve arama özetlerinden alındı. PoliMi için 48 mi yoksa 58 mi olduğu çelişkili (findamasters vs arama özeti).
+  - Şu an: `rankings/it.json`'da QS CS: PoliMi=48, Sapienza=71, UniBo=86, PoliTo=92, Pisa=139, Trento=Padova=189.
+  - Nereden: `topuniversities.com/university-subject-rankings/computer-science-information-systems`
+
+- [ ] **PoliTo THE CS 2026 sırası**
+  - Neden: THE CS 2026'da İtalyan okulların listesinde PoliTo görülmedi; sıralama tespit edilemedi.
+  - Şu an: `rankings/it.json`'da PoliTo için the-cs alanı yok.
+  - Nereden: `timeshighereducation.com/world-university-rankings/2026/subject-ranking/computer-science#!/page/0/length/25/locations/IT/sort_by/rank/sort_order/asc/cols/stats`
+
+---
+
+## 2 Kasım 2026: Soru-Cevap araştırması
+
+### Karlsruhe: başvuru belgeleri (`/soru-cevap?s=karlsruhe-belgeler`)
+
+- [ ] **KIT Computer Science: mülakat davetinde "yılın en iyi %10'u" belgesi**
+  - Neden: bölümün kendi sayfası (informatik.kit.edu) davet için üçüncü kredi koşulunun yanında üniversiteden bu belgeyi istiyor; program sayfası (sle.kit.edu) yazmıyor. Seçim yönetmeliği (§5) okunmadı.
+  - Şu an: `data/universities/de/kit.json` → `computer-science.requirements.interview` ve `ects.note` çelişkiyi anlatıyor; Soru-Cevap "güvenme" diyor.
+  - Nereden: KIT Computer Science M.Sc. seçim yönetmeliği (bölüm sayfasındaki "selection regulations" bağlantısı) veya admissions@informatik.kit.edu.
+- [ ] **Özyeğin belgelerinde İngilizcenin tek öğretim dili olduğunun yazması**
+  - Neden: Özyeğin diploması, transkripti ve Diploma Supplement'ı bu oturumda görülmedi. KIT sınavsız kabul için bu cümlenin belgenin üstünde açıkça yazmasını istiyor.
+  - Şu an: Soru-Cevap "kendi belgelerine bak" diyor; `kit.json`'da `moiAccepted: true`.
+  - Nereden: Özyeğin Öğrenci İşleri (diploma, transkript, Diploma Supplement örneği).
+- [ ] **KIT başvuru portalındaki yükleme alanları**
+  - Neden: portal açılmadı (CS ve CDS için 1 Aralık 2026'da açılıyor). Liste KIT'in genel başvuru sayfası ve SSS'sinden.
+  - Şu an: Soru-Cevap'ta belge tablosu bu sayfalara dayanıyor.
+  - Nereden: portal açılınca yükleme adımları.
+- [ ] **Veri Bilimi (CDS) için GRE**
+  - Neden: program sayfası GRE'yi hiç anmıyor; "gerekmez" sonucu sessizliğe dayanıyor. Seçim ve kabul yönetmeliği PDF'i okunmadı.
+  - Şu an: `kit.json` → `computational-and-data-science.requirements`'ta GRE alanı yok; Soru-Cevap "sayfada geçmiyor" diyor.
+  - Nereden: CDS zugangssatzung (kabul yönetmeliği) veya International Students Office.
+- [ ] **Referans ve niyet mektubu (CS ve CDS)**
+  - Neden: iki program sayfası da istemiyor, ama KIT'in genel sayfası "bazı programlarda" ek belge isteneceğini söylüyor; yönetmelikler okunmadı.
+  - Şu an: Soru-Cevap "program sayfalarında geçmiyor" diyor.
+  - Nereden: seçim ve kabul yönetmelikleri.
+- [ ] **Türkiye'nin Lizbon Tanıma Sözleşmesi tarafı olması (CS'de GRE muafiyeti)**
+  - Neden: program sayfası Avrupa Konseyi'nin imza listesine bağlanıyor; liste bu soru için açılmadı. Kayıt zaten bunu yazıyor.
+  - Şu an: `kit.json` → `computer-science.requirements.gre.note`.
+  - Nereden: https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=165
+- [ ] **Onaylı (noterli) kopya gerekip gerekmediği ve apostil**
+  - Neden: SSS ve başvuru sayfası "sade kopya yeterli" diyor; KIT'in belge doğrulama sayfası (sle.kit.edu/english/vorstudium/3930.php) hangi belgelerde onaylı kopya istendiğini yazmıyor. Apostil hiçbir sayfada geçmiyor.
+  - Şu an: Soru-Cevap "istenmiyor, orijinaller kayıtta" diyor.
+  - Nereden: International Students Office; kabul mektubundaki belge listesi.
+- [ ] **Kayıt belgeleri listesi (pasaport, fotoğraf, sigorta, ödeme dekontu)**
+  - Neden: KIT'in genel SSS sayfasından; sayfa eski bölümler içeriyor.
+  - Şu an: Soru-Cevap'ta "kabulden sonra" bölümü.
+  - Nereden: kabul mektubu ve KIT kayıt sayfası.
+
+### Karlsruhe: elindeki belgeler geçer mi (`/soru-cevap?s=karlsruhe-belge-gecerlilik`)
+
+- [ ] **KIT e-Devlet barkodlu belgeyi ve ÖSYM çıktısını asıl belge sayar mı?**
+  - Neden: KIT'in hiçbir sayfasında e-Devlet barkodu, ÖSYM kontrol kodu veya elektronik belge geçmiyor. Başvuruda "sade kopya yeterli" kuralından çıkarım yapıldı.
+  - Şu an: Soru-Cevap "sorun beklemiyorum, bu benim yorumum" diyor.
+  - Nereden: KIT International Students Office'e e-posta; kayıt sırasında belge kontrolü.
+- [ ] **Özyeğin transkriptinde ECTS, imza ve mühür**
+  - Neden: PDF'in metni ve gömülü görselleri okundu; sayfalar görüntüye çevrilemedi. "Kredi" sütunu ECTS demiyor (toplam 240). Yalnızca okul logosu görseli var; vektör imza/mühür olup olmadığı bilinmiyor.
+  - Şu an: Soru-Cevap kullanıcıya "dosyaya kendin bak, Özyeğin'den İngilizce/ECTS'li/imzalı sürüm iste" diyor.
+  - Nereden: Özyeğin Öğrenci İşleri; İngilizce transkript ve Diploma Supplement.
+- [ ] **"Programın Öğrenim Dili: İngilizce" ifadesi KIT'in "tek öğretim dili" şartını karşılar mı?**
+  - Neden: KIT şartı "sole language of instruction and examination" diyor ve bunun Diploma Supplement, transkript veya diplomada açıkça yazmasını istiyor. Transkriptte yalnızca "öğrenim dili İngilizce" yazıyor; ayrı bir MOI mektubunun sayılıp sayılmadığı yazmıyor.
+  - Şu an: Soru-Cevap "bilmiyorum, KIT'e sor veya IELTS/TOEFL planla" diyor; `kit.json`'da `moiAccepted: true`.
+  - Nereden: KIT International Students Office; kabul komitesi.
+- [ ] **Yeminli çeviri: Türkiye'de mi Almanya'da mı yemin etmiş tercüman?**
+  - Neden: KIT "sworn translator" yazıyor, nerede yemin ettiğini yazmıyor.
+  - Şu an: Soru-Cevap "KIT yazmıyor" diyor.
+  - Nereden: KIT International Students Office SSS'si veya e-posta.
+- [ ] **Portalın lise belgesini (HZB) yüksek lisansta zorunlu tutup tutmadığı**
+  - Neden: bilgi yalnızca İnşaat Mühendisliği bölümünün portal rehberinden ("HZB yoksa MZB yükle"); portal açılmadı.
+  - Şu an: Soru-Cevap "çıkarsa yüklersin" diyor.
+  - Nereden: portal açılınca (1 Aralık 2026).
+
+---
+
 ## 30 Ekim 2026: Soru-Cevap araştırması
 
 ### İstanbul: yurt ve burs (`/soru-cevap?s=istanbul-yurt-burs`)

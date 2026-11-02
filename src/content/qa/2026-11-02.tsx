@@ -1,0 +1,453 @@
+// Questions asked on 2 Nov 2026. Reference counts come from the school records in data/ (their
+// verifiedAt dates are in the table); the pages in `sources` were not reopened for the two
+// reference-letter answers. The KIT answer (karlsruhe-belgeler) was read from the KIT pages on 2 Nov.
+import { Link } from "react-router-dom";
+import type { QaEntry } from "./index";
+import { P, U } from "./links";
+
+/** How a row was checked: official page read in full, or not confirmed. */
+function Src({ k }: { k: "resmi" | "yok" }) {
+  if (k === "resmi") return <span className="pill kesin" title="Resmi sayfa okundu">resmi</span>;
+  return <span className="pill na" title="Resmi kaynaktan teyit edilemedi">doğrulanamadı</span>;
+}
+
+const MAIL_NOT_FINAL = `Başvuracağım programların listesini henüz kesinleştirmedim: [Türkiye'de bahar 2027 ve güz 2027-28'e, ] Almanya, İtalya ve Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri alanındaki yüksek lisans programlarına bakıyorum. Liste netleşince programları ve son tarihlerini tek bir e-postada göndereceğim. Şimdilik mektubu yazıp yazamayacağınızı öğrenmek ve ekteki belgeleri size ulaştırmak istedim. [Bahar 2027'ye de başvurursam ilk son tarihler Aralık başında olacak.]`;
+
+const MAIL_SEFER = `Konu: Yüksek lisans başvurularım için referans mektubu rica
+
+Merhaba Emre Hocam,
+
+Umarım iyisinizdir. Temmuz'da mezun oldum; şu an [şirket] bünyesinde backend developer olarak çalışıyorum ve yüksek lisans başvurularına hazırlanıyorum (Türkiye, Almanya ve İtalya/Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri alanındaki programlar).
+
+Bitirme projemde sizinle çalışmak benim için çok öğretici oldu. Başvurularım için sizden bir referans mektubu rica etmek istiyorum. Güçlü bir mektup yazabileceğinizi düşünüyorsanız çok memnun olurum; uygun değilse de anlayışla karşılarım.
+
+Size kolaylık olsun diye ekte gönderiyorum: CV'm, transkriptim, bitirme projesinin raporu ve başvuracağım programların tablosu (son tarihler ve mektubun nasıl yükleneceği). İlk son tarihler Ocak başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim. Çoğu portal size e-postayla bir yükleme bağlantısı gönderecek, önceden haberiniz olsun istedim.
+
+İsterseniz yüz yüze de anlatırım. Zaman ayırdığınız için şimdiden çok teşekkür ederim.
+
+Saygılarımla,
+[Ad Soyad]
+[Telefon]`;
+
+const MAIL_OTHER = `Konu: Yüksek lisans başvurusu için referans mektubu ricası
+
+Sayın [Unvan Ad Soyad],
+
+Sizden [dönem] döneminde [ders adı] dersini aldım ([not]) ve dersin [proje / ödev / sunum] kısmında [ne yaptığını bir cümleyle yaz] üzerinde çalıştım. Temmuz'da mezun oldum; şu an backend developer olarak çalışıyorum ve yüksek lisans başvurularına hazırlanıyorum (Türkiye, Almanya ve İtalya/Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri programları).
+
+Başvurularım için akademik bir referans mektubu istiyorum. Beni yeterince tanıdığınızı ve güçlü bir mektup yazabileceğinizi düşünüyorsanız çok memnun olurum; uygun değilse, lütfen çekinmeden söyleyin.
+
+Ekte CV'm, transkriptim, program tablom ve sizi hatırlatması için bir sayfalık kısa bir not var (derste ve projede neler yaptığım). İlk son tarihler Ocak başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim. Çoğu portal size e-postayla yükleme bağlantısı gönderecek.
+
+Vaktiniz için şimdiden teşekkür ederim.
+
+Saygılarımla,
+[Ad Soyad]`;
+
+const yes = <b className="qa-yes">Evet</b>;
+const maybe = (t: string) => <b className="qa-maybe">{t}</b>;
+const no = (t: string) => <b className="qa-no">{t}</b>;
+
+export const QA_2026_11_02: QaEntry[] = [
+  {
+    id: "karlsruhe-belge-gecerlilik",
+    q: "Elimdeki belgeler (e-Devlet barkodlu üniversite mezuniyet belgesi, Özyeğin transkripti, MEB lise mezuniyet belgesi, ÖSYM'den alınan YKS puan ve yerleştirme belgeleri) Karlsruhe'de geçer mi?",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-02",
+    checked: "2026-11-02",
+    short:
+      "Mezun belgesiyle transkript KIT'in istediği belgeler; e-Devlet barkodu sorun olmaz, ama ikisi de Türkçe: İngilizce sürümünü Özyeğin'den iste, yoksa yeminli çeviri yaptır. Transkriptte ECTS ve imza/mühür görünmüyor. Lise belgesi, YKS puanı ve yerleştirme belgesi yüksek lisans için istenmiyor.",
+    body: () => (
+      <>
+        <p>
+          KIT'in sayfaları e-Devlet barkodlu belge veya ÖSYM çıktısı hakkında <b>hiçbir şey yazmıyor</b>; ne kabul ne ret. Yazdığı kural şu: başvuruda sade kopya (PDF tarama) yeterli, noter onayı istemiyor, asıl belgeler kayıtta gösteriliyor. Barkodlu belgeler Türkiye'de ıslak imzalı belgeyle eşdeğer ve çevrimiçi doğrulanıyor; bu yüzden başvuruda sorun beklemiyorum, ama bu KIT'in yazdığı değil, benim yorumum.
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Belge</th><th>KIT'e yüklenir mi?</th><th>Dikkat</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mezun belgesi (YÖK, e-Devlet barkodlu)</td>
+                <td>{yes}. KIT'in istediği "lisans diploması / mezuniyet belgesi" yerine geçer.</td>
+                <td>Türkçe; yeminli çeviri gerekir (aşağıya bak). Üzerinde program adı "(İngilizce)" ve not 2,75 / 4 yazıyor.</td>
+              </tr>
+              <tr>
+                <td>Özyeğin transkripti (14 Eylül 2026, 3 sayfa)</td>
+                <td>{yes}, ama eksikleriyle.</td>
+                <td>
+                  Türkçe. "Kredi" sütunu ECTS demiyor (toplam 240, ECTS ile uyumlu ama yazmıyor). Metin "imza ve mühürle geçerlidir" diyor; PDF'te yalnızca okul logosu var, imza veya mühür görmedim. Not sistemi açıklaması yok.
+                </td>
+              </tr>
+              <tr>
+                <td>Lise mezuniyet belgesi (MEB, barkodlu)</td>
+                <td>{maybe("Yüksek lisans için istenmiyor")}</td>
+                <td>Portalda "Entry qualification (HZB)" alanı var; çıkarsa yüklersin, o zaman çevirt.</td>
+              </tr>
+              <tr>
+                <td>YKS yerleştirme sonucu, YKS puan belgesi</td>
+                <td>{no("Gerekmiyor")}</td>
+                <td>KIT'in yüksek lisans listesinde yok. Yüklemene gerek yok.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Asıl sorun: dil ve eksikler</h3>
+        <ul>
+          <li>
+            <b>Çeviri.</b> KIT, belge Almanca veya İngilizce değilse yeminli tercüman çevirisi istiyor. İki ana belgen Türkçe. <b>Özyeğin'den İngilizce transkript ve İngilizce mezuniyet belgesi/diploma iste</b>: üniversitenin kendi düzenlediği İngilizce belge çeviri gerektirmez. Vermezlerse yeminli çeviri yaptır.
+          </li>
+          <li>
+            <b>ECTS.</b> KIT kredi alanlarını sayıyor. Transkriptte "ECTS" açıkça yazsın; olmazsa Diploma Supplement iste. Özyeğin'in Diploma Supplement verip vermediğini bilmiyorum.
+          </li>
+          <li>
+            <b>İmza ve mühür.</b> Transkriptin kendisi bunu geçerlilik şartı yazıyor. Dosyayı kendi gözünle aç; imza ve mühür yoksa Özyeğin'den imzalı ve mühürlü (veya barkodlu) sürüm al.
+          </li>
+          <li>
+            <b>Not sistemi.</b> KIT, transkriptte not sistemi açıklaması yoksa okuldan resmi açıklama istiyor (en yüksek not ve geçme notu). Mezun belgesindeki "2,75 / 4" ölçeği gösteriyor ama açıklama yerine geçmez.
+          </li>
+          <li>
+            <b>İngilizce kanıtı.</b> Transkriptte "Programın Öğrenim Dili: İngilizce", mezun belgesinde program adında "(İngilizce)" yazıyor. KIT ise İngilizcenin <i>tek</i> öğretim ve sınav dili olduğunun Diploma Supplement, transkript veya diplomada açıkça yazmasını istiyor. "Öğrenim dili İngilizce" cümlesinin yeterli sayılıp sayılmayacağını bilmiyorum; transkriptte Türk Dili ve Edebiyatı, Atatürk İlkeleri gibi dersler var ve bunların hangi dilde verildiğini bilmiyorum. Emin olmak için KIT'in International Students Office'ine sor; ya da IELTS 6,5 / TOEFL 90 planla (belge kayıt süresi sonuna kadar yetişse yeter).
+          </li>
+        </ul>
+
+        <h3>Setten eksik olanlar</h3>
+        <ul>
+          <li><b>Ders içerikleri</b> (syllabus veya Modulhandbuch): KIT zorunlu dersler için istiyor. Özyeğin bölüm sayfasından veya hocalardan derle.</li>
+          <li>Diploma Supplement (varsa).</li>
+          <li>Çeviriler (ancak İngilizce sürümleri alamazsan).</li>
+        </ul>
+
+        <h3>Kayıtta (kabulden sonra)</h3>
+        <p>
+          KIT kayıtta "orijinal" belge istiyor. Barkodlu belgenin renkli çıktısını, Özyeğin'in imzalı ve mühürlü transkriptini ve varsa diplomanı getir. KIT'in barkodlu belgeyi asıl sayıp saymadığı yazmıyor; başvurmadan önce sormak, kabulden sonra belge peşinde koşmaktan ucuz.
+        </p>
+      </>
+    ),
+    unverified: [
+      "KIT'in e-Devlet barkodlu belgeyi ve ÖSYM çıktısını asıl belge sayıp saymadığı: hiçbir sayfada geçmiyor. 'Sorun beklemiyorum' benim yorumum.",
+      "PDF'lerin metnini ve gömülü görsellerini çıkardım; sayfaları görüntüye çeviremedim. Transkriptte yalnızca okul logosu görseli var; vektör olarak çizilmiş bir imza veya mühür olabilir. Dosyaya kendin bak.",
+      "Özyeğin'in 'Kredi' sütununun ECTS olduğu: toplam 240 buna işaret ediyor ama belgede yazmıyor. Özyeğin'in İngilizce transkript ve Diploma Supplement verip vermediği de bilinmiyor.",
+      "'Öğrenim dili İngilizce' ifadesinin KIT'in 'tek öğretim dili' şartını karşılayıp karşılamadığı. Ayrı bir öğretim dili yazısının (MOI letter) sayılıp sayılmadığı da; KIT yalnızca Diploma Supplement, transkript ve diplomayı sayıyor.",
+      "Yeminli çevirinin Türkiye'de mi Almanya'da mı yemin etmiş tercümandan olması gerektiği: KIT yazmıyor.",
+      "Portalın lise belgesini (HZB) yüksek lisans başvurusunda zorunlu tutup tutmadığı: bilgi yalnızca İnşaat Mühendisliği bölümünün yardım sayfasından; portal açılmadı.",
+    ],
+    sources: [
+      { label: "KIT International – Application for Master Studies", url: "https://www.intl.kit.edu/istudies/9074.php" },
+      { label: "KIT International – FAQ (kopya, çeviri, kayıt)", url: "https://www.intl.kit.edu/istudies/7392.php" },
+      { label: "KIT Computer Science M.Sc. (İngilizce kanıtı)", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "KIT İnşaat, Geo ve Çevre Bilimleri bölümü – başvuru portalı rehberi (HZB/MZB; bölüm düzeyinde)", url: "https://www.bgu.kit.edu/english/4396.php" },
+    ],
+  },
+  {
+    id: "karlsruhe-belgeler",
+    q: "Karlsruhe'de bilgisayar bilimleri veya veri bilimi yüksek lisansına başvurmak için hangi belgeler gerekecek?",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-02",
+    checked: "2026-11-02",
+    short:
+      "Karlsruhe'yi KIT olarak aldım. Başvuru KIT'in kendi online portalından (uni-assist yok), belgeler PDF yüklenir, noter onayı istenmiyor. Her iki program için: lisans diploması, kredili transkript, varsa Diploma Supplement, zorunlu dersler için ders içerikleri ve İngilizce kanıtı. Türk lisansıyla GRE yok; referans ve niyet mektubu program sayfalarında geçmiyor.",
+    body: () => (
+      <>
+        <p className="callout">
+          <b>Hangi Karlsruhe?</b> KIT (Karlsruher Institut für Technologie) aldım; kayıtlarda Karlsruhe'den yalnızca o var ve iki İngilizce programı sana uyuyor: <P k="kit/computer-science" /> ve <P k="kit/computational-and-data-science" />. Hochschule Karlsruhe'yi (HKA) kastettiysen söyle; o ayrı bir okul ve uygulamada yok.
+        </p>
+
+        <h3>Başvuruda yüklenecekler</h3>
+        <p>Belge listesi iki program için aynı; farklı olan yer satırda yazıyor. Başvuru <U id="kit" /> portalından, belgeler PDF; postayla kopya gönderilmiyor.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Belge</th><th>Ne istiyor</th><th>Kaynak</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Lisans diploması</td><td>Orijinal dilinde ve resmi çevirisiyle. Henüz mezun değilsen öğrenci belgesi ve beklenen mezuniyet tarihi yeterli; sen Temmuz'da mezun oldun.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Transkript</td><td>Tüm dersler, içerik ve kapsam bilgisiyle (kredi veya haftalık saat), orijinal dilinde ve resmi çevirisiyle. Transkriptte not sistemi açıklaması yoksa okuldan resmi açıklama ver: en yüksek not ve mezuniyet için asgari not. Genel not belgesi alamazsan transkript yeter; KIT ortalamayı kendisi hesaplıyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Diploma Supplement</td><td>Okul veriyorsa ekle.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Ders içerikleri</td><td>Program sayfasında sayılan zorunlu dersler için kapsamlı ders içerikleri (Modulhandbuch gibi). Komite dersleri kredi alanlarına kendisi yerleştiriyor; içerikler eşleşmeyi belirliyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>İngilizce kanıtı</td><td>Aşağıda.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>GRE / GATE</td><td>Bilgisayar Bilimleri: lisansı Avrupa Yükseköğretim Alanı veya Lizbon Sözleşmesi ülkelerinden alanlar muaf, Türk lisansıyla gerekmez. Veri Bilimi sayfası GRE'yi hiç anmıyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Referans, niyet mektubu, CV</td><td>İki program sayfasında da yok. KIT'in genel sayfası bazı programlarda niyet veya referans mektubu istendiğini söylüyor; SSS'de CV ile niyet mektubu "isteğe bağlı".</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Staj belgesi</td><td>Yalnızca bazı programlarda; iki sayfada da geçmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>APS belgesi</td><td>Yalnızca Çin, Vietnam ve Hindistan başvurularında. Türkiye'den gerekmez.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Noter onayı, apostil</td><td>İstenmiyor: sade kopya ve çevirinin sade kopyası yeterli. Orijinaller kayıtta gösteriliyor. Apostil hiçbir sayfada geçmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Çeviri</td><td>Belge Almanca veya İngilizce değilse yeminli tercüman çevirisi; yüklenen, çevirinin taramasıdır. İngilizce düzenlenmiş belgeyi çevirmene vermen gerekmez.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Pasaport, kimlik</td><td>Başvuru sayfalarında geçmiyor. Kayıtta pasaport ve öğrenci vizesi lazım.</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>İngilizce kanıtı</h3>
+        <ul>
+          <li>
+            <b>Sınav gerekmeyen yol:</b> lisans, İngilizceyi <i>tek</i> öğretim ve sınav dili olarak yaptıysa ve bu <b>Diploma Supplement'ta, transkriptte veya diplomada açıkça yazıyorsa</b> ayrı sınav yok. Özyeğin'in kendi İngilizce muafiyet kuralı KIT için geçerli değil; KIT belgenin üstündeki cümleye bakıyor. Özyeğin belgelerinde böyle bir cümle olup olmadığını görmedim, kendi belgelerine bak.
+          </li>
+          <li>
+            <b>Sınavla:</b> IELTS en az 6,5 ve hiçbir bölüm 5,5'in altında değil; TOEFL iBT 90; Cambridge B2 First, C1, C2; UNIcert II; PTE Academic 58,5 (bölüm asgarileri sayfada); TOEIC. Sınavların süresi dolmuş sayılmıyor. İlgili ayrıntılar için <Link to="/soru-cevap?s=ielts-muafiyet">IELTS muafiyeti</Link> ve <Link to="/soru-cevap?s=toefl-mi">TOEFL mı IELTS mi</Link> cevaplarına bak.
+          </li>
+          <li>
+            <b>Zaman:</b> Sayfalar belgenin tercihen başvuruda, en geç kayıt süresi sonunda verilmesini istiyor. Belge başvuru gününe yetişmezse, İngilizce bildiğini geçici olarak gösterirsen kabul edilebilirsin; asıl belge kabul mektubundaki kayıt tarihine kadar gelmeli. Gerekçeli uzatma, ders dönemi başlamadan bir güne kadar.
+          </li>
+        </ul>
+
+        <h3>Başvurmadan önce kontrol et</h3>
+        <ul>
+          <li>
+            <b>Bilgisayar Bilimleri, kredi alanları.</b> Doğrudan seçime girmek için kuramsal bilgisayar bilimi 15, uygulamalı bilgisayar bilimi 30, bilgisayar mühendisliği 8 ve matematik 25 kredi lazım. Ders içeriklerin bu alanlara nasıl yerleşecek diye transkriptini önceden bölüme gönderebilirsin: sayfa, doğrudan kabul için yeterli olup olmadığını öğrenmek üzere güncel transkriptle <code>admissions@informatik.kit.edu</code> adresine yazmanı öneriyor.
+          </li>
+          <li>
+            <b>Mülakat yolu.</b> Bir alanda eksik varsa (diğer üçünde 15 / 20 / 6 / 20 kredi) İngilizce mülakat var. Burada iki KIT sayfası çelişiyor: program sayfası yalnızca kredi şartını yazıyor; bölümün kendi sayfası davet için ayrıca <b>üniversiteden "yılın en iyi %10'unda" belgesi</b> istiyor. GNO'n 2,75; bu belgeyi alabileceğini bilmediğim için mülakat yoluna güvenme, dört alanı doldurmaya bak.
+          </li>
+          <li>
+            <b>Veri Bilimi (CDS), kredi şartı.</b> Temel matematikten 20, ayrıca üç alandan birinde 40 ve diğer ikisinde 12'şer kredi (uygulamalı matematik; bilgisayar bilimi; doğa, mühendislik veya iktisat bilimi). En az 6 kredilik bitirme tezi. CS mezunu için asıl risk üçüncü alanda (doğa, mühendislik veya iktisat) 12 krediye ulaşmak. 12 krediye kadar eksik şartlı kabulle telafi edilebilir, ama hak değil, komisyon takdiri.
+          </li>
+        </ul>
+
+        <h3>Son günler</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Program</th><th>Yaz 2027</th><th>Kış 2027-28</th><th>Tarih</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><P k="kit/computer-science">Bilgisayar Bilimleri</P></td><td className="num">Portal 1 Ara 2026; son gün 15 Oca 2027</td><td className="num">15 Haz 2027</td><td><span className="pill kesin">kesin</span></td></tr>
+              <tr><td><P k="kit/computational-and-data-science">Veri Bilimi (CDS)</P></td><td className="num">Portal 1 Ara 2026; AB dışı son gün 15 Oca 2027</td><td className="num">AB dışı 15 Tem 2027</td><td><span className="pill kesin">kesin</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Kabulden sonra, kayıtta</h3>
+        <p>
+          Bunlar başvuruda değil, kabul mektubundan sonra lazım; ama baştan bil ki çeviri ve belgeler zamanında hazır olsun. Kabul mektubundaki liste bağlayıcıdır.
+        </p>
+        <ul>
+          <li>Kabul mektubu ve doldurulmuş kayıt formu.</li>
+          <li><b>Orijinal diploma ve transkript, orijinal resmi çevirileriyle.</b> KIT'in SSS'sine göre bunlar olmadan kayıt yapılamıyor.</li>
+          <li>Pasaport ve öğrenci vizesi veya oturum izni; bir vesikalık fotoğraf.</li>
+          <li>Sağlık sigortası kanıtı veya zorunlu sigortadan muafiyet.</li>
+          <li>Dönem katkı payı ödeme dekontu. Kayıttaki rakamlar: 184 € katkı payı ve AB dışı için 1.500 € eyalet ücreti.</li>
+          <li>Başvuruda yüklemediysen İngilizce belgenin aslı.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "Özyeğin diploması ve transkriptinde İngilizcenin tek öğretim dili olduğunun yazıp yazmadığı ve Özyeğin'in Diploma Supplement verip vermediği. Belgelerin kendisi görülmedi.",
+      "Başvuru portalının kendisi açılmadı (Bilgisayar Bilimleri ve Veri Bilimi portalı 1 Aralık 2026'da açılıyor). Portaldaki yükleme alanları bu sayfalardaki listeden farklı olabilir.",
+      "KIT'in seçim ve kabul yönetmelikleri (PDF) okunmadı. Referans veya niyet mektubunun istenmediği, program sayfalarının sessizliğinden çıkarıldı. Veri Bilimi sayfası GRE'yi anmıyor; 'gerekmez' sonucu bu sessizliğe dayanıyor.",
+      "Bilgisayar Bilimleri mülakat davetinde 'yılın en iyi %10'u' belgesi: yalnızca bölümün sayfasında yazıyor, program sayfasında yok. Yönetmeliğin ilgili maddesi okunmadı.",
+      "Türkiye'nin Lizbon Tanıma Sözleşmesi tarafı olması (GRE muafiyeti): program sayfası Avrupa Konseyi listesine bağlanıyor, o liste bu soru için açılmadı. Uygulamadaki okul kaydı zaten bunu yazıyor.",
+      "Onaylı kopya: KIT'in 'belge doğrulama' sayfası hangi belgelerde onaylı kopya istendiğini yazmıyor, yalnızca onayın nasıl olması gerektiğini anlatıyor. 'Sade kopya yeterli' bilgisi SSS ve başvuru sayfasından geliyor.",
+      "Kayıt belgeleri (pasaport, fotoğraf, sigorta, ödeme) KIT'in genel SSS sayfasından; sayfaların bazı bölümleri eski (başvuru sayfası eyalet ücretini hâlâ 2017/18 kış dönemindeki haliyle anıyor). Güncel liste kabul mektubunda.",
+    ],
+    sources: [
+      { label: "KIT International – Application for Master Studies", url: "https://www.intl.kit.edu/istudies/9074.php" },
+      { label: "KIT International – FAQ", url: "https://www.intl.kit.edu/istudies/7392.php" },
+      { label: "KIT Computer Science M.Sc. (program sayfası)", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "KIT Computational and Data Science M.Sc. (program sayfası)", url: "https://www.sle.kit.edu/english/vorstudium/master-computational-data-science.php" },
+      { label: "KIT Informatik – Admission Master Computer Science", url: "https://www.informatik.kit.edu/english/14346.php" },
+    ],
+  },
+  {
+    id: "referans-mektubu",
+    q: "Bazı üniversiteler hocalardan referans mektubu istiyor. Birkaç hocamdan almak istiyorum: biri bitirme projemi yaptığım Emre Sefer, diğerine karar veremedim. Nasıl bir referans mektubu almalıyım, istemek için nasıl bir mail atmalıyım?",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-02",
+    checked: "2026-09-26",
+    short:
+      "Referans şartı kayıtlı programların çoğu 2 referans istiyor; 3 hoca ayarla: Emre Sefer ana referans, ikincisi senin notunun ve katılımının iyi olduğu, Sefer'den farklı alandan bir hoca, üçüncüsü yedek. Mektup 'iyi öğrenci' demekle kalmasın, somut örnek içersin. Ocak başı son günler için hocalara bu hafta yaz, mektubu Aralık ortasına iste.",
+    body: () => (
+      <>
+        <h3>Programlar kaç referans istiyor?</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Okul / program</th><th>Referans şartı</th><th>Kayıt tarihi</th></tr>
+            </thead>
+            <tbody>
+              <tr className="qa-group"><td colSpan={3}>Türkiye</td></tr>
+              <tr><td><U id="bilkent" /></td><td>2 referans, niyet mektubu</td><td className="num">26 Eyl</td></tr>
+              <tr><td><U id="odtu" /></td><td>2 referans, niyet mektubu</td><td className="num">26 Eyl</td></tr>
+              <tr><td><U id="hacettepe" /></td><td>Bilgisayar Müh. (İngilizce): 2 referans</td><td className="num">26 Eyl</td></tr>
+              <tr><td><U id="tobb" /></td><td>2 referans, niyet mektubu</td><td className="num">26 Eyl</td></tr>
+              <tr><td><U id="sabanci" /></td><td>2 referans, niyet mektubu</td><td className="num">26 Eyl</td></tr>
+              <tr><td><U id="itu" /></td><td>En az 2 referans, <b>biri akademik</b></td><td className="num">26 Eyl</td></tr>
+              <tr><td><U id="koc" /></td><td>En az 2 referans</td><td className="num">24 Eki</td></tr>
+              <tr><td><U id="ozu" />, <U id="boun" />, <U id="gsu" /></td><td>Kayıtta referans şartı yok; bakılmadı</td><td className="num">—</td></tr>
+              <tr className="qa-group"><td colSpan={3}>Almanya</td></tr>
+              <tr><td><U id="saarland" /></td><td>2 referans; <b>formu referans veren dolduruyor</b></td><td className="num">24 Eki</td></tr>
+              <tr><td><U id="goethe" /> (MSQ)</td><td>Değerlendirme (referans) mektupları; ilgili turun son gününe kadar</td><td className="num">24 Eki</td></tr>
+              <tr><td><U id="bochum" /></td><td>İki öğretim üyesinin <b>kurumsal e-posta adresi</b> (tavsiye için)</td><td className="num">24 Eki</td></tr>
+              <tr><td>Diğer Alman okulları, İtalya, Avusturya</td><td>Kayıtlarda referans şartı yok; bakılmadı</td><td className="num">—</td></tr>
+              <tr className="qa-group"><td colSpan={3}>Burslar</td></tr>
+              <tr><td><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link></td><td>Genelde 2 referans; bazı programlarda "akademik" diye yazıyor. Çoğunda hocaya portaldan yükleme bağlantısı gidiyor.</td><td className="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="hint">
+          Kayıt tarihi, uygulamadaki okul kaydının <code>verifiedAt</code> değeridir; bu soru için resmi sayfaları yeniden açmadım.
+        </p>
+        <p className="callout">
+          <b>Kabul mektubu referans mektubu değildir.</b> İTÜ Bilgisayar Mühendisliği'nde ve Hacettepe'de çalışmak istediğin öğretim üyesinden ayrıca kabul mektubu gerekiyor. Onu kendi hocalarından değil, o okuldaki hocadan alırsın.
+        </p>
+
+        <h3>Kimden almalısın?</h3>
+        <ul>
+          <li>
+            <b>1. Emre Sefer (ana referans).</b> Bitirme danışmanın olduğu için seni çalışırken görmüş. Mektup projeyi, senin payını, ne kadar bağımsız çalıştığını ve ne zorluk aştığını yazabilir. Bu, en güçlü mektup olacak.
+          </li>
+          <li>
+            <b>2. İkinci hoca.</b> Sırayla şunlara bak:
+            <ul>
+              <li><b>Seni adınla tanıyan:</b> ofis saatine gelmişsindir, ders asistanlığı, proje, staj veya ödev sonrası konuşmuşsundur. "Derste vardı" yetmez; hoca üç somut olay yazabilmeli.</li>
+              <li><b>Notun ve performansın iyi olduğu ders.</b> GNO'n 2,75, yani transkript tek başına seni yeterince anlatmıyor. İlgili bir derste iyi not alıp ödevde ya da projede öne çıkmış olman, mektupta GNO'nun söylemediğini söyler.</li>
+              <li><b>Sefer'den farklı bir alan.</b> İki mektup aynı projeyi anlatırsa ikincisi fazlalık olur. Başka bir yönünü (örneğin sistemler, yazılım mühendisliği, veritabanı) gören bir hoca mektubu tamamlar.</li>
+              <li><b>Özyeğin'de hâlâ görevde ve kurumsal e-postası olan.</b> Bazı portallar mektubu yalnızca kurumsal adresten kabul ediyor (Bochum gibi).</li>
+              <li><b>Unvan ikinci planda.</b> Seni tanıyan bir doçent, seni hatırlamayan bir profesörden iyi mektup yazar.</li>
+            </ul>
+          </li>
+          <li>
+            <b>3. Yedek.</b> Çalıştığın yerdeki yöneticin mesleki referans olabilir. Akademik referansın yerine geçmez; İTÜ gibi "biri akademik" diyenlerde yalnızca ikinci sıraya girer. Üçüncü bir hoca varsa o daha iyi.
+          </li>
+        </ul>
+        <p>
+          İkinci hocaya karar veremiyorsan şu üç soruyu listendeki her hoca için cevapla: <i>Bu hoca benim hakkımda üç somut şey yazabilir mi? Notum ve katılımım yeterince güçlü muydu? Hâlâ Özyeğin'de mi?</i> Üçüne de "evet" diyebildiğin hoca ikincin olsun. Hiçbiri yoksa yazmadan önce ofis saatine gidip konuş; tanışıklığı bir ziyaret kurar.
+        </p>
+
+        <h3>Nasıl bir mektup?</h3>
+        <ul>
+          <li><b>Somut olsun, genel olmasın.</b> "Çalışkan ve zeki bir öğrenci" her mektupta var. İşe yarayan: hangi derste veya projede tanıdığı, ne yaptığın, hangi sorunu nasıl çözdüğün, grubun neresinde olduğun (ör. "bu yıl tanıdığım en iyi birkaç öğrenciden biri").</li>
+          <li><b>Hocanın bildiği şeyleri yazsın:</b> analitik düşünme, bağımsız çalışma, iletişim, yüksek lisans ve araştırma potansiyeli. Hocanın göremediği bir şeyi (örneğin işteki performansını) yazmasını bekleme.</li>
+          <li><b>GNO'yu hoca açıklamak zorunda değil.</b> Ama notların göstermediği güçlü yönün mektupta varsa ve gerçekse (ör. sonraki yarıyıllarda yükselişin, projedeki üstün çalışman), hocaya bunu hatırlat.</li>
+          <li><b>Dil:</b> programların çoğu İngilizce; mektubu İngilizce iste. Türk okullarının Türkçe mektubu kabul edip etmediği kayıtlarda yok.</li>
+          <li><b>Hoca "taslağı sen hazırla" derse</b> gerçeğe bağlı kal ve hocanın düzeltmesine açık yaz; hoca kendi cümleleriyle düzeltip imzalamalı. Kendin istemeden taslak yazma.</li>
+          <li><b>Portalda "mektubu görmek istiyor musun?" sorusu çıkarsa</b> görmeyeceğini seç. Bu, hocanın çekinmeden yazmasını sağlar ve okul mektubu daha güvenilir sayar.</li>
+        </ul>
+
+        <h3>Ne zaman?</h3>
+        <ul>
+          <li>Bugün 2 Kasım. En erken son günler Ocak başında (Erasmus Mundus burs turları: CYBERSURE 4, CoDaS 5, EDISS 12 Ocak). Hocaları yılbaşı ve final dönemi sıkıştırıyor; <b>bu hafta yaz, mektubun hazır olma tarihi olarak 15 Aralık civarını ver.</b></li>
+          <li>Hocalara bir <b>tablo</b> ver: program, son tarih, mektubun nasıl yükleneceği (portal bağlantısı mı, form mu, kendi gönderdiği PDF mi). Birden fazla programa başvuruyorsan tek e-postada hepsini göster.</li>
+          <li><b>Hatırlatma:</b> son günden 2 hafta ve 1 hafta önce kısa, nazik birer e-posta. Hoca yazınca teşekkür et, sonucu bildir.</li>
+          <li>Hocalar çoğu portalda kendilerine e-postayla gelen bağlantıdan yüklüyor; <b>önceden "e-posta gelecek" diye haber ver</b>, yoksa spam'e düşebilir.</li>
+        </ul>
+
+        <h3>Hocaya e-posta</h3>
+        <p>
+          Üç kural: (1) <b>"Güçlü bir mektup yazabilir misiniz?"</b> diye sor; hocaya nazik bir çıkış verir. Zayıf bir mektup, mektup olmamasından daha kötüdür. (2) Konu satırı açık olsun ve hocanın <b>kurumsal adresine</b> yaz. (3) Ekte tüm belgeleri ver ki hoca sana tek bir soru sormak zorunda kalmasın.
+        </p>
+        <p><b>Emre Sefer için</b> (tanışıklığınız iyi olduğundan daha kısa ve sıcak; "Merhaba Emre Hocam" yerine "Sayın Hocam" da yazabilirsin):</p>
+        <pre className="qa-mail">{MAIL_SEFER}</pre>
+        <p><b>İkinci hoca için</b> (seni nereden tanıdığını hatırlatan kısım önemli):</p>
+        <pre className="qa-mail">{MAIL_OTHER}</pre>
+        <h3>Hocaya vereceğin bir sayfalık not</h3>
+        <ul>
+          <li>Hocanın seni nasıl tanıdığı (ders, dönem, proje, asistanlık) ve aldığın not.</li>
+          <li>Onunla yaptığın en iyi iş: ne yaptın, hangi sonucu aldın (bir iki cümle ve varsa sayı).</li>
+          <li>Mektupta işe yarayacağını düşündüğün iki üç nokta (ör. bağımsız çalışman, zor bir hatayı çözmen, yeni bir araç öğrenmen).</li>
+          <li>Başvuracağın alan ve neden (iki cümle). Niyet mektubu taslağın varsa ekle.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "Özyeğin, Boğaziçi, Galatasaray, diğer Alman okulları, İtalya ve Avusturya programlarının referans şartı uygulamadaki kayıtlarda yok; sayfalar açılmadı.",
+      "Referans sayıları okul kayıtlarından (26 Eylül ve 24 Ekim 2026); bu soru için resmi sayfalar yeniden açılmadı. Hacettepe, Goethe MSQ ve Bochum için sayfa bağlantısı aşağıya eklenmedi.",
+      "Türk okullarının Türkçe referans mektubu kabul edip etmediği.",
+      "Portalın 'mektubu görmek istiyor musun?' sorusunun hangi okulda çıktığı. Erasmus Mundus programlarında referansın nasıl yüklendiği programdan programa değişiyor.",
+      "Mektup içeriği ve zamanlama önerileri genel başvuru pratiğidir, resmi bir kaynağa dayanmaz.",
+    ],
+    sources: [
+      { label: "Bilkent MFBE – Application Requirements", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
+      { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
+      { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/duyuru_ekler/lisansustu/202710/lu-basvurular/tc-vatandasi.php" },
+      { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
+      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/admission-to-graduate-programs" },
+      { label: "Koç GSSE – Application Requirements", url: "https://gsse.ku.edu.tr/en/application/application-requirements/" },
+      { label: "Saarland Informatics Campus – Application Guide", url: "https://sic-playground.cs.uni-saarland.de/en/?p=19117" },
+    ],
+  },
+  {
+    id: "referans-ne-zaman",
+    q: "Master Atlası'nda çok program var ve hangisine başvuracağıma karar vermedim; hangi okulun nasıl bir portalı olduğunu da bilmiyorum. Hocalardan referans mektubunu şimdi mi istemeliyim, başvuru portalları açılınca mı?",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-02",
+    checked: "2026-09-26",
+    short:
+      "Şimdi iste, ama yalnızca \"yazar mısınız?\" kısmını: hocanın evet demesini, belgeleri ve bir tarih sözünü bugün al. Portala hocanın e-postasını girmek ve yükleme bağlantısı, listen netleşince gelir. Bahar 2027'de Türkiye'ye başvuracaksan Sabancı 27 Kasım, Koç 5 Aralık'ta kapanıyor; mektup 3–4 hafta içinde hazır olmalı.",
+    body: () => (
+      <>
+        <p className="callout">
+          <b>Referansın iki parçası var.</b> (1) Hocadan söz almak ve malzemeyi vermek: <b>bunu şimdi yap.</b> (2) Mektubun bir portala girmesi: çoğu portal hocaya kendi bağlantısını e-postayla yollar ve bu, ancak sen hocanın adresini o portala girdikten sonra olur. <b>Bunu listen netleşince yaparsın.</b>
+        </p>
+
+        <h3>Neden şimdi?</h3>
+        <ul>
+          <li><b>Bazı pencereler haftalar içinde kapanıyor.</b> Aşağıdaki tabloda bahar 2027 için Türkiye'nin ilk son günleri 22 Kasım'dan başlıyor. Bu dönemi düşünüyorsan hoca için kalan süre 3–5 hafta.</li>
+          <li><b>Hocalar Aralık sonunda ve yılbaşında sıkışıyor.</b> Uygulamadaki yapılacaklar listesi mektubu son günden en az 4–6 hafta önce istemeyi öneriyor.</li>
+          <li><b>Şimdi sorman bir şeyi taahhüt ettirmez.</b> Hocaya "listem kesin değil, kesinleşince tek e-postada göndereceğim" diyebilirsin. Aynı malzeme (CV, transkript, bitirme raporu) 2 programda da 10 programda da işe yarar.</li>
+          <li><b>Mektup bir kez yazılıp birçok yere gidebilir.</b> Hocaya programa özel olmayan bir sürüm yeterli olduğunu, gerekirse bir cümlelik değişiklik isteyeceğini söyle. Bazı portallar kendi formunu dolduruyor (Saarland); onlar için hoca ayrıca doldurur.</li>
+        </ul>
+
+        <h3>Şimdi yap</h3>
+        <ul>
+          <li>Hocaya kısa bir e-posta: yazıp yazamayacağını sor, belgeleri ekle (CV, transkript, bitirme raporu, bir sayfalık hatırlatma notu), listenin henüz kesin olmadığını dürüstçe yaz.</li>
+          <li>Mektubun hazır olma tarihi için hocayla bir söz al (15 Aralık gibi).</li>
+          <li>Hocaların kurumsal e-posta adreslerini ve unvanlarını bir yere yaz. Portallar bunları ister.</li>
+        </ul>
+        <p>İlk e-postadaki program paragrafını şununla değiştir:</p>
+        <pre className="qa-mail">{MAIL_NOT_FINAL}</pre>
+
+        <h3>Liste netleşince yap</h3>
+        <ul>
+          <li>Hocaya program, son tarih ve mektubun nasıl yükleneceği (portal bağlantısı, form, PDF) tablosunu gönder.</li>
+          <li>Portalda hocanın e-postasını girmeden önce o başvuruyu yapacağından emin ol: çoğu sistem girer girmez hocaya davet yollar. Kullanılmayan bir davet hocaya gereksiz iş çıkarır.</li>
+          <li>Son günden 2 hafta ve 1 hafta önce nazik bir hatırlatma gönder.</li>
+        </ul>
+
+        <h3>Yaklaşan son günler (referans isteyen programlar)</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead>
+              <tr><th>Son gün</th><th>Program</th><th>Dönem</th><th>Tarih</th><th>Referans</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="num">15 Kas 2026</td><td><P k="saarland/computer-science">Saarland CS</P></td><td>Yaz 2027</td><td><span className="pill kesin">kesin</span></td><td>2 referans, formu hoca dolduruyor. 13 gün kaldı; mektup için gerçekçi değil.</td></tr>
+              <tr><td className="num">22 Kas 2026</td><td><U id="ozu" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>Kayıtta referans şartı yok; bak.</td></tr>
+              <tr><td className="num">27 Kas 2026</td><td><U id="sabanci" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>2 referans, niyet mektubu</td></tr>
+              <tr><td className="num">5 Ara 2026</td><td><U id="koc" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>En az 2 referans</td></tr>
+              <tr><td className="num">15 Ara 2026</td><td><P k="bochum/computer-science">Bochum CS</P></td><td>Kış 2027-28</td><td><span className="pill kesin">kesin</span></td><td>İki öğretim üyesinin kurumsal e-postası; portal 1 Kasım'da açıldı.</td></tr>
+              <tr><td className="num">19 Ara 2026</td><td><U id="odtu" /></td><td>Bahar 2026-27</td><td><span className="pill tahmin">tahmin</span></td><td>2 referans</td></tr>
+              <tr><td className="num">21 Ara 2026</td><td><U id="boun" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>Kayıtta referans şartı yok; bak.</td></tr>
+              <tr><td className="num">4–12 Oca 2027</td><td><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link> burs turları</td><td>2027-28</td><td><span className="pill kesin">kesin</span></td><td>Genelde 2 referans; 5 Ocak turunda belgeler ve referanslar 12 Ocak'a kadar.</td></tr>
+              <tr><td className="num">25 Oca 2027</td><td><U id="hacettepe" /></td><td>Bahar 2026-27</td><td><span className="pill tahmin">tahmin</span></td><td>2 referans, ayrıca hocadan kabul mektubu</td></tr>
+              <tr><td className="num">26 Oca 2027</td><td><U id="itu" /></td><td>Bahar 2026-27</td><td><span className="pill tahmin">tahmin</span></td><td>En az 2 referans, biri akademik; Bilgisayar Müh.'de kabul mektubu zorunlu</td></tr>
+              <tr><td className="num">31 Oca 2027</td><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P></td><td>Kış 2027-28, 1. aşama</td><td><span className="pill kesin">kesin</span></td><td>Değerlendirme (referans) mektupları; ilgili turun son gününe kadar</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="hint">
+          Yalnızca 31 Ocak 2027'ye kadar olanlar. Güz 2027-28 başvurularının çoğu Şubat–Temmuz arasında kapanıyor; o tarihler çoğunlukla tahmin.
+        </p>
+        <p className="callout">
+          <b>Önce bahar mı güz mü olduğuna karar ver.</b> Bahar 2027'de Türkiye'ye başvuracaksan referanslar Aralık başına hazır olmalı. Yalnızca güz 2027-28 hedefliyorsan Almanya ve Türkiye'nin çoğu için hocalara bu hafta söz almak yeter, mektup Şubat–Mart'ta da yetişir. Karar ne olursa olsun hocalara şimdi yazmanın bir maliyeti yok.
+        </p>
+      </>
+    ),
+    unverified: [
+      "Referans sayıları ve son günler okul kayıtlarından (26 Eylül ve 24 Ekim 2026); bu soru için resmi sayfalar yeniden açılmadı. ODTÜ, Hacettepe ve İTÜ bahar tarihleri tahmin.",
+      "Özyeğin ve Boğaziçi'nin referans şartı kayıtlarda yok.",
+      "Portalların, referans verenin adresi girilir girilmez hocaya davet yollayıp yollamadığı okula göre değişir; hiçbirine bakılmadı. Bu genel pratiktir.",
+      "Okulların programa özel olmayan (genel) mektubu kabul edip etmediği. Saarland formunun nasıl çalıştığı bilinmiyor.",
+    ],
+    sources: [
+      { label: "Özyeğin FBE – Application and Admission", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
+      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/admission-to-graduate-programs" },
+      { label: "Koç GSSE – Application Requirements", url: "https://gsse.ku.edu.tr/en/application/application-requirements/" },
+      { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
+      { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/duyuru_ekler/lisansustu/202710/lu-basvurular/tc-vatandasi.php" },
+      { label: "Bochum Informatik – MSc Computer Science başvurusu", url: "https://informatik.rub.de/en/studies/application/msc-cs/" },
+      { label: "Saarland Informatics Campus – Application Guide", url: "https://sic-playground.cs.uni-saarland.de/en/?p=19117" },
+    ],
+  },
+];
