@@ -64,8 +64,8 @@ export function Layout() {
             <NavLink to="/takvim">Takvim</NavLink>
             <NavLink to="/rankingler">Rankingler</NavLink>
             <NavLink to="/karsilastir">Karşılaştır{n(compare.length)}</NavLink>
-            {/* the to-do list lives under Takip, so it keeps this tab lit */}
-            <NavLink to="/takip" className={({ isActive }) => (isActive || loc.pathname === "/yapilacaklar" ? "active" : "")}>Takip{n(Object.keys(tracker).length)}</NavLink>
+            <NavLink to="/takip">Takip{n(Object.keys(tracker).length)}</NavLink>
+            <NavLink to="/yapilacaklar">Yapılacaklar</NavLink>
             <NavLink to="/notlar">Notlar{n(notes.filter(x => !x.deleted).length)}</NavLink>
             <NavLink to="/soru-cevap">Soru-Cevap</NavLink>
             <NavLink to="/profil">Profil</NavLink>

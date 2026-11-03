@@ -445,12 +445,6 @@ section.fund-group{padding:0;border:0;display:grid;grid-template-columns:minmax(
 }
 
 /* ---------- to-do list ---------- */
-.subtabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:6px}
-.subtabs a{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--ink-2);text-decoration:none;font-size:.9rem}
-.subtabs a:hover{color:var(--ink)}
-.subtabs a.active{color:var(--accent);border-bottom-color:var(--accent);font-weight:500}
-.subtabs .n{font-family:var(--mono);font-size:.68rem;padding:2px 6px;border-radius:99px;background:var(--sunk);color:var(--ink-2)}
-.subtabs a.active .n{background:var(--accent-soft);color:var(--accent)}
 .todo-meter{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;color:var(--muted)}
 .todo-meter .progress{width:110px}
 section.todo-sec{padding:0;border:0;display:grid;gap:14px}

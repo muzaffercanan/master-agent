@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { Link, NavLink, useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { countries, data, viewByKey } from "../state/data";
 import { useStore } from "../state/store";
 import type { ChecklistItem, Country } from "../schema";
@@ -8,19 +8,6 @@ import { isProfileEmpty } from "../lib/eligibility";
 import type { ProgramView } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
 import { Flag } from "../components/bits";
-
-/** Switches between the per-program tracker and the general to-do list. */
-export function TrackTabs() {
-  const { tracker, checklist } = useStore();
-  const list = data.checklist;
-  const p = list ? progress(list.items, checklist) : null;
-  return (
-    <nav className="subtabs" aria-label="Takip bölümleri">
-      <NavLink to="/takip" end>Başvurularım <span className="n">{Object.keys(tracker).length}</span></NavLink>
-      {p && <NavLink to="/yapilacaklar">Yapılacaklar <span className="n">{p.done}/{p.total}</span></NavLink>}
-    </nav>
-  );
-}
 
 function Bar({ done, total }: { done: number; total: number }) {
   return (
@@ -107,7 +94,6 @@ export function ChecklistPage() {
         <p className="lede">
           Sınavlardan vizeye kadar bütün adımlar, aşama aşama. Her ülkenin kendi bölümü var; ortak adımlar en üstte. Mavi kutulardaki bilgiler kısa listenden ve profilinden hesaplanır. İşaretlerin yalnızca bu tarayıcıda saklanır.
         </p>
-        <TrackTabs />
       </div>
 
       <div className="toolbar todo-toolbar">
