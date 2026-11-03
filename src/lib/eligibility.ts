@@ -9,6 +9,9 @@ export interface Profile {
   toefl?: number;
   yds?: number;
   greQ?: number;
+  greV?: number;
+  /** GRE Analytical Writing, 0–6 */
+  greAW?: number;
   /** Turkish citizens are non-EU applicants abroad */
   nonEU: boolean;
   /** completed ECTS per subject area, e.g. { "Matematik": 30, "Programlama": 24 } */
@@ -110,9 +113,20 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
 
   const g = req.gre;
   if (g && g.policy === "required") {
-    const need = g.minQuant ? `GRE Quant ≥ ${g.minQuant}` : "GRE zorunlu";
-    if (p.greQ == null) items.push({ key: "gre", label: "GRE", status: "unknown", need, detail: "Profilde GRE yok" });
-    else items.push({ key: "gre", label: "GRE", status: !g.minQuant || p.greQ >= g.minQuant ? "ok" : p.greQ >= g.minQuant - 3 ? "near" : "fail", need });
+    // [section, minimum, applicant's score, how far below still counts as "near"]
+    const parts = ([
+      ["Quant", g.minQuant, p.greQ, 3],
+      ["Verbal", g.minVerbal, p.greV, 3],
+      ["AW", g.minWriting, p.greAW, 0.5],
+    ] as const).filter(([, min]) => min != null);
+    const need = parts.length ? `GRE ${parts.map(([n, min]) => `${n} ≥ ${min}`).join(", ")}` : "GRE zorunlu";
+    if (p.greQ == null && p.greV == null && p.greAW == null) items.push({ key: "gre", label: "GRE", status: "unknown", need, detail: "Profilde GRE yok" });
+    else {
+      const missing = parts.filter(([, , mine]) => mine == null).map(([n]) => n);
+      const scored = parts.flatMap(([, min, mine, tol]) => (mine == null ? [] : [mine >= min! ? "ok" : mine >= min! - tol ? "near" : "fail"]));
+      const status: CheckStatus = scored.includes("fail") ? "fail" : missing.length ? "unknown" : scored.includes("near") ? "near" : "ok";
+      items.push({ key: "gre", label: "GRE", status, need, detail: missing.length ? `Profilde GRE ${missing.join(", ")} yok` : undefined });
+    }
   }
 
   for (const a of req.ects?.areas ?? []) {
@@ -131,5 +145,5 @@ const round1 = (x: number) => Math.round(x * 10) / 10;
 
 /** True when no grade or test score is filled in, so every eligibility check is "unknown". */
 export function isProfileEmpty(p: Profile): boolean {
-  return p.gpa == null && p.ales == null && p.ielts == null && p.toefl == null && p.yds == null && p.greQ == null;
+  return p.gpa == null && p.ales == null && p.ielts == null && p.toefl == null && p.yds == null && p.greQ == null && p.greV == null && p.greAW == null;
 }

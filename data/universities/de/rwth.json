@@ -111,7 +111,10 @@
       "requirements": {
         "gre": {
           "policy": "required",
-          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504."
+          "minQuant": 168,
+          "minVerbal": 143,
+          "minWriting": 3.5,
+          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
           "note": "İngilizce B2."
@@ -187,7 +190,10 @@
       "requirements": {
         "gre": {
           "policy": "required",
-          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504."
+          "minQuant": 168,
+          "minVerbal": 143,
+          "minWriting": 3.5,
+          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
           "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor. Bu program için MOI açıkça kabul edilmiyor."
@@ -258,7 +264,10 @@
       "requirements": {
         "gre": {
           "policy": "required",
-          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504."
+          "minQuant": 168,
+          "minVerbal": 143,
+          "minWriting": 3.5,
+          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
           "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
@@ -329,7 +338,9 @@
       "requirements": {
         "gre": {
           "policy": "required",
-          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. Bu programda Analytical Writing şartı yazılmıyor."
+          "minQuant": 168,
+          "minVerbal": 143,
+          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. Bu programda Analytical Writing şartı yazılmıyor. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
           "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
@@ -396,7 +407,10 @@
       "requirements": {
         "gre": {
           "policy": "required",
-          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504."
+          "minQuant": 168,
+          "minVerbal": 143,
+          "minWriting": 3.5,
+          "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
           "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."

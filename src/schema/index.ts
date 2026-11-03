@@ -85,6 +85,9 @@ export const Requirements = z.object({
     .object({
       policy: z.enum(["required", "recommended", "optional", "no"]),
       minQuant: z.number().optional(),
+      minVerbal: z.number().optional(),
+      /** Analytical Writing, 0–6 */
+      minWriting: z.number().optional(),
       note: z.string().optional(),
     })
     .optional(),

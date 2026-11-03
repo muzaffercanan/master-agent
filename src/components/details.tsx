@@ -60,7 +60,7 @@ export function RequirementList({ req, check }: { req: Requirements; check?: Che
     rows.push(["İngilizce", [parts.join(" / "), e.note && !parts.length ? e.note : null].filter(Boolean).join(" · "), "english"]);
   }
   if (req.otherLanguage) rows.push(["Diğer dil", req.otherLanguage]);
-  if (req.gre) rows.push(["GRE", { required: "Zorunlu", recommended: "Önerilir", optional: "İsteğe bağlı", no: "İstenmiyor" }[req.gre.policy] + (req.gre.minQuant ? ` · Quant ≥ ${req.gre.minQuant}` : "") + (req.gre.note ? ` · ${req.gre.note}` : ""), "gre"]);
+  if (req.gre) rows.push(["GRE", { required: "Zorunlu", recommended: "Önerilir", optional: "İsteğe bağlı", no: "İstenmiyor" }[req.gre.policy] + (req.gre.minQuant ? ` · Quant ≥ ${req.gre.minQuant}` : "") + (req.gre.minVerbal ? ` · Verbal ≥ ${req.gre.minVerbal}` : "") + (req.gre.minWriting ? ` · AW ≥ ${req.gre.minWriting}` : "") + (req.gre.note ? ` · ${req.gre.note}` : ""), "gre"]);
   if (req.ects) rows.push(["Ders uyumu", [req.ects.total ? `toplam ${req.ects.total} ECTS` : null, ...req.ects.areas.map(a => `${a.area} ${a.min} ECTS`), req.ects.note].filter(Boolean).join(" · "), "ects"]);
   if (req.advisorLetter) rows.push(["Danışman", req.advisorLetter === "required" ? "Öğretim üyesinden kabul mektubu zorunlu" : "Destek mektubu öneriliyor"]);
   if (req.interview) rows.push(["Mülakat / sınav", req.interview]);

@@ -61,6 +61,8 @@ export function ProfilePage() {
           {num("ielts", "IELTS", { max: 9, step: 0.5 })}
           {num("toefl", "TOEFL iBT", { max: 120 })}
           {num("greQ", "GRE Quant", { min: 130, max: 170 })}
+          {num("greV", "GRE Verbal", { min: 130, max: 170 })}
+          {num("greAW", "GRE Analytical Writing", { max: 6, step: 0.5 })}
           <div className="field">
             <label htmlFor="p-eu">Vatandaşlık</label>
             <select id="p-eu" value={profile.nonEU ? "non" : "eu"} onChange={e => setProfile({ ...profile, nonEU: e.target.value === "non" })}>

@@ -1,11 +1,17 @@
 // Questions asked on 3 Nov 2026. Legal texts (EU directive, German and Italian law, Austrian
 // migration portal) were read in full; the other countries come from search excerpts of their
-// immigration offices' pages, marked "özet" in the table.
+// immigration offices' pages, marked "özet" in the table. The GRE answer reads the program pages
+// and ETS's 2026-27 percentile table; Turkish thresholds come from the school records ("kayıt").
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
+import { P } from "./links";
 
-/** How a row was checked: official page read in full, search excerpt of an official page, or not confirmed. */
-function Src({ k }: { k: "resmi" | "ozet" | "yok" }) {
+/**
+ * How a row was checked: official page read in full, search excerpt of an official page, taken from
+ * the app's own record without reopening the source, or not confirmed.
+ */
+function Src({ k }: { k: "resmi" | "ozet" | "kayit" | "yok" }) {
+  if (k === "kayit") return <span className="pill tahmin" title="Uygulamadaki okul kaydından; kaynak bu soru için yeniden açılmadı">kayıt</span>;
   if (k === "resmi") return <span className="pill kesin" title="Resmi sayfa okundu">resmi</span>;
   if (k === "ozet") return <span className="pill tahmin" title="Resmi sayfanın arama özeti okundu; sayfanın kendisi açılamadı">özet</span>;
   return <span className="pill na" title="Resmi kaynaktan teyit edilemedi">doğrulanamadı</span>;
@@ -21,6 +27,126 @@ function Em({ id, children }: { id: string; children: string }) {
 }
 
 export const QA_2026_11_03: QaEntry[] = [
+  {
+    id: "gre-verbal",
+    q: "GRE'ye gireceksem Verbal'a da girmek zorunda mıyım? Atlasta Verbal için de asgari puan isteyen programlar var mı? Quant'ta iyi yapabileceğimi düşünüyorum ama Verbal'dan o kadar emin değilim.",
+    topic: "Sınavlar",
+    asked: "2026-11-03",
+    checked: "2026-11-03",
+    short:
+      "Evet, Verbal'ı atlayamazsın. GRE General tek bir sınav, bölüm seçilemiyor ve okula giden raporda o oturumun bütün puanları yer alıyor. Atlasta senin için Verbal alt sınırı olan iki okul var: Mannheim Data Science (Verbal ≥ 151, seçim yalnızca Quant ve Verbal'a göre) ve RWTH'nin beş programı (Verbal 15. yüzdelik dilimin üstü, yani yaklaşık 143; AW ≥ 3,5). Türkiye'deki okullar yalnızca Quant'a bakıyor, Erasmus Mundus programları GRE istemiyor.",
+    body: () => (
+      <>
+        <h3>Sınav nasıl işliyor?</h3>
+        <ul>
+          <li><b>Bölüm seçemiyorsun.</b> GRE General yaklaşık 1 saat 58 dakika. Önce Analytical Writing (tek kompozisyon, 30 dk), sonra karışık sırayla iki Verbal (27 soru, 41 dk) ve iki Quant bölümü (27 soru, 47 dk) geliyor.</li>
+          <li><b>Rapor bölünemiyor.</b> ScoreSelect ile hangi sınav gününün puanlarını göndereceğini seçebiliyorsun, ama ETS'nin bültenine göre bir oturumun puanları "bütün olarak" gönderiliyor. Quant'ı gönderip Verbal'ı saklayamazsın.</li>
+          <li><b>Boş bırakırsan:</b> bir bölümde hiç soru cevaplamazsan o bölüm için "NS" (No Score) yazılıyor. Puan yalnızca doğru sayısından hesaplanıyor, yanlışa ceza yok; bu yüzden Verbal'da bütün soruları işaretle.</li>
+          <li>Puanlar 5 yıl geçerli. 21 günde bir, 12 ayda en fazla 5 kez girebiliyorsun. Verbal kötü geçerse yeniden girip yalnızca iyi oturumu gönderebilirsin.</li>
+        </ul>
+
+        <h3>Atlasta GRE isteyen programlar</h3>
+        <p className="small">"Senin için" sütunu Türk vatandaşı ve Türk lisanslı bir aday için. Yüzdelikler ETS'nin 2026-27 tablosundan (Temmuz 2022 – Haziran 2025 sınavları).</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program</th><th>Senin için</th><th>Quant</th><th>Verbal</th><th>AW</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr className="qa-group"><td colSpan={6}>Almanya: Verbal alt sınırı olanlar</td></tr>
+              <tr>
+                <td><P k="mannheim/data-science">Mannheim Data Science</P></td>
+                <td>{maybe("Zorunlu")}. AB dışı vatandaşlara. GRE'si istenen adaylarda <b>seçim yalnızca Quant ve Verbal puanına</b> göre yapılıyor.</td>
+                <td className="num">≥ 162 (57.)</td><td className="num">≥ 151 (43.)</td><td>Şart yok</td><td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><P k="rwth/computer-science">RWTH CS</P>, <P k="rwth/data-science">Data Science</P>, <P k="rwth/software-systems-engineering">SSE</P>, <P k="rwth/human-centred-intelligent-systems">HCIS</P></td>
+                <td>{maybe("Zorunlu")}. AB/AEA vatandaşı olmayanlara. Sonuç son günden önce yüklenmeli.</td>
+                <td className="num">75. yüzdeliğin üstü (≈ 168)</td><td className="num">15. yüzdeliğin üstü (≈ 143)</td><td className="num">≥ 3,5 (40.)</td><td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><P k="rwth/media-informatics">RWTH Media Informatics</P></td>
+                <td>{maybe("Zorunlu")}. Aynı kural.</td>
+                <td className="num">≈ 168</td><td className="num">≈ 143</td><td>Şart yok</td><td><Src k="resmi" /></td>
+              </tr>
+              <tr className="qa-group"><td colSpan={6}>Almanya: Türk lisansıyla gerekmeyenler</td></tr>
+              <tr><td><P k="kit/computer-science">KIT CS</P></td><td>{no}. Lizbon Sözleşmesi ülkelerinden lisans muaf; diğerlerine Quant 164, Verbal 151, AW 4.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="saarland/computer-science">Saarland CS</P>, <P k="fau/artificial-intelligence">FAU AI</P></td><td>{no}. Saarland AEA dışından diplomaya, FAU Lizbon Sözleşmesi dışındaki ülkelerin vatandaşlarına istiyor; Türkiye ikisine de dahil.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr className="qa-group"><td colSpan={6}>Almanya: önerilen veya isteğe bağlı</td></tr>
+              <tr><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P></td><td>Şiddetle öneriliyor. Quant'ta üst %20–25 tek başına güçlü kanıt sayılıyor (tabloya göre yaklaşık 167–168).</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="tu-dresden/computer-science">TU Dresden CS</P></td><td>AB/AEA dışı lisanslara şiddetle öneriliyor.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="freiburg/computer-science">Freiburg CS</P></td><td>İsteğe bağlı. Sayfa "üç bölüm de önemli" diyor; düşük Verbal'ı göndermemek daha iyi olabilir.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="tuebingen/machine-learning">Tübingen ML</P></td><td>İstenmiyor; ek belge olarak yüklenebilir.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
+              <tr className="qa-group"><td colSpan={6}>Erasmus Mundus</td></tr>
+              <tr><td><Em id="emecs">EMECS</Em>, <Em id="cybersure">CYBERSURE</Em></td><td>EMECS öneriyor, CYBERSURE "varsa" yüklenmesini istiyor. Diğer programların kayıtlarında GRE istenmiyor.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
+              <tr className="qa-group"><td colSpan={6}>Türkiye: ALES yerine GRE (yalnızca Quant)</td></tr>
+              <tr><td><P k="boun/bilgisayar-muhendisligi">Boğaziçi Bilgisayar Müh.</P>, <P k="sabanci/bilgisayar-bilimi-ve-muhendisligi">Sabancı</P>, <P k="gsu/bilgisayar-muhendisligi">Galatasaray</P></td><td>{yes}, ALES yerine.</td><td className="num">≥ 153</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="koc/bilgisayar-bilimi-ve-muhendisligi">Koç</P></td><td>{yes}, ALES yerine.</td><td className="num">155–156</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="itu/bilgisayar-muhendisligi">İTÜ Bilgisayar Müh.</P></td><td>{yes}, ALES yerine. GNO 2,75 ve üstünde 156, 2,60–2,74 arasında 158.</td><td className="num">156 / 158</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr><td>ODTÜ (dönüşüm tablosu)</td><td>{yes}. Fen Bilimleri Enstitüsü'nün tablosu yalnızca Quant'ı ALES'e çeviriyor: 153 → 71, 156 → 80, 160 → 90, 166+ → 100.</td><td className="num">Tabloya göre</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="bilkent/bilgisayar-muhendisligi">Bilkent</P></td><td>{maybe("Sana değil")}. GRE yolu yurt dışında yaşayan ve yabancı uyruklu adaylar için; Türkiye'de yaşayana ALES gerekiyor.</td><td className="num">≥ 157</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Puanlar ne anlama geliyor?</h3>
+        <p>Parantez içindeki sayı, o puanın altında kalan sınava girenlerin yüzdesi (ETS 2026-27). Verbal'ın ortalaması 151,4; Quant'ın 157,6. GRE'ye girenlerin önemli bir kısmı ana dili İngilizce olan adaylar.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Puan</th><th>Quant</th><th>Verbal</th></tr></thead>
+            <tbody>
+              <tr><td className="num">170</td><td className="num">89</td><td className="num">99</td></tr>
+              <tr><td className="num">168</td><td className="num">80</td><td className="num">98</td></tr>
+              <tr><td className="num">167</td><td className="num">75</td><td className="num">97</td></tr>
+              <tr><td className="num">165</td><td className="num">67</td><td className="num">95</td></tr>
+              <tr><td className="num">162</td><td className="num">57</td><td className="num">88</td></tr>
+              <tr><td className="num">160</td><td className="num">50</td><td className="num">82</td></tr>
+              <tr><td className="num">155</td><td className="num">37</td><td className="num">64</td></tr>
+              <tr><td className="num">151</td><td className="num">26</td><td className="num">43</td></tr>
+              <tr><td className="num">148</td><td className="num">19</td><td className="num">30</td></tr>
+              <tr><td className="num">145</td><td className="num">12</td><td className="num">21</td></tr>
+              <tr><td className="num">143</td><td className="num">9</td><td className="num">16</td></tr>
+              <tr><td className="num">142</td><td className="num">7</td><td className="num">14</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="small">Analytical Writing: 3,0 → 16; 3,5 → 40; 4,0 → 63; 4,5 → 85.</p>
+        <div className="callout warn">
+          RWTH eşiği puan değil yüzdelik olarak yazıyor. 167 tam 75. yüzdelik; "üstü" şartını kesin karşılamak için 168 hedefle. Verbal'da 143 (16.) yetiyor, 142 (14.) yetmiyor. ETS yüzdelikleri her Temmuz yeniden hesaplıyor; puanın aynı kalsa bile yüzdeliğin değişebilir.
+        </div>
+
+        <h3>Senin için ne demek?</h3>
+        <ul>
+          <li><b>Yalnızca Türkiye'ye başvuracaksan:</b> Verbal kimsenin umurunda değil, ama sınava yine gireceksin. Quant 156–158 İTÜ ve Koç'u, 153 Boğaziçi, Sabancı ve Galatasaray'ı karşılıyor.</li>
+          <li><b>RWTH:</b> Verbal sınırı düşük (yaklaşık 143, en alttaki %16). Asıl zor kısım Quant'ta 168 ve kompozisyonda 3,5. AW'yi ihmal etme: 3,5 ortalamanın biraz üstü, birkaç deneme kompozisyonu yazman gerekir.</li>
+          <li><b>Mannheim Data Science:</b> Verbal 151 bütün GRE adaylarının ortalaması civarında. Burada Verbal yalnızca baraj değil, sıralamanın da yarısı; Quant'ta 170 alsan bile Verbal 150 ile elenirsin. Bir avantajı var: GRE'si istenen adaylarda GNO seçimde kullanılmıyor (Alman notuyla 2,5 tavanını zaten karşılıyorsun: 2,75 → 2,25).</li>
+          <li><b>Erasmus Mundus ve İtalya/Avusturya:</b> GRE gerekmiyor. Mannheim ve RWTH'yi listenden çıkarırsan GRE'ye hiç girmeden de başvurabilirsin; Türkiye'de ALES'e girmen yeter.</li>
+          <li><b>Pratik öneri:</b> önce ETS'nin ücretsiz POWERPREP denemesine gir. Verbal'da 145 civarındaysan RWTH gerçekçi, Mannheim için yaklaşık 6 puan artış gerekir. Verbal'ı RWTH'nin 15. yüzdelik eşiğine göre planlayıp kalan süreyi Quant ve AW'ye ayırmak daha verimli.</li>
+        </ul>
+        <p className="small">Uygulama artık GRE'de Verbal ve AW eşiklerine de bakıyor. Profil sayfasına "GRE Verbal" ve "GRE Analytical Writing" alanları eklendi; doldurursan Mannheim ve RWTH'nin uygunluk etiketi buna göre çıkar.</p>
+      </>
+    ),
+    unverified: [
+      "Türkiye'deki eşikler (Boğaziçi, Sabancı, Galatasaray, Koç, İTÜ, Bilkent) uygulamanın okul kayıtlarından; ilanlar bu soru için yeniden açılmadı. Yalnızca ODTÜ'nün dönüşüm tablosu bugün okundu.",
+      "ÖSYM/YÖK'ün resmi GRE–ALES eşdeğerlik tablosu bulunamadı. Bilgisayar mühendisliği (ALES SAY) için yalnızca Quant'ın kullanıldığı okul sayfalarından çıkarıldı.",
+      "Verbal'ı boş bırakılmış (NS) bir raporu Türk okullarının kabul edip etmediği kontrol edilmedi.",
+      "RWTH'nin yüzdeliği hangi ETS tablosuna göre okuduğu (sınav günündeki rapor mu, başvuru tarihindeki güncel tablo mu) sayfada yazmıyor. 168 ve 143, 2026-27 tablosundan benim hesabım.",
+      "Mannheim sayfası AW'den söz etmiyor; AW'nin sıralamada kullanılmadığı bu sessizlikten çıkarıldı.",
+      "KIT, Saarland, FAU, Goethe, TU Dresden, Freiburg, Tübingen, EMECS ve CYBERSURE satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı. Goethe'nin 'üst %20–25' ifadesinin 167–168'e karşılığı benim hesabım.",
+    ],
+    sources: [
+      { label: "Mannheim – Mannheim Master in Data Science, admission requirements", url: "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-data-science/" },
+      { label: "RWTH – Data Science, Application for Admission", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/master-data-science/application-for-admission/" },
+      { label: "RWTH – Informatik M.Sc., Start ins Studium", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/informatik/start-ins-studium/" },
+      { label: "RWTH – Software Systems Engineering, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/sse/application-for-admission/" },
+      { label: "RWTH – Media Informatics, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/media-informatics/application-for-admission/" },
+      { label: "RWTH – HCIS, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/master-hcis/hcis-application-for-admission/" },
+      { label: "ETS – GRE General Test Structure", url: "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html" },
+      { label: "ETS – Understanding Your GRE Scores", url: "https://www.ets.org/gre/test-takers/general-test/scores/understand-scores.html" },
+      { label: "ETS – GRE General Test Interpretive Data, Table 1A–1C (PDF)", url: "https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-guide-table-1a.pdf" },
+      { label: "ETS – Interpreting Your GRE Scores 2026-27 (PDF)", url: "https://www.ets.org/content/dam/ets-org/pdfs/gre/interpreting-gre-scores.pdf" },
+      { label: "ETS – GRE Information Bulletin 2026-27 (PDF; ScoreSelect, retake)", url: "https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-info-bulletin.pdf" },
+      { label: "ODTÜ Fen Bilimleri Enstitüsü – ALES–GRE Equivalence Table", url: "https://fbe.metu.edu.tr/en/ales-gre-equivalence-table" },
+    ],
+  },
   {
     id: "erasmus-mundus-sonrasi-is",
     q: "Erasmus Mundus sonrası Avrupa'da çalışma imkânları nasıl? Böyle bir olanak var mı, programdan programa, ülkeden ülkeye değişir mi?",

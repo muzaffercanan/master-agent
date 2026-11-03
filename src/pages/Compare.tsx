@@ -77,7 +77,7 @@ export function ComparePage() {
               if (!e) return null;
               return [e.ielts != null && `IELTS ${e.ielts}`, e.toefl != null && `TOEFL ${e.toefl}`, e.yds != null && `YDS ${e.yds}`].filter(Boolean).join(" / ") || e.note || null;
             })}
-            {row("GRE", c => (c.v.requirements.gre ? `${c.v.requirements.gre.policy}${c.v.requirements.gre.minQuant ? ` ≥ ${c.v.requirements.gre.minQuant}` : ""}` : null))}
+            {row("GRE", c => (c.v.requirements.gre ? `${c.v.requirements.gre.policy}${c.v.requirements.gre.minQuant ? ` · Q ≥ ${c.v.requirements.gre.minQuant}` : ""}${c.v.requirements.gre.minVerbal ? ` · V ≥ ${c.v.requirements.gre.minVerbal}` : ""}` : null))}
             {row("Ders uyumu", c => c.v.requirements.ects?.areas.map(a => `${a.area} ${a.min}`).join(", ") || null)}
             {row("Danışman mektubu", c => (c.v.requirements.advisorLetter === "required" ? "Zorunlu" : c.v.requirements.advisorLetter === "recommended" ? "Önerilir" : null))}
             {row("Yıllık maliyet", c => (c.cost.free ? "Ücretsiz" : c.cost.eurPerYear != null ? `${fmtAmount(Math.round(c.cost.eurPerYear), "EUR")}/yıl` : c.v.costs?.tuition.note ?? null))}

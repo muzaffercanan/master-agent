@@ -14,6 +14,31 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 3 Kasım 2026: GRE Verbal şartları (Soru-Cevap `gre-verbal`)
+
+Resmi sayfadan okunanlar: Mannheim Data Science, RWTH'nin beş programı, ETS (sınav yapısı, puanlama, 2026-27 yüzdelik tablosu, bülten), ODTÜ ALES–GRE tablosu. "Şu an" yeri: `src/content/qa/2026-11-03.tsx` ve `data/universities/de/{rwth,mannheim}.json` → `gre`.
+
+- [ ] **Türk okullarının GRE Quant eşikleri bu soru için yeniden açılmadı**
+  - Neden: uygulamadaki okul kayıtlarından alındı.
+  - Şu an: Boğaziçi, Sabancı, Galatasaray 153; Koç 155–156; İTÜ 156 (GNO ≥ 2,75) / 158; Bilkent 157 (yalnızca yurt dışında yaşayan veya yabancı).
+  - Nereden: her okulun enstitü ilanı (bkz. okul kayıtlarındaki bağlantılar).
+- [ ] **ÖSYM/YÖK'ün resmi GRE–ALES eşdeğerlik tablosu**
+  - Neden: resmi tablo bulunamadı; arama yalnızca blog ve üniversite dosyaları verdi. ALES SAY için yalnızca Quant kullanıldığı, okul sayfalarından ve ODTÜ tablosundan çıkarıldı.
+  - Nereden: osym.gov.tr, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği.
+- [ ] **Verbal'ı boş (NS) GRE raporunu Türk okulları kabul ediyor mu?**
+  - Neden: hiçbir okulda kontrol edilmedi.
+  - Nereden: enstitü öğrenci işleri.
+- [ ] **RWTH'nin yüzdelik eşiği hangi ETS tablosuna göre?**
+  - Neden: sayfa yalnızca "75. yüzdelik üstü" ve "15. yüzdelik üstü" diyor. 168 ve 143, ETS 2026-27 tablosundan benim hesabım; 167 tam 75. yüzdelik.
+  - Şu an: `rwth.json` → `minQuant: 168`, `minVerbal: 143`, `minWriting: 3.5` (Media Informatics'te AW yok).
+  - Nereden: sc.informatik.rwth-aachen.de veya Studiencenter'a e-posta.
+- [ ] **Mannheim Data Science'ta AW kullanılıyor mu?**
+  - Neden: sayfa AW'den söz etmiyor; seçim ölçütü olarak yalnızca Quant ve Verbal yazıyor.
+  - Nereden: Mannheim seçim yönetmeliği (Auswahlsatzung).
+- [ ] **KIT, Saarland, FAU, Goethe, TU Dresden, Freiburg, Tübingen, EMECS, CYBERSURE GRE satırları**
+  - Neden: uygulamanın kayıtlarından alındı, bu soru için yeniden açılmadı. Goethe'nin "üst %20–25" ifadesinin yaklaşık 167–168'e karşılığı benim hesabım.
+  - Nereden: program sayfaları (okul kayıtlarındaki bağlantılar).
+
 ## 3 Kasım 2026: Erasmus Mundus sonrası çalışma (Soru-Cevap `erasmus-mundus-sonrasi-is`)
 
 Resmi metinden okunanlar: AB Direktifi 2016/801 (madde 25, 31), § 20 ve § 4a AufenthG, migration.gv.at (Avusturya). Aşağıdakiler doğrulanamadı. "Şu an" yeri: `src/content/qa/2026-11-03.tsx`, ülke tablosu.

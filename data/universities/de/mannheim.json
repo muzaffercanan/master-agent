@@ -107,7 +107,8 @@
         "gre": {
           "policy": "required",
           "minQuant": 162,
-          "note": "AB dışı vatandaşlar için ZORUNLU: Quant ≥ 162 ve Verbal ≥ 151, en fazla 5 yıllık. GRE gereken adaylarda seçim YALNIZCA GRE puanına göre yapılıyor. Rapor GRE şartından söz etmiyordu."
+          "minVerbal": 151,
+          "note": "AB dışı vatandaşlar için ZORUNLU: Quant ≥ 162 ve Verbal ≥ 151, en fazla 5 yıllık. GRE gereken adaylarda seçim YALNIZCA GRE puanına göre yapılıyor. Rapor GRE şartından söz etmiyordu. Resmi program sayfasında yeniden okundu (3 Kasım 2026). ETS 2026-27 tablosunda Quant 162 = 57. yüzdelik, Verbal 151 = 43. yüzdelik."
         },
         "ects": {
           "total": 180,

@@ -58,6 +58,18 @@ describe("checkRequirements", () => {
     expect(checkRequirements(req, { ...EMPTY_PROFILE, gpa: 2.4 }, de).overall).toBe("near");
     expect(checkRequirements(req, { ...EMPTY_PROFILE, gpa: 2.0 }, de).overall).toBe("fail");
   });
+  it("GRE: every section with a minimum counts", () => {
+    const req = { gre: { policy: "required" as const, minQuant: 162, minVerbal: 151 } };
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, greQ: 165, greV: 152 }).overall).toBe("ok");
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, greQ: 165, greV: 149 }).overall).toBe("near");
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, greQ: 170, greV: 145 }).overall).toBe("fail");
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, greQ: 165 }).overall).toBe("unknown");
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, greQ: 150 }).overall).toBe("fail");
+    expect(checkRequirements(req, EMPTY_PROFILE).items[0].need).toBe("GRE Quant ≥ 162, Verbal ≥ 151");
+    const aw = { gre: { policy: "required" as const, minWriting: 3.5 } };
+    expect(checkRequirements(aw, { ...EMPTY_PROFILE, greQ: 160, greV: 150, greAW: 3.0 }).overall).toBe("near");
+    expect(checkRequirements(aw, { ...EMPTY_PROFILE, greQ: 160, greV: 150, greAW: 2.5 }).overall).toBe("fail");
+  });
   it("not-required ALES does not affect the result", () => {
     expect(checkRequirements({ ales: { notRequired: true } }, EMPTY_PROFILE).overall).toBe("ok");
   });
