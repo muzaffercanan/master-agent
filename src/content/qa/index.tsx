@@ -3,6 +3,7 @@
 import type { ReactNode } from "react";
 import { QA_2026_10_30 } from "./2026-10-30";
 import { QA_2026_11_02 } from "./2026-11-02";
+import { QA_2026_11_03 } from "./2026-11-03";
 
 export interface QaSource {
   label: string;
@@ -28,4 +29,4 @@ export interface QaEntry {
   sources: QaSource[];
 }
 
-export const QA: QaEntry[] = [...QA_2026_11_02, ...QA_2026_10_30];
+export const QA: QaEntry[] = [...QA_2026_11_03, ...QA_2026_11_02, ...QA_2026_10_30];

@@ -14,6 +14,42 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 3 Kasım 2026: Erasmus Mundus sonrası çalışma (Soru-Cevap `erasmus-mundus-sonrasi-is`)
+
+Resmi metinden okunanlar: AB Direktifi 2016/801 (madde 25, 31), § 20 ve § 4a AufenthG, migration.gv.at (Avusturya). Aşağıdakiler doğrulanamadı. "Şu an" yeri: `src/content/qa/2026-11-03.tsx`, ülke tablosu.
+
+- [ ] **Finlandiya, Hollanda, Belçika, Fransa, İsveç, İspanya, Estonya, Norveç, Danimarka iş arama izinleri**
+  - Neden: yalnızca resmi göç dairesi sayfalarının arama özeti okundu.
+  - Şu an: FI 2 yıl, NL 12 ay, BE 12 ay, FR 12 ay, SE 12 ay, ES 24 ay (çalışma yok), EE 270 gün, NO 12 ay, DK 3 yıla kadar.
+  - Nereden: migri.fi, ind.nl, dofi.ibz.be, service-public.gouv.fr (F17319), migrationsverket.se, inclusion.gob.es (Hoja 20), politsei.ee, udi.no, nyidanmark.dk.
+- [ ] **Hollanda: Erasmus Mundus mezunu Hollanda'da okumadan "zoekjaar" alabilir mi?**
+  - Neden: IND form ve işveren rehberlerinin özetinden; bir kaynak eski ("Erasmus Mundus Masters Course" diyor).
+  - Nereden: ind.nl "Orientation year for highly educated persons" sayfası ve güncel form 7523.
+- [ ] **Fransa: arama izni sırasında çalışma koşulu**
+  - Neden: özete göre iş eğitimle ilgili ve aylık brüt 2.800,53 €'nun üstünde olmalı; bunun izin süresince mi, izin değişiminde mi arandığı net değil.
+  - Nereden: service-public.gouv.fr F17319 ve F2229.
+- [ ] **İtalya: TUI madde 39-bis.1 ve ortak derece**
+  - Neden: yasa metni Brocardi'deki kopyadan okundu (Normattiva değil). "İtalya'da alınmış derece" şartının Erasmus Mundus ortak derecesine uygulanıp uygulanmadığı bulunamadı. Aynı soru Norveç ve İsveç için de geçerli.
+  - Nereden: normattiva.it, ilgili Questura veya üniversitenin uluslararası ofisi.
+- [ ] **Avusturya: 12 aylık arama süresinde çalışma hakkı**
+  - Neden: migration.gv.at sayfasında yazmıyor.
+- [ ] **Portekiz: mezuniyet sonrası arama izni (1 yıl?)**
+  - Neden: yalnızca haber ve blog kaynakları bulundu; AIMA'nın resmi sayfası yok.
+  - Nereden: aima.gov.pt, Lei 23/2007 madde 122.
+- [ ] **Slovenya, Hırvatistan, Macaristan, Çekya, Yunanistan, Lüksemburg**
+  - Neden: bu oturumda bakılmadı; yalnızca direktifin asgari 9 ay kuralı yazıldı.
+- [ ] **Hareketlilikle geçilen ülkelerde iş arama hakkı (madde 25/9)**
+  - Neden: yalnızca Almanya (resmi: § 20 AufenthG, § 16c dahil) ve Belçika (özet) için bakıldı.
+- [ ] **Almanya Mavi Kart 2026 maaş eşikleri (50.700 € / 45.934,20 €)**
+  - Neden: üçüncü taraf kaynaklar; make-it-in-germany CAPTCHA istiyor, BAMF sayfası okunmadı.
+  - Nereden: § 18g AufenthG ve BMI'nin 2026 eşik duyurusu.
+- [ ] **"Geri dönme zorunluluğu yok"**
+  - Neden: kaynak, Avrupa Komisyonu'nun bir ülke bilgilendirme sunumu (Ocak 2025); EACEA'nın burs sözleşmesi okunmadı.
+- [ ] **Program tablosundaki son yıl ülkeleri**
+  - Neden: uygulamanın Erasmus Mundus kayıtlarından alındı; bu soru için program siteleri yeniden açılmadı. MATHS-DISC ve EMECS'te hangi yılın Almanya'da geçtiği kayıtta yok.
+
+---
+
 ## 2 Kasım 2026: Erasmus Mundus program sayfaları (`/burs/erasmus-mundus/<program>`)
 
 18 programın resmi siteleri okundu (curl ile ham sayfa; JavaScript ile açılan bölümler uygulama içi tarayıcıyla). Her maddede "Şu an" yeri `data/scholarships/erasmus-mundus.json` → `programs[<id>]` (`calls`, `note`, `detail.unverified`) ve uygulamada programın ayrıntı sayfasındaki "Doğrulanamayanlar" kutusu.
