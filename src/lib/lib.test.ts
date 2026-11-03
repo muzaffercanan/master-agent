@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
 import { bavarian, checkRequirements, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
@@ -442,5 +443,24 @@ describe("uni-assist summary", () => {
     expect(memberSign("full")).toBe("+?");
     expect(memberSign("no")).toBe("−");
     expect(memberSign(undefined)).toBe("?");
+  });
+});
+
+describe("soru-cevap", () => {
+  const e = (id: string, topic: string, asked: string, extra: Partial<{ title: string; q: string; short: string }> = {}) => ({ id, topic, asked, q: `${id} sorusu?`, short: "", ...extra });
+  const items = [e("a", "Sınavlar", "2026-11-03", { title: "GRE Verbal zorunlu mu?" }), e("b", "Dil şartı", "2026-10-30"), e("c", "Sınavlar", "2026-10-30", { short: "IELTS Academic" })];
+  it("uses the headline, else the question's first sentence", () => {
+    expect(qaTitle(items[0])).toBe("GRE Verbal zorunlu mu?");
+    expect(qaTitle({ q: "Kısa mı? Uzun açıklama burada." })).toBe("Kısa mı?");
+    expect(qaTitle({ q: "x".repeat(90) }).length).toBe(68);
+  });
+  it("groups by topic, most recent topic first", () => {
+    expect(qaGroups(items).map(g => [g.topic, g.items.map(x => x.id)])).toEqual([["Sınavlar", ["a", "c"]], ["Dil şartı", ["b"]]]);
+    expect(qaTopics(items)).toEqual([["Sınavlar", 2], ["Dil şartı", 1]]);
+  });
+  it("filters by topic and every search word", () => {
+    expect(qaFilter(items, "", "Dil şartı", norm).map(x => x.id)).toEqual(["b"]);
+    expect(qaFilter(items, "ielts", "", norm).map(x => x.id)).toEqual(["c"]);
+    expect(qaFilter(items, "gre verbal", "Sınavlar", norm).map(x => x.id)).toEqual(["a"]);
   });
 });

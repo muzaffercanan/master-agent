@@ -51,6 +51,7 @@ const no = (t: string) => <b className="qa-no">{t}</b>;
 export const QA_2026_11_02: QaEntry[] = [
   {
     id: "karlsruhe-belge-gecerlilik",
+    title: "Belgelerim Karlsruhe'de geçer mi?",
     q: "Elimdeki belgeler (e-Devlet barkodlu üniversite mezuniyet belgesi, Özyeğin transkripti, MEB lise mezuniyet belgesi, ÖSYM'den alınan YKS puan ve yerleştirme belgeleri) Karlsruhe'de geçer mi?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-02",
@@ -143,6 +144,7 @@ export const QA_2026_11_02: QaEntry[] = [
   },
   {
     id: "karlsruhe-belgeler",
+    title: "KIT başvurusu için gereken belgeler",
     q: "Karlsruhe'de bilgisayar bilimleri veya veri bilimi yüksek lisansına başvurmak için hangi belgeler gerekecek?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-02",
@@ -251,6 +253,7 @@ export const QA_2026_11_02: QaEntry[] = [
   },
   {
     id: "referans-mektubu",
+    title: "Referans mektubu nasıl istenir?",
     q: "Bazı üniversiteler hocalardan referans mektubu istiyor. Birkaç hocamdan almak istiyorum: biri bitirme projemi yaptığım Emre Sefer, diğerine karar veremedim. Nasıl bir referans mektubu almalıyım, istemek için nasıl bir mail atmalıyım?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-02",
@@ -369,6 +372,7 @@ export const QA_2026_11_02: QaEntry[] = [
   },
   {
     id: "referans-ne-zaman",
+    title: "Referans mektubu ne zaman istenmeli?",
     q: "Master Atlası'nda çok program var ve hangisine başvuracağıma karar vermedim; hangi okulun nasıl bir portalı olduğunu da bilmiyorum. Hocalardan referans mektubunu şimdi mi istemeliyim, başvuru portalları açılınca mı?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-02",

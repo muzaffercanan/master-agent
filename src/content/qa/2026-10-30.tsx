@@ -18,6 +18,7 @@ const maybe = (t: string) => <b className="qa-maybe">{t}</b>;
 export const QA_2026_10_30: QaEntry[] = [
   {
     id: "istanbul-yurt-burs",
+    title: "İstanbul'da yurt ve burs veren okullar",
     q: "İstanbul'da yüksek lisans yapacaksam hangi okullar yurt karşılıyor ve burs veriyor?",
     topic: "Türkiye",
     asked: "2026-10-30",
@@ -111,6 +112,7 @@ export const QA_2026_10_30: QaEntry[] = [
   },
   {
     id: "almanya-sehirler",
+    title: "Almanya'da hangi şehirler mantıklı?",
     q: "Almanya'da hangi şehirlerde okumak mantıklı, hangisinde değil? Okul iyi olsa bile tavsiye edilmeyen şehirler var mı?",
     topic: "Almanya",
     asked: "2026-10-30",
@@ -173,6 +175,7 @@ export const QA_2026_10_30: QaEntry[] = [
   },
   {
     id: "almanya-is-sehirleri",
+    title: "İş fırsatı en çok olan Alman şehirleri",
     q: "İş fırsatları konusunda en iyi şehirler hangileri, uluslararası firmalar en çok nerede?",
     topic: "Almanya",
     asked: "2026-10-30",
@@ -225,6 +228,7 @@ export const QA_2026_10_30: QaEntry[] = [
   },
   {
     id: "ielts-muafiyet",
+    title: "İngilizce eğitimle IELTS muafiyeti",
     q: "Hangi okullar yüzde yüz İngilizce eğitim görmemden ötürü IELTS'e girmeden beni kabul eder, hangileri etmez?",
     topic: "Dil şartı",
     asked: "2026-10-30",
@@ -322,6 +326,7 @@ export const QA_2026_10_30: QaEntry[] = [
   },
   {
     id: "erasmus-mundus-ielts",
+    title: "Erasmus Mundus'ta IELTS gerekir mi?",
     q: "Erasmus Mundus programlarında okulumun İngilizce olmasından ötürü IELTS'e girmeme gerek var mı?",
     topic: "Erasmus Mundus",
     asked: "2026-10-30",
@@ -384,6 +389,7 @@ export const QA_2026_10_30: QaEntry[] = [
   },
   {
     id: "erasmus-mundus-gre",
+    title: "Erasmus Mundus'ta GRE gerekir mi?",
     q: "Erasmus Mundus için GRE gerekiyor mu? Tek tek programlara bak.",
     topic: "Erasmus Mundus",
     asked: "2026-10-30",
@@ -425,6 +431,7 @@ export const QA_2026_10_30: QaEntry[] = [
   },
   {
     id: "ielts-turu",
+    title: "Hangi IELTS türüne girmeli?",
     q: "IELTS isteyen okullar için hangi tür IELTS'e girmem lazım?",
     topic: "Dil şartı",
     asked: "2026-10-30",
@@ -526,6 +533,7 @@ export const QA_2026_10_30: QaEntry[] = [
   },
   {
     id: "toefl-mi",
+    title: "IELTS yerine TOEFL olur mu?",
     q: "IELTS yerine TOEFL'a girmem mantıklı mı? TOEFL'ı kabul etmeyecek okullar var mı?",
     topic: "Dil şartı",
     asked: "2026-10-30",

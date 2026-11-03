@@ -13,6 +13,8 @@ export interface QaSource {
 export interface QaEntry {
   /** URL slug, unique across all batches */
   id: string;
+  /** short headline for the list and the page title (≤ ~45 chars); the full question stays in q */
+  title?: string;
   /** the question as the user asked it */
   q: string;
   /** short topic label shown in the list */

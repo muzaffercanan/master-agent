@@ -29,6 +29,7 @@ function Em({ id, children }: { id: string; children: string }) {
 export const QA_2026_11_03: QaEntry[] = [
   {
     id: "gre-verbal",
+    title: "GRE Verbal'a girmek zorunlu mu?",
     q: "GRE'ye gireceksem Verbal'a da girmek zorunda mıyım? Atlasta Verbal için de asgari puan isteyen programlar var mı? Quant'ta iyi yapabileceğimi düşünüyorum ama Verbal'dan o kadar emin değilim.",
     topic: "Sınavlar",
     asked: "2026-11-03",
@@ -149,6 +150,7 @@ export const QA_2026_11_03: QaEntry[] = [
   },
   {
     id: "erasmus-mundus-sonrasi-is",
+    title: "Erasmus Mundus sonrası Avrupa'da çalışma",
     q: "Erasmus Mundus sonrası Avrupa'da çalışma imkânları nasıl? Böyle bir olanak var mı, programdan programa, ülkeden ülkeye değişir mi?",
     topic: "Erasmus Mundus",
     asked: "2026-11-03",
