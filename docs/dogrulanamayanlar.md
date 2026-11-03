@@ -14,6 +14,29 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 4 Kasım 2026: Babanın garantörlüğü (taahhütname) ve kısmi bloke hesap (Soru-Cevap `garantor-baba`)
+
+Resmi sayfadan okunanlar: Leipzig Yabancılar Dairesi bilgi notu (Ocak 2026), Münih ve Berlin'in taahhütname sayfaları, 2026 haciz tablosu (BGBl. 2026 I Nr. 80), Dışişleri bloke hesap sayfası, Managua temsilciliği. "Şu an" yeri: `src/content/qa/2026-11-04.tsx`.
+
+- [ ] **Gereken net maaş tablosu (3.010 / 4.170 / 4.925 / 5.260 / 5.525 €)**
+  - Neden: benim hesabım (Münih'in 992 € kuralı + 2026 haciz tablosu). Diğer şehirler farklı yöntem kullanabilir; Berlin'in Merkblatt LEA 5010'u bot engeli (429) yüzünden açılamadı.
+  - Nereden: babanın şehrinin yabancılar dairesi; berlin.de/einwanderung Merkblatt 5010.
+- [ ] **Taahhütnamenin konusu olan çocuk, babanın "bakmakla yükümlü olduğu kişi" sayılıyor mu?**
+  - Neden: hiçbir kaynakta yok. Leipzig 25 yaş altı yetişkin çocukları sayıyor.
+  - Nereden: babanın yabancılar dairesi.
+- [ ] **Kısmi bloke hesap + taahhütname**
+  - Neden: Dışişleri sayfası ("ek olarak başka finansman kanıtları sunulmadıkça") ve Managua (burs farkı) kombinasyona izin veriyor gibi; ama taahhütnamede kısmi bonite kabul edilip edilmediği yazmıyor. Forumlarda (deutschstudent 2019/2022/2024) somut örnek yok; Reddit taranamadı (uygulama içi tarayıcı izin vermedi).
+  - Nereden: Ankara Büyükelçiliği / İstanbul Başkonsolosluğu'na yazılı soru.
+- [ ] **Türkiye'deki temsilciliklerin taahhütname koşulları**
+  - Neden: Türkçe sayfada yalnızca "Almanya'dan alınan taahhütname" ifadesi var; resmi olmayan taahhüt mektubunu veya belgenin yaşını kabul edip etmedikleri okunmadı.
+  - Nereden: tuerkei.diplo.de, temsilcilik.
+- [ ] **Anne ve babanın ortak taahhütnamesi**
+  - Neden: yalnızca Leipzig (paylaşılamaz) ve Münih (iki imzacı mümkün) okundu.
+  - Nereden: babanın yabancılar dairesi.
+- [ ] **Ebeveyn gelir belgeleriyle geçim kanıtı (taahhütname olmadan)**
+  - Neden: Dışişleri SSS'si sayıyor, Türkiye sayfası saymıyor.
+  - Nereden: temsilcilik.
+
 ## 4 Kasım 2026: Kabul erteleme, geç geliş, eksik bloke hesap (Soru-Cevap `kabul-erteleme`)
 
 Resmi sayfadan okunanlar: FAU Yapay Zekâ SSS'si ve geç geliş duyurusu, TU Dresden CS/CMS karşılama sunumu (WS 2026/27), uni-assist VPD sayfası, Konsolosluk Hizmet Portalı (ayda 992 €), TU Wien kayıt son günleri, PoliMi başvuru durumu sayfası. "Şu an" yeri: `src/content/qa/2026-11-04.tsx`; FAU AI ve TU Dresden notları `data/universities/de/{fau,tu-dresden}.json`.
