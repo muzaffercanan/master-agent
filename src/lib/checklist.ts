@@ -29,6 +29,15 @@ export function progress(items: ChecklistItem[], done: Record<string, boolean>):
   return { done: tasks.filter(i => done[i.id]).length, total: tasks.length };
 }
 
+/** The phase to open first in a section: the earliest one with an unticked task, else none. */
+export function firstOpenPhase(items: ChecklistItem[], phases: { id: string }[], done: Record<string, boolean>): string | undefined {
+  return phases.find(ph => items.some(i => i.phase === ph.id && i.kind === "task" && !done[i.id]))?.id;
+}
+
+/** Keys of the collapsible blocks on the to-do page: "s:<section>" and "p:<section>:<phase>". */
+export const secKey = (s: string) => `s:${s}`;
+export const phaseKey = (s: string, p: string) => `p:${s}:${p}`;
+
 export type HintTone = "ok" | "near" | "bad" | "na";
 export interface HintLine {
   text: string;

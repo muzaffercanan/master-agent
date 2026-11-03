@@ -447,11 +447,23 @@ section.fund-group{padding:0;border:0;display:grid;grid-template-columns:minmax(
 /* ---------- to-do list ---------- */
 .todo-meter{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;color:var(--muted)}
 .todo-meter .progress{width:110px}
-section.todo-sec{padding:0;border:0;display:grid;gap:14px}
-.todo-sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding-bottom:8px;border-bottom:1px solid var(--line-2)}
+details.todo-sec{display:grid;gap:14px}
+.todo-sec-body{display:grid;gap:14px;padding-top:14px}
+.todo-sec-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:4px 0 8px;border-bottom:1px solid var(--line-2);cursor:pointer;list-style:none}
+.todo-sec-head::-webkit-details-marker,.todo-phase-head::-webkit-details-marker{display:none}
+.todo-sec-head .todo-meter{margin-left:auto}
+.todo-sec-head:hover h2{color:var(--accent)}
 .todo-sec-head h2{font-size:1.35rem;display:flex;align-items:center;gap:8px}
 .todo-phase{display:grid;gap:8px}
-.todo-phase-head{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:baseline}
+.todo-phase[open] > .todo-list{margin-top:8px}
+.todo-phase-head{display:grid;grid-template-columns:26px minmax(0,1fr) auto 14px;gap:10px;align-items:center;padding:8px 10px;margin:0 -10px;border-radius:var(--r-s);cursor:pointer;list-style:none}
+.todo-phase-head:hover{background:var(--sunk)}
+.todo-phase-head:hover h3{color:var(--accent)}
+.todo-phase-n{font-size:.76rem;color:var(--muted);white-space:nowrap}
+.todo-step.done{background:var(--ok-soft);color:var(--ok)}
+.todo-chev{width:8px;height:8px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(-45deg);transition:transform .15s;flex:0 0 auto;justify-self:center}
+details[open] > summary .todo-chev{transform:rotate(45deg)}
+.todo-fold{gap:6px}
 .todo-phase-head h3{font-size:1rem}
 .todo-step{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--sunk);color:var(--ink-2);font-size:.78rem;font-weight:600}
 .todo-list{list-style:none;margin:0;padding:0;display:grid;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-m)}

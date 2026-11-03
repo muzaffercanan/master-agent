@@ -1,9 +1,9 @@
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { countries, data, viewByKey } from "../state/data";
 import { useStore } from "../state/store";
 import type { ChecklistItem, Country } from "../schema";
-import { checklistHint, hintCountries, itemsIn, progress, sectionOf, type HintCtx, type SectionId } from "../lib/checklist";
+import { checklistHint, firstOpenPhase, hintCountries, itemsIn, phaseKey, progress, secKey, sectionOf, type HintCtx, type SectionId } from "../lib/checklist";
 import { isProfileEmpty } from "../lib/eligibility";
 import type { ProgramView } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
@@ -56,11 +56,51 @@ function Item({ item, codes, ctx }: { item: ChecklistItem; codes: string[]; ctx:
   );
 }
 
+const OPEN_KEY = "mla_todo_open";
+
+/** Which sections and phases are unfolded; remembered in this browser only (a convenience, not user data). */
+function useOpenBlocks(initial: () => string[]) {
+  const [open, setOpen] = useState<Set<string>>(() => {
+    try {
+      const raw = localStorage.getItem(OPEN_KEY);
+      if (raw) return new Set(JSON.parse(raw) as string[]);
+    } catch {
+      /* storage unavailable or corrupt: fall back to the default */
+    }
+    return new Set(initial());
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem(OPEN_KEY, JSON.stringify([...open]));
+    } catch {
+      /* ignore */
+    }
+  }, [open]);
+  const set = (key: string, on: boolean) =>
+    setOpen(prev => {
+      if (prev.has(key) === on) return prev;
+      const next = new Set(prev);
+      if (on) next.add(key);
+      else next.delete(key);
+      return next;
+    });
+  return { open, set, replace: (keys: string[]) => setOpen(new Set(keys)) };
+}
+
 export function ChecklistPage() {
   const list = data.checklist;
   const { checklist, shortlist, profile } = useStore();
   const [sp, setSp] = useSearchParams();
   const T = useMemo(today, []);
+  // first visit: every section folded, and inside each one only the first phase with work left
+  const blocks = useOpenBlocks(() => {
+    if (!list) return [];
+    const ids: SectionId[] = ["common", ...countries.map(c => c.code), ...list.tracks.map(t => t.id)];
+    return ids.flatMap(s => {
+      const ph = firstOpenPhase(itemsIn(list, s), list.phases, checklist);
+      return ph ? [phaseKey(s, ph)] : [];
+    });
+  });
   if (!list) return <p className="empty">Yapılacaklar listesi yüklenemedi.</p>;
 
   const codes = countries.map(c => c.code);
@@ -77,6 +117,12 @@ export function ChecklistPage() {
     v ? next.set(k, v) : next.delete(k);
     setSp(next, { replace: true });
   };
+  // choosing a section chip unfolds it, so the filter never lands on a closed block
+  const pick = (id: string | null) => {
+    if (id) blocks.set(secKey(id), true);
+    set("u", id);
+  };
+  const allKeys = sections.flatMap(s => [secKey(s.id), ...list.phases.map(ph => phaseKey(s.id, ph.id))]);
   const ctx: HintCtx = {
     shortlist: shortlist.map(k => viewByKey.get(k)).filter((v): v is ProgramView => !!v),
     profile,
@@ -98,17 +144,21 @@ export function ChecklistPage() {
 
       <div className="toolbar todo-toolbar">
         <div className="chips" role="group" aria-label="Bölüm">
-          <button type="button" className="chipbtn" aria-pressed={!sel} onClick={() => set("u", null)}>Hepsi <span className="n">{all.done}/{all.total}</span></button>
+          <button type="button" className="chipbtn" aria-pressed={!sel} onClick={() => pick(null)}>Hepsi <span className="n">{all.done}/{all.total}</span></button>
           {sections.map(s => {
             const p = progress(itemsIn(list, s.id), checklist);
             return (
-              <button key={s.id} type="button" className="chipbtn" aria-pressed={sel === s.id} onClick={() => set("u", s.id)}>
+              <button key={s.id} type="button" className="chipbtn" aria-pressed={sel === s.id} onClick={() => pick(s.id)}>
                 {s.country && <Flag c={s.country} />} {s.id === "common" ? "Ortak" : s.name} <span className="n">{p.done}/{p.total}</span>
               </button>
             );
           })}
         </div>
         <label className="check"><input type="checkbox" checked={hideDone} onChange={e => set("gizle", e.target.checked ? "1" : null)} /> Tamamlananları gizle</label>
+        <span className="btnrow todo-fold">
+          <button type="button" className="btn sm" onClick={() => blocks.replace(allKeys)}>Hepsini aç</button>
+          <button type="button" className="btn sm" onClick={() => blocks.replace([])}>Hepsini kapat</button>
+        </span>
         <span className="push"><Bar {...all} /></span>
       </div>
 
@@ -124,28 +174,36 @@ export function ChecklistPage() {
         const p = progress(items, checklist);
         const shown = items.filter(i => !hideDone || !checklist[i.id]);
         const itemCodes = s.id === "common" ? codes : [s.id];
+        const sk = secKey(s.id);
         return (
-          <section key={s.id} className="todo-sec" aria-labelledby={`todo-h-${s.id}`}>
-            <div className="todo-sec-head">
+          <details key={s.id} className="todo-sec" open={blocks.open.has(sk)} onToggle={e => blocks.set(sk, e.currentTarget.open)}>
+            <summary className="todo-sec-head">
+              <span className="todo-chev" aria-hidden="true" />
               <h2 id={`todo-h-${s.id}`}>{s.country && <Flag c={s.country} />} {s.name}</h2>
               <Bar {...p} />
+            </summary>
+            <div className="todo-sec-body">
+              {s.desc && <p className="todo-sec-desc">{s.desc}</p>}
+              {shown.length === 0 && <p className="small muted">Bu bölümde yapılacak iş kalmadı.</p>}
+              {list.phases.map((ph, n) => {
+                const its = shown.filter(i => i.phase === ph.id);
+                if (!its.length) return null;
+                const pk = phaseKey(s.id, ph.id);
+                const pp = progress(items.filter(i => i.phase === ph.id), checklist);
+                return (
+                  <details key={ph.id} className="todo-phase" open={blocks.open.has(pk)} onToggle={e => blocks.set(pk, e.currentTarget.open)}>
+                    <summary className="todo-phase-head">
+                      <span className={`todo-step num${pp.total && pp.done === pp.total ? " done" : ""}`}>{n + 1}</span>
+                      <div><h3>{ph.name}</h3><p className="small muted">{ph.desc}</p></div>
+                      <span className="todo-phase-n num" title={`${pp.done}/${pp.total} tamamlandı`}>{pp.total ? `${pp.done}/${pp.total}` : `${its.length} bilgi`}</span>
+                      <span className="todo-chev" aria-hidden="true" />
+                    </summary>
+                    <ol className="todo-list">{its.map(i => <Item key={i.id} item={i} codes={itemCodes} ctx={ctx} />)}</ol>
+                  </details>
+                );
+              })}
             </div>
-            {s.desc && <p className="todo-sec-desc">{s.desc}</p>}
-            {shown.length === 0 && <p className="small muted">Bu bölümde yapılacak iş kalmadı.</p>}
-            {list.phases.map((ph, n) => {
-              const its = shown.filter(i => i.phase === ph.id);
-              if (!its.length) return null;
-              return (
-                <div key={ph.id} className="todo-phase">
-                  <div className="todo-phase-head">
-                    <span className="todo-step num">{n + 1}</span>
-                    <div><h3>{ph.name}</h3><p className="small muted">{ph.desc}</p></div>
-                  </div>
-                  <ol className="todo-list">{its.map(i => <Item key={i.id} item={i} codes={itemCodes} ctx={ctx} />)}</ol>
-                </div>
-              );
-            })}
-          </section>
+          </details>
         );
       })}
 

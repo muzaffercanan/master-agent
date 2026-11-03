@@ -7,7 +7,7 @@ import { nextDeadline, singleTermOnly } from "./programs";
 import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
-import { checklistHint, progress, sectionOf } from "./checklist";
+import { checklistHint, firstOpenPhase, progress, sectionOf } from "./checklist";
 import { median, rankingRows, rankTier, rankValue, sortRankingRows } from "./rank";
 import { DEFAULT_FILTERS, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
@@ -462,5 +462,16 @@ describe("soru-cevap", () => {
     expect(qaFilter(items, "", "Dil şartı", norm).map(x => x.id)).toEqual(["b"]);
     expect(qaFilter(items, "ielts", "", norm).map(x => x.id)).toEqual(["c"]);
     expect(qaFilter(items, "gre verbal", "Sınavlar", norm).map(x => x.id)).toEqual(["a"]);
+  });
+});
+
+describe("to-do page: first phase to open", () => {
+  const it_ = (id: string, phase: string, kind: "task" | "info" = "task") => ({ id, phase, kind }) as unknown as Parameters<typeof firstOpenPhase>[0][number];
+  const phases = [{ id: "exam" }, { id: "docs" }, { id: "visa" }];
+  const items = [it_("a", "exam"), it_("i", "docs", "info"), it_("b", "docs"), it_("c", "visa")];
+  it("skips finished phases and info-only work", () => {
+    expect(firstOpenPhase(items, phases, {})).toBe("exam");
+    expect(firstOpenPhase(items, phases, { a: true })).toBe("docs");
+    expect(firstOpenPhase(items, phases, { a: true, b: true, c: true })).toBeUndefined();
   });
 });
