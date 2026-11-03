@@ -14,6 +14,39 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 4 Kasım 2026: Kabul erteleme, geç geliş, eksik bloke hesap (Soru-Cevap `kabul-erteleme`)
+
+Resmi sayfadan okunanlar: FAU Yapay Zekâ SSS'si ve geç geliş duyurusu, TU Dresden CS/CMS karşılama sunumu (WS 2026/27), uni-assist VPD sayfası, Konsolosluk Hizmet Portalı (ayda 992 €), TU Wien kayıt son günleri, PoliMi başvuru durumu sayfası. "Şu an" yeri: `src/content/qa/2026-11-04.tsx`; FAU AI ve TU Dresden notları `data/universities/de/{fau,tu-dresden}.json`.
+
+- [ ] **Alman okullarının erteleme ve geç geliş kuralları**
+  - Neden: Mannheim, Saarland, KIT, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe ve Deggendorf'un sayfalarında yazılı bir kural bulunamadı.
+  - Şu an: tabloda "bulunamadı".
+  - Nereden: her okulun uluslararası ofisi veya program koordinatörü; RWTH için "latecomer" sayfası (AStA sayfası rwth-aachen.de/latecomer'a bağlanıyor, adres 404 verdi).
+- [ ] **Frankfurt UAS: "erteleme mümkün değil"**
+  - Neden: yalnızca arama özeti; geç geliş sayfası site taşınması yüzünden 404 (taşınma Aralık 2026'ya kadar sürüyor).
+  - Nereden: frankfurt-university.de yeni sitesi, "Late arrival / Verspätete Einreise".
+- [ ] **Kısmi bloke hesap + kısmi taahhütname birleştirilebilir mi?**
+  - Neden: Dışişleri SSS'si yolları "veya" ile sayıyor; birleştirmeden söz etmiyor.
+  - Nereden: Ankara Büyükelçiliği veya İstanbul/İzmir Başkonsolosluğu.
+- [ ] **Türkiye'de öğrenci vizesi işlem süresi**
+  - Neden: resmi süre bulunamadı; üçüncü taraf 1–3 ay diyor.
+  - Nereden: tuerkei.diplo.de, digital.diplo.de SSS.
+- [ ] **İlk dönemde izin (Urlaubssemester)**
+  - Neden: hiçbir okulun kuralı okunmadı.
+  - Nereden: okulların Immatrikulationsordnung'u.
+- [ ] **Bekleyen vize başvurusu yeni dönemin kabul mektubuyla güncellenebilir mi?**
+  - Neden: hiçbir kaynakta yok.
+  - Nereden: temsilcilik.
+- [ ] **TU Wien ve JKU: kayıt son gününden sonra kabul taşınıyor mu?**
+  - Neden: TU Wien sayfası yalnızca 31 Ekim / 31 Mart son günlerini veriyor; JKU yalnızca arama özetinden.
+  - Nereden: TU Wien Admission Office, admission@jku.at.
+- [ ] **PoliMi erteleme şartları ve Cenova'nın 45 gün kuralı**
+  - Neden: PoliMi sayfasında yalnızca "2026/27 talepleri kapandı" yazıyor; Cenova arama özetinden.
+  - Nereden: PoliMi International Admissions; unige.it.
+- [ ] **Erasmus Mundus bursu ertelenebilir mi?**
+  - Neden: EACEA veya konsorsiyum kuralı okunmadı.
+  - Nereden: ilgili programın koordinatörü, burs sözleşmesi.
+
 ## 3 Kasım 2026: GRE Verbal şartları (Soru-Cevap `gre-verbal`)
 
 Resmi sayfadan okunanlar: Mannheim Data Science, RWTH'nin beş programı, ETS (sınav yapısı, puanlama, 2026-27 yüzdelik tablosu, bülten), ODTÜ ALES–GRE tablosu. "Şu an" yeri: `src/content/qa/2026-11-03.tsx` ve `data/universities/de/{rwth,mannheim}.json` → `gre`.
