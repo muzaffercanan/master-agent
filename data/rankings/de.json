@@ -75,7 +75,7 @@
       "edition": "2026",
       "kind": "cs",
       "publisher": "ShanghaiRanking Consultancy",
-      "url": "https://www.shanghairanking.com/rankings/gras/2026/RS0210",
+      "url": "https://www.shanghairanking.com/rankings/gras/2026/AS0210",
       "retrievedAt": "2026-10-28",
       "listedTo": 500,
       "note": "Yalnızca ilk 500 yayımlanır."
@@ -103,6 +103,7 @@
       "note": "Canlı veri; dünya sırası. Yalnızca seçici konferans yayınlarını sayar, itibar anketi yok. Eşit puanlı kurumlar aynı sırayı alır. Derece vermeyen Max Planck Society (32.) ve CISPA (93.) tabloya alınmadı."
     }
   ],
+  "scope": "Tabloda en az bir listede ilk 500'e giren {n} kurum var.",
   "entries": [
     {
       "id": "tum",

@@ -438,6 +438,8 @@ export const RankingEntry = z.object({
 export const RankingTable = z.object({
   country: z.string(),
   sources: z.array(RankingSource).min(1),
+  /** one sentence on which schools the table holds; "{n}" is replaced by the number of entries */
+  scope: z.string().optional(),
   entries: z.array(RankingEntry),
   /** where the entries' uniAssist values come from */
   uniAssistSource: z.object({ url: z.string().url(), retrievedAt: DateStr }).optional(),

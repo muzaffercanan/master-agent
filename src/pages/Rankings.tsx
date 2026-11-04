@@ -167,6 +167,12 @@ export function RankingsPage() {
   if (!table) return <p className="empty">Henüz sıralama verisi yok.</p>;
   const country = countryByCode.get(table.country);
   const retrieved = [...new Set(table.sources.map(s => s.retrievedAt))].sort().at(-1)!;
+  const words = ["sıfır", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"];
+  const count = (k: "overall" | "cs") => {
+    const n = table.sources.filter(s => s.kind === k).length;
+    return words[n] ?? String(n);
+  };
+  const scope = (table.scope ?? "Tabloda {n} kurum var.").replace("{n}", String(table.entries.length));
 
   return (
     <>
@@ -174,7 +180,7 @@ export function RankingsPage() {
         <div className="eyebrow">Dünya sıralamaları</div>
         <h1>Rankingler</h1>
         <p className="lede">
-          {country && <><Flag c={country} /> </>}{country?.name ?? table.country} üniversitelerinin {table.sources.length} sıralamadaki yeri, yan yana: dört genel, beş bilgisayar bilimi listesi. Tabloda en az bir listede ilk 500'e giren {table.entries.length} kurum var. Sayılar {fmt(retrieved)} tarihinde yayıncıların kendi sitelerinden alındı.
+          {country && <><Flag c={country} /> </>}{country?.name ?? table.country} üniversitelerinin {table.sources.length} sıralamadaki yeri, yan yana: {count("overall")} genel, {count("cs")} bilgisayar bilimi listesi. {scope} Sayılar {fmt(retrieved)} tarihinde yayıncıların kendi sitelerinden alındı.
         </p>
         {tables.length > 1 && (
           <div className="chips" role="group" aria-label="Ülke">
