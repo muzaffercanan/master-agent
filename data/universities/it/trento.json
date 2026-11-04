@@ -11,29 +11,60 @@
     "theWorld": { "year": 2027, "rank": "351–375" },
     "theCs": { "year": 2026, "rank": "201–250" }
   },
-  "intakes": [],
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [{ "name": "AB dışı (İtalya dışında oturanlar)", "deadline": "2027-03-04", "audience": "non-eu" }],
+      "status": "tahmin",
+      "note": "2026/27 DISI çağrısından bir yıl kaydırıldı. 2026/27'de: başvuru 4 Mart 2026 12.00 (CET), sıralama ve burslar 25 Mayıs 2026'ya kadar, sonra 100 € onay ücreti, onaydan sonra 2 hafta içinde Universitaly ön kaydı. Lisansın en geç 30 Haziran 2026'da bitmiş olması gerekiyordu. Vizesini 31 Ekim 2026'ya kadar alamayan kabulünü kaybediyor. Dersler yalnızca yüz yüze. 2027/28 çağrısı 4 Kasım 2026 itibarıyla yayımlanmadı."
+    }
+  ],
+  "requirements": {
+    "english": { "moiAccepted": true, "note": "DISI çağrısı 2026/27, Ek 1: B2. Kabul edilen kanıtlar: uluslararası tanınan bir sertifika (UniTrento dil merkezi CLA'nın listesi), lisansın resmi olarak İngilizce verildiğini gösteren üniversite yazısı, başka bir üniversitede dört beceriyi ölçen B2 sınavı ya da İngilizce konuşulan bir ülke vatandaşlığı. Türkiye'deki İngilizce lisans için üniversite yazısı yeterli." },
+    "gpa": { "note": "Asgari not yok. Kurul 100 puan üzerinden değerlendiriyor: önceki eğitimin programla uyumu en fazla 30, not ve sonuçlar (lisans, varsa lisansüstü ve okul dışı etkinlikler) en fazla 65, B2 üstü İngilizce veya başka diller en fazla 5. 50 puan ve üstü kabul edilebilir; eşitlikte genç aday önde. Ücret ve burs da bu puana bağlı." },
+    "documents": ["Pasaport (kimlik sayfası)", "Lisans diploması veya beklenen mezuniyet tarihini gösteren belge; not sisteminin tam açıklamasıyla", "Transkript: tüm dersler, notlar, ağırlıklı ortalama ve en düşük–en yüksek not aralığı", "İngilizce CV (tercihen Europass)", "İngilizce yeterlik kanıtı"],
+    "portal": "UniTrento çevrim içi başvuru (her program için ayrı başvuru, her biri 30 €) → sıralama → 100 € onay ücreti → Universitaly ön kaydı → vize → kayıt",
+    "interview": "Belgeler yeterli değerlendirmeye izin vermezse kurul çevrim içi mülakat isteyebilir.",
+    "note": "Belgeler İngilizce veya İtalyanca değilse resmi çeviri gerekir. Diploma denkliği yalnızca kabul ve ön kayıttan sonra incelenir."
+  },
   "costs": {
-    "tuition": { "kind": "unknown", "note": "Doğrulanamadı: Trento'nun siteleri otomatik erişime 'insan doğrulaması' (CAPTCHA) gösteriyor. Üçüncü taraf bir broşür özeti AB dışı için 1.000–6.500 € aralığı veriyor; güvenilir değil." }
+    "tuition": { "kind": "varies", "note": "DISI çağrısı 2026/27, Madde 6: İtalya dışında oturan AB dışı öğrenci için en yüksek ücret yılda 10.000 €; başvuru puanına göre düşüyor: 90–100 puan ücretsiz, 70–89,99 puan 1.000 €, 60–69,99 puan 3.000 €, 50–59,99 puan 6.500 €. İkinci yıl, 10 Ağustos'a kadar alınan krediye göre: 42 ECTS ve üstü ücretsiz, 36–41 için 1.000 €, 24–35 için 3.000 €, 6–23 için 6.500 €, 6'nın altı 10.000 €. Bölge vergisi ve pul bu araştırmada doğrulanmadı." },
+    "applicationFee": { "amount": 30, "currency": "EUR", "per": "once" },
+    "note": "Kabulden sonra 100 € onay ücreti; iade edilmez ve öğrenim ücretine sayılmaz."
   },
   "scholarships": [
     {
+      "name": "UniTrento bursu (AB dışı öğrenciler)",
+      "provider": "Università degli Studi di Trento",
+      "coverage": "Sıralamanın başındaki ve en az 70/100 puan alan AB dışı adaylara. Bursiyer öğrenim ücretinden muaf; para, hareketlilik giderlerine kısmi katkı olarak İtalya'ya varınca ödeniyor. Burs sayısı ve tutarı sıralamayla birlikte açıklanıyor; ayrı başvuru yok. MAECI, Unicolor ve IYT bursuyla birlikte alınamaz.",
+      "audience": "non-eu",
+      "status": "kesin"
+    },
+    {
       "name": "Invest Your Talent in Italy",
       "provider": "MAECI, ICE, Uni-Italia",
-      "coverage": "Trento programa katılıyor (IYT üniversite listesi). 9 ayda 10.800 € ve harç muafiyeti; 2027 çağrısı henüz açılmadı.",
+      "coverage": "Trento programa katılıyor (IYT üniversite listesi). 9 ayda 10.800 € ve harç muafiyeti; 2027 çağrısı henüz açılmadı. UniTrento bursuyla birlikte alınamaz.",
       "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
       "audience": "non-eu",
       "status": "kesin",
       "ref": "invest-your-talent"
     }
   ],
-  "admissionsSummary": "Bilgi Mühendisliği ve Bilgisayar Bölümü (DISI) yüksek lisansları için AB dışı adaylara ayrı bir çağrı var. Arama özetlerine göre 2026/27'de son gün 4 Mart 2026 12.00, sıralama 25 Mayıs 2026; sayfalar otomatik erişime kapalı olduğu için resmi metinden doğrulanmadı.",
+  "admissionsSummary": "Bilgi Mühendisliği ve Bilgisayar Bölümü (DISI) İngilizce yüksek lisansları (Computer Science, Information Engineering, Artificial Intelligence Systems) için yalnızca İtalya dışında oturan AB dışı adaylara ayrı bir çağrı açıyor. 2026/27'de son gün 4 Mart 2026, sıralama 25 Mayıs. Her programda 60 yer, 20'si EIT adaylarına ayrılmış. Asgari not yok; 100 puanlık değerlendirmede 50 ve üstü kabul edilebilir. Türkiye'deki İngilizce lisans için üniversitenin öğretim dili yazısı İngilizce belgesi sayılıyor.",
+  "fundingSummary": "Ücret başvuru puanına bağlı: 90 ve üstü ücretsiz, 70–89 arası 1.000 €, 60–69 arası 3.000 €, 50–59 arası 6.500 €. 70 ve üstü puan alanlar arasından UniTrento bursu da veriliyor (ücret muafiyeti ve kısmi nakit). AB dışı kabul edilenlere ücretli kampüs yurdu garanti.",
   "people": [],
   "links": [
     { "label": "UniTn: AIS, AB dışı adaylar için kabul", "url": "https://corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans" },
-    { "label": "UniTn: DISI yüksek lisans kabul çağrısı 2026/27 (PDF)", "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf" }
+    { "label": "UniTn: DISI yüksek lisans kabul çağrısı 2026/27 (İngilizce, PDF)", "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf" }
   ],
-  "sources": [],
-  "verifiedAt": "2026-11-01",
+  "sources": [
+    { "label": "UniTn: AIS, AB dışı adaylar için kabul ve takvim (2026/27)", "url": "https://corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans" },
+    { "label": "UniTn: DISI AB dışı kabul çağrısı 2026/27, İngilizce nezaket çevirisi (PDF)", "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf" },
+    { "label": "UniTn: DISI AB dışı kabul çağrısı 2026/27, bağlayıcı İtalyanca metin (PDF)", "url": "https://corsi.unitn.it/sites/cds/files/2025-12/bando-ammissione-lm-disi-non-eu-26-27.pdf" }
+  ],
+  "verifiedAt": "2026-11-04",
   "programs": [
     {
       "id": "artificial-intelligence-systems",
@@ -44,22 +75,34 @@
       "languages": ["en"],
       "durationSemesters": 4,
       "ects": 120,
-      "intakes": [
-        {
-          "term": "fall",
-          "cycle": "2027-28",
-          "offered": "yes",
-          "rounds": [{ "name": "AB dışı (İtalya dışında oturanlar)", "deadline": "2027-03-04", "audience": "non-eu" }],
-          "status": "tahmin",
-          "note": "Arama özetine göre 2026/27'de AB dışı son gün 4 Mart 2026 12.00 (CET), sıralama 25 Mayıs, mezuniyet için son tarih 30 Haziran 2026. Resmi sayfa ve çağrı PDF'i 'insan doğrulaması' istediği için açılamadı; tarih doğrulanmadı."
-        }
-      ],
+      "quota": "60 yer (AB dışı çağrı), 20'si EIT adaylarına ayrılmış",
       "requirements": {
-        "english": { "note": "Arama özeti: B2 düzeyi. Kabul edilen sertifikalar ve MOI kuralı doğrulanmadı." }
+        "ects": { "areas": [], "note": "Bilgi mühendisliği (L-8), endüstri mühendisliği (L-9) veya bilgisayar bilimi (L-31) lisansı doğrudan yeterli. Başka alanlarda kimya, fizik, matematik ve istatistikte en az 36 kredi ile bilgisayarda en az 12 kredi. Yabancı derecede içerik ders ders kontrol ediliyor: analiz, lineer cebir, ayrık matematik, olasılık ve istatistik, fizik (mekanik ve elektromanyetizma), programlama ve veri tabanı, algoritma ve veri yapıları." }
       },
       "scholarships": [],
-      "notes": "Şartlar, kontenjan (özetlerde 30 ile 60 arasında çelişkili sayılar), ücret ve başvuru ücreti (özetlerde 30 €) resmi kaynaktan doğrulanamadı. Siteyi tarayıcıda kendin açıp doğrulamak gerekiyor.",
-      "links": []
+      "notes": "Şartlar 2026/27 DISI çağrısından; 2027/28 çağrısı muhtemelen Aralık 2026'da yayımlanacak.",
+      "links": [
+        { "label": "UniTn: AIS, AB dışı adaylar için kabul", "url": "https://corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans" }
+      ]
+    },
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["core"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "quota": "60 yer (AB dışı çağrı), 20'si EIT adaylarına ayrılmış",
+      "requirements": {
+        "ects": { "areas": [{ "area": "Bilgisayar ve bilgi mühendisliği dersleri (INF/01, ING-INF)", "min": 45 }, { "area": "Matematik, fizik ve istatistik dersleri", "min": 30 }], "note": "Bilgi mühendisliği (L-8) veya bilgisayar bilimi (L-31) lisansı doğrudan yeterli. Diğerleri için matematik, fizik ve istatistikte en az 30, bilgisayar ve bilgi mühendisliğinde en az 45 kredi. Yabancı derecede içerik kontrol ediliyor: analiz, lineer cebir, programlama, bilgisayar mimarisi, olasılık ve istatistik, fizik, ağlar (TCP/UDP, IP), sinyal işleme." }
+      },
+      "scholarships": [],
+      "notes": "Şartlar 2026/27 DISI çağrısından (AB dışı adaylar).",
+      "links": [
+        { "label": "DISI kabul çağrısı 2026/27 (PDF)", "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf" }
+      ]
     }
   ]
 }

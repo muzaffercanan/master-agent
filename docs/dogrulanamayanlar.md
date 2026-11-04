@@ -282,10 +282,18 @@ Resmi metinden okunanlar: AB Direktifi 2016/801 (madde 25, 31), § 20 ve § 4a A
 - [x] **UniPi (Pisa) – Computer Science MSc şartları, son günleri, ücreti, İngilizce oranı**
   - 4 Kasım 2026: bölümün AB dışı çağrısı (2026/27), yönetmelik özeti ve ücret sayfaları okundu. Program tamamen İngilizce; 2026/27 AB dışı son gün 5 Şubat 2026; 30 € başvuru ücreti; Türkiye ücreti 1.160 €/yıl. Eski bağlantı 404 veriyordu, düzeltildi.
 
-- [ ] **UniTn (Trento) – Artificial Intelligence Systems MSc şartları, son günleri, ücreti**
-  - Neden: 4 Kasım 2026'da da açılamadı. `corsi.unitn.it` ve `unitn.it` otomatik isteklere ve uygulama içi tarayıcıya "insan doğrulaması" (CAPTCHA) gösteriyor; geçilmedi. Yalnızca arama özetleri okundu: 2026/27 AB dışı son gün 4 Mart 2026 12.00, sıralama 25 Mayıs, B2 İngilizce; kontenjan özetlerde 30 ve 60 olarak çelişiyor; başvuru ücreti 30 €.
-  - Şu an: `trento.json`'da AIS 2027/28 son günü 4 Mart 2027 (`tahmin`), ücret "bilinmiyor", şartlar boş.
-  - Nereden: `corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans` ve `corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf`, kendi tarayıcında.
+- [x] **UniTn (Trento) – Artificial Intelligence Systems MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: kullanıcı uygulama içi tarayıcıda doğrulamayı geçince AIS'in AB dışı kabul sayfası ve 2026/27 DISI çağrısının İngilizce nezaket çevirisi (16 sayfa) okundu. Son gün 4 Mart 2026, 60 yer (20'si EIT), 30 € başvuru + 100 € onay ücreti, asgari not yok (100 puanlık değerlendirme, 50 ve üstü kabul), MOI yazısı kabul, ücret puana göre 0 / 1.000 / 3.000 / 6.500 / 10.000 €, 70 puan üstüne burs. `trento.json` dolduruldu, Computer Science eklendi. Bağlayıcı metin İtalyanca; yalnızca İngilizce çeviri okundu.
+
+- [ ] **Trento: 2026/27 AIS sıralama listesi ve burs tutarı**
+  - Neden: doğrulamanın süresi dolunca `corsi.unitn.it` yeniden "insan doğrulaması" istedi, kullanıcı ikinci kez geçemedi. Listede kaç kişinin kabul edildiği, kaç burs verildiği ve puan dağılımı var; burs tutarı da sıralamayla açıklanıyor.
+  - Şu an: `trento.json` → UniTrento bursunda tutar yok.
+  - Nereden: `corsi.unitn.it/sites/cds/files/2026-05/ranking-non-eu-m-artificial-intelligence-systems-26-27.pdf`, kendi tarayıcında.
+
+- [ ] **Trento: bölge vergisi, pul ve burs sayfası**
+  - Neden: `www.unitn.it` ayrı bir Cloudflare doğrulaması istiyor, geçilemedi. Ücret tablosu çağrıdan okundu ama vergi ve pul orada yok.
+  - Şu an: `trento.json` → ücret notunda "doğrulanmadı"; `it.json` → "Trentino tutarı doğrulanmadı".
+  - Nereden: `www.unitn.it/en/node/1023` (ücretler), `www.unitn.it/en/node/1328` (burslar), Opera Universitaria Trento.
 
 ### Rankings/it.json kaynakları
 
@@ -363,11 +371,6 @@ Resmi kaynaktan okunanlar: PoliMi "Foreign qualification – Deadlines" ve progr
   - Neden: ER.GO, DiSCo, DSU Toscana, EDISU ve ESU bando'ları okunmadı.
   - Şu an: `dsu-italy.json` yalnızca PoliMi tutarlarını veriyor.
   - Nereden: bölge kurumlarının 2026/27 bando'ları.
-
-- [ ] **Trentino bölge vergisi**
-  - Neden: Trento sayfaları açılmadı.
-  - Şu an: `it.json` → "Trentino tutarı doğrulanmadı".
-  - Nereden: Opera Universitaria Trento.
 
 - [ ] **Sapienza: ön seçimde program bazında istenen ek belgeler**
   - Neden: sayfa "çoğu program şunları ister" diye genel liste veriyor; program bazında ek belge listesi okunmadı.
