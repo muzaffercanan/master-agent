@@ -4,7 +4,7 @@
   "provider": "İtalya Dışişleri Bakanlığı (MAECI), ICE ve Uni-Italia",
   "category": "it",
   "hostCountries": ["it"],
-  "hostNote": "Programa katılan 24 İtalyan üniversitesi; aralarında Politecnico di Milano, Politecnico di Torino, Padova, Trento, Genova, Milano-Bicocca, Firenze, Verona, Tor Vergata, Modena-Reggio, Calabria var.",
+  "hostNote": "Programa katılan 24 İtalyan üniversitesi. Atlastaki okullardan Politecnico di Milano, Politecnico di Torino, Padova, Trento ve Pisa katılıyor; UniBo ve Sapienza katılmıyor. Diğerleri: Bergamo, Brescia, Cassino, Calabria, Camerino, Ca' Foscari, Firenze, Genova, IUAV, IULM, Macerata, Milano-Bicocca, Modena-Reggio, Parma, Salento, Siena, Tor Vergata, Tuscia, Verona.",
   "summary": "İngilizce yüksek lisans (laurea magistrale) veya master programları için 9 aylık 10.800 € burs ve öğrenim ücreti muafiyeti. Alanlar: mühendislik ve ileri teknolojiler (bilgisayar dahil), mimarlık/tasarım, ekonomi/işletme. Programda İtalyanca kursu ve bir İtalyan şirketinde zorunlu staj var. Türkiye uygun ülkeler listesinde.",
   "level": "full",
   "tuition": "waived",
@@ -18,12 +18,15 @@
   "cs": "yes",
   "csNote": "'Mühendislik ve ileri teknolojiler' alanındaki İngilizce bilgisayar ve veri programları. Seçtiğin programın IYT listesinde olması şart.",
   "requirements": {
-    "english": { "moiAccepted": true, "note": "B2 düzeyinde sertifika (IELTS, TOEFL iBT, Cambridge, PTE…). İngilizce okunmuş lisans için üniversitenin yazısı C1 sayılabilir." },
+    "english": {
+      "moiAccepted": true,
+      "note": "B2 düzeyinde sertifika (IELTS, TOEFL iBT, Cambridge, PTE…). İngilizce okunmuş lisans için üniversitenin yazısı C1 sayılabilir."
+    },
     "otherLanguage": "İtalyanca belgesi zorunlu değil, ek puan getirir; yoksa gitmeden önce kurs taahhüdü.",
     "note": "Yüksek lisansa kayıt için geçerli lisans diploması (mezun olmuş olmalısın; son sınıf öğrencisi başvuramaz). Seçtiğin programa üniversitenin kendi ön başvurusunu da yapmalısın. Yaş sınırı her çağrıda ayrıca belirtilir."
   },
   "calls": [
-    { "cycle": "2027-28", "status": "tahmin", "note": "Resmî site 'yeni başvuru 2027'de açılıyor' diyor; tarih yok. 2026–27 çağrısının son günü 11 Mayıs 2026 18:00'di." }
+    { "cycle": "2027-28", "status": "tahmin", "note": "Resmî site 'yeni başvuru 2027'de açılıyor' diyor; tarih yok. 2026–27 çağrısında başvuru 20 Nisan – 11 Mayıs 2026 18:00 arasındaydı ve burs 1 Ekim 2026'da başlıyordu; 2027 çağrısı da büyük olasılıkla Nisan–Mayıs'ta." }
   ],
   "howToApply": [
     "IYT kurs listesinden bir program seç ve üniversiteye IYT adayı olduğunu belirterek ön başvuru yap.",
@@ -32,7 +35,9 @@
   ],
   "notes": [
     "Halen İtalya'da okuyanlar ve İtalyan diploması olanlar başvuramaz.",
-    "Bazı üniversiteler ayrıca 'Borse Ateneo' denen kendi bursunu da bu program içinden verir."
+    "Bazı üniversiteler ayrıca 'Borse Ateneo' denen kendi bursunu da bu program içinden verir.",
+    "IYT, DSU dahil diğer İtalyan devlet veya kamu kurum burslarıyla uyumsuzdur (Erasmus+ dahil). Biri alınırsa diğeri düşer.",
+    "Yaş sınırı: 2026-27 çağrısında 1 Ocak 2000 veya sonrası doğum. 2027-28 çağrısında kural değişebilir; yeni çağrı metnini kontrol et."
   ],
   "links": [
     { "label": "IYT resmî sitesi", "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/invest-your-talent-in-italy" },
@@ -41,7 +46,10 @@
   "sources": [
     { "label": "IYT ana sayfa: uygun ülkeler (Türkiye dahil)", "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/invest-your-talent-in-italy" },
     { "label": "IYT SSS: 9 ay için 10.800 € ve ücret muafiyeti", "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/frequently-asked-questions" },
-    { "label": "MAECI IYT sayfası: 2026–27 son günü", "url": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/invest-your-talent-in-italy/" }
+    { "label": "MAECI IYT sayfası: 2026–27 son günü", "url": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/invest-your-talent-in-italy/" },
+    { "label": "IYT 11. Dönem Çağrı Metni (PDF, 2026-27): 10.800 €, yaş sınırı, ülke listesi, DSU uyumsuzluğu", "url": "https://investyourtalent.esteri.it/SitoIYT/EN/pdf/CALL_IYT_ENGLISH_2026.pdf" },
+    { "label": "IYT 'Current call' sayfası: 2026 başvuru penceresi ve yaş sınırı", "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call" },
+    { "label": "IYT üniversite listesi", "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/universities" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-04"
 }

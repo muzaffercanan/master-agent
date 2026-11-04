@@ -1,0 +1,65 @@
+{
+  "id": "trento",
+  "country": "it",
+  "name": "Università degli Studi di Trento",
+  "short": "UniTn",
+  "city": "Trento",
+  "region": "Trentino-Alto Adige",
+  "type": "state",
+  "languages": ["en", "it"],
+  "rankings": {
+    "theWorld": { "year": 2027, "rank": "351–375" },
+    "theCs": { "year": 2026, "rank": "201–250" }
+  },
+  "intakes": [],
+  "costs": {
+    "tuition": { "kind": "unknown", "note": "Doğrulanamadı: Trento'nun siteleri otomatik erişime 'insan doğrulaması' (CAPTCHA) gösteriyor. Üçüncü taraf bir broşür özeti AB dışı için 1.000–6.500 € aralığı veriyor; güvenilir değil." }
+  },
+  "scholarships": [
+    {
+      "name": "Invest Your Talent in Italy",
+      "provider": "MAECI, ICE, Uni-Italia",
+      "coverage": "Trento programa katılıyor (IYT üniversite listesi). 9 ayda 10.800 € ve harç muafiyeti; 2027 çağrısı henüz açılmadı.",
+      "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
+      "audience": "non-eu",
+      "status": "kesin",
+      "ref": "invest-your-talent"
+    }
+  ],
+  "admissionsSummary": "Bilgi Mühendisliği ve Bilgisayar Bölümü (DISI) yüksek lisansları için AB dışı adaylara ayrı bir çağrı var. Arama özetlerine göre 2026/27'de son gün 4 Mart 2026 12.00, sıralama 25 Mayıs 2026; sayfalar otomatik erişime kapalı olduğu için resmi metinden doğrulanmadı.",
+  "people": [],
+  "links": [
+    { "label": "UniTn: AIS, AB dışı adaylar için kabul", "url": "https://corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans" },
+    { "label": "UniTn: DISI yüksek lisans kabul çağrısı 2026/27 (PDF)", "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf" }
+  ],
+  "sources": [],
+  "verifiedAt": "2026-11-01",
+  "programs": [
+    {
+      "id": "artificial-intelligence-systems",
+      "name": "Artificial Intelligence Systems",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["ai"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "intakes": [
+        {
+          "term": "fall",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [{ "name": "AB dışı (İtalya dışında oturanlar)", "deadline": "2027-03-04", "audience": "non-eu" }],
+          "status": "tahmin",
+          "note": "Arama özetine göre 2026/27'de AB dışı son gün 4 Mart 2026 12.00 (CET), sıralama 25 Mayıs, mezuniyet için son tarih 30 Haziran 2026. Resmi sayfa ve çağrı PDF'i 'insan doğrulaması' istediği için açılamadı; tarih doğrulanmadı."
+        }
+      ],
+      "requirements": {
+        "english": { "note": "Arama özeti: B2 düzeyi. Kabul edilen sertifikalar ve MOI kuralı doğrulanmadı." }
+      },
+      "scholarships": [],
+      "notes": "Şartlar, kontenjan (özetlerde 30 ile 60 arasında çelişkili sayılar), ücret ve başvuru ücreti (özetlerde 30 €) resmi kaynaktan doğrulanamadı. Siteyi tarayıcıda kendin açıp doğrulamak gerekiyor.",
+      "links": []
+    }
+  ]
+}

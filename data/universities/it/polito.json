@@ -1,0 +1,133 @@
+{
+  "id": "polito",
+  "country": "it",
+  "name": "Politecnico di Torino",
+  "short": "PoliTo",
+  "city": "Torino",
+  "region": "Piemonte",
+  "type": "state",
+  "languages": ["en", "it"],
+  "rankings": {
+    "theWorld": { "year": 2027, "rank": "401–450" }
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        { "name": "1. çağrı", "open": "2026-12-19", "deadline": "2027-01-29", "audience": "all" },
+        { "name": "2. çağrı", "open": "2027-03-03", "deadline": "2027-04-02", "audience": "all" }
+      ],
+      "status": "tahmin",
+      "note": "2026/27 takviminden bir yıl kaydırıldı (uzatma öncesi tarihler). 2026/27'de: 1. çağrı 19 Aralık 2025 – 29 Ocak 2026, 15 gün uzatılarak 13 Şubat 2026 14.00; sonuç 15 Nisan; vize için Universitaly 30 Haziran. 2. çağrı 18 Mart – 20 Nisan 2026 (uzatılmış); sonuç 22 Haziran; Universitaly 15 Temmuz. 3. çağrı yalnızca AB ve İtalya'da oturan AB dışı adaylar için. Bir çağrıda tek başvuru, en fazla iki program; eksik belgeyle gönderilen başvuru reddedilir ve aynı yıl tekrar başvurulamaz. Kabul yalnızca o yıl için geçerli, erteleme yok. 2027/28 tarihleri Aralık 2026'da bekleniyor."
+    }
+  ],
+  "requirements": {
+    "english": { "ielts": 5.5, "moiAccepted": false, "note": "A.Y. 2026/2027 course-specific requirements: İngilizce programlar için B2, IELTS 5,5; diğer sınavların karşılığı PoliTo dil merkezinin tablosunda. Muafiyet yalnızca ABD, Kanada, Birleşik Krallık, İrlanda, Avustralya, Yeni Zelanda ve listedeki İngilizce eğitim veren ülkelerden alınan dereceler için; Türkiye listede yok. TOEFL'de sonuç kodu C285." },
+    "gpa": { "note": "Asgari GNO yayımlanmıyor; akademik kurul not ortalamasına ve müfredat uyumuna bakıyor." },
+    "documents": ["Pasaport", "CV", "Lisans diploması veya mezuniyet tarihini gösteren resmi belge", "Resmi transkript", "Ders tanımları (syllabus)", "İngilizce belgesi", "İsteğe bağlı: GRE, referans veya niyet mektubu, staj ya da iş deneyimi belgesi (en fazla bir belge)"],
+    "portal": "Apply@polito (50 € başvuru ücreti) → kabul → Universitaly ön kaydı → vize",
+    "note": "Belgeler antetli, kaşeli ve imzalı olmalı; İtalyanca, İngilizce, Fransızca veya İspanyolca değilse resmi çeviriyle tek dosyada yüklenir."
+  },
+  "costs": {
+    "tuition": {
+      "kind": "paid",
+      "feeNonEU": { "amount": 1383, "currency": "EUR", "per": "year" },
+      "note": "Ücret yönetmeliği (2025/26'dan itibaren kayıt olanlar), Ek 2: AB dışı öğrencinin yıllık ücreti vatandaşlık ülkesinin kişi başı GSYİH'sine göre 600–3.600 € arası; Türkiye satırı 1.544 €, bölge vergisi (140 €), pul (16 €) ve sigorta (5 €) dahil. Burada 1.383 € katkı payı ayrı, bölge vergisi ayrı gösterildi. 2026/27 ve 2027/28 tablosu ayrıca doğrulanmadı."
+    },
+    "regionalFee": { "region": "Piemonte", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin" },
+    "applicationFee": { "amount": 50, "currency": "EUR", "per": "once" },
+    "note": "Ayrıca 16 € pul ve 5 € kaza sigortası."
+  },
+  "scholarships": [
+    {
+      "name": "TOPoliTO bursu",
+      "provider": "Politecnico di Torino",
+      "coverage": "Seçilen uluslararası lisans ve yüksek lisans öğrencilerine yılda 8.000 € brüt. Çağrı metni, seçim ölçütleri ve 2027/28 son günü bu araştırmada okunamadı.",
+      "amount": { "amount": 8000, "currency": "EUR", "per": "year" },
+      "audience": "all",
+      "link": "https://www.polito.it/en/education/international-students/financial-aid",
+      "status": "tahmin"
+    },
+    {
+      "name": "Invest Your Talent in Italy",
+      "provider": "MAECI, ICE, Uni-Italia",
+      "coverage": "PoliTo programa katılıyor. 9 ayda 10.800 € ve harç muafiyeti; 2027 çağrısı henüz açılmadı.",
+      "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
+      "audience": "non-eu",
+      "status": "kesin",
+      "ref": "invest-your-talent"
+    }
+  ],
+  "admissionsSummary": "Yabancı diplomalılar için iki başvuru çağrısı var (2026/27'de Ocak–Şubat ve Mart–Nisan). Bilgisayar alanındaki İngilizce programlar (Computer Engineering, Cybersecurity Engineering, Data Science and Engineering, ICT for Smart Societies) aynı şartları istiyor: mühendislik veya bilgisayar lisansı, ders tanımları, IELTS 5,5. GRE zorunlu değil ama 'çok değerli'. Asgari GNO yayımlanmıyor.",
+  "fundingSummary": "Türk vatandaşı için ücret zaten düşük (2025/26 tablosunda her şey dahil 1.544 €/yıl). Üstüne TOPoliTO (8.000 €/yıl), IYT ve EDISU Piemonte'nin bölgesel bursu var.",
+  "people": [],
+  "links": [
+    { "label": "PoliTo: yabancı diplomayla yüksek lisans başvurusu", "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification" },
+    { "label": "PoliTo: 2026/27 programlara göre şartlar (PDF)", "url": "https://www.polito.it/sites/default/files/2025-12/A.%20Y.%2020262027%20COURSE%20SPECIFIC%20REQUIREMENTS.pdf" },
+    { "label": "PoliTo: uluslararası öğrenciler için burslar", "url": "https://www.polito.it/en/education/international-students/financial-aid" }
+  ],
+  "sources": [
+    { "label": "PoliTo: Applicants with a non-Italian qualification (2026/27 son günleri)", "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification" },
+    { "label": "PoliTo: ücret yönetmeliği, 2025/26'dan itibaren kayıt olanlar (PDF)", "url": "https://www.polito.it/sites/default/files/2025-10/ENG_Regolamento%20contribuz_immatricolati_post%20CDA_from25-26.pdf" }
+  ],
+  "verifiedAt": "2026-11-04",
+  "programs": [
+    {
+      "id": "computer-engineering",
+      "name": "Computer Engineering",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["core"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "areas": [], "note": "Önerilen geçmiş: herhangi bir mühendislik alanı veya bilgisayar bilimi. Ders tanımları zorunlu." },
+        "gre": { "policy": "optional", "note": "İsteğe bağlı ama 'çok değerli' (highly valued)." }
+      },
+      "scholarships": [],
+      "notes": "İtalyanca/İngilizce karma 'Ingegneria Informatica' sürümü ayrıca İtalyanca B2 istiyor; buradaki kayıt tamamen İngilizce sürüm.",
+      "links": [
+        { "label": "PoliTo: Computer Engineering", "url": "https://www.polito.it/en/education/master-s-degree-programmes/computer-engineering" }
+      ]
+    },
+    {
+      "id": "cybersecurity-engineering",
+      "name": "Cybersecurity Engineering",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["sec"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "areas": [], "note": "Önerilen geçmiş: herhangi bir mühendislik alanı veya bilgisayar bilimi. Ders tanımları zorunlu." },
+        "gre": { "policy": "optional", "note": "İsteğe bağlı ama 'çok değerli' (highly valued)." }
+      },
+      "scholarships": [],
+      "links": [
+        { "label": "PoliTo: Cybersecurity Engineering", "url": "https://www.polito.it/en/education/master-s-degree-programmes/cybersecurity-engineering" }
+      ]
+    },
+    {
+      "id": "data-science-and-engineering",
+      "name": "Data Science and Engineering",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["data", "ai"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "areas": [], "note": "Önerilen geçmiş: herhangi bir mühendislik alanı, matematik veya bilgisayar bilimi. Ders tanımları zorunlu." },
+        "gre": { "policy": "optional", "note": "İsteğe bağlı ama 'çok değerli' (highly valued)." }
+      },
+      "scholarships": [],
+      "links": [
+        { "label": "PoliTo: Data Science and Engineering", "url": "https://www.polito.it/en/education/master-s-degree-programmes/data-science-and-engineering" }
+      ]
+    }
+  ]
+}

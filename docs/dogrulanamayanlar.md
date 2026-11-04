@@ -270,42 +270,109 @@ Resmi metinden okunanlar: AB Direktifi 2016/801 (madde 25, 31), § 20 ve § 4a A
 
 ### Yeni eklenen İtalyan üniversitelerinin program ayrıntıları
 
-- [ ] **Sapienza – Computer Science MSc şartları, son günleri, ücreti**
-  - Neden: temel kayıt eklendi; program sayfası açılmadı.
-  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var.
-  - Nereden: `corsidilaurea.uniroma1.it/en/corso/2024/29932/home`
+- [x] **Sapienza – Computer Science MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: 2026/27 şart belgesi (PDF), uluslararası kabul sayfası ve Art. 38 ücret sayfası okundu. Asgari not 75/100, 90 ECTS alan şartı, IELTS 5,5 / TOEFL 80, MOI kabul yok; AB dışı ön seçim son günü 2026/27'de 15 Mayıs; Türkiye için yabancı gelir ücreti 700 €/yıl. `sapienza.json` güncellendi; ECSAI, AI and Robotics, Data Science ve Cybersecurity eklendi. Program sayfası (`corsidilaurea.uniroma1.it`) zaman aşımına düştü, açılmadı; 2027/28 tarihleri tahmin (aşağıda).
 
-- [ ] **PoliTo – Computer Engineering MSc şartları, son günleri, ücreti**
-  - Neden: temel kayıt eklendi; program sayfası açılmadı.
-  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var.
-  - Nereden: `polito.it/en/education/master-of-science-programmes/computer-engineering`; ayrıca PoliTo'nun IYT ortağı olarak özel son günü olabilir.
+- [x] **PoliTo – Computer Engineering MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: "Applicants with a non-Italian qualification" sayfası, 2026/27 programa göre şartlar PDF'i ve ücret yönetmeliği okundu. IELTS 5,5, ders tanımları zorunlu, GRE isteğe bağlı ama değerli; 2026/27'de iki çağrı (13 Şubat ve 20 Nisan 2026, uzatılmış); Türkiye ücreti 1.544 €/yıl (her şey dahil). Eski bağlantı 404 veriyordu, düzeltildi. Cybersecurity Engineering ve Data Science and Engineering eklendi.
 
-- [ ] **Padova – Computer Science MSc şartları, son günleri, ücreti**
-  - Neden: temel kayıt eklendi; program sayfası açılmadı.
-  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var; Padova Excellence Scholarship ile ilişkisi var.
-  - Nereden: Padova bando sayfası (İngilizce programlar, 2027-28 çağrısı).
+- [x] **Padova – Computer Science MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: apply.unipd.it program sayfası, ülkeye göre giriş şartları PDF'i, İngilizce sertifika listesi ve 2026/27 ücret bildirimi okundu. 2027/28 1. tur 15 Kasım 2026, 2. tur 1 Mart 2027; Türkiye asgari GNO 2,7/4; IELTS 6,0 / TOEFL 86; AB dışı sabit ücret 2.990 €. Eski bağlantı ana sayfaya yönleniyordu, düzeltildi. Computer Engineering eklendi.
 
-- [ ] **UniPi (Pisa) – Computer Science MSc şartları, son günleri, ücreti, İngilizce oranı**
-  - Neden: temel kayıt eklendi; program sayfası açılmadı. Pisa'nın CS MSc'sinin tamamen İngilizce mi yoksa kısmen İtalyanca mı olduğu bilinmiyor.
-  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var.
-  - Nereden: `di.unipi.it/en/didattica/corsi-di-studio/ms-computer-science`
+- [x] **UniPi (Pisa) – Computer Science MSc şartları, son günleri, ücreti, İngilizce oranı**
+  - 4 Kasım 2026: bölümün AB dışı çağrısı (2026/27), yönetmelik özeti ve ücret sayfaları okundu. Program tamamen İngilizce; 2026/27 AB dışı son gün 5 Şubat 2026; 30 € başvuru ücreti; Türkiye ücreti 1.160 €/yıl. Eski bağlantı 404 veriyordu, düzeltildi.
 
 - [ ] **UniTn (Trento) – Artificial Intelligence Systems MSc şartları, son günleri, ücreti**
-  - Neden: temel kayıt eklendi; program sayfası açılmadı.
-  - Şu an: program JSON'da yalnızca link ve "araştırılacak" notu var; IYT ortağı.
-  - Nereden: `unitn.it/en/disi/master-degree-programs/artificial-intelligence-systems`
+  - Neden: 4 Kasım 2026'da da açılamadı. `corsi.unitn.it` ve `unitn.it` otomatik isteklere ve uygulama içi tarayıcıya "insan doğrulaması" (CAPTCHA) gösteriyor; geçilmedi. Yalnızca arama özetleri okundu: 2026/27 AB dışı son gün 4 Mart 2026 12.00, sıralama 25 Mayıs, B2 İngilizce; kontenjan özetlerde 30 ve 60 olarak çelişiyor; başvuru ücreti 30 €.
+  - Şu an: `trento.json`'da AIS 2027/28 son günü 4 Mart 2027 (`tahmin`), ücret "bilinmiyor", şartlar boş.
+  - Nereden: `corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans` ve `corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-disi-26-27.pdf`, kendi tarayıcında.
 
 ### Rankings/it.json kaynakları
 
-- [ ] **QS CS 2026 sıralarının doğrulanması**
-  - Neden: QS'nin kendi sitesi bot engelliyor; veriler FindAMasters ve arama özetlerinden alındı. PoliMi için 48 mi yoksa 58 mi olduğu çelişkili (findamasters vs arama özeti).
-  - Şu an: `rankings/it.json`'da QS CS: PoliMi=48, Sapienza=71, UniBo=86, PoliTo=92, Pisa=139, Trento=Padova=189.
-  - Nereden: `topuniversities.com/university-subject-rankings/computer-science-information-systems`
+- [x] **QS CS 2026 sıralarının doğrulanması**
+  - 4 Kasım 2026: QS'nin kendi sitesi uygulama içi tarayıcıda İtalya filtresiyle açıldı. Tablodaki değerler yanlıştı: doğrusu PoliMi =58, Sapienza 72, UniBo =95, PoliTo =124, Pisa =144, Trento ve Padova 201–250, UniMi 251–300, Federico II 401–450, Calabria 351–400. `rankings/it.json` düzeltildi.
 
-- [ ] **PoliTo THE CS 2026 sırası**
-  - Neden: THE CS 2026'da İtalyan okulların listesinde PoliTo görülmedi; sıralama tespit edilemedi.
-  - Şu an: `rankings/it.json`'da PoliTo için the-cs alanı yok.
-  - Nereden: `timeshighereducation.com/world-university-rankings/2026/subject-ranking/computer-science#!/page/0/length/25/locations/IT/sort_by/rank/sort_order/asc/cols/stats`
+- [x] **PoliTo THE CS 2026 sırası**
+  - 4 Kasım 2026: THE'nin veri dosyasında (1.165 kurum) PoliTo yok; sırasız. Aynı dosya diğer İtalyan değerlerini de düzeltti: PoliMi 101–125 (=80 değil), Sapienza 126–150, Trento 201–250, Pisa 251–300, Federico II 301–400, Calabria 401–500. Şanghay sütununda da UniBo (201–300), PoliTo (151–200) ve Calabria (101–150) düzeltildi; kaynak bağlantısı (`RS0210`) 404 veriyordu, `AS0210` yapıldı.
+
+## 4 Kasım 2026: İtalya verisinin gözden geçirilmesi
+
+Resmi kaynaktan okunanlar: PoliMi "Foreign qualification – Deadlines" ve program sayfası; UniBo AI kayıt sayfası, 2026/27 çağrı PDF'i, ücret tablosu ve yurt dışı gelir sayfası; Sapienza şart, kabul ve ücret sayfaları; PoliTo kabul sayfası, programa göre şartlar ve ücret yönetmeliği; Padova başvuru, giriş şartı, dil ve ücret belgeleri, burs sayfası; Pisa bölüm çağrısı, yönetmelik, ücret ve ülke tablosu; Lazio ve Emilia-Romagna bölge vergisi sayfaları; IYT ana sayfa, üniversite listesi ve "current call"; THE, QS ve ShanghaiRanking'in kendi verileri. "Şu an" yeri: `data/universities/it/*.json`, `data/countries/it.json`, `data/rankings/it.json`, `data/scholarships/{padova-excellence,invest-your-talent,maeci,dsu-italy}.json`.
+
+- [ ] **2027/28 başvuru tarihleri (UniBo AI, PoliTo, Pisa, Sapienza)**
+  - Neden: 2027/28 çağrıları henüz yayımlanmadı; 2026/27 takvimi bir yıl kaydırıldı. UniBo AI: 27 Kasım – 14 Ocak / 25 Şubat / 9 Nisan; PoliTo: 29 Ocak ve 2 Nisan 2027 (2026/27'de iki çağrı da 15 gün uzatılmıştı); Pisa: 5 Şubat 2027; Sapienza: 22 Aralık 2026 – 15 Mayıs 2027.
+  - Şu an: ilgili okul JSON'larında `tahmin`.
+  - Nereden: UniBo AI "How to enrol" sayfasındaki çağrı PDF'i; PoliTo "Applicants with a non-Italian qualification"; didattica.di.unipi.it; uniroma1.it "International admissions 2027-2028".
+
+- [ ] **UniBo AI: Türk notunun 30'luk ölçeğe çevrilmesi**
+  - Neden: kurul dönüşüm yöntemini yayımlamıyor. 2,75/4 için yazılan 20,6 ve 22,5 değerleri benim örnek hesabım; ikisi de 25,5 eşiğinin altında.
+  - Şu an: `unibo.json` → `artificial-intelligence.requirements.gpa.note`.
+  - Nereden: UniBo AI kurulu (corsi.unibo.it/2cycle/artificial-intelligence → Contacts).
+
+- [ ] **Sapienza: 4'lük notun 75/100 eşiğiyle nasıl karşılaştırıldığı**
+  - Neden: Sapienza dönüşümü yayımlamıyor; 68,75/100 doğrusal hesap.
+  - Şu an: `sapienza.json` → `requirements.gpa.note` (arayüzde "Ölçek farklı" görünür).
+  - Nereden: recruitment@uniroma1.it.
+
+- [ ] **Sapienza Computer Science: mülakat**
+  - Neden: 2026/27 şart belgesi CS için mülakat yazmıyor; "bazı adaylara görüşme" bilgisi yalnızca arama özetinde. Program sayfası açılmadı.
+  - Şu an: `sapienza.json` → `computer-science.requirements.interview`.
+  - Nereden: corsidilaurea.uniroma1.it'teki CS çağrısı (Apply → Requirements).
+
+- [ ] **Padova ücreti: 2.990 € mü 2.950 € mü**
+  - Neden: 2026/27 ücret bildirimi B grubu için 2.990 € yazıyor; apply.unipd.it'teki 2027/28 CS ve Computer Engineering sayfaları 2.950 € yazıyor. 2027/28 bildirimi yayımlanmadı.
+  - Şu an: `padova.json` → 2.990 € ve not.
+  - Nereden: Padova 2027/28 ücret bildirimi (genelde Temmuz'da).
+
+- [ ] **PoliTo: 2026/27 ve 2027/28 ülke ücret tablosu**
+  - Neden: okunan yönetmelik 2025/26'dan itibaren kayıt olanlar için (Türkiye 1.544 €); 2026/27 için yeni tablo olup olmadığı görülmedi. Ücret sayfası (`tuition-fee-from-25-26`) bot isteğine 403 verdi.
+  - Şu an: `polito.json` → 1.383 € + 140 € bölge vergisi.
+  - Nereden: polito.it → Right to education and tuition fees.
+
+- [ ] **PoliTo TOPoliTO bursu: seçim ölçütleri ve 2027/28 son günü**
+  - Neden: burs sayfası yalnızca "yılda 8.000 € brüt" diyor; çağrı metni bağlantısı sayfada bulunamadı. GRE'nin belirleyici olduğu bilgisi yalnızca üçüncü taraf sitelerde.
+  - Şu an: `polito.json` → `scholarships` (`tahmin`).
+  - Nereden: polito.it/en/education/international-students/financial-aid.
+
+- [ ] **UniBo International Talents @Unibo bursu 2026/27 ve 2027/28**
+  - Neden: resmi sayfa (2025/26) artık 404 veriyor; 2025/26'da 30 burs, GRE ile seçim, 30 yaş sınırı, son gün 30 Mayıs 2025 (arama özeti). Tutar özetlerde 4.500 € ile 6.500 € arasında çelişkili.
+  - Şu an: `unibo.json` → `fundingSummary`.
+  - Nereden: bandi.unibo.it; unibo.it → Study grants and subsidies.
+
+- [ ] **UniBo "birinci yıl yüksek lisans başarı muafiyeti"**
+  - Neden: ücret sayfası bu muafiyeti sayıyor ama koşulları okunmadı; yabancı diplomalılara açık olup olmadığı bilinmiyor.
+  - Şu an: veride yok.
+  - Nereden: unibo.it → Merit-based incentives.
+
+- [ ] **PoliMi: Şubat 2028 girişi ve CSE**
+  - Neden: resmi sayfa mühendislikte Şubat girişi olduğunu yazıyor ama Şubat 2028 çağrısı yok; CSE'nin Şubat'ta alıp almadığı yazmıyor.
+  - Şu an: `polimi.json` → bahar 2027-28 `unknown`.
+  - Nereden: PoliMi deadlines sayfası (Mayıs 2027 civarı).
+
+- [ ] **Pisa: İngilizce asgari puanları ve MOI**
+  - Neden: bölüm sayfası yalnızca "B2 sertifikası" diyor; puan tablosu ve MOI kuralı okunmadı.
+  - Şu an: `pisa.json` → `requirements.english.note`.
+  - Nereden: Pisa CLI sayfası, applymscenglish.unipi.it.
+
+- [ ] **MAECI 2026/27 uygun ülke listesinde Türkiye**
+  - Neden: Study in Italy portalı listeyi göstermiyor ("çağrı kapandı"); Marmara Üniversitesi duyurusu Türk öğrencilerin dahil olduğunu yazıyor (ikincil).
+  - Şu an: `maeci.json` → `turkish: conditional`; `it.json` → MAECI kaydı `tahmin`.
+  - Nereden: 2027/28 çağrısı yayımlanınca studyinitaly.esteri.it; İtalya'nın Ankara Büyükelçiliği.
+
+- [ ] **Bölgesel DSU tutarları (Lombardia dışı)**
+  - Neden: ER.GO, DiSCo, DSU Toscana, EDISU ve ESU bando'ları okunmadı.
+  - Şu an: `dsu-italy.json` yalnızca PoliMi tutarlarını veriyor.
+  - Nereden: bölge kurumlarının 2026/27 bando'ları.
+
+- [ ] **Trentino bölge vergisi**
+  - Neden: Trento sayfaları açılmadı.
+  - Şu an: `it.json` → "Trentino tutarı doğrulanmadı".
+  - Nereden: Opera Universitaria Trento.
+
+- [ ] **Sapienza: ön seçimde program bazında istenen ek belgeler**
+  - Neden: sayfa "çoğu program şunları ister" diye genel liste veriyor; program bazında ek belge listesi okunmadı.
+  - Şu an: `sapienza.json` → `requirements.documents`.
+  - Nereden: MoveIn platformu (sapienza.gomovein.com).
 
 ---
 
@@ -572,6 +639,7 @@ Ayrıntı `docs/research-notes.md`'de, ilgili tarihin "Doğrulanamayanlar" satı
 
 ### Genel
 
-- [ ] PoliMi program şartları (site bot engelliyor; çoğu üçüncü taraftan).
+- [x] PoliMi program şartları (site bot engelliyor; çoğu üçüncü taraftan).
+  - 30 Ekim ve 4 Kasım 2026: şart, dil, son gün ve program sayfaları uygulama içi tarayıcıda okundu; GNO 3,00, IELTS 6,0, iki çağrı resmi.
 - [ ] Güz 2027-28 tarihlerinin çoğu 2026 takviminden kaydırılmış `tahmin`.
 - [ ] Bahar 2026-27: ODTÜ, İTÜ, Hacettepe, Bilkent, TOBB ETÜ, Galatasaray ilanları; Boğaziçi Bilgisayar Müh. bahar kontenjanı.

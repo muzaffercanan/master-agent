@@ -4,7 +4,7 @@
   "provider": "Bölge yönetimleri ve üniversiteler (Lombardia'da Politecnico di Milano)",
   "category": "it",
   "hostCountries": ["it"],
-  "hostNote": "Her bölgenin kendi kurumu var (Lombardia: üniversite, Emilia-Romagna: ER.GO, Lazio: DiSCo, Piemonte: EDISU). Tutarlar aşağıda PoliMi 2026–27 örneği.",
+  "hostNote": "Her bölgenin kendi kurumu var: Lombardia'da üniversite (PoliMi), Emilia-Romagna'da ER.GO, Lazio'da DiSCo, Toscana'da DSU Toscana, Piemonte'de EDISU, Veneto'da ESU. Aşağıdaki tutarlar PoliMi 2026–27 örneği; diğer bölgelerin tutarları bu araştırmada okunmadı. Padova'da ailesi yurt dışında olan AB dışı öğrenci sabit ücret öder ama ISEE parificato ile bölgesel bursa başvurabilir; burs çıkarsa ücretten muaf olur.",
   "summary": "Ailenin gelir ve mal varlığına göre verilen devlet bursu. Uluslararası öğrenciler de başvurur; gelir Türkiye'deki belgelerle 'ISEEU parificato' olarak hesaplanır. Bursu kazanan harçtan muaf olur, nakit para ve günlük bir ücretsiz yemek alır, şehir dışından gelene yurt veya kira desteği verilir.",
   "level": "full",
   "tuition": "waived",
@@ -29,7 +29,10 @@
   ],
   "notes": ["Burs sayısı sınırlı: PoliMi 2026–27'de birinci sınıf yüksek lisans için 290 burs."],
   "links": [
-    { "label": "PoliMi diritto allo studio", "url": "https://www.polimi.it/studenti/tasse-borse-e-agevolazioni/diritto-allo-studio" }
+    { "label": "PoliMi diritto allo studio", "url": "https://www.polimi.it/studenti/tasse-borse-e-agevolazioni/diritto-allo-studio" },
+    { "label": "ER.GO (Emilia-Romagna)", "url": "https://www.er-go.it/" },
+    { "label": "DSU Toscana: borsa di studio", "url": "https://www.dsu.toscana.it/borsa-di-studio" },
+    { "label": "Lazio DiSCo", "url": "https://laziodisco.it/" }
   ],
   "sources": [
     { "label": "PoliMi DSU 2026–27 bando (PDF)", "url": "https://www.polimi.it/fileadmin/user_upload/studenti/tasse-borse-agevolazioni-economiche/dsu/bando_2026-2027/Bando_Benefici_DSU_2026-2027.pdf" },

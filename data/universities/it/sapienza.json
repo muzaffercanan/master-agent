@@ -1,0 +1,148 @@
+{
+  "id": "sapienza",
+  "country": "it",
+  "name": "Sapienza Università di Roma",
+  "short": "Sapienza",
+  "city": "Roma",
+  "region": "Lazio",
+  "type": "state",
+  "languages": ["en", "it"],
+  "rankings": {
+    "theWorld": { "year": 2027, "rank": "=147" },
+    "theCs": { "year": 2026, "rank": "126–150" }
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        { "name": "MoveIn ön seçimi (AB dışı, vize gerekenler)", "open": "2026-12-22", "deadline": "2027-05-15", "audience": "non-eu" },
+        { "name": "AB ve muadili adaylar", "open": "2026-12-22", "deadline": "2027-07-31", "audience": "eu" }
+      ],
+      "status": "tahmin",
+      "note": "2026/27 takviminden bir yıl kaydırıldı. 2026/27'de ön seçim 22 Aralık 2025'te açıldı, AB dışı adaylar için 15 Mayıs 2026'da kapandı; ön kabul alanlar 30 Haziran 2026'ya kadar Universitaly'ye kaydolmak zorundaydı. 15 Mayıs'tan sonra AB dışı adaylar yalnızca İtalyanca programlara başvurabiliyordu. Ön seçimle değerlendirme, resmi çağrıdan önce yapılır; ön seçim kabulü kesin kayıt değildir. 2027/28 tarihleri yayımlanmadı."
+    }
+  ],
+  "requirements": {
+    "english": { "ielts": 5.5, "toefl": 80, "cambridge": "B2 First", "moiAccepted": false, "note": "2026/27 şart belgesi: B2; IELTS 5,5, TOEFL iBT 80 (Home Edition ve IELTS evden sınav dahil), Cambridge B2 First, Trinity ISE II. Muafiyet yalnızca AB/AEA/Schengen, Avustralya, Kanada, Yeni Zelanda, Birleşik Krallık veya ABD'de İngilizce alınan dereceler, IB ve GCE için. Türkiye'deki İngilizce lisans muaf tutmuyor." },
+    "gpa": { "min": 75, "scale": 100, "note": "2026/27 şart belgesi: programların çoğunda asgari not 75/100 (Data Science 80/100). Sapienza 4'lük notu nasıl çevirdiğini yayımlamıyor. Doğrusal hesapla 2,75/4 = 68,75/100, yani eşiğin altında; başvurmadan önce recruitment@uniroma1.it'e sormak gerekir." },
+    "documents": ["Pasaport", "Lise ve üniversite diploması (en az 4 yıllık Lisans Diploması)", "Transkript", "İngilizce belgesi", "Referans mektubu (isteğe bağlı)", "Programın istediği ek belgeler"],
+    "portal": "MoveIn ön seçimi (başvuru başına 30 €, yılda en fazla iki program) → ön kabul mektubu → Universitaly → vize → Sapienza kaydı"
+  },
+  "costs": {
+    "tuition": {
+      "kind": "paid",
+      "fee": { "amount": 2924, "currency": "EUR", "per": "year" },
+      "feeNonEU": { "amount": 700, "currency": "EUR", "per": "year" },
+      "note": "Ücret sayfası, Art. 38 (2026/27): bilgi mühendisliği, bilgisayar bilimi ve istatistik fakültesi B grubunda, tam tutar 2.924 €. Geliri yurt dışında olan öğrenci ülkesine göre sabit tutar öder; Türkiye B bandında: 700 € (210 + 245 + 245 € üç taksit). Yabancı gelirde ISEE parificato kullanılamaz. Ayrıca 16 € damga pulu."
+    },
+    "regionalFee": { "region": "Lazio", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "Lazio DiSCo 2026/27." },
+    "applicationFee": { "amount": 30, "currency": "EUR", "per": "once" },
+    "note": "Ön seçim ücreti her başvuru için ayrı ödenir ve hiçbir koşulda iade veya muafiyet yok."
+  },
+  "scholarships": [],
+  "admissionsSummary": "İngilizce programlara başvuru, resmi çağrıdan önce yapılan çevrim içi ön seçimle (MoveIn) olur. AB dışı adaylar için 2026/27'de son gün 15 Mayıs'tı; 2027/28 için benzer bir tarih bekleniyor. Sapienza'da İngilizce 45 yüksek lisans var; bilgisayar alanında Computer Science, Engineering in Computer Science and AI, AI and Robotics, Data Science ve Cybersecurity. Hepsi en az 75/100 not istiyor (Data Science 80).",
+  "fundingSummary": "Sapienza'nın yüksek lisans adaylarına genel bir uluslararası başarı bursu yok; bölgesel burs ve yurt Lazio DiSCo'dan. Sapienza IYT programında yok. Ücret Türk vatandaşı için zaten düşük (700 €/yıl).",
+  "people": [],
+  "links": [
+    { "label": "Sapienza: uluslararası kabul 2026/27 (ön seçim)", "url": "https://www.uniroma1.it/it/pagina/international-admissions-2026-2027" },
+    { "label": "Sapienza: 2026/27 program şartları (PDF)", "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf" },
+    { "label": "Sapienza: ücretler ve muafiyetler", "url": "https://www.uniroma1.it/en/pagina/tuition-fees-and-benefits" }
+  ],
+  "sources": [
+    { "label": "Sapienza: International Admissions 2026-2027", "url": "https://www.uniroma1.it/it/pagina/international-admissions-2026-2027" },
+    { "label": "Sapienza: Admission requirements 2026/2027 (PDF, 8 Haziran 2026)", "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf" },
+    { "label": "Sapienza: Accepted qualifications by country 2026/2027 (PDF)", "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/accepted_qualifications_2026_06_26.pdf" },
+    { "label": "Sapienza: Art. 38, yabancı gelirli öğrenci ücretleri", "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts" }
+  ],
+  "verifiedAt": "2026-11-04",
+  "programs": [
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["core", "ai"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "total": 90, "areas": [], "note": "Bilgisayar bilimi veya bilgisayar mühendisliği lisansı. Bilgisayar, bilgi mühendisliği, fizik, matematik ve istatistik alanlarında en az 90 ECTS; bunun 72'si temel alanlarda (matematik, fizik, bilgisayar bilimi, BİT, veri bilimi). Programlama dilleri, algoritma ve veri yapıları, bilgisayar mimarisi, veri tabanı, ağlar, işletim sistemleri, hesaplanabilirlik ve karmaşıklık bilgisi bekleniyor." },
+        "interview": "2026/27 şart belgesi mülakattan söz etmiyor; önceki yılın çağrısında bazı adaylar için kişisel yeterlik görüşmesi vardı (arama özeti).",
+        "note": "İletişim: info-computer-science-degrees@di.uniroma1.it."
+      },
+      "scholarships": [],
+      "notes": "Şartlar 2026/27 belgesinden; 2027/28 belgesi ön seçim açılınca (Aralık 2026) çıkacak.",
+      "links": []
+    },
+    {
+      "id": "engineering-in-computer-science-and-ai",
+      "name": "Engineering in Computer Science and Artificial Intelligence",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["core", "ai"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "areas": [], "note": "Bilgisayar mühendisliği, bilgisayar bilimi veya başka bir bilim alanında lisans (diğer alanlar tek tek değerlendirilir); güçlü bilgisayar bilimi geçmişi bekleniyor." },
+        "interview": "Seçilen adaylar teknik sorular içeren çevrim içi görüşmeye çağrılıyor.",
+        "note": "İletişim: admissions@diag.uniroma1.it."
+      },
+      "scholarships": [],
+      "links": []
+    },
+    {
+      "id": "artificial-intelligence-and-robotics",
+      "name": "Artificial Intelligence and Robotics",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["ai", "robo"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "areas": [], "note": "Bilgisayar mühendisliği, bilgisayar bilimi veya başka bir bilim alanında lisans. Beklenen konular: lineer cebir, analiz, sayısal yöntemler, temel istatistik, 3B kinematik; otomatik kontrol (dinamik sistemler, transfer fonksiyonu, geri besleme); iyi programlama (yalnızca MATLAB değil), algoritma, işletim sistemi, ağlar. Kontrol dersi almamış bilgisayar mezunu için risk." },
+        "interview": "Seçilen adaylar teknik sorular içeren çevrim içi görüşmeye çağrılıyor.",
+        "note": "İletişim: admissions@diag.uniroma1.it."
+      },
+      "scholarships": [],
+      "links": []
+    },
+    {
+      "id": "data-science",
+      "name": "Data Science",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["data", "ai"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "gpa": { "min": 80, "scale": 100, "note": "2026/27 şart belgesi: asgari 80/100. Doğrusal hesapla 2,75/4 = 68,75/100." },
+        "gre": { "policy": "recommended", "note": "GRE 'şiddetle önerilir', değerlendirmede artı sayılır." },
+        "ects": { "areas": [], "note": "Bilgisayar bilimi, bilgisayar mühendisliği, istatistik, matematik, fizik, mühendislik veya ekonomi lisansı. Analiz, lineer cebir, olasılık ve programlama (C, C++, C#, Java veya Python) bilgisi ölçülüyor." },
+        "interview": "Dosya değerlendirmesini geçenler çevrim içi teste, sonra kurul mülakatına çağrılıyor."
+      },
+      "scholarships": [],
+      "links": []
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["sec"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "areas": [], "note": "Bilgisayar bilimi, bilgisayar mühendisliği, matematik, fizik, istatistik, telekomünikasyon mühendisliği veya yakın alanda lisans. Program, standart bir İtalyan bilgisayar bilimi lisansının içeriğini bilinen kabul ediyor." },
+        "note": "İletişim: venturi@di.uniroma1.it."
+      },
+      "scholarships": [],
+      "links": []
+    }
+  ]
+}

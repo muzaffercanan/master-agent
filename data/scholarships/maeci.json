@@ -23,13 +23,20 @@
   "calls": [
     { "cycle": "2027-28", "status": "tahmin", "note": "2026–27 çağrısının son günü 26 Mart 2026'ydı; 2027–28 çağrısı benzer dönemde beklenir, tarih yayımlanmadı." }
   ],
-  "howToApply": ["Study in Italy portalından (studyinitaly.esteri.it) çevrim içi başvuru.", "Ayrıca seçtiğin üniversiteye ve Universitaly ön kaydına başvur."],
-  "notes": ["Uygun ülke listesi her yıl Study in Italy portalında yayımlanıyor; 2026–27 listesinde Türkiye'yi bu araştırmada doğrulayamadım."],
+  "howToApply": [
+    "Study in Italy portalından (studyinitaly.esteri.it) çevrim içi başvuru.",
+    "Ayrıca seçtiğin üniversiteye ve Universitaly ön kaydına başvur."
+  ],
+  "notes": [
+    "Uygun ülke listesi her yıl Study in Italy portalında yayımlanıyor; portal 4 Kasım 2026'da yalnızca 'çağrı kapandı' yazıyor ve listeyi göstermiyor. Marmara Üniversitesi'nin Mart 2026 duyurusu 2026–27 çağrısının Türk öğrencilere açık olduğunu yazıyor; bu ikincil bir kaynak.",
+    "Harcı burs ödemez; bazı okullar MAECI bursiyerini ayrıca muaf tutabilir, okulun ücret yönetmeliğinden kontrol et."
+  ],
   "links": [
     { "label": "Study in Italy portalı", "url": "https://studyinitaly.esteri.it/" }
   ],
   "sources": [
-    { "label": "MAECI 2026–2027 burs çağrısı (İtalyanca, PDF)", "url": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ITA.pdf" }
+    { "label": "MAECI 2026–2027 burs çağrısı (İtalyanca, PDF)", "url": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ITA.pdf" },
+    { "label": "Marmara Üniversitesi duyurusu: İtalyan Hükümeti bursları 2026–2027 (ikincil)", "url": "https://ce-eng.marmara.edu.tr/en/notice/italian-government-scholarships-academic-year-2026-2027" }
   ],
   "verifiedAt": "2026-10-26"
 }

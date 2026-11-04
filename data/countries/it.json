@@ -7,13 +7,17 @@
     "fall": { "name": "Güz (I. semestre)", "starts": "Eylül–Ekim" },
     "spring": { "name": "Bahar (II. semestre)", "starts": "Şubat–Mart" }
   },
-  "summary": "Devlet üniversitelerinde katkı payı aile gelirine (ISEE) göre belirlenir. Yabancı lisans diplomasıyla gelen AB dışı öğrenciler burs almıyorsa çoğu yerde en üst tutarı öder (PoliMi'de yaklaşık 3.900 €/yıl). Üniversite başvurusuna ek olarak vize için Universitaly ön kaydı ve diploma denkliği (DOV veya CIMEA) gerekir. Her bölgenin ayrı bir 'diritto allo studio' vergisi ve gelire bağlı bölgesel bursları (DSU) var.",
+  "summary": "Devlet üniversitelerinde ücret aile gelirine (ISEE) göre belirlenir; ailesi yurt dışında yaşayan AB dışı öğrenciye ise çoğu okul vatandaşlık ülkesine göre sabit ücret uygular. Türk vatandaşı için 2026/27'de yıllık katkı payı Sapienza'da 700 €, Pisa'da 1.160 €, PoliTo'da 1.383 €, Padova'da 2.990 €, PoliMi'de 3.883 €; UniBo'da yurt dışı gelir belgeleriyle 157 €'ya kadar iner. Üstüne bölge vergisi (130–192 €) ve 16 € damga pulu eklenir. Başvuru okulun kendi portalından yapılır, kabulden sonra Universitaly ön kaydı ve vize gelir. Bloke hesap yok; vize için yılda 10.179,85 € geçim kanıtı gösterilir. Gelire bağlı bölgesel burslar (DSU) harç muafiyeti, yurt ve yemek sağlar.",
   "facts": [
-    { "label": "Başvuru yolu", "value": "Önce üniversiteye başvuru ve kabul, sonra Universitaly ön kaydı (vize için zorunlu). Son tarihler üniversiteye göre değişir.", "status": "kesin" },
-    { "label": "Vize son tarihi", "value": "Laurea magistrale için vize başvurusu 2026/27'de 30 Kasım 2026'ya, 2027/28'de 31 Ekim 2027'ye kadar (MUR kuralları iki yıl geçerli). Master, doktora ve Erasmus için bakanlık son günü yok.", "status": "kesin" },
-    { "label": "Öğrenim ücreti", "value": "ISEE'ye göre kademeli. AB dışı öğrenciler 'ISEE parificato' ile kademeye girebilir; ancak örneğin PoliMi'de yabancı diplomalı ve burssuz AB dışı YL öğrencisi tam tutarı öder.", "status": "kesin" },
-    { "label": "Bölgesel vergi", "value": "Tassa regionale per il diritto allo studio. Lombardia 2026/27: ISEE'ye göre 130 / 160 / 190 € (belge yoksa 190 €). Lazio ve Emilia-Romagna yaklaşık 140 €.", "status": "kesin" },
-    { "label": "Diploma denkliği", "value": "Dichiarazione di Valore (DOV, İtalyan konsolosluğu) ya da CIMEA karşılaştırma belgesi.", "status": "kesin" }
+    { "label": "Başvuru yolu", "value": "Önce okulun kendi portalı: PoliMi Online Services, UniBo Studenti Online, Sapienza MoveIn (ön seçim), Padova apply.unipd.it, Pisa applymscenglish.unipi.it, PoliTo Apply@polito. Çoğu okulda AB dışı adaylar için ayrı ve daha erken kapanan turlar var; birçok okulda bir yılda en fazla iki programa başvurulur. Kabulden sonra Universitaly ön kaydı (vize için zorunlu), sonra konsolosluk.", "status": "kesin" },
+    { "label": "Takvim 2027/28", "value": "Padova 1. tur 15 Kasım 2026 (2. tur 1 Mart 2027). PoliMi erken tur 1 Aralık 2026, 2. tur 25 Şubat 2027. Bunlar resmi. UniBo AI (Ocak–Nisan 2027, üç tur), PoliTo (Ocak sonu ve Nisan başı 2027), Pisa (Şubat başı 2027), Trento (Mart başı 2027) ve Sapienza (15 Mayıs 2027) tarihleri 2026/27 takviminden kaydırılmış tahmindir.", "status": "tahmin" },
+    { "label": "Vize son tarihi", "value": "Laurea magistrale için vize başvurusu 2026/27'de 30 Kasım 2026'ya, 2027/28'de 31 Ekim 2027'ye kadar (MUR kuralları iki yıl geçerli). Master, doktora ve Erasmus için bakanlık son günü yok. Okulların kendi Universitaly son günleri daha erken olabilir (Sapienza 2026/27'de 30 Haziran).", "status": "kesin" },
+    { "label": "Ücret, Türk öğrenci", "value": "Ailesi Türkiye'de yaşayan Türk vatandaşı için 2026/27 resmi tabloları: Sapienza 700 €/yıl (Türkiye 'B' grubunda, ISEE parificato kullanılamaz). Pisa 1.160 € (Dünya Bankası 'üst-orta gelir' grubu; istenirse ISEEU parificato ile yeniden hesaplanır). PoliTo 1.383 € (2025/26 yönetmeliğindeki ülke tablosu; bölge vergisi, pul ve sigortayla 1.544 €). Padova 2.990 € sabit, yeniden hesaplanmaz. PoliMi 3.883,04 € (yabancı diplomalı, burssuz AB dışı öğrenci tam tutarı öder). UniBo AI 157,04 € ile 3.217,04 € arası: yurt dışı gelir belgeleriyle hesaplanan gösterge 27.000 €'yu geçmezse yalnızca 157,04 €.", "status": "kesin" },
+    { "label": "ISEE parificato", "value": "Ailesi yurt dışında yaşayan öğrencinin gelir göstergesi. Türkiye'deki belgelerden hesaplanır: aile bileşimi, her bireyin 2025 brüt geliri ve işi, 31.12.2025'teki gayrimenkuller (m² ile), konut kredisi, banka ve diğer varlıklar. Belgeler İtalyanca tercüme ve apostil ister; yalnızca okulla anlaşmalı CAF'lar düzenler. Okula göre etkisi farklı: UniBo'da ücreti düşürür (ER.GO'ya verilir); Pisa'da sabit ücret yerine kullanılabilir; Padova'da yalnızca bölge vergisini ve DSU bursunu etkiler; Sapienza'da yabancı gelir için kullanılamaz. DSU bursu için her yerde gerekir.", "status": "kesin" },
+    { "label": "Bölgesel vergi", "value": "Tassa regionale per il diritto allo studio, yıllık. Lombardia 130 / 160 / 190 € (belge yoksa 190 €), Veneto en fazla 192 €, Lazio, Emilia-Romagna, Toscana ve Piemonte 140 €. Trentino tutarı doğrulanmadı. Ayrıca kayıtta 16 € damga pulu.", "status": "kesin" },
+    { "label": "İngilizce ve MOI", "value": "Türkiye'de İngilizce okunan lisans çoğu okulda dil belgesi yerine geçmez: UniBo, Sapienza, Padova ve PoliTo yalnızca belirli ülkelerde (AB/Schengen, ABD, Birleşik Krallık, Kanada, Avustralya…) alınan dereceleri muaf tutuyor. PoliMi, derslerin en az %75'i İngilizceyse muaf tutuyor. IYT bursu başvurusunda üniversitenin öğretim dili yazısı kabul edilebilir. Asgari puanlar okula göre: IELTS 5,5 (UniBo, Sapienza, PoliTo), 6,0 (PoliMi, Padova).", "status": "kesin" },
+    { "label": "Diploma denkliği", "value": "Dichiarazione di Valore (DOV, İtalyan konsolosluğu) ya da CIMEA karşılaştırma belgesi. Padova ve PoliTo başvuruda tasdikli belge istemez; asılları ve tasdikli kopyaları kabulden sonra, kayıtta istenir.", "status": "kesin" },
+    { "label": "Dönem", "value": "Yüksek lisanslar Eylül–Ekim'de başlar. Padova ikinci döneme doğrudan kayıt almıyor; PoliMi'nin mühendislik programları Şubat girişi de yapıyor (Şubat 2028 çağrısı henüz yayımlanmadı).", "status": "kesin" }
   ],
   "proofOfFunds": {
     "kind": "own-funds",
@@ -25,20 +29,23 @@
       "İtalyan bankaları, üniversiteler, yerel yönetimler veya temsilciliğin güvenilir saydığı yabancı kurumların verdiği garanti",
       "Verilmiş bir burs (IYT, MAECI, üniversite bursu)"
     ],
-    "note": "Bloke hesap yok; para hesapta serbest durur ama kaynağın yasal ve izlenebilir olduğunu belgelemen gerekir. Tutar 2026/27'den itibaren geçerli yeni MUR kuralıyla belirlendi. Ayrıca uygun konut ve sağlık sigortası istenir.",
+    "note": "Bloke hesap yok; para hesapta serbest durur ama kaynağın yasal ve izlenebilir olduğunu belgelemen gerekir. Tutar 2026/27'den itibaren geçerli yeni MUR kuralıyla belirlendi. Ayrıca uygun konut ve sağlık sigortası istenir. UniBo'nun kayıt sayfası hâlâ 2025 tutarını (7.000,97 €) gösteriyor; konsolosluk sayfası esas alındı.",
     "status": "kesin",
     "source": { "label": "İtalya Buenos Aires Başkonsolosluğu: 2026/27 ve 2027/28 MUR kuralları", "url": "https://consbuenosaires.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/studenti-internazionali-nuove-indicazioni-su-visto-e-immatricolazione-per-gli-anni-accademici-2026-2027-e-2027-2028/" }
   },
   "regionalFees": [
     { "region": "Lombardia", "fee": { "amount": 190, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "2026/27: ISEE ≤ 26.887,93 € → 130 €, ≤ 53.775,88 € → 160 €, üstü veya belge yoksa 190 €." },
-    { "region": "Lazio", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "tahmin", "note": "Lazio DiSCo sayfasındaki tutar; yılı belirtilmemiş." },
-    { "region": "Emilia-Romagna", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "tahmin", "note": "Bölge maliye sayfası; 2026/27 güncellemesi bulunamadı." }
+    { "region": "Lazio", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "Lazio DiSCo 2026/27 sayfası. Sapienza ücret sayfası da 140 € yazıyor." },
+    { "region": "Emilia-Romagna", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "Bölge maliye sayfası (Aralık 2025 güncellemesi). UniBo'da birinci taksitle birlikte tahsil edilir." },
+    { "region": "Toscana", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "Pisa 2026/27 ücret sayfası; birinci taksitte ödenir." },
+    { "region": "Piemonte", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "PoliTo ücret yönetmeliği (2025/26'dan itibaren kayıt olanlar)." },
+    { "region": "Veneto", "fee": { "amount": 192, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "Padova 2026/27 ücret bildirimi: en yüksek tutar 192 €; ISEE (parificato) ile daha düşük kademeler var." }
   ],
   "scholarships": [
     {
       "name": "Bölgesel DSU bursu (borsa di studio)",
-      "provider": "Bölgesel kurumlar (DSU Lombardia, Lazio DiSCo, ER.GO, EDISU Piemonte…)",
-      "coverage": "Gelire bağlı burs; çoğunlukla yurt ve yemek desteği ile katkı payı muafiyeti. ISEE parificato (Türkiye'deki gelir belgeleri) gerekir; başvurular genelde yaz aylarında. PoliMi 2026/27: şehir dışından gelene yılda 5.857–8.248 €.",
+      "provider": "Bölgesel kurumlar (Lombardia'da PoliMi, Lazio DiSCo, ER.GO, DSU Toscana, EDISU Piemonte, ESU Padova…)",
+      "coverage": "Gelire bağlı burs; harç muafiyeti, nakit, yemek ve yurt ya da kira desteği. ISEE parificato (Türkiye'deki gelir belgeleri) gerekir; başvurular genelde yaz aylarında. PoliMi 2026/27: şehir dışından gelene yılda 5.857–8.248 €.",
       "audience": "all",
       "status": "kesin",
       "ref": "dsu-italy"
@@ -46,22 +53,37 @@
     {
       "name": "Invest Your Talent in Italy",
       "provider": "İtalya Dışişleri (MAECI), ICE, Uni-Italia",
-      "coverage": "İngilizce mühendislik/ileri teknoloji yüksek lisansları için 9 ayda 10.800 € ve harç muafiyeti; Türkiye uygun ülke. 2027 çağrısı henüz açılmadı.",
+      "coverage": "İngilizce mühendislik/ileri teknoloji yüksek lisansları için 9 ayda 10.800 € ve harç muafiyeti; Türkiye uygun ülke. Atlastaki okullardan PoliMi, PoliTo, Padova, Trento ve Pisa katılıyor; UniBo ve Sapienza katılmıyor. 2027 çağrısı henüz açılmadı.",
       "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
       "audience": "non-eu",
       "link": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/invest-your-talent-in-italy",
       "status": "kesin",
       "ref": "invest-your-talent"
+    },
+    {
+      "name": "İtalyan Hükümeti (MAECI) bursu",
+      "provider": "İtalya Dışişleri ve Uluslararası İşbirliği Bakanlığı",
+      "coverage": "Laurea magistrale için 9 ayda 10.800 €. Harcı burs değil, bazı üniversiteler kendi kararıyla siler. 2026/27 son günü 26 Mart 2026'ydı; 2027/28 çağrısı yayımlanmadı. Türkiye'nin uygun ülkeler listesinde olduğu resmi listeden doğrulanamadı.",
+      "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
+      "audience": "non-eu",
+      "link": "https://studyinitaly.esteri.it/",
+      "status": "tahmin",
+      "ref": "maeci"
     }
   ],
   "timeline": [],
   "sources": [
     { "label": "PoliMi: öğrenim ücretleri 2026/27", "url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees" },
+    { "label": "Sapienza: yabancı gelirli öğrenci ücretleri (Art. 38, A/B/C grupları)", "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts" },
+    { "label": "Pisa: uluslararası öğrenci ücret indirimi ve ülke tablosu 2026/27", "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/reduction-of-tuition-fees/" },
+    { "label": "PoliTo: ücret yönetmeliği, Ek 2 ülke tablosu (2025/26'dan itibaren)", "url": "https://www.polito.it/sites/default/files/2025-10/ENG_Regolamento%20contribuz_immatricolati_post%20CDA_from25-26.pdf" },
+    { "label": "Padova: ücret ve muafiyet bildirimi 2026/27 (İngilizce PDF)", "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf" },
+    { "label": "UniBo: ISEE ve yurt dışı gelir belgeleri", "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/submitting-the-isee-or-documents-for-foreign-income-for-university-fee-exemptions" },
     { "label": "UniPi: Universitaly ön kaydı (AB dışı)", "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/pre-registration-on-universitaly/" },
-    { "label": "Lazio DiSCo: bölgesel vergi", "url": "https://laziodisco.it/tasse-regionali/la-tassa-per-il-diritto-allo-studio/" },
+    { "label": "Lazio DiSCo: bölgesel vergi 2026/27", "url": "https://laziodisco.it/tasse-regionali/la-tassa-per-il-diritto-allo-studio/" },
     { "label": "Emilia-Romagna: bölgesel vergi", "url": "https://finanze.regione.emilia-romagna.it/tributi-regionali/tasse/diritto-allo-studio/come-si-paga" },
     { "label": "Lombardia: DSU bursları 2026/27", "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/universita-e-formazione-accademica/borse-di-studio-universitarie-2026-2027" },
     { "label": "İtalya Buenos Aires Başkonsolosluğu: vize ve geçim kanıtı 2026/27–2027/28", "url": "https://consbuenosaires.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/studenti-internazionali-nuove-indicazioni-su-visto-e-immatricolazione-per-gli-anni-accademici-2026-2027-e-2027-2028/" }
   ],
-  "verifiedAt": "2026-10-24"
+  "verifiedAt": "2026-11-04"
 }

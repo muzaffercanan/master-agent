@@ -1,0 +1,90 @@
+{
+  "id": "pisa",
+  "country": "it",
+  "name": "Università di Pisa",
+  "short": "UniPi",
+  "city": "Pisa",
+  "region": "Toscana",
+  "type": "state",
+  "languages": ["en", "it"],
+  "rankings": {
+    "theWorld": { "year": 2027, "rank": "401–450" },
+    "theCs": { "year": 2026, "rank": "251–300" }
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        { "name": "AB dışı (İtalya dışında oturanlar)", "deadline": "2027-02-05", "audience": "non-eu" },
+        { "name": "AB ve İtalya'da oturum izni olanlar", "deadline": "2027-08-31", "audience": "eu" }
+      ],
+      "status": "tahmin",
+      "note": "2026/27 çağrısından bir yıl kaydırıldı. 2026/27'de AB dışı başvurular Kasım 2025'te açıldı ve 5 Şubat 2026'da (AoE) kapandı; herkese sonuç 9 Mart 2026'da, başvuru tarihinden bağımsız. Kabul edilenler kaydı 31 Aralık 2026'ya kadar tamamlayabiliyor ama dersler Eylül ortasında başlıyor; bölüm vize için hemen başvurmayı öneriyor. AB vatandaşları için son gün 31 Ağustos ve kontenjan sınırı yok. 2027/28 çağrısı 4 Kasım 2026 itibarıyla yayımlanmadı."
+    }
+  ],
+  "requirements": {
+    "english": { "note": "Bölüm sayfası: dört becerinin hepsinde B2, uluslararası bir sertifikayla (IELTS, TOEFL, Cambridge vb.). Asgari puanlar bölüm sayfasında yazmıyor. Sertifikası olmayanlar için Pisa Dil Merkezi (CLI) sınırlı sayıda B2 sınavı açıyor. MOI'nin kabul edilip edilmediği yazmıyor." },
+    "gpa": { "note": "Asgari not yayımlanmıyor. AB dışı adaylar not ortalamasına (CGPA), lisans derslerinin hedef programa yakınlığına ve CV'deki ek eğitim veya iş deneyimine göre seçiliyor." },
+    "portal": "applymscenglish.unipi.it (başvuru başına 30 €, en fazla iki başvuru) → kabul mektubu → Universitaly ön kaydı → vize → kayıt"
+  },
+  "costs": {
+    "tuition": {
+      "kind": "paid",
+      "fee": { "amount": 2900, "currency": "EUR", "per": "year" },
+      "feeNonEU": { "amount": 1160, "currency": "EUR", "per": "year" },
+      "note": "2026/27: geliri ve varlığı İtalya dışında olan öğrenciye vatandaşlık ülkesinin Dünya Bankası gelir grubuna göre sabit ücret uygulanır. Türkiye 'üst-orta gelir' grubunda: 2.900 €'nun 0,4 katı = 1.160 € (348 + 290 + 290 + 232 €, Aralık–Mayıs). İstenirse ISEEU parificato ile yeniden hesaplanır; AB dışı vize öğrencisi için son gün 31 Aralık 2026. Yabancı diplomalılar başarı indiriminden yararlanamaz. Ayrıca kayıtta 16 € pul."
+    },
+    "regionalFee": { "region": "Toscana", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "Birinci taksitte (30 Eylül) ödenir." },
+    "applicationFee": { "amount": 30, "currency": "EUR", "per": "once" },
+    "note": "Başvuru ücreti her başvuru için ayrı ödenir."
+  },
+  "scholarships": [
+    {
+      "name": "Invest Your Talent in Italy",
+      "provider": "MAECI, ICE, Uni-Italia",
+      "coverage": "Pisa'nın İngilizce bilgisayar yüksek lisansları programa katılıyor. 9 ayda 10.800 € ve harç muafiyeti; 2027 çağrısı henüz açılmadı.",
+      "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
+      "audience": "non-eu",
+      "status": "kesin",
+      "ref": "invest-your-talent"
+    }
+  ],
+  "admissionsSummary": "Bilgisayar Bölümü'nün tamamen İngilizce üç yüksek lisansı var: Computer Science, Data Science and Business Informatics, Informatics for Digital Health. AB dışı adaylar için tek tur: 2026/27'de son gün 5 Şubat, sonuç 9 Mart. Seçim not ortalaması, ders uyumu ve CV'ye göre.",
+  "fundingSummary": "Pisa uluslararası öğrencilere kendi bursunu vermiyor (çağrı metni). Seçenekler: Toscana bölgesel DSU bursu (ücretsiz yurt, yemek, harç muafiyeti), MAECI ve IYT. Türk vatandaşı için ücret zaten düşük (1.160 € + 140 € vergi).",
+  "people": [],
+  "links": [
+    { "label": "Bilgisayar Bölümü: İngilizce programlar ve başvuru", "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/" },
+    { "label": "Başvuru portalı", "url": "https://applymscenglish.unipi.it/" },
+    { "label": "Uluslararası öğrenci ücretleri ve ülke tablosu", "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/reduction-of-tuition-fees/" },
+    { "label": "UniPi: Universitaly ön kaydı (AB dışı)", "url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/pre-registration-on-universitaly/" }
+  ],
+  "sources": [
+    { "label": "Pisa Bilgisayar Bölümü: AB dışı adaylar için 2026/27 çağrısı (PDF)", "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf" },
+    { "label": "Pisa: ülkelere göre ücret tablosu (PDF)", "url": "https://www.unipi.it/wp-content/uploads/Tabella_estero.pdf" },
+    { "label": "Pisa: 2026/27 öğrenim ücretleri", "url": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses/" }
+  ],
+  "verifiedAt": "2026-11-04",
+  "programs": [
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": ["master-thesis"],
+      "fields": ["core", "ai", "data", "swe"],
+      "languages": ["en"],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "ects": { "areas": [{ "area": "Bilgisayar ve bilgi mühendisliği dersleri (INF/01, ING-INF/05)", "min": 36 }, { "area": "Matematik ve fizik dersleri", "min": 18 }], "note": "Yönetmelik (2025/26): bilgisayar bilimi, bilgisayar mühendisliği, matematik veya fizik lisansı. Başka alandan gelenler için bu alanlarda toplam en az 72 ECTS, bunun en az 36'sı bilgisayar, en az 18'i matematik/fizik. Bilgisayar bilimi veya bilgisayar mühendisliği lisansı olanların hazırlığı İngilizce şartı dışında doğrudan yeterli sayılıyor; gerekirse kısa bir sınav yapılabiliyor." }
+      },
+      "scholarships": [],
+      "notes": "Tamamen İngilizce. Dört iz: Artificial Intelligence, Big Data Technologies, Foundations of Software, ICT Solutions Architect; ayrıca onaylı serbest plan.",
+      "links": [
+        { "label": "Pisa: Master Programme in Computer Science", "url": "https://didattica.di.unipi.it/en/master-programme-in-computer-science/" },
+        { "label": "Yönetmelik özeti 2025/26 (PDF)", "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/ESTRATTO-REGOLAMENTO-LM-18-2025-2026-en.pdf" }
+      ]
+    }
+  ]
+}
