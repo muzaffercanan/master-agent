@@ -1,0 +1,291 @@
+{
+  "country": "at",
+  "sources": [
+    {
+      "id": "the",
+      "name": "THE World University Rankings 2027",
+      "short": "THE",
+      "edition": "2027",
+      "kind": "overall",
+      "publisher": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking",
+      "retrievedAt": "2026-11-04",
+      "note": "Raporlayan (Reporter) kurumlar sıra almaz. Avusturya'dan 14 kurum listede."
+    },
+    {
+      "id": "qs",
+      "name": "QS World University Rankings 2027",
+      "short": "QS",
+      "edition": "2027",
+      "kind": "overall",
+      "publisher": "QS Quacquarelli Symonds",
+      "url": "https://www.topuniversities.com/world-university-rankings",
+      "retrievedAt": "2026-11-04",
+      "note": "Avusturya'dan 10 kurum listede."
+    },
+    {
+      "id": "arwu",
+      "name": "Academic Ranking of World Universities 2026",
+      "short": "ARWU",
+      "edition": "2026",
+      "kind": "overall",
+      "publisher": "ShanghaiRanking Consultancy",
+      "url": "https://www.shanghairanking.com/rankings/arwu/2026",
+      "retrievedAt": "2026-11-04",
+      "listedTo": 1000,
+      "note": "Nobel/Fields ödülü ve yayın ağırlıklı. İlk 1000 yayımlanır. Avusturya'dan 11 kurum listede."
+    },
+    {
+      "id": "usn",
+      "name": "U.S. News Best Global Universities 2026-2027",
+      "short": "U.S. News",
+      "edition": "2026-2027",
+      "kind": "overall",
+      "publisher": "U.S. News & World Report",
+      "url": "https://www.usnews.com/education/best-global-universities/germany",
+      "retrievedAt": "2026-11-04",
+      "note": "Avusturya'dan 15 kurum listede."
+    },
+    {
+      "id": "the-cs",
+      "name": "THE World University Rankings 2026 by subject: computer science",
+      "short": "THE CS",
+      "edition": "2026",
+      "kind": "cs",
+      "publisher": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/2026/subject-ranking/computer-science",
+      "retrievedAt": "2026-11-04",
+      "note": "THE'nin 2027 konu sıralaması 4 Kasım 2026 itibarıyla yayımlanmadı; bu sütun 2026 baskısı. Avusturya'dan 7 kurum listede."
+    },
+    {
+      "id": "qs-cs",
+      "name": "QS World University Rankings by Subject 2026: Computer Science and Information Systems",
+      "short": "QS CS",
+      "edition": "2026",
+      "kind": "cs",
+      "publisher": "QS Quacquarelli Symonds",
+      "url": "https://www.topuniversities.com/university-subject-rankings/computer-science-information-systems",
+      "retrievedAt": "2026-11-04",
+      "note": "QS konu sıralamalarının en güncel baskısı 2026. Avusturya'dan 7 kurum listede."
+    },
+    {
+      "id": "gras-cs",
+      "name": "ShanghaiRanking Global Ranking of Academic Subjects 2026: Computer Science & Engineering",
+      "short": "Şanghay CS",
+      "edition": "2026",
+      "kind": "cs",
+      "publisher": "ShanghaiRanking Consultancy",
+      "url": "https://www.shanghairanking.com/rankings/gras/2026/AS0210",
+      "retrievedAt": "2026-11-04",
+      "listedTo": 500,
+      "note": "Yalnızca ilk 500 yayımlanır. Avusturya'dan 5 kurum listede."
+    },
+    {
+      "id": "usn-cs",
+      "name": "U.S. News Best Global Universities for Computer Science 2026-2027",
+      "short": "U.S. News CS",
+      "edition": "2026-2027",
+      "kind": "cs",
+      "publisher": "U.S. News & World Report",
+      "url": "https://www.usnews.com/education/best-global-universities/germany/computer-science",
+      "retrievedAt": "2026-11-04",
+      "note": "Avusturya'dan 5 kurum listede."
+    },
+    {
+      "id": "csr",
+      "name": "CSRankings (tüm alanlar, 2016–2026)",
+      "short": "CSRankings",
+      "edition": "2016–2026",
+      "kind": "cs",
+      "publisher": "Emery Berger (UMass Amherst)",
+      "url": "https://csrankings.org/#/index?all&world",
+      "retrievedAt": "2026-11-04",
+      "note": "Canlı veri; dünya sırası. Yalnızca seçici konferans yayınlarını sayar, itibar anketi yok. Eşit puanlı kurumlar aynı sırayı alır. Avusturya'dan 8 kurum listede."
+    }
+  ],
+  "scope": "Tabloda en az bir listede ilk 500'e giren {n} kurum var.",
+  "entries": [
+    {
+      "id": "univie",
+      "name": "Universität Wien",
+      "short": "Viyana Üni.",
+      "city": "Viyana",
+      "ranks": {
+        "the": "95",
+        "qs": "=140",
+        "arwu": "101–150",
+        "usn": "=193",
+        "the-cs": "101–125",
+        "qs-cs": "201–250",
+        "gras-cs": "201–300",
+        "usn-cs": "=369",
+        "csr": "287"
+      }
+    },
+    {
+      "id": "meduni-wien",
+      "name": "Medizinische Universität Wien",
+      "short": "MedUni Wien",
+      "city": "Viyana",
+      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "ranks": {
+        "the": "=180",
+        "arwu": "201–300",
+        "usn": "=213"
+      }
+    },
+    {
+      "id": "meduni-graz",
+      "name": "Medizinische Universität Graz",
+      "short": "MedUni Graz",
+      "city": "Graz",
+      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "ranks": {
+        "the": "221",
+        "arwu": "501–600",
+        "usn": "=568"
+      }
+    },
+    {
+      "id": "meduni-innsbruck",
+      "name": "Medizinische Universität Innsbruck",
+      "short": "MedUni Innsbruck",
+      "city": "Innsbruck",
+      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "ranks": {
+        "the": "=239",
+        "arwu": "501–600",
+        "usn": "=479"
+      }
+    },
+    {
+      "id": "ceu",
+      "name": "Central European University",
+      "short": "CEU",
+      "city": "Viyana",
+      "ranks": {
+        "the": "=269",
+        "qs": "239"
+      }
+    },
+    {
+      "id": "tuwien",
+      "name": "Technische Universität Wien",
+      "short": "TU Wien",
+      "city": "Viyana",
+      "uni": "tuwien",
+      "ranks": {
+        "the": "301–325",
+        "qs": "=191",
+        "arwu": "301–400",
+        "usn": "=550",
+        "the-cs": "71",
+        "qs-cs": "=99",
+        "gras-cs": "51–75",
+        "usn-cs": "135",
+        "csr": "81"
+      }
+    },
+    {
+      "id": "innsbruck",
+      "name": "Universität Innsbruck",
+      "short": "Innsbruck Üni.",
+      "city": "Innsbruck",
+      "ranks": {
+        "the": "301–325",
+        "qs": "333",
+        "arwu": "201–300",
+        "usn": "=447",
+        "the-cs": "251–300",
+        "qs-cs": "701–750",
+        "gras-cs": "401–500",
+        "usn-cs": "=588",
+        "csr": "317"
+      }
+    },
+    {
+      "id": "tugraz",
+      "name": "Technische Universität Graz",
+      "short": "TU Graz",
+      "city": "Graz",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=409",
+        "arwu": "601–700",
+        "usn": "=1122",
+        "the-cs": "176–200",
+        "qs-cs": "301–350",
+        "gras-cs": "201–300",
+        "usn-cs": "=364",
+        "csr": "146"
+      }
+    },
+    {
+      "id": "jku",
+      "name": "Johannes Kepler Universität Linz",
+      "short": "JKU Linz",
+      "city": "Linz",
+      "uni": "jku",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=458",
+        "arwu": "901–1000",
+        "usn": "=932",
+        "the-cs": "201–250",
+        "qs-cs": "501–550",
+        "gras-cs": "301–400",
+        "usn-cs": "=378",
+        "csr": "348"
+      }
+    },
+    {
+      "id": "klagenfurt",
+      "name": "Universität Klagenfurt",
+      "short": "Klagenfurt Üni.",
+      "city": "Klagenfurt",
+      "ranks": {
+        "the": "551–600",
+        "qs": "=683",
+        "the-cs": "301–400",
+        "qs-cs": "751–850",
+        "csr": "348"
+      }
+    },
+    {
+      "id": "ista",
+      "name": "Institute of Science and Technology Austria",
+      "short": "ISTA",
+      "city": "Klosterneuburg",
+      "note": "Yalnızca doktora veren enstitü; yüksek lisans programı yok.",
+      "ranks": {
+        "csr": "174"
+      }
+    },
+    {
+      "id": "salzburg",
+      "name": "Paris Lodron Universität Salzburg",
+      "short": "Salzburg Üni.",
+      "city": "Salzburg",
+      "ranks": {
+        "the": "701–800",
+        "qs": "=572",
+        "arwu": "901–1000",
+        "usn": "=1233",
+        "the-cs": "601–800",
+        "csr": "393"
+      }
+    },
+    {
+      "id": "unigraz",
+      "name": "Universität Graz",
+      "short": "Graz Üni.",
+      "city": "Graz",
+      "ranks": {
+        "the": "501–550",
+        "qs": "=696",
+        "arwu": "401–500",
+        "usn": "=682"
+      }
+    }
+  ]
+}

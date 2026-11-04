@@ -8,7 +8,7 @@ import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
 import { checklistHint, firstOpenPhase, progress, sectionOf } from "./checklist";
-import { median, rankingRows, rankTier, rankValue, sortRankingRows } from "./rank";
+import { median, mergeTables, rankingRows, rankTier, rankValue, sortRankingRows, sourceMismatches } from "./rank";
 import { DEFAULT_FILTERS, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
 import { scholarshipEvents } from "./calendar";
@@ -176,6 +176,20 @@ describe("ranking table", () => {
     expect(sortRankingRows(all, "median").map(r => r.entry.id)).toEqual(["x", "y", "z"]);
     expect(sortRankingRows(all, 0).map(r => r.entry.id)).toEqual(["y", "x", "z"]);
     expect(sortRankingRows(all, 1).map(r => r.entry.id)).toEqual(["z", "x", "y"]);
+  });
+  it("merges country tables into one and remembers each row's country", () => {
+    const other: RankingTable = { ...table, country: "it", entries: [{ ...table.entries[1], id: "x" }] };
+    const m = mergeTables([{ ...table, entries: [table.entries[0]] }, other]);
+    expect(m.table.entries.map(e => e.id)).toEqual(["de/x", "it/x"]);
+    expect(m.countryOf.get("it/x")).toBe("it");
+    expect(m.table.sources.map(s => s.id)).toEqual(["a", "b", "c"]);
+    expect(mergeTables([]).table.entries).toEqual([]);
+  });
+  it("flags tables whose lists differ from the first table's", () => {
+    const other: RankingTable = { ...table, country: "it", sources: table.sources.map(s => (s.id === "b" ? { ...s, edition: "2025" } : s)) };
+    expect(sourceMismatches([table, other])).toEqual(["it: b"]);
+    expect(sourceMismatches([table, { ...table, country: "at", sources: table.sources.slice(0, 2) }])).toEqual(["at: liste sırası"]);
+    expect(sourceMismatches([table, { ...table, country: "tr" }])).toEqual([]);
   });
 });
 

@@ -1,6 +1,7 @@
 // Parses raw JSON into a typed, cross-checked dataset. Pure (no fs / no Vite) so it runs in the
 // browser, in scripts/check.ts and in tests.
 import { z } from "zod";
+import { sourceMismatches } from "../lib/rank";
 import { Checklist, Country, CsrRow, Fields, Funding, Fx, RankingTable, University } from "../schema";
 import type { Checklist as TChecklist, Country as TCountry, CsrRow as TCsrRow, Field, Funding as TFunding, FundingCall, Fx as TFx, Money, RankingTable as TRankingTable, University as TUniversity } from "../schema";
 
@@ -154,6 +155,8 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
   universities.sort((a, b) => a.country.localeCompare(b.country) || a.city.localeCompare(b.city, "tr") || a.short.localeCompare(b.short, "tr"));
   const okFundings = fundings.filter((x): x is TFunding => !!x).sort((a, b) => a.name.localeCompare(b.name, "tr"));
   const okRankings = rankings.filter((x): x is TRankingTable => !!x);
+  // the "all countries" view lines the tables up column by column
+  for (const m of sourceMismatches(okRankings)) errors.push(`rankings/${m}: sıralama listesi ${okRankings[0].country}.json ile aynı olmalı (id, sıra, ad, baskı, tür, bağlantı)`);
   return { dataset: { countries, universities, fundings: okFundings, rankings: okRankings, checklist, fields, fx, csr }, errors };
 }
 

@@ -14,6 +14,23 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 4 Kasım 2026: Rankingler, İtalya / Avusturya / Türkiye tabloları (`data/rankings/{it,at,tr}.json`)
+
+Sıraların hepsi yayıncının kendi verisinden okundu: THE ve THE CS veri dosyası (THE CS canlı sayfayla tekrar kontrol edildi), QS ve U.S. News'in sitedeki veri servisi, ShanghaiRanking API'si, CSRankings sayfası. Tarayıcıdan aktarılan 15 liste kaynakla bayt bayt karşılaştırıldı. Aşağıdakiler kurum notlarıdır; bu oturumda resmi sayfadan okunmadı, genel bilgiye dayanıyor.
+
+- [ ] **Tıp üniversitelerinde bilgisayar bilimi yüksek lisansı yok** (MedUni Wien, MedUni Graz, MedUni Innsbruck, Humanitas; San Raffaele "tıp ağırlıklı")
+  - Neden: program katalogları açılmadı.
+  - Şu an: Rankingler tablosunda kurum adının altında not.
+  - Nereden: her okulun yüksek lisans program listesi.
+- [ ] **ISTA (Avusturya) ve GSSI (İtalya) yalnızca doktora veriyor**
+  - Neden: okul sayfaları açılmadı.
+  - Şu an: Rankingler tablosunda not.
+  - Nereden: ista.ac.at ve gssi.it "graduate school" sayfaları.
+- [ ] **Bocconi özel üniversite, öğrenim ücretli**
+  - Neden: ücret sayfası açılmadı; tutar yazılmadı.
+  - Şu an: Rankingler tablosunda not.
+  - Nereden: unibocconi.it ücret sayfası.
+
 ## 4 Kasım 2026: Babanın garantörlüğü (taahhütname) ve kısmi bloke hesap (Soru-Cevap `garantor-baba`)
 
 Resmi sayfadan okunanlar: Leipzig Yabancılar Dairesi bilgi notu (Ocak 2026), Münih ve Berlin'in taahhütname sayfaları, 2026 haciz tablosu (BGBl. 2026 I Nr. 80), Dışişleri bloke hesap sayfası, Managua temsilciliği. "Şu an" yeri: `src/content/qa/2026-11-04.tsx`.

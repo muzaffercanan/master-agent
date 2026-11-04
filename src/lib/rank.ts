@@ -68,3 +68,28 @@ export function sortRankingRows(rows: RankRow[], by: "median" | number): RankRow
     return x - y || (a.median ?? Infinity) - (b.median ?? Infinity) || byName(a, b);
   });
 }
+
+/** All country tables as one; row ids become "<country>/<id>" so they stay unique. Uses the first table's lists. */
+export function mergeTables(tables: RankingTable[]): { table: RankingTable; countryOf: Map<string, string> } {
+  const countryOf = new Map<string, string>();
+  const entries = tables.flatMap(t =>
+    t.entries.map(e => {
+      const id = `${t.country}/${e.id}`;
+      countryOf.set(id, t.country);
+      return { ...e, id };
+    }),
+  );
+  return { table: { country: "all", sources: tables[0]?.sources ?? [], entries }, countryOf };
+}
+
+/** Lists that don't match the first table's (id order, title, edition, kind, link): "<country>: <id>". The merged view needs them equal. */
+export function sourceMismatches(tables: RankingTable[]): string[] {
+  const [first, ...rest] = tables;
+  if (!first) return [];
+  const same = (a: RankingTable["sources"][number], b: RankingTable["sources"][number]) =>
+    a.name === b.name && a.short === b.short && a.edition === b.edition && a.kind === b.kind && a.url === b.url;
+  return rest.flatMap(t => {
+    if (t.sources.map(s => s.id).join() !== first.sources.map(s => s.id).join()) return [`${t.country}: liste sırası`];
+    return t.sources.filter((s, i) => !same(s, first.sources[i])).map(s => `${t.country}: ${s.id}`);
+  });
+}

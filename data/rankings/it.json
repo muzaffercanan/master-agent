@@ -13,6 +13,40 @@
       "note": "Genel sıralama. Değerler THE'nin kendi veri dosyasından (json/ranking_tables/world_university_rankings/2027) okundu."
     },
     {
+      "id": "qs",
+      "name": "QS World University Rankings 2027",
+      "short": "QS",
+      "edition": "2027",
+      "kind": "overall",
+      "publisher": "QS Quacquarelli Symonds",
+      "url": "https://www.topuniversities.com/world-university-rankings",
+      "retrievedAt": "2026-11-04",
+      "note": "İtalya'dan 47 kurum listede."
+    },
+    {
+      "id": "arwu",
+      "name": "Academic Ranking of World Universities 2026",
+      "short": "ARWU",
+      "edition": "2026",
+      "kind": "overall",
+      "publisher": "ShanghaiRanking Consultancy",
+      "url": "https://www.shanghairanking.com/rankings/arwu/2026",
+      "retrievedAt": "2026-11-04",
+      "listedTo": 1000,
+      "note": "Nobel/Fields ödülü ve yayın ağırlıklı. İlk 1000 yayımlanır. İtalya'dan 42 kurum listede."
+    },
+    {
+      "id": "usn",
+      "name": "U.S. News Best Global Universities 2026-2027",
+      "short": "U.S. News",
+      "edition": "2026-2027",
+      "kind": "overall",
+      "publisher": "U.S. News & World Report",
+      "url": "https://www.usnews.com/education/best-global-universities/germany",
+      "retrievedAt": "2026-11-04",
+      "note": "İtalya'dan 65 kurum listede."
+    },
+    {
       "id": "the-cs",
       "name": "THE World University Rankings 2026 by subject: computer science",
       "short": "THE CS",
@@ -21,7 +55,7 @@
       "publisher": "Times Higher Education",
       "url": "https://www.timeshighereducation.com/world-university-rankings/2026/subject-ranking/computer-science",
       "retrievedAt": "2026-11-04",
-      "note": "THE 2027 konu sıralaması 4 Kasım 2026 itibarıyla yayımlanmadı; bu sütun 2026 baskısı. İtalya'dan 30 kurum sıralı; ilk 100'de İtalyan okulu yok. Politecnico di Torino bu listede yer almıyor. 4 Kasım 2026'da THE'nin veri dosyasından düzeltildi: 1 Kasım'daki tabloda PoliMi =80, Sapienza 101–125, Trento 151–175, Pisa 201–250 yazıyordu; doğrusu 101–125, 126–150, 201–250, 251–300."
+      "note": "THE 2027 konu sıralaması 4 Kasım 2026 itibarıyla yayımlanmadı; bu sütun 2026 baskısı. İtalya'dan 30 kurum sıralı; ilk 100'de İtalyan okulu yok. Politecnico di Torino bu listede yer almıyor. 4 Kasım 2026'da THE'nin veri dosyasından düzeltildi: 1 Kasım'daki tabloda PoliMi =80, Sapienza 101–125, Trento 151–175, Pisa 201–250 yazıyordu; doğrusu 101–125, 126–150, 201–250, 251–300. 4 Kasım 2026: Roma Tor Vergata'ya yazılan 601–800 aslında Roma Tre'nin (University of Rome III) sırasıydı; Tor Vergata bu listede yok."
     },
     {
       "id": "qs-cs",
@@ -45,9 +79,31 @@
       "retrievedAt": "2026-11-04",
       "listedTo": 500,
       "note": "Yalnızca ilk 500 yayımlanır. Yayın ve atıf ağırlıklı metodoloji. 4 Kasım 2026'da ShanghaiRanking'in veri servisinden okundu; UniBo, PoliTo ve Calabria satırları düzeltildi."
+    },
+    {
+      "id": "usn-cs",
+      "name": "U.S. News Best Global Universities for Computer Science 2026-2027",
+      "short": "U.S. News CS",
+      "edition": "2026-2027",
+      "kind": "cs",
+      "publisher": "U.S. News & World Report",
+      "url": "https://www.usnews.com/education/best-global-universities/germany/computer-science",
+      "retrievedAt": "2026-11-04",
+      "note": "İtalya'dan 30 kurum listede."
+    },
+    {
+      "id": "csr",
+      "name": "CSRankings (tüm alanlar, 2016–2026)",
+      "short": "CSRankings",
+      "edition": "2016–2026",
+      "kind": "cs",
+      "publisher": "Emery Berger (UMass Amherst)",
+      "url": "https://csrankings.org/#/index?all&world",
+      "retrievedAt": "2026-11-04",
+      "note": "Canlı veri; dünya sırası. Yalnızca seçici konferans yayınlarını sayar, itibar anketi yok. Eşit puanlı kurumlar aynı sırayı alır. İtalya'dan 16 kurum listede. İtalya'dan yalnızca 16 kurum listede; Bologna, PoliTo, Napoli Federico II ve Milano Statale yok."
     }
   ],
-  "scope": "Tabloda {n} kurum var: atlastaki 7 okul ve karşılaştırma için dört büyük İtalyan üniversitesi; İtalya'nın sıralanan bütün kurumları değil.",
+  "scope": "Tabloda en az bir listede ilk 500'e giren {n} kurum var. Atlastaki 7 İtalyan okulunun hepsi bunların içinde.",
   "entries": [
     {
       "id": "polimi",
@@ -57,9 +113,14 @@
       "uni": "polimi",
       "ranks": {
         "the": "=157",
+        "qs": "=87",
+        "arwu": "201–300",
+        "usn": "=340",
         "the-cs": "101–125",
         "qs-cs": "=58",
-        "gras-cs": "151–200"
+        "gras-cs": "151–200",
+        "usn-cs": "105",
+        "csr": "154"
       }
     },
     {
@@ -70,9 +131,14 @@
       "uni": "sapienza",
       "ranks": {
         "the": "=147",
+        "qs": "=111",
+        "arwu": "151–200",
+        "usn": "=155",
         "the-cs": "126–150",
         "qs-cs": "72",
-        "gras-cs": "201–300"
+        "gras-cs": "201–300",
+        "usn-cs": "=149",
+        "csr": "138"
       }
     },
     {
@@ -83,35 +149,13 @@
       "uni": "unibo",
       "ranks": {
         "the": "=111",
+        "qs": "=123",
+        "arwu": "201–300",
+        "usn": "=150",
         "the-cs": "101–125",
         "qs-cs": "=95",
-        "gras-cs": "201–300"
-      }
-    },
-    {
-      "id": "polito",
-      "name": "Politecnico di Torino",
-      "short": "PoliTo",
-      "city": "Torino",
-      "uni": "polito",
-      "note": "THE CS 2026 listesinde yok.",
-      "ranks": {
-        "the": "401–450",
-        "qs-cs": "=124",
-        "gras-cs": "151–200"
-      }
-    },
-    {
-      "id": "pisa",
-      "name": "Università di Pisa",
-      "short": "UniPi",
-      "city": "Pisa",
-      "uni": "pisa",
-      "ranks": {
-        "the": "401–450",
-        "the-cs": "251–300",
-        "qs-cs": "=144",
-        "gras-cs": "301–400"
+        "gras-cs": "201–300",
+        "usn-cs": "=222"
       }
     },
     {
@@ -122,9 +166,49 @@
       "uni": "padova",
       "ranks": {
         "the": "=224",
+        "qs": "204",
+        "arwu": "151–200",
+        "usn": "175",
         "the-cs": "201–250",
         "qs-cs": "201–250",
-        "gras-cs": "201–300"
+        "gras-cs": "201–300",
+        "usn-cs": "=337",
+        "csr": "348"
+      }
+    },
+    {
+      "id": "polito",
+      "name": "Politecnico di Torino",
+      "short": "PoliTo",
+      "city": "Torino",
+      "uni": "polito",
+      "note": "THE CS 2026 ve CSRankings listelerinde yok.",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=206",
+        "arwu": "701–800",
+        "usn": "=517",
+        "qs-cs": "=124",
+        "gras-cs": "151–200",
+        "usn-cs": "167"
+      }
+    },
+    {
+      "id": "pisa",
+      "name": "Università di Pisa",
+      "short": "UniPi",
+      "city": "Pisa",
+      "uni": "pisa",
+      "ranks": {
+        "the": "401–450",
+        "qs": "341",
+        "arwu": "201–300",
+        "usn": "=270",
+        "the-cs": "251–300",
+        "qs-cs": "=144",
+        "gras-cs": "301–400",
+        "usn-cs": "=313",
+        "csr": "317"
       }
     },
     {
@@ -135,56 +219,446 @@
       "uni": "trento",
       "ranks": {
         "the": "351–375",
+        "qs": "=438",
+        "arwu": "301–400",
+        "usn": "=371",
         "the-cs": "201–250",
         "qs-cs": "201–250",
-        "gras-cs": "301–400"
+        "gras-cs": "301–400",
+        "usn-cs": "169",
+        "csr": "214"
       }
     },
     {
       "id": "unimi",
       "name": "Università degli Studi di Milano",
-      "short": "UniMi",
+      "short": "Milano Statale",
       "city": "Milano",
       "ranks": {
         "the": "351–375",
+        "qs": "=270",
+        "arwu": "201–300",
+        "usn": "=160",
         "the-cs": "601–800",
         "qs-cs": "251–300",
-        "gras-cs": "401–500"
+        "gras-cs": "401–500",
+        "usn-cs": "=759"
+      }
+    },
+    {
+      "id": "bicocca",
+      "name": "Università degli Studi di Milano-Bicocca",
+      "short": "Milano-Bicocca",
+      "city": "Milano",
+      "ranks": {
+        "the": "451–500",
+        "qs": "544",
+        "arwu": "301–400",
+        "usn": "=299",
+        "the-cs": "501–600",
+        "qs-cs": "451–500",
+        "usn-cs": "=409"
       }
     },
     {
       "id": "federico-ii",
       "name": "Università degli Studi di Napoli Federico II",
-      "short": "Federico II",
+      "short": "Napoli Federico II",
       "city": "Napoli",
       "ranks": {
         "the": "376–400",
+        "qs": "401",
+        "arwu": "201–300",
+        "usn": "=216",
         "the-cs": "301–400",
         "qs-cs": "401–450",
-        "gras-cs": "201–300"
+        "gras-cs": "201–300",
+        "usn-cs": "=327"
       }
     },
     {
       "id": "tor-vergata",
       "name": "Università degli Studi di Roma Tor Vergata",
-      "short": "Tor Vergata",
+      "short": "Roma Tor Vergata",
       "city": "Roma",
       "ranks": {
         "the": "326–350",
-        "the-cs": "601–800",
-        "qs-cs": "301–350"
+        "qs": "=342",
+        "arwu": "401–500",
+        "usn": "=391",
+        "qs-cs": "301–350",
+        "usn-cs": "=536"
       }
     },
     {
       "id": "calabria",
       "name": "Università della Calabria",
-      "short": "UniCal",
-      "city": "Arcavacata di Rende",
+      "short": "Calabria",
+      "city": "Rende",
       "ranks": {
         "the": "651–700",
+        "qs": "851–900",
+        "arwu": "701–800",
+        "usn": "=972",
         "the-cs": "401–500",
         "qs-cs": "351–400",
-        "gras-cs": "101–150"
+        "gras-cs": "101–150",
+        "usn-cs": "=563"
+      }
+    },
+    {
+      "id": "sns",
+      "name": "Scuola Normale Superiore",
+      "short": "Normale (Pisa)",
+      "city": "Pisa",
+      "ranks": {
+        "the": "=147",
+        "arwu": "701–800",
+        "usn": "=340",
+        "qs-cs": "751–850"
+      }
+    },
+    {
+      "id": "santanna",
+      "name": "Scuola Superiore Sant'Anna",
+      "short": "Sant'Anna (Pisa)",
+      "city": "Pisa",
+      "ranks": {
+        "the": "=257",
+        "usn": "=897",
+        "the-cs": "201–250",
+        "qs-cs": "501–550",
+        "csr": "451"
+      }
+    },
+    {
+      "id": "san-raffaele",
+      "name": "Università Vita-Salute San Raffaele",
+      "short": "San Raffaele",
+      "city": "Milano",
+      "note": "Tıp ağırlıklı üniversite; bilgisayar bilimi yüksek lisansı yok.",
+      "ranks": {
+        "the": "=247",
+        "qs": "=465",
+        "arwu": "501–600",
+        "usn": "237"
+      }
+    },
+    {
+      "id": "humanitas",
+      "name": "Humanitas University",
+      "short": "Humanitas",
+      "city": "Milano",
+      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "ranks": {
+        "the": "=267",
+        "arwu": "901–1000",
+        "usn": "=460"
+      }
+    },
+    {
+      "id": "cattolica",
+      "name": "Università Cattolica del Sacro Cuore",
+      "short": "Cattolica",
+      "city": "Milano",
+      "ranks": {
+        "the": "301–325",
+        "qs": "=388",
+        "arwu": "401–500",
+        "usn": "=343"
+      }
+    },
+    {
+      "id": "firenze",
+      "name": "Università degli Studi di Firenze",
+      "short": "Firenze",
+      "city": "Firenze",
+      "ranks": {
+        "the": "351–375",
+        "qs": "=409",
+        "arwu": "301–400",
+        "usn": "=255",
+        "the-cs": "401–500",
+        "qs-cs": "501–550",
+        "usn-cs": "=582"
+      }
+    },
+    {
+      "id": "siena",
+      "name": "Università di Siena",
+      "short": "Siena",
+      "city": "Siena",
+      "ranks": {
+        "the": "376–400",
+        "qs": "=572",
+        "arwu": "701–800",
+        "usn": "=599",
+        "qs-cs": "751–850",
+        "usn-cs": "=872"
+      }
+    },
+    {
+      "id": "unito",
+      "name": "Università degli Studi di Torino",
+      "short": "Torino Üni.",
+      "city": "Torino",
+      "ranks": {
+        "the": "376–400",
+        "qs": "397",
+        "arwu": "201–300",
+        "usn": "=230",
+        "the-cs": "601–800",
+        "qs-cs": "351–400",
+        "gras-cs": "401–500",
+        "usn-cs": "=649"
+      }
+    },
+    {
+      "id": "unibz",
+      "name": "Libera Università di Bolzano",
+      "short": "Bolzano",
+      "city": "Bolzano",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=608",
+        "usn": "=949",
+        "gras-cs": "401–500",
+        "usn-cs": "=388"
+      }
+    },
+    {
+      "id": "univpm",
+      "name": "Università Politecnica delle Marche",
+      "short": "Marche Politeknik",
+      "city": "Ancona",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=662",
+        "arwu": "701–800",
+        "usn": "=798",
+        "usn-cs": "=920"
+      }
+    },
+    {
+      "id": "brescia",
+      "name": "Università degli Studi di Brescia",
+      "short": "Brescia",
+      "city": "Brescia",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=581",
+        "arwu": "601–700",
+        "usn": "=609"
+      }
+    },
+    {
+      "id": "genova",
+      "name": "Università di Genova",
+      "short": "Genova",
+      "city": "Genova",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=502",
+        "arwu": "401–500",
+        "usn": "=386",
+        "the-cs": "501–600",
+        "qs-cs": "301–350",
+        "gras-cs": "301–400",
+        "usn-cs": "=637"
+      }
+    },
+    {
+      "id": "pavia",
+      "name": "Università di Pavia",
+      "short": "Pavia",
+      "city": "Pavia",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=395",
+        "arwu": "401–500",
+        "usn": "=364",
+        "qs-cs": "701–750",
+        "gras-cs": "401–500",
+        "usn-cs": "=703"
+      }
+    },
+    {
+      "id": "cafoscari",
+      "name": "Università Ca' Foscari Venezia",
+      "short": "Ca' Foscari",
+      "city": "Venedik",
+      "ranks": {
+        "the": "451–500",
+        "qs": "=600",
+        "usn": "=932",
+        "the-cs": "601–800",
+        "qs-cs": "551–600"
+      }
+    },
+    {
+      "id": "campus-bio-medico",
+      "name": "Università Campus Bio-Medico di Roma",
+      "short": "Campus Bio-Medico",
+      "city": "Roma",
+      "ranks": {
+        "the": "451–500",
+        "usn": "=1163"
+      }
+    },
+    {
+      "id": "verona",
+      "name": "Università di Verona",
+      "short": "Verona",
+      "city": "Verona",
+      "ranks": {
+        "the": "451–500",
+        "qs": "781–790",
+        "arwu": "601–700",
+        "usn": "=522",
+        "the-cs": "601–800",
+        "usn-cs": "=820"
+      }
+    },
+    {
+      "id": "bari",
+      "name": "Università degli Studi di Bari Aldo Moro",
+      "short": "Bari",
+      "city": "Bari",
+      "ranks": {
+        "the": "651–700",
+        "qs": "741–750",
+        "arwu": "401–500",
+        "usn": "=429",
+        "the-cs": "601–800",
+        "qs-cs": "751–850",
+        "usn-cs": "=703"
+      }
+    },
+    {
+      "id": "catania",
+      "name": "Università di Catania",
+      "short": "Catania",
+      "city": "Catania",
+      "ranks": {
+        "the": "551–600",
+        "qs": "851–900",
+        "arwu": "401–500",
+        "usn": "=466",
+        "the-cs": "501–600",
+        "qs-cs": "601–650",
+        "usn-cs": "=803",
+        "csr": "451"
+      }
+    },
+    {
+      "id": "trieste",
+      "name": "Università di Trieste",
+      "short": "Trieste",
+      "city": "Trieste",
+      "ranks": {
+        "the": "551–600",
+        "qs": "761–770",
+        "arwu": "601–700",
+        "usn": "404"
+      }
+    },
+    {
+      "id": "cagliari",
+      "name": "Università di Cagliari",
+      "short": "Cagliari",
+      "city": "Cagliari",
+      "ranks": {
+        "the": "701–800",
+        "qs": "1201–1400",
+        "arwu": "801–900",
+        "usn": "=663",
+        "the-cs": "401–500",
+        "usn-cs": "734",
+        "csr": "451"
+      }
+    },
+    {
+      "id": "unimore",
+      "name": "Università di Modena e Reggio Emilia",
+      "short": "Modena-Reggio",
+      "city": "Modena",
+      "ranks": {
+        "the": "551–600",
+        "qs": "801–850",
+        "arwu": "701–800",
+        "usn": "=778",
+        "the-cs": "401–500",
+        "qs-cs": "701–750",
+        "usn-cs": "=678",
+        "csr": "317"
+      }
+    },
+    {
+      "id": "palermo",
+      "name": "Università di Palermo",
+      "short": "Palermo",
+      "city": "Palermo",
+      "ranks": {
+        "the": "551–600",
+        "qs": "801–850",
+        "arwu": "501–600",
+        "usn": "=590",
+        "the-cs": "401–500",
+        "usn-cs": "=799"
+      }
+    },
+    {
+      "id": "salerno",
+      "name": "Università di Salerno",
+      "short": "Salerno",
+      "city": "Salerno",
+      "ranks": {
+        "the": "651–700",
+        "qs": "851–900",
+        "arwu": "801–900",
+        "usn": "=592",
+        "the-cs": "401–500",
+        "qs-cs": "401–450",
+        "gras-cs": "201–300",
+        "usn-cs": "=468",
+        "csr": "348"
+      }
+    },
+    {
+      "id": "bocconi",
+      "name": "Università Bocconi",
+      "short": "Bocconi",
+      "city": "Milano",
+      "note": "Özel üniversite; öğrenim ücretli.",
+      "ranks": {
+        "usn": "=538",
+        "qs-cs": "301–350",
+        "csr": "264"
+      }
+    },
+    {
+      "id": "laquila",
+      "name": "Università dell'Aquila",
+      "short": "L'Aquila",
+      "city": "L'Aquila",
+      "ranks": {
+        "the": "701–800",
+        "arwu": "901–1000",
+        "usn": "=1246",
+        "the-cs": "601–800",
+        "gras-cs": "401–500",
+        "usn-cs": "=878",
+        "csr": "615"
+      }
+    },
+    {
+      "id": "gssi",
+      "name": "Gran Sasso Science Institute",
+      "short": "GSSI",
+      "city": "L'Aquila",
+      "note": "Yalnızca doktora veren enstitü; yüksek lisans programı yok.",
+      "ranks": {
+        "csr": "393"
       }
     }
   ]

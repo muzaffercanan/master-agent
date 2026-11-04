@@ -1,0 +1,257 @@
+{
+  "country": "tr",
+  "sources": [
+    {
+      "id": "the",
+      "name": "THE World University Rankings 2027",
+      "short": "THE",
+      "edition": "2027",
+      "kind": "overall",
+      "publisher": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking",
+      "retrievedAt": "2026-11-04",
+      "note": "Raporlayan (Reporter) kurumlar sıra almaz. Türkiye'den 124 kurum listede."
+    },
+    {
+      "id": "qs",
+      "name": "QS World University Rankings 2027",
+      "short": "QS",
+      "edition": "2027",
+      "kind": "overall",
+      "publisher": "QS Quacquarelli Symonds",
+      "url": "https://www.topuniversities.com/world-university-rankings",
+      "retrievedAt": "2026-11-04",
+      "note": "Türkiye'den 25 kurum listede."
+    },
+    {
+      "id": "arwu",
+      "name": "Academic Ranking of World Universities 2026",
+      "short": "ARWU",
+      "edition": "2026",
+      "kind": "overall",
+      "publisher": "ShanghaiRanking Consultancy",
+      "url": "https://www.shanghairanking.com/rankings/arwu/2026",
+      "retrievedAt": "2026-11-04",
+      "listedTo": 1000,
+      "note": "Nobel/Fields ödülü ve yayın ağırlıklı. İlk 1000 yayımlanır. Türkiye'den 14 kurum listede."
+    },
+    {
+      "id": "usn",
+      "name": "U.S. News Best Global Universities 2026-2027",
+      "short": "U.S. News",
+      "edition": "2026-2027",
+      "kind": "overall",
+      "publisher": "U.S. News & World Report",
+      "url": "https://www.usnews.com/education/best-global-universities/germany",
+      "retrievedAt": "2026-11-04",
+      "note": "Türkiye'den 73 kurum listede. U.S. News Kuzey Kıbrıs'taki iki üniversiteyi de Türkiye altında listeliyor; tabloya alınmadı."
+    },
+    {
+      "id": "the-cs",
+      "name": "THE World University Rankings 2026 by subject: computer science",
+      "short": "THE CS",
+      "edition": "2026",
+      "kind": "cs",
+      "publisher": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/2026/subject-ranking/computer-science",
+      "retrievedAt": "2026-11-04",
+      "note": "THE'nin 2027 konu sıralaması 4 Kasım 2026 itibarıyla yayımlanmadı; bu sütun 2026 baskısı. Türkiye'den 20 kurum listede."
+    },
+    {
+      "id": "qs-cs",
+      "name": "QS World University Rankings by Subject 2026: Computer Science and Information Systems",
+      "short": "QS CS",
+      "edition": "2026",
+      "kind": "cs",
+      "publisher": "QS Quacquarelli Symonds",
+      "url": "https://www.topuniversities.com/university-subject-rankings/computer-science-information-systems",
+      "retrievedAt": "2026-11-04",
+      "note": "QS konu sıralamalarının en güncel baskısı 2026. Türkiye'den 11 kurum listede."
+    },
+    {
+      "id": "gras-cs",
+      "name": "ShanghaiRanking Global Ranking of Academic Subjects 2026: Computer Science & Engineering",
+      "short": "Şanghay CS",
+      "edition": "2026",
+      "kind": "cs",
+      "publisher": "ShanghaiRanking Consultancy",
+      "url": "https://www.shanghairanking.com/rankings/gras/2026/AS0210",
+      "retrievedAt": "2026-11-04",
+      "listedTo": 500,
+      "note": "Yalnızca ilk 500 yayımlanır. Türkiye'den 1 kurum listede."
+    },
+    {
+      "id": "usn-cs",
+      "name": "U.S. News Best Global Universities for Computer Science 2026-2027",
+      "short": "U.S. News CS",
+      "edition": "2026-2027",
+      "kind": "cs",
+      "publisher": "U.S. News & World Report",
+      "url": "https://www.usnews.com/education/best-global-universities/germany/computer-science",
+      "retrievedAt": "2026-11-04",
+      "note": "Türkiye'den 10 kurum listede."
+    },
+    {
+      "id": "csr",
+      "name": "CSRankings (tüm alanlar, 2016–2026)",
+      "short": "CSRankings",
+      "edition": "2016–2026",
+      "kind": "cs",
+      "publisher": "Emery Berger (UMass Amherst)",
+      "url": "https://csrankings.org/#/index?all&world",
+      "retrievedAt": "2026-11-04",
+      "note": "Canlı veri; dünya sırası. Yalnızca seçici konferans yayınlarını sayar, itibar anketi yok. Eşit puanlı kurumlar aynı sırayı alır. Türkiye'den 10 kurum listede. Galatasaray listede yok."
+    }
+  ],
+  "scope": "Tabloda yalnızca atlastaki 10 Türk okulu var; Galatasaray dokuz listenin hiçbirinde yer almadığı için görünmüyor.",
+  "entries": [
+    {
+      "id": "koc",
+      "name": "Koç Üniversitesi",
+      "short": "Koç",
+      "city": "İstanbul",
+      "uni": "koc",
+      "ranks": {
+        "the": "326–350",
+        "qs": "=329",
+        "arwu": "701–800",
+        "usn": "=457",
+        "qs-cs": "251–300",
+        "csr": "451"
+      }
+    },
+    {
+      "id": "odtu",
+      "name": "ODTÜ (Orta Doğu Teknik Üniversitesi)",
+      "short": "ODTÜ",
+      "city": "Ankara",
+      "uni": "odtu",
+      "ranks": {
+        "the": "326–350",
+        "qs": "305",
+        "arwu": "901–1000",
+        "usn": "=568",
+        "the-cs": "251–300",
+        "qs-cs": "=147",
+        "usn-cs": "=318",
+        "csr": "451"
+      }
+    },
+    {
+      "id": "itu",
+      "name": "İstanbul Teknik Üniversitesi",
+      "short": "İTÜ",
+      "city": "İstanbul",
+      "uni": "itu",
+      "ranks": {
+        "the": "651–700",
+        "qs": "=279",
+        "arwu": "801–900",
+        "usn": "=639",
+        "the-cs": "251–300",
+        "qs-cs": "=152",
+        "usn-cs": "=320",
+        "csr": "521"
+      }
+    },
+    {
+      "id": "sabanci",
+      "name": "Sabancı Üniversitesi",
+      "short": "Sabancı",
+      "city": "İstanbul",
+      "uni": "sabanci",
+      "ranks": {
+        "the": "376–400",
+        "qs": "=357",
+        "usn": "=739",
+        "the-cs": "401–500",
+        "qs-cs": "351–400",
+        "csr": "521"
+      }
+    },
+    {
+      "id": "boun",
+      "name": "Boğaziçi Üniversitesi",
+      "short": "Boğaziçi",
+      "city": "İstanbul",
+      "uni": "boun",
+      "ranks": {
+        "the": "401–450",
+        "qs": "=345",
+        "usn": "=466",
+        "the-cs": "401–500",
+        "qs-cs": "251–300",
+        "usn-cs": "=462",
+        "csr": "451"
+      }
+    },
+    {
+      "id": "bilkent",
+      "name": "Bilkent Üniversitesi",
+      "short": "Bilkent",
+      "city": "Ankara",
+      "uni": "bilkent",
+      "ranks": {
+        "the": "651–700",
+        "qs": "=454",
+        "usn": "=831",
+        "the-cs": "401–500",
+        "qs-cs": "251–300",
+        "usn-cs": "=332",
+        "csr": "451"
+      }
+    },
+    {
+      "id": "hacettepe",
+      "name": "Hacettepe Üniversitesi",
+      "short": "Hacettepe",
+      "city": "Ankara",
+      "uni": "hacettepe",
+      "ranks": {
+        "the": "801–1000",
+        "qs": "=570",
+        "arwu": "601–700",
+        "usn": "=657",
+        "the-cs": "601–800",
+        "qs-cs": "401–450",
+        "usn-cs": "=721",
+        "csr": "521"
+      }
+    },
+    {
+      "id": "ozu",
+      "name": "Özyeğin Üniversitesi",
+      "short": "Özyeğin",
+      "city": "İstanbul",
+      "uni": "ozu",
+      "ranks": {
+        "the": "801–1000",
+        "qs": "1201–1400",
+        "usn": "=1484",
+        "the-cs": "501–600",
+        "csr": "521"
+      }
+    },
+    {
+      "id": "tobb",
+      "name": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "short": "TOBB ETÜ",
+      "city": "Ankara",
+      "uni": "tobb",
+      "ranks": {
+        "the": "1401–1600",
+        "usn": "=1284",
+        "csr": "615"
+      }
+    },
+    {
+      "id": "gsu",
+      "name": "Galatasaray Üniversitesi",
+      "short": "Galatasaray",
+      "city": "İstanbul",
+      "uni": "gsu",
+      "note": "Dokuz listenin hiçbirinde yer almıyor.",
+      "ranks": {}
+    }
+  ]
+}

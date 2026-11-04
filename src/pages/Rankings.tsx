@@ -1,8 +1,8 @@
-import type { ReactNode } from "react";
+import { useMemo, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { countryByCode, data, views } from "../state/data";
+import { countries, countryByCode, data, views } from "../state/data";
 import type { RankingSource, RankingTable } from "../schema";
-import { rankingRows, rankPos, rankTier, sortRankingRows } from "../lib/rank";
+import { mergeTables, rankingRows, rankPos, rankTier, sortRankingRows } from "../lib/rank";
 import { fmt } from "../lib/dates";
 import { Flag, UaBadge } from "../components/bits";
 import { memberSign, UA_LABEL, UA_SHORT, uniAssistSummary } from "../lib/apply";
@@ -45,7 +45,8 @@ function UaCell({ e }: { e: RankingTable["entries"][number] }) {
   return <td className="rk-ua"><UaBadge sign={sign} text={e.uniAssist ? MEMBER_TEXT[e.uniAssist] : ""} title={title} /></td>;
 }
 
-function RankTable({ table }: { table: RankingTable }) {
+/** countryOf is set in the all-countries view: each row then shows its flag. */
+function RankTable({ table, countryOf }: { table: RankingTable; countryOf?: Map<string, string> }) {
   const [sp, setSp] = useSearchParams();
   const view = (VIEWS.some(([v]) => v === sp.get("v")) ? sp.get("v") : "all") as View;
   const q = sp.get("q") ?? "";
@@ -117,6 +118,10 @@ function RankTable({ table }: { table: RankingTable }) {
                     <div className="rk-row">
                       <span className="rk-i">{n + 1}</span>
                       <div>
+                        {countryOf && (() => {
+                          const c = countryByCode.get(countryOf.get(r.entry.id) ?? "");
+                          return c ? <><Flag c={c} /> </> : null;
+                        })()}
                         {r.entry.uni ? <Link to={`/okul/${r.entry.uni}`}>{r.entry.short}</Link> : <b>{r.entry.short}</b>}
                         <span className="sub">{r.entry.city}{r.entry.uni && <span className="rk-atlas" title="Bu okulun programları atlasta var">atlasta</span>}</span>
                         {r.entry.note && <span className="sub rk-note">{r.entry.note}</span>}
@@ -163,16 +168,29 @@ function RankTable({ table }: { table: RankingTable }) {
 export function RankingsPage() {
   const tables = data.rankings;
   const [sp, setSp] = useSearchParams();
-  const table = tables.find(t => t.country === sp.get("c")) ?? tables.find(t => t.country === "de") ?? tables[0];
-  if (!table) return <p className="empty">Henüz sıralama verisi yok.</p>;
-  const country = countryByCode.get(table.country);
-  const retrieved = [...new Set(table.sources.map(s => s.retrievedAt))].sort().at(-1)!;
+  // countries in the site's order (Türkiye first), only those with a table
+  const ordered = countries.map(c => tables.find(t => t.country === c.code)).filter((t): t is RankingTable => !!t);
+  const picked = ordered.find(t => t.country === sp.get("c"));
+  const merged = useMemo(() => mergeTables(ordered), [ordered.length]);
+  if (!ordered.length) return <p className="empty">Henüz sıralama verisi yok.</p>;
+  const table = picked ?? merged.table;
+  const country = picked ? countryByCode.get(picked.country) : undefined;
+  const all = picked ? [picked] : ordered;
+  const retrieved = [...new Set(all.flatMap(t => t.sources.map(s => s.retrievedAt)))].sort().at(-1)!;
   const words = ["sıfır", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"];
   const count = (k: "overall" | "cs") => {
     const n = table.sources.filter(s => s.kind === k).length;
     return words[n] ?? String(n);
   };
-  const scope = (table.scope ?? "Tabloda {n} kurum var.").replace("{n}", String(table.entries.length));
+  const listed = (t: RankingTable) => t.entries.filter(e => Object.keys(e.ranks).length).length;
+  const scope = picked ? (picked.scope ?? "Tabloda {n} kurum var.").replace("{n}", String(picked.entries.length)) : "";
+  const pick = (code: string | null) => {
+    const next = new URLSearchParams(sp);
+    code ? next.set("c", code) : next.delete("c");
+    next.delete("s");
+    setSp(next, { replace: true });
+  };
+  const names = ordered.map(t => countryByCode.get(t.country)?.name ?? t.country);
 
   return (
     <>
@@ -180,15 +198,23 @@ export function RankingsPage() {
         <div className="eyebrow">Dünya sıralamaları</div>
         <h1>Rankingler</h1>
         <p className="lede">
-          {country && <><Flag c={country} /> </>}{country?.name ?? table.country} üniversitelerinin {table.sources.length} sıralamadaki yeri, yan yana: {count("overall")} genel, {count("cs")} bilgisayar bilimi listesi. {scope} Sayılar {fmt(retrieved)} tarihinde yayıncıların kendi sitelerinden alındı.
+          {picked ? (
+            <>{country && <><Flag c={country} /> </>}{country?.name ?? picked.country} üniversitelerinin {table.sources.length} sıralamadaki yeri, yan yana: {count("overall")} genel, {count("cs")} bilgisayar bilimi listesi. {scope}</>
+          ) : (
+            <>{names.slice(0, -1).join(", ")} ve {names.at(-1)} üniversitelerinin {table.sources.length} sıralamadaki yeri, tek tabloda: {count("overall")} genel, {count("cs")} bilgisayar bilimi listesi. Hangi kurumların alındığı ülke seçilince yazıyor.</>
+          )}{" "}
+          Sayılar {fmt(retrieved)} tarihine kadar yayıncıların kendi sitelerinden alındı.
         </p>
-        {tables.length > 1 && (
+        {ordered.length > 1 && (
           <div className="chips" role="group" aria-label="Ülke">
-            {tables.map(t => {
+            <button type="button" className="chipbtn" aria-pressed={!picked} onClick={() => pick(null)}>
+              Hepsi <span className="n">{ordered.reduce((n, t) => n + listed(t), 0)}</span>
+            </button>
+            {ordered.map(t => {
               const c = countryByCode.get(t.country);
               return (
-                <button key={t.country} type="button" className="chipbtn" aria-pressed={t === table} onClick={() => setSp(t.country === "de" ? {} : { c: t.country }, { replace: true })}>
-                  {c ? <Flag c={c} /> : null} {c?.name ?? t.country}
+                <button key={t.country} type="button" className="chipbtn" aria-pressed={t === picked} onClick={() => pick(t.country)}>
+                  {c ? <Flag c={c} /> : null} {c?.name ?? t.country} <span className="n">{listed(t)}</span>
                 </button>
               );
             })}
@@ -196,7 +222,7 @@ export function RankingsPage() {
         )}
       </div>
 
-      <RankTable table={table} />
+      <RankTable key={picked?.country ?? "all"} table={table} countryOf={picked ? undefined : merged.countryOf} />
 
       <section className="rk-notes" aria-labelledby="rk-how">
         <div className="grid2">
@@ -217,7 +243,11 @@ export function RankingsPage() {
                 <li key={s.id}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer"><b>{s.short}</b> · {s.name}</a>
                   <span className="sub">{s.publisher} · {KIND_LABEL[s.kind].toLocaleLowerCase("tr")} · alındı {fmt(s.retrievedAt)}</span>
-                  {s.note && <span className="sub">{s.note}</span>}
+                  {all.map(t => {
+                    const note = t.sources.find(x => x.id === s.id)?.note;
+                    if (!note) return null;
+                    return <span key={t.country} className="sub">{picked ? note : <><b>{countryByCode.get(t.country)?.name ?? t.country}:</b> {note}</>}</span>;
+                  })}
                 </li>
               ))}
             </ul>
