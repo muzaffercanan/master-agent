@@ -18,7 +18,8 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 Transkript PDF'i ders ders metne çevrildi. Kredi toplamı (240), ortalamaya katılan kredi (227), puan (625,30) ve GNO (2,75) transkriptin son satırıyla aynı çıktı. "Şu an" yeri: `profil/` (git dışı, yalnızca Claude okur).
 
-- [ ] **Transkriptteki "Kredi" sütununun AKTS olduğu**
+- [x] **Transkriptteki "Kredi" sütununun AKTS olduğu**
+  - 5 Kasım 2026: kullanıcı Özyeğin kredilerinin AKTS olduğunu teyit etti (resmi belgeyle değil, kendi bilgisiyle). AKTS kabul edildi.
   - Neden: transkript birimi yazmıyor. Özyeğin'in kendi PDF'leri yalnızca CS 201, CS 202 ve CS 440 için aynı sayıyı (6) AKTS olarak veriyor; toplamın 240 olması da uyumlu. Diğer dersler tek tek teyit edilmedi.
   - Nereden: Özyeğin Bilgisayar Mühendisliği müfredat sayfası veya öğrenci işlerinden İngilizce transkript / Diploma Supplement (AKTS'yi açıkça yazar).
 - [ ] **Derslerin İngilizce adları**
