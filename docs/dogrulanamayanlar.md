@@ -14,6 +14,35 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 5 Kasım 2026: Almanya finans / quant programı önerileri (ön tarama, atlasta henüz yok)
+
+Sohbette verilen öneri listesi için yapılan hızlı tarama. Resmi sayfadan okunanlar: Ulm M.Sc. Finance tanıtım sayfası (dil, başvuru 1 Şubat – 15 Mart, yalnızca kış, "AB'den gelenler ücret ödemez"), DAAD'ın Kiel Quantitative Finance kaydı. Geri kalanı arama özeti veya üçüncü taraf. "Şu an" yeri: uygulamada yok, yalnızca sohbetteki öneri listesinde. Araştırma aşamasında her biri resmi sayfadan doğrulanacak.
+
+- [ ] **Kiel Quantitative Finance: kabul şartı ve başvuru yolu**
+  - Neden: DAAD kaydı "ilgili lisans, not ≤ 2,5" diyor; CS'nin "ilgili" sayılıp sayılmadığı ve ekonomi dersi şartı yazmıyor. uni-assist için üçüncü taraflar çelişkili. DAAD'daki tarihler kendi içinde tutarsız (kutu: Temmuz; tablo: 15 Ocak yaz, 15 Temmuz kış).
+  - Nereden: CAU WiSo fakültesi program sayfası ve Prüfungsordnung / Zulassungsordnung.
+- [ ] **Ulm M.Sc. Finance: AB dışı ücret ve kabul şartı**
+  - Neden: resmi sayfa "1.500 €/dönem, AB'den gelenler ödemez" diyor, AB dışı için açık cümle yok (Baden-Württemberg kuralına göre AB dışı öder). Matematik/ekonomi ön koşulu okunmadı.
+  - Nereden: https://www.uni-ulm.de/mawi/master-in-finance/prospective-students/application/
+- [ ] **Konstanz M.Sc. Mathematical Finance: dil ve kabul şartı**
+  - Neden: yalnızca arama özeti (kış 7 Mayıs – 15 Eylül, yaz 29 Kasım – 15 Mart, kabul kısıtı yok). Öğretim dilinin İngilizce olduğu yalnızca "international" listesinde görünmesinden çıkarıldı; matematik ön koşulu okunmadı.
+  - Nereden: seeblau.uni-konstanz.de program sayfası ve 2023 Zugangssatzung PDF'i.
+- [ ] **HU Berlin M.Sc. Statistics: öğretim dili ve finans uzmanlığı**
+  - Neden: arama özeti. HU'nun 2025 sunumu İngilizce programlar arasında sayıyor, 2024 sunumu dil yazmıyor; "Quantitative Methods of Financial Markets" uzmanlığının içeriği okunmadı.
+  - Nereden: HU WiWi Statistics program sayfası ve modül el kitabı.
+- [ ] **FIM (Finance & Information Management, Bayreuth + TUM): GMAT, ücret, yer**
+  - Neden: arama özeti. Ortak yönetmelik "GMAT ≥ %65 (bazı başvurular)", Bayreuth sayfası "GMAT ≥ 640 (belirli ülkeler)" diyor; TOEFL 88 Bayreuth'ta. Ücretin TUM mı Bayreuth kaydına mı bağlı olduğu belirsiz.
+  - Nereden: mgt.tum.de FIM "how to apply" ve uni-bayreuth.de FIM sayfası.
+- [ ] **Goethe Money, Macro and Finance: GRE/GMAT ve TOEFL**
+  - Neden: üçüncü taraf (Mastersportal: TOEFL 95; StudyQA: TOEFL 100). Resmi sayfanın kabul bölümü okunmadı.
+  - Nereden: uni-frankfurt.de "money-macro-and-finance-master".
+- [ ] **KIT HECTOR Financial Engineering ve RPTU Financial Engineering (uzaktan) ücretleri**
+  - Neden: HECTOR'un 36.000 € toplamı resmi SSS'den arama özeti, Financial Engineering'e uygulandığı teyit edilmedi. RPTU uzaktan programın 1.990–2.300 €/dönem ücreti üçüncü taraf.
+  - Nereden: hectorschool.kit.edu "tuition and fees"; rptu.de Fernstudium Financial Engineering.
+- [ ] **WU Wien Quantitative Finance, PoliMi Mathematical Engineering (Quantitative Finance), UniBo Quantitative Finance**
+  - Neden: bu turda hiç bakılmadı; bilgiden yazıldı.
+  - Nereden: her okulun program sayfası.
+
 ## 5 Kasım 2026: TOEFL/IELTS bölüm alt sınırları (Soru-Cevap `bolum-esikleri`)
 
 Resmi sayfadan okunanlar: TU Dresden CS, RWTH dil şartları PDF'i, TU Berlin Fak. IV tablosu, Bonn, Saarland (SIC), Tübingen ML, TU Wien, Heidelberg Scientific Computing, Boğaziçi YADYOK. "Şu an" yeri: `src/content/qa/2026-11-05.tsx`; RWTH, Heidelberg ve TU Dresden notları `data/universities/de/`.
