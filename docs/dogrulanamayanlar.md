@@ -25,6 +25,15 @@ Transkript PDF'i ders ders metne çevrildi. Kredi toplamı (240), ortalamaya kat
 - [ ] **Derslerin İngilizce adları**
   - Neden: 10 dersin adı Özyeğin PDF'lerinden alındı (`nameEnOfficial: true`); geri kalanı Claude çevirisi.
   - Nereden: resmi İngilizce transkript. Başvuruda programlar bu adları görecek.
+  - 5 Kasım 2026: Özyeğin AKTS ders kataloğundan (sis.ozyegin.edu.tr) 17 ders daha teyit edildi; MATH 103/104'ün adı "Calculus for Engineering I/II", CS 401/402'ninki "Computer Science Senior Project I/II" olarak düzeltildi. Açık kalan 8 ders: ENG 101, ENG 102, ENG 303, CS 300, CS 400, CS 394, CS 395, BUS 102. CS 394 ve CS 395 katalogda yok.
+- [ ] **Ders tanımlarının alındığı yıl**
+  - Neden: katalog bugünkü tanımı gösteriyor; dersin alındığı yıldaki (2021–2026) tanım farklı olabilir.
+  - Şu an: `profil/ders-tanimlari.md`.
+  - Nereden: başvuru için Özyeğin öğrenci işlerinden onaylı ders içerikleri (syllabus) istenebilir.
+- [ ] **Takım bitirme projesinin "bitirme tezi" sayılması**
+  - Neden: CS 401/402 katalogda takım projesi; Bonn (12 AKTS, bilimsel tez), Würzburg (10 AKTS), Heidelberg DCS ve KIT CDS tez istiyor. Programların bunu nasıl değerlendirdiği yazılı değil.
+  - Şu an: `profil/ders-uyumu.md`.
+  - Nereden: programların kabul yönetmeliği veya program koordinatörüne e-posta.
 
 ## 5 Kasım 2026: Finans / quant programları (Kiel, Ulm, Konstanz, HU Berlin, FIM, Goethe MSQ, RPTU, WU, PoliMi, UniBo)
 
