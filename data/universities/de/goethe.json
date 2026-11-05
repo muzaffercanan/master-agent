@@ -41,8 +41,31 @@
   "verifiedAt": "2026-10-24",
   "programs": [
     {
-      "scholarships": [],
-      "links": [],
+      "scholarships": [
+        {
+          "name": "Deutschlandstipendium",
+          "provider": "Goethe-Universität",
+          "coverage": "MSQ öğrencilerine rekabetle; GSEFM'in desteği için başvurunun 1. veya 2. turda yapılmış olması gerekiyor. GSEFM'in kendi bursları yalnızca doktora başvurusu yapanlara.",
+          "amount": {
+            "amount": 300,
+            "currency": "EUR",
+            "per": "month"
+          },
+          "audience": "all",
+          "status": "kesin",
+          "ref": "deutschlandstipendium"
+        }
+      ],
+      "links": [
+        {
+          "label": "GSEFM: başvuru",
+          "url": "https://www.gsefm.eu/applicants/how-to-apply.html"
+        },
+        {
+          "label": "GSEFM: dosya ve son günler",
+          "url": "https://www.gsefm.eu/applicants/application-dossiers-and-deadlines"
+        }
+      ],
       "id": "quantitative-finance-msq",
       "name": "Quantitative Master of Science (MSQ) – Quantitative Finance",
       "degree": "M.Sc.",
@@ -79,24 +102,34 @@
             }
           ],
           "status": "kesin",
-          "note": "Kademeli değerlendirme; referans mektupları ve test sonuçları ilgili son tarihe kadar."
+          "note": "Kademeli değerlendirme: 31 Ocak, 31 Mart, 31 Mayıs. 2027/28 için başvuru Aralık 2026'da açılıyor (GSEFM, 5 Kasım 2026). İlk iki turda reddedilmeyenler otomatik olarak sonraki turda yeniden değerlendirilir. Referans mektupları ve test sonuçları ilgili son tarihe kadar."
         }
       ],
       "requirements": {
         "gre": {
           "policy": "recommended",
-          "note": "Resmi GSEFM sayfasına göre GRE/GMAT zorunlu değil ama şiddetle öneriliyor; Quant'ta üst %20–25 tek başına güçlü kanıt sayılıyor. Rapor 'zorunlu, ≥75. yüzdelik' diyordu."
+          "note": "Resmi GSEFM sayfasına göre GRE/GMAT zorunlu değil ama şiddetle öneriliyor; yalnızca Quant bölümü isteniyor, üst %20–25 güçlü kanıt sayılıyor. Puan son tarihte 4 yıldan eski olmamalı. Rapor 'zorunlu, ≥75. yüzdelik' diyordu."
         },
         "documents": [
-          "Değerlendirme (referans) mektupları",
+          "İki gizli değerlendirme mektubu (en az biri profesörden, doğrudan değerlendirenden)",
+          "İki deneme (her biri en fazla 2.000 kelime): nicel yöntem deneyimi ve bir dönem ödevi taslağı",
           "İngilizce olmayan belgelerin onaylı çevirisi"
         ],
-        "note": "Araştırma / doktora odaklı.",
+        "note": "Araştırma / doktora odaklı. Doktora başvurusu da MSQ'nun ilgili izine başvurmayı gerektirir. Başvuru ücreti yok.",
         "uniAssist": {
           "mode": "no",
           "status": "kesin",
           "note": "GSEFM: bütün başvurular Goethe'nin çevrimiçi başvuru portalından yapılır, başka biçimde gelen başvuru değerlendirilmez. uni-assist geçmiyor.",
           "source": "https://www.gsefm.eu/applicants/how-to-apply.html"
+        },
+        "gpa": {
+          "note": "Asgari GNO yok; GSEFM'e göre kabul edilenlerin çoğunun notu 'B'nin üstünde. Çok değişkenli kalkülüs, istatistiksel çıkarım, ekonometri (lineer regresyon) ve lineer cebir biliniyor varsayılıyor."
+        },
+        "english": {
+          "ielts": 7,
+          "toefl": 93,
+          "moiAccepted": true,
+          "note": "En az bir yıl tamamen İngilizce üniversite eğitimi resmi yazıyla belgelenirse ya da lise en az iki yıl İngilizceyse sınav gerekmez (GSEFM)."
         }
       },
       "costs": {
@@ -109,7 +142,7 @@
           "currency": "EUR",
           "per": "semester"
         },
-        "note": "381,28 € 2025/26 kışının tutarı; 2026/27 tutarı bulunamadı (226,80 €'su Deutschlandsemesterticket)."
+        "note": "381,28 € 2025/26 kışının tutarı; GSEFM 2026'da 'yaklaşık 390 €' yazıyor (226,80 €'su Deutschlandsemesterticket)."
       },
       "notes": "Raporda 'reach'."
     }

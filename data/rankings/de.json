@@ -205,6 +205,7 @@
       "name": "Humboldt-Universität zu Berlin",
       "short": "HU Berlin",
       "city": "Berlin",
+      "uni": "hu-berlin",
       "uniAssist": "full",
       "ranks": {
         "the": "91",
@@ -500,6 +501,7 @@
       "name": "Universität Ulm",
       "short": "Ulm Üni.",
       "city": "Ulm",
+      "uni": "ulm",
       "uniAssist": "full",
       "ranks": {
         "the": "=239",
@@ -554,6 +556,7 @@
       "name": "Universität Konstanz",
       "short": "Konstanz Üni.",
       "city": "Konstanz",
+      "uni": "konstanz",
       "uniAssist": "no",
       "ranks": {
         "the": "=275",
@@ -781,6 +784,7 @@
       "name": "Christian-Albrechts-Universität zu Kiel",
       "short": "Kiel Üni.",
       "city": "Kiel",
+      "uni": "kiel",
       "uniAssist": "full",
       "ranks": {
         "the": "401–450",

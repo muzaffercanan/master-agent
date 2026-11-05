@@ -761,6 +761,118 @@
           "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9595/"
         }
       ]
+    },
+    {
+      "id": "finance-and-information-management",
+      "name": "Finance and Information Management (FIM)",
+      "degree": "M.Sc.",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "fin",
+        "is"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "ects": 120,
+      "intakes": [
+        {
+          "term": "summer",
+          "cycle": "2027",
+          "offered": "no",
+          "rounds": [],
+          "status": "kesin",
+          "note": "Program yalnızca kış döneminde başlıyor."
+        },
+        {
+          "term": "winter",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "1. başvuru dönemi",
+              "open": "2027-01-01",
+              "deadline": "2027-03-15",
+              "audience": "all"
+            },
+            {
+              "name": "2. başvuru dönemi",
+              "open": "2027-03-16",
+              "deadline": "2027-05-31",
+              "audience": "all"
+            }
+          ],
+          "status": "kesin",
+          "note": "Program sayfası: 1 Ocak – 15 Mart ve 16 Mart – 31 Mayıs. İki dönemdeki başvurular eşit değerlendiriliyor; ilk dönemde sonuç daha erken. Açık dönem dışında başvuru yok, gönderilen başvuru sonradan değiştirilemiyor."
+        }
+      ],
+      "requirements": {
+        "english": {
+          "moiAccepted": true,
+          "note": "TUM'un kabul ettiği bir dil sınavı; ya da İngilizce öğretilmiş en az 12 ECTS (üniversiteden resmi MOI belgesiyle); ya da en az %53'lük dilimde GMAT; ya da İngilizce yazılmış lisans tezi. Duolingo kabul edilmiyor."
+        },
+        "gre": {
+          "policy": "no",
+          "note": "GRE, GMAT yerine kabul edilmiyor. GMAT Türkiye diploması için isteğe bağlı ve ek puan getiriyor; yalnızca Çin, Mısır, Hindistan, Pakistan ve Bangladeş diplomalarına zorunlu (en az %65'lik dilim)."
+        },
+        "ects": {
+          "areas": [
+            {
+              "area": "Akademik yazım (bireysel bitirme tezi, proje veya makale)",
+              "min": 5
+            }
+          ],
+          "note": "Başvuruda lisans transkriptinde en az 140 ECTS. Uygun lisans: iktisat, endüstri mühendisliği, bilişim sistemleri, matematik, finans/işletme matematiği, istatistik veya ilgili bir alan; bilgisayar bilimi açıkça sayılmıyor. Yazı örneği en az 10 sayfa, kaynakçalı ve bireysel olmalı; grup çalışması kabul edilmiyor. Şartlı kabul yok."
+        },
+        "otherLanguage": "Başvuruda Almanca gerekmez; Alman olmayan öğrenciler ikinci dönem sonuna kadar A1 Almanca belgelemeli.",
+        "documents": [
+          "uni-assist VPD",
+          "Transkript",
+          "Müfredat analizi (curricular analysis, PDF)",
+          "Konusu verilen deneme (essay)",
+          "Bireysel yazı örneği (en az 10 sayfa)",
+          "İngilizce belgesi",
+          "İsteğe bağlı: GMAT"
+        ],
+        "portal": "TUMonline (+ uni-assist VPD)",
+        "note": "TUM School of Management uygunluk ön kontrolü yapmıyor. Değerlendirme TUM'un yetenek değerlendirme yönetmeliğine göre (2024/25 kışından itibaren geçerli)."
+      },
+      "costs": {
+        "tuition": {
+          "kind": "paid",
+          "fee": {
+            "amount": 0,
+            "currency": "EUR",
+            "per": "semester"
+          },
+          "feeNonEU": {
+            "amount": 6800,
+            "currency": "EUR",
+            "per": "semester"
+          },
+          "note": "Program sayfası AB dışı için 6.000 €/dönem yazıyor (6.000 € kademesi). 2027/28 kışından itibaren yeni başlayan AB dışı öğrenci için bu kademe 6.800 €/dönem."
+        },
+        "semesterFee": {
+          "amount": 97,
+          "currency": "EUR",
+          "per": "semester"
+        }
+      },
+      "notes": "Bavyera Elit Ağı'nın programı; Bayreuth Üniversitesi ile ortak ama kabul ve kayıt TUM'da, eğitim Münih'te (Bayreuth hocaları Münih'e geliyor). Dört çekirdek alan: Computational Analytics, Quantitative Finance, Information Management, Financial Management. Kohort ~26 kişi; programa özel burs programı ve mentorluk var. Konu olarak CS + finans kesişimi ama TUM ücreti nedeniyle hedefin dışında.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.mgt.tum.de/programs/master-in-finance-information-management"
+        },
+        {
+          "label": "Başvuru şartları",
+          "url": "https://www.mgt.tum.de/programs/master-in-finance-information-management/how-to-apply"
+        }
+      ]
     }
   ]
 }

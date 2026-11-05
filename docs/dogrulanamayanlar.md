@@ -26,34 +26,60 @@ Transkript PDF'i ders ders metne çevrildi. Kredi toplamı (240), ortalamaya kat
   - Neden: 10 dersin adı Özyeğin PDF'lerinden alındı (`nameEnOfficial: true`); geri kalanı Claude çevirisi.
   - Nereden: resmi İngilizce transkript. Başvuruda programlar bu adları görecek.
 
-## 5 Kasım 2026: Almanya finans / quant programı önerileri (ön tarama, atlasta henüz yok)
+## 5 Kasım 2026: Finans / quant programları (Kiel, Ulm, Konstanz, HU Berlin, FIM, Goethe MSQ, RPTU, WU, PoliMi, UniBo)
 
-Sohbette verilen öneri listesi için yapılan hızlı tarama. Resmi sayfadan okunanlar: Ulm M.Sc. Finance tanıtım sayfası (dil, başvuru 1 Şubat – 15 Mart, yalnızca kış, "AB'den gelenler ücret ödemez"), DAAD'ın Kiel Quantitative Finance kaydı. Geri kalanı arama özeti veya üçüncü taraf. "Şu an" yeri: uygulamada yok, yalnızca sohbetteki öneri listesinde. Araştırma aşamasında her biri resmi sayfadan doğrulanacak.
+İlk ön taramadaki maddeler aynı gün resmi sayfalardan araştırıldı ve atlasa eklendi. Resmi sayfadan okunanlar: Kiel program sayfası ve İngilizce sınav yönetmeliği (FPO 2021/2025), Ulm başvuru sayfası + kabul ofisi sayfası + Zulassungssatzung 2022, Konstanz program sayfası, stat.de kabul/SSS/uzmanlık sayfaları ve 2026 sunumu, HU uluslararası başvuru sayfası, TUM FIM program ve başvuru sayfaları, GSEFM başvuru/son gün/ücret sayfaları, RPTU AFM ve Graduate School sayfaları, WU genel bakış/şartlar/son günler/ücret sayfaları, PoliMi program sayfası ve 2025/26 öğretim yönetmeliği, UniBo QF başvuru sayfası ve 2026/27 kabul çağrısı, Avrupa Konseyi antlaşma tablosu (Lizbon Sözleşmesi). "Şu an" yeri: `data/universities/de/{kiel,ulm,konstanz,hu-berlin,tum,goethe,rptu}.json`, `data/universities/at/wu.json`, `data/universities/it/{polimi,unibo}.json`.
 
-- [ ] **Kiel Quantitative Finance: kabul şartı ve başvuru yolu**
-  - Neden: DAAD kaydı "ilgili lisans, not ≤ 2,5" diyor; CS'nin "ilgili" sayılıp sayılmadığı ve ekonomi dersi şartı yazmıyor. uni-assist için üçüncü taraflar çelişkili. DAAD'daki tarihler kendi içinde tutarsız (kutu: Temmuz; tablo: 15 Ocak yaz, 15 Temmuz kış).
-  - Nereden: CAU WiSo fakültesi program sayfası ve Prüfungsordnung / Zulassungsordnung.
-- [ ] **Ulm M.Sc. Finance: AB dışı ücret ve kabul şartı**
-  - Neden: resmi sayfa "1.500 €/dönem, AB'den gelenler ödemez" diyor, AB dışı için açık cümle yok (Baden-Württemberg kuralına göre AB dışı öder). Matematik/ekonomi ön koşulu okunmadı.
-  - Nereden: https://www.uni-ulm.de/mawi/master-in-finance/prospective-students/application/
-- [ ] **Konstanz M.Sc. Mathematical Finance: dil ve kabul şartı**
-  - Neden: yalnızca arama özeti (kış 7 Mayıs – 15 Eylül, yaz 29 Kasım – 15 Mart, kabul kısıtı yok). Öğretim dilinin İngilizce olduğu yalnızca "international" listesinde görünmesinden çıkarıldı; matematik ön koşulu okunmadı.
-  - Nereden: seeblau.uni-konstanz.de program sayfası ve 2023 Zugangssatzung PDF'i.
-- [ ] **HU Berlin M.Sc. Statistics: öğretim dili ve finans uzmanlığı**
-  - Neden: arama özeti. HU'nun 2025 sunumu İngilizce programlar arasında sayıyor, 2024 sunumu dil yazmıyor; "Quantitative Methods of Financial Markets" uzmanlığının içeriği okunmadı.
-  - Nereden: HU WiWi Statistics program sayfası ve modül el kitabı.
-- [ ] **FIM (Finance & Information Management, Bayreuth + TUM): GMAT, ücret, yer**
-  - Neden: arama özeti. Ortak yönetmelik "GMAT ≥ %65 (bazı başvurular)", Bayreuth sayfası "GMAT ≥ 640 (belirli ülkeler)" diyor; TOEFL 88 Bayreuth'ta. Ücretin TUM mı Bayreuth kaydına mı bağlı olduğu belirsiz.
-  - Nereden: mgt.tum.de FIM "how to apply" ve uni-bayreuth.de FIM sayfası.
+- [x] **Kiel Quantitative Finance: kabul şartı ve başvuru yolu**
+  - 5 Kasım 2026: program sayfası ve FPO §6 okundu. İngilizce; not ≤ 2,5; 35 ECTS iktisat + nicel temel, bunun en az 20'si nicel. Yurt dışı lisansla uni-assist; kış 1 Nisan – 31 Mayıs, yaz 1 Ekim – 30 Kasım. DAAD'daki 15 Ocak tarihi resmi sayfayla çelişiyor; erken tarih (30 Kasım) yazıldı.
+- [ ] **Kiel dönem katkı payı**
+  - Neden: yalnızca üçüncü taraf (~403 €, Deutschlandsemesterticket dahil).
+  - Şu an: `kiel.json` → `costs.note`, tutar boş.
+  - Nereden: uni-kiel.de Rückmeldung / Semesterbeitrag sayfası.
+- [x] **Ulm M.Sc. Finance: AB dışı ücret ve kabul şartı**
+  - 5 Kasım 2026: Zulassungssatzung ve kabul ofisi sayfası okundu. Yalnızca kış, yasal son gün 15 Mart; uni-assist; TOEFL 72 / IELTS 5,5, İngilizce lisans muaf; CS lisansı "genelde uygun". AB dışı 1.500 €/dönem Baden-Württemberg kuralı (ülke dosyasında `kesin`).
+- [ ] **Ulm not eşiği: 0–5 ölçeğinden Alman notuna eşleme**
+  - Neden: yönetmelik "0 (mangelhaft) – 5 (sehr gut) ölçeğinde en az 3,5" diyor ama eşleme yöntemini yazmıyor. Doğrusal varsayımla ≈ Alman 2,2 (Claude hesabı).
+  - Şu an: `ulm.json` → `finance.requirements.gpa.note`.
+  - Nereden: mscfinance@uni-ulm.de'ye transkriptle ön kontrol isteği.
+- [ ] **Ulm toplam dönem katkı payı ve başvuru açılış günü**
+  - Neden: yalnızca Studierendenwerk payı (92 €) resmi belgeden okundu. Açılış için kabul ofisi 4 Şubat, program sayfası "1 Şubat'tan itibaren bekleniyor" diyor.
+  - Şu an: `ulm.json` → `costs.note`; kış turu açılışı 2027-02-04.
+  - Nereden: uni-ulm.de Rückmeldung sayfası; Şubat 2027'de başvuru portalı.
+- [x] **Konstanz M.Sc. Mathematical Finance: dil ve kabul şartı**
+  - 5 Kasım 2026: program sayfası okundu. Dersler hocaya göre Almanca veya İngilizce; not ≤ 3,0; matematik (50,5 ECTS) ve iktisat/finans (50 ECTS) denkliği; matematik telafisi gerekirse Almanca belgesi şart. Yaz 25 Kasım – 15 Mart, kış 7 Mayıs – 15 Eylül. Türkiye Lizbon Sözleşmesi'ne 2007'den beri taraf (Avrupa Konseyi tablosu: imza 01.12.2004, onay 08.01.2007, yürürlük 01.03.2007), bu yüzden GRE gerekmiyor.
+- [ ] **Konstanz dönem katkı payı**
+  - Neden: yalnızca Seezeit payı (115 €) arama özetinden.
+  - Şu an: `konstanz.json` → `costs.note`, tutar boş.
+  - Nereden: uni-konstanz.de semester fee sayfası.
+- [x] **HU Berlin M.Sc. Statistics: öğretim dili ve finans uzmanlığı**
+  - 5 Kasım 2026: stat.de okundu. Almanca B1 ve İngilizce B1 zorunlu; derslerin çoğu İngilizce, Stochastik I Almanca. NC: 2024/25'te birleşik not 1,88'den iyi olmalıydı. Yalnızca kış girişi.
+- [ ] **HU Statistics 2027/28 başvuru tarihleri (uluslararası)**
+  - Neden: 2026/27 penceresi (18 Mayıs – 14 Haziran) bir yıl kaydırıldı (`tahmin`); uni-assist ile başvuranların son günü ayrıca okunmadı. HU dönem katkı payı okunmadı (sayfa bot kontrolünde).
+  - Şu an: `hu-berlin.json` → `statistics.intakes`.
+  - Nereden: HU "Termine & Fristen" sayfası (Mart–Nisan 2027).
+- [x] **FIM (Finance & Information Management): GMAT, ücret, yer**
+  - 5 Kasım 2026: TUM program ve başvuru sayfası okundu. Kabul ve kayıt TUM'da, eğitim Münih'te; AB dışı 6.000 €/dönem (2027/28 kışından itibaren bu kademe 6.800 €). GMAT Türkiye diploması için isteğe bağlı; GRE kabul edilmiyor. Bireysel yazı örneği şart. Atlasa `tum.json` altına eklendi.
 - [ ] **Goethe Money, Macro and Finance: GRE/GMAT ve TOEFL**
-  - Neden: üçüncü taraf (Mastersportal: TOEFL 95; StudyQA: TOEFL 100). Resmi sayfanın kabul bölümü okunmadı.
+  - Neden: üçüncü taraf (Mastersportal: TOEFL 95; StudyQA: TOEFL 100). Öneri dışı bırakıldığı için araştırılmadı, atlasa eklenmedi.
   - Nereden: uni-frankfurt.de "money-macro-and-finance-master".
 - [ ] **KIT HECTOR Financial Engineering ve RPTU Financial Engineering (uzaktan) ücretleri**
-  - Neden: HECTOR'un 36.000 € toplamı resmi SSS'den arama özeti, Financial Engineering'e uygulandığı teyit edilmedi. RPTU uzaktan programın 1.990–2.300 €/dönem ücreti üçüncü taraf.
+  - Neden: HECTOR'un 36.000 € toplamı resmi SSS'den arama özeti; RPTU uzaktan programın 1.990–2.300 €/dönem ücreti üçüncü taraf. Öneri dışı bırakıldığı için araştırılmadı, atlasa eklenmedi.
   - Nereden: hectorschool.kit.edu "tuition and fees"; rptu.de Fernstudium Financial Engineering.
-- [ ] **WU Wien Quantitative Finance, PoliMi Mathematical Engineering (Quantitative Finance), UniBo Quantitative Finance**
-  - Neden: bu turda hiç bakılmadı; bilgiden yazıldı.
-  - Nereden: her okulun program sayfası.
+- [x] **WU Wien Quantitative Finance, PoliMi Mathematical Engineering, UniBo Quantitative Finance**
+  - 5 Kasım 2026: üçü de resmi sayfalardan okundu ve atlasa eklendi.
+- [ ] **WU kabul depozitosu tutarı**
+  - Neden: son günler sayfası depozitoyu anıyor ama tutarı yazmıyor.
+  - Şu an: `wu.json` → `costs.note`.
+  - Nereden: WU "Application guide" veya kabul teklifi e-postası.
+- [ ] **PoliMi Mathematical Engineering 2026/27 kabul şartları**
+  - Neden: okunan yönetmelik 2025/26 tarihli; 2026/27'den itibaren yeni sistemin (DM 96/2023) yönetmeliği geçerli ve o metin okunmadı. 60 ECTS matematik + 25 ECTS mühendislik şartı eski metinden.
+  - Şu an: `polimi.json` → `mathematical-engineering.requirements.ects`.
+  - Nereden: PoliMi program sayfası → "Programme Educational Regulations" (2026/27).
+- [ ] **UniBo Quantitative Finance azami öğrenim ücreti ve 2027/28 tarihleri**
+  - Neden: çağrı yalnızca "programa göre değişen azami tutar" diyor, QF'nin tutarı bulunamadı. 2027/28 tarihleri 2026/27 çağrısından kaydırıldı (`tahmin`).
+  - Şu an: `unibo.json` → `quantitative-finance.costs` ve `intakes`.
+  - Nereden: unibo.it/tuitionfees tablosu; 2027/28 kabul çağrısı (Şubat 2027 civarı).
 
 ## 5 Kasım 2026: TOEFL/IELTS bölüm alt sınırları (Soru-Cevap `bolum-esikleri`)
 

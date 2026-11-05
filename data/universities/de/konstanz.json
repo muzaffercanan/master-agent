@@ -1,0 +1,174 @@
+{
+  "id": "konstanz",
+  "country": "de",
+  "name": "Universität Konstanz",
+  "short": "Konstanz Üni.",
+  "city": "Konstanz",
+  "region": "Baden-Württemberg",
+  "type": "state",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "rankings": {
+    "theWorld": {
+      "year": 2027,
+      "rank": "=275"
+    },
+    "theCs": {
+      "year": 2026,
+      "rank": "301–400"
+    }
+  },
+  "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "no",
+      "status": "kesin",
+      "note": "uni-assist'in üye listesinde yok; başvuru belgeleri Konstanz'ın kendi çevrimiçi başvurusuna PDF olarak yüklenir (program sayfası).",
+      "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/"
+    }
+  },
+  "costs": {
+    "tuition": {
+      "kind": "free",
+      "note": "Öğrenim ücreti yerine eyalet ücreti."
+    },
+    "regionalFee": {
+      "region": "Baden-Württemberg",
+      "fee": {
+        "amount": 1500,
+        "currency": "EUR",
+        "per": "semester"
+      },
+      "appliesTo": "non-eu",
+      "status": "kesin",
+      "note": "AB dışı öğrenci ücreti; Almanya'da lise diplomasıyla gelenler muaf. İkinci yüksek lisansta 650 €/dönem."
+    },
+    "note": "Toplam dönem katkı payı doğrulanamadı (Seezeit Studierendenwerk payı 115 €, yalnızca arama özetinden)."
+  },
+  "scholarships": [
+    {
+      "name": "Begabtenbefreiung (yetenekli öğrenci muafiyeti)",
+      "provider": "Universität Konstanz",
+      "coverage": "Her yıl sınırlı sayıda başarılı uluslararası öğrenciyi Baden-Württemberg'in 1.500 €/dönem ücretinden muaf tutar (Begabtenbefreiungssatzung).",
+      "amount": {
+        "amount": 1500,
+        "currency": "EUR",
+        "per": "semester"
+      },
+      "audience": "non-eu",
+      "status": "kesin"
+    }
+  ],
+  "admissionsSummary": "Mathematical Finance kış ve yaz döneminde öğrenci alıyor, kontenjan sınırı yok. Kış için 7 Mayıs – 15 Eylül, yaz için 25 Kasım – 15 Mart.",
+  "people": [],
+  "links": [],
+  "sources": [
+    {
+      "label": "Mathematical Finance – Master of Science",
+      "url": "https://www.uni-konstanz.de/en/study/before-you-study/study-programmes/detail/finanzmathematik-msc/"
+    }
+  ],
+  "verifiedAt": "2026-11-05",
+  "programs": [
+    {
+      "id": "mathematical-finance",
+      "name": "Mathematical Finance (Finanzmathematik)",
+      "degree": "M.Sc.",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "fin"
+      ],
+      "languages": [
+        "en",
+        "de"
+      ],
+      "durationSemesters": 4,
+      "ects": 120,
+      "intakes": [
+        {
+          "term": "summer",
+          "cycle": "2027",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "normal",
+              "open": "2026-11-25",
+              "deadline": "2027-03-15",
+              "audience": "all"
+            }
+          ],
+          "status": "kesin",
+          "note": "Program sayfası: 25 Kasım – 15 Mart (her yıl aynı). Arama sonuçlarındaki '29 Kasım' eski bilgi. AB dışı için ayrı tarih yazmıyor; vize için erken başvur."
+        },
+        {
+          "term": "winter",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "normal",
+              "open": "2027-05-07",
+              "deadline": "2027-09-15",
+              "audience": "all"
+            }
+          ],
+          "status": "kesin",
+          "note": "Program sayfası: 7 Mayıs – 15 Eylül. Başlamadan önce 4 haftalık matematik hazırlık kursu var."
+        }
+      ],
+      "requirements": {
+        "gpa": {
+          "deMax": 3.0,
+          "note": "Program sayfası: üç yıllık lisans, Alman notuyla en az 3,0. Sayılan alanlar finans matematiği, işletme matematiği, iktisat+matematik veya fen bilimleri; bilgisayar bilimi listede yok."
+        },
+        "english": {
+          "ielts": 6,
+          "cambridge": "B2 First (en az C)",
+          "moiAccepted": true,
+          "note": "TOEFL iBT yeni ölçekte en az 4,5. Tamamen İngilizce öğretilen bir lisans da kabul."
+        },
+        "gre": {
+          "policy": "no",
+          "note": "GRE yalnızca lisansı Lizbon Tanıma Sözleşmesi'ne taraf olmayan bir ülkeden alanlara zorunlu (Quant en az %60'lık dilim). Türkiye 2007'den beri taraf (Avrupa Konseyi antlaşma tablosu), bu yüzden Türkiye mezununa gerekmez."
+        },
+        "ects": {
+          "areas": [
+            {
+              "area": "Matematik: Lineer Cebir I, Analiz I–II, Ölçü Teorisi, Sayısal Analiz I, Optimizasyon, Stokastik",
+              "min": 50.5
+            },
+            {
+              "area": "İktisat/finans: kurumsal finans, sermaye piyasası teorisi, istatistik I–II, ekonometri, mikro veya makro",
+              "min": 50
+            }
+          ],
+          "note": "Konstanz'ın Finanzmathematik lisansındaki zorunlu derslerle denklik aranıyor ('en fazla' 50,5 ve 50 ECTS). Eksikler ilk yıl içinde tamamlanabilir; ama matematik telafisi gerekiyorsa Almanca belgesi şart."
+        },
+        "otherLanguage": "Genelde Almanca gerekmez. Matematik telafisi gereken ve Almanca lise diploması olmayan adaylar, Finanzmathematik lisansının Almanca şartını belgelemek zorunda.",
+        "documents": [
+          "Diploma veya o ana kadarki sınav sonuçları",
+          "Almanca ya da İngilizce transkript",
+          "Matematik ve iktisat bilgisini gösteren belge",
+          "İngilizce belgesi",
+          "İngilizce başvuru mektubu (1 sayfa)",
+          "CV",
+          "Bir akademisyenden tavsiye mektubu"
+        ],
+        "portal": "Konstanz çevrimiçi başvuru (doğrudan)",
+        "note": "Dersler hocaya göre Almanca veya İngilizce; sınavlar iki dilde de verilebiliyor."
+      },
+      "notes": "Matematik ve İstatistik bölümüyle İktisat bölümünün ortak programı. Risk analizi (likidite, temerrüt, kur), menkul kıymet ve şirket değerlemesi, yönetici ve yatırımcı teşvik modelleri, piyasa düzenlemesi. Matematik ağırlığı yüksek; CS lisansıyla ölçü teorisi, sayısal analiz ve iktisat dersleri büyük olasılıkla eksik kalır.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.uni-konstanz.de/en/study/before-you-study/study-programmes/detail/finanzmathematik-msc/"
+        }
+      ]
+    }
+  ]
+}

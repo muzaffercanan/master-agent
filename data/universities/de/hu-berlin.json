@@ -1,0 +1,140 @@
+{
+  "id": "hu-berlin",
+  "country": "de",
+  "name": "Humboldt-Universität zu Berlin",
+  "short": "HU Berlin",
+  "city": "Berlin",
+  "region": "Berlin",
+  "type": "state",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "rankings": {
+    "theWorld": {
+      "year": 2027,
+      "rank": "91"
+    },
+    "theCs": {
+      "year": 2026,
+      "rank": "251–300"
+    }
+  },
+  "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "full",
+      "status": "kesin",
+      "note": "HU'nun uluslararası yüksek lisans başvuru sayfası: belgeler önce uni-assist'te kontrol edilir, sonra HU'nun uluslararası kabul ofisine iletilir.",
+      "source": "https://www.hu-berlin.de/studium/vor-dem-studium/bewerben/internationale-studierende/weiterfuehrende-studiengaenge"
+    }
+  },
+  "costs": {
+    "tuition": {
+      "kind": "free",
+      "note": "Berlin'de öğrenim ücreti yok."
+    },
+    "note": "Dönem katkı payı bu çalışmada doğrulanmadı."
+  },
+  "scholarships": [],
+  "admissionsSummary": "Statistics yüksek lisansı HU, FU, TU Berlin ve Charité'nin ortak programı; başvuruyu HU işler, kabul edilen öğrenci üç üniversiteden birine yerleştirilir. İlk dönem için yalnızca kış başvurusu var.",
+  "people": [],
+  "links": [],
+  "sources": [
+    {
+      "label": "MSc Statistics: kabul",
+      "url": "https://www.stat.de/admission"
+    },
+    {
+      "label": "MSc Statistics: SSS",
+      "url": "https://www.stat.de/faqs"
+    },
+    {
+      "label": "MSc Statistics tanıtım sunumu 2026 (PDF)",
+      "url": "https://www.stat.de/wp-content/uploads/Presentation_-Statistics_2026.pdf"
+    }
+  ],
+  "verifiedAt": "2026-11-05",
+  "programs": [
+    {
+      "id": "statistics",
+      "name": "Statistics (BUA ortak programı)",
+      "degree": "M.Sc.",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "data",
+        "fin"
+      ],
+      "languages": [
+        "en",
+        "de"
+      ],
+      "durationSemesters": 4,
+      "ects": 120,
+      "intakes": [
+        {
+          "term": "summer",
+          "cycle": "2027",
+          "offered": "no",
+          "rounds": [],
+          "status": "kesin",
+          "note": "SSS: birinci dönem için yalnızca kış başvurusu; yazın yalnızca üst döneme başvuru var."
+        },
+        {
+          "term": "winter",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "normal",
+              "open": "2027-05-18",
+              "deadline": "2027-06-14",
+              "audience": "all"
+            }
+          ],
+          "status": "tahmin",
+          "note": "2026/27 kışı için başvuru 18 Mayıs – 14 Haziran 2026'ydı; bir yıl kaydırıldı. Uluslararası adayların (uni-assist) son günü ayrıca HU takviminden doğrulanmalı."
+        }
+      ],
+      "requirements": {
+        "gpa": {
+          "deMax": 1.88,
+          "note": "NC'li program. Birleşik not = %70 lisans notu + %30 matematik, olasılık, istatistik, ekonometri ders notları. 2024/25 kışında kabul için 1,88'den iyi birleşik not gerekiyordu; başvuru sayısı arttığı için eşiğin yükselmesi bekleniyor (SSS). Sabit bir eşik değil."
+        },
+        "english": {
+          "note": "İngilizce en az B1 (fachspezifische Zugangs- und Zulassungsregeln). Derslerin çoğu İngilizce."
+        },
+        "otherLanguage": "Almanca en az B1 zorunlu; zorunlu Stochastik I dersi Almanca.",
+        "ects": {
+          "areas": [
+            {
+              "area": "Matematik (analiz, lineer cebir), olasılık, istatistik, ekonometri",
+              "min": 30
+            }
+          ],
+          "note": "Nicel ağırlıklı bir lisans (iktisat, sosyal bilimler, endüstri mühendisliği, matematik, fizik örnek veriliyor)."
+        },
+        "portal": "uni-assist → HU başvuru portalı",
+        "note": "Kontenjanın bir kısmı AB dışı adaylar için ayrılmış kotadan veriliyor."
+      },
+      "notes": "Yedi uzmanlıktan ikisi seçiliyor. 'Quantitative Methods of Financial Markets': zaman serisi (ARIMA, GARCH), finansal ekonometri, stokastik finans matematiği I–II, yüksek frekanslı seriler, VaR. 'Data Science': TU Berlin'le Machine Learning 1–2 ve yapay zekâ dersleri. Almanca B1 ve yüksek not barajı yüzünden GNO 2,75 için gerçekçi değil.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Kabul şartları",
+          "url": "https://www.stat.de/admission"
+        },
+        {
+          "label": "Uzmanlıklar",
+          "url": "https://www.stat.de/specializations"
+        },
+        {
+          "label": "SSS",
+          "url": "https://www.stat.de/faqs"
+        }
+      ]
+    }
+  ]
+}

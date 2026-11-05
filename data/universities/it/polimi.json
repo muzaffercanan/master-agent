@@ -102,6 +102,62 @@
       },
       "scholarships": [],
       "links": []
+    },
+    {
+      "id": "mathematical-engineering",
+      "name": "Mathematical Engineering (Quantitative Finance izi)",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "fin",
+        "data",
+        "comp"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "ects": 120,
+      "requirements": {
+        "english": {
+          "ielts": 6,
+          "toefl": 78,
+          "moiAccepted": true,
+          "note": "PoliMi'nin genel dil şartı (Computer Science and Engineering kaydıyla aynı): TOEFL iBT 78 veya yeni ölçekte 4,5; IELTS 6. Türkiye'den İngilizce lisans mezunları, derslerin en az %75'inin İngilizce olduğunu gösteren resmi belgeyle muaf."
+        },
+        "gpa": {
+          "min": 3,
+          "scale": 4,
+          "note": "PoliMi'nin 'Foreign qualification – Requirements' sayfasındaki Türkiye satırı: başvuru için asgari GNO 3,00/4 (Computer Science and Engineering kaydında doğrulandı, 30 Ekim 2026)."
+        },
+        "ects": {
+          "areas": [
+            {
+              "area": "Matematik (analiz, lineer cebir, geometri, olasılık, istatistik, sayısal analiz, optimizasyon)",
+              "min": 60
+            },
+            {
+              "area": "Mühendislik alanları (bilişim, ekonomi ve işletme organizasyonu, devreler, otomasyon, elektronik, uygulamalı fizik, inşaat)",
+              "min": 25
+            }
+          ],
+          "note": "2025/26 öğretim yönetmeliği §6.1.1, yabancı lisans. 2026/27'den itibaren yeni sistemin (DM 96/2023) yönetmeliği geçerli; o metin okunmadı. Eksikler 'müfredat tamamlama' olarak (YL'nin 120 kredisi dışında ek sınav) verilebiliyor."
+        }
+      },
+      "notes": "Dört iz: Computational Science and Computational Learning, Statistical Learning, Quantitative Finance, Quantum Engineering. Quantitative Finance izi finansal piyasalarda stokastik araçlar, risk modelleme ve finansal optimizasyon üzerine. GNO 3,00 şartı yüzünden 2,75 ile başvuru mümkün görünmüyor.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/mathematical-engineering-1"
+        },
+        {
+          "label": "Öğretim yönetmeliği 2025/26 (§6 kabul)",
+          "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/extra/RegolamentoPublic.do?jaf_currentWFID=main&EVN_DEFAULT=evento&aa=2025&k_corso_la=487&lang=EN"
+        }
+      ]
     }
   ]
 }

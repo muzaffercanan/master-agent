@@ -46,7 +46,12 @@
   "programs": [
     {
       "scholarships": [],
-      "links": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://math.rptu.de/en/studium/studiengaenge/msc/fvm"
+        }
+      ],
       "id": "actuarial-and-financial-mathematics",
       "name": "Actuarial and Financial Mathematics",
       "degree": "M.Sc.",
@@ -96,8 +101,10 @@
       ],
       "requirements": {
         "english": {
+          "ielts": 6,
           "toefl": 80,
-          "note": "TOEFL 550/213/80 veya IELTS 6 (üçüncü taraf)."
+          "moiAccepted": true,
+          "note": "TOEFL 550/213/80 veya IELTS 6; önceki üniversitede derslerin İngilizce verildiğini gösteren belge de kabul (resmi program sayfası, 5 Kasım 2026)."
         },
         "ects": {
           "areas": [
@@ -110,20 +117,26 @@
               "min": 6
             }
           ],
-          "note": "RPTU İşletme Matematiği lisansına eşdeğer derece bekleniyor; CS mezunu için şartlı kabul + telafi dersi olası (rapora göre)."
+          "note": "Program sayfası: RPTU İşletme Matematiği lisansına (veya yan dalı iktisat olan matematik lisansına) denk derece. Eksikler için şartlı kabul: en fazla 60 CP ek ders, ilk akademik yılın sınav dönemlerinde geçilmeli."
         },
         "documents": [
+          "Başvuru formu",
           "CV",
-          "Onaylı diploma",
+          "Onaylı diploma (Almanca veya İngilizce)",
           "Transkript",
-          "Motivasyon mektubu"
+          "Matematik derslerinin kısa içerik açıklaması",
+          "En az iki tavsiye mektubu",
+          "Motivasyon mektubu",
+          "İngilizce belgesi"
         ],
         "uniAssist": {
           "mode": "no",
-          "status": "tahmin",
-          "note": "Matematik bölümünün başvuru sayfası başvuru formu, belgeler ve 60 € ücretin doğrudan bölüme gönderilmesini anlatıyor; uni-assist hiç geçmiyor. Açıkça 'gerekmez' diyen bir cümle bulunamadı.",
-          "source": "https://math.rptu.de/en/studies/study-programmes/msc/application-master"
-        }
+          "status": "kesin",
+          "note": "Program sayfası: başvuru eksiksiz PDF olarak Matematik Graduate School'a e-postayla gönderiliyor; uni-assist geçmiyor.",
+          "source": "https://math.rptu.de/en/studium/studiengaenge/msc/fvm"
+        },
+        "otherLanguage": "Başvuruda Almanca gerekmez, ama uluslararası öğrenciler ilk akademik yıl içinde bir Almanca sınavını geçmek zorunda (Ağustos ve Mart'ta kurs var).",
+        "portal": "E-posta: gradschool@math.rptu.de (tek PDF, 5 MB altı); 60 € ücret önceden"
       },
       "costs": {
         "tuition": {
@@ -136,7 +149,7 @@
           "per": "once"
         }
       },
-      "notes": "Raporda 'reach/hedef'. Matematik ağırlıklı."
+      "notes": "Raporda 'reach/hedef'. Matematik ağırlıklı; matematik dersleri İngilizce, bazı seçmeliler Almanca olabilir."
     }
   ]
 }

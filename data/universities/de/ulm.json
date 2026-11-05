@@ -1,0 +1,151 @@
+{
+  "id": "ulm",
+  "country": "de",
+  "name": "Universität Ulm",
+  "short": "Ulm Üni.",
+  "city": "Ulm",
+  "region": "Baden-Württemberg",
+  "type": "state",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "rankings": {
+    "theWorld": {
+      "year": 2027,
+      "rank": "=239"
+    },
+    "theCs": {
+      "year": 2026,
+      "rank": "401–500"
+    }
+  },
+  "intakes": [],
+  "requirements": {
+    "uniAssist": {
+      "mode": "full",
+      "status": "kesin",
+      "note": "Kabul ofisinin program sayfası: yabancı lisansla başvuru uni-assist portalından yapılır, belgeler ve ücret son güne kadar uni-assist'e ulaşmalı.",
+      "source": "https://www.uni-ulm.de/en/study/application-and-enrolment/masters-programmes/finance-master/"
+    }
+  },
+  "costs": {
+    "tuition": {
+      "kind": "free",
+      "note": "Öğrenim ücreti yerine eyalet ücreti."
+    },
+    "regionalFee": {
+      "region": "Baden-Württemberg",
+      "fee": {
+        "amount": 1500,
+        "currency": "EUR",
+        "per": "semester"
+      },
+      "appliesTo": "non-eu",
+      "status": "kesin",
+      "note": "AB dışı öğrenci ücreti; Almanya'da lise diplomasıyla gelenler muaf. İkinci yüksek lisansta 650 €/dönem."
+    },
+    "note": "Studierendenwerk payı 92 €/dönem (Beitragsordnung, 1 Eylül 2026'dan itibaren); idari katkı ve öğrenci birliği payıyla toplam dönem katkı payı doğrulanamadı."
+  },
+  "scholarships": [],
+  "admissionsSummary": "Finance yüksek lisansı yalnızca kış döneminde öğrenci alıyor; başvurunun yasal son günü 15 Mart.",
+  "people": [],
+  "links": [],
+  "sources": [
+    {
+      "label": "M.Sc. Finance başvuru sayfası",
+      "url": "https://www.uni-ulm.de/mawi/master-in-finance/prospective-students/application/"
+    },
+    {
+      "label": "Kabul ofisi: Finance (M.Sc.)",
+      "url": "https://www.uni-ulm.de/en/study/application-and-enrolment/masters-programmes/finance-master/"
+    },
+    {
+      "label": "Zulassungssatzung Finance (5 Nisan 2022)",
+      "url": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/zuv/zuv.dezIII.abt2u3/3-2oeffentlich/bekanntmachungen/2022/zs_MSC_finance_2022_04_05.pdf"
+    }
+  ],
+  "verifiedAt": "2026-11-05",
+  "programs": [
+    {
+      "id": "finance",
+      "name": "Finance",
+      "degree": "M.Sc.",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "fin"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "ects": 120,
+      "intakes": [
+        {
+          "term": "summer",
+          "cycle": "2027",
+          "offered": "no",
+          "rounds": [],
+          "status": "kesin",
+          "note": "Zulassungssatzung §2: kabul yılda bir, yalnızca kış dönemi için."
+        },
+        {
+          "term": "winter",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "normal",
+              "open": "2027-02-04",
+              "deadline": "2027-03-15",
+              "audience": "all"
+            }
+          ],
+          "status": "kesin",
+          "note": "15 Mart, Zulassungssatzung §2'deki yasal son gün; belgeler eksiksiz olmalı, sonradan belge eklenemiyor. Açılış: kabul ofisi 4 Şubat, program sayfası 'Şubat 1'den itibaren bekleniyor' diyor."
+        }
+      ],
+      "requirements": {
+        "gpa": {
+          "note": "Zulassungssatzung §4(3): 0 (mangelhaft) – 5 (sehr gut) ölçeğinde ağırlıklı ortalama en az 3,5 puan. Mezuniyet notu ağırlık 1; şu beş alandan en az üçünün (saf matematik, olasılık/istatistik, uygulamalı matematik, finans, bilgisayar/programlama; her biri en az iki dönem) not ortalaması ağırlık 5. Ölçekler arası eşleme yönetmelikte yazmıyor; doğrusal varsayımla 3,5 puan Alman 2,2 civarına denk gelir (resmi değil). Bu yüzden ders notları mezuniyet notundan daha belirleyici."
+        },
+        "english": {
+          "ielts": 5.5,
+          "toefl": 72,
+          "moiAccepted": true,
+          "note": "B2. Program sayfası: İngilizce öğretilen bir lisansı bitirenler test vermez. Yönetmeliğe göre dil belgesi kayıtta da verilebilir."
+        },
+        "ects": {
+          "areas": [],
+          "note": "Matematik ya da matematik-nicel ağırlıklı bir lisans. Program sayfası: aktüerya, bilgisayar bilimi, mühendislik veya fizik lisansı genelde uygun; işletme ve muhasebe genelde yetmez. Finans ön bilgisi gerekmiyor."
+        },
+        "documents": [
+          "Diploma ve transkript (en iyi not ve geçme notu gösterilmeli)",
+          "İngilizce motivasyon mektubu (en fazla 2 sayfa)",
+          "Tablo halinde CV ve belgeleri",
+          "İngilizce belgesi (B2)"
+        ],
+        "portal": "uni-assist (yabancı lisans)",
+        "note": "Uygun olup olmadığını öğrenmek için yalnızca transkripti mscfinance@uni-ulm.de adresine gönderip ön kontrol isteyebilirsin. Financial Mathematics ve Actuarial Science uzmanlıklarındaki matematik dersleri matematik programı düzeyinde."
+      },
+      "notes": "İlk dönemden sonra üç uzmanlıktan biri: Actuarial Science, Financial Economics, Financial Mathematics. Üç dönem ders, bir dönem tez. Financial Mathematics türev fiyatlama ve stokastik süreçler üzerine; Financial Economics de diğer finans programlarına göre nicel.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://uni-ulm.de/en/mawi/master-in-finance"
+        },
+        {
+          "label": "Başvuru ve şartlar",
+          "url": "https://www.uni-ulm.de/mawi/master-in-finance/prospective-students/application/"
+        },
+        {
+          "label": "Kabul yönetmeliği (PDF)",
+          "url": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/zuv/zuv.dezIII.abt2u3/3-2oeffentlich/bekanntmachungen/2022/zs_MSC_finance_2022_04_05.pdf"
+        }
+      ]
+    }
+  ]
+}

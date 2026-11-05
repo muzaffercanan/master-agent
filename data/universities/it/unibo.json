@@ -71,6 +71,118 @@
       "links": [
         { "label": "2026/27 kabul çağrısı (PDF)", "url": "https://corsi.unibo.it/s/3387/p/en/enrolling-new/call-for-admissions-2026-27.pdf/@@download/file/Call%20for%20admissions%202026-27_new%20intakes.pdf" }
       ]
+    },
+    {
+      "id": "quantitative-finance",
+      "name": "Quantitative Finance",
+      "degree": "Laurea Magistrale (MSc)",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "fin"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "ects": 120,
+      "intakes": [
+        {
+          "term": "fall",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "1. tur",
+              "open": "2027-03-03",
+              "deadline": "2027-03-31",
+              "audience": "all"
+            },
+            {
+              "name": "2. tur (AB dışı için son)",
+              "open": "2027-04-01",
+              "deadline": "2027-04-30",
+              "audience": "all"
+            },
+            {
+              "name": "3. tur",
+              "open": "2027-05-04",
+              "deadline": "2027-06-30",
+              "audience": "eu"
+            }
+          ],
+          "status": "tahmin",
+          "note": "2026/27 çağrısından bir yıl kaydırıldı. 2026/27'de: 1. tur 3–31 Mart, 2. tur 1–30 Nisan (saat 11.00 CET), sonuçlar 7 Mayıs ve 4 Haziran; 3. tur 4 Mayıs – 30 Haziran yalnızca AB ve denk sayılanlara açık. Bir turda reddedilen sonraki turlara giremez. Kontenjan sınırı yok. Lisans en geç 31 Aralık'a kadar bitmeli. 2027/28 çağrısı 5 Kasım 2026 itibarıyla yayımlanmadı."
+        }
+      ],
+      "requirements": {
+        "ects": {
+          "areas": [
+            {
+              "area": "Matematik, olasılık, istatistik, iktisat ve işletme (toplam)",
+              "min": 24
+            },
+            {
+              "area": "Bunun içinde olasılık ve istatistik",
+              "min": 6
+            },
+            {
+              "area": "Bunun içinde matematik",
+              "min": 10
+            }
+          ],
+          "note": "Yabancı lisansta denkliği kurul değerlendiriyor. Müfredat şartı tutmazsa kayıt mümkün değil."
+        },
+        "english": {
+          "moiAccepted": true,
+          "note": "B2: TOEFL, IELTS (online sürümleri hariç), Cambridge, Trinity, ISE (en fazla 3 yıllık); lisans planındaki B2 İngilizce sınavı; OOPT B2; ya da tamamen İngilizce öğretilen lisans (FORM G'de belirtilir). Puan eşiği çağrıda yazmıyor."
+        },
+        "gpa": {
+          "note": "Kurul değerlendirmesi: akademik başarı en fazla 45, uyum (lisansın programla ilgisi) en fazla 50, İngilizce en fazla 5 puan; en az 60/100 gerekli. Asgari GNO yazmıyor."
+        },
+        "gre": {
+          "policy": "optional",
+          "note": "Çağrı GRE veya GMAT belgesini isteğe bağlı ek belge olarak 'şiddetle' öneriyor."
+        },
+        "documents": [
+          "Kimlik / pasaport",
+          "Diploma veya transkript + Diploma Supplement (İngilizce ya da İtalyanca)",
+          "FORM G (İngilizce yeterliği)",
+          "İngilizce CV (CV FORM)",
+          "FORM H (başvuru beyanı)",
+          "İsteğe bağlı: GRE/GMAT, yaz okulu ve kurs belgeleri"
+        ],
+        "portal": "UniBo Studenti Online → kabul → birinci taksit → Universitaly ön kaydı"
+      },
+      "costs": {
+        "tuition": {
+          "kind": "varies",
+          "note": "157,04 € sabit + programa göre değişen azami tutar; QF'nin azami tutarı bulunamadı. Yurt dışı gelir belgeleriyle hesaplanan gösterge 27.000 €'yu geçmezse yalnızca 157,04 €. Belgeler son günü kaçırılırsa tam tutar ödenir."
+        },
+        "regionalFee": {
+          "region": "Emilia-Romagna",
+          "fee": {
+            "amount": 140,
+            "currency": "EUR",
+            "per": "year"
+          },
+          "appliesTo": "all",
+          "status": "kesin"
+        }
+      },
+      "notes": "İktisat bölümünün İngilizce quant programı (LM-16, kod 6692). Programın öğrencilerine yönelik 'AI in Finance' yoğun programları ve UniBo bursları ayrıca ilan ediliyor.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Başvuru ve şartlar",
+          "url": "https://corsi.unibo.it/2cycle/Qfinance/how-to-enrol"
+        },
+        {
+          "label": "2026/27 kabul çağrısı (PDF)",
+          "url": "https://corsi.unibo.it/s/3394/p/en/enrolling-qf/admission-notice_qf_english_2026-27.pdf/@@download/file/Admission%20Notice_QF_English_2026-27.pdf"
+        }
+      ]
     }
   ]
 }
