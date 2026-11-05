@@ -14,6 +14,17 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 5 Kasım 2026: Transkript (`profil/transkript.json`, `profil/transkript.md`)
+
+Transkript PDF'i ders ders metne çevrildi. Kredi toplamı (240), ortalamaya katılan kredi (227), puan (625,30) ve GNO (2,75) transkriptin son satırıyla aynı çıktı. "Şu an" yeri: `profil/` (git dışı, yalnızca Claude okur).
+
+- [ ] **Transkriptteki "Kredi" sütununun AKTS olduğu**
+  - Neden: transkript birimi yazmıyor. Özyeğin'in kendi PDF'leri yalnızca CS 201, CS 202 ve CS 440 için aynı sayıyı (6) AKTS olarak veriyor; toplamın 240 olması da uyumlu. Diğer dersler tek tek teyit edilmedi.
+  - Nereden: Özyeğin Bilgisayar Mühendisliği müfredat sayfası veya öğrenci işlerinden İngilizce transkript / Diploma Supplement (AKTS'yi açıkça yazar).
+- [ ] **Derslerin İngilizce adları**
+  - Neden: 10 dersin adı Özyeğin PDF'lerinden alındı (`nameEnOfficial: true`); geri kalanı Claude çevirisi.
+  - Nereden: resmi İngilizce transkript. Başvuruda programlar bu adları görecek.
+
 ## 5 Kasım 2026: Almanya finans / quant programı önerileri (ön tarama, atlasta henüz yok)
 
 Sohbette verilen öneri listesi için yapılan hızlı tarama. Resmi sayfadan okunanlar: Ulm M.Sc. Finance tanıtım sayfası (dil, başvuru 1 Şubat – 15 Mart, yalnızca kış, "AB'den gelenler ücret ödemez"), DAAD'ın Kiel Quantitative Finance kaydı. Geri kalanı arama özeti veya üçüncü taraf. "Şu an" yeri: uygulamada yok, yalnızca sohbetteki öneri listesinde. Araştırma aşamasında her biri resmi sayfadan doğrulanacak.

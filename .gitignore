@@ -6,3 +6,5 @@ node_modules/
 dist/
 # personal notes written by the dev server (scripts/notes-plugin.ts)
 notes/
+# the user's own transcript (personal data, read by Claude, not by the app)
+profil/
