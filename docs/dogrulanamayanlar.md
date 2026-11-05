@@ -14,6 +14,31 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 5 Kasım 2026: TOEFL/IELTS bölüm alt sınırları (Soru-Cevap `bolum-esikleri`)
+
+Resmi sayfadan okunanlar: TU Dresden CS, RWTH dil şartları PDF'i, TU Berlin Fak. IV tablosu, Bonn, Saarland (SIC), Tübingen ML, TU Wien, Heidelberg Scientific Computing, Boğaziçi YADYOK. "Şu an" yeri: `src/content/qa/2026-11-05.tsx`; RWTH, Heidelberg ve TU Dresden notları `data/universities/de/`.
+
+- [ ] **JKU bölüm şartları**
+  - Neden: sayfa özetleyicisinden; jku.at uygulama içi tarayıcıda açılmıyor.
+  - Şu an: eski 88 / her bölüm 22; yeni 4,5 (konuşma ≥ 4); IELTS her bölüm 6,5.
+  - Nereden: jku.at → Language Proficiency in English.
+- [ ] **TU Braunschweig DS TOEFL bölüm puanları (24/22/25/24)**
+  - Neden: yalnızca DAAD kaydında; programın özel kabul yönetmeliği bulunamadı.
+  - Nereden: TU Braunschweig Data Science "Admission Regulations" (Besondere Zulassungsordnung).
+- [ ] **Boğaziçi yüksek lisans dil eşikleri (TOEFL 79 / yazma 22; IELTS 6,5 / yazma 6,5)**
+  - Neden: bulunan resmi belge 2017 tarihli; YADYOK'un 12 Haziran 2026 kuralı (her bölüm 4,5) lisans için.
+  - Nereden: Boğaziçi enstitü ilanı (bir sonraki dönem).
+- [ ] **RWTH Media Informatics ve HCIS'in dil kuralı**
+  - Neden: RWTH dil PDF'indeki tablo düzeni yüzünden satırları okunamadı; § 3 Abs. 9 (TOEFL 90 / 4,5, IELTS 6,0) varsayıldı.
+  - Şu an: `rwth.json` → `english.ielts: 6, toefl: 90` ve notta bu varsayım yazıyor.
+  - Nereden: sc.informatik.rwth-aachen.de veya programın sınav yönetmeliği.
+- [ ] **Bölüm şartı olmadığı yalnızca kayıtların sessizliğinden çıkarılan okullar**
+  - Neden: Mannheim, Passau, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FU Berlin, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, İtalyan ve Türk okulları bu soru için yeniden açılmadı.
+  - Nereden: her programın dil şartı sayfası.
+- [ ] **EMAI ve TU Braunschweig'ın eski ölçekteki bölüm şartlarının yeni ölçek karşılığı**
+  - Neden: programlar yazmıyor.
+  - Nereden: program koordinatörleri.
+
 ## 4 Kasım 2026: Rankingler, İtalya / Avusturya / Türkiye tabloları (`data/rankings/{it,at,tr}.json`)
 
 Sıraların hepsi yayıncının kendi verisinden okundu: THE ve THE CS veri dosyası (THE CS canlı sayfayla tekrar kontrol edildi), QS ve U.S. News'in sitedeki veri servisi, ShanghaiRanking API'si, CSRankings sayfası. Tarayıcıdan aktarılan 15 liste kaynakla bayt bayt karşılaştırıldı. Aşağıdakiler kurum notlarıdır; bu oturumda resmi sayfadan okunmadı, genel bilgiye dayanıyor.

@@ -196,7 +196,9 @@
           "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
-          "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor. Bu program için MOI açıkça kabul edilmiyor."
+          "ielts": 6,
+          "toefl": 90,
+          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor. Bu program için MOI açıkça kabul edilmiyor."
         },
         "ects": {
           "areas": [],
@@ -270,7 +272,9 @@
           "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
-          "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
+          "ielts": 6,
+          "toefl": 90,
+          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor (zorunlu değil)."
@@ -343,7 +347,9 @@
           "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. Bu programda Analytical Writing şartı yazılmıyor. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
-          "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
+          "ielts": 6,
+          "toefl": 90,
+          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. Bu programın satırı belgedeki tablo düzeni yüzünden okunamadı; İngilizce programlar için genel kural olan § 3 Abs. 9 varsayıldı, programa sor. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor."
@@ -413,7 +419,9 @@
           "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
-          "note": "B2 düzeyi. Kabul edilen sınavlar ve puanlar RWTH International Office dil şartları sayfasında; DAAD kaydı örnek olarak IELTS Academic 5.5 veriyor (puanı RWTH sayfasından teyit et). IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
+          "ielts": 6,
+          "toefl": 90,
+          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. Bu programın satırı belgedeki tablo düzeni yüzünden okunamadı; İngilizce programlar için genel kural olan § 3 Abs. 9 varsayıldı, programa sor. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor."
