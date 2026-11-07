@@ -13,15 +13,27 @@ if not exist node_modules (
   )
 )
 
-netstat -ano | findstr /R /C:":5173 .*LISTENING" >nul
-if not errorlevel 1 (
-  echo Sunucu zaten calisiyor, tarayici aciliyor.
-  start "" http://localhost:5173
-  exit /b 0
+rem Master Atlasi zaten acik mi? Acik olani bul ve onu ac (yeni sunucu baslatma).
+for %%P in (5173 5174 5175 5176 5177 5178 5179 5180) do (
+  curl.exe -s -m 2 http://localhost:%%P/ 2>nul | findstr /C:"<title>Master Atlas" >nul
+  if not errorlevel 1 (
+    echo Master Atlasi zaten calisiyor: http://localhost:%%P
+    start "" http://localhost:%%P/
+    exit /b 0
+  )
 )
 
-echo Master Atlasi baslatiliyor: http://localhost:5173
+rem 5173 baska bir programdaysa Vite kendiliginden bos bir porta gecer.
+netstat -ano | findstr /R /C:":5173 .*LISTENING" >nul
+if not errorlevel 1 (
+  echo.
+  echo 5173 baska bir program tarafindan kullaniliyor; Master Atlasi bos bir portta acilacak.
+  echo Not: profil, kisa liste ve takip her port icin ayri saklanir. Bu portta bos gorunebilir.
+  echo Notlar etkilenmez. Hepsini geri gormek icin 5173'u kullanan programi kapatip yeniden baslat.
+  echo.
+)
+
+echo Master Atlasi baslatiliyor. Tarayici dogru adresle kendiliginden acilacak.
 echo Durdurmak icin bu pencereyi kapat.
-start "" /b cmd /c "timeout /t 3 /nobreak >nul & start http://localhost:5173"
-call npm run dev -- --port 5173 --strictPort
+call npm run dev -- --open
 pause
