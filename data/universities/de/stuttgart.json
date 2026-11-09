@@ -22,6 +22,8 @@
   },
   "intakes": [],
   "requirements": {
+    "portal": "C@MPUS",
+    "portalKind": "direct",
     "uniAssist": {
       "mode": "no",
       "status": "kesin",

@@ -57,7 +57,9 @@
         "ects": {
           "areas": [],
           "note": "Lisans, JKU Informatik (veya listelenen JKU lisansları) ile içerik ve kapsamca denk sayılırsa yalnızca 6 ECTS makine öğrenmesi gerekir; seçmelilerle tamamlanır. Denk sayılmazsa ilgili yapay zekâ ön bilgisiyle kabul edilip yüksek lisans sırasında ek 40 ECTS alınır. Mülakat veya giriş sınavı program sayfasında geçmiyor."
-        }
+        },
+        "portal": "MyAdmission",
+        "portalKind": "direct"
       },
       "scholarships": [],
       "links": [

@@ -83,7 +83,7 @@ export function ProgramPage() {
         <div style={{ display: "grid", gap: 16 }}>
           <div className="panel">
             <h3>Ücret {profile.nonEU ? "(AB dışı başvuran)" : "(AB vatandaşı)"}</h3>
-            <CostBox cost={cost} note={v.costs?.note} />
+            <CostBox cost={cost} note={v.costs?.note} raw={v.costs} />
           </div>
           <div className="panel">
             <h3>Burslar</h3>

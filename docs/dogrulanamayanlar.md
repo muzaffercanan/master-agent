@@ -68,6 +68,18 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
   - Neden: kayıt sayfası 10 Kasım 2026'da hâlâ 2026/27 çağrısını gösteriyor.
   - Şu an: `unibo.json` → 1. tur 27 Kasım 2026 – 14 Ocak 2027, `tahmin`. PoliTo ve Sapienza 2027/28 çağrılarına bu turda bakılmadı.
   - Nereden: corsi.unibo.it → Artificial Intelligence → How to enrol (çağrı PDF'i).
+- [ ] **Şehir düzeyinde aylık yaşam giderleri (`livingPerMonth`) ve eksik başvuru ücretleri (`applicationFee`)**
+  - Neden: `costs.livingPerMonth` alanı 39 okul kaydında boş; yalnızca ülke düzeyinde vize finansman tutarları (`de`: 992 €/ay, `at`: 778,51 / 1.430,12 €/ay, `it`: 500,52 €/ay) ve Erasmus Mundus program detaylarında tahmini şehir aralıkları var. Resmi üniversite yaşam maliyeti sayfaları her okul için ayrı ayrı doğrulanmadı.
+  - Şu an: `npm run audit-data` (`no-living-cost`) ile izleniyor; `CostBox` yalnızca kayıtlı `applicationFee` ve `livingPerMonth` varsa gösteriyor.
+  - Nereden: her üniversitenin uluslararası öğrenci yaşam maliyeti (Cost of living) sayfası.
+- [ ] **Yurt dışı 41 programda alan bazlı AKTS (`ects.areas`) dağılımı**
+  - Neden: resmi yönetmelikte (Prüfungsordnung / Zugangsordnung) sayısal alt-alan AKTS kırılımı vermeyen veya henüz yönetmeliği tek tek taranmamış 41 yurt dışı programında `ects.areas` boş; genel beklenti `ects.note` veya `requirements.note` içinde metin olarak yazılı.
+  - Şu an: `npm run audit-data` (`no-ects-areas`) ile listeleniyor.
+  - Nereden: ilgili bölümlerin kabul/sınav yönetmelikleri (Zulassungsordnung / FPSO).
+- [ ] **Türk okullarında birleşik `"Tezli YL · Doktora"` (`["master-thesis", "phd"]`) kayıtları (32 program)**
+  - Neden: enstitü sayfaları yüksek lisans ve doktora programlarını aynı başlık altında listelediği için 32 program tek kayıtta birleşik tutuluyor; doktora için ayrı ALES/GNO/dil taban puanı olan bölümlerde eşikler yüksek lisans tabanına göre girilmiş durumda.
+  - Şu an: `npm run audit-data` (`combined-tr-levels`) ile izleniyor.
+  - Nereden: ilgili enstitülerin (ODTÜ, İTÜ, Hacettepe, Boğaziçi, Koç, Bilkent, Sabancı, Özyeğin, TOBB ETÜ) doktora başvuru koşul tabloları.
 
 ## 5 Kasım 2026: Transkript (`profil/transkript.json`, `profil/transkript.md`)
 

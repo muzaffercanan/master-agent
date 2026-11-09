@@ -22,6 +22,8 @@
   },
   "intakes": [],
   "requirements": {
+    "portal": "Mannheim çevrimiçi başvuru portalı",
+    "portalKind": "direct",
     "uniAssist": {
       "mode": "no",
       "status": "kesin",
@@ -310,6 +312,12 @@
           "status": "kesin",
           "note": "Bahar alımı yok."
         }
+      ],
+      "unverified": [
+        "gpa",
+        "ects",
+        "english",
+        "documents"
       ],
       "requirements": {
         "gpa": {

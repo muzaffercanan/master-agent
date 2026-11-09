@@ -127,6 +127,9 @@
           "İngilizce belgesi"
         ],
         "note": "Üniversitenin anabin'de 'H+' statüsünde olması gerekiyor.",
+        "portal": "Passau başvuru portalı (Türkiye mezunları doğrudan)",
+        "portalKind": "direct",
+        "portalUrl": "https://www.uni-passau.de/en/apply/application-methods",
         "uniAssist": {
           "mode": "no",
           "status": "kesin",

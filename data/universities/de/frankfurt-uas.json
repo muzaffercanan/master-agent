@@ -10,9 +10,13 @@
     "en",
     "de"
   ],
-  "rankings": {},
+  "rankings": {
+    "note": "THE Dünya Sıralaması 2027 listesinde yer almıyor"
+  },
   "intakes": [],
   "requirements": {
+    "portal": "uni-assist",
+    "portalKind": "uni-assist",
     "uniAssist": {
       "mode": "full",
       "status": "kesin",
@@ -115,6 +119,23 @@
         "en"
       ],
       "durationSemesters": 3,
+      "intakes": [
+        {
+          "term": "winter",
+          "cycle": "2027-28",
+          "offered": "unknown",
+          "rounds": [],
+          "status": "tahmin",
+          "note": "Dönem ve son başvuru tarihleri resmi sayfadan henüz doğrulanmadı."
+        }
+      ],
+      "unverified": [
+        "gpa",
+        "english",
+        "ects",
+        "intakes",
+        "documents"
+      ],
       "requirements": {
         "documents": [
           "CV",

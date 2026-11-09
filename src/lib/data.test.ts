@@ -7,6 +7,7 @@ import { parseDataset } from "../data/dataset";
 import { DateStr, Requirements, Scholarship } from "../schema";
 import { buildViews } from "./programs";
 import { readDataFiles } from "../../scripts/read-data";
+import { auditDataset } from "../../scripts/audit-data";
 
 const ROOT = path.resolve(__dirname, "../..");
 const { dataset, errors, warnings } = parseDataset(readDataFiles(path.join(ROOT, "data")));
@@ -96,5 +97,11 @@ describe("schema guards", () => {
     expect(r.errors.some(e => e.includes('"winter" dönemi'))).toBe(true);
     expect(r.errors.some(e => e.includes("fx.json'da USD kuru yok"))).toBe(true);
     expect(r.errors.some(e => e.includes("fx.json'da CHF kuru yok"))).toBe(true);
+  });
+  it("runs non-failing data completeness audit cleanly", () => {
+    const groups = auditDataset(dataset, new Date(2026, 10, 10));
+    expect(groups.find(g => g.id === "no-portal")).toBeUndefined();
+    expect(groups.find(g => g.id === "no-the-world")).toBeUndefined();
+    expect(groups.find(g => g.id === "no-intakes")).toBeUndefined();
   });
 });

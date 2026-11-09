@@ -10,9 +10,14 @@
     "en",
     "de"
   ],
-  "rankings": {},
+  "rankings": {
+    "note": "THE Dünya Sıralaması 2027 listesinde yer almıyor"
+  },
   "intakes": [],
   "requirements": {
+    "portal": "TH Deggendorf başvuru portalı",
+    "portalKind": "direct",
+    "portalUrl": "https://www.th-deg.de/en/apply",
     "uniAssist": {
       "mode": "no",
       "status": "kesin",

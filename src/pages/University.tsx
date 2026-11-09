@@ -32,6 +32,7 @@ export function UniversityPage() {
           <span className="chip">{TYPE_LABEL[uni.type]}</span>
           {uni.languages.map(l => <span key={l} className="chip">{LANG_LABEL[l]}</span>)}
           <WorldRank r={uni.rankings.theWorld} />
+          {uni.rankings.note && <span className="pill na">{uni.rankings.note}</span>}
           {uni.rankings.yok && <span className="pill kesin">YÖK {uni.rankings.yok}</span>}
           {uni.rankings.csrankings && <span className="pill na">{uni.rankings.csrankings}</span>}
           {uni.rankings.qs && <span className="pill na">QS {uni.rankings.qs}</span>}

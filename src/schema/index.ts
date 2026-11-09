@@ -223,6 +223,7 @@ export const University = z.object({
       theCs: z.object({ year: z.number(), rank: z.string() }).optional(),
       /** THE World University Rankings (overall), as published: "25", "=143", "301–325", "2001+" */
       theWorld: z.object({ year: z.number(), rank: z.string() }).optional(),
+      note: z.string().optional(),
     })
     .default({}),
   /** institute-wide calendar, inherited by programs without their own intakes */

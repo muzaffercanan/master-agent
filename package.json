@@ -12,6 +12,7 @@
     "build": "npm run check && tsc --noEmit && vite build",
     "preview": "vite preview",
     "check": "tsx scripts/check.ts",
+    "audit-data": "tsx scripts/audit-data.ts",
     "links": "tsx scripts/links.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"

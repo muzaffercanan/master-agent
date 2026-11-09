@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import type { Country, Intake, Requirements, Scholarship } from "../schema";
+import type { Country, Costs, Intake, Requirements, Scholarship } from "../schema";
 import { worst, type CheckResult } from "../lib/eligibility";
 import type { CostSummary } from "../lib/cost";
 import { fmt, fmtRange } from "../lib/dates";
@@ -117,7 +117,7 @@ export function RequirementList({ req, check, unverified = [] }: { req: Requirem
   );
 }
 
-export function CostBox({ cost, note }: { cost: CostSummary; note?: string }) {
+export function CostBox({ cost, note, raw }: { cost: CostSummary; note?: string; raw?: Costs }) {
   if (!cost.lines.length) return <p className="muted small">Ücret bilgisi yok.</p>;
   return (
     <div className="costlines">
@@ -131,6 +131,18 @@ export function CostBox({ cost, note }: { cost: CostSummary; note?: string }) {
         <span>Yıllık toplam (yaşam gideri hariç)</span>
         <span className="num">{cost.eurPerYear == null ? "bilinmiyor" : cost.eurPerYear === 0 ? "Ücretsiz" : `${fmtAmount(Math.round(cost.eurPerYear), "EUR")}`}</span>
       </div>
+      {raw?.applicationFee && (
+        <div className="cl">
+          <span>Başvuru ücreti</span>
+          <span className="num">{fmtMoney(raw.applicationFee)}</span>
+        </div>
+      )}
+      {raw?.livingPerMonth && (
+        <div className="cl">
+          <span>Yaşam gideri (tahmini)</span>
+          <span className="num">{fmtMoney(raw.livingPerMonth)}</span>
+        </div>
+      )}
       {note && <p className="small muted">{note}</p>}
     </div>
   );

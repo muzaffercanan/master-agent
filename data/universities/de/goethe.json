@@ -116,6 +116,9 @@
           "İngilizce olmayan belgelerin onaylı çevirisi"
         ],
         "note": "Araştırma / doktora odaklı. Doktora başvurusu da MSQ'nun ilgili izine başvurmayı gerektirir. Başvuru ücreti yok.",
+        "portal": "GSEFM çevrimiçi başvuru portalı",
+        "portalKind": "direct",
+        "portalUrl": "https://www.gsefm.eu/applicants/how-to-apply.html",
         "uniAssist": {
           "mode": "no",
           "status": "kesin",
