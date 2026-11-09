@@ -83,7 +83,16 @@ export function ComparePage() {
             {row("İngilizce", c => {
               const e = c.v.requirements.english;
               if (!e) return null;
-              return [e.ielts != null && `IELTS ${e.ielts}`, e.toefl != null && `TOEFL ${e.toefl}`, e.yds != null && `YDS ${e.yds}`].filter(Boolean).join(" / ") || e.note || null;
+              const scores = [
+                e.ielts != null && `IELTS ${e.ielts}`,
+                e.toefl != null && `TOEFL ${e.toefl}`,
+                e.yds != null && `YDS ${e.yds}`,
+                e.yokdil != null && `YÖKDİL ${e.yokdil}`,
+                e.pte != null && `PTE ${e.pte}`,
+                e.duolingo != null && `Duolingo ${e.duolingo}`,
+                e.notAccepted?.length && `${e.notAccepted.map(t => t.toUpperCase()).join(", ")} kabul edilmiyor`,
+              ].filter(Boolean).join(" / ");
+              return [scores, e.note].filter(Boolean).join(" · ") || null;
             })}
             {row("İngilizce lisans (MOI)", c => (c.v.requirements.english?.moiAccepted === true ? "Kabul ediliyor" : c.v.requirements.english?.moiAccepted === false ? "Kabul edilmiyor" : null))}
             {row("GRE", c => (c.v.requirements.gre ? `${GRE_LABEL[c.v.requirements.gre.policy]}${c.v.requirements.gre.minQuant ? ` · Q ≥ ${c.v.requirements.gre.minQuant}` : ""}${c.v.requirements.gre.minVerbal ? ` · V ≥ ${c.v.requirements.gre.minVerbal}` : ""}` : null))}

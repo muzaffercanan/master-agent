@@ -31,6 +31,9 @@ export interface Profile {
   ielts?: number;
   toefl?: number;
   yds?: number;
+  yokdil?: number;
+  pte?: number;
+  duolingo?: number;
   greQ?: number;
   greV?: number;
   /** GRE Analytical Writing, 0–6 */
@@ -79,7 +82,7 @@ export function bavarian(gpa: number, nMax: number, nMin: number): number {
   return Math.min(4, Math.max(1, Math.round(g * 100) / 100));
 }
 
-const worst = (a: CheckStatus, b: CheckStatus): CheckStatus => {
+export const worst = (a: CheckStatus, b: CheckStatus): CheckStatus => {
   const rank: Record<CheckStatus, number> = { fail: 4, near: 3, unknown: 2, ok: 1, na: 0 };
   return rank[a] >= rank[b] ? a : b;
 };
@@ -111,21 +114,30 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
   if (req.ales?.notRequired) items.push({ key: "ales", label: "ALES", status: "na", need: "ALES aranmıyor" });
   else if (req.ales?.min != null) {
     const m = minAles(req.ales.min, gpa4);
+    const byGre = m != null && req.ales.minGreQ != null && p.greQ != null && p.greQ >= req.ales.minGreQ;
     if (m == null) items.push({ key: "ales", label: "ALES", status: "fail", need: "GNO kademesinin altında", detail: `Senin GNO: ${gpa4?.toFixed(2)}` });
+    else if (byGre && (p.ales == null || p.ales < m)) items.push({ key: "ales", label: "ALES", status: "ok", need: `ALES ≥ ${m} / GRE Q ≥ ${req.ales.minGreQ}`, detail: `GRE Quant (${p.greQ}) ile karşılanıyor` });
     else if (p.ales == null) items.push({ key: "ales", label: "ALES", status: "unknown", need: `ALES ≥ ${m}`, detail: "Profilde ALES yok" });
     else items.push({ key: "ales", label: "ALES", status: p.ales >= m ? "ok" : m - p.ales <= 5 ? "near" : "fail", need: `ALES ≥ ${m}`, detail: p.ales >= m ? `Senin: ${p.ales}` : `${round1(m - p.ales)} puan eksik` });
   }
 
   const e = req.english;
-  if (e && (e.ielts != null || e.toefl != null || e.yds != null)) {
+  const hasNumEng = !!(e && (e.ielts != null || e.toefl != null || e.yds != null || e.yokdil != null || e.pte != null || e.duolingo != null));
+  if (e && hasNumEng) {
     const needs: string[] = [];
     if (e.ielts != null) needs.push(`IELTS ${e.ielts}`);
     if (e.toefl != null) needs.push(`TOEFL ${e.toefl}`);
     if (e.yds != null) needs.push(`YDS ${e.yds}`);
+    if (e.yokdil != null) needs.push(`YÖKDİL ${e.yokdil}`);
+    if (e.pte != null) needs.push(`PTE ${e.pte}`);
+    if (e.duolingo != null) needs.push(`Duolingo ${e.duolingo}`);
     const tests: [number | undefined, number | undefined, number][] = [
       [p.ielts, e.ielts, 0.5],
       [p.toefl, e.toefl, 5],
       [p.yds, e.yds, 5],
+      [p.yokdil, e.yokdil ?? (e.notAccepted?.includes("yokdil") ? undefined : e.yds), 5],
+      [p.pte, e.pte, 4],
+      [p.duolingo, e.duolingo, 5],
     ];
     const comparable = tests.filter(([mine, need]) => mine != null && need != null) as [number, number, number][];
     let status: CheckStatus = "unknown";
@@ -175,7 +187,7 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
 
   const unchecked: string[] = [];
   if (req.gpa && req.gpa.min == null && req.gpa.deMax == null && !req.gpa.none) unchecked.push("GNO");
-  if (e && e.ielts == null && e.toefl == null && e.yds == null && !(e.moiAccepted === true && p.moi)) unchecked.push("İngilizce");
+  if (e && !hasNumEng && !(e.moiAccepted === true && p.moi)) unchecked.push("İngilizce");
   if (req.otherLanguage) unchecked.push("Diğer dil");
   if (req.ects && !req.ects.areas.length) unchecked.push("Ders uyumu");
   if (req.workExperience) unchecked.push("İş deneyimi");
@@ -190,5 +202,5 @@ const round1 = (x: number) => Math.round(x * 10) / 10;
 
 /** True when no grade or test score is filled in, so every eligibility check is "unknown". */
 export function isProfileEmpty(p: Profile): boolean {
-  return p.gpa == null && p.ales == null && p.ielts == null && p.toefl == null && p.yds == null && p.greQ == null && p.greV == null && p.greAW == null;
+  return p.gpa == null && p.deGrade == null && p.ales == null && p.ielts == null && p.toefl == null && p.yds == null && p.yokdil == null && p.pte == null && p.duolingo == null && p.greQ == null && p.greV == null && p.greAW == null;
 }

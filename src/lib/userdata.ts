@@ -38,7 +38,7 @@ export const EMPTY_USER: UserData = {
 };
 
 const FIELDS = ["profile", "shortlist", "compare", "hidden", "tracker", "checklist", "updated"] as const;
-const SCORE_KEYS = ["gpa", "ales", "ielts", "toefl", "yds", "greQ", "greV", "greAW"] as const;
+const SCORE_KEYS = ["gpa", "ales", "ielts", "toefl", "yds", "yokdil", "pte", "duolingo", "greQ", "greV", "greAW"] as const;
 
 const strings = (x: unknown): x is string[] => Array.isArray(x) && x.every(v => typeof v === "string");
 const record = (x: unknown): x is Record<string, unknown> => !!x && typeof x === "object" && !Array.isArray(x);
@@ -216,6 +216,9 @@ const ProfileSchema = z.object({
   ielts: z.number().min(0).max(9).optional(),
   toefl: z.number().min(0).max(120).optional(),
   yds: z.number().min(0).max(100).optional(),
+  yokdil: z.number().min(0).max(100).optional(),
+  pte: z.number().min(10).max(90).optional(),
+  duolingo: z.number().min(10).max(160).optional(),
   greQ: z.number().min(130).max(170).optional(),
   greV: z.number().min(130).max(170).optional(),
   greAW: z.number().min(0).max(6).optional(),
@@ -312,6 +315,9 @@ const PROFILE_LABELS: Record<(typeof SCORE_KEYS)[number], string> = {
   ielts: "IELTS",
   toefl: "TOEFL",
   yds: "YDS",
+  yokdil: "YÖKDİL",
+  pte: "PTE",
+  duolingo: "Duolingo",
   greQ: "GRE Quant",
   greV: "GRE Verbal",
   greAW: "GRE AW",

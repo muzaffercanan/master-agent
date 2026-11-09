@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { Country, Intake, Requirements, Scholarship } from "../schema";
-import type { CheckResult } from "../lib/eligibility";
+import { worst, type CheckResult } from "../lib/eligibility";
 import type { CostSummary } from "../lib/cost";
 import { fmt, fmtRange } from "../lib/dates";
 import { fmtAmount, fmtMoney } from "../lib/money";
@@ -42,8 +42,17 @@ export function IntakeList({ intakes, country }: { intakes: Intake[]; country: C
 }
 
 /** Requirements as a list; when a check result is passed, each row shows the applicant's status. */
-export function RequirementList({ req, check }: { req: Requirements; check?: CheckResult }) {
-  const status = (key: string) => check?.items.find(i => i.key === key);
+export function RequirementList({ req, check, unverified = [] }: { req: Requirements; check?: CheckResult; unverified?: string[] }) {
+  const unvSet = new Set(unverified.map(u => u.toLocaleLowerCase("tr")));
+  const status = (key: string) => {
+    const all = check?.items.filter(i => i.key === key) ?? [];
+    if (!all.length) return undefined;
+    if (all.length === 1) return all[0];
+    return {
+      status: all.map(i => i.status).reduce(worst),
+      detail: all.map(i => (i.detail ? `${i.need}: ${i.detail}` : i.need)).join(" · "),
+    };
+  };
   const rows: [string, ReactNode, string?][] = [];
   if (req.gpa) {
     const parts = [req.gpa.min != null ? `en az ${req.gpa.min}/${req.gpa.scale ?? 4}` : null, req.gpa.deMax != null ? `Alman notu en kötü ${req.gpa.deMax}` : null, req.gpa.none && !/^Asgari/.test(req.gpa.note ?? "") ? "asgari not yok" : null, req.gpa.note].filter(Boolean);
@@ -52,20 +61,28 @@ export function RequirementList({ req, check }: { req: Requirements; check?: Che
   if (req.ales) {
     const m = req.ales.min;
     const t = req.ales.notRequired ? "Aranmıyor" : m == null ? "" : typeof m === "number" ? `en az ${m}` : `GNO'ya göre: ${m.tiers.map(x => `GNO ≥ ${x.gpa} → ${x.ales}`).join(", ")}`;
-    rows.push(["ALES", [t, req.ales.note].filter(Boolean).join(" · "), "ales"]);
+    rows.push(["ALES", [t, req.ales.minGreQ != null ? `GRE Quant ≥ ${req.ales.minGreQ}` : null, req.ales.note].filter(Boolean).join(" · "), "ales"]);
   }
   if (req.english) {
     const e = req.english;
-    const parts = [e.ielts != null ? `IELTS ${e.ielts}` : null, e.toefl != null ? `TOEFL iBT ${e.toefl}` : null, e.yds != null ? `YDS/YÖKDİL ${e.yds}` : null, e.cambridge ? `Cambridge ${e.cambridge}` : null, e.moiAccepted ? "İngilizce eğitim belgesi kabul" : null, e.notAccepted?.length ? `${e.notAccepted.map(t => t.toUpperCase()).join(", ")} kabul edilmiyor` : null].filter(Boolean);
-    rows.push(["İngilizce", [parts.join(" / "), e.note && !parts.length ? e.note : null].filter(Boolean).join(" · "), "english"]);
+    const parts = [e.ielts != null ? `IELTS ${e.ielts}` : null, e.toefl != null ? `TOEFL iBT ${e.toefl}` : null, e.yds != null ? `YDS/YÖKDİL ${e.yds}` : null, e.yokdil != null ? `YÖKDİL ${e.yokdil}` : null, e.pte != null ? `PTE ${e.pte}` : null, e.duolingo != null ? `Duolingo ${e.duolingo}` : null, e.cambridge ? `Cambridge ${e.cambridge}` : null, e.moiAccepted ? "İngilizce eğitim belgesi kabul" : null, e.notAccepted?.length ? `${e.notAccepted.map(t => t.toUpperCase()).join(", ")} kabul edilmiyor` : null].filter(Boolean);
+    rows.push(["İngilizce", [parts.join(" / "), e.note].filter(Boolean).join(" · "), "english"]);
   }
-  if (req.otherLanguage) rows.push(["Diğer dil", req.otherLanguage]);
+  if (req.otherLanguage) rows.push(["Diğer dil", req.otherLanguage, "otherLanguage"]);
   if (req.gre) rows.push(["GRE", GRE_LABEL[req.gre.policy] + (req.gre.minQuant ? ` · Quant ≥ ${req.gre.minQuant}` : "") + (req.gre.minVerbal ? ` · Verbal ≥ ${req.gre.minVerbal}` : "") + (req.gre.minWriting ? ` · AW ≥ ${req.gre.minWriting}` : "") + (req.gre.note ? ` · ${req.gre.note}` : ""), "gre"]);
   if (req.ects) rows.push(["Ders uyumu", [req.ects.total ? `toplam ${req.ects.total} ECTS` : null, ...req.ects.areas.map(a => `${a.area} ${a.min} ECTS`), req.ects.note].filter(Boolean).join(" · "), "ects"]);
-  if (req.advisorLetter) rows.push(["Danışman", req.advisorLetter === "required" ? "Öğretim üyesinden kabul mektubu zorunlu" : "Destek mektubu öneriliyor"]);
-  if (req.interview) rows.push(["Mülakat / sınav", req.interview]);
-  if (req.workExperience) rows.push(["İş deneyimi", req.workExperience]);
-  if (req.portal) rows.push(["Başvuru yolu", req.portal]);
+  if (req.advisorLetter) rows.push(["Danışman", req.advisorLetter === "required" ? "Öğretim üyesinden kabul mektubu zorunlu" : "Destek mektubu öneriliyor", "advisorLetter"]);
+  if (req.interview) rows.push(["Mülakat / sınav", req.interview, "interview"]);
+  if (req.workExperience) rows.push(["İş deneyimi", req.workExperience, "workExperience"]);
+  if (req.portal || req.portalUrl)
+    rows.push([
+      "Başvuru yolu",
+      <>
+        {req.portal}
+        {req.portalUrl && <>{req.portal ? " · " : ""}<a className="small" href={req.portalUrl} target="_blank" rel="noopener noreferrer">başvuru sayfası →</a></>}
+      </>,
+      "portal",
+    ]);
   if (req.uniAssist)
     rows.push([
       "uni-assist",
@@ -74,18 +91,24 @@ export function RequirementList({ req, check }: { req: Requirements; check?: Che
         {req.uniAssist.note && <span className="muted small"> · {req.uniAssist.note}</span>}
         {req.uniAssist.source && <> · <a className="small" href={req.uniAssist.source} target="_blank" rel="noopener noreferrer">kaynak</a></>}
       </>,
+      "uniAssist",
     ]);
-  if (req.documents?.length) rows.push(["Belgeler", req.documents.join(" · ")]);
+  if (req.documents?.length) rows.push(["Belgeler", req.documents.join(" · "), "documents"]);
   if (req.note) rows.push(["Not", req.note]);
   if (!rows.length) return <p className="muted small">Bu program için şart verisi henüz girilmedi. Okul genel şartlarına bak.</p>;
   return (
     <ul className="reqlist">
       {rows.map(([k, v, key]) => {
         const s = key ? status(key) : undefined;
+        const isUnv = (key && unvSet.has(key.toLocaleLowerCase("tr"))) || unvSet.has(k.toLocaleLowerCase("tr"));
         return (
           <li key={k}>
             <span className="rk">{k}</span>
-            <span>{v}{s?.detail && <span className="muted small"> — {s.detail}</span>}</span>
+            <span>
+              {v}
+              {isUnv && <> <span className="pill tahmin" title="Resmi kaynaktan henüz doğrulanmadı">doğrulanmadı</span></>}
+              {s?.detail && <span className="muted small"> — {s.detail}</span>}
+            </span>
             <span>{s && <EligBadge s={s.status} short />}</span>
           </li>
         );

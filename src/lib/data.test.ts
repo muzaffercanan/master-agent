@@ -23,7 +23,7 @@ describe("data files", () => {
       for (const a of v.requirements.ects?.areas ?? []) expect(a.keys?.length, `${v.key}: ${a.area}`).toBeGreaterThan(0);
     }
   });
-  it("Soru-Cevap links point at records that exist", () => {
+  it("Soru-Cevap and guide links point at records that exist", () => {
     const dir = path.join(ROOT, "src/content/qa");
     const keys = new Set(views.map(v => v.key));
     const unis = new Set(dataset.universities.map(u => u.id));
@@ -32,6 +32,15 @@ describe("data files", () => {
       const src = fs.readFileSync(path.join(dir, f), "utf8");
       for (const m of src.matchAll(/<P k="([^"]+)"/g)) if (!keys.has(m[1])) missing.push(`${f}: program ${m[1]}`);
       for (const m of src.matchAll(/<U id="([^"]+)"/g)) if (!unis.has(m[1])) missing.push(`${f}: okul ${m[1]}`);
+    }
+    for (const gf of ["GermanyGuide.tsx", "TurkeyGuide.tsx"]) {
+      const src = fs.readFileSync(path.join(ROOT, "src/content", gf), "utf8");
+      for (const m of src.matchAll(/\bp\(\s*"([^"]+)"\s*,\s*"([^"]+)"/g)) {
+        const k = `${m[1]}/${m[2]}`;
+        if (!keys.has(k)) missing.push(`${gf}: program ${k}`);
+      }
+      for (const m of src.matchAll(/to="\/program\/([^"?#]+)"/g)) if (!keys.has(m[1])) missing.push(`${gf}: program ${m[1]}`);
+      for (const m of src.matchAll(/to="\/okul\/([^"?#]+)"/g)) if (!unis.has(m[1])) missing.push(`${gf}: okul ${m[1]}`);
     }
     expect(missing).toEqual([]);
   });
@@ -46,15 +55,20 @@ describe("schema guards", () => {
   it("rejects scores outside their scale and a GPA floor above the scale", () => {
     expect(Requirements.safeParse({ english: { ielts: 9.5 } }).success).toBe(false);
     expect(Requirements.safeParse({ english: { toefl: 121 } }).success).toBe(false);
+    expect(Requirements.safeParse({ english: { yokdil: 105 } }).success).toBe(false);
+    expect(Requirements.safeParse({ english: { pte: 95 } }).success).toBe(false);
+    expect(Requirements.safeParse({ english: { duolingo: 170 } }).success).toBe(false);
+    expect(Requirements.safeParse({ gre: { policy: "required", minQuant: 175 } }).success).toBe(false);
+    expect(Requirements.safeParse({ gre: { policy: "required", minWriting: 6.5 } }).success).toBe(false);
     expect(Requirements.safeParse({ gpa: { min: 4.5, scale: 4 } }).success).toBe(false);
-    expect(Requirements.safeParse({ gpa: { min: 75, scale: 100 }, english: { ielts: 6.5, notAccepted: ["yds"] } }).success).toBe(true);
+    expect(Requirements.safeParse({ gpa: { min: 75, scale: 100 }, english: { ielts: 6.5, yokdil: 80, pte: 65, duolingo: 120, notAccepted: ["yds", "pte"] } }).success).toBe(true);
   });
   it("wants a scholarship's status written out", () => {
     const s = { name: "X", provider: "Y", coverage: "Z" };
     expect(Scholarship.safeParse(s).success).toBe(false);
     expect(Scholarship.safeParse({ ...s, status: "tahmin" }).success).toBe(true);
   });
-  it("flags a school file saved under the wrong path, a repeated term and a term the country lacks", () => {
+  it("flags a school file saved under the wrong path, a repeated term, a term the country lacks, country filename mismatches without index shift, and missing currencies on regional fees or scholarships", () => {
     const uni = {
       id: "x", country: "tr", name: "X", short: "X", city: "A", type: "state", languages: ["tr"], verifiedAt: "2026-11-01",
       intakes: [
@@ -62,12 +76,25 @@ describe("schema guards", () => {
         { term: "fall", cycle: "2027-28", offered: "yes", status: "tahmin" },
         { term: "winter", cycle: "2027-28", offered: "yes", status: "tahmin" },
       ],
+      scholarships: [{ name: "Burs", provider: "X", coverage: "Tam", amount: { amount: 500, currency: "CHF", per: "month" }, status: "tahmin" }],
       programs: [{ id: "a", name: "A", degree: "MSc", levels: ["master"], fields: ["core"], languages: ["en"] }],
     };
-    const country = { code: "tr", name: "Türkiye", flag: "TR", currency: "TRY", terms: { fall: { name: "Güz", starts: "Eylül" } }, summary: "", verifiedAt: "2026-11-01" };
-    const r = parseDataset({ countries: [{ file: "countries/tr.json", json: country }], universities: [{ file: "universities/de/x.json", json: uni }], fields: { core: { n: "", d: "", note: "" } }, fx: { date: "2026-11-01", source: "", perEUR: { EUR: 1 } }, csr: [] });
+    const country = {
+      code: "tr", name: "Türkiye", flag: "TR", currency: "TRY", terms: { fall: { name: "Güz", starts: "Eylül" } }, summary: "", verifiedAt: "2026-11-01",
+      regionalFees: [{ region: "X", fee: { amount: 1000, currency: "USD", per: "semester" }, appliesTo: "non-eu", status: "kesin" }],
+    };
+    const r = parseDataset({
+      countries: [{ file: "countries/broken.json", json: {} }, { file: "countries/wrong.json", json: country }],
+      universities: [{ file: "universities/de/x.json", json: uni }],
+      fields: { core: { n: "", d: "", note: "" } },
+      fx: { date: "2026-11-01", source: "", perEUR: { EUR: 1 } },
+      csr: [],
+    });
+    expect(r.errors.some(e => e.includes("countries/wrong.json: dosya adı ülke koduyla (tr) aynı olmalı"))).toBe(true);
     expect(r.errors.some(e => e.includes("dosya yolu universities/tr/x.json olmalı"))).toBe(true);
     expect(r.errors.some(e => e.includes("iki kez yazılmış"))).toBe(true);
     expect(r.errors.some(e => e.includes('"winter" dönemi'))).toBe(true);
+    expect(r.errors.some(e => e.includes("fx.json'da USD kuru yok"))).toBe(true);
+    expect(r.errors.some(e => e.includes("fx.json'da CHF kuru yok"))).toBe(true);
   });
 });

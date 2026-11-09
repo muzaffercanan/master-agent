@@ -75,9 +75,12 @@ export function ProfilePage() {
           </div>
           {num("deGrade", "Alman notu (VPD)", { min: 1, max: 4, step: 0.1, hint: "uni-assist VPD'sinde yazan not. Girersen Bavyera formülü yerine bu kullanılır." })}
           {num("ales", "ALES SAY", { max: 100, step: 0.01 })}
-          {num("yds", "YDS / YÖKDİL", { max: 100, step: 0.25 })}
+          {num("yds", "YDS / e-YDS", { max: 100, step: 0.25 })}
+          {num("yokdil", "YÖKDİL", { max: 100, step: 0.25 })}
           {num("ielts", "IELTS", { max: 9, step: 0.5 })}
           {num("toefl", "TOEFL iBT", { max: 120, hint: "120'lik ölçekle" })}
+          {num("pte", "PTE Academic", { min: 10, max: 90 })}
+          {num("duolingo", "Duolingo (DET)", { min: 10, max: 160 })}
           {num("greQ", "GRE Quant", { min: 130, max: 170 })}
           {num("greV", "GRE Verbal", { min: 130, max: 170 })}
           {num("greAW", "GRE Analytical Writing", { max: 6, step: 0.5 })}

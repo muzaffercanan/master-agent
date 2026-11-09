@@ -60,9 +60,9 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
   // ---- cross references ----
   const countryCodes = new Set(countries.map(c => c.code));
   const uniIds = new Set<string>();
-  for (const [i, c] of raw.countries.entries()) {
-    const code = countries[i]?.code;
-    if (code && !c.file.endsWith(`${code}.json`)) errors.push(`${c.file}: dosya adı ülke koduyla (${code}) aynı olmalı`);
+  for (const c of raw.countries) {
+    const r = Country.safeParse(c.json);
+    if (r.success && !c.file.endsWith(`${r.data.code}.json`)) errors.push(`${c.file}: dosya adı ülke koduyla (${r.data.code}) aynı olmalı`);
   }
   for (const f of raw.universities) {
     const r = University.safeParse(f.json);
@@ -131,8 +131,11 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
     ...countries.flatMap(c => c.scholarships.map(s => ({ s, where: `countries/${c.code}.json` }))),
     ...universities.flatMap(u => [...u.scholarships, ...u.programs.flatMap(p => p.scholarships)].map(s => ({ s, where: `universities/${u.country}/${u.id}.json` }))),
   ];
-  for (const { s, where } of refs) if (s.ref && !fundingIds.has(s.ref)) errors.push(`${where} → burs "${s.name}": bilinmeyen burs kaydı "${s.ref}"`);
-  for (const c of countries) checkCurrency(`countries/${c.code}.json`, c.proofOfFunds?.amounts.map(a => a.money) ?? [], fx, errors);
+  for (const { s, where } of refs) {
+    if (s.ref && !fundingIds.has(s.ref)) errors.push(`${where} → burs "${s.name}": bilinmeyen burs kaydı "${s.ref}"`);
+    checkCurrency(where, [s.amount], fx, errors);
+  }
+  for (const c of countries) checkCurrency(`countries/${c.code}.json`, [...(c.proofOfFunds?.amounts.map(a => a.money) ?? []), ...c.regionalFees.map(r => r.fee)], fx, errors);
 
   // ---- rankings ----
   rankings.forEach((t, i) => {

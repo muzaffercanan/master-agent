@@ -430,7 +430,11 @@ describe("application checklist", () => {
     expect(checklistHint("ales", ["tr"], ctx(sl, { ...EMPTY_PROFILE, gpa: 2.65, ales: 82 }))[0]).toEqual({ text: "En yüksek ALES şartı 85; seninki 82, 3 eksik.", tone: "bad" });
   });
   it("tells a VPD-then-portal route apart from a plain uni-assist one", () => {
-    const sl = [pv("de", { portal: "TUMonline (+ uni-assist VPD)" }), pv("de", { portal: "uni-assist" }), pv("de", { portal: "KIT başvuru portalı" })];
+    const sl = [
+      pv("de", { portal: "TUMonline (+ uni-assist VPD)", uniAssist: { mode: "vpd", status: "kesin" } }),
+      pv("de", { portal: "uni-assist", uniAssist: { mode: "full", status: "kesin" } }),
+      pv("de", { portal: "KIT başvuru portalı", uniAssist: { mode: "no", status: "kesin" } }),
+    ];
     expect(checklistHint("portal", ["de"], ctx(sl)).map(h => h.text.split(":")[0])).toEqual(["Önce uni-assist VPD, sonra okulun portalı", "uni-assist üzerinden", "Okulun kendi portalı"]);
     // a structured uniAssist value overrides what the portal text suggests
     const direct = [pv("de", { portal: "uni-assist", uniAssist: { mode: "no", status: "kesin" } })];
@@ -723,6 +727,13 @@ describe("profile extras", () => {
     expect(checkRequirements(req, { ...EMPTY_PROFILE, ects }).items.map(i => i.status)).toEqual(["ok", "fail"]);
     expect(checkRequirements(req, EMPTY_PROFILE).overall).toBe("unknown");
   });
+  it("checks YÖKDİL, PTE and Duolingo thresholds and GRE substitution for ALES", () => {
+    expect(checkRequirements({ english: { yokdil: 80, pte: 65, duolingo: 120 } }, { ...EMPTY_PROFILE, pte: 68 }).overall).toBe("ok");
+    expect(checkRequirements({ english: { yokdil: 80, pte: 65, duolingo: 120 } }, { ...EMPTY_PROFILE, duolingo: 115 }).overall).toBe("near");
+    expect(checkRequirements({ english: { yokdil: 80 } }, { ...EMPTY_PROFILE, yokdil: 70 }).overall).toBe("fail");
+    expect(checkRequirements({ ales: { min: 80, minGreQ: 156 } }, { ...EMPTY_PROFILE, greQ: 158 }).overall).toBe("ok");
+    expect(checkRequirements({ ales: { min: 80, minGreQ: 156 } }, { ...EMPTY_PROFILE, ales: 72, greQ: 156 }).overall).toBe("ok");
+  });
 });
 
 describe("user data mirror and backups", () => {
@@ -786,6 +797,14 @@ describe("hidden list, sort orders, reminders", () => {
     expect(s).toContain("BEGIN:VALARM");
     expect(s).toContain("TRIGGER;RELATED=END:-P15D");
     expect(buildIcs([{ uid: "a", start: "2026-11-01", title: "X" }])).not.toContain("VALARM");
+  });
+  it("filters German deMax programs under maxGpa using Bavarian conversion", () => {
+    const deCountry = { name: "Almanya", gpaConversion: { method: "bavarian", nMax: 4, nMin: 1, status: "kesin", note: "" } };
+    const mk = (id: string, deMax: number) =>
+      ({ view: { key: `${id}/p`, uni: { id, short: id, country: "de", city: "X", rankings: {}, people: [], name: id }, program: { name: id, degree: "", fields: [], levels: [], languages: [] }, country: deCountry, intakes: [], requirements: { gpa: { deMax, scale: 4 } }, scholarships: [] }, next: null, cost: { eurPerYear: 0, free: true, tuitionFree: true, lines: [], hasRegionalFee: false }, check: { overall: "ok", items: [], unchecked: [] } }) as unknown as Parameters<typeof applyFilters>[0][number];
+    const deItems = [mk("strict", 2.0), mk("lenient", 2.5)];
+    // maxGpa = 2.75 converts to 2.25 in Bavarian -> strict (deMax 2.0) is filtered out, lenient (deMax 2.5) stays
+    expect(applyFilters(deItems, { ...DEFAULT_FILTERS, maxGpa: 2.75 }, { shortlist: [], T }).map(x => x.view.uni.id)).toEqual(["lenient"]);
   });
 });
 

@@ -156,12 +156,14 @@ export function checklistHint(kind: HintKind, codes: string[], ctx: HintCtx): Hi
     }
     case "portal": {
       if (!vs.length) return none;
-      // the structured uni-assist value wins; the free-text portal is the fallback
+      // uses the structured uni-assist mode or portalKind (no regex guessing on free text)
       const route = (v: ProgramView): "vpd" | "full" | "no" | "" => {
         const ua = v.requirements.uniAssist?.mode;
         if (ua) return ua;
-        const p = v.requirements.portal ?? "";
-        return /VPD/.test(p) ? "vpd" : /uni-assist/i.test(p) ? "full" : p ? "no" : "";
+        const k = v.requirements.portalKind;
+        if (k === "vpd") return "vpd";
+        if (k === "uni-assist") return "full";
+        return k || v.requirements.portal ? "no" : "";
       };
       const vpd = vs.filter(v => route(v) === "vpd");
       const ua = vs.filter(v => route(v) === "full");

@@ -63,7 +63,7 @@ export function ProgramPage() {
               <h3>Başvuru şartları</h3>
               <EligBadge s={check.overall} unchecked={check.unchecked} />
             </div>
-            <RequirementList req={v.requirements} check={check} />
+            <RequirementList req={v.requirements} check={check} unverified={p.unverified} />
             {check.unchecked.length > 0 && <p className="hint">Profilinle karşılaştırılamayan şartlar (kayıtta yalnızca metin olarak var): {check.unchecked.join(", ")}. Bunlara kendin bak.</p>}
             {isProfileEmpty(profile) && <p className="hint">Uygunluk için <Link to="/profil">profilini</Link> doldur.</p>}
           </div>

@@ -1,6 +1,6 @@
 // Program explorer filters. State lives in the URL (shareable links); this module is pure.
 import type { Fx, University } from "../schema";
-import { checkRequirements, minAles, type CheckResult, type Profile } from "./eligibility";
+import { bavarian, checkRequirements, minAles, type CheckResult, type Profile } from "./eligibility";
 import { yearlyCost, type CostSummary } from "./cost";
 import { nextDeadline, offeredTerms, singleTermOnly, type NextDate, type ProgramView } from "./programs";
 import { daysBetween, parseD } from "./dates";
@@ -152,7 +152,11 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     if (f.noAles && r.ales?.min != null && !r.ales.notRequired) return false;
     if (f.noGre && r.gre?.policy === "required") return false;
     if (f.maxIelts != null && ((r.english?.ielts != null && r.english.ielts > f.maxIelts) || r.english?.notAccepted?.includes("ielts"))) return false;
-    if (f.maxGpa != null && r.gpa?.min != null && (r.gpa.scale ?? 4) === 4 && r.gpa.min > f.maxGpa) return false;
+    if (f.maxGpa != null) {
+      if (r.gpa?.min != null && (r.gpa.scale ?? 4) === 4 && r.gpa.min > f.maxGpa) return false;
+      const conv = v.country.gpaConversion;
+      if (r.gpa?.deMax != null && conv && bavarian(f.maxGpa, conv.nMax, conv.nMin) > r.gpa.deMax) return false;
+    }
     if (!matchesSchoolTier(v.uni, f.top, f.rank)) return false;
     if (f.sl && !ctx.shortlist.includes(v.key)) return false;
     return matchesQuery(v, f.q);

@@ -87,23 +87,26 @@ export const Requirements = z.object({
       /** TOEFL iBT on the 0–120 scale */
       toefl: z.number().min(0).max(120).optional(),
       yds: z.number().min(0).max(100).optional(),
+      yokdil: z.number().min(0).max(100).optional(),
+      pte: z.number().min(10).max(90).optional(),
+      duolingo: z.number().min(10).max(160).optional(),
       cambridge: z.string().optional(),
       /** tests the school says it does not accept; a missing threshold alone only means "not recorded" */
-      notAccepted: z.array(z.enum(["ielts", "toefl", "yds"])).optional(),
+      notAccepted: z.array(z.enum(["ielts", "toefl", "yds", "yokdil", "pte", "duolingo"])).optional(),
       /** degree taught in English may replace a test certificate */
       moiAccepted: z.boolean().optional(),
       note: z.string().optional(),
     })
     .optional(),
   otherLanguage: z.string().optional(),
-  ales: z.object({ min: AlesMin.optional(), notRequired: z.boolean().optional(), note: z.string().optional() }).optional(),
+  ales: z.object({ min: AlesMin.optional(), minGreQ: z.number().min(130).max(170).optional(), notRequired: z.boolean().optional(), note: z.string().optional() }).optional(),
   gre: z
     .object({
       policy: z.enum(["required", "recommended", "optional", "no"]),
-      minQuant: z.number().optional(),
-      minVerbal: z.number().optional(),
+      minQuant: z.number().min(130).max(170).optional(),
+      minVerbal: z.number().min(130).max(170).optional(),
       /** Analytical Writing, 0–6 */
-      minWriting: z.number().optional(),
+      minWriting: z.number().min(0).max(6).optional(),
       note: z.string().optional(),
     })
     .optional(),
@@ -119,6 +122,8 @@ export const Requirements = z.object({
   documents: z.array(z.string()).optional(),
   /** where to apply: direct, uni-assist, Universitaly, … */
   portal: z.string().optional(),
+  portalKind: z.enum(["direct", "uni-assist", "vpd", "universitaly", "email"]).optional(),
+  portalUrl: z.string().url().optional(),
   /**
    * German schools only: the uni-assist step for an applicant with a Turkish bachelor's degree.
    * "vpd" = uni-assist preliminary review, then apply on the university portal; "full" = apply through
@@ -191,6 +196,8 @@ export const Program = z.object({
   links: z.array(Link).default([]),
   /** pages this program's own facts were read from, when they differ from the school's */
   sources: z.array(Link).default([]),
+  /** fields or facts on this program that could not yet be confirmed from official sources */
+  unverified: z.array(z.string()).default([]),
   /** when this program was last checked against its sources; the school's date applies when absent */
   verifiedAt: DateStr.optional(),
 });
