@@ -26,12 +26,12 @@
       "rounds": [
         {
           "name": "normal",
-          "open": "2026-11-10",
-          "deadline": "2027-01-26"
+          "open": "2026-11-30",
+          "deadline": "2027-01-21"
         }
       ],
-      "status": "tahmin",
-      "note": "Son bilinen bahar: 2025-26 Bahar başvuruları 10 Kasım 2025'te açıldı (duyuruya göre 26 Ocak 2026'ya kadar), sonuçlar 5 Şubat 2026. Kasım 2026'da açılması bekleniyor."
+      "status": "kesin",
+      "note": "LEE duyurusu (4 Kasım 2026): akademik takvimdeki tarihler değiştirildi; yüksek lisans ve doktora başvurusu 30 Kasım 2026 09:00 – 21 Ocak 2027 17:00. Yatay geçiş başvurusu da aynı tarihlerde."
     },
     {
       "term": "fall",
@@ -71,6 +71,10 @@
     {
       "label": "LEE duyuruları",
       "url": "https://lee.itu.edu.tr/"
+    },
+    {
+      "label": "Bahar 2026-27 başvuru tarihleri (LEE duyurusu)",
+      "url": "https://lee.itu.edu.tr/haber-detay/2026/11/04/y%C3%BCksek-lisans-ve-doktora-ba%C5%9Fvuru-tarihleri"
     }
   ],
   "sources": [],

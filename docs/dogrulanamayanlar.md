@@ -14,6 +14,33 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 10 Kasım 2026: tarihe bağlı veri işleri (bahar ilanları, dönem ücretleri)
+
+- [ ] **JKU Artificial Intelligence: yabancı diplomayla 2027 yazı için son başvuru günü**
+  - Neden: JKU'nun tarihler sayfası yüksek lisans genel kayıt dönemini 7 Ocak – 31 Mart 2027 veriyor ama "eğitim geçmişine göre özel son günler olabilir" diyor; ayrıntı sayfası (register-to-enroll) içeriğini betikle yüklüyor, `curl` ile boş geldi, uygulama içi tarayıcı jku.at'a gidemedi. Üçüncü taraflar 31 Ekim ve 30 Kasım 2026 diyor.
+  - Şu an: `jku.json` → yaz 2027 turu 2026-10-31, `tahmin`; not güncellendi.
+  - Nereden: JKU Admissions Office (kabul ofisine e-posta) ya da register-to-enroll sayfası elle açılarak.
+- [ ] **ODTÜ, Hacettepe ve Galatasaray bahar 2026-27 başvuru tarihleri**
+  - Neden: henüz yayımlanmadı. ODTÜ FBE duyuruları ve Enformatik Enstitüsü sayfası (hâlâ güz afişi), Hacettepe FBE ve Bilişim Enstitüsü ana sayfaları, GSÜ FBE duyuruları 10 Kasım'da okundu.
+  - Şu an: ODTÜ 24 Kasım – 19 Aralık 2026 ve Hacettepe 4–25 Ocak 2027 `tahmin` (geçen yılın takvimi); GSÜ'de tur yok, alım `unknown`.
+  - Nereden: aynı sayfalar; ODTÜ için Kasım'ın ikinci yarısı.
+- [ ] **HU Berlin dönem katkı payı**
+  - Neden: resmi ücret tablosu (PDF) Anubis bot korumasının arkasında; arama özetinde 2026/27 kışı toplamı 234,80 € görünüyor, belge okunamadı.
+  - Şu an: `hu-berlin.json` → `costs.note`, tutar boş.
+  - Nereden: hu-berlin.de → Semesterbeiträge und -gebühren 2026 WiSe (tarayıcıda elle).
+- [ ] **RPTU dönem katkı payı**
+  - Neden: resmi sayfa bulunamadı (denenen adresler 404); üçüncü taraf 2026/27 kışı için 381,80 € yazıyor.
+  - Şu an: `rptu.json` → Actuarial and Financial Mathematics'te `semesterFee` yok.
+  - Nereden: rptu.de Semesterbeitrag / Rückmeldung sayfası.
+- [ ] **Bonn 2027/28 kışı başvuru tarihleri**
+  - Neden: bölüm sayfası "daha sonra duyurulacak" diyor (10 Kasım 2026).
+  - Şu an: `bonn.json` → üç programda kış 2027-28 turu boş, `tahmin`; bu yüzden AI programında yaklaşan tarih görünmüyor.
+  - Nereden: informatik.uni-bonn.de → Deadlines at a glance.
+- [ ] **UniBo AI 2027/28 çağrısı**
+  - Neden: kayıt sayfası 10 Kasım 2026'da hâlâ 2026/27 çağrısını gösteriyor.
+  - Şu an: `unibo.json` → 1. tur 27 Kasım 2026 – 14 Ocak 2027, `tahmin`. PoliTo ve Sapienza 2027/28 çağrılarına bu turda bakılmadı.
+  - Nereden: corsi.unibo.it → Artificial Intelligence → How to enrol (çağrı PDF'i).
+
 ## 5 Kasım 2026: Transkript (`profil/transkript.json`, `profil/transkript.md`)
 
 Transkript PDF'i ders ders metne çevrildi. Kredi toplamı (240), ortalamaya katılan kredi (227), puan (625,30) ve GNO (2,75) transkriptin son satırıyla aynı çıktı. "Şu an" yeri: `profil/` (git dışı, yalnızca Claude okur).
@@ -51,10 +78,12 @@ Transkript PDF'i ders ders metne çevrildi. Kredi toplamı (240), ortalamaya kat
   - Neden: yönetmelik "0 (mangelhaft) – 5 (sehr gut) ölçeğinde en az 3,5" diyor ama eşleme yöntemini yazmıyor. Doğrusal varsayımla ≈ Alman 2,2 (Claude hesabı).
   - Şu an: `ulm.json` → `finance.requirements.gpa.note`.
   - Nereden: mscfinance@uni-ulm.de'ye transkriptle ön kontrol isteği.
-- [ ] **Ulm toplam dönem katkı payı ve başvuru açılış günü**
-  - Neden: yalnızca Studierendenwerk payı (92 €) resmi belgeden okundu. Açılış için kabul ofisi 4 Şubat, program sayfası "1 Şubat'tan itibaren bekleniyor" diyor.
-  - Şu an: `ulm.json` → `costs.note`; kış turu açılışı 2027-02-04.
-  - Nereden: uni-ulm.de Rückmeldung sayfası; Şubat 2027'de başvuru portalı.
+- [x] **Ulm toplam dönem katkı payı**
+  - 10 Kasım 2026: üniversitenin ücret sayfası okundu. 2027 yazı için 192 € (80 € idari + 92 € Studierendenwerk + 20 € öğrenci birliği). `ulm.json` → `costs.semesterFee`.
+- [ ] **Ulm başvuru açılış günü**
+  - Neden: kabul ofisi 4 Şubat, program sayfası "1 Şubat'tan itibaren bekleniyor" diyor.
+  - Şu an: `ulm.json` → kış turu açılışı 2027-02-04.
+  - Nereden: Şubat 2027'de başvuru portalı.
 - [x] **Konstanz M.Sc. Mathematical Finance: dil ve kabul şartı**
   - 5 Kasım 2026: program sayfası okundu. Dersler hocaya göre Almanca veya İngilizce; not ≤ 3,0; matematik (50,5 ECTS) ve iktisat/finans (50 ECTS) denkliği; matematik telafisi gerekirse Almanca belgesi şart. Yaz 25 Kasım – 15 Mart, kış 7 Mayıs – 15 Eylül. Türkiye Lizbon Sözleşmesi'ne 2007'den beri taraf (Avrupa Konseyi tablosu: imza 01.12.2004, onay 08.01.2007, yürürlük 01.03.2007), bu yüzden GRE gerekmiyor.
 - [ ] **Konstanz dönem katkı payı**
@@ -763,4 +792,5 @@ Ayrıntı `docs/research-notes.md`'de, ilgili tarihin "Doğrulanamayanlar" satı
 - [x] PoliMi program şartları (site bot engelliyor; çoğu üçüncü taraftan).
   - 30 Ekim ve 4 Kasım 2026: şart, dil, son gün ve program sayfaları uygulama içi tarayıcıda okundu; GNO 3,00, IELTS 6,0, iki çağrı resmi.
 - [ ] Güz 2027-28 tarihlerinin çoğu 2026 takviminden kaydırılmış `tahmin`.
-- [ ] Bahar 2026-27: ODTÜ, İTÜ, Hacettepe, Bilkent, TOBB ETÜ, Galatasaray ilanları; Boğaziçi Bilgisayar Müh. bahar kontenjanı.
+- [ ] Bahar 2026-27: ODTÜ, Hacettepe, Galatasaray ilanları; Boğaziçi Bilgisayar Müh. bahar kontenjanı.
+  - 10 Kasım 2026: İTÜ (30 Kasım 2026 – 21 Ocak 2027) ve Bilkent (son gün 9 Kasım 2026, kapandı) resmi ilandan işlendi; TOBB ETÜ daha önce işlenmişti. ODTÜ, Hacettepe ve Galatasaray henüz ilan etmedi.

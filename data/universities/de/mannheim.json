@@ -329,6 +329,11 @@
           "appliesTo": "non-eu",
           "status": "kesin",
           "note": "AB dışı öğrenci ücreti; Almanya'da lise diploması alanlar muaf."
+        },
+        "semesterFee": {
+          "amount": 194,
+          "currency": "EUR",
+          "per": "semester"
         }
       },
       "notes": "Raporda 'reach/hedef'; şartlar doğrulanmadı."

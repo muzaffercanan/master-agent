@@ -22,9 +22,15 @@
       "term": "spring",
       "cycle": "2026-27",
       "offered": "yes",
-      "rounds": [],
-      "status": "tahmin",
-      "note": "Son bilinen bahar: Yılda iki kez (güz ve bahar) başvuru alınıyor; bahar tarihleri enstitü sayfasında ilan edilir."
+      "rounds": [
+        {
+          "name": "normal",
+          "open": "2026-10-08",
+          "deadline": "2026-11-09"
+        }
+      ],
+      "status": "kesin",
+      "note": "MFBE şartlar sayfası (10 Kasım 2026'da okundu): bahar 2027 son başvuru 9 Kasım 2026, sistem 8 Ekim 2026'da açıldı; davet edilenlerle mülakat 25–27 Kasım 2026. Bu dönemin başvurusu kapandı."
     },
     {
       "term": "fall",

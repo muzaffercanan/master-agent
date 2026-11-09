@@ -34,12 +34,22 @@
       "kind": "free",
       "note": "Öğrenim ücreti yok."
     },
-    "note": "Dönem katkı payı BASIS'te gösteriliyor; tutar doğrulanmadı."
+    "note": "Sozialbeitrag 2026/27 kışı 363,07 € (226,80 € Deutschlandsemesterticket ve 115 € Studierendenwerk dahil); 2026 yazında 345,07 € idi, her dönem değişir.",
+    "semesterFee": {
+      "amount": 363.07,
+      "currency": "EUR",
+      "per": "semester"
+    }
   },
   "scholarships": [],
   "admissionsSummary": "Bölüm, AEA içinden yeterli aday olduğunda AB dışı adaylara yasal olarak az yer verebildiğini ve AB dışı kabulün bir yıl öncesine göre çok daha seçici hale geldiğini yazıyor. Life Science Informatics (b-it) ve Mobile Robotics (jeodezi) bu listeye alınmadı. Media Informatics, RWTH kaydında.",
   "people": [],
-  "links": [],
+  "links": [
+    {
+      "label": "Sozialbeitrag (dönem katkı payı)",
+      "url": "https://www.uni-bonn.de/de/studium/bewerbung-zulassung-und-einschreibung/kosten"
+    }
+  ],
   "sources": [
     {
       "label": "Başvuru tarihleri",
@@ -75,10 +85,16 @@
               "open": "2026-10-01",
               "deadline": "2026-11-01",
               "audience": "all"
+            },
+            {
+              "name": "2. dönem (yalnızca AEA)",
+              "open": "2026-12-15",
+              "deadline": "2027-01-15",
+              "audience": "eu"
             }
           ],
           "status": "kesin",
-          "note": "Başvuru şu an açık ve 1 Kasım 2026'da kapanıyor; AB dışı adaylara karar 15 Aralık civarı. 15 Aralık – 15 Ocak ikinci dönemi yalnızca AEA adayları için."
+          "note": "1. dönem 1 Kasım 2026'da kapandı; AB dışı adaylara karar 15 Aralık civarı. 15 Aralık 2026 – 15 Ocak 2027 ikinci dönemi yalnızca AEA vatandaşları ve AEA'da diploma alanlar için."
         },
         {
           "term": "winter",
@@ -86,7 +102,7 @@
           "offered": "yes",
           "rounds": [],
           "status": "tahmin",
-          "note": "2027/28 kışı başvuru tarihleri henüz ilan edilmedi (bölüm 'daha sonra duyurulacak' diyor)."
+          "note": "2027/28 kışı başvuru tarihleri henüz ilan edilmedi (bölüm 'daha sonra duyurulacak' diyor; 10 Kasım 2026'da tekrar bakıldı)."
         }
       ],
       "requirements": {
@@ -152,7 +168,7 @@
           "offered": "yes",
           "rounds": [],
           "status": "tahmin",
-          "note": "2027/28 kışı başvuru tarihleri henüz ilan edilmedi (bölüm 'daha sonra duyurulacak' diyor)."
+          "note": "2027/28 kışı başvuru tarihleri henüz ilan edilmedi (bölüm 'daha sonra duyurulacak' diyor; 10 Kasım 2026'da tekrar bakıldı)."
         },
         {
           "term": "summer",
@@ -224,10 +240,16 @@
               "open": "2026-10-01",
               "deadline": "2026-11-01",
               "audience": "all"
+            },
+            {
+              "name": "2. dönem (yalnızca AEA)",
+              "open": "2026-12-15",
+              "deadline": "2027-01-15",
+              "audience": "eu"
             }
           ],
           "status": "kesin",
-          "note": "Başvuru şu an açık ve 1 Kasım 2026'da kapanıyor."
+          "note": "1. dönem 1 Kasım 2026'da kapandı; AB dışı adaylara karar 15 Aralık civarı. 15 Aralık 2026 – 15 Ocak 2027 ikinci dönemi yalnızca AEA vatandaşları ve AEA'da diploma alanlar için."
         },
         {
           "term": "winter",
@@ -235,7 +257,7 @@
           "offered": "yes",
           "rounds": [],
           "status": "tahmin",
-          "note": "2027/28 kışı başvuru tarihleri henüz ilan edilmedi (bölüm 'daha sonra duyurulacak' diyor)."
+          "note": "2027/28 kışı başvuru tarihleri henüz ilan edilmedi (bölüm 'daha sonra duyurulacak' diyor; 10 Kasım 2026'da tekrar bakıldı)."
         }
       ],
       "requirements": {

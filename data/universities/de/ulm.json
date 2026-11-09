@@ -45,12 +45,22 @@
       "status": "kesin",
       "note": "AB dışı öğrenci ücreti; Almanya'da lise diplomasıyla gelenler muaf. İkinci yüksek lisansta 650 €/dönem."
     },
-    "note": "Studierendenwerk payı 92 €/dönem (Beitragsordnung, 1 Eylül 2026'dan itibaren); idari katkı ve öğrenci birliği payıyla toplam dönem katkı payı doğrulanamadı."
+    "note": "Dönem katkı payı 2027 yazı için 192 €: 80 € idari katkı + 92 € Studierendenwerk + 20 € öğrenci birliği (üniversitenin ücret sayfası, 10 Kasım 2026).",
+    "semesterFee": {
+      "amount": 192,
+      "currency": "EUR",
+      "per": "semester"
+    }
   },
   "scholarships": [],
   "admissionsSummary": "Finance yüksek lisansı yalnızca kış döneminde öğrenci alıyor; başvurunun yasal son günü 15 Mart.",
   "people": [],
-  "links": [],
+  "links": [
+    {
+      "label": "Dönem katkı payı ve ücretler",
+      "url": "https://www.uni-ulm.de/studium/studienorganisation/studiengebuehren/"
+    }
+  ],
   "sources": [
     {
       "label": "M.Sc. Finance başvuru sayfası",

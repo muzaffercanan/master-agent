@@ -85,3 +85,12 @@
 - Eklenen programlar: Sapienza Engineering in Computer Science and AI, AI and Robotics, Data Science, Cybersecurity; PoliTo Cybersecurity Engineering, Data Science and Engineering; Padova Computer Engineering. Pisa'nın Data Science and Business Informatics ve Informatics for Digital Health programları yalnızca okul özetinde anılıyor.
 - IYT'ye katılan atlas okulları: PoliMi, PoliTo, Padova, Trento, Pisa. UniBo ve Sapienza yok.
 - Doğrulanamayanlar: `docs/dogrulanamayanlar.md` → "4 Kasım 2026: İtalya verisinin gözden geçirilmesi". Trento'nun siteleri CAPTCHA istiyor; kullanıcı doğrulamayı bir kez geçince AIS kabul sayfası ve 2026/27 DISI çağrısı okundu (ücret puana bağlı: 0–6.500 €, en yüksek 10.000 €; MOI yazısı kabul; asgari not yok). Sıralama listesi ve `www.unitn.it` sayfaları okunamadı.
+
+## Tarihe bağlı veri işleri (10 Kasım 2026)
+
+- Kapsam: geçmişe düşen ve 45 gün içinde açılan `tahmin` tarihleri, Türkiye bahar 2026-27 ilanları, Almanya'da eksik dönem katkı payları.
+- Resmi sayfadan işlendi: İTÜ bahar başvurusu 30 Kasım 2026 – 21 Ocak 2027 (LEE'nin 4 Kasım duyurusu; akademik takvimdeki tarihler değişmiş, eski tahmin 10 Kasım'dı). Bilkent bahar 2027 son günü 9 Kasım 2026'ydı (sistem 8 Ekim'de açılmış, mülakat 25–27 Kasım); kayıt `kesin` yapıldı, dönem kapandı. Bonn Sozialbeitrag 2026/27 kışı 363,07 €; Bonn CS ve Cyber Security'ye yalnızca AEA adaylarına açık ikinci yaz dönemi (15 Aralık – 15 Ocak) ayrı tur olarak eklendi. Mannheim dönem katkı payı 2027 baharı için 194 € (Social Data Science'a eklendi). Ulm 192 €.
+- Değişmeyenler: ODTÜ, Hacettepe ve Galatasaray bahar ilanı yok. Bonn 2027/28 kışı ve UniBo AI 2027/28 çağrısı yayımlanmamış.
+- Sayısal İngilizce şartı olmayan yurt dışı programlarına tek tek bakılmadı: kayıtların çoğunda resmi sayfanın yalnızca "B2" dediği zaten yazıyor (FAU, LMU, TU Dresden CMS, Deggendorf, Frankfurt UAS, Pisa, Trento, UniBo QF). RWTH'nin İngilizce programları 5 Kasım'da doldurulmuştu.
+- `verifiedAt` değiştirilmedi: yalnızca tarih ve ücret satırlarına bakıldı.
+- Doğrulanamayanlar: `docs/dogrulanamayanlar.md` → "10 Kasım 2026".
