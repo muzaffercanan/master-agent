@@ -407,5 +407,12 @@
       "scholarships": [],
       "links": []
     }
-  ]
+  ],
+  "requirements": {
+    "english": {
+      "ielts": 6.5,
+      "toefl": 79,
+      "note": "Lisansüstü başvuru belgeleri sayfası (10 Kasım 2026), bütün programlar için: IELTS Academic 6,5 ve yazma 6,5 (IELTS Online kabul edilmiyor); TOEFL iBT 12 Haziran 2026'dan itibaren yeni ölçekte genel 4,5 ve her bölüm 4,5 (eski ölçekte 79), Home Edition kabul edilmiyor; ya da BUEPT. Yazma puanı yetmezse YADYOK'un TWE sınavı. Puanlar 2 yıl geçerli."
+    }
+  }
 }

@@ -94,3 +94,12 @@
 - Sayısal İngilizce şartı olmayan yurt dışı programlarına tek tek bakılmadı: kayıtların çoğunda resmi sayfanın yalnızca "B2" dediği zaten yazıyor (FAU, LMU, TU Dresden CMS, Deggendorf, Frankfurt UAS, Pisa, Trento, UniBo QF). RWTH'nin İngilizce programları 5 Kasım'da doldurulmuştu.
 - `verifiedAt` değiştirilmedi: yalnızca tarih ve ücret satırlarına bakıldı.
 - Doğrulanamayanlar: `docs/dogrulanamayanlar.md` → "10 Kasım 2026".
+
+## Türk okullarının dil eşikleri ve kalan veri boşlukları (10 Kasım 2026, ikinci tur)
+
+- Düzeltme: Sabancı'nın tezli FENS programları TOEFL iBT 80 / YDS 67 istiyor; kayıttaki 78 / 65 tezsiz programların eşiğiymiş. Tezli dört program düzeltildi, tezsiz Bilgi Teknolojileri ve Veri Analitiği'ne 78 / 65 yazıldı. Sabancı IELTS'i kabul etmiyor (YÖK denkliği kalktığı için).
+- Okul düzeyine taşınanlar: Bilkent (MFBE kuralı bütün yüksek lisans programları için), Boğaziçi (lisansüstü başvuru belgeleri sayfası: IELTS 6,5 ve yazma 6,5; TOEFL yeni ölçekte her bölüm 4,5), ODTÜ (ÖİDB denklik tablosu: lisansüstü asgari EPE 65 = TOEFL iBT 79; IELTS tabloda yok, YDS kabul edilmiyor).
+- Hacettepe Bilgisayar Müh. (FBE 2026-27 güz koşulları): GNO 2,8, ALES 60 sayısal, YDS 70 veya TOEFL iBT 84. TOBB ETÜ Bilgisayar Müh.: tam burslu yüksek lisans tabanı ALES 80, dil 75, GNO 2,5 (ücretli 65 / 60 / 2,3); kayıttaki eşikler tam burslu kontenjana göre yazıldı.
+- Kiel dönem katkı payı 403 € (AStA sayfası).
+- Bulunamayanlar: HU Berlin, RPTU ve Konstanz dönem katkı payı; İTÜ'nün diğer programları (SİS kapalı); ODTÜ'de dört FBE programının ve enstitü programlarının kendi eşikleri; PoliTo, Sapienza ve altı Erasmus Mundus programının 2027 tarihleri (yayımlanmamış).
+- Bakılmadı: Almanya'da başvuru yolu (`portal`) boş olan programlar (uni-assist durumu `uniAssist` alanında zaten var); yurt dışı programlarının alan bazlı ECTS şartları; Deggendorf, Frankfurt UAS ve GSÜ'nün THE sıraları.

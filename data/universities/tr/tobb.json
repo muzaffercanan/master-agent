@@ -116,16 +116,19 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 80
+          "min": 80,
+          "note": "Sayısal. Tam, proje ve %50 burslu 80; araştırma burslu 85; ücretli 65. Özel Başarı Bursu için 85."
         },
         "gpa": {
-          "min": 2,
-          "scale": 4
+          "min": 2.5,
+          "scale": 4,
+          "note": "FBE başvuru bilgileri sayfası (10 Kasım 2026), yüksek lisans taban puanları: tam, araştırma ve %50 burslu 2,5; ücretli 2,3; proje burslu 2,0. Özel Başarı Bursu için 3,00."
         },
         "english": {
-          "note": "60–75 (burs türüne göre)"
+          "yds": 75,
+          "note": "Dil puanı (YDS, e-YDS, YÖKDİL veya TOBB ETÜ sınavı; TOEFL yalnızca iBT, ÖSYM denkliğiyle): tam, araştırma ve %50 burslu 75; proje burslu 65; ücretli 60. IELTS kabul edilmiyor."
         },
-        "note": "GNO eşiği 2.00–2.50 aralığında"
+        "note": "Eşikler tam burslu yüksek lisans içindir; ücretli ve proje burslu kontenjanların tabanları notlarda."
       }
     },
     {

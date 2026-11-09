@@ -110,9 +110,9 @@
           "min": 65
         },
         "english": {
-          "note": "TOEFL 78 / YDS 65",
-          "yds": 65,
-          "toefl": 78
+          "toefl": 80,
+          "yds": 67,
+          "note": "2026-27 lisansüstü başvuru şartları sayfası (10 Kasım 2026), FENS tezli yüksek lisans ve doktora: TOEFL iBT 80, PTE 69, CAE B, CPE C, YDS/YÖKDİL 67, e-TEP 54. TOEFL 'Best Score' ve Home Edition kabul edilmiyor; Türkiye'de sınav devlet üniversitesi binasında olmalı. IELTS, YÖK denkliği kalktığı için geçerli değil. Belgesi olmayan aday son başvurudan sonra yapılan ELAE sınavına girer. TOEFL ve PTE 2 yıl, YDS/YÖKDİL 5 yıl geçerli."
         }
       }
     },
@@ -143,9 +143,9 @@
           "min": 65
         },
         "english": {
-          "note": "TOEFL 78 / YDS 65",
-          "yds": 65,
-          "toefl": 78
+          "toefl": 80,
+          "yds": 67,
+          "note": "2026-27 lisansüstü başvuru şartları sayfası (10 Kasım 2026), FENS tezli yüksek lisans ve doktora: TOEFL iBT 80, PTE 69, CAE B, CPE C, YDS/YÖKDİL 67, e-TEP 54. TOEFL 'Best Score' ve Home Edition kabul edilmiyor; Türkiye'de sınav devlet üniversitesi binasında olmalı. IELTS, YÖK denkliği kalktığı için geçerli değil. Belgesi olmayan aday son başvurudan sonra yapılan ELAE sınavına girer. TOEFL ve PTE 2 yıl, YDS/YÖKDİL 5 yıl geçerli."
         }
       }
     },
@@ -177,9 +177,9 @@
           "min": 65
         },
         "english": {
-          "note": "TOEFL 78 / YDS 65",
-          "yds": 65,
-          "toefl": 78
+          "toefl": 80,
+          "yds": 67,
+          "note": "2026-27 lisansüstü başvuru şartları sayfası (10 Kasım 2026), FENS tezli yüksek lisans ve doktora: TOEFL iBT 80, PTE 69, CAE B, CPE C, YDS/YÖKDİL 67, e-TEP 54. TOEFL 'Best Score' ve Home Edition kabul edilmiyor; Türkiye'de sınav devlet üniversitesi binasında olmalı. IELTS, YÖK denkliği kalktığı için geçerli değil. Belgesi olmayan aday son başvurudan sonra yapılan ELAE sınavına girer. TOEFL ve PTE 2 yıl, YDS/YÖKDİL 5 yıl geçerli."
         }
       }
     },
@@ -229,7 +229,14 @@
           ],
           "status": "tahmin"
         }
-      ]
+      ],
+      "requirements": {
+        "english": {
+          "toefl": 78,
+          "yds": 65,
+          "note": "2026-27 lisansüstü başvuru şartları sayfası (10 Kasım 2026), FENS tezsiz yüksek lisans: TOEFL iBT 78, PTE 48, CAE B, CPE C, YDS/YÖKDİL 65, e-TEP 50. TOEFL 'Best Score' ve Home Edition kabul edilmiyor; Türkiye'de sınav devlet üniversitesi binasında olmalı. IELTS, YÖK denkliği kalktığı için geçerli değil. Belgesi olmayan aday son başvurudan sonra yapılan ELAE sınavına girer. TOEFL ve PTE 2 yıl, YDS/YÖKDİL 5 yıl geçerli."
+        }
+      }
     },
     {
       "id": "veri-analitigi",
@@ -277,7 +284,14 @@
           ],
           "status": "tahmin"
         }
-      ]
+      ],
+      "requirements": {
+        "english": {
+          "toefl": 78,
+          "yds": 65,
+          "note": "2026-27 lisansüstü başvuru şartları sayfası (10 Kasım 2026), FENS tezsiz yüksek lisans: TOEFL iBT 78, PTE 48, CAE B, CPE C, YDS/YÖKDİL 65, e-TEP 50. TOEFL 'Best Score' ve Home Edition kabul edilmiyor; Türkiye'de sınav devlet üniversitesi binasında olmalı. IELTS, YÖK denkliği kalktığı için geçerli değil. Belgesi olmayan aday son başvurudan sonra yapılan ELAE sınavına girer. TOEFL ve PTE 2 yıl, YDS/YÖKDİL 5 yıl geçerli."
+        }
+      }
     },
     {
       "id": "mekatronik-elektronik-endustri-matematik-mbg-ve",
@@ -310,9 +324,9 @@
           "min": 65
         },
         "english": {
-          "note": "TOEFL 78 / YDS 65",
-          "yds": 65,
-          "toefl": 78
+          "toefl": 80,
+          "yds": 67,
+          "note": "2026-27 lisansüstü başvuru şartları sayfası (10 Kasım 2026), FENS tezli yüksek lisans ve doktora: TOEFL iBT 80, PTE 69, CAE B, CPE C, YDS/YÖKDİL 67, e-TEP 54. TOEFL 'Best Score' ve Home Edition kabul edilmiyor; Türkiye'de sınav devlet üniversitesi binasında olmalı. IELTS, YÖK denkliği kalktığı için geçerli değil. Belgesi olmayan aday son başvurudan sonra yapılan ELAE sınavına girer. TOEFL ve PTE 2 yıl, YDS/YÖKDİL 5 yıl geçerli."
         }
       }
     }

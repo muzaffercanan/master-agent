@@ -36,6 +36,34 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
   - Neden: bölüm sayfası "daha sonra duyurulacak" diyor (10 Kasım 2026).
   - Şu an: `bonn.json` → üç programda kış 2027-28 turu boş, `tahmin`; bu yüzden AI programında yaklaşan tarih görünmüyor.
   - Nereden: informatik.uni-bonn.de → Deadlines at a glance.
+- [ ] **ODTÜ: program bazlı EPE eşikleri**
+  - Neden: FBE program sayfalarında Bilgisayar Müh. ve Yöneylem Araştırması tablosu dolu (EPE 65), ama Yazılım Müh., Yapay Zekâ Müh., Veri ve Karar Bilimi ve Robotik tabloları 10 Kasım 2026'da boştu. Enformatik Enstitüsü sayfası program eşiği yazmıyor, Uygulamalı Matematik Enstitüsü'ne bakılmadı.
+  - Şu an: `odtu.json` → okul düzeyinde TOEFL 79 (ÖİDB tablosundaki lisansüstü asgari eşik, EPE 65 karşılığı); program yükseltmiş olabilir.
+  - Nereden: bahar başvuruları açılınca fbe.metu.edu.tr program sayfaları; ii.metu.edu.tr ve iam.metu.edu.tr ilanları.
+- [ ] **İTÜ: Bilgisayar dışındaki programların dil eşikleri**
+  - Neden: SİS kontenjan ve şart sayfaları (`sis.itu.edu.tr/onkayitlar`) bağlantı kurmuyor (10 Kasım 2026).
+  - Şu an: `itu.json` → sekiz programda sayısal İngilizce şartı yok; üç bilgisayar programında YDS 65 / TOEFL 78.
+  - Nereden: 30 Kasım 2026'da başvuru açılınca SİS program tabloları.
+- [ ] **TOBB ETÜ Bilgi Güvenliği ve diğer programların taban puanları**
+  - Neden: FBE sayfasındaki taban puan tablosundan yalnızca Bilgisayar Mühendisliği okundu ve işlendi; Bilgi Güvenliği için ayrı tablo görülmedi.
+  - Şu an: `tobb.json` → iki programda şart kaydı yok.
+  - Nereden: etu.edu.tr → Fen Bilimleri Enstitüsü → Başvuru Bilgileri.
+- [ ] **Hacettepe Bilgisayar Mühendisliği: bahar 2026-27 ölçütleri**
+  - Neden: işlenen eşikler (GNO 2,8; ALES 60; YDS 70 / TOEFL 84) 2026-27 güz koşullar belgesinden; bahar belgesi henüz yok.
+  - Şu an: `hacettepe.json` → `bilgisayar-muhendisligi.requirements`.
+  - Nereden: FBE başvuru işlemleri sayfası, bahar ilanı.
+- [ ] **Konstanz dönem katkı payı (toplam)**
+  - Neden: resmi sayfalardan yalnızca öğrenci birliği payı (14 €) okundu; Seezeit ve idari pay sayfası bulunamadı.
+  - Şu an: `konstanz.json` → tutar boş. (Aşağıdaki 5 Kasım maddesiyle aynı konu.)
+  - Nereden: uni-konstanz.de Rückmeldung sayfası.
+- [ ] **PoliTo ve Sapienza 2027/28 çağrıları**
+  - Neden: PoliTo'nun yabancı diploma sayfası 10 Kasım 2026'da hâlâ 2026/27 takvimini gösteriyor; Sapienza'nın sayfası `curl`'e 403 döndü, bakılamadı.
+  - Şu an: `polito.json` 1. çağrı 19 Aralık 2026 – 29 Ocak 2027 ve `sapienza.json` 22 Aralık 2026'dan itibaren, ikisi de `tahmin`.
+  - Nereden: polito.it → applicants with a non-Italian qualification; uniroma1.it uluslararası kabul sayfası (tarayıcıyla).
+- [ ] **Erasmus Mundus: tarihi olmayan altı program**
+  - Neden: 10 Kasım 2026'da siteler okundu. IFROS "2027–2029 başvuruları henüz açılmadı" diyor; CYBERUS 2026'da alımı durdurdu, 2027'de başka adla döneceğini yazıyor; EMECS son olarak 2024/25 tarihini gösteriyor; MIR, MATHS-DISC ve CyberMACS sayfalarında 2027 tarihi yok.
+  - Şu an: `erasmus-mundus.json` → bu programlarda `calls` boş.
+  - Nereden: program siteleri, Kasım sonu – Aralık 2026.
 - [ ] **UniBo AI 2027/28 çağrısı**
   - Neden: kayıt sayfası 10 Kasım 2026'da hâlâ 2026/27 çağrısını gösteriyor.
   - Şu an: `unibo.json` → 1. tur 27 Kasım 2026 – 14 Ocak 2027, `tahmin`. PoliTo ve Sapienza 2027/28 çağrılarına bu turda bakılmadı.
@@ -68,10 +96,8 @@ Transkript PDF'i ders ders metne çevrildi. Kredi toplamı (240), ortalamaya kat
 
 - [x] **Kiel Quantitative Finance: kabul şartı ve başvuru yolu**
   - 5 Kasım 2026: program sayfası ve FPO §6 okundu. İngilizce; not ≤ 2,5; 35 ECTS iktisat + nicel temel, bunun en az 20'si nicel. Yurt dışı lisansla uni-assist; kış 1 Nisan – 31 Mayıs, yaz 1 Ekim – 30 Kasım. DAAD'daki 15 Ocak tarihi resmi sayfayla çelişiyor; erken tarih (30 Kasım) yazıldı.
-- [ ] **Kiel dönem katkı payı**
-  - Neden: yalnızca üçüncü taraf (~403 €, Deutschlandsemesterticket dahil).
-  - Şu an: `kiel.json` → `costs.note`, tutar boş.
-  - Nereden: uni-kiel.de Rückmeldung / Semesterbeitrag sayfası.
+- [x] **Kiel dönem katkı payı**
+  - 10 Kasım 2026: AStA Kiel'in Semesterbeitrag sayfası okundu. 2026/27 kışı 403 € (226,80 € bilet + 89 € Studierendenwerk + 60 € idari + 22,10 € öğrenci birliği + 3,20 € + 1,90 €). `kiel.json` → `costs.semesterFee`.
 - [x] **Ulm M.Sc. Finance: AB dışı ücret ve kabul şartı**
   - 5 Kasım 2026: Zulassungssatzung ve kabul ofisi sayfası okundu. Yalnızca kış, yasal son gün 15 Mart; uni-assist; TOEFL 72 / IELTS 5,5, İngilizce lisans muaf; CS lisansı "genelde uygun". AB dışı 1.500 €/dönem Baden-Württemberg kuralı (ülke dosyasında `kesin`).
 - [ ] **Ulm not eşiği: 0–5 ölçeğinden Alman notuna eşleme**

@@ -236,6 +236,11 @@
     }
   ],
   "requirements": {
-    "interview": "Bölüm/program davet ederse mülakat (bahar 2026-27 için 25–27 Kasım 2026). Yazılı giriş sınavı yok."
+    "interview": "Bölüm/program davet ederse mülakat (bahar 2026-27 için 25–27 Kasım 2026). Yazılı giriş sınavı yok.",
+    "english": {
+      "note": "MFBE başvuru şartları (30 Ekim 2026): TOEFL iBT 87 veya yeni ölçekte 4,5; IELTS Academic 6,5 (her bölüm ≥ 5,5); PAE en az C. TOEFL Home Edition ve 'MyBest' puanı kabul edilmiyor; IELTS One Skill Retake kabul edilmiyor. Geçerlilik 2 yıl. TOEFL kodu 0620. Devlet üniversitesi merkezi şartı yalnızca doktora adayları için yazılmış.",
+      "toefl": 87,
+      "ielts": 6.5
+    }
   }
 }

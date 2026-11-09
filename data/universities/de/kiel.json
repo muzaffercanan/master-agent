@@ -34,12 +34,22 @@
       "kind": "free",
       "note": "Schleswig-Holstein'da öğrenim ücreti yok."
     },
-    "note": "Dönem katkı payı (Deutschlandsemesterticket dahil) resmi sayfadan doğrulanamadı; üçüncü taraf siteler 2026/27 için ~403 € yazıyor."
+    "note": "Dönem katkı payı 2026/27 kışı için 403 €: 226,80 € Deutschlandsemesterticket + 89 € Studierendenwerk + 60 € üniversite idari katkısı + 22,10 € öğrenci birliği + 3,20 € + 1,90 € (AStA Kiel sayfası, 10 Kasım 2026).",
+    "semesterFee": {
+      "amount": 403,
+      "currency": "EUR",
+      "per": "semester"
+    }
   },
   "scholarships": [],
   "admissionsSummary": "Ekonomi ve sosyal bilimler fakültesinin İngilizce yüksek lisansları kontenjansız (zulassungsfrei) ama her başvuruda uygunluk tespiti (Eignungsfeststellung) yapılıyor. Yurt dışı lisansla başvuru uni-assist üzerinden: kış için 1 Nisan – 31 Mayıs, yaz için 1 Ekim – 30 Kasım.",
   "people": [],
-  "links": [],
+  "links": [
+    {
+      "label": "Dönem katkı payı (AStA)",
+      "url": "https://asta.uni-kiel.de/service/semesterbeitrag/"
+    }
+  ],
   "sources": [
     {
       "label": "Quantitative Finance program sayfası",

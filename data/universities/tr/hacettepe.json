@@ -106,7 +106,21 @@
       "links": [],
       "requirements": {
         "advisorLetter": "required",
-        "interview": "Giriş sınavı puanın %30'u (ALES %50, GNO %20; FBE 2026-27 güz tablosu). Bölüm SSS'sine göre yazılı (tüm lisans müfredatı) ve sözlü sınav."
+        "interview": "Giriş sınavı puanın %30'u (ALES %50, GNO %20; FBE 2026-27 güz tablosu). Bölüm SSS'sine göre yazılı (tüm lisans müfredatı) ve sözlü sınav.",
+        "gpa": {
+          "min": 2.8,
+          "scale": 4,
+          "note": "FBE 2026-27 güz başvuru koşulları: yüksek lisans 2,8; doktora ve bütünleşik doktora 3,0. Ayrıca 500 kelimeyi geçmeyen niyet mektubu."
+        },
+        "ales": {
+          "min": 60,
+          "note": "Sayısal. GRE (yeni) 144 veya GMAT 465 de kabul (FBE 2026-27 güz ölçüt tablosu)."
+        },
+        "english": {
+          "yds": 70,
+          "toefl": 84,
+          "note": "FBE 2026-27 güz yabancı dil ölçütleri: yüksek lisans için YDS/KPDS/ÜDS 70, YÖKDİL 70 veya TOEFL iBT 84 (bütünleşik doktora 80 / 96). IELTS tabloda yok. YDS sonuçları 5 yıl geçerli."
+        }
       }
     },
     {
