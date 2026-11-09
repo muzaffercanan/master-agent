@@ -97,7 +97,7 @@ function FundingRow({ f }: { f: Funding }) {
 export function ScholarshipsPage() {
   const [sp, setSp] = useSearchParams();
   const ff = parseFundingFilters(sp);
-  const set = (patch: Partial<FundingFilters>) => setSp(serializeFundingFilters({ ...ff, ...patch }), { replace: true });
+  const set = (patch: Partial<FundingFilters>) => setSp(serializeFundingFilters({ ...ff, ...patch }), { replace: true, preventScrollReset: true });
   const T = useMemo(today, []);
   const { profile } = useStore();
 
@@ -152,7 +152,7 @@ export function ScholarshipsPage() {
             {hostOptions.map(c => <option key={c} value={c}>{countryName(c)}</option>)}
           </select>
         </div>
-        {active && <button type="button" className="btn sm ghost push" onClick={() => setSp(new URLSearchParams(), { replace: true })}>Filtreleri temizle</button>}
+        {active && <button type="button" className="btn sm ghost push" onClick={() => setSp(new URLSearchParams(), { replace: true, preventScrollReset: true })}>Filtreleri temizle</button>}
       </div>
 
       {isProfileEmpty(profile) && <p className="hint">GNO ve ALES şartı olan burslarda uygunluk etiketi görmek için <Link to="/profil">profilini</Link> doldur.</p>}

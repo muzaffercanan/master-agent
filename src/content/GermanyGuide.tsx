@@ -1,9 +1,13 @@
 // Germany strategy notes from the user's research report, corrected after re-verification (24 Oct 2026).
 import { Link } from "react-router-dom";
+import { countryByCode } from "../state/data";
+import { fmtAmount } from "../lib/money";
 
 const p = (uni: string, prog: string, label: string) => <Link to={`/program/${uni}/${prog}`}>{label}</Link>;
 
 export function GermanyGuide() {
+  // the yearly blocked-account amount lives in data/countries/de.json, so the guide cannot drift from it
+  const pof = countryByCode.get("de")?.proofOfFunds?.amounts.find(a => a.money.per === "year")?.money;
   return (
     <>
       <section style={{ paddingBottom: 0 }}>
@@ -46,7 +50,7 @@ export function GermanyGuide() {
             <ul>
               <li>Not dönüşümü: Özyeğin, DHBW tablosunda System 3'te (4.00 en iyi, 1.00 en düşük geçer). 2.75 → yaklaşık 2.25 ("gut"). Bağlayıcı değer VPD'de çıkar.</li>
               <li>APS belgesi Türkiye'de alınan diplomalar için gerekmiyor (yalnızca Çin, Vietnam, Hindistan).</li>
-              <li>Bloke hesap 2026: yıllık 11.904 € (ayda 992 €).</li>
+              <li>Bloke hesap: {pof ? <>yıllık {fmtAmount(pof.amount, pof.currency)} (ayda {fmtAmount(Math.round(pof.amount / 12), pof.currency)})</> : "tutar için ülke sayfasındaki geçim kanıtı kutusuna bak"}.</li>
               <li>uni-assist / VPD: ilk program 75 €, ek her program 30 €; son tarihten en az 8 hafta önce başvur.</li>
               <li>Baden-Württemberg (Stuttgart, Mannheim): AB dışı 1.500 €/dönem. FAU Erlangen-Nürnberg Yaz 2027'den itibaren 1.000–6.000 €/dönem.</li>
             </ul>

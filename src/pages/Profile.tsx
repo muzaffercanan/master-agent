@@ -87,7 +87,11 @@ export function ProfilePage() {
             <span className="hint">Yurt dışı ücret hesabını ve başvuru turlarını etkiler</span>
           </div>
           <div className="field">
-            <label className="check"><input type="checkbox" checked={!!profile.moi} onChange={e => setProfile({ ...profile, moi: e.target.checked || undefined })} /> Lisansım İngilizce</label>
+            <label htmlFor="p-moi">Lisans dili</label>
+            <select id="p-moi" value={profile.moi ? "en" : ""} onChange={e => setProfile({ ...profile, moi: e.target.value === "en" || undefined })}>
+              <option value="">İngilizce değil / belirtmedim</option>
+              <option value="en">İngilizce</option>
+            </select>
             <span className="hint">İngilizce eğitim belgesini (MOI) kabul eden programlarda dil şartı karşılanmış sayılır. Okulun süre ve oran koşulu olabilir; program sayfasındaki nota bak.</span>
           </div>
         </div>

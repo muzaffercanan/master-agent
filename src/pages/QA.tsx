@@ -96,7 +96,7 @@ export function QAPage() {
   const setParams = (patch: Record<string, string | null>) => {
     const n = new URLSearchParams(sp);
     for (const [k, v] of Object.entries(patch)) (v ? n.set(k, v) : n.delete(k));
-    setSp(n, { replace: true });
+    setSp(n, { replace: true, preventScrollReset: true });
   };
   const open = (id: string) => {
     setParams({ s: id });

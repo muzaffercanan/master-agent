@@ -6,6 +6,8 @@ export interface IcsEvent {
   title: string;
   description?: string;
   url?: string;
+  /** reminders this many days before the event's last day (the deadline of an application window) */
+  alarmDays?: number[];
 }
 
 const esc = (s: string) => s.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
@@ -50,6 +52,8 @@ export function buildIcs(events: IcsEvent[], stamp = new Date()): string {
     );
     if (e.description) lines.push(`DESCRIPTION:${esc(e.description)}`);
     if (e.url) lines.push(`URL:${e.url}`);
+    // relative to the end: DTEND is the day after the last day, so add one day to reach its start
+    for (const d of e.alarmDays ?? []) lines.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(e.title)}`, `TRIGGER;RELATED=END:-P${d + 1}D`, "END:VALARM");
     lines.push("END:VEVENT");
   }
   lines.push("END:VCALENDAR");

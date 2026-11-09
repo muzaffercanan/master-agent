@@ -5,6 +5,8 @@ import { checkRequirements, isProfileEmpty } from "../lib/eligibility";
 import { yearlyCost } from "../lib/cost";
 import { LANG_LABEL, LEVEL_LABEL, locative } from "../lib/text";
 import { fmt } from "../lib/dates";
+import { buildCalendar } from "../lib/calendar";
+import { buildIcs, downloadText } from "../lib/ics";
 import { CostBox, IntakeList, RequirementList, ScholarshipList } from "../components/details";
 import { EligBadge, ExtLinks, Flag, StaleBadge, StarButton } from "../components/bits";
 import { NotFound } from "./NotFound";
@@ -13,11 +15,19 @@ import { LinkedNotes } from "./Notes";
 export function ProgramPage() {
   const { uni, prog } = useParams();
   const v = viewByKey.get(`${uni}/${prog}`);
-  const { profile, shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack } = useStore();
+  const { profile, shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack, hidden, toggleHidden } = useStore();
   if (!v) return <NotFound what="Program" />;
   const check = checkRequirements(v.requirements, profile, v.country);
   const cost = yearlyCost(v, data.fx, profile.nonEU);
   const p = v.program;
+  // this program's own rounds as calendar events (same builder as the Takvim page)
+  const events = buildCalendar([v], []).filter(e => e.kind === "application");
+  const dated = events.length > 0;
+  const exportIcs = () =>
+    downloadText(
+      `${v.uni.id}-${p.id}.ics`,
+      buildIcs(events.map(e => ({ uid: e.uid, start: e.s, end: e.e, title: `${e.k === "tahmin" ? "[tahmin] " : ""}${e.t}`, description: e.d, alarmDays: [14, 3] }))),
+    );
 
   return (
     <>
@@ -33,7 +43,7 @@ export function ProgramPage() {
           {p.languages.map(l => <span key={l} className="chip">{LANG_LABEL[l]}</span>)}
           {p.ects && <span className="chip">{p.ects} ECTS</span>}
           {p.durationSemesters && <span className="chip">{p.durationSemesters} dönem</span>}
-          <StaleBadge verifiedAt={v.uni.verifiedAt} />
+          <StaleBadge verifiedAt={p.verifiedAt ?? v.uni.verifiedAt} />
         </div>
         <div className="btnrow" style={{ marginTop: 6 }}>
           <StarButton on={shortlist.includes(v.key)} onClick={() => toggleShortlist(v.key)} />
@@ -41,6 +51,8 @@ export function ProgramPage() {
             {compare.includes(v.key) ? "Karşılaştırmadan çıkar" : "Karşılaştırmaya ekle"}
           </button>
           {tracker[v.key] ? <Link className="btn on" to="/takip">Takipte: {tracker[v.key].status}</Link> : <button type="button" className="btn" onClick={() => setTrack(v.key, { status: "araştırılıyor" })}>Takibe al</button>}
+          <button type="button" className="btn" onClick={exportIcs} disabled={!dated} title="Bu programın başvuru tarihlerini takvim dosyası olarak indir">Tarihleri takvime aktar</button>
+          <button type="button" className={`btn${hidden.includes(v.key) ? " on" : ""}`} onClick={() => toggleHidden(v.key)} title="Gizlenen program listelerde ve Bugün sayfasında çıkmaz">{hidden.includes(v.key) ? "Gizlendi · geri al" : "Listelerden gizle"}</button>
         </div>
       </div>
 
@@ -87,8 +99,8 @@ export function ProgramPage() {
           <LinkedNotes link={v.key} />
           <div className="panel">
             <h3>Bağlantılar</h3>
-            <ExtLinks links={[...p.links, ...v.uni.links]} />
-            <p className="hint">Son doğrulama: {fmt(v.uni.verifiedAt)}</p>
+            <ExtLinks links={[...p.links, ...p.sources, ...v.uni.links]} />
+            <p className="hint">Son doğrulama: {fmt(p.verifiedAt ?? v.uni.verifiedAt)}{p.verifiedAt ? " (bu program)" : " (okul kaydı)"}</p>
           </div>
         </div>
       </div>

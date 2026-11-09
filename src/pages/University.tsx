@@ -14,7 +14,7 @@ import { LinkedNotes } from "./Notes";
 export function UniversityPage() {
   const { id } = useParams();
   const uni = id ? uniById.get(id) : undefined;
-  const { profile } = useStore();
+  const { profile, hidden, toggleHidden } = useStore();
   const T = useMemo(today, []);
   const rows = useMemo(() => derive(views.filter(v => v.uni.id === id), { profile, fx: data.fx, T }), [id, profile, T]);
   if (!uni) return <NotFound what="Okul" />;
@@ -37,6 +37,11 @@ export function UniversityPage() {
           {uni.rankings.qs && <span className="pill na">QS {uni.rankings.qs}</span>}
           {uni.rankings.theCs && <span className="pill na">THE CS {uni.rankings.theCs.year}: {uni.rankings.theCs.rank}</span>}
           <StaleBadge verifiedAt={uni.verifiedAt} />
+        </div>
+        <div className="btnrow" style={{ marginTop: 6 }}>
+          <button type="button" className={`btn${hidden.includes(`okul:${uni.id}`) ? " on" : ""}`} onClick={() => toggleHidden(`okul:${uni.id}`)} title="Gizlenen okulun programları listelerde ve Bugün sayfasında çıkmaz">
+            {hidden.includes(`okul:${uni.id}`) ? "Okul gizlendi · geri al" : "Bu okulu listelerden gizle"}
+          </button>
         </div>
       </div>
 

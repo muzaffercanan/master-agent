@@ -10,7 +10,8 @@ import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
 import { checklistHint, firstOpenPhase, progress, sectionOf } from "./checklist";
 import { median, mergeTables, rankingRows, rankTier, rankValue, sortRankingRows, sourceMismatches } from "./rank";
-import { DEFAULT_FILTERS, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
+import { applyFilters, DEFAULT_FILTERS, isHidden, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
+import { filterUnverified, parseUnverified } from "./unverified";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
 import { scholarshipEvents } from "./calendar";
 import { fold, locative, norm } from "./text";
@@ -748,5 +749,55 @@ describe("user data mirror and backups", () => {
     const s = summarizeBackup(text, { profile: { gpaScale: 4, nonEU: true, ects: {} }, shortlist: ["a/b"], compare: [], tracker: {}, checklist: {} });
     expect(s.diff!.shortlist).toMatchObject({ incoming: 2, added: 1 });
     expect(s.profileChanges).toEqual(["ALES"]);
+  });
+});
+
+describe("hidden list, sort orders, reminders", () => {
+  const T = parseD("2026-11-10");
+  const d = (id: string, rank: string | undefined, overall: "ok" | "fail" | "unknown") =>
+    ({ view: { key: `${id}/p`, uni: { id, short: id, country: "de", city: "X", rankings: rank ? { theWorld: { year: 2027, rank } } : {}, people: [], name: id }, program: { name: id, degree: "", fields: [], levels: [], languages: [] }, country: { name: "" }, intakes: [], requirements: {}, scholarships: [] }, next: null, cost: { eurPerYear: 0, free: true, tuitionFree: true, lines: [], hasRegionalFee: false }, check: { overall, items: [], unchecked: [] } }) as unknown as Parameters<typeof applyFilters>[0][number];
+  const items = [d("a", "301–350", "fail"), d("b", "=45", "unknown"), d("c", undefined, "ok")];
+  it("leaves hidden programs and schools out unless asked", () => {
+    expect(isHidden({ key: "a/p", uni: { id: "a" } }, ["okul:a"])).toBe(true);
+    expect(isHidden({ key: "a/p", uni: { id: "a" } }, ["a/p"])).toBe(true);
+    expect(isHidden({ key: "a/p", uni: { id: "a" } }, ["b/p"])).toBe(false);
+    const ctx = { shortlist: [], T, hidden: ["okul:a", "b/p"] };
+    expect(applyFilters(items, DEFAULT_FILTERS, ctx).map(x => x.view.uni.id)).toEqual(["c"]);
+    expect(applyFilters(items, { ...DEFAULT_FILTERS, hid: true }, ctx)).toHaveLength(3);
+  });
+  it("sorts by world rank (unranked last) and by eligibility", () => {
+    const ids = (sort: "rank" | "elig") => applyFilters(items, { ...DEFAULT_FILTERS, sort }, { shortlist: [], T }).map(x => x.view.uni.id);
+    expect(ids("rank")).toEqual(["b", "a", "c"]);
+    expect(ids("elig")).toEqual(["c", "b", "a"]);
+  });
+  it("keeps the new filters in the URL", () => {
+    const f = { ...DEFAULT_FILTERS, hid: true, sort: "elig" as const, free: true, maxIelts: 6.5, country: ["de", "at"] };
+    expect(parseFilters(serializeFilters(f))).toEqual(f);
+    expect(parseFilters(new URLSearchParams("sort=bogus")).sort).toBe("deadline");
+  });
+  it("adds reminders counted back from the last day", () => {
+    const s = buildIcs([{ uid: "a", start: "2026-11-01", end: "2026-11-30", title: "X", alarmDays: [14] }], new Date("2026-10-24T00:00:00Z"));
+    expect(s).toContain("BEGIN:VALARM");
+    expect(s).toContain("TRIGGER;RELATED=END:-P15D");
+    expect(buildIcs([{ uid: "a", start: "2026-11-01", title: "X" }])).not.toContain("VALARM");
+  });
+});
+
+describe("unverified list", () => {
+  const md = "# Başlık\n\n- Kullanım notu\n\n## 10 Kasım\n\n### Almanya\n\n- [ ] **Bonn kış tarihleri**\n  - Neden: `ilan yok`\n  - Nereden: bölüm sayfası\n- [x] **Kiel ücreti**\n  - 10 Kasım: 403 €\n\n## Genel\n\n- [ ] Güz tarihleri tahmin.\n";
+  it("reads checkbox items with their section and sub-lines", () => {
+    const items = parseUnverified(md);
+    expect(items.map(i => [i.section, i.group, i.title, i.done, i.lines.length])).toEqual([
+      ["10 Kasım", "Almanya", "Bonn kış tarihleri", false, 2],
+      ["10 Kasım", "Almanya", "Kiel ücreti", true, 1],
+      ["Genel", undefined, "Güz tarihleri tahmin.", false, 0],
+    ]);
+    expect(items[0].lines[0]).toBe("Neden: ilan yok");
+  });
+  it("filters open items by folded words", () => {
+    const items = parseUnverified(md);
+    expect(filterUnverified(items, "", false, fold)).toHaveLength(2);
+    expect(filterUnverified(items, "ucret", true, fold).map(i => i.title)).toEqual(["Kiel ücreti"]);
+    expect(filterUnverified(items, "ucret", false, fold)).toEqual([]);
   });
 });

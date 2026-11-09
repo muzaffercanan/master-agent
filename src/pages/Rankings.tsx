@@ -55,7 +55,7 @@ function RankTable({ table, countryOf }: { table: RankingTable; countryOf?: Map<
   const set = (patch: Record<string, string | null>) => {
     const next = new URLSearchParams(sp);
     for (const [k, v] of Object.entries(patch)) (v ? next.set(k, v) : next.delete(k));
-    setSp(next, { replace: true });
+    setSp(next, { replace: true, preventScrollReset: true });
   };
 
   const sources = table.sources.filter(s => view === "all" || s.kind === view);
@@ -189,7 +189,7 @@ export function RankingsPage() {
     const next = new URLSearchParams(sp);
     code ? next.set("c", code) : next.delete("c");
     next.delete("s");
-    setSp(next, { replace: true });
+    setSp(next, { replace: true, preventScrollReset: true });
   };
   const names = ordered.map(t => countryByCode.get(t.country)?.name ?? t.country);
 

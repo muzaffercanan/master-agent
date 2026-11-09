@@ -115,7 +115,7 @@ export function ChecklistPage() {
   const set = (k: string, v: string | null) => {
     const next = new URLSearchParams(sp);
     v ? next.set(k, v) : next.delete(k);
-    setSp(next, { replace: true });
+    setSp(next, { replace: true, preventScrollReset: true });
   };
   // choosing a section chip unfolds it, so the filter never lands on a closed block
   const pick = (id: string | null) => {

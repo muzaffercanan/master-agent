@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { countries, data, views } from "../state/data";
 import { fold, TYPE_LABEL } from "../lib/text";
+import { useStore } from "../state/store";
 import { UA_LABEL, UA_SHORT, uniAssistSummary } from "../lib/apply";
 import type { Intake, University } from "../schema";
 import { Flag, StaleBadge, TermTags, UaBadge, WorldRank } from "../components/bits";
@@ -27,19 +28,22 @@ export function UniversitiesPage() {
   const [sp, setSp] = useSearchParams();
   const c = sp.get("c") ?? "";
   const q = sp.get("q") ?? "";
+  const showHidden = sp.get("gizli") === "1";
+  const { hidden } = useStore();
   const set = (k: string, v: string) => {
     const n = new URLSearchParams(sp);
     if (v) n.set(k, v);
     else n.delete(k);
-    setSp(n, { replace: true });
+    setSp(n, { replace: true, preventScrollReset: true });
   };
   const list = useMemo(
     () =>
       data.universities
-        .filter(u => (!c || u.country === c) && (!q || fold(`${u.name} ${u.short} ${u.city} ${u.region ?? ""}`).includes(fold(q))))
+        .filter(u => (showHidden || !hidden.includes(`okul:${u.id}`)) && (!c || u.country === c) && (!q || fold(`${u.name} ${u.short} ${u.city} ${u.region ?? ""}`).includes(fold(q))))
         .sort((a, b) => a.city.localeCompare(b.city, "tr") || a.short.localeCompare(b.short, "tr")),
-    [c, q],
+    [c, q, hidden, showHidden],
   );
+  const hiddenUnis = data.universities.filter(u => hidden.includes(`okul:${u.id}`)).length;
 
   return (
     <>
@@ -58,6 +62,7 @@ export function UniversitiesPage() {
           ))}
         </div>
         <input type="search" placeholder="Okul veya şehir ara…" value={q} onChange={e => set("q", e.target.value)} className="push" aria-label="Okul ara" />
+        {hiddenUnis > 0 && <label className="check"><input type="checkbox" checked={showHidden} onChange={e => set("gizli", e.target.checked ? "1" : "")} /> Gizlediklerimi de göster ({hiddenUnis})</label>}
       </div>
 
       {countries.filter(k => list.some(u => u.country === k.code)).map(k => {

@@ -4,8 +4,9 @@ import { countries, data, liveKeys, views } from "../state/data";
 import { useStore } from "../state/store";
 import { buildCalendar } from "../lib/calendar";
 import { AYLAR, countdown, daysBetween, fmt, fmtRange, parseD, today, urgency } from "../lib/dates";
-import { derive, type Derived } from "../lib/filters";
+import { derive, isHidden, type Derived } from "../lib/filters";
 import { isProfileEmpty } from "../lib/eligibility";
+import { UNVERIFIED_OPEN } from "./Unverified";
 import { Countdown, DeadlineBar, EligBadge, Flag, StatusPill } from "../components/bits";
 
 const calendar = buildCalendar(views, countries, data.fundings);
@@ -56,9 +57,9 @@ function DueRow({ g, mine }: { g: DueGroup; mine: Set<string> }) {
 }
 
 export function OverviewPage() {
-  const { shortlist, profile, tracker } = useStore();
+  const { shortlist, profile, tracker, hidden } = useStore();
   const T = useMemo(today, []);
-  const all = useMemo(() => derive(views, { profile, fx: data.fx, T }), [profile, T]);
+  const all = useMemo(() => derive(views.filter(v => !isHidden(v, hidden)), { profile, fx: data.fx, T }), [profile, T, hidden]);
   const mine = useMemo(() => new Set([...shortlist, ...Object.keys(tracker)]), [shortlist, tracker]);
 
   const due = all.filter(d => d.next?.kind === "deadline" && daysBetween(T, parseD(d.next.date)) <= HORIZON);
@@ -81,6 +82,16 @@ export function OverviewPage() {
     .map(k => all.find(x => x.view.key === k))
     .filter((d): d is Derived => !!d)
     .sort((a, b) => (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999"));
+
+  // one row per school: its soonest date that still rests on last year's calendar
+  const soonGuess = [...new Map(
+    all
+      .filter(d => d.next && d.next.intake.status === "tahmin" && daysBetween(T, parseD(d.next.date)) <= 30)
+      .sort((a, b) => a.next!.date.localeCompare(b.next!.date))
+      .reverse()
+      .map(d => [d.view.uni.id, d] as const),
+  ).values()].sort((a, b) => a.next!.date.localeCompare(b.next!.date));
+  const stale = data.universities.filter(u => daysBetween(parseD(u.verifiedAt), T) > 60).length;
 
   const tr = data.universities.filter(u => u.country === "tr");
   const abroad = data.universities.filter(u => u.country !== "tr");
@@ -151,6 +162,30 @@ export function OverviewPage() {
             ) : (
               <p className="muted small">{shortlist.length ? "Kısa listendeki programların hepsi takipte." : "Programlar listesinde yıldıza basarak kısa liste oluştur."}</p>
             )}
+          </div>
+
+          <div className="panel">
+            <div className="panel-head"><h3>Doğrulama zamanı</h3><Link className="small" to="/dogrulanacaklar">Doğrulanacaklar →</Link></div>
+            {soonGuess.length ? (
+              <>
+                <p className="small muted">30 gün içindeki şu tarihler geçen yılın takviminden tahmin; resmi ilan çıkmış olabilir:</p>
+                <ul className="reqlist datelist">
+                  {soonGuess.map(d => (
+                    <li key={d.view.uni.id}>
+                      <span className="rk num">{fmt(d.next!.date)}</span>
+                      <span><Flag c={d.view.country} /> <Link to={`/okul/${d.view.uni.id}`}>{d.view.uni.short}</Link> <StatusPill k="tahmin" /></span>
+                      <Countdown s={d.next!.kind === "open" ? d.next!.date : undefined} e={d.next!.kind === "deadline" ? d.next!.date : undefined} />
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <p className="muted small">30 gün içinde tahmine dayanan tarih yok.</p>
+            )}
+            <p className="small">
+              {stale > 0 ? <><Link to="/okullar">{stale} okul kaydı</Link> 60 günden uzun süredir doğrulanmadı. </> : "Okul kayıtlarının hepsi son 60 günde doğrulandı. "}
+              Resmi kaynaktan teyit edilemeyen <Link to="/dogrulanacaklar">{UNVERIFIED_OPEN} açık madde</Link> var.
+            </p>
           </div>
 
           <div className="panel">

@@ -45,6 +45,7 @@ function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
           ))}
         </div>
       </details>
+      <label className="subfield"><span className="hint">Başvuruyu gönderdiğim gün</span><input type="date" value={e.appliedAt ?? ""} onChange={x => setTrack(k, { appliedAt: x.target.value || undefined })} /></label>
       <textarea placeholder="Notlar (hocayla yazışma, mülakat tarihi…)" value={e.notes} onChange={x => setTrack(k, { notes: x.target.value })} />
       <div className="btnrow" style={{ justifyContent: "space-between" }}>
         <span className="hint">Güncelleme: {e.updated ? fmt(e.updated) : "—"}</span>

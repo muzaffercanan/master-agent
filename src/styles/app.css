@@ -639,3 +639,19 @@ details[open] > summary .todo-chev{transform:rotate(45deg)}
   .u-city{font-size:.8rem}
   .u-city .sub{display:inline;margin-left:6px}
 }
+
+/* skip link: off-screen until it takes keyboard focus */
+.skip{position:absolute;left:-9999px;top:8px;z-index:60;font:inherit;font-size:.87rem;padding:8px 14px;border:1px solid var(--accent);border-radius:6px;background:var(--paper);color:var(--accent);cursor:pointer}
+.skip:focus-visible{left:var(--gutter)}
+main.page:focus{outline:none}
+
+/* compare: rows whose values differ between the programs */
+.cmp tr.diff td{background:color-mix(in srgb,var(--accent-soft) 60%,transparent)}
+/* unverified list */
+.unv-sec{display:grid;gap:10px}
+.unv-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.unv-list > li{display:grid;gap:4px;padding-top:10px;border-top:1px solid var(--line)}
+.unv-list > li:first-child{border-top:0;padding-top:0}
+.unv-list > li.done{opacity:.72}
+.unv-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 8px}
+.unv-lines{margin:0;padding-left:18px;font-size:.87rem;color:var(--ink-2);display:grid;gap:2px}

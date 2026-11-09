@@ -21,7 +21,7 @@ export function CalendarPage() {
     const n = new URLSearchParams(sp);
     if (v) n.set(k, v);
     else n.delete(k);
-    setSp(n, { replace: true });
+    setSp(n, { replace: true, preventScrollReset: true });
   };
 
   const events = useMemo(
@@ -33,7 +33,7 @@ export function CalendarPage() {
     // export what the list shows: past events only when "Geçmişi göster" is on
     const T = today();
     const shown = past ? events : events.filter(e => !countdown(e.s, e.e, T).past);
-    const ics = buildIcs(shown.map(e => ({ uid: e.uid, start: e.s, end: e.e, title: `${e.k === "tahmin" ? "[tahmin] " : ""}${e.t}`, description: e.d })));
+    const ics = buildIcs(shown.map(e => ({ uid: e.uid, start: e.s, end: e.e, title: `${e.k === "tahmin" ? "[tahmin] " : ""}${e.t}`, description: e.d, alarmDays: e.kind === "general" ? undefined : [14, 3] })));
     downloadText(`master-atlasi-takvim${c ? "-" + c : ""}.ics`, ics);
   };
 
@@ -42,7 +42,7 @@ export function CalendarPage() {
       <div className="page-head">
         <div className="eyebrow">Bütün ülkeler tek akışta</div>
         <h1>Takvim</h1>
-        <p className="lede">Sınavlar, burs çağrıları ve başvuru dönemleri. Kalan gün sayısı bugüne göre hesaplanır. "Takvime aktar" ile görünen olayları telefonuna veya Google Takvim'e ekleyebilirsin.</p>
+        <p className="lede">Sınavlar, burs çağrıları ve başvuru dönemleri. Kalan gün sayısı bugüne göre hesaplanır. "Takvime aktar" ile görünen olayları telefonuna veya Google Takvim'e ekleyebilirsin; başvuru ve burs olaylarına son günden 14 ve 3 gün önce hatırlatıcı eklenir.</p>
       </div>
       <div className="toolbar">
         <div className="chips">

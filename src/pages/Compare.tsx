@@ -6,6 +6,7 @@ import { checkRequirements, minAles } from "../lib/eligibility";
 import { yearlyCost } from "../lib/cost";
 import { nextDeadline, offeredTerms } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
+import { UA_LABEL } from "../lib/apply";
 import { fmtAmount, fmtMoney } from "../lib/money";
 import { GRE_LABEL, LANG_LABEL, TERM_LABEL } from "../lib/text";
 import { EligBadge, Flag } from "../components/bits";
@@ -26,12 +27,18 @@ export function ComparePage() {
       </>
     );
 
-  const row = (label: string, cell: (c: (typeof cols)[number]) => ReactNode) => (
-    <tr>
-      <th scope="row">{label}</th>
-      {cols.map(c => <td key={c.v.key}>{cell(c) ?? <span className="muted">—</span>}</td>)}
-    </tr>
-  );
+  const row = (label: string, cell: (c: (typeof cols)[number]) => ReactNode) => {
+    const vals = cols.map(cell);
+    // plain-text rows whose values are not all the same are tinted, so differences can be scanned
+    const texts = vals.map(v => (v == null ? "" : typeof v === "string" ? v : null));
+    const differs = cols.length > 1 && texts.every(t => t !== null) && new Set(texts).size > 1;
+    return (
+      <tr className={differs ? "diff" : undefined}>
+        <th scope="row">{label}</th>
+        {cols.map((c, i) => <td key={c.v.key}>{vals[i] ?? <span className="muted">—</span>}</td>)}
+      </tr>
+    );
+  };
   const terms = (c: (typeof cols)[number]) => {
     const t = offeredTerms(c.v.intakes);
     const name = (x: string) => c.v.country.terms[x as keyof typeof c.v.country.terms]?.name ?? TERM_LABEL[x];
@@ -43,7 +50,7 @@ export function ComparePage() {
       <div className="page-head">
         <div className="eyebrow">Yan yana</div>
         <h1>Karşılaştır</h1>
-        <div className="btnrow"><button type="button" className="btn" onClick={clearCompare}>Listeyi temizle</button></div>
+        <div className="btnrow"><button type="button" className="btn" onClick={clearCompare}>Listeyi temizle</button>{cols.length > 1 && <span className="hint">Renkli satırlar: programlar arasında farklı olanlar.</span>}</div>
       </div>
       <div className="cmp">
         <table>
@@ -61,6 +68,7 @@ export function ComparePage() {
           </thead>
           <tbody>
             {row("Uygunluk", c => <EligBadge s={c.check.overall} unchecked={c.check.unchecked} />)}
+            {row("THE dünya sırası", c => c.v.uni.rankings.theWorld?.rank ?? null)}
             {row("Derece", c => c.v.program.degree)}
             {row("Dil", c => c.v.program.languages.map(l => LANG_LABEL[l]).join(", "))}
             {row("Dönemler", terms)}
@@ -77,9 +85,12 @@ export function ComparePage() {
               if (!e) return null;
               return [e.ielts != null && `IELTS ${e.ielts}`, e.toefl != null && `TOEFL ${e.toefl}`, e.yds != null && `YDS ${e.yds}`].filter(Boolean).join(" / ") || e.note || null;
             })}
+            {row("İngilizce lisans (MOI)", c => (c.v.requirements.english?.moiAccepted === true ? "Kabul ediliyor" : c.v.requirements.english?.moiAccepted === false ? "Kabul edilmiyor" : null))}
             {row("GRE", c => (c.v.requirements.gre ? `${GRE_LABEL[c.v.requirements.gre.policy]}${c.v.requirements.gre.minQuant ? ` · Q ≥ ${c.v.requirements.gre.minQuant}` : ""}${c.v.requirements.gre.minVerbal ? ` · V ≥ ${c.v.requirements.gre.minVerbal}` : ""}` : null))}
             {row("Ders uyumu", c => c.v.requirements.ects?.areas.map(a => `${a.area} ${a.min}`).join(", ") || null)}
             {row("Danışman mektubu", c => (c.v.requirements.advisorLetter === "required" ? "Zorunlu" : c.v.requirements.advisorLetter === "recommended" ? "Önerilir" : null))}
+            {row("Mülakat / sınav", c => c.v.requirements.interview ?? null)}
+            {row("Başvuru yolu", c => (c.v.requirements.uniAssist ? UA_LABEL[c.v.requirements.uniAssist.mode] : c.v.requirements.portal ?? null))}
             {row("Yıllık maliyet", c => (c.cost.free ? "Ücretsiz" : c.cost.eurPerYear != null ? `${fmtAmount(Math.round(c.cost.eurPerYear), "EUR")}/yıl` : c.v.costs?.tuition.note ?? null))}
             {row("Bölgesel ücret", c => (c.v.costs?.regionalFee ? `${c.v.costs.regionalFee.region}: ${fmtMoney(c.v.costs.regionalFee.fee)}` : null))}
             {row("Burslar", c => (c.v.scholarships.length ? c.v.scholarships.map(s => s.name).join(", ") : null))}

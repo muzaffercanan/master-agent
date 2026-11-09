@@ -1,6 +1,6 @@
 import { useId, useMemo, useState, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { applyFilters, DEFAULT_FILTERS, derive, matchesSchoolTier, parseFilters, serializeFilters, type Filters } from "../lib/filters";
+import { applyFilters, DEFAULT_FILTERS, derive, isHidden, matchesSchoolTier, parseFilters, serializeFilters, type Filters } from "../lib/filters";
 import { today } from "../lib/dates";
 import { LANG_LABEL, LEVEL_LABEL, TERM_LABEL } from "../lib/text";
 import { countries, data, liveKeys, views } from "../state/data";
@@ -32,14 +32,15 @@ function FilterGroup({ title, count = 0, clear, defaultOpen = true, children }: 
 export function ProgramsPage() {
   const [sp, setSp] = useSearchParams();
   const f = useMemo(() => parseFilters(sp), [sp]);
-  const { profile, shortlist } = useStore();
+  const { profile, shortlist, hidden } = useStore();
   const [panelOpen, setPanelOpen] = useState(false);
   const T = useMemo(today, []);
 
   const derived = useMemo(() => derive(views, { profile, fx: data.fx, T }), [profile, T]);
-  const results = useMemo(() => applyFilters(derived, f, { shortlist, T }), [derived, f, shortlist, T]);
+  const results = useMemo(() => applyFilters(derived, f, { shortlist, T, hidden }), [derived, f, shortlist, T, hidden]);
+  const hiddenCount = useMemo(() => views.filter(v => isHidden(v, hidden)).length, [hidden]);
 
-  const set = (patch: Partial<Filters>) => setSp(serializeFilters({ ...f, ...patch }), { replace: true });
+  const set = (patch: Partial<Filters>) => setSp(serializeFilters({ ...f, ...patch }), { replace: true, preventScrollReset: true });
   const toggle = (k: ListKey, v: string) => set({ [k]: f[k].includes(v) ? f[k].filter(x => x !== v) : [...f[k], v] } as Partial<Filters>);
 
   // options narrow with the higher-level choices (scope → country → city → school)
@@ -60,6 +61,9 @@ export function ProgramsPage() {
   const topCount = scoped.filter(v => v.uni.topTier).length;
   const topNames = [...new Set(views.filter(v => v.uni.topTier).map(v => v.uni.short))].sort((a, b) => a.localeCompare(b, "tr")).join(", ");
   const RANKS = [100, 250, 500];
+  // with the Turkish list cut to ten schools nearly all of them carry the mark, so the chip would filter nothing
+  const trUnis = data.universities.filter(u => u.country === "tr");
+  const topUseful = f.top || trUnis.filter(u => u.topTier).length < trUnis.length * 0.8;
 
   const chips = (k: ListKey, opts: [string, ReactNode, number?][]) => (
     <div className="chips">
@@ -101,6 +105,7 @@ export function ProgramsPage() {
   if (f.top) active.push(["Seçkin Türk okulları", () => set({ top: false })]);
   if (f.rank != null) active.push([`THE ilk ${f.rank}`, () => set({ rank: null })]);
   if (f.sl) active.push(["Kısa listem", () => set({ sl: false })]);
+  if (f.hid) active.push(["Gizlediklerim dahil", () => set({ hid: false })]);
   if (f.q) active.push([`“${f.q}”`, () => set({ q: "" })]);
 
   return (
@@ -140,12 +145,12 @@ export function ProgramsPage() {
           {group(
             "Okul düzeyi",
             <>
-              <div className="chips">
+              {topUseful && <div className="chips">
                 <button type="button" className="chipbtn" aria-pressed={f.top} onClick={() => set({ top: !f.top })} disabled={!f.top && !topCount} title={topNames}>
                   Seçkin Türk okulları<span className="n">{topCount}</span>
                 </button>
-              </div>
-              <span className="hint">{topNames}</span>
+              </div>}
+              {topUseful && <span className="hint">{topNames}</span>}
               <span className="hint">THE dünya sırası</span>
               <div className="chips">
                 {RANKS.map(r => (
@@ -207,12 +212,14 @@ export function ProgramsPage() {
             undefined,
             (f.free ? 1 : 0) + (f.maxEur != null ? 1 : 0) + (f.regional ? 1 : 0) + (f.schol ? 1 : 0),
           )}
-          {group("Liste", <label className="check"><input type="checkbox" checked={f.sl} onChange={e => set({ sl: e.target.checked })} /> Yalnızca kısa listem ({liveKeys(shortlist).length})</label>, undefined, f.sl ? 1 : 0)}
+          {group("Liste", <><label className="check"><input type="checkbox" checked={f.sl} onChange={e => set({ sl: e.target.checked })} /> Yalnızca kısa listem ({liveKeys(shortlist).length})</label>
+            {hiddenCount > 0 && <label className="check"><input type="checkbox" checked={f.hid} onChange={e => set({ hid: e.target.checked })} /> Gizlediklerimi de göster ({hiddenCount})</label>}
+          </>, undefined, (f.sl ? 1 : 0) + (f.hid ? 1 : 0))}
         </aside>
 
         <section aria-label="Sonuçlar" style={{ padding: 0, border: 0 }}>
           <div className="results-bar">
-            <span className="count"><b>{results.length}</b> / {views.length} program</span>
+            <span className="count"><b>{results.length}</b> / {views.length} program{!f.hid && hiddenCount > 0 && <span className="muted"> · {hiddenCount} gizli</span>}</span>
             <div className="btnrow">
               <button type="button" className="btn sm fpanel-toggle" onClick={() => setPanelOpen(o => !o)} aria-expanded={panelOpen}>{panelOpen ? "Filtreleri gizle" : "Filtreler"}{active.length > 0 && <span className="fcount">{active.length}</span>}</button>
               <label className="small muted" htmlFor="sort">Sırala</label>
@@ -220,6 +227,8 @@ export function ProgramsPage() {
                 <option value="deadline">Yaklaşan son başvuru</option>
                 <option value="cost">Yıllık maliyet</option>
                 <option value="uni">Okul</option>
+                <option value="rank">THE dünya sırası</option>
+                <option value="elig">Profilime uygunluk</option>
                 <option value="name">Program adı</option>
               </select>
               {active.length > 0 && <button type="button" className="btn sm" onClick={() => setSp(serializeFilters({ ...DEFAULT_FILTERS, sort: f.sort }))}>Filtreleri sıfırla</button>}

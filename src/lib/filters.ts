@@ -32,17 +32,19 @@ export interface Filters {
   /** THE world rank at most this (bands count by their best position) */
   rank: number | null;
   sl: boolean;
+  /** also list what the user has hidden (ruled out) */
+  hid: boolean;
   q: string;
-  sort: "deadline" | "cost" | "name" | "uni";
+  sort: "deadline" | "cost" | "name" | "uni" | "rank" | "elig";
 }
 
 export const DEFAULT_FILTERS: Filters = {
   scope: "", country: [], city: [], uni: [], field: [], level: [], lang: [], term: [], single: false, due: null, elig: "",
-  free: false, maxEur: null, regional: "", schol: false, noAles: false, noGre: false, maxIelts: null, maxGpa: null, top: false, rank: null, sl: false, q: "", sort: "deadline",
+  free: false, maxEur: null, regional: "", schol: false, noAles: false, noGre: false, maxIelts: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
 };
 
 const LISTS = ["country", "city", "uni", "field", "level", "lang", "term"] as const;
-const BOOLS = ["single", "free", "schol", "noAles", "noGre", "top", "sl"] as const;
+const BOOLS = ["single", "free", "schol", "noAles", "noGre", "top", "sl", "hid"] as const;
 const NUMS = ["due", "maxEur", "maxIelts", "maxGpa", "rank"] as const;
 
 export function parseFilters(sp: URLSearchParams): Filters {
@@ -61,7 +63,7 @@ export function parseFilters(sp: URLSearchParams): Filters {
   f.regional = reg === "yes" || reg === "no" ? reg : "";
   f.q = sp.get("q") ?? "";
   const sort = sp.get("sort");
-  f.sort = sort === "cost" || sort === "name" || sort === "uni" ? sort : "deadline";
+  f.sort = sort === "cost" || sort === "name" || sort === "uni" || sort === "rank" || sort === "elig" ? sort : "deadline";
   return f;
 }
 
@@ -112,8 +114,17 @@ export function matchesSchoolTier(uni: Pick<University, "topTier" | "rankings">,
   return false;
 }
 
-export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: string[]; T: Date }): Derived[] {
+/** True when the user hid this program or its whole school. */
+export function isHidden(v: Pick<ProgramView, "key"> & { uni: { id: string } }, hidden: string[]): boolean {
+  return hidden.includes(v.key) || hidden.includes(`okul:${v.uni.id}`);
+}
+
+const ELIG_ORDER: Record<CheckResult["overall"], number> = { ok: 0, near: 1, unknown: 2, none: 3, na: 3, fail: 4 };
+
+export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: string[]; T: Date; hidden?: string[] }): Derived[] {
+  const hidden = ctx.hidden ?? [];
   const out = items.filter(({ view: v, next, cost, check }) => {
+    if (!f.hid && hidden.length && isHidden(v, hidden)) return false;
     if (f.scope === "tr" && v.uni.country !== "tr") return false;
     if (f.scope === "abroad" && v.uni.country === "tr") return false;
     if (f.country.length && !f.country.includes(v.uni.country)) return false;
@@ -147,11 +158,15 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     return matchesQuery(v, f.q);
   });
   const byName = (a: Derived, b: Derived) => a.view.program.name.localeCompare(b.view.program.name, "tr");
+  // THE world rank by its best position; schools outside the ranking go last
+  const worldRank = (d: Derived) => (d.view.uni.rankings.theWorld ? rankPos(d.view.uni.rankings.theWorld.rank) : undefined) ?? Infinity;
   const sorters: Record<Filters["sort"], (a: Derived, b: Derived) => number> = {
     deadline: (a, b) => (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999") || byName(a, b),
     cost: (a, b) => (a.cost.eurPerYear ?? Infinity) - (b.cost.eurPerYear ?? Infinity) || byName(a, b),
     name: byName,
     uni: (a, b) => a.view.uni.short.localeCompare(b.view.uni.short, "tr") || byName(a, b),
+    rank: (a, b) => worldRank(a) - worldRank(b) || a.view.uni.short.localeCompare(b.view.uni.short, "tr") || byName(a, b),
+    elig: (a, b) => ELIG_ORDER[a.check.overall] - ELIG_ORDER[b.check.overall] || (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999") || byName(a, b),
   };
   return out.sort(sorters[f.sort]);
 }

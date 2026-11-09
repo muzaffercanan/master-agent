@@ -1,6 +1,10 @@
 // Turkey-specific guide prose carried over from the v1 single-page report.
 import { Link } from "react-router-dom";
-import { data, views } from "../state/data";
+import { data, fundingById, views } from "../state/data";
+import { fmtMoney } from "../lib/money";
+
+// the 2210-A stipend lives in data/scholarships/tubitak-2210.json, so the guide cannot drift from it
+const tubitak = fundingById.get("tubitak-2210")?.stipend;
 
 function CsrTable() {
   const max = Math.max(...data.csr.map(r => r.a));
@@ -143,7 +147,7 @@ export function TurkeyGuide() {
           <div className="box">
             <h3>Burs ve finansman</h3>
             <ul>
-              <li><b>TÜBİTAK 2210</b> (1 Ocak 2026 tutarları): 2210-A tam burs <b className="num">16.500 TL/ay</b>. 2210-C (öncelikli alanlar, <b>yapay zekâ</b> ve yeni nesil haberleşme dahil) ve 2210-D (sanayi) <b className="num">19.000 TL/ay</b>. TÜBİTAK projesinde çalışana <b className="num">22.500 TL/ay</b>, süre 24 ay. Yılda iki çağrı var. Başvurmak için bir YL programına kayıtlı olmak (en geç 3. dönem), <b>ALES ≥80</b> ve <b>YDS ≥80</b> gerekir (2210-A).</li>
+              <li><b>TÜBİTAK 2210</b> (1 Ocak 2026 tutarları): 2210-A tam burs <b className="num">{tubitak ? fmtMoney(tubitak) : "tutar için Burslar sayfasına bak"}</b>. 2210-C (öncelikli alanlar, <b>yapay zekâ</b> ve yeni nesil haberleşme dahil) ve 2210-D (sanayi) <b className="num">19.000 TL/ay</b>. TÜBİTAK projesinde çalışana <b className="num">22.500 TL/ay</b>, süre 24 ay. Yılda iki çağrı var. Başvurmak için bir YL programına kayıtlı olmak (en geç 3. dönem), <b>ALES ≥80</b> ve <b>YDS ≥80</b> gerekir (2210-A).</li>
               <li><b>Vakıf üniversiteleri</b>: Bilkent'te kabul edilen herkese öğrenim bursu verilir. Koç'ta ücret muafiyeti, aylık burs, konut, sağlık sigortası ve seyahat desteği var. Sabancı ve Özyeğin'de ücret muafiyeti ve/veya aylık burs. TOBB ETÜ'de tam burs veya %150 özel başarı bursu.</li>
               <li><b>Sektör iş birlikleri</b>: ASELSAN Akademi kontenjanları (Hacettepe Bilgisayar 30; ASELSAN çalışanlarına yönelik), ODTÜ YZ Mühendisliği için Yandex bursu (2025), Koç KUIS AI bursu.</li>
             </ul>

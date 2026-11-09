@@ -4,7 +4,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { EMPTY_PROFILE, type Profile } from "../lib/eligibility";
 import { mergeNotes, newNote, notesDiffer, type Note } from "../lib/notes";
-import { isNewer, MAX_COMPARE, mergeUser, parseBackup, pickUser, TRACK_STATUSES, type TrackEntry, type TrackStatus, type UserData } from "../lib/userdata";
+import { hasUserData, isNewer, MAX_COMPARE, mergeUser, parseBackup, pickUser, TRACK_STATUSES, type TrackEntry, type TrackStatus, type UserData } from "../lib/userdata";
 import { iso, today } from "../lib/dates";
 
 export { MAX_COMPARE, TRACK_STATUSES, type TrackEntry, type TrackStatus };
@@ -166,10 +166,15 @@ export function StoreProvider({ children }: { children: ReactNode }) {
           if (!alive) return;
           userLoaded.current = true;
           const disk = d.state;
-          if (disk && isNewer(disk, stateRef.current)) {
+          const local = stateRef.current;
+          // data saved before the mirror existed carries no time stamp: it is real, so it is merged with
+          // the disk copy and stamped, never thrown away for looking "untouched"
+          const legacy = !local.updated && hasUserData(pickUser(local));
+          if (legacy) mut(cur => normalize({ ...(mergeUser(pickUser(cur), disk) as Partial<UserState>), notes: cur.notes }));
+          else if (disk && isNewer(disk, local)) {
             setState(cur => (isNewer(disk, cur) ? normalize({ ...(disk as Partial<UserState>), notes: cur.notes }) : cur));
             setUserSync({ state: "disk", at: nowIso() });
-          } else if (stateRef.current.updated) void pushUser(stateRef.current);
+          } else if (local.updated) void pushUser(local);
           else setUserSync({ state: "disk" });
         })
         .catch(() => alive && setUserSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local" })));
@@ -181,7 +186,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       alive = false;
       document.removeEventListener("visibilitychange", onShow);
     };
-  }, [pushNotes, pushUser]);
+  }, [pushNotes, pushUser, mut]);
 
   useEffect(() => {
     if (!loaded.current) return;

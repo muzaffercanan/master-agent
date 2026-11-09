@@ -110,7 +110,7 @@ export function NotesPage() {
   const open = (id: string | null) => {
     // leaving an untouched new note behind would only add clutter
     if (sel && sel.id !== id && !sel.title.trim() && !sel.body.trim()) deleteNote(sel.id);
-    setSp(id ? { n: id } : {}, { replace: true });
+    setSp(id ? { n: id } : {}, { replace: true, preventScrollReset: true });
   };
 
   // "/notlar?yeni=<link>" comes from the "Not ekle" button on program and school pages
@@ -120,7 +120,7 @@ export function NotesPage() {
   useEffect(() => {
     if (yeni == null || handled.current === yeni) return;
     handled.current = yeni;
-    setSp({ n: addNote(yeni || undefined) }, { replace: true });
+    setSp({ n: addNote(yeni || undefined) }, { replace: true, preventScrollReset: true });
   }, [yeni, addNote, setSp]);
 
   return (
@@ -160,7 +160,7 @@ export function NotesPage() {
         </aside>
 
         {sel ? (
-          <Editor key={sel.id} n={sel} onDone={() => setSp({}, { replace: true })} />
+          <Editor key={sel.id} n={sel} onDone={() => setSp({}, { replace: true, preventScrollReset: true })} />
         ) : (
           <div className="panel nplace">
             <p className="muted">Soldan bir not seç ya da yeni bir not başlat.</p>

@@ -8,22 +8,38 @@ import { ProgramsPage } from "./pages/Programs";
 import { UniversitiesPage } from "./pages/Universities";
 import { UniversityPage } from "./pages/University";
 import { ProgramPage } from "./pages/Program";
-import { CountriesPage, CountryPage } from "./pages/Country";
 import { CalendarPage } from "./pages/Calendar";
-import { RankingsPage } from "./pages/Rankings";
-import { BlockedAccountPage, FundedProgramPage, ScholarshipPage, ScholarshipsPage } from "./pages/Scholarships";
 import { ProfilePage } from "./pages/Profile";
 import { ComparePage } from "./pages/Compare";
 import { TrackerPage } from "./pages/Tracker";
 import { ChecklistPage } from "./pages/Checklist";
 import { NotesPage } from "./pages/Notes";
-import { QAPage } from "./pages/QA";
 import { NotFound } from "./pages/NotFound";
 import { ErrorPage } from "./pages/ErrorPage";
+// fonts ship with the app, so it reads the same without a network connection
+import "@fontsource-variable/source-serif-4/opsz.css";
+import "@fontsource/ibm-plex-sans/latin-400.css";
+import "@fontsource/ibm-plex-sans/latin-ext-400.css";
+import "@fontsource/ibm-plex-sans/latin-400-italic.css";
+import "@fontsource/ibm-plex-sans/latin-ext-400-italic.css";
+import "@fontsource/ibm-plex-sans/latin-500.css";
+import "@fontsource/ibm-plex-sans/latin-ext-500.css";
+import "@fontsource/ibm-plex-sans/latin-600.css";
+import "@fontsource/ibm-plex-sans/latin-ext-600.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-ext-400.css";
+import "@fontsource/ibm-plex-mono/latin-500.css";
+import "@fontsource/ibm-plex-mono/latin-ext-500.css";
+import "@fontsource/ibm-plex-mono/latin-600.css";
+import "@fontsource/ibm-plex-mono/latin-ext-600.css";
 import "./styles/base.css";
 import "./styles/app.css";
 
-// Hash routing works for local files, static hosting and single-file publishing alike.
+// The long, text-heavy pages load on first visit instead of with the app.
+const scholarships = () => import("./pages/Scholarships");
+const country = () => import("./pages/Country");
+
+// Hash routing works for local files and static hosting alike.
 const router = createHashRouter([
   {
     element: <Layout />,
@@ -34,20 +50,22 @@ const router = createHashRouter([
       { path: "/okullar", element: <UniversitiesPage /> },
       { path: "/okul/:id", element: <UniversityPage /> },
       { path: "/program/:uni/:prog", element: <ProgramPage /> },
-      { path: "/ulkeler", element: <CountriesPage /> },
-      { path: "/ulke/:code", element: <CountryPage /> },
-      { path: "/burslar", element: <ScholarshipsPage /> },
-      { path: "/burslar/bloke-hesap", element: <BlockedAccountPage /> },
-      { path: "/burs/:id", element: <ScholarshipPage /> },
-      { path: "/burs/:id/:prog", element: <FundedProgramPage /> },
+      { path: "/ulkeler", lazy: () => country().then(m => ({ Component: m.CountriesPage })) },
+      { path: "/ulke/:code", lazy: () => country().then(m => ({ Component: m.CountryPage })) },
+      { path: "/burslar", lazy: () => scholarships().then(m => ({ Component: m.ScholarshipsPage })) },
+      { path: "/burslar/bloke-hesap", lazy: () => scholarships().then(m => ({ Component: m.BlockedAccountPage })) },
+      { path: "/burs/:id", lazy: () => scholarships().then(m => ({ Component: m.ScholarshipPage })) },
+      { path: "/burs/:id/:prog", lazy: () => scholarships().then(m => ({ Component: m.FundedProgramPage })) },
       { path: "/takvim", element: <CalendarPage /> },
-      { path: "/rankingler", element: <RankingsPage /> },
+      { path: "/rankingler", lazy: () => import("./pages/Rankings").then(m => ({ Component: m.RankingsPage })) },
       { path: "/profil", element: <ProfilePage /> },
       { path: "/karsilastir", element: <ComparePage /> },
       { path: "/takip", element: <TrackerPage /> },
       { path: "/yapilacaklar", element: <ChecklistPage /> },
       { path: "/notlar", element: <NotesPage /> },
-      { path: "/soru-cevap", element: <QAPage /> },
+      { path: "/soru-cevap", lazy: () => import("./pages/QA").then(m => ({ Component: m.QAPage })) },
+      { path: "/ara", lazy: () => import("./pages/Search").then(m => ({ Component: m.SearchPage })) },
+      { path: "/dogrulanacaklar", lazy: () => import("./pages/Unverified").then(m => ({ Component: m.UnverifiedPage })) },
       { path: "*", element: <NotFound /> },
     ],
   },
