@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { countries, data, views } from "../state/data";
-import { norm, TYPE_LABEL } from "../lib/text";
+import { fold, TYPE_LABEL } from "../lib/text";
 import { UA_LABEL, UA_SHORT, uniAssistSummary } from "../lib/apply";
 import type { Intake, University } from "../schema";
 import { Flag, StaleBadge, TermTags, UaBadge, WorldRank } from "../components/bits";
@@ -36,7 +36,7 @@ export function UniversitiesPage() {
   const list = useMemo(
     () =>
       data.universities
-        .filter(u => (!c || u.country === c) && (!q || norm(`${u.name} ${u.short} ${u.city} ${u.region ?? ""}`).includes(norm(q))))
+        .filter(u => (!c || u.country === c) && (!q || fold(`${u.name} ${u.short} ${u.city} ${u.region ?? ""}`).includes(fold(q))))
         .sort((a, b) => a.city.localeCompare(b.city, "tr") || a.short.localeCompare(b.short, "tr")),
     [c, q],
   );

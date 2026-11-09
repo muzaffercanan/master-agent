@@ -7,7 +7,7 @@ import { yearlyCost } from "../lib/cost";
 import { nextDeadline, offeredTerms } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
 import { fmtAmount, fmtMoney } from "../lib/money";
-import { LANG_LABEL, TERM_LABEL } from "../lib/text";
+import { GRE_LABEL, LANG_LABEL, TERM_LABEL } from "../lib/text";
 import { EligBadge, Flag } from "../components/bits";
 
 export function ComparePage() {
@@ -16,7 +16,7 @@ export function ComparePage() {
   const cols = compare
     .map(k => viewByKey.get(k))
     .filter((v): v is NonNullable<typeof v> => !!v)
-    .map(v => ({ v, check: checkRequirements(v.requirements, profile, v.country), cost: yearlyCost(v, data.fx, profile.nonEU), next: nextDeadline(v.intakes, T) }));
+    .map(v => ({ v, check: checkRequirements(v.requirements, profile, v.country), cost: yearlyCost(v, data.fx, profile.nonEU), next: nextDeadline(v.intakes, T, profile.nonEU) }));
 
   if (!cols.length)
     return (
@@ -60,7 +60,7 @@ export function ComparePage() {
             </tr>
           </thead>
           <tbody>
-            {row("Uygunluk", c => <EligBadge s={c.check.overall} />)}
+            {row("Uygunluk", c => <EligBadge s={c.check.overall} unchecked={c.check.unchecked} />)}
             {row("Derece", c => c.v.program.degree)}
             {row("Dil", c => c.v.program.languages.map(l => LANG_LABEL[l]).join(", "))}
             {row("Dönemler", terms)}
@@ -77,7 +77,7 @@ export function ComparePage() {
               if (!e) return null;
               return [e.ielts != null && `IELTS ${e.ielts}`, e.toefl != null && `TOEFL ${e.toefl}`, e.yds != null && `YDS ${e.yds}`].filter(Boolean).join(" / ") || e.note || null;
             })}
-            {row("GRE", c => (c.v.requirements.gre ? `${c.v.requirements.gre.policy}${c.v.requirements.gre.minQuant ? ` · Q ≥ ${c.v.requirements.gre.minQuant}` : ""}${c.v.requirements.gre.minVerbal ? ` · V ≥ ${c.v.requirements.gre.minVerbal}` : ""}` : null))}
+            {row("GRE", c => (c.v.requirements.gre ? `${GRE_LABEL[c.v.requirements.gre.policy]}${c.v.requirements.gre.minQuant ? ` · Q ≥ ${c.v.requirements.gre.minQuant}` : ""}${c.v.requirements.gre.minVerbal ? ` · V ≥ ${c.v.requirements.gre.minVerbal}` : ""}` : null))}
             {row("Ders uyumu", c => c.v.requirements.ects?.areas.map(a => `${a.area} ${a.min}`).join(", ") || null)}
             {row("Danışman mektubu", c => (c.v.requirements.advisorLetter === "required" ? "Zorunlu" : c.v.requirements.advisorLetter === "recommended" ? "Önerilir" : null))}
             {row("Yıllık maliyet", c => (c.cost.free ? "Ücretsiz" : c.cost.eurPerYear != null ? `${fmtAmount(Math.round(c.cost.eurPerYear), "EUR")}/yıl` : c.v.costs?.tuition.note ?? null))}

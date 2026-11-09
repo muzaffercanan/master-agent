@@ -4,7 +4,7 @@ import { checkRequirements, minAles, type CheckResult, type Profile } from "./el
 import { yearlyCost, type CostSummary } from "./cost";
 import { nextDeadline, offeredTerms, singleTermOnly, type NextDate, type ProgramView } from "./programs";
 import { daysBetween, parseD } from "./dates";
-import { norm } from "./text";
+import { fold } from "./text";
 import { rankPos } from "./rank";
 
 export interface Filters {
@@ -88,7 +88,7 @@ export interface Derived {
 export function derive(views: ProgramView[], ctx: { profile: Profile; fx: Fx; T: Date }): Derived[] {
   return views.map(view => ({
     view,
-    next: nextDeadline(view.intakes, ctx.T),
+    next: nextDeadline(view.intakes, ctx.T, ctx.profile.nonEU),
     cost: yearlyCost(view, ctx.fx, ctx.profile.nonEU),
     check: checkRequirements(view.requirements, ctx.profile, view.country),
   }));
@@ -96,8 +96,8 @@ export function derive(views: ProgramView[], ctx: { profile: Profile; fx: Fx; T:
 
 export function matchesQuery(v: ProgramView, q: string): boolean {
   if (!q) return true;
-  const n = norm(q);
-  const hay = [v.program.name, v.program.degree, v.program.notes ?? "", v.uni.name, v.uni.short, v.uni.city, v.uni.region ?? "", v.country.name, ...v.uni.people].map(norm).join(" | ");
+  const n = fold(q);
+  const hay = [v.program.name, v.program.degree, v.program.notes ?? "", v.uni.name, v.uni.short, v.uni.city, v.uni.region ?? "", v.country.name, ...v.uni.people].map(fold).join(" | ");
   return n.split(/\s+/).every(t => hay.includes(t));
 }
 
@@ -132,7 +132,7 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     }
     if (f.elig === "ok" && check.overall !== "ok") return false;
     if (f.elig === "okNear" && check.overall !== "ok" && check.overall !== "near") return false;
-    if (f.free && !cost.free) return false;
+    if (f.free && !cost.tuitionFree) return false;
     if (f.maxEur != null && (cost.eurPerYear == null || cost.eurPerYear > f.maxEur)) return false;
     if (f.regional === "yes" && !cost.hasRegionalFee) return false;
     if (f.regional === "no" && cost.hasRegionalFee) return false;

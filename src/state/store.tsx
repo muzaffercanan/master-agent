@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { EMPTY_PROFILE, type Profile } from "../lib/eligibility";
 import { mergeNotes, newNote, notesDiffer, type Note } from "../lib/notes";
+import { iso, today } from "../lib/dates";
 
 export const TRACK_STATUSES = ["araştırılıyor", "hazırlanıyor", "başvuruldu", "mülakat", "kabul", "ret", "vazgeçildi"] as const;
 export type TrackStatus = (typeof TRACK_STATUSES)[number];
@@ -140,7 +141,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const setTrack = useCallback((key: string, patch: Partial<TrackEntry>) => {
     setState(s => {
       const prev = s.tracker[key] ?? { status: "araştırılıyor" as TrackStatus, docs: {}, notes: "", updated: "" };
-      return { ...s, tracker: { ...s.tracker, [key]: { ...prev, ...patch, updated: new Date().toISOString().slice(0, 10) } } };
+      return { ...s, tracker: { ...s.tracker, [key]: { ...prev, ...patch, updated: iso(today()) } } };
     });
   }, []);
 

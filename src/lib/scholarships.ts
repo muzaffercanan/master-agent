@@ -4,7 +4,7 @@ import type { FundedProgram, Funding, FundingCall, FundingCategory, Fx, Money } 
 import { checkRequirements, type CheckResult, type Profile } from "./eligibility";
 import { parseD } from "./dates";
 import { convert } from "./money";
-import { norm } from "./text";
+import { fold } from "./text";
 
 export const CATEGORY_ORDER: FundingCategory[] = ["eu", "de", "it", "tr", "other"];
 export const CATEGORY_LABEL: Record<FundingCategory, { name: string; desc: string }> = {
@@ -133,8 +133,8 @@ export function matchFunding(f: Funding, ff: FundingFilters, T: Date): boolean {
   if (ff.tr && f.turkish === "no") return false;
   if (ff.open && !nextCall(f, T)) return false;
   if (ff.q) {
-    const hay = norm([f.name, f.provider, f.summary, ...f.programs.flatMap(p => [p.name, p.short, p.partners])].join(" "));
-    if (!norm(ff.q).split(/\s+/).every(w => hay.includes(w))) return false;
+    const hay = fold([f.name, f.provider, f.summary, ...f.programs.flatMap(p => [p.name, p.short, p.partners])].join(" "));
+    if (!fold(ff.q).split(/\s+/).every(w => hay.includes(w))) return false;
   }
   return true;
 }

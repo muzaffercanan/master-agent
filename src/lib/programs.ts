@@ -2,6 +2,8 @@
 // scholarships resolved, so pages and filters work on one uniform shape.
 import type { Dataset } from "../data/dataset";
 import type { Costs, Country, Intake, Program, Requirements, Round, Scholarship, Term, University } from "../schema";
+
+type Audience = Round["audience"];
 import { parseD } from "./dates";
 
 export interface ProgramView {
@@ -59,12 +61,21 @@ export interface NextDate {
   round: Round;
 }
 
-/** The next relevant date: the soonest deadline that has not passed (or an opening date when no deadline is known). */
-export function nextDeadline(intakes: Intake[], T: Date): NextDate | null {
+/** Whether a round or fee meant for `a` concerns the applicant (Turkish citizens are the non-EU case). */
+export function audienceApplies(a: Audience, nonEU: boolean): boolean {
+  return a === "all" || (nonEU ? a === "non-eu" || a === "tr" : a === "eu");
+}
+
+/**
+ * The next relevant date: the soonest deadline that has not passed (or an opening date when no deadline is known).
+ * With `nonEU` given, rounds for the other group of applicants are skipped.
+ */
+export function nextDeadline(intakes: Intake[], T: Date, nonEU?: boolean): NextDate | null {
   let best: NextDate | null = null;
   for (const intake of intakes) {
     if (intake.offered === "no") continue;
     for (const round of intake.rounds) {
+      if (nonEU != null && !audienceApplies(round.audience, nonEU)) continue;
       const cand: NextDate | null = round.deadline
         ? { date: round.deadline, kind: "deadline", intake, round }
         : round.open

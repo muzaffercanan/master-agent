@@ -18,12 +18,12 @@ export function docsFor(v: ProgramView): string[] {
 }
 
 function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
-  const { setTrack, removeTrack } = useStore();
+  const { setTrack, removeTrack, profile } = useStore();
   const v = viewByKey.get(k);
   if (!v) return null;
   const docs = docsFor(v);
   const done = docs.filter(d => e.docs[d]).length;
-  const next = nextDeadline(v.intakes, today());
+  const next = nextDeadline(v.intakes, today(), profile.nonEU);
   return (
     <div className="panel trow">
       <div>
@@ -55,8 +55,10 @@ function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
 }
 
 export function TrackerPage() {
-  const { tracker } = useStore();
-  const entries = Object.entries(tracker);
+  const { tracker, removeTrack } = useStore();
+  const entries = Object.entries(tracker).filter(([k]) => viewByKey.has(k));
+  // programs deleted from the data keep their status and notes here instead of vanishing
+  const orphans = Object.entries(tracker).filter(([k]) => !viewByKey.has(k));
   return (
     <>
       <div className="page-head">
@@ -64,7 +66,7 @@ export function TrackerPage() {
         <h1>Takip</h1>
         <p className="lede">Her program için durum, belge kontrol listesi ve notlar. Belge listesi programın şartlarından otomatik çıkarılır.</p>
       </div>
-      {!entries.length && <div className="empty">Takipte program yok. Bir programın sayfasında ya da listede "Takibe al" düğmesine bas.</div>}
+      {!entries.length && !orphans.length && <div className="empty">Takipte program yok. Bir programın sayfasında ya da listede "Takibe al" düğmesine bas.</div>}
       {TRACK_STATUSES.map(s => {
         const list = entries.filter(([, e]) => e.status === s);
         if (!list.length) return null;
@@ -75,6 +77,24 @@ export function TrackerPage() {
           </div>
         );
       })}
+      {orphans.length > 0 && (
+        <div style={{ display: "grid", gap: 10 }}>
+          <div className="city-title"><h3>Atlastan kaldırılan programlar</h3><span className="eyebrow">{orphans.length}</span></div>
+          <p className="hint">Bu programlar artık veride yok. Durumun ve notların silinmedi; işin bittiyse takipten çıkar.</p>
+          <div className="kanban">
+            {orphans.map(([k, e]) => (
+              <div key={k} className="panel trow">
+                <div>
+                  <b>{k}</b>
+                  <div className="small muted">{e.status}{e.updated ? ` · güncelleme ${fmt(e.updated)}` : ""}</div>
+                </div>
+                {e.notes && <p className="small" style={{ whiteSpace: "pre-wrap" }}>{e.notes}</p>}
+                <div className="btnrow"><button type="button" className="btn sm" onClick={() => removeTrack(k)}>Takipten çıkar</button></div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </>
   );
 }

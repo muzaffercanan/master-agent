@@ -4,6 +4,7 @@ import { countries, countryByCode, data, views } from "../state/data";
 import type { RankingSource, RankingTable } from "../schema";
 import { mergeTables, rankingRows, rankPos, rankTier, sortRankingRows } from "../lib/rank";
 import { fmt } from "../lib/dates";
+import { fold } from "../lib/text";
 import { Flag, UaBadge } from "../components/bits";
 import { memberSign, UA_LABEL, UA_SHORT, uniAssistSummary } from "../lib/apply";
 
@@ -61,10 +62,10 @@ function RankTable({ table, countryOf }: { table: RankingTable; countryOf?: Map<
   const sortId = sp.get("s");
   const sortIdx = sources.findIndex(s => s.id === sortId);
   const by = sortIdx >= 0 ? sortIdx : "median";
-  const needle = q.trim().toLocaleLowerCase("tr");
+  const needle = fold(q.trim());
   const rows = sortRankingRows(
     rankingRows(table, sources.map(s => s.id)).filter(
-      r => (!atlas || r.entry.uni) && (!needle || `${r.entry.short} ${r.entry.name} ${r.entry.city}`.toLocaleLowerCase("tr").includes(needle)),
+      r => (!atlas || r.entry.uni) && (!needle || fold(`${r.entry.short} ${r.entry.name} ${r.entry.city}`).includes(needle)),
     ),
     by,
   );

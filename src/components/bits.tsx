@@ -31,9 +31,11 @@ const ELIG_TEXT: Record<CheckStatus | "none", string> = {
   na: "Şart yok",
   none: "Şart verisi yok",
 };
-export function EligBadge({ s, short }: { s: CheckStatus | "none"; short?: boolean }) {
-  const t = short && s === "ok" ? "Uygun" : ELIG_TEXT[s];
-  return <span className={`elig ${s}`}>{t}</span>;
+/** `unchecked`: requirements that could not be compared with the profile; an "ok" then covers only the rest. */
+export function EligBadge({ s, short, unchecked }: { s: CheckStatus | "none"; short?: boolean; unchecked?: string[] }) {
+  const partial = s === "ok" && !!unchecked?.length;
+  const t = partial ? (short ? "Uygun (kısmi)" : "Kontrol edilen şartlar uygun") : short && s === "ok" ? "Uygun" : ELIG_TEXT[s];
+  return <span className={`elig ${s}`} title={partial ? `Karşılaştırılamayan şartlar: ${unchecked!.join(", ")}` : undefined}>{t}</span>;
 }
 
 export function TermTags({ intakes, labels }: { intakes: Intake[]; labels?: Record<string, { name: string }> }) {

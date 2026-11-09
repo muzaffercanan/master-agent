@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { applyFilters, DEFAULT_FILTERS, derive, matchesSchoolTier, parseFilters, serializeFilters, type Filters } from "../lib/filters";
 import { today } from "../lib/dates";
 import { LANG_LABEL, LEVEL_LABEL, TERM_LABEL } from "../lib/text";
-import { countries, data, views } from "../state/data";
+import { countries, data, liveKeys, views } from "../state/data";
 import { useStore } from "../state/store";
 import { ProgramRow } from "../components/ProgramRow";
 import { Flag } from "../components/bits";
@@ -90,7 +90,7 @@ export function ProgramsPage() {
   if (f.single) active.push(["Tek dönem alanlar", () => set({ single: false })]);
   if (f.due != null) active.push([`${f.due} gün içinde son başvuru`, () => set({ due: null })]);
   if (f.elig) active.push([f.elig === "ok" ? "Profilime uyanlar" : "Uyan + sınırda", () => set({ elig: "" })]);
-  if (f.free) active.push(["Ücretsiz", () => set({ free: false })]);
+  if (f.free) active.push(["Öğrenim ücreti yok", () => set({ free: false })]);
   if (f.maxEur != null) active.push([`≤ €${f.maxEur}/yıl`, () => set({ maxEur: null })]);
   if (f.regional) active.push([f.regional === "yes" ? "Bölgesel ücret var" : "Bölgesel ücret yok", () => set({ regional: "" })]);
   if (f.schol) active.push(["Burs var", () => set({ schol: false })]);
@@ -195,7 +195,8 @@ export function ProgramsPage() {
           {group(
             "Ücret ve burs",
             <>
-              <label className="check"><input type="checkbox" checked={f.free} onChange={e => set({ free: e.target.checked })} /> Ücretsiz</label>
+              <label className="check"><input type="checkbox" checked={f.free} onChange={e => set({ free: e.target.checked })} /> Öğrenim ücreti yok</label>
+              <span className="hint">Dönem katkı payı veya bölgesel ücret yine olabilir; toplam için alttaki sınırı kullan.</span>
               <label className="subfield"><span className="hint">Yıllık toplam en fazla (€, ücret + dönem + bölgesel)</span>{num("maxEur", "örn. 3000", 100)}</label>
               <div className="chips">
                 <button type="button" className="chipbtn" aria-pressed={f.regional === "no"} onClick={() => set({ regional: f.regional === "no" ? "" : "no" })}>Bölgesel ücret yok</button>
@@ -206,7 +207,7 @@ export function ProgramsPage() {
             undefined,
             (f.free ? 1 : 0) + (f.maxEur != null ? 1 : 0) + (f.regional ? 1 : 0) + (f.schol ? 1 : 0),
           )}
-          {group("Liste", <label className="check"><input type="checkbox" checked={f.sl} onChange={e => set({ sl: e.target.checked })} /> Yalnızca kısa listem ({shortlist.length})</label>, undefined, f.sl ? 1 : 0)}
+          {group("Liste", <label className="check"><input type="checkbox" checked={f.sl} onChange={e => set({ sl: e.target.checked })} /> Yalnızca kısa listem ({liveKeys(shortlist).length})</label>, undefined, f.sl ? 1 : 0)}
         </aside>
 
         <section aria-label="Sonuçlar" style={{ padding: 0, border: 0 }}>

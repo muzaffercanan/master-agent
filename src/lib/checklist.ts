@@ -2,7 +2,7 @@
 // the user's shortlist, profile and country data.
 import type { Checklist, ChecklistItem, Country, Funding, HintKind } from "../schema";
 import type { Profile } from "./eligibility";
-import { bavarian, minAles } from "./eligibility";
+import { bavarian, checkRequirements, minAles } from "./eligibility";
 import { nextDeadline, type ProgramView } from "./programs";
 import { fmt, iso, parseD } from "./dates";
 import { fmtAmount, fmtMoney } from "./money";
@@ -76,7 +76,7 @@ export function checklistHint(kind: HintKind, codes: string[], ctx: HintCtx): Hi
     case "shortlist": {
       if (!vs.length) return none;
       const next = vs
-        .map(v => ({ v, n: nextDeadline(v.intakes, ctx.T) }))
+        .map(v => ({ v, n: nextDeadline(v.intakes, ctx.T, ctx.profile.nonEU) }))
         .filter((x): x is { v: ProgramView; n: NonNullable<typeof x.n> } => !!x.n)
         .sort((a, b) => a.n.date.localeCompare(b.n.date))[0];
       const lines: HintLine[] = [{ text: `Kısa listende ${where(codes)}${vs.length} program var.`, tone: "ok" }];
@@ -100,7 +100,7 @@ export function checklistHint(kind: HintKind, codes: string[], ctx: HintCtx): Hi
       for (const e of upcoming) lines.push({ text: `${e.t}: ${e.e ? `${fmt(e.s)} – ${fmt(e.e)}` : fmt(e.s)}${e.k === "tahmin" ? " (tahmin)" : ""}`, tone: "near" });
       const needs = vs
         .filter(v => v.requirements.ales?.min != null && !v.requirements.ales.notRequired)
-        .map(v => minAles(v.requirements.ales!.min!, ctx.profile.gpa))
+        .map(v => minAles(v.requirements.ales!.min!, ctx.profile.gpaScale === 4 ? ctx.profile.gpa : undefined))
         .filter((x): x is number => x != null);
       if (needs.length) lines.push(scoreLine("ALES", Math.max(...needs), ctx.profile.ales));
       else if (!vs.length) lines.push(...none);
@@ -111,7 +111,11 @@ export function checklistHint(kind: HintKind, codes: string[], ctx: HintCtx): Hi
       const req = vs.filter(v => v.requirements.gre?.policy === "required");
       const rec = vs.filter(v => v.requirements.gre?.policy === "recommended");
       const lines: HintLine[] = [];
-      if (req.length) lines.push({ text: `Zorunlu: ${list(req)}.`, tone: ctx.profile.greQ ? "ok" : "bad" });
+      if (req.length) {
+        // green only when the scores in the profile clear every program that requires the GRE
+        const st = req.map(v => checkRequirements({ gre: v.requirements.gre }, ctx.profile).overall);
+        lines.push({ text: `Zorunlu: ${list(req)}.`, tone: st.every(s => s === "ok") ? "ok" : st.includes("fail") || st.includes("unknown") ? "bad" : "near" });
+      }
       if (rec.length) lines.push({ text: `Önerilen: ${list(rec)}.`, tone: "near" });
       return lines.length ? lines : [{ text: "Kısa listendeki programların hiçbiri GRE istemiyor.", tone: "ok" }];
     }

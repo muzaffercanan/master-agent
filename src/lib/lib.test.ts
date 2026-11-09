@@ -3,7 +3,7 @@ import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
 import { bavarian, checkRequirements, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
-import { nextDeadline, singleTermOnly } from "./programs";
+import { audienceApplies, nextDeadline, singleTermOnly } from "./programs";
 import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
@@ -12,7 +12,9 @@ import { median, mergeTables, rankingRows, rankTier, rankValue, sortRankingRows,
 import { DEFAULT_FILTERS, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
 import { scholarshipEvents } from "./calendar";
-import { locative, norm } from "./text";
+import { fold, locative, norm } from "./text";
+import { matchesQuery } from "./filters";
+import { parseDataset } from "../data/dataset";
 import { fmtMoney } from "./money";
 import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
@@ -71,8 +73,15 @@ describe("checkRequirements", () => {
     expect(checkRequirements(aw, { ...EMPTY_PROFILE, greQ: 160, greV: 150, greAW: 3.0 }).overall).toBe("near");
     expect(checkRequirements(aw, { ...EMPTY_PROFILE, greQ: 160, greV: 150, greAW: 2.5 }).overall).toBe("fail");
   });
-  it("not-required ALES does not affect the result", () => {
-    expect(checkRequirements({ ales: { notRequired: true } }, EMPTY_PROFILE).overall).toBe("ok");
+  it("not-required ALES alone gives no verdict, and does not spoil one", () => {
+    expect(checkRequirements({ ales: { notRequired: true } }, EMPTY_PROFILE).overall).toBe("none");
+    expect(checkRequirements({ ales: { notRequired: true }, gpa: { min: 2.5, scale: 4 as const } }, { ...EMPTY_PROFILE, gpa: 2.75 }).overall).toBe("ok");
+  });
+  it("lists requirements that exist only as text", () => {
+    const r = checkRequirements({ gpa: { min: 2.5, scale: 4 as const }, english: { note: "B2" }, ects: { areas: [], note: "CS lisansı" }, workExperience: "1 yıl" }, { ...EMPTY_PROFILE, gpa: 2.75 });
+    expect(r.overall).toBe("ok");
+    expect(r.unchecked).toEqual(["İngilizce", "Ders uyumu", "İş deneyimi"]);
+    expect(checkRequirements({ english: { ielts: 6.5 } }, EMPTY_PROFILE).unchecked).toEqual([]);
   });
 });
 
@@ -84,6 +93,14 @@ describe("intakes", () => {
   ];
   it("next deadline skips past rounds and closed terms", () => {
     expect(nextDeadline(intakes, T)?.date).toBe("2027-05-31");
+  });
+  it("skips rounds meant for the other group of applicants", () => {
+    const two: Intake[] = [{ term: "winter", cycle: "2027-28", offered: "yes", status: "kesin", rounds: [{ name: "AB", deadline: "2027-07-15", audience: "eu" }, { name: "AB dışı", deadline: "2027-05-31", audience: "non-eu" }, { name: "erken", deadline: "2027-08-01", audience: "all" }] }];
+    expect(nextDeadline(two, T, true)?.date).toBe("2027-05-31");
+    expect(nextDeadline(two, T, false)?.date).toBe("2027-07-15");
+    expect(nextDeadline(two, T)?.date).toBe("2027-05-31");
+    expect(audienceApplies("tr", true)).toBe(true);
+    expect(audienceApplies("tr", false)).toBe(false);
   });
   it("detects winter-only programs", () => {
     expect(singleTermOnly(intakes)).toBe(true);
@@ -109,6 +126,23 @@ describe("yearlyCost", () => {
     const euOnly = view({ tuition: { kind: "free" }, regionalFee: { region: "BW", fee: { amount: 1500, currency: "EUR", per: "semester" }, appliesTo: "non-eu", status: "kesin" } });
     expect(yearlyCost(euOnly, fx, false).eurPerYear).toBe(0);
   });
+  it("tells tuition-free from costing nothing", () => {
+    const de = yearlyCost(view({ tuition: { kind: "free" }, semesterFee: { amount: 150, currency: "EUR", per: "semester" } }), fx, true);
+    expect(de.tuitionFree).toBe(true);
+    expect(de.free).toBe(false);
+    expect(yearlyCost(view({ tuition: { kind: "free" } }), fx, true).free).toBe(true);
+    expect(yearlyCost(view({ tuition: { kind: "paid", fee: { amount: 1, currency: "EUR", per: "year" } } }), fx, true).tuitionFree).toBe(false);
+  });
+  it("applies an EU-only regional fee to EU applicants only", () => {
+    const v = view({ tuition: { kind: "free" }, regionalFee: { region: "X", fee: { amount: 100, currency: "EUR", per: "year" }, appliesTo: "eu", status: "kesin" } });
+    expect(yearlyCost(v, fx, false).eurPerYear).toBe(100);
+    expect(yearlyCost(v, fx, true).eurPerYear).toBe(0);
+  });
+  it("spreads a whole-program fee over the program's length", () => {
+    const costs = { tuition: { kind: "paid" as const, fee: { amount: 8000, currency: "EUR" as const, per: "total" as const } } };
+    expect(yearlyCost({ costs, program: { durationSemesters: 4 } } as ProgramView, fx, true).eurPerYear).toBe(4000);
+    expect(yearlyCost(view(costs), fx, true).eurPerYear).toBeNull();
+  });
   it("converts TRY and returns null for unknown tuition", () => {
     expect(yearlyCost(view({ tuition: { kind: "paid", fee: { amount: 100000, currency: "TRY", per: "year" } } }), fx, true).eurPerYear).toBe(2000);
     expect(yearlyCost(view({ tuition: { kind: "varies" } }), fx, true).eurPerYear).toBeNull();
@@ -121,6 +155,13 @@ describe("countdown & ics", () => {
     expect(countdown("2026-10-01", "2026-10-20", T).past).toBe(true);
     expect(countdown(undefined, "2026-11-27", T).text).toBe("34 gün kaldı");
     expect(countdown("2026-11-10", "2027-01-26", T).text).toBe("17 gün sonra açılıyor");
+  });
+  it("ics folds long lines at 75 octets without splitting a character", () => {
+    const s = buildIcs([{ uid: "a", start: "2026-11-27", title: "ş".repeat(60) }], new Date("2026-10-24T00:00:00Z"));
+    const lines = s.split("\r\n");
+    expect(Math.max(...lines.map(l => new TextEncoder().encode(l).length))).toBeLessThanOrEqual(75);
+    expect(lines.filter(l => l.startsWith(" ")).length).toBe(1);
+    expect(s.replace(/\r\n /g, "")).toContain("SUMMARY:" + "ş".repeat(60));
   });
   it("ics uses exclusive end dates and escapes text", () => {
     const s = buildIcs([{ uid: "a", start: "2026-11-27", title: "Sabancı, bahar" }], new Date("2026-10-24T00:00:00Z"));
@@ -364,6 +405,18 @@ describe("application checklist", () => {
     expect(checklistHint("english", ["de", "tr"], ctx(sl, { ...EMPTY_PROFILE, ielts: 7 }))[0].tone).toBe("bad");
     expect(checklistHint("english", ["de"], ctx(sl))[0].tone).toBe("na");
   });
+  it("ignores a 100-point GPA when reading 4-point ALES tiers", () => {
+    const sl = [pv("tr", { ales: { min: { default: 80, tiers: [{ gpa: 2.75, ales: 80 }, { gpa: 2.6, ales: 85 }] } } })];
+    const h = checklistHint("ales", ["tr"], ctx(sl, { ...EMPTY_PROFILE, gpa: 85, gpaScale: 100, ales: 82 }));
+    expect(h[h.length - 1].text).toContain("En yüksek ALES şartı 80");
+  });
+  it("marks a required GRE green only when the scores clear it", () => {
+    const sl = [pv("de", { gre: { policy: "required", minQuant: 162 } })];
+    expect(checklistHint("gre", ["de"], ctx(sl, { ...EMPTY_PROFILE, greQ: 150 }))[0].tone).toBe("bad");
+    expect(checklistHint("gre", ["de"], ctx(sl, { ...EMPTY_PROFILE, greQ: 160 }))[0].tone).toBe("near");
+    expect(checklistHint("gre", ["de"], ctx(sl, { ...EMPTY_PROFILE, greQ: 165 }))[0].tone).toBe("ok");
+    expect(checklistHint("gre", ["de"], ctx(sl))[0].tone).toBe("bad");
+  });
   it("applies GPA tiers to the ALES bar", () => {
     const sl = [pv("tr", { ales: { min: { default: 80, tiers: [{ gpa: 2.75, ales: 80 }, { gpa: 2.6, ales: 85 }] } } })];
     expect(checklistHint("ales", ["tr"], ctx(sl, { ...EMPTY_PROFILE, gpa: 2.65, ales: 82 }))[0]).toEqual({ text: "En yüksek ALES şartı 85; seninki 82, 3 eksik.", tone: "bad" });
@@ -487,5 +540,35 @@ describe("to-do page: first phase to open", () => {
     expect(firstOpenPhase(items, phases, {})).toBe("exam");
     expect(firstOpenPhase(items, phases, { a: true })).toBe("docs");
     expect(firstOpenPhase(items, phases, { a: true, b: true, c: true })).toBeUndefined();
+  });
+});
+
+describe("search folding", () => {
+  it("ignores accents and the dotless ı", () => {
+    expect(fold("Münih")).toBe("munih");
+    expect(fold("IŞIK Öğrenci")).toBe("isik ogrenci");
+    const v = { program: { name: "Informatik", degree: "MSc" }, uni: { name: "LMU München", short: "LMU", city: "Münih", people: [] }, country: { name: "Almanya" } } as unknown as ProgramView;
+    expect(matchesQuery(v, "munih lmu")).toBe(true);
+    expect(matchesQuery(v, "berlin")).toBe(false);
+  });
+});
+
+describe("dataset warnings", () => {
+  it("warns when a program override drops the school's defaults", () => {
+    const uni = {
+      id: "x", country: "tr", name: "X", short: "X", city: "A", type: "state", languages: ["tr"], verifiedAt: "2026-11-01",
+      requirements: { english: { ielts: 6.5, moiAccepted: true } },
+      costs: { tuition: { kind: "free" }, semesterFee: { amount: 100, currency: "EUR", per: "semester" } },
+      programs: [
+        { id: "a", name: "A", degree: "MSc", levels: ["master"], fields: ["core"], languages: ["en"], requirements: { english: { toefl: 80 } }, costs: { tuition: { kind: "free" } } },
+        { id: "b", name: "B", degree: "MSc", levels: ["master"], fields: ["core"], languages: ["en"] },
+      ],
+    };
+    const country = { code: "tr", name: "Türkiye", flag: "TR", currency: "TRY", terms: {}, summary: "", verifiedAt: "2026-11-01" };
+    const r = parseDataset({ countries: [{ file: "countries/tr.json", json: country }], universities: [{ file: "universities/tr/x.json", json: uni }], fields: { core: { n: "", d: "", note: "" } }, fx: { date: "2026-11-01", source: "", perEUR: { EUR: 1 } }, csr: [] });
+    expect(r.errors).toEqual([]);
+    expect(r.warnings).toHaveLength(2);
+    expect(r.warnings[0]).toContain("semesterFee");
+    expect(r.warnings[1]).toContain("ielts, moiAccepted");
   });
 });

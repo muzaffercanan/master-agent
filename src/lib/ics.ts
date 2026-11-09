@@ -17,13 +17,21 @@ function nextDay(d: string) {
 }
 /** fold lines longer than 75 octets as required by the spec */
 function fold(line: string) {
+  const enc = new TextEncoder();
   const out: string[] = [];
-  let rest = line;
-  while (rest.length > 74) {
-    out.push(rest.slice(0, 74));
-    rest = " " + rest.slice(74);
+  let cur = "", bytes = 0;
+  // whole characters only: "ş" is two octets and must not be split across lines
+  for (const ch of line) {
+    const n = enc.encode(ch).length;
+    if (bytes + n > 75) {
+      out.push(cur);
+      cur = " ";
+      bytes = 1;
+    }
+    cur += ch;
+    bytes += n;
   }
-  out.push(rest);
+  out.push(cur);
   return out.join("\r\n");
 }
 

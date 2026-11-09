@@ -4,7 +4,7 @@ import { alesLabel } from "../lib/filters";
 import { fmt } from "../lib/dates";
 import { fmtAmount } from "../lib/money";
 import { LANG_LABEL, LEVEL_LABEL } from "../lib/text";
-import { useStore } from "../state/store";
+import { MAX_COMPARE, useStore } from "../state/store";
 import { Countdown, DeadlineBar, EligBadge, Flag, StarButton, TermTags, WorldRank } from "./bits";
 
 export function costText(d: Derived): string {
@@ -48,9 +48,9 @@ export function ProgramRow({ d }: { d: Derived }) {
           </span>
         </div>
         <div className="acts">
-          <EligBadge s={check.overall} short />
+          <EligBadge s={check.overall} short unchecked={check.unchecked} />
           <StarButton on={sl} onClick={() => toggleShortlist(v.key)} />
-          <button type="button" className={`btn sm${inCmp ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!inCmp && compare.length >= 4} title={!inCmp && compare.length >= 4 ? "En fazla 4 program" : undefined}>
+          <button type="button" className={`btn sm${inCmp ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!inCmp && compare.length >= MAX_COMPARE} title={!inCmp && compare.length >= MAX_COMPARE ? `En fazla ${MAX_COMPARE} program` : undefined}>
             {inCmp ? "Karşılaştırmada" : "Karşılaştır"}
           </button>
           {!tracker[v.key] && (

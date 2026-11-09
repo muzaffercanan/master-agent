@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { countries, data, views } from "../state/data";
+import { countries, data, liveKeys, views } from "../state/data";
 import { useStore } from "../state/store";
 import { buildCalendar } from "../lib/calendar";
 import { AYLAR, countdown, daysBetween, fmt, fmtRange, parseD, today, urgency } from "../lib/dates";
@@ -47,7 +47,7 @@ function DueRow({ g, mine }: { g: DueGroup; mine: Set<string> }) {
         </span>
       </span>
       <span className="dside">
-        <EligBadge s={check.overall} short />
+        <EligBadge s={check.overall} short unchecked={check.unchecked} />
         <Countdown e={g.date} />
         <DeadlineBar open={next!.round.open} deadline={g.date} />
       </span>
@@ -99,8 +99,8 @@ export function OverviewPage() {
           <div><span className="n hot">{urgentCount}</span><span className="l">21 günde kapanan</span></div>
           <div><span className="n">{due.length}</span><span className="l">{HORIZON} günde kapanan</span></div>
           <div><span className="n">{empty ? "—" : okCount}</span><span className="l">{empty ? "profil boş" : "profiline uyan"}</span></div>
-          <div><span className="n">{Object.keys(tracker).length}</span><span className="l">takipte</span></div>
-          <div><span className="n">{shortlist.length}</span><span className="l">kısa listem</span></div>
+          <div><span className="n">{tracked.length}</span><span className="l">takipte</span></div>
+          <div><span className="n">{liveKeys(shortlist).length}</span><span className="l">kısa listem</span></div>
         </div>
       </header>
 
@@ -144,7 +144,7 @@ export function OverviewPage() {
                       <Link to={`/program/${d.view.key}`}>{d.view.program.name}</Link>
                       <span className="small muted"> · {d.next ? `${d.next.kind === "deadline" ? "son gün" : "açılış"} ${fmt(d.next.date)}` : "yaklaşan tarih yok"}</span>
                     </span>
-                    <EligBadge s={d.check.overall} short />
+                    <EligBadge s={d.check.overall} short unchecked={d.check.unchecked} />
                   </li>
                 ))}
               </ul>

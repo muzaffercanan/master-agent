@@ -34,8 +34,10 @@ function fmtIssues(file: string, e: z.ZodError) {
   return e.issues.map(i => `${file} → ${i.path.join(".") || "(kök)"}: ${i.message}`);
 }
 
-export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: string[] } {
+export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: string[]; warnings: string[] } {
   const errors: string[] = [];
+  /** not wrong by the schema, but easy to do by accident; scripts/check.ts prints them */
+  const warnings: string[] = [];
   const take = <T>(file: string, schema: z.ZodType<T, z.ZodTypeDef, unknown>, json: unknown): T | null => {
     const r = schema.safeParse(json);
     if (!r.success) {
@@ -75,6 +77,7 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
       for (const i of p.intakes ?? []) checkIntake(`${where} → ${p.id}`, i, errors);
       checkMoney(`${where} → ${p.id}`, p.costs, fx, errors);
       checkAles(`${where} → ${p.id}`, p.requirements?.ales?.min, errors);
+      checkOverride(`${where} → ${p.id}`, u, p, warnings);
       // every German program must say whether uni-assist is involved (own value or the school's)
       if (u.country === "de" && !(p.requirements?.uniAssist ?? u.requirements?.uniAssist)) errors.push(`${where} → ${p.id}: uniAssist (vpd/full/no) eksik`);
       if (u.country !== "de" && p.requirements?.uniAssist) errors.push(`${where} → ${p.id}: uniAssist yalnızca Alman okulları için`);
@@ -157,7 +160,19 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
   const okRankings = rankings.filter((x): x is TRankingTable => !!x);
   // the "all countries" view lines the tables up column by column
   for (const m of sourceMismatches(okRankings)) errors.push(`rankings/${m}: sıralama listesi ${okRankings[0].country}.json ile aynı olmalı (id, sıra, ad, baskı, tür, bağlantı)`);
-  return { dataset: { countries, universities, fundings: okFundings, rankings: okRankings, checklist, fields, fx, csr }, errors };
+  return { dataset: { countries, universities, fundings: okFundings, rankings: okRankings, checklist, fields, fx, csr }, errors, warnings };
+}
+
+/** A program's own `costs` or requirement object replaces the school's whole; say which school values fall away. */
+function checkOverride(where: string, u: TUniversity, p: TUniversity["programs"][number], warnings: string[]) {
+  const lost = (base: object | undefined, own: object | undefined) =>
+    base && own ? Object.keys(base).filter(k => (base as Record<string, unknown>)[k] != null && !(k in own)) : [];
+  const c = lost(u.costs, p.costs).filter(k => k !== "note");
+  if (c.length) warnings.push(`${where}: program "costs" yazınca okulun şu alanları düşüyor: ${c.join(", ")}`);
+  for (const k of ["gpa", "english", "ales", "gre", "ects"] as const) {
+    const d = lost(u.requirements?.[k], p.requirements?.[k]).filter(x => x !== "note");
+    if (d.length) warnings.push(`${where}: program "requirements.${k}" yazınca okulun şu alanları düşüyor: ${d.join(", ")}`);
+  }
 }
 
 function checkCall(where: string, c: FundingCall, errors: string[]) {

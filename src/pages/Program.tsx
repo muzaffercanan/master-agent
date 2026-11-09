@@ -1,7 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { data, viewByKey } from "../state/data";
-import { useStore } from "../state/store";
-import { checkRequirements } from "../lib/eligibility";
+import { MAX_COMPARE, useStore } from "../state/store";
+import { checkRequirements, isProfileEmpty } from "../lib/eligibility";
 import { yearlyCost } from "../lib/cost";
 import { LANG_LABEL, LEVEL_LABEL, locative } from "../lib/text";
 import { fmt } from "../lib/dates";
@@ -37,7 +37,7 @@ export function ProgramPage() {
         </div>
         <div className="btnrow" style={{ marginTop: 6 }}>
           <StarButton on={shortlist.includes(v.key)} onClick={() => toggleShortlist(v.key)} />
-          <button type="button" className={`btn${compare.includes(v.key) ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!compare.includes(v.key) && compare.length >= 4}>
+          <button type="button" className={`btn${compare.includes(v.key) ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!compare.includes(v.key) && compare.length >= MAX_COMPARE}>
             {compare.includes(v.key) ? "Karşılaştırmadan çıkar" : "Karşılaştırmaya ekle"}
           </button>
           {tracker[v.key] ? <Link className="btn on" to="/takip">Takipte: {tracker[v.key].status}</Link> : <button type="button" className="btn" onClick={() => setTrack(v.key, { status: "araştırılıyor" })}>Takibe al</button>}
@@ -49,10 +49,11 @@ export function ProgramPage() {
           <div className="panel">
             <div className="panel-head">
               <h3>Başvuru şartları</h3>
-              <EligBadge s={check.overall} />
+              <EligBadge s={check.overall} unchecked={check.unchecked} />
             </div>
             <RequirementList req={v.requirements} check={check} />
-            {!profile.gpa && !profile.ales && !profile.ielts && !profile.toefl && <p className="hint">Uygunluk için <Link to="/profil">profilini</Link> doldur.</p>}
+            {check.unchecked.length > 0 && <p className="hint">Profilinle karşılaştırılamayan şartlar (kayıtta yalnızca metin olarak var): {check.unchecked.join(", ")}. Bunlara kendin bak.</p>}
+            {isProfileEmpty(profile) && <p className="hint">Uygunluk için <Link to="/profil">profilini</Link> doldur.</p>}
           </div>
           <div className="panel">
             <h3>Dönemler ve tarihler</h3>

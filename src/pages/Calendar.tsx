@@ -4,6 +4,7 @@ import { countries, data, views } from "../state/data";
 import { useStore } from "../state/store";
 import { buildCalendar } from "../lib/calendar";
 import { buildIcs, downloadText } from "../lib/ics";
+import { countdown, today } from "../lib/dates";
 import { Timeline } from "../components/Timeline";
 import { Flag } from "../components/bits";
 
@@ -29,7 +30,10 @@ export function CalendarPage() {
   );
 
   const exportIcs = () => {
-    const ics = buildIcs(events.map(e => ({ uid: e.uid, start: e.s, end: e.e, title: `${e.k === "tahmin" ? "[tahmin] " : ""}${e.t}`, description: e.d })));
+    // export what the list shows: past events only when "Geçmişi göster" is on
+    const T = today();
+    const shown = past ? events : events.filter(e => !countdown(e.s, e.e, T).past);
+    const ics = buildIcs(shown.map(e => ({ uid: e.uid, start: e.s, end: e.e, title: `${e.k === "tahmin" ? "[tahmin] " : ""}${e.t}`, description: e.d })));
     downloadText(`master-atlasi-takvim${c ? "-" + c : ""}.ics`, ics);
   };
 

@@ -3,6 +3,11 @@ export function norm(s: string): string {
   return s.replace(/I/g, "ı").replace(/İ/g, "i").toLowerCase();
 }
 
+/** Lowercase without accents or the dotless ı, so "munih" finds "Münih" and "ogrenci" finds "öğrenci". */
+export function fold(s: string): string {
+  return norm(s).replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
 export const LANG_LABEL: Record<string, string> = { tr: "Türkçe", en: "İngilizce", de: "Almanca", it: "İtalyanca", fr: "Fransızca" };
 export const TERM_LABEL: Record<string, string> = { fall: "Güz", spring: "Bahar", winter: "Kış (WiSe)", summer: "Yaz / SoSe" };
 export const LEVEL_LABEL: Record<string, string> = {
@@ -11,6 +16,7 @@ export const LEVEL_LABEL: Record<string, string> = {
   master: "Yüksek lisans",
   phd: "Doktora",
 };
+export const GRE_LABEL: Record<string, string> = { required: "Zorunlu", recommended: "Önerilir", optional: "İsteğe bağlı", no: "İstenmiyor" };
 export const TYPE_LABEL: Record<string, string> = { state: "Devlet", foundation: "Vakıf", private: "Özel" };
 
 /** Turkish names for study countries that appear in scholarship records. */

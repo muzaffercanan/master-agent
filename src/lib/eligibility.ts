@@ -31,6 +31,8 @@ export interface CheckItem {
 export interface CheckResult {
   overall: CheckStatus | "none";
   items: CheckItem[];
+  /** requirements the record states only in words, so the profile could not be compared with them */
+  unchecked: string[];
 }
 
 /** ALES minimum for a given GPA; null means the GPA is below every tier. */
@@ -136,9 +138,17 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
     else items.push({ key: "ects", label: "Ders uyumu", status: mine >= a.min ? "ok" : mine >= a.min * 0.8 ? "near" : "fail", need, detail: `Senin: ${mine}` });
   }
 
+  const unchecked: string[] = [];
+  if (req.gpa && req.gpa.min == null && req.gpa.deMax == null) unchecked.push("GNO");
+  if (e && e.ielts == null && e.toefl == null && e.yds == null) unchecked.push("İngilizce");
+  if (req.otherLanguage) unchecked.push("Diğer dil");
+  if (req.ects && !req.ects.areas.length) unchecked.push("Ders uyumu");
+  if (req.workExperience) unchecked.push("İş deneyimi");
+
+  // "ALES aranmıyor" alone says nothing about the applicant: without a comparable criterion there is no verdict
   const relevant = items.filter(i => i.status !== "na");
-  const overall = relevant.length ? relevant.map(i => i.status).reduce(worst) : items.length ? "ok" : "none";
-  return { overall, items };
+  const overall = relevant.length ? relevant.map(i => i.status).reduce(worst) : "none";
+  return { overall, items, unchecked };
 }
 
 const round1 = (x: number) => Math.round(x * 10) / 10;

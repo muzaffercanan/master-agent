@@ -28,11 +28,15 @@ try {
   process.exit(1);
 }
 
-const { dataset, errors } = parseDataset(raw);
+const { dataset, errors, warnings } = parseDataset(raw);
 if (errors.length) {
   console.error(`✗ Veri doğrulaması başarısız (${errors.length} hata):`);
   for (const e of errors) console.error("  - " + e);
   process.exit(1);
+}
+if (warnings.length) {
+  console.warn(`! ${warnings.length} uyarı (hata değil; bilerek yapıldıysa yok say):`);
+  for (const w of warnings) console.warn("  - " + w);
 }
 const progs = dataset.universities.reduce((a, u) => a + u.programs.length, 0);
 const byCountry = dataset.countries.map(c => `${c.code}: ${dataset.universities.filter(u => u.country === c.code).length} okul`).join(", ");

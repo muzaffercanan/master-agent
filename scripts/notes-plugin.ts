@@ -6,6 +6,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { join, resolve } from "node:path";
 import type { Connect, Plugin } from "vite";
 import { mergeNotes, notesMarkdown, type Note } from "../src/lib/notes";
+import { iso, today } from "../src/lib/dates";
 
 function readNotes(file: string): Note[] {
   if (!existsSync(file)) return [];
@@ -16,7 +17,7 @@ function readNotes(file: string): Note[] {
 function writeNotes(dir: string, file: string, notes: Note[]): void {
   mkdirSync(join(dir, "yedek"), { recursive: true });
   // first write of each day keeps yesterday's file as a dated backup
-  const backup = join(dir, "yedek", `notlar-${new Date().toISOString().slice(0, 10)}.json`);
+  const backup = join(dir, "yedek", `notlar-${iso(today())}.json`);
   if (existsSync(file) && !existsSync(backup)) copyFileSync(file, backup);
   const tmp = `${file}.tmp`;
   writeFileSync(tmp, JSON.stringify({ version: 1, saved: new Date().toISOString(), notes }, null, 2) + "\n", "utf8");
