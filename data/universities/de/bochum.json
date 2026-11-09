@@ -108,11 +108,17 @@
           "areas": [
             {
               "area": "Bilgisayar bilimi temelleri (RUB B.Sc. modülleriyle eşdeğer)",
-              "min": 50
+              "min": 50,
+              "keys": [
+                "cs"
+              ]
             },
             {
               "area": "Matematik temelleri",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "math"
+              ]
             }
           ],
           "note": "50 CP'lik blok: Informatik 1 (12), 2 (8), 3 (8), Yazılım Müh. (5), Bilgisayar Müh. 1 ve 2 (5+5), Ağlar (5), İşletim Sistemleri (5), Veritabanı (7). Mezun değilsen 6 dönemlik lisansta en az 120 CP ile başvurulabilir."

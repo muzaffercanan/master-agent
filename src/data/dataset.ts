@@ -64,8 +64,14 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
     const code = countries[i]?.code;
     if (code && !c.file.endsWith(`${code}.json`)) errors.push(`${c.file}: dosya adı ülke koduyla (${code}) aynı olmalı`);
   }
+  for (const f of raw.universities) {
+    const r = University.safeParse(f.json);
+    // the parsed list keeps only valid files, so compare each raw file with its own content
+    if (r.success && f.file !== `universities/${r.data.country}/${r.data.id}.json`) errors.push(`${f.file}: dosya yolu universities/${r.data.country}/${r.data.id}.json olmalı`);
+  }
   for (const u of universities) {
     const where = `universities/${u.country}/${u.id}.json`;
+    const terms = countries.find(c => c.code === u.country)?.terms ?? {};
     if (uniIds.has(u.id)) errors.push(`${where}: id "${u.id}" tekrar ediyor`);
     uniIds.add(u.id);
     if (!countryCodes.has(u.country)) errors.push(`${where}: ülke "${u.country}" için countries/${u.country}.json yok`);
@@ -83,6 +89,15 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
       if (u.country !== "de" && p.requirements?.uniAssist) errors.push(`${where} → ${p.id}: uniAssist yalnızca Alman okulları için`);
     }
     for (const i of u.intakes) checkIntake(where, i, errors);
+    for (const [w, list] of [[where, u.intakes] as const, ...u.programs.map(p => [`${where} → ${p.id}`, p.intakes ?? []] as const)]) {
+      const seen = new Set<string>();
+      for (const i of list) {
+        const k = `${i.term} ${i.cycle}`;
+        if (seen.has(k)) errors.push(`${w}: "${k}" dönemi iki kez yazılmış`);
+        seen.add(k);
+        if (!(i.term in terms)) errors.push(`${w}: "${i.term}" dönemi countries/${u.country}.json → terms içinde yok`);
+      }
+    }
     checkMoney(where, u.costs, fx, errors);
     checkAles(where, u.requirements?.ales?.min, errors);
   }
@@ -187,9 +202,9 @@ function checkIntake(where: string, i: { term: string; rounds: { open?: string; 
   for (const r of i.rounds) if (r.open && r.deadline && r.deadline < r.open) errors.push(`${where}: ${i.term} turunda bitiş başlangıçtan önce`);
 }
 
-function checkMoney(where: string, costs: { tuition: { fee?: { currency: string }; feeNonEU?: { currency: string } }; semesterFee?: { currency: string } } | undefined, fx: TFx, errors: string[]) {
+function checkMoney(where: string, costs: TUniversity["costs"], fx: TFx, errors: string[]) {
   if (!costs) return;
-  for (const m of [costs.tuition.fee, costs.tuition.feeNonEU, costs.semesterFee])
+  for (const m of [costs.tuition.fee, costs.tuition.feeNonEU, costs.semesterFee, costs.regionalFee?.fee, costs.applicationFee, costs.livingPerMonth])
     if (m && !(m.currency in fx.perEUR)) errors.push(`${where}: fx.json'da ${m.currency} kuru yok`);
 }
 

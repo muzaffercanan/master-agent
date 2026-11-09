@@ -125,11 +125,20 @@
           "areas": [
             {
               "area": "İktisat (mikro, makro) + nicel temel (analiz, lineer cebir, istatistik, ekonometri), toplam",
-              "min": 35
+              "min": 35,
+              "keys": [
+                "math",
+                "stats",
+                "business"
+              ]
             },
             {
               "area": "Bunun içinde nicel temel (analiz, cebir, istatistik, ekonometri)",
-              "min": 20
+              "min": 20,
+              "keys": [
+                "math",
+                "stats"
+              ]
             }
           ],
           "note": "FPO §6: ders içerikleri resmi modül kataloğu veya üniversite onaylı ders tanımıyla belgelenmeli; içerikler örtüşmemeli. Program sayfası mikro ve makro iktisat temeli bekliyor; CS lisansında iktisat dersi azsa sınav kurulu başkanı şartlı kabul (belirli sınavları verme) koyabilir (§6(2))."

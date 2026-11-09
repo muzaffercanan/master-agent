@@ -46,7 +46,7 @@ export function RequirementList({ req, check }: { req: Requirements; check?: Che
   const status = (key: string) => check?.items.find(i => i.key === key);
   const rows: [string, ReactNode, string?][] = [];
   if (req.gpa) {
-    const parts = [req.gpa.min != null ? `en az ${req.gpa.min}/${req.gpa.scale ?? 4}` : null, req.gpa.deMax != null ? `Alman notu en kötü ${req.gpa.deMax}` : null, req.gpa.note].filter(Boolean);
+    const parts = [req.gpa.min != null ? `en az ${req.gpa.min}/${req.gpa.scale ?? 4}` : null, req.gpa.deMax != null ? `Alman notu en kötü ${req.gpa.deMax}` : null, req.gpa.none && !/^Asgari/.test(req.gpa.note ?? "") ? "asgari not yok" : null, req.gpa.note].filter(Boolean);
     rows.push(["GNO", parts.join(" · "), "gpa"]);
   }
   if (req.ales) {
@@ -56,7 +56,7 @@ export function RequirementList({ req, check }: { req: Requirements; check?: Che
   }
   if (req.english) {
     const e = req.english;
-    const parts = [e.ielts != null ? `IELTS ${e.ielts}` : null, e.toefl != null ? `TOEFL iBT ${e.toefl}` : null, e.yds != null ? `YDS/YÖKDİL ${e.yds}` : null, e.cambridge ? `Cambridge ${e.cambridge}` : null, e.moiAccepted ? "İngilizce eğitim belgesi kabul" : null].filter(Boolean);
+    const parts = [e.ielts != null ? `IELTS ${e.ielts}` : null, e.toefl != null ? `TOEFL iBT ${e.toefl}` : null, e.yds != null ? `YDS/YÖKDİL ${e.yds}` : null, e.cambridge ? `Cambridge ${e.cambridge}` : null, e.moiAccepted ? "İngilizce eğitim belgesi kabul" : null, e.notAccepted?.length ? `${e.notAccepted.map(t => t.toUpperCase()).join(", ")} kabul edilmiyor` : null].filter(Boolean);
     rows.push(["İngilizce", [parts.join(" / "), e.note && !parts.length ? e.note : null].filter(Boolean).join(" · "), "english"]);
   }
   if (req.otherLanguage) rows.push(["Diğer dil", req.otherLanguage]);

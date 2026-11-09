@@ -822,7 +822,10 @@
           "areas": [
             {
               "area": "Akademik yazım (bireysel bitirme tezi, proje veya makale)",
-              "min": 5
+              "min": 5,
+              "keys": [
+                "other"
+              ]
             }
           ],
           "note": "Başvuruda lisans transkriptinde en az 140 ECTS. Uygun lisans: iktisat, endüstri mühendisliği, bilişim sistemleri, matematik, finans/işletme matematiği, istatistik veya ilgili bir alan; bilgisayar bilimi açıkça sayılmıyor. Yazı örneği en az 10 sayfa, kaynakçalı ve bireysel olmalı; grup çalışması kabul edilmiyor. Şartlı kabul yok."

@@ -1,17 +1,22 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { useStore } from "../state/store";
-import { bavarian, type Profile } from "../lib/eligibility";
+import { useStore, type NotesSync } from "../state/store";
+import { AREA_KEYS, AREA_LABEL, bavarian, type Profile } from "../lib/eligibility";
+import { summarizeBackup } from "../lib/userdata";
 import { downloadText } from "../lib/ics";
 import { countries } from "../state/data";
 import { Flag } from "../components/bits";
 
-const SUGGESTED_AREAS = ["Matematik", "Programlama", "Algoritma ve veri yapıları", "Bilgisayar sistemleri", "Yapay zekâ / ML", "İstatistik"];
+function SyncLine({ s }: { s: NotesSync }) {
+  if (s.state === "loading") return <span className="nsync">Kayıt yeri kontrol ediliyor…</span>;
+  if (s.state === "disk") return <span className="nsync disk" title="Proje klasöründe notes/kullanici.json; günlük yedekleri notes/yedek/">Diske de kaydediliyor: <code>notes/kullanici.json</code></span>;
+  if (s.state === "error") return <span className="nsync warn">Diske yazılamadı; bilgiler şimdilik yalnızca bu tarayıcıda. Sunucu açıkken kendiliğinden yeniden denenir.</span>;
+  return <span className="nsync warn">Bilgiler yalnızca bu tarayıcıda. Diske de yazılması için uygulamayı <code>npm run dev</code> ile aç; ya da aşağıdan yedeğini indir.</span>;
+}
 
 export function ProfilePage() {
-  const { profile, setProfile, exportJson, importJson } = useStore();
+  const { profile, setProfile, exportJson, importJson, userSync, shortlist, compare, hidden, tracker, checklist, updated, notes } = useStore();
   const [msg, setMsg] = useState("");
-  const [area, setArea] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
   const flash = (m: string) => {
     setMsg(m);
@@ -35,14 +40,23 @@ export function ProfilePage() {
   );
 
   const de = countries.find(c => c.gpaConversion);
-  const ectsEntries = Object.entries(profile.ects);
+  const known = new Set<string>(AREA_KEYS);
+  // areas typed in before the fixed list existed: no program can match them any more
+  const legacy = Object.entries(profile.ects).filter(([a]) => !known.has(a));
+  const setEcts = (k: string, v: string) => {
+    const ects = { ...profile.ects };
+    if (v === "") delete ects[k];
+    else ects[k] = parseFloat(v) || 0;
+    setProfile({ ...profile, ects });
+  };
 
   return (
     <>
       <div className="page-head">
         <div className="eyebrow">Senin bilgilerin</div>
         <h1>Profil</h1>
-        <p className="lede">Bu bilgiler yalnızca bu tarayıcıda saklanır ve her programdaki uygunluk etiketlerini hesaplar. Boş bıraktığın alanlar "eksik bilgi" olarak görünür.</p>
+        <p className="lede">Bu bilgiler her programdaki uygunluk etiketlerini hesaplar. Boş bıraktığın alanlar "eksik bilgi" olarak görünür.</p>
+        <SyncLine s={userSync} />
       </div>
 
       <div className="panel">
@@ -56,10 +70,11 @@ export function ProfilePage() {
               <option value={100}>100'lük</option>
             </select>
           </div>
+          {num("deGrade", "Alman notu (VPD)", { min: 1, max: 4, step: 0.1, hint: "uni-assist VPD'sinde yazan not. Girersen Bavyera formülü yerine bu kullanılır." })}
           {num("ales", "ALES SAY", { max: 100, step: 0.01 })}
           {num("yds", "YDS / YÖKDİL", { max: 100, step: 0.25 })}
           {num("ielts", "IELTS", { max: 9, step: 0.5 })}
-          {num("toefl", "TOEFL iBT", { max: 120 })}
+          {num("toefl", "TOEFL iBT", { max: 120, hint: "120'lik ölçekle" })}
           {num("greQ", "GRE Quant", { min: 130, max: 170 })}
           {num("greV", "GRE Verbal", { min: 130, max: 170 })}
           {num("greAW", "GRE Analytical Writing", { max: 6, step: 0.5 })}
@@ -69,40 +84,48 @@ export function ProfilePage() {
               <option value="non">AB dışı (T.C.)</option>
               <option value="eu">AB vatandaşı</option>
             </select>
-            <span className="hint">Yurt dışı ücret hesabını etkiler</span>
+            <span className="hint">Yurt dışı ücret hesabını ve başvuru turlarını etkiler</span>
+          </div>
+          <div className="field">
+            <label className="check"><input type="checkbox" checked={!!profile.moi} onChange={e => setProfile({ ...profile, moi: e.target.checked || undefined })} /> Lisansım İngilizce</label>
+            <span className="hint">İngilizce eğitim belgesini (MOI) kabul eden programlarda dil şartı karşılanmış sayılır. Okulun süre ve oran koşulu olabilir; program sayfasındaki nota bak.</span>
           </div>
         </div>
         {de?.gpaConversion && profile.gpa != null && profile.gpaScale === 4 && (
           <p className="small">
             Alman not sistemindeki karşılığın (Bavyera formülü, <Flag c={de} /> {de.name} kuralı): <b className="num">{bavarian(profile.gpa, de.gpaConversion.nMax, de.gpaConversion.nMin).toFixed(2)}</b>
+            {profile.deGrade != null && <> · uygunluk hesabında girdiğin VPD notu kullanılıyor: <b className="num">{profile.deGrade.toFixed(2)}</b></>}
           </p>
         )}
       </div>
 
       <div className="panel">
         <h3>Ders uyumu (ECTS)</h3>
-        <p className="small muted">Yurt dışı programlar çoğunlukla alan bazında kredi ister (örneğin "matematikte en az 30 ECTS"). Transkriptindeki dersleri alanlara göre toplayıp gir. Türk kredisi genelde ECTS'e eşit değildir; transkriptindeki ECTS sütununu kullan.</p>
+        <p className="small muted">Yurt dışı programlar çoğunlukla alan bazında kredi ister (örneğin "matematikte en az 30 ECTS"). Transkriptindeki derslerin ECTS'lerini aşağıdaki alanlara göre topla. Her dersi yalnızca bir alana yaz. Programların kendi alan tanımları bu listeye yaklaşık eşlenir; sonuç bir ön kontroldür, kesin kararı okulun komisyonu verir.</p>
         <div className="formgrid">
-          {ectsEntries.map(([a, v]) => (
-            <div className="field" key={a}>
-              <label htmlFor={`e-${a}`}>{a}</label>
-              <div className="btnrow" style={{ flexWrap: "nowrap" }}>
-                <input id={`e-${a}`} type="number" min={0} value={v} onChange={e => setProfile({ ...profile, ects: { ...profile.ects, [a]: parseFloat(e.target.value) || 0 } })} />
-                <button type="button" className="btn sm" aria-label={`${a} alanını sil`} onClick={() => { const n = { ...profile.ects }; delete n[a]; setProfile({ ...profile, ects: n }); }}>×</button>
-              </div>
+          {AREA_KEYS.map(k => (
+            <div className="field" key={k}>
+              <label htmlFor={`e-${k}`}>{AREA_LABEL[k].name}</label>
+              <input id={`e-${k}`} type="number" min={0} value={profile.ects[k] ?? ""} onChange={e => setEcts(k, e.target.value)} />
+              <span className="hint">{AREA_LABEL[k].hint}</span>
             </div>
           ))}
         </div>
-        <div className="btnrow">
-          <input type="text" list="area-suggest" placeholder="Alan adı (örn. Matematik)" value={area} onChange={e => setArea(e.target.value)} />
-          <datalist id="area-suggest">{SUGGESTED_AREAS.map(a => <option key={a} value={a} />)}</datalist>
-          <button type="button" className="btn" disabled={!area.trim() || area.trim() in profile.ects} onClick={() => { setProfile({ ...profile, ects: { ...profile.ects, [area.trim()]: 0 } }); setArea(""); }}>Alan ekle</button>
-        </div>
+        {legacy.length > 0 && (
+          <>
+            <p className="hint">Eski serbest alanların (artık hiçbir programla eşleşmiyor; değerleri yukarıdaki alanlara taşıyıp sil):</p>
+            <div className="btnrow">
+              {legacy.map(([a, v]) => (
+                <span key={a} className="chip">{a}: {v}<button type="button" aria-label={`${a} alanını sil`} onClick={() => setEcts(a, "")}>×</button></span>
+              ))}
+            </div>
+          </>
+        )}
       </div>
 
       <div className="panel">
         <h3>Yedekle ve taşı</h3>
-        <p className="small muted">Profil, kısa liste, karşılaştırma ve başvuru takibi bu tarayıcıda durur. Başka bir bilgisayara taşımak ya da yedeklemek için JSON olarak indir.</p>
+        <p className="small muted">Profil, kısa liste, karşılaştırma, başvuru takibi, yapılacaklar ve notlar tek dosyada. Başka bir bilgisayara taşımak ya da elle yedeklemek için JSON olarak indir.</p>
         <div className="btnrow">
           <button type="button" className="btn" onClick={() => downloadText("master-atlasi-yedek.json", exportJson(), "application/json")}>Yedeği indir</button>
           <button type="button" className="btn" onClick={() => fileRef.current?.click()}>Yedekten yükle</button>
@@ -113,14 +136,24 @@ export function ProfilePage() {
             hidden
             onChange={async e => {
               const f = e.target.files?.[0];
+              e.target.value = "";
               if (!f) return;
               try {
-                importJson(await f.text());
+                const text = await f.text();
+                const b = summarizeBackup(text, { profile, shortlist, compare, hidden, tracker, checklist, updated, notes });
+                const d = b.diff!;
+                const line = (label: string, x: { incoming: number; added: number }) => `${label}: yedekte ${x.incoming}, eklenecek ${x.added}`;
+                const ok = window.confirm(
+                  [line("Kısa liste", d.shortlist), line("Takip", d.tracker), line("Yapılacak işareti", d.checklist), line("Not", d.notes)].join("\n") +
+                    `\nProfilde değişecek alanlar: ${b.profileChanges.length ? b.profileChanges.join(", ") : "yok"}\n\n` +
+                    "Yedek şu anki verinle birleştirilir: elindeki hiçbir kayıt silinmez; aynı alan iki tarafta da doluysa son değiştirilen kalır.\n\nDevam edilsin mi?",
+                );
+                if (!ok) return;
+                importJson(text);
                 flash("Yedek yüklendi.");
               } catch (err) {
                 flash((err as Error).message || "Dosya okunamadı.");
               }
-              e.target.value = "";
             }}
           />
           <Link className="btn primary" to="/programlar?elig=okNear">Bana uyan programları göster</Link>

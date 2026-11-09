@@ -140,7 +140,7 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     const r = v.requirements;
     if (f.noAles && r.ales?.min != null && !r.ales.notRequired) return false;
     if (f.noGre && r.gre?.policy === "required") return false;
-    if (f.maxIelts != null && r.english?.ielts != null && r.english.ielts > f.maxIelts) return false;
+    if (f.maxIelts != null && ((r.english?.ielts != null && r.english.ielts > f.maxIelts) || r.english?.notAccepted?.includes("ielts"))) return false;
     if (f.maxGpa != null && r.gpa?.min != null && (r.gpa.scale ?? 4) === 4 && r.gpa.min > f.maxGpa) return false;
     if (!matchesSchoolTier(v.uni, f.top, f.rank)) return false;
     if (f.sl && !ctx.shortlist.includes(v.key)) return false;

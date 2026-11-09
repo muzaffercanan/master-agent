@@ -54,12 +54,14 @@
     {
       "name": "TOBB ETÜ tam burs",
       "provider": "TOBB ETÜ",
-      "coverage": "Ücret muafiyeti + aylık burs (veya kısmi burs + konut)"
+      "coverage": "Ücret muafiyeti + aylık yaşam katkı payı (veya kısmi katkı payı + barınma). 2026-27: yüksek lisans 50.000 TL, doktora 61.000 TL; konukevinde kalana 15.000 TL indirim.",
+      "status": "kesin"
     },
     {
       "name": "TOBB ETÜ özel başarı bursu",
       "provider": "TOBB ETÜ",
-      "coverage": "Tam bursun %150'si; ALES 85, dil 75, GNO 3.00"
+      "coverage": "Tam burslunun yaşam katkı payının %50 fazlası; ALES 85, dil 75, GNO 3,00 gerekir.",
+      "status": "kesin"
     }
   ],
   "people": [
@@ -126,7 +128,10 @@
         },
         "english": {
           "yds": 75,
-          "note": "Dil puanı (YDS, e-YDS, YÖKDİL veya TOBB ETÜ sınavı; TOEFL yalnızca iBT, ÖSYM denkliğiyle): tam, araştırma ve %50 burslu 75; proje burslu 65; ücretli 60. IELTS kabul edilmiyor."
+          "note": "Dil puanı (YDS, e-YDS, YÖKDİL veya TOBB ETÜ sınavı; TOEFL yalnızca iBT, ÖSYM denkliğiyle): tam, araştırma ve %50 burslu 75; proje burslu 65; ücretli 60. IELTS kabul edilmiyor.",
+          "notAccepted": [
+            "ielts"
+          ]
         },
         "note": "Eşikler tam burslu yüksek lisans içindir; ücretli ve proje burslu kontenjanların tabanları notlarda."
       }

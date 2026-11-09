@@ -58,7 +58,8 @@
     {
       "name": "Özyeğin lisansüstü bursu",
       "provider": "Özyeğin",
-      "coverage": "Tam zamanlı tezli YL/doktora: genelde %100 ücret muafiyeti, çoğuna ek burs"
+      "coverage": "Tam zamanlı tezli YL/doktora: genelde %100 ücret muafiyeti, çoğuna ek burs",
+      "status": "kesin"
     }
   ],
   "people": [

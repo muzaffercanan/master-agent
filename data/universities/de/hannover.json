@@ -113,19 +113,31 @@
           "areas": [
             {
               "area": "Matematik",
-              "min": 15
+              "min": 15,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Teorik bilgisayar bilimi",
-              "min": 10
+              "min": 10,
+              "keys": [
+                "theory"
+              ]
             },
             {
               "area": "Bilgisayar bilimi temelleri",
-              "min": 20
+              "min": 20,
+              "keys": [
+                "cs"
+              ]
             },
             {
               "area": "İleri bilgisayar bilimi",
-              "min": 20
+              "min": 20,
+              "keys": [
+                "cs"
+              ]
             }
           ],
           "note": "Kararı kabul kurulu verir; eksik lisans dersleri iki dönem içinde tamamlanmak şartıyla kabul mümkün. Okul anabin'de tanınmış olmalı."

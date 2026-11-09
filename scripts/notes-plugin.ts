@@ -1,28 +1,41 @@
-// Vite plugin: mirrors the notes page to notes/notlar.json on disk, so notes survive a cleared
+// Vite plugin: mirrors the user's data to the notes/ folder on disk, so it survives a cleared
 // browser, another port (each port has its own localStorage) or another browser.
-// GET /__notes returns the file; PUT merges the sent notes into it and returns the result.
+// /__notes: GET returns notes/notlar.json; PUT merges the sent notes into it and returns the result.
+// /__user:  GET returns notes/kullanici.json (profile, lists, tracker, to-do ticks); PUT stores the
+//           sent copy only when it was changed later than the one on disk, and returns what is on disk.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import { join, resolve } from "node:path";
 import type { Connect, Plugin } from "vite";
 import { mergeNotes, notesMarkdown, type Note } from "../src/lib/notes";
+import { isNewer, pickUser, type UserData } from "../src/lib/userdata";
 import { iso, today } from "../src/lib/dates";
 
-function readNotes(file: string): Note[] {
-  if (!existsSync(file)) return [];
-  const s = JSON.parse(readFileSync(file, "utf8")) as { notes?: Note[] };
-  return Array.isArray(s.notes) ? s.notes : [];
+/** Parsed file, or null when it is missing. A file that is not valid JSON is moved aside, never overwritten in place. */
+function readJson<T>(file: string): T | null {
+  if (!existsSync(file)) return null;
+  try {
+    return JSON.parse(readFileSync(file, "utf8")) as T;
+  } catch {
+    renameSync(file, `${file}.bozuk-${Date.now()}`);
+    return null;
+  }
 }
 
-function writeNotes(dir: string, file: string, notes: Note[]): void {
+function readNotes(file: string): Note[] {
+  const s = readJson<{ notes?: Note[] }>(file);
+  return Array.isArray(s?.notes) ? s.notes.filter(n => n && typeof n.id === "string" && typeof n.updated === "string") : [];
+}
+
+/** Writes through a temp file; the first write of each day keeps the previous file as a dated backup. */
+function writeJson(dir: string, name: string, data: unknown): void {
   mkdirSync(join(dir, "yedek"), { recursive: true });
-  // first write of each day keeps yesterday's file as a dated backup
-  const backup = join(dir, "yedek", `notlar-${iso(today())}.json`);
+  const file = join(dir, `${name}.json`);
+  const backup = join(dir, "yedek", `${name}-${iso(today())}.json`);
   if (existsSync(file) && !existsSync(backup)) copyFileSync(file, backup);
   const tmp = `${file}.tmp`;
-  writeFileSync(tmp, JSON.stringify({ version: 1, saved: new Date().toISOString(), notes }, null, 2) + "\n", "utf8");
+  writeFileSync(tmp, JSON.stringify(data, null, 2) + "\n", "utf8");
   renameSync(tmp, file);
-  writeFileSync(join(dir, "notlar.md"), notesMarkdown(notes), "utf8");
 }
 
 function body(req: IncomingMessage): Promise<string> {
@@ -38,10 +51,22 @@ function body(req: IncomingMessage): Promise<string> {
   });
 }
 
-export function notesPlugin(folder = "notes"): Plugin {
-  const dir = resolve(folder);
-  const file = join(dir, "notlar.json");
-  const handler: Connect.NextHandleFunction = async (req, res: ServerResponse, next) => {
+/** Writes come only from the app's own page: a JSON body (other sites cannot send one without a preflight) and a same-host Origin. */
+function ownRequest(req: IncomingMessage): boolean {
+  if (!/^application\/json\b/i.test(req.headers["content-type"] ?? "")) return false;
+  const origin = req.headers.origin;
+  if (!origin) return true;
+  try {
+    return new URL(origin).host === req.headers.host;
+  } catch {
+    return false;
+  }
+}
+
+type Handle = (method: "GET" | "PUT", sent: unknown) => { code: number; data: unknown };
+
+function endpoint(handle: Handle): Connect.NextHandleFunction {
+  return async (req, res: ServerResponse, next) => {
     if (req.url !== "/" && req.url !== "") return next();
     const send = (code: number, data: unknown) => {
       res.statusCode = code;
@@ -49,26 +74,51 @@ export function notesPlugin(folder = "notes"): Plugin {
       res.end(JSON.stringify(data));
     };
     try {
-      if (req.method === "GET") return send(200, { notes: readNotes(file) });
+      if (req.method === "GET") {
+        const r = handle("GET", null);
+        return send(r.code, r.data);
+      }
       if (req.method === "PUT" || req.method === "POST") {
-        const sent = (JSON.parse(await body(req)) as { notes?: Note[] }).notes;
-        if (!Array.isArray(sent)) return send(400, { error: "notes missing" });
-        const merged = mergeNotes(readNotes(file), sent);
-        writeNotes(dir, file, merged);
-        return send(200, { notes: merged });
+        if (!ownRequest(req)) return send(403, { error: "forbidden" });
+        const r = handle("PUT", JSON.parse(await body(req)));
+        return send(r.code, r.data);
       }
       send(405, { error: "method" });
     } catch (e) {
       send(500, { error: String(e) });
     }
   };
-  return {
-    name: "mla-notes",
-    configureServer(server) {
-      server.middlewares.use("/__notes", handler);
-    },
-    configurePreviewServer(server) {
-      server.middlewares.use("/__notes", handler);
-    },
+}
+
+export function notesPlugin(folder = "notes"): Plugin {
+  const dir = resolve(folder);
+  const notesFile = join(dir, "notlar.json");
+  const userFile = join(dir, "kullanici.json");
+
+  const notes = endpoint((method, sent) => {
+    if (method === "GET") return { code: 200, data: { notes: readNotes(notesFile) } };
+    const list = (sent as { notes?: Note[] }).notes;
+    if (!Array.isArray(list)) return { code: 400, data: { error: "notes missing" } };
+    const merged = mergeNotes(readNotes(notesFile), list);
+    writeJson(dir, "notlar", { version: 1, saved: new Date().toISOString(), notes: merged });
+    writeFileSync(join(dir, "notlar.md"), notesMarkdown(merged), "utf8");
+    return { code: 200, data: { notes: merged } };
+  });
+
+  const user = endpoint((method, sent) => {
+    const disk = readJson<{ state?: UserData }>(userFile)?.state ?? null;
+    if (method === "GET") return { code: 200, data: { state: disk } };
+    const state = (sent as { state?: UserData }).state;
+    if (!state || typeof state !== "object") return { code: 400, data: { error: "state missing" } };
+    const mine = pickUser(state);
+    if (!isNewer(mine, disk)) return { code: 200, data: { state: disk } };
+    writeJson(dir, "kullanici", { version: 1, saved: new Date().toISOString(), state: mine });
+    return { code: 200, data: { state: mine } };
+  });
+
+  const mount = (server: { middlewares: Connect.Server }) => {
+    server.middlewares.use("/__notes", notes);
+    server.middlewares.use("/__user", user);
   };
+  return { name: "mla-notes", configureServer: mount, configurePreviewServer: mount };
 }

@@ -79,7 +79,10 @@
           "areas": [
             {
               "area": "Yapay zekâ / veri bilimi dersleri",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "ai"
+              ]
             }
           ]
         },

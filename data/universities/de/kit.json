@@ -133,25 +133,38 @@
           "areas": [
             {
               "area": "Teorik bilgisayar bilimi",
-              "min": 15
+              "min": 15,
+              "keys": [
+                "theory"
+              ]
             },
             {
               "area": "Pratik bilgisayar bilimi",
-              "min": 30
+              "min": 30,
+              "keys": [
+                "programming"
+              ]
             },
             {
               "area": "Bilgisayar mühendisliği",
-              "min": 8
+              "min": 8,
+              "keys": [
+                "systems"
+              ]
             },
             {
               "area": "Matematik",
-              "min": 25
+              "min": 25,
+              "keys": [
+                "math"
+              ]
             }
           ],
           "note": "Bu kredileri sağlayan doğrudan seçime girer. Dört alandan üçünde en az 15 / 20 / 6 / 20 CP olan aday İngilizce seçim mülakatıyla da girebilir; bölümün kendi sayfası davet için ayrıca üniversiteden 'yılın en iyi %10'unda' belgesi istiyor (mülakat alanına bak). En az 3 yıllık, 180 ECTS'lik lisans gerekiyor."
         },
         "gpa": {
-          "note": "Asgari not yok ama sıralamada en çok ağırlık nottaki: 190 puanın 70'i lisans notundan, kalanı teorik (20), pratik (50), bilgisayar müh. (10) ve matematik (40) kredilerinden."
+          "note": "Asgari not yok ama sıralamada en çok ağırlık nottaki: 190 puanın 70'i lisans notundan, kalanı teorik (20), pratik (50), bilgisayar müh. (10) ve matematik (40) kredilerinden.",
+          "none": true
         },
         "portal": "KIT başvuru portalı (doğrudan)",
         "interview": "Dört kredi alanından birinde eksik varsa (diğer üçünde asgari kredi tutuyorsa) seçime İngilizce uygunluk mülakatıyla girilebilir; istisnai durumda Zoom. Kaynaklar çelişiyor: program sayfası (sle.kit.edu) yalnızca kredi şartını yazıyor; bölümün kendi sayfası (informatik.kit.edu, 2 Kasım 2026) davet için ek olarak üniversiteden 'yılın en iyi %10'unda' olduğuna dair belge istiyor. Seçim yönetmeliği okunmadı; güvenli tarafta kalıp belgeyi gerekli say. Mülakat 0–60 puan, 30'un altı başarısız."
@@ -223,7 +236,10 @@
           "areas": [
             {
               "area": "Temel matematik (lineer cebir, analiz)",
-              "min": 20
+              "min": 20,
+              "keys": [
+                "math"
+              ]
             }
           ],
           "note": "Ayrıca üç alandan birinde en az 40, diğer ikisinin her birinde en az 12 kredi: (1) uygulamalı matematik, (2) informatik, (3) doğa/mühendislik/ekonomi bilimi. CS mezunu için risk, üçüncü alanda (fizik vb.) 12 krediye ulaşmak. En az 6 kredilik bitirme tezi isteniyor. 12 krediye kadar eksik şartlı kabulle telafi edilebilir."

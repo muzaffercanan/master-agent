@@ -1,48 +1,52 @@
-// User state kept in localStorage: profile, shortlist, compare list, application tracker, to-do list, notes.
-// Notes are also mirrored to notes/notlar.json through the dev server (scripts/notes-plugin.ts).
+// User state kept in localStorage: profile, shortlist, compare list, hidden list, application tracker, to-do list, notes.
+// The dev server (scripts/notes-plugin.ts) mirrors it to disk: notes to notes/notlar.json (merged note by note),
+// everything else to notes/kullanici.json (the copy changed last wins).
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { EMPTY_PROFILE, type Profile } from "../lib/eligibility";
 import { mergeNotes, newNote, notesDiffer, type Note } from "../lib/notes";
+import { isNewer, MAX_COMPARE, mergeUser, parseBackup, pickUser, TRACK_STATUSES, type TrackEntry, type TrackStatus, type UserData } from "../lib/userdata";
 import { iso, today } from "../lib/dates";
 
-export const TRACK_STATUSES = ["araştırılıyor", "hazırlanıyor", "başvuruldu", "mülakat", "kabul", "ret", "vazgeçildi"] as const;
-export type TrackStatus = (typeof TRACK_STATUSES)[number];
-export interface TrackEntry {
-  status: TrackStatus;
-  docs: Record<string, boolean>;
-  notes: string;
-  updated: string;
-}
+export { MAX_COMPARE, TRACK_STATUSES, type TrackEntry, type TrackStatus };
 
 interface UserState {
   profile: Profile;
   shortlist: string[]; // program keys "uni/prog"
   compare: string[];
+  /** schools ("okul:<id>") and programs ("uni/prog") the user ruled out; lists leave them out unless asked */
+  hidden: string[];
   tracker: Record<string, TrackEntry>;
   /** ticked to-do items by id (data/checklist.json) */
   checklist: Record<string, boolean>;
   /** personal notes, deleted ones kept as tombstones */
   notes: Note[];
+  /** ISO time of the user's last change to anything but notes; decides which copy (browser or disk) is current */
+  updated?: string;
 }
 
-/** Where the notes are safe: "disk" = written to notes/notlar.json, "local" = only this browser. */
+/** Where the data is safe: "disk" = written to the notes/ folder, "local" = only this browser. */
 export interface NotesSync {
   state: "loading" | "disk" | "local" | "error";
   at?: string;
 }
 
 const KEY = "mla_v2_user";
-const EMPTY: UserState = { profile: EMPTY_PROFILE, shortlist: [], compare: [], tracker: {}, checklist: {}, notes: [] };
+const EMPTY: UserState = { profile: EMPTY_PROFILE, shortlist: [], compare: [], hidden: [], tracker: {}, checklist: {}, notes: [] };
 const NOTES_URL = "./__notes";
+const USER_URL = "./__user";
 const nowIso = () => new Date().toISOString();
 const uid = () => (typeof crypto !== "undefined" && "randomUUID" in crypto ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`);
+const JSON_HEAD = { "Content-Type": "application/json" };
+
+/** Older saves lack newer fields; fill them in instead of dropping the save. */
+function normalize(s: Partial<UserState>): UserState {
+  return { ...EMPTY, ...s, profile: { ...EMPTY_PROFILE, ...(s.profile ?? {}) }, notes: Array.isArray(s.notes) ? s.notes : [] };
+}
 
 function load(): UserState {
   try {
     const raw = localStorage.getItem(KEY);
-    if (!raw) return EMPTY;
-    const s = JSON.parse(raw) as Partial<UserState>;
-    return { ...EMPTY, ...s, profile: { ...EMPTY_PROFILE, ...(s.profile ?? {}) } };
+    return raw ? normalize(JSON.parse(raw) as Partial<UserState>) : EMPTY;
   } catch {
     return EMPTY;
   }
@@ -53,10 +57,13 @@ interface Store extends UserState {
   toggleShortlist: (key: string) => void;
   toggleCompare: (key: string) => void;
   clearCompare: () => void;
+  toggleHidden: (key: string) => void;
   setTrack: (key: string, patch: Partial<TrackEntry>) => void;
   removeTrack: (key: string) => void;
   setChecked: (id: string, done: boolean) => void;
   notesSync: NotesSync;
+  /** same for everything that is not a note (notes/kullanici.json) */
+  userSync: NotesSync;
   /** creates an empty note and returns its id */
   addNote: (link?: string) => string;
   updateNote: (id: string, patch: Partial<Pick<Note, "title" | "body" | "link" | "pinned">>) => void;
@@ -66,10 +73,11 @@ interface Store extends UserState {
 }
 
 const Ctx = createContext<Store | null>(null);
-export const MAX_COMPARE = 4;
 
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<UserState>(load);
+  const stateRef = useRef(state);
+  stateRef.current = state;
   useEffect(() => {
     try {
       localStorage.setItem(KEY, JSON.stringify(state));
@@ -78,18 +86,32 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     }
   }, [state]);
 
+  // another tab of the app changed the saved state: take it over, so this tab cannot write a stale copy back
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key !== KEY || !e.newValue) return;
+      setState(prev => {
+        const next = load();
+        return { ...next, notes: notesDiffer(next.notes, prev.notes) ? mergeNotes(next.notes, prev.notes) : next.notes };
+      });
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
+  }, []);
+
+  /** A change the user made to anything but notes: stamps the state so the newest copy can be told apart. */
+  const mut = useCallback((fn: (s: UserState) => UserState) => setState(s => ({ ...fn(s), updated: nowIso() })), []);
+
   // ---- notes mirror on disk ----
   const [notesSync, setNotesSync] = useState<NotesSync>({ state: "loading" });
   const loaded = useRef(false);
   const lastSent = useRef("");
-  const notesRef = useRef(state.notes);
-  notesRef.current = state.notes;
 
   const pushNotes = useCallback(async (notes: Note[], keepalive = false) => {
     const json = JSON.stringify({ notes });
     if (json === lastSent.current) return;
     try {
-      const r = await fetch(NOTES_URL, { method: "PUT", headers: { "Content-Type": "application/json" }, body: json, keepalive });
+      const r = await fetch(NOTES_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive });
       if (!r.ok) throw new Error(String(r.status));
       lastSent.current = json;
       const disk = ((await r.json()) as { notes: Note[] }).notes;
@@ -100,28 +122,66 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
-  // read the disk copy on start and whenever the tab comes back into view (another tab or port may have written it)
+  // ---- profile, lists and tracker mirror on disk ----
+  const [userSync, setUserSync] = useState<NotesSync>({ state: "loading" });
+  const userLoaded = useRef(false);
+  const userSent = useRef("");
+
+  const pushUser = useCallback(async (s: UserState, keepalive = false) => {
+    const data = pickUser(s);
+    // a copy the user never changed (a fresh browser or port) must not replace what is on disk
+    if (!data.updated) return;
+    const json = JSON.stringify({ state: data });
+    if (json === userSent.current) return;
+    try {
+      const r = await fetch(USER_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive });
+      if (!r.ok) throw new Error(String(r.status));
+      userSent.current = json;
+      const disk = ((await r.json()) as { state: UserData | null }).state;
+      if (disk && isNewer(disk, data)) setState(cur => (isNewer(disk, cur) ? normalize({ ...(disk as Partial<UserState>), notes: cur.notes }) : cur));
+      setUserSync({ state: "disk", at: nowIso() });
+    } catch {
+      setUserSync(x => ({ state: x.state === "disk" ? "error" : "local", at: x.at }));
+    }
+  }, []);
+
+  // read the disk copies on start and whenever the tab comes back into view (another tab or port may have written them)
   useEffect(() => {
     let alive = true;
-    const pull = () =>
+    const json = (r: Response) => (r.ok && r.headers.get("content-type")?.includes("json") ? r.json() : Promise.reject(new Error("no server")));
+    const pull = () => {
       fetch(NOTES_URL)
-        .then(r => (r.ok && r.headers.get("content-type")?.includes("json") ? r.json() : Promise.reject(new Error("no notes server"))))
+        .then(json)
         .then((d: { notes: Note[] }) => {
           if (!alive) return;
-          const merged = mergeNotes(notesRef.current, d.notes);
+          const merged = mergeNotes(stateRef.current.notes, d.notes);
           setState(s => (notesDiffer(s.notes, d.notes) ? { ...s, notes: mergeNotes(s.notes, d.notes) } : s));
           loaded.current = true;
           void pushNotes(merged);
         })
         .catch(() => alive && setNotesSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local" })));
-    void pull();
-    const onShow = () => document.visibilityState === "visible" && void pull();
+      fetch(USER_URL)
+        .then(json)
+        .then((d: { state: UserData | null }) => {
+          if (!alive) return;
+          userLoaded.current = true;
+          const disk = d.state;
+          if (disk && isNewer(disk, stateRef.current)) {
+            setState(cur => (isNewer(disk, cur) ? normalize({ ...(disk as Partial<UserState>), notes: cur.notes }) : cur));
+            setUserSync({ state: "disk", at: nowIso() });
+          } else if (stateRef.current.updated) void pushUser(stateRef.current);
+          else setUserSync({ state: "disk" });
+        })
+        .catch(() => alive && setUserSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local" })));
+    };
+    pull();
+    const onShow = () => document.visibilityState === "visible" && pull();
     document.addEventListener("visibilitychange", onShow);
     return () => {
       alive = false;
       document.removeEventListener("visibilitychange", onShow);
     };
-  }, [pushNotes]);
+  }, [pushNotes, pushUser]);
 
   useEffect(() => {
     if (!loaded.current) return;
@@ -130,43 +190,57 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, [state.notes, pushNotes]);
 
   useEffect(() => {
-    const flush = () => loaded.current && void pushNotes(notesRef.current, true);
+    if (!userLoaded.current) return;
+    const t = setTimeout(() => void pushUser(stateRef.current), 600);
+    return () => clearTimeout(t);
+  }, [state.updated, pushUser]);
+
+  useEffect(() => {
+    const flush = () => {
+      if (loaded.current) void pushNotes(stateRef.current.notes, true);
+      if (userLoaded.current) void pushUser(stateRef.current, true);
+    };
     window.addEventListener("pagehide", flush);
     return () => window.removeEventListener("pagehide", flush);
-  }, [pushNotes]);
+  }, [pushNotes, pushUser]);
 
   const toggle = (list: string[], key: string, max = Infinity) =>
     list.includes(key) ? list.filter(k => k !== key) : list.length >= max ? list : [...list, key];
 
-  const setTrack = useCallback((key: string, patch: Partial<TrackEntry>) => {
-    setState(s => {
-      const prev = s.tracker[key] ?? { status: "araştırılıyor" as TrackStatus, docs: {}, notes: "", updated: "" };
-      return { ...s, tracker: { ...s.tracker, [key]: { ...prev, ...patch, updated: iso(today()) } } };
-    });
-  }, []);
+  const setTrack = useCallback(
+    (key: string, patch: Partial<TrackEntry>) => {
+      mut(s => {
+        const prev = s.tracker[key] ?? { status: "araştırılıyor" as TrackStatus, docs: {}, notes: "", updated: "" };
+        return { ...s, tracker: { ...s.tracker, [key]: { ...prev, ...patch, updated: iso(today()) } } };
+      });
+    },
+    [mut],
+  );
 
   const store = useMemo<Store>(
     () => ({
       ...state,
-      setProfile: profile => setState(s => ({ ...s, profile })),
-      toggleShortlist: key => setState(s => ({ ...s, shortlist: toggle(s.shortlist, key) })),
-      toggleCompare: key => setState(s => ({ ...s, compare: toggle(s.compare, key, MAX_COMPARE) })),
-      clearCompare: () => setState(s => ({ ...s, compare: [] })),
+      setProfile: profile => mut(s => ({ ...s, profile })),
+      toggleShortlist: key => mut(s => ({ ...s, shortlist: toggle(s.shortlist, key) })),
+      toggleCompare: key => mut(s => ({ ...s, compare: toggle(s.compare, key, MAX_COMPARE) })),
+      clearCompare: () => mut(s => ({ ...s, compare: [] })),
+      toggleHidden: key => mut(s => ({ ...s, hidden: toggle(s.hidden, key) })),
       setTrack,
       removeTrack: key =>
-        setState(s => {
+        mut(s => {
           const tracker = { ...s.tracker };
           delete tracker[key];
           return { ...s, tracker };
         }),
       setChecked: (id, done) =>
-        setState(s => {
+        mut(s => {
           const checklist = { ...s.checklist };
           if (done) checklist[id] = true;
           else delete checklist[id];
           return { ...s, checklist };
         }),
       notesSync,
+      userSync,
       addNote: link => {
         const n = newNote(uid(), nowIso(), link);
         setState(s => ({ ...s, notes: [...s.notes, n] }));
@@ -176,13 +250,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       deleteNote: id => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? { ...n, title: "", body: "", deleted: true, updated: nowIso() } : n)) })),
       exportJson: () => JSON.stringify({ version: 2, ...state }, null, 2),
       importJson: text => {
-        const s = JSON.parse(text) as Partial<UserState>;
-        if (!s || typeof s !== "object" || !("profile" in s)) throw new Error("Bu dosya bir Master Atlası yedeği değil.");
-        // notes are merged, never replaced: an old backup must not erase newer notes
-        setState(prev => ({ ...EMPTY, ...s, profile: { ...EMPTY_PROFILE, ...(s.profile ?? {}) }, notes: mergeNotes(prev.notes, Array.isArray(s.notes) ? s.notes : []) }));
+        const b = parseBackup(text); // throws a readable message when the file is not a backup
+        // a backup is merged in, never laid over the current data: nothing the user has now is lost,
+        // and where both hold a value the copy changed last keeps it (see mergeUser)
+        mut(prev => ({ ...normalize(mergeUser(pickUser(prev), b) as Partial<UserState>), notes: mergeNotes(prev.notes, b.notes as Note[]) }));
       },
     }),
-    [state, setTrack, notesSync],
+    [state, setTrack, notesSync, userSync, mut],
   );
   return <Ctx.Provider value={store}>{children}</Ctx.Provider>;
 }

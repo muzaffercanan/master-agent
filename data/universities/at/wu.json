@@ -127,7 +127,12 @@
           "areas": [
             {
               "area": "Matematik / istatistik / bilgisayar (ya da en az 60 ECTS işletme / iktisat / finans)",
-              "min": 45
+              "min": 45,
+              "keys": [
+                "math",
+                "stats",
+                "cs"
+              ]
             }
           ],
           "note": "İki koldan biri yeter: en az 60 ECTS işletme-iktisat-finans veya en az 45 ECTS matematik-istatistik-bilgisayar. CS lisansı ikinci koldan karşılayabilir."

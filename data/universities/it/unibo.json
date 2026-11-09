@@ -6,29 +6,69 @@
   "city": "Bologna",
   "region": "Emilia-Romagna",
   "type": "state",
-  "languages": ["en", "it"],
+  "languages": [
+    "en",
+    "it"
+  ],
   "rankings": {
-    "theWorld": { "year": 2027, "rank": "=111" },
-    "theCs": { "year": 2026, "rank": "101–125" }
+    "theWorld": {
+      "year": 2027,
+      "rank": "=111"
+    },
+    "theCs": {
+      "year": 2026,
+      "rank": "101–125"
+    }
   },
   "intakes": [],
   "costs": {
-    "tuition": { "kind": "varies", "note": "2026/27: 157,04 € sabit kısım + programa göre değişen en yüksek tutar. ISEE veya yurt dışı gelir belgesi verilmezse tam tutar ödenir. Göstergesi 27.000 €'yu geçmeyen öğrenci yalnızca 157,04 € öder. Türkiye OECD üyesi olduğu için ülkeye göre indirimli sabit ücretten yararlanamaz." },
-    "regionalFee": { "region": "Emilia-Romagna", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "Birinci taksitle birlikte tahsil edilir." }
+    "tuition": {
+      "kind": "varies",
+      "note": "2026/27: 157,04 € sabit kısım + programa göre değişen en yüksek tutar. ISEE veya yurt dışı gelir belgesi verilmezse tam tutar ödenir. Göstergesi 27.000 €'yu geçmeyen öğrenci yalnızca 157,04 € öder. Türkiye OECD üyesi olduğu için ülkeye göre indirimli sabit ücretten yararlanamaz."
+    },
+    "regionalFee": {
+      "region": "Emilia-Romagna",
+      "fee": {
+        "amount": 140,
+        "currency": "EUR",
+        "per": "year"
+      },
+      "appliesTo": "all",
+      "status": "kesin",
+      "note": "Birinci taksitle birlikte tahsil edilir."
+    }
   },
   "scholarships": [],
   "admissionsSummary": "Her programın kendi çağrı (bando) belgesi var; tarihler, turlar ve İngilizce eşiği orada. AB dışı adaylar için turlar AB vatandaşlarınınkinden önce kapanır. Başvuru Studenti Online'dan yapılır; kabulden sonra birinci taksit ödenir ve Universitaly ön kaydı onaylanır.",
   "fundingSummary": "Ücret, yurt dışı gelir belgeleri ER.GO'ya zamanında verilirse ciddi düşer (2026/27 için kişisel ve ekonomik veriler 30 Ekim, belgeler 20 Kasım 2026). Bölgesel burs ve yurt ER.GO'dan. UniBo'nun International Talents @Unibo bursu 2025/26'da 30 kişiye verildi, GRE puanıyla seçti ve 30 yaş sınırı vardı; 2026/27 ve 2027/28 çağrıları görülemedi. UniBo, IYT programında yok.",
   "people": [],
   "links": [
-    { "label": "Artificial Intelligence: kayıt şartları", "url": "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol" },
-    { "label": "Ücretler, muafiyetler ve son günler 2026/27", "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines" },
-    { "label": "ISEE ve yurt dışı gelir belgeleri", "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/submitting-the-isee-or-documents-for-foreign-income-for-university-fee-exemptions" }
+    {
+      "label": "Artificial Intelligence: kayıt şartları",
+      "url": "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol"
+    },
+    {
+      "label": "Ücretler, muafiyetler ve son günler 2026/27",
+      "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines"
+    },
+    {
+      "label": "ISEE ve yurt dışı gelir belgeleri",
+      "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/submitting-the-isee-or-documents-for-foreign-income-for-university-fee-exemptions"
+    }
   ],
   "sources": [
-    { "label": "UniBo AI: 2026/27 kabul çağrısı (PDF)", "url": "https://corsi.unibo.it/s/3387/p/en/enrolling-new/call-for-admissions-2026-27.pdf/@@download/file/Call%20for%20admissions%202026-27_new%20intakes.pdf" },
-    { "label": "UniBo: 2026/27 programlara göre en yüksek ücret tablosu (PDF)", "url": "https://www.unibo.it/en/attachments/Tabellaimportimassimi2627.pdf" },
-    { "label": "Emilia-Romagna: bölgesel vergi", "url": "https://finanze.regione.emilia-romagna.it/tributi-regionali/tasse/diritto-allo-studio/come-si-paga" }
+    {
+      "label": "UniBo AI: 2026/27 kabul çağrısı (PDF)",
+      "url": "https://corsi.unibo.it/s/3387/p/en/enrolling-new/call-for-admissions-2026-27.pdf/@@download/file/Call%20for%20admissions%202026-27_new%20intakes.pdf"
+    },
+    {
+      "label": "UniBo: 2026/27 programlara göre en yüksek ücret tablosu (PDF)",
+      "url": "https://www.unibo.it/en/attachments/Tabellaimportimassimi2627.pdf"
+    },
+    {
+      "label": "Emilia-Romagna: bölgesel vergi",
+      "url": "https://finanze.regione.emilia-romagna.it/tributi-regionali/tasse/diritto-allo-studio/come-si-paga"
+    }
   ],
   "verifiedAt": "2026-11-04",
   "programs": [
@@ -36,9 +76,15 @@
       "id": "artificial-intelligence",
       "name": "Artificial Intelligence",
       "degree": "Laurea Magistrale (MSc)",
-      "levels": ["master-thesis"],
-      "fields": ["ai"],
-      "languages": ["en"],
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "ai"
+      ],
+      "languages": [
+        "en"
+      ],
       "durationSemesters": 4,
       "ects": 120,
       "intakes": [
@@ -47,29 +93,90 @@
           "cycle": "2027-28",
           "offered": "yes",
           "rounds": [
-            { "name": "1. tur", "open": "2026-11-27", "deadline": "2027-01-14", "audience": "all" },
-            { "name": "2. tur", "open": "2027-01-15", "deadline": "2027-02-25", "audience": "all" },
-            { "name": "3. tur (AB dışı için son)", "open": "2027-02-26", "deadline": "2027-04-09", "audience": "all" }
+            {
+              "name": "1. tur",
+              "open": "2026-11-27",
+              "deadline": "2027-01-14",
+              "audience": "all"
+            },
+            {
+              "name": "2. tur",
+              "open": "2027-01-15",
+              "deadline": "2027-02-25",
+              "audience": "all"
+            },
+            {
+              "name": "3. tur (AB dışı için son)",
+              "open": "2027-02-26",
+              "deadline": "2027-04-09",
+              "audience": "all"
+            }
           ],
           "status": "tahmin",
           "note": "2026/27 çağrısından bir yıl kaydırıldı. 2026/27'de: 1. tur 27 Kasım 2025 – 14 Ocak 2026, 2. tur 15 Ocak – 25 Şubat, 3. tur 26 Şubat – 9 Nisan (saat 13.00); sonuçlar yaklaşık bir ay sonra; AB dışı adaylar 9 Nisan'dan sonra başvuramıyordu. Kural: 1. turda reddedilen sonraki turlara yeniden girebilir, 2. turdan itibaren reddedilen giremez; bu yüzden 1. tur avantajlı. Kontenjan sınırı yok. 2027/28 çağrısı 4 Kasım 2026 itibarıyla yayımlanmadı. Eski kayıttaki '21 Kasım 2026' tarihi hiçbir resmi belgede yok. Ders başlangıcı Eylül–Ekim 2027."
         }
       ],
       "requirements": {
-        "english": { "ielts": 5.5, "toefl": 80, "cambridge": "B2 First", "moiAccepted": false, "note": "Program sayfası (4 Kasım 2026): B2 belgesi, 3 yıldan eski olmamalı. IELTS 5,5; TOEFL iBT 80; Cambridge First; PTE Academic 51; TOEIC ve Trinity ISE II de var. Yabancı üniversitelerin İngilizce yeterlik veya MOI yazıları kabul edilmiyor." },
-        "ects": { "areas": [{ "area": "Bilgisayar bilimi dersleri (CSCI)", "min": 18 }], "note": "Bilgisayar bilimi, bilgi mühendisliği, matematik, fizik veya istatistik sınıfında lisans ya da kurulun uygun gördüğü yabancı derece. CSCI, lisansta alınan bilgisayar bilimi kredisidir. Henüz mezun olmayanların transkriptinde en az 150 ECTS olmalı." },
-        "documents": ["CV", "İngilizce belgesi", "Transkript", "Kimlik / pasaport", "Zorunlu Microsoft formu (aynı tur son gününe kadar)", "İsteğe bağlı: niyet mektubu, İtalyanca belgesi"],
-        "gpa": { "note": "Resmi eşik (2026/27 çağrısı ve program sayfası): 110/110 veya yabancı eşdeğeriyle mezun olan doğrudan yeterli. Diğerleri için akademik başarı göstergesi (API) en az 26/30 ve en az 18 bilgisayar kredisi, ya da en az 25,5/30 ve en az 48 kredi. API 25,5'in altındaysa aday yetersiz sayılıyor. Mezuniyet notu olmayan adayda API = GNO'nun 30'luk ölçeğe çevrilmiş hali + 0,25. Dönüşümü kurul okulun not sistemine ve itibarına bakarak yapıyor, yöntemini yayımlamıyor. Örnek hesap (resmi değil): 2,75/4 doğrusal olarak 20,6/30 eder; İtalya'da sık kullanılan 18 + 12·(GNO − 2)/(4 − 2) formülüyle 22,5/30. İkisi de 25,5'in altında; 2,75 GNO ile yetersiz sayılma riski yüksek. Mülakat veya yazılı sınav yok." },
+        "english": {
+          "ielts": 5.5,
+          "toefl": 80,
+          "cambridge": "B2 First",
+          "moiAccepted": false,
+          "note": "Program sayfası (4 Kasım 2026): B2 belgesi, 3 yıldan eski olmamalı. IELTS 5,5; TOEFL iBT 80; Cambridge First; PTE Academic 51; TOEIC ve Trinity ISE II de var. Yabancı üniversitelerin İngilizce yeterlik veya MOI yazıları kabul edilmiyor."
+        },
+        "ects": {
+          "areas": [
+            {
+              "area": "Bilgisayar bilimi dersleri (CSCI)",
+              "min": 18,
+              "keys": [
+                "cs"
+              ]
+            }
+          ],
+          "note": "Bilgisayar bilimi, bilgi mühendisliği, matematik, fizik veya istatistik sınıfında lisans ya da kurulun uygun gördüğü yabancı derece. CSCI, lisansta alınan bilgisayar bilimi kredisidir. Henüz mezun olmayanların transkriptinde en az 150 ECTS olmalı."
+        },
+        "documents": [
+          "CV",
+          "İngilizce belgesi",
+          "Transkript",
+          "Kimlik / pasaport",
+          "Zorunlu Microsoft formu (aynı tur son gününe kadar)",
+          "İsteğe bağlı: niyet mektubu, İtalyanca belgesi"
+        ],
+        "gpa": {
+          "note": "Resmi eşik (2026/27 çağrısı ve program sayfası): 110/110 veya yabancı eşdeğeriyle mezun olan doğrudan yeterli. Diğerleri için akademik başarı göstergesi (API) en az 26/30 ve en az 18 bilgisayar kredisi, ya da en az 25,5/30 ve en az 48 kredi. API 25,5'in altındaysa aday yetersiz sayılıyor. Mezuniyet notu olmayan adayda API = GNO'nun 30'luk ölçeğe çevrilmiş hali + 0,25. Dönüşümü kurul okulun not sistemine ve itibarına bakarak yapıyor, yöntemini yayımlamıyor. Örnek hesap (resmi değil): 2,75/4 doğrusal olarak 20,6/30 eder; İtalya'da sık kullanılan 18 + 12·(GNO − 2)/(4 − 2) formülüyle 22,5/30. İkisi de 25,5'in altında; 2,75 GNO ile yetersiz sayılma riski yüksek. Mülakat veya yazılı sınav yok."
+        },
         "otherLanguage": "AB dışı öğrenciler İtalyanca belgesi (CELI, CILS, PLIDA, CERT.IT vb.) sunmazsa ders planına İtalyanca bir ders eklemek zorunda.",
         "portal": "UniBo Studenti Online + zorunlu Microsoft formu → kabul → birinci taksit → Universitaly ön kaydı"
       },
       "costs": {
-        "tuition": { "kind": "paid", "fee": { "amount": 3217.04, "currency": "EUR", "per": "year" }, "note": "2026/27 tam tutar: AI için 3.060 € değişken + 157,04 € sabit (bölge vergisi, pul ve sigorta hariç). Yurt dışı gelir belgeleriyle hesaplanan gösterge 27.000 €'yu geçmezse yalnızca 157,04 €; 27.000 € üstünde kademeli. Belgeler ER.GO'ya İtalyanca tercüme ve apostille verilir; son günü kaçıran tam tutarı öder." },
-        "regionalFee": { "region": "Emilia-Romagna", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin" }
+        "tuition": {
+          "kind": "paid",
+          "fee": {
+            "amount": 3217.04,
+            "currency": "EUR",
+            "per": "year"
+          },
+          "note": "2026/27 tam tutar: AI için 3.060 € değişken + 157,04 € sabit (bölge vergisi, pul ve sigorta hariç). Yurt dışı gelir belgeleriyle hesaplanan gösterge 27.000 €'yu geçmezse yalnızca 157,04 €; 27.000 € üstünde kademeli. Belgeler ER.GO'ya İtalyanca tercüme ve apostille verilir; son günü kaçıran tam tutarı öder."
+        },
+        "regionalFee": {
+          "region": "Emilia-Romagna",
+          "fee": {
+            "amount": 140,
+            "currency": "EUR",
+            "per": "year"
+          },
+          "appliesTo": "all",
+          "status": "kesin"
+        }
       },
       "scholarships": [],
       "links": [
-        { "label": "2026/27 kabul çağrısı (PDF)", "url": "https://corsi.unibo.it/s/3387/p/en/enrolling-new/call-for-admissions-2026-27.pdf/@@download/file/Call%20for%20admissions%202026-27_new%20intakes.pdf" }
+        {
+          "label": "2026/27 kabul çağrısı (PDF)",
+          "url": "https://corsi.unibo.it/s/3387/p/en/enrolling-new/call-for-admissions-2026-27.pdf/@@download/file/Call%20for%20admissions%202026-27_new%20intakes.pdf"
+        }
       ]
     },
     {
@@ -121,15 +228,26 @@
           "areas": [
             {
               "area": "Matematik, olasılık, istatistik, iktisat ve işletme (toplam)",
-              "min": 24
+              "min": 24,
+              "keys": [
+                "math",
+                "stats",
+                "business"
+              ]
             },
             {
               "area": "Bunun içinde olasılık ve istatistik",
-              "min": 6
+              "min": 6,
+              "keys": [
+                "stats"
+              ]
             },
             {
               "area": "Bunun içinde matematik",
-              "min": 10
+              "min": 10,
+              "keys": [
+                "math"
+              ]
             }
           ],
           "note": "Yabancı lisansta denkliği kurul değerlendiriyor. Müfredat şartı tutmazsa kayıt mümkün değil."

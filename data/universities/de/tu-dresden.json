@@ -123,23 +123,38 @@
           "areas": [
             {
               "area": "İşletim sistemleri, ağlar, dağıtık sistemler, veritabanları, veri güvenliği",
-              "min": 20
+              "min": 20,
+              "keys": [
+                "systems"
+              ]
             },
             {
               "area": "Teorik bilgisayar bilimi, algoritmalar ve veri yapıları",
-              "min": 10
+              "min": 10,
+              "keys": [
+                "theory"
+              ]
             },
             {
               "area": "Bilgisayar bilimi için matematik",
-              "min": 20
+              "min": 20,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Bilgisayar mimarisi, bilgisayar mühendisliği, yüksek başarımlı hesaplama",
-              "min": 5
+              "min": 5,
+              "keys": [
+                "systems"
+              ]
             },
             {
               "area": "Programlama, yazılım müh., HCI, grafik, UX ve web tasarımı",
-              "min": 25
+              "min": 25,
+              "keys": [
+                "programming"
+              ]
             }
           ],
           "note": "Bu alanlardan çakışmayan toplam 90 ECTS; kalan 10 ECTS istenen alanlara dağıtılabilir. Lisans bilgisayar bilimi olmalı. Karar ikili: kabul veya ret, şartlı kabul yok. Kredi saatleri ECTS'ye formülle çevrilip iki ondalıkla girilmeli."

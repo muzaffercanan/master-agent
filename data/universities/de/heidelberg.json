@@ -122,11 +122,17 @@
           "areas": [
             {
               "area": "Bilgisayar bilimi (pratik, teknik, algoritmalar ve veri yapıları, işletim sistemleri ve ağlar, yazılım müh., teorik, veritabanları)",
-              "min": 56
+              "min": 56,
+              "keys": [
+                "cs"
+              ]
             },
             {
               "area": "Matematik (lineer cebir, analiz, ileri matematik)",
-              "min": 16
+              "min": 16,
+              "keys": [
+                "math"
+              ]
             }
           ],
           "note": "Kontenjanlı ve seçimli. Ön eleme: not (en fazla 10) + alan bilgisi (15) + kişisel beyan (10) = 35 puan; sonra mülakat (15). Lisansın en az yarısı bilgisayar bilimi ve bitirme tezi bilgisayar biliminde olmalı."
@@ -226,15 +232,27 @@
           "areas": [
             {
               "area": "Matematik (en az 6 lineer cebir, 6 analiz, 6 ileri matematik: sayısal analiz, optimizasyon, diferansiyel denklemler …)",
-              "min": 24
+              "min": 24,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Pratik bilgisayar bilimi (en az 6 pratik CS, 6 algoritmalar, 6 ileri: görüntü işleme, grafik, paralel hesaplama, ML)",
-              "min": 24
+              "min": 24,
+              "keys": [
+                "theory",
+                "programming",
+                "ai"
+              ]
             },
             {
               "area": "Uygulama alanı (fizik, biyoloji, kimya, iktisat …)",
-              "min": 16
+              "min": 16,
+              "keys": [
+                "other",
+                "business"
+              ]
             }
           ],
           "note": "DAAD kaydındaki asgari şartlar. CS mezunu için risk: sayısal analiz gibi ileri matematik ve 16 kredilik uygulama alanı (ör. fizik dersleri)."
@@ -319,15 +337,25 @@
           "areas": [
             {
               "area": "Analiz",
-              "min": 8
+              "min": 8,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Lineer cebir",
-              "min": 8
+              "min": 8,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Şu beş alandan üçü, her biri 8: fonksiyonel analiz, diferansiyel geometri, optimizasyon, istatistik ve olasılık, sayısal analiz",
-              "min": 24
+              "min": 24,
+              "keys": [
+                "math",
+                "stats"
+              ]
             }
           ],
           "note": "Lisans matematik, fizik veya \"benzeri\" olmalı; matematik dersleri bu alanları karşılayan başka lisanslar da kabul ediliyor (SSS: CS mezunu ilke olarak başvurabilir). Başvuru formundaki beceri listeleri matematik lisansı düzeyinde: ölçü kuramına dayalı olasılık (Radon-Nikodym, martingaller, Markov zincirleri), Banach/Hilbert uzayları, konveks dualite ve KKT, LU/QR/SVD ve ODE yöntemleri. Tipik bir CS lisansındaki olasılık-istatistik ve kalkülüs dersleri bunları karşılamaz; en büyük risk bu."

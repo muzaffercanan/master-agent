@@ -56,7 +56,8 @@
     {
       "name": "Bilkent lisansüstü bursu",
       "provider": "Bilkent",
-      "coverage": "Kabul edilen herkese öğrenim bursu; nitelikli adaylara asistanlık, sağlık sigortası, kampüs konutu"
+      "coverage": "Kabul edilen herkese öğrenim bursu; nitelikli adaylara asistanlık, sağlık sigortası, kampüs konutu",
+      "status": "tahmin"
     }
   ],
   "people": [
@@ -241,6 +242,11 @@
       "note": "MFBE başvuru şartları (30 Ekim 2026): TOEFL iBT 87 veya yeni ölçekte 4,5; IELTS Academic 6,5 (her bölüm ≥ 5,5); PAE en az C. TOEFL Home Edition ve 'MyBest' puanı kabul edilmiyor; IELTS One Skill Retake kabul edilmiyor. Geçerlilik 2 yıl. TOEFL kodu 0620. Devlet üniversitesi merkezi şartı yalnızca doktora adayları için yazılmış.",
       "toefl": 87,
       "ielts": 6.5
+    },
+    "gpa": {
+      "none": true,
+      "scale": 4,
+      "note": "MFBE: yüksek lisans başvurularında enstitü genelinde asgari GNO yok; program kendi ölçütünü koyabilir. Lisanstan doktoraya 3,00/4,00."
     }
   }
 }

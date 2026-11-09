@@ -116,15 +116,25 @@
           "areas": [
             {
               "area": "Matematik temelleri (mantık, ayrık yapılar, lineer cebir, analiz, sayısal, olasılık …)",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "math",
+                "stats"
+              ]
             },
             {
               "area": "Algoritma kuramı, karmaşıklık ve biçimsel diller (programlama sayılmaz)",
-              "min": 14
+              "min": 14,
+              "keys": [
+                "theory"
+              ]
             },
             {
               "area": "Programlama, yazılım teknolojisi ve bilgi sistemleri (YZ ve grafik dahil)",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "programming"
+              ]
             }
           ],
           "note": "Ayrıca en az 12 ECTS'lik, Bonn lisans standartlarında bilimsel bir bitirme tezi (en az ~750 satır metin) şart. AB dışı adayların çoğu tez şartı veya İngilizce belgesi yüzünden elenmiş."
@@ -190,15 +200,25 @@
           "areas": [
             {
               "area": "Matematik temelleri (mantık, ayrık yapılar, lineer cebir, analiz, sayısal, olasılık …)",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "math",
+                "stats"
+              ]
             },
             {
               "area": "Algoritma kuramı, karmaşıklık ve biçimsel diller (programlama sayılmaz)",
-              "min": 14
+              "min": 14,
+              "keys": [
+                "theory"
+              ]
             },
             {
               "area": "Programlama, yazılım teknolojisi ve bilgi sistemleri (YZ ve grafik dahil)",
-              "min": 20
+              "min": 20,
+              "keys": [
+                "programming"
+              ]
             }
           ],
           "note": "Ayrıca en az 12 ECTS'lik, Bonn lisans standartlarında bilimsel bir bitirme tezi (en az ~750 satır metin) şart. AB dışı adayların çoğu tez şartı veya İngilizce belgesi yüzünden elenmiş."
@@ -271,19 +291,32 @@
           "areas": [
             {
               "area": "Matematik temelleri (mantık, ayrık yapılar, lineer cebir, analiz, sayısal, olasılık …)",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "math",
+                "stats"
+              ]
             },
             {
               "area": "Algoritma kuramı, karmaşıklık ve biçimsel diller (programlama sayılmaz)",
-              "min": 9
+              "min": 9,
+              "keys": [
+                "theory"
+              ]
             },
             {
               "area": "Programlama, yazılım teknolojisi ve bilgi sistemleri (YZ ve grafik dahil)",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "programming"
+              ]
             },
             {
               "area": "BT güvenliği ve insan-bilgisayar etkileşimi temelleri",
-              "min": 24
+              "min": 24,
+              "keys": [
+                "systems"
+              ]
             }
           ],
           "note": "Ayrıca en az 12 ECTS'lik, Bonn lisans standartlarında bilimsel bir bitirme tezi (en az ~750 satır metin) şart. AB dışı adayların çoğu tez şartı veya İngilizce belgesi yüzünden elenmiş."

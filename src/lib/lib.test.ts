@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
-import { bavarian, checkRequirements, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
+import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, type UserData } from "./userdata";
+import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
 import { audienceApplies, nextDeadline, singleTermOnly } from "./programs";
 import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
@@ -570,5 +571,182 @@ describe("dataset warnings", () => {
     expect(r.warnings).toHaveLength(2);
     expect(r.warnings[0]).toContain("semesterFee");
     expect(r.warnings[1]).toContain("ielts, moiAccepted");
+  });
+});
+
+describe("userdata & backup", () => {
+  it("merges two copies without either side wiping the other", () => {
+    const older: Partial<UserData> = {
+      profile: { ...EMPTY_PROFILE, gpa: 2.75, yds: 85, ects: { Matematik: 30, Programlama: 18 } },
+      shortlist: ["odtu/bilgisayar-muhendisligi", "tum/informatics"],
+      compare: ["odtu/bilgisayar-muhendisligi", "rwth/computer-science"],
+      tracker: {
+        "odtu/bilgisayar-muhendisligi": { status: "araştırılıyor", docs: { Transkript: true }, notes: "Hocaya e-posta atıldı", updated: "2026-11-01" },
+        "tum/informatics": { status: "araştırılıyor", docs: {}, notes: "Eski not", updated: "2026-11-01" },
+      },
+      checklist: { "pasaport": true },
+      updated: "2026-11-05T10:00:00.000Z",
+    };
+    const newer: Partial<UserData> = {
+      profile: { ...EMPTY_PROFILE, gpa: 2.8, ielts: 7.0, ects: { Matematik: 36, İstatistik: 6 } },
+      shortlist: ["rwth/computer-science", "tum/informatics"],
+      compare: ["tum/informatics", "kit/computer-science", "saarland/computer-science"],
+      tracker: {
+        "odtu/bilgisayar-muhendisligi": { status: "hazırlanıyor", docs: { CV: true }, notes: "", updated: "2026-11-08" },
+        "tum/informatics": { status: "başvuruldu", docs: { CV: true }, notes: "VPD yüklendi", updated: "2026-11-09" },
+        "kit/computer-science": { status: "araştırılıyor", docs: {}, notes: "", updated: "2026-11-09" },
+      },
+      checklist: { "transkript": true },
+      updated: "2026-11-09T12:00:00.000Z",
+    };
+
+    const m = mergeUser(older, newer);
+    // newer gpa & ielts win, older yds is preserved, ects areas are unioned with newer winning on collision
+    expect(m.profile).toEqual({
+      ...EMPTY_PROFILE,
+      gpa: 2.8,
+      yds: 85,
+      ielts: 7.0,
+      ects: { Matematik: 36, Programlama: 18, İstatistik: 6 },
+    });
+    expect(m.shortlist).toEqual(["rwth/computer-science", "tum/informatics", "odtu/bilgisayar-muhendisligi"]);
+    expect(m.compare).toEqual(["tum/informatics", "kit/computer-science", "saarland/computer-science", "odtu/bilgisayar-muhendisligi"]);
+    expect(m.checklist).toEqual({ pasaport: true, transkript: true });
+    // odtu: newer status wins, ticked docs are unioned, older non-empty note is preserved when newer left notes blank
+    expect(m.tracker["odtu/bilgisayar-muhendisligi"]).toEqual({
+      status: "hazırlanıyor",
+      docs: { Transkript: true, CV: true },
+      notes: "Hocaya e-posta atıldı",
+      updated: "2026-11-08",
+    });
+    // tum: newer non-empty note wins
+    expect(m.tracker["tum/informatics"].notes).toBe("VPD yüklendi");
+    expect(m.tracker["kit/computer-science"].status).toBe("araştırılıyor");
+    expect(m.updated).toBe("2026-11-09T12:00:00.000Z");
+  });
+
+  it("never lets an empty untouched browser overwrite legacy data that lacks an updated timestamp", () => {
+    const legacy: Partial<UserData> = {
+      profile: { ...EMPTY_PROFILE, gpa: 2.75 },
+      shortlist: ["kit/computer-science"],
+    };
+    const m = mergeUser(EMPTY_USER, legacy);
+    expect(m.profile.gpa).toBe(2.75);
+    expect(m.shortlist).toEqual(["kit/computer-science"]);
+    expect(hasUserData(EMPTY_USER)).toBe(false);
+    expect(hasUserData(legacy)).toBe(true);
+    expect(isNewer({ updated: "2026-11-10T00:00:00Z" }, legacy)).toBe(true);
+    expect(userDiffer(EMPTY_USER, legacy)).toBe(true);
+    expect(userDiffer(legacy, { ...legacy, updated: "2026-11-10T00:00:00Z" })).toBe(false);
+    expect(pickUser({ ...legacy, shortlist: ["a"] } as UserData).shortlist).toEqual(["a"]);
+  });
+
+  it("validates backups with Zod, checks version, and computes diff counts before import", () => {
+    expect(() => parseBackup("{bozuk")).toThrow("JSON");
+    expect(() => parseBackup(JSON.stringify({ shortlist: [] }))).toThrow("Master Atlası yedeği değil");
+    expect(() => parseBackup(JSON.stringify({ version: 99, profile: EMPTY_PROFILE }))).toThrow("sürüm");
+    expect(() => parseBackup(JSON.stringify({ version: 2, profile: { ...EMPTY_PROFILE, ielts: 12 } }))).toThrow("profile.ielts");
+    expect(() => parseBackup(JSON.stringify({ version: 2, profile: EMPTY_PROFILE, shortlist: [123] }))).toThrow("shortlist");
+
+    const cur: Partial<UserData> & { notes: Note[] } = {
+      profile: { ...EMPTY_PROFILE, gpa: 2.75 },
+      shortlist: ["a/b"],
+      compare: [],
+      tracker: {},
+      checklist: { p1: true },
+      notes: [{ id: "n1", title: "T", body: "B", created: "2026-11-01T00:00:00Z", updated: "2026-11-01T00:00:00Z" }],
+    };
+    const backupText = JSON.stringify({
+      version: 2,
+      profile: { ...EMPTY_PROFILE, gpa: 2.75, ielts: 7.0, ects: { Matematik: 30 } },
+      shortlist: ["a/b", "c/d"],
+      compare: ["a/b"],
+      tracker: { "c/d": { status: "araştırılıyor", docs: {}, notes: "not", updated: "2026-11-10" } },
+      checklist: { p1: true, p2: true },
+      notes: [
+        { id: "n1", title: "T", body: "B", created: "2026-11-01T00:00:00Z", updated: "2026-11-01T00:00:00Z" },
+        { id: "n2", title: "Yeni", body: "Metin", created: "2026-11-02T00:00:00Z", updated: "2026-11-02T00:00:00Z" },
+        { id: "n3", title: "", body: "", created: "2026-11-02T00:00:00Z", updated: "2026-11-02T00:00:00Z", deleted: true },
+      ],
+    });
+    const sum = summarizeBackup(backupText, cur);
+    expect(sum.version).toBe(2);
+    expect(sum.notes).toBe(2);
+    expect(sum.profileChanges).toEqual(["IELTS", "AKTS"]);
+    expect(sum.diff?.shortlist).toEqual({ current: 1, incoming: 2, after: 2, added: 1 });
+    expect(sum.diff?.tracker).toEqual({ current: 0, incoming: 1, after: 1, added: 1 });
+    expect(sum.diff?.checklist).toEqual({ current: 1, incoming: 2, after: 2, added: 1 });
+    expect(sum.diff?.notes).toEqual({ current: 1, incoming: 2, after: 2, added: 1 });
+  });
+});
+
+describe("profile extras", () => {
+  const de = { gpaConversion: { method: "bavarian", nMax: 4, nMin: 1, status: "tahmin", note: "" } } as unknown as Country;
+  it("an English-medium degree satisfies programs that accept it, and only those", () => {
+    const yes = { english: { ielts: 6.5, moiAccepted: true } };
+    expect(checkRequirements(yes, { ...EMPTY_PROFILE, moi: true }).overall).toBe("ok");
+    expect(checkRequirements(yes, EMPTY_PROFILE).overall).toBe("unknown");
+    expect(checkRequirements({ english: { ielts: 6.5, moiAccepted: false } }, { ...EMPTY_PROFILE, moi: true }).overall).toBe("unknown");
+    const words = checkRequirements({ english: { note: "B2", moiAccepted: true } }, { ...EMPTY_PROFILE, moi: true });
+    expect(words.overall).toBe("ok");
+    expect(words.unchecked).toEqual([]);
+  });
+  it("says so when the only score in the profile is from a test the school refuses", () => {
+    const r = checkRequirements({ english: { toefl: 80, yds: 67, notAccepted: ["ielts"] } }, { ...EMPTY_PROFILE, ielts: 8 });
+    expect(r.overall).toBe("unknown");
+    expect(r.items[0].detail).toBe("IELTS bu okulda kabul edilmiyor");
+  });
+  it("uses the VPD grade instead of the Bavarian estimate", () => {
+    const req = { gpa: { deMax: 2.5, scale: 4 as const } };
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, gpa: 2.75, deGrade: 2.9 }, de).overall).toBe("fail");
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, deGrade: 2.3 }, de).overall).toBe("ok");
+  });
+  it("treats a stated 'no minimum grade' as nothing to check, not as missing data", () => {
+    const r = checkRequirements({ gpa: { none: true, scale: 4 as const, note: "Asgari not yok" } }, EMPTY_PROFILE);
+    expect(r.unchecked).toEqual([]);
+    expect(r.overall).toBe("none");
+  });
+  it("adds up profile ECTS over the areas a requirement maps to", () => {
+    const ects = { math: 30, theory: 12, programming: 20, ai: 6 };
+    expect(ectsFor(["math"], ects)).toBe(30);
+    expect(ectsFor(["cs"], ects)).toBe(38);
+    expect(ectsFor(["math", "stats"], ects)).toBe(30);
+    expect(ectsFor(["business"], ects)).toBeUndefined();
+    const req = { ects: { areas: [{ area: "Matematik", min: 24, keys: ["math" as const] }, { area: "Bilgisayar bilimi", min: 60, keys: ["cs" as const] }] } };
+    expect(checkRequirements(req, { ...EMPTY_PROFILE, ects }).items.map(i => i.status)).toEqual(["ok", "fail"]);
+    expect(checkRequirements(req, EMPTY_PROFILE).overall).toBe("unknown");
+  });
+});
+
+describe("user data mirror and backups", () => {
+  it("lets only a copy the user changed later win", () => {
+    expect(isNewer({ updated: "2026-11-10T10:00:00Z" }, { updated: "2026-11-09T10:00:00Z" })).toBe(true);
+    expect(isNewer({}, { updated: "2026-11-09T10:00:00Z" })).toBe(false);
+    expect(isNewer({}, null)).toBe(false);
+  });
+  it("keeps the newer profile fields through the mirror", () => {
+    const u = pickUser({ profile: { gpaScale: 4, nonEU: true, ects: { math: 30 }, moi: true, deGrade: 2.3 }, shortlist: ["a/b"], compare: [], tracker: { "a/b": { status: "başvuruldu", docs: {}, notes: "x", updated: "2026-11-10", appliedAt: "2026-11-09" } }, checklist: {}, updated: "t" });
+    expect(u.profile.moi).toBe(true);
+    expect(u.profile.deGrade).toBe(2.3);
+    expect(u.tracker["a/b"].appliedAt).toBe("2026-11-09");
+    expect((u as unknown as { notes?: unknown }).notes).toBeUndefined();
+  });
+  it("merging a backup never drops what is there now", () => {
+    const now = { profile: { gpaScale: 4 as const, nonEU: true, ects: {}, gpa: 2.75 }, shortlist: ["a/b"], compare: [], tracker: {}, checklist: { x: true }, updated: "2026-11-10T10:00:00Z" };
+    const old = { profile: { gpaScale: 4 as const, nonEU: true, ects: {}, gpa: 2.5, ales: 80 }, shortlist: ["c/d"], compare: [], tracker: {}, checklist: { y: true }, updated: "2026-10-01T10:00:00Z" };
+    const m = mergeUser(now, old);
+    expect(m.shortlist).toEqual(["a/b", "c/d"]);
+    expect(m.profile.gpa).toBe(2.75);
+    expect(m.profile.ales).toBe(80);
+    expect(m.checklist).toEqual({ y: true, x: true });
+  });
+  it("rejects files that are not backups and counts what a backup would add", () => {
+    expect(() => summarizeBackup("not json")).toThrow("JSON");
+    expect(() => summarizeBackup('{"notes":[]}')).toThrow("yedeği değil");
+    expect(() => summarizeBackup('{"profile":{"gpaScale":4,"nonEU":true,"ects":{}},"shortlist":"x"}')).toThrow("shortlist");
+    const text = JSON.stringify({ version: 2, profile: { gpaScale: 4, nonEU: true, ects: {}, ales: 85 }, shortlist: ["a/b", "c/d"], tracker: {}, checklist: {}, notes: [] });
+    const s = summarizeBackup(text, { profile: { gpaScale: 4, nonEU: true, ects: {} }, shortlist: ["a/b"], compare: [], tracker: {}, checklist: {} });
+    expect(s.diff!.shortlist).toMatchObject({ incoming: 2, added: 1 });
+    expect(s.profileChanges).toEqual(["ALES"]);
   });
 });

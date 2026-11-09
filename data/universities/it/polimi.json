@@ -6,10 +6,19 @@
   "city": "Milano",
   "region": "Lombardia",
   "type": "state",
-  "languages": ["en", "it"],
+  "languages": [
+    "en",
+    "it"
+  ],
   "rankings": {
-    "theWorld": { "year": 2027, "rank": "=157" },
-    "theCs": { "year": 2026, "rank": "101–125" }
+    "theWorld": {
+      "year": 2027,
+      "rank": "=157"
+    },
+    "theCs": {
+      "year": 2026,
+      "rank": "101–125"
+    }
   },
   "intakes": [
     {
@@ -17,8 +26,18 @@
       "cycle": "2027-28",
       "offered": "yes",
       "rounds": [
-        { "name": "1. çağrı (early bird)", "open": "2026-10-01", "deadline": "2026-12-01", "audience": "all" },
-        { "name": "2. çağrı", "open": "2027-01-12", "deadline": "2027-02-25", "audience": "all" }
+        {
+          "name": "1. çağrı (early bird)",
+          "open": "2026-10-01",
+          "deadline": "2026-12-01",
+          "audience": "all"
+        },
+        {
+          "name": "2. çağrı",
+          "open": "2027-01-12",
+          "deadline": "2027-02-25",
+          "audience": "all"
+        }
       ],
       "status": "kesin",
       "note": "Resmi 'Foreign qualification – Deadlines' sayfası, mühendislik alanı (4 Kasım 2026): 1. çağrı 1 Ekim – 1 Aralık 2026, 2. çağrı 12 Ocak – 25 Şubat 2027, saat 23.59 (CET). İki çağrının sonuçları Mayıs 2027 sonuna kadar. Başvuru ücreti 1 Aralık'a kadar 50 €, 2 Aralık'tan sonra 150 €. Her dönemde yalnızca bir başvuru, en fazla iki program. 1–18 Mart 2027 ek çağrısı yalnızca AEA vatandaşları ve İtalya'da oturum izniyle yaşayanlar için. Başarı bursuna yalnızca erken (1. çağrı) başvuranlar katılabilir. Eski kayıttaki 2. çağrı tarihleri (13 Ocak – 26 Şubat) üçüncü taraftandı."
@@ -34,22 +53,41 @@
   ],
   "requirements": {
     "portal": "PoliMi Online Services'ten başvuru → kabul → Universitaly ön kaydı → vize",
-    "documents": ["Transkript", "Diploma / mezuniyet belgesi", "CV", "Niyet mektubu", "İngilizce belgesi", "DOV veya CIMEA belgesi (kayıt aşamasında)"]
+    "documents": [
+      "Transkript",
+      "Diploma / mezuniyet belgesi",
+      "CV",
+      "Niyet mektubu",
+      "İngilizce belgesi",
+      "DOV veya CIMEA belgesi (kayıt aşamasında)"
+    ]
   },
   "costs": {
     "tuition": {
       "kind": "paid",
-      "fee": { "amount": 3883.04, "currency": "EUR", "per": "year" },
+      "fee": {
+        "amount": 3883.04,
+        "currency": "EUR",
+        "per": "year"
+      },
       "note": "2026/27 tam tutar: 880,04 € + en fazla 3.003 €. Yabancı lisans diplomalı, burssuz AB dışı YL öğrencisi tam tutarı öder; ücreti silen yollar başarı bursu, IYT veya DSU."
     },
     "regionalFee": {
       "region": "Lombardia",
-      "fee": { "amount": 190, "currency": "EUR", "per": "year" },
+      "fee": {
+        "amount": 190,
+        "currency": "EUR",
+        "per": "year"
+      },
       "appliesTo": "all",
       "status": "kesin",
       "note": "ISEE belgesi verilirse 130 veya 160 €."
     },
-    "applicationFee": { "amount": 50, "currency": "EUR", "per": "once" },
+    "applicationFee": {
+      "amount": 50,
+      "currency": "EUR",
+      "per": "once"
+    },
     "note": "Başvuru ücreti 1 Aralık'tan sonra 150 €. Ayrıca 16 € damga vergisi ve yaklaşık 11 € sigorta."
   },
   "scholarships": [
@@ -57,7 +95,11 @@
       "name": "PoliMi uluslararası başarı bursu (Platinum / Gold)",
       "provider": "Politecnico di Milano",
       "coverage": "Birinci yıl için harç muafiyeti; Milano'da Platinum 10.000 €, Gold 8.000 € brüt. Programa 1 Aralık 2026'ya kadar başvurup ücreti ödemek, burs formunu 15 Aralık 2026 12:00'ye kadar göndermek gerekir.",
-      "amount": { "amount": 10000, "currency": "EUR", "per": "year" },
+      "amount": {
+        "amount": 10000,
+        "currency": "EUR",
+        "per": "year"
+      },
       "deadline": "2026-12-15",
       "audience": "all",
       "status": "kesin",
@@ -67,7 +109,11 @@
       "name": "Invest Your Talent in Italy",
       "provider": "MAECI, ICE, Uni-Italia",
       "coverage": "PoliMi programa katılıyor. 9 ayda 10.800 € ve harç muafiyeti; 2027 çağrısı henüz açılmadı.",
-      "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
+      "amount": {
+        "amount": 10800,
+        "currency": "EUR",
+        "per": "year"
+      },
       "audience": "non-eu",
       "status": "kesin",
       "ref": "invest-your-talent"
@@ -77,12 +123,24 @@
   "fundingSummary": "Ücretsiz okumanın üç yolu var: başarı bursu (yalnızca erken çağrıda başvuranlar), IYT ve gelire bağlı DSU bursu. Üçü de ücreti siler; başarı bursu ve DSU ayrıca para verir.",
   "people": [],
   "links": [
-    { "label": "Program: Computer Science and Engineering", "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering" },
-    { "label": "Yabancı diplomalılar için son günler", "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines" },
-    { "label": "Öğrenim ücretleri", "url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees" }
+    {
+      "label": "Program: Computer Science and Engineering",
+      "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering"
+    },
+    {
+      "label": "Yabancı diplomalılar için son günler",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines"
+    },
+    {
+      "label": "Öğrenim ücretleri",
+      "url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees"
+    }
   ],
   "sources": [
-    { "label": "PoliMi: Foreign qualification – Deadlines (2027/28)", "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines" }
+    {
+      "label": "PoliMi: Foreign qualification – Deadlines (2027/28)",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines"
+    }
   ],
   "verifiedAt": "2026-11-04",
   "programs": [
@@ -90,14 +148,30 @@
       "id": "computer-science-and-engineering",
       "name": "Computer Science and Engineering",
       "degree": "Laurea Magistrale (MSc)",
-      "levels": ["master-thesis"],
-      "fields": ["core", "ai"],
-      "languages": ["en"],
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "core",
+        "ai"
+      ],
+      "languages": [
+        "en"
+      ],
       "durationSemesters": 4,
       "ects": 120,
       "requirements": {
-        "english": { "ielts": 6, "toefl": 78, "moiAccepted": true, "note": "Resmi dil şartları sayfası, 2026/27 (30 Ekim 2026): TOEFL iBT ≥ 78 veya yeni ölçekte ≥ 4,5 (ETS'nin 78 için önerdiği 4'ten yüksek); IELTS Academic veya General Training ≥ 6; Cambridge B2 First B, PTE 59. Kayıtlı sertifika program için süresiz geçerli. Resmi 'Foreign qualification – Requirements' sayfası: Türkiye'den İngilizce lisans mezunları, derslerin en az %75'inin İngilizce olduğunu gösteren resmi üniversite belgesiyle dil sertifikasından muaf." },
-        "gpa": { "min": 3, "scale": 4, "note": "Resmi 'Foreign qualification – Requirements' sayfası, Türkiye satırı (30 Ekim 2026): başvuru için asgari GNO 3,00/4. Eski kayıttaki '%70 civarı' üçüncü taraf bilgisiydi." },
+        "english": {
+          "ielts": 6,
+          "toefl": 78,
+          "moiAccepted": true,
+          "note": "Resmi dil şartları sayfası, 2026/27 (30 Ekim 2026): TOEFL iBT ≥ 78 veya yeni ölçekte ≥ 4,5 (ETS'nin 78 için önerdiği 4'ten yüksek); IELTS Academic veya General Training ≥ 6; Cambridge B2 First B, PTE 59. Kayıtlı sertifika program için süresiz geçerli. Resmi 'Foreign qualification – Requirements' sayfası: Türkiye'den İngilizce lisans mezunları, derslerin en az %75'inin İngilizce olduğunu gösteren resmi üniversite belgesiyle dil sertifikasından muaf."
+        },
+        "gpa": {
+          "min": 3,
+          "scale": 4,
+          "note": "Resmi 'Foreign qualification – Requirements' sayfası, Türkiye satırı (30 Ekim 2026): başvuru için asgari GNO 3,00/4. Eski kayıttaki '%70 civarı' üçüncü taraf bilgisiydi."
+        },
         "note": "Program sayfası (4 Kasım 2026): yabancı Computer Science and Engineering lisansıyla kabul şansı iyi ama genelde ek şartlar (zorunlu telafi dersleri) veriliyor; bunlar YL kredisinin içinde sayılıyor. Sayfada mülakat veya giriş sınavı geçmiyor."
       },
       "scholarships": [],
@@ -136,11 +210,20 @@
           "areas": [
             {
               "area": "Matematik (analiz, lineer cebir, geometri, olasılık, istatistik, sayısal analiz, optimizasyon)",
-              "min": 60
+              "min": 60,
+              "keys": [
+                "math",
+                "stats"
+              ]
             },
             {
               "area": "Mühendislik alanları (bilişim, ekonomi ve işletme organizasyonu, devreler, otomasyon, elektronik, uygulamalı fizik, inşaat)",
-              "min": 25
+              "min": 25,
+              "keys": [
+                "cs",
+                "business",
+                "other"
+              ]
             }
           ],
           "note": "2025/26 öğretim yönetmeliği §6.1.1, yabancı lisans. 2026/27'den itibaren yeni sistemin (DM 96/2023) yönetmeliği geçerli; o metin okunmadı. Eksikler 'müfredat tamamlama' olarak (YL'nin 120 kredisi dışında ek sınav) verilebiliyor."

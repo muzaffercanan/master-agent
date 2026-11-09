@@ -110,11 +110,17 @@
           "areas": [
             {
               "area": "Stokastik / olasılık",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "stats"
+              ]
             },
             {
               "area": "Ekonomi",
-              "min": 6
+              "min": 6,
+              "keys": [
+                "business"
+              ]
             }
           ],
           "note": "Program sayfası: RPTU İşletme Matematiği lisansına (veya yan dalı iktisat olan matematik lisansına) denk derece. Eksikler için şartlı kabul: en fazla 60 CP ek ders, ilk akademik yılın sınav dönemlerinde geçilmeli."

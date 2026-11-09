@@ -1,5 +1,28 @@
 // Compares an applicant profile with a program's requirements, criterion by criterion.
-import type { AlesMin, Country, Requirements } from "../schema";
+import type { AlesMin, AreaKey, Country, Requirements } from "../schema";
+
+/** Subject areas the profile collects ECTS for, in display order. */
+export const AREA_KEYS: AreaKey[] = ["math", "stats", "theory", "programming", "systems", "ai", "cs", "business", "other"];
+export const AREA_LABEL: Record<AreaKey, { name: string; hint: string }> = {
+  math: { name: "Matematik", hint: "Analiz, lineer cebir, ayrık matematik, sayısal analiz, optimizasyon" },
+  stats: { name: "İstatistik ve olasılık", hint: "Olasılık, istatistik, stokastik süreçler" },
+  theory: { name: "Kuramsal bilgisayar bilimi", hint: "Algoritmalar, veri yapıları, otomata, biçimsel diller, karmaşıklık" },
+  programming: { name: "Programlama ve yazılım", hint: "Programlama dersleri, yazılım mühendisliği, yazılım projeleri" },
+  systems: { name: "Bilgisayar sistemleri", hint: "İşletim sistemleri, ağlar, mimari, veritabanları, güvenlik, dağıtık sistemler" },
+  ai: { name: "Yapay zekâ ve veri", hint: "Yapay zekâ, makine öğrenmesi, veri bilimi, veri madenciliği" },
+  cs: { name: "Diğer bilgisayar dersleri", hint: "Yukarıdaki dört bilgisayar alanına girmeyen bölüm dersleri (grafik, HCI, bitirme projesi…)" },
+  business: { name: "İktisat ve işletme", hint: "İktisat, işletme, finans, muhasebe" },
+  other: { name: "Diğer", hint: "Fizik ve diğer fen dersleri, akademik yazım, bölüm dışı seçmeliler" },
+};
+/** A requirement worded as "computer science" counts every computer subject. */
+const CS_ALL: AreaKey[] = ["cs", "theory", "programming", "systems", "ai"];
+
+/** ECTS the profile holds for a requirement mapped to `keys`; undefined when none of those areas is filled in. */
+export function ectsFor(keys: AreaKey[], ects: Record<string, number>): number | undefined {
+  const all = [...new Set(keys.flatMap(k => (k === "cs" ? CS_ALL : [k])))];
+  const have = all.filter(k => ects[k] != null);
+  return have.length ? have.reduce((a, k) => a + ects[k], 0) : undefined;
+}
 
 export interface Profile {
   gpa?: number;
@@ -12,6 +35,10 @@ export interface Profile {
   greV?: number;
   /** GRE Analytical Writing, 0–6 */
   greAW?: number;
+  /** bachelor's degree taught in English (a medium-of-instruction letter can be had) */
+  moi?: boolean;
+  /** German grade from the uni-assist VPD; replaces the Bavarian-formula estimate when set */
+  deGrade?: number;
   /** Turkish citizens are non-EU applicants abroad */
   nonEU: boolean;
   /** completed ECTS per subject area, e.g. { "Matematik": 30, "Programlama": 24 } */
@@ -73,12 +100,13 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
   if (req.gpa?.deMax != null) {
     const need = `Alman notu ≤ ${req.gpa.deMax.toFixed(1)}`;
     const conv = country?.gpaConversion;
-    if (gpa4 == null || !conv) items.push({ key: "gpa", label: "GNO (Alman notu)", status: "unknown", need, detail: !conv ? "Ülke dönüşüm kuralı yok" : "Profilde 4'lük GNO yok" });
+    if (p.deGrade == null && (gpa4 == null || !conv)) items.push({ key: "gpa", label: "GNO (Alman notu)", status: "unknown", need, detail: !conv ? "Ülke dönüşüm kuralı yok" : "Profilde 4'lük GNO yok" });
     else {
-      const de = bavarian(gpa4, conv.nMax, conv.nMin);
-      items.push({ key: "gpa", label: "GNO (Alman notu)", status: de <= req.gpa.deMax ? "ok" : de <= req.gpa.deMax + 0.2 ? "near" : "fail", need, detail: `Senin: ${de.toFixed(2)} (Bavyera formülü)` });
+      const de = p.deGrade ?? bavarian(gpa4!, conv!.nMax, conv!.nMin);
+      items.push({ key: "gpa", label: "GNO (Alman notu)", status: de <= req.gpa.deMax ? "ok" : de <= req.gpa.deMax + 0.2 ? "near" : "fail", need, detail: `Senin: ${de.toFixed(2)} (${p.deGrade != null ? "VPD notu" : "Bavyera formülü"})` });
     }
   }
+  if (req.gpa?.none && req.gpa.min == null && req.gpa.deMax == null) items.push({ key: "gpa", label: "GNO", status: "na", need: "Asgari not yok" });
 
   if (req.ales?.notRequired) items.push({ key: "ales", label: "ALES", status: "na", need: "ALES aranmıyor" });
   else if (req.ales?.min != null) {
@@ -104,14 +132,21 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
     if (comparable.some(([m, n]) => m >= n)) status = "ok";
     else if (comparable.some(([m, n, tol]) => m >= n - tol)) status = "near";
     else if (comparable.length) status = "fail";
+    // a test the school refuses does not help, however high the score
+    const refused = (e.notAccepted ?? []).filter(t => p[t] != null).map(t => t.toUpperCase());
+    const byMoi = status !== "ok" && e.moiAccepted === true && !!p.moi;
     items.push({
       key: "english",
       label: "İngilizce",
-      status,
+      status: byMoi ? "ok" : status,
       need: needs.join(" / "),
-      detail: status === "unknown" ? (e.moiAccepted ? "Profilde uygun sınav yok; İngilizce eğitim belgesi kabul edilebilir" : "Profilde bu sınavlardan biri yok") : undefined,
+      detail: byMoi
+        ? "İngilizce lisans belgesiyle (MOI); okulun koşulunu nottan kontrol et"
+        : status === "unknown"
+          ? refused.length ? `${refused.join(", ")} bu okulda kabul edilmiyor` : e.moiAccepted ? "Profilde uygun sınav yok; İngilizce eğitim belgesi kabul edilebilir" : "Profilde bu sınavlardan biri yok"
+          : undefined,
     });
-  }
+  } else if (e?.moiAccepted === true && p.moi) items.push({ key: "english", label: "İngilizce", status: "ok", need: "İngilizce yeterlik", detail: "İngilizce lisans belgesiyle (MOI); okulun koşulunu nottan kontrol et" });
 
   const g = req.gre;
   if (g && g.policy === "required") {
@@ -132,15 +167,15 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
   }
 
   for (const a of req.ects?.areas ?? []) {
-    const mine = p.ects[a.area];
+    const mine = a.keys?.length ? ectsFor(a.keys, p.ects) : p.ects[a.area];
     const need = `${a.area}: ${a.min} ECTS`;
-    if (mine == null) items.push({ key: "ects", label: "Ders uyumu", status: "unknown", need, detail: "Profilde bu alan yok" });
-    else items.push({ key: "ects", label: "Ders uyumu", status: mine >= a.min ? "ok" : mine >= a.min * 0.8 ? "near" : "fail", need, detail: `Senin: ${mine}` });
+    if (mine == null) items.push({ key: "ects", label: "Ders uyumu", status: "unknown", need, detail: a.keys?.length ? `Profilde şu alanlar boş: ${a.keys.map(k => AREA_LABEL[k].name).join(", ")}` : "Profilde bu alan yok" });
+    else items.push({ key: "ects", label: "Ders uyumu", status: mine >= a.min ? "ok" : mine >= a.min * 0.8 ? "near" : "fail", need, detail: `Senin: ${mine} (alan eşlemesi yaklaşık)` });
   }
 
   const unchecked: string[] = [];
-  if (req.gpa && req.gpa.min == null && req.gpa.deMax == null) unchecked.push("GNO");
-  if (e && e.ielts == null && e.toefl == null && e.yds == null) unchecked.push("İngilizce");
+  if (req.gpa && req.gpa.min == null && req.gpa.deMax == null && !req.gpa.none) unchecked.push("GNO");
+  if (e && e.ielts == null && e.toefl == null && e.yds == null && !(e.moiAccepted === true && p.moi)) unchecked.push("İngilizce");
   if (req.otherLanguage) unchecked.push("Diğer dil");
   if (req.ects && !req.ects.areas.length) unchecked.push("Ders uyumu");
   if (req.workExperience) unchecked.push("İş deneyimi");

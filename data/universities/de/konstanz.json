@@ -122,7 +122,7 @@
       ],
       "requirements": {
         "gpa": {
-          "deMax": 3.0,
+          "deMax": 3,
           "note": "Program sayfası: üç yıllık lisans, Alman notuyla en az 3,0. Sayılan alanlar finans matematiği, işletme matematiği, iktisat+matematik veya fen bilimleri; bilgisayar bilimi listede yok."
         },
         "english": {
@@ -139,11 +139,19 @@
           "areas": [
             {
               "area": "Matematik: Lineer Cebir I, Analiz I–II, Ölçü Teorisi, Sayısal Analiz I, Optimizasyon, Stokastik",
-              "min": 50.5
+              "min": 50.5,
+              "keys": [
+                "math",
+                "stats"
+              ]
             },
             {
               "area": "İktisat/finans: kurumsal finans, sermaye piyasası teorisi, istatistik I–II, ekonometri, mikro veya makro",
-              "min": 50
+              "min": 50,
+              "keys": [
+                "stats",
+                "business"
+              ]
             }
           ],
           "note": "Konstanz'ın Finanzmathematik lisansındaki zorunlu derslerle denklik aranıyor ('en fazla' 50,5 ve 50 ECTS). Eksikler ilk yıl içinde tamamlanabilir; ama matematik telafisi gerekiyorsa Almanca belgesi şart."

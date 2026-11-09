@@ -102,7 +102,8 @@
       ],
       "requirements": {
         "gpa": {
-          "note": "Asgari not şartı yok."
+          "note": "Asgari not şartı yok.",
+          "none": true
         },
         "english": {
           "ielts": 7,
@@ -115,7 +116,10 @@
           "areas": [
             {
               "area": "TU Darmstadt B.Sc. Informatik ile eşleşen giriş yetkinlikleri",
-              "min": 60
+              "min": 60,
+              "keys": [
+                "cs"
+              ]
             }
           ],
           "note": "Teorik (otomata, biçimsel diller, karar verilebilirlik, mantık, modelleme ve anlambilim), uygulamalı (algoritmalar, işletim sistemleri, ağlar, güvenlik, derleyici, yazılım müh., paralel programlama) ve teknik bilgisayar bilimi (sayısal devreler) içeriği kontrol ediliyor. Belgelerden netleşmezse yazılı giriş sınavı; en fazla 30 CP eksik varsa ilk iki dönemde telafi dersi şartıyla kabul."
@@ -183,7 +187,8 @@
       ],
       "requirements": {
         "gpa": {
-          "note": "Asgari not şartı yok."
+          "note": "Asgari not şartı yok.",
+          "none": true
         },
         "english": {
           "ielts": 7,
@@ -196,7 +201,10 @@
           "areas": [
             {
               "area": "TU Darmstadt B.Sc. Informatik ile eşleşen giriş yetkinlikleri",
-              "min": 60
+              "min": 60,
+              "keys": [
+                "cs"
+              ]
             }
           ],
           "note": "Teorik (otomata, biçimsel diller, karar verilebilirlik, mantık, modelleme ve anlambilim), uygulamalı (algoritmalar, işletim sistemleri, ağlar, güvenlik, derleyici, yazılım müh., paralel programlama) ve teknik bilgisayar bilimi (sayısal devreler) içeriği kontrol ediliyor. Belgelerden netleşmezse yazılı giriş sınavı; en fazla 30 CP eksik varsa ilk iki dönemde telafi dersi şartıyla kabul."
@@ -259,7 +267,8 @@
       ],
       "requirements": {
         "gpa": {
-          "note": "Asgari not şartı yok."
+          "note": "Asgari not şartı yok.",
+          "none": true
         },
         "english": {
           "ielts": 7,
@@ -272,7 +281,10 @@
           "areas": [
             {
               "area": "TU Darmstadt B.Sc. Informatik ile eşleşen giriş yetkinlikleri",
-              "min": 60
+              "min": 60,
+              "keys": [
+                "cs"
+              ]
             }
           ],
           "note": "Teorik (otomata, biçimsel diller, karar verilebilirlik, mantık, modelleme ve anlambilim), uygulamalı (algoritmalar, işletim sistemleri, ağlar, güvenlik, derleyici, yazılım müh., paralel programlama) ve teknik bilgisayar bilimi (sayısal devreler) içeriği kontrol ediliyor. Belgelerden netleşmezse yazılı giriş sınavı; en fazla 30 CP eksik varsa ilk iki dönemde telafi dersi şartıyla kabul."

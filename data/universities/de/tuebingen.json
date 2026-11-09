@@ -107,7 +107,7 @@
       ],
       "requirements": {
         "gpa": {
-          "deMax": 2.0,
+          "deMax": 2,
           "note": "Alman ölçeğinde en az 2,0 (2026/27 kışından itibaren; önceden daha gevşekti). Bölüm bunun kesin şart olduğunu, ML deneyiminin telafi etmediğini yazıyor."
         },
         "english": {
@@ -125,15 +125,25 @@
           "areas": [
             {
               "area": "Matematik (tek/çok değişkenli analiz, lineer cebir, sayısal analiz veya olasılık)",
-              "min": 27
+              "min": 27,
+              "keys": [
+                "math",
+                "stats"
+              ]
             },
             {
               "area": "Bilgisayar bilimi (programlama, algoritmalar ve veri yapıları)",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "cs"
+              ]
             },
             {
               "area": "Algoritmalar ve veri yapıları",
-              "min": 6
+              "min": 6,
+              "keys": [
+                "theory"
+              ]
             }
           ],
           "note": "27–33 ECTS arasında matematik derslerinin içeriğine (ispat yapabilme) bakılıyor; yalnızca ilgili ders tanımlarını yükle. Eksik dersler şartlı kabulle ya da çevrimiçi kurslarla telafi edilemiyor."

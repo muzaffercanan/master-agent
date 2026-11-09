@@ -115,7 +115,12 @@
           "areas": [
             {
               "area": "Bilgisayar bilimi / matematik / istatistik",
-              "min": 70
+              "min": 70,
+              "keys": [
+                "math",
+                "stats",
+                "cs"
+              ]
             }
           ],
           "note": "Yabancı diplomada denklik için en az 70 ECTS bilişim, matematik veya istatistik."
@@ -203,22 +208,33 @@
       ],
       "requirements": {
         "gpa": {
-          "note": "Asgari not şartı yok; not seçim ölçütlerinden biri."
+          "note": "Asgari not şartı yok; not seçim ölçütlerinden biri.",
+          "none": true
         },
         "ects": {
           "total": 180,
           "areas": [
             {
               "area": "Bilişim (en az 8'i programlama)",
-              "min": 30
+              "min": 30,
+              "keys": [
+                "cs"
+              ]
             },
             {
               "area": "İşletme / iş bilişimi",
-              "min": 30
+              "min": 30,
+              "keys": [
+                "business"
+              ]
             },
             {
               "area": "Matematik / istatistik",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "math",
+                "stats"
+              ]
             }
           ],
           "note": "Hazırlık dersiyle kredi tamamlama imkânı yok. CS mezunlarında 30 ECTS işletme kredisi genelde eksik olur; transkriptini kontrol et."
@@ -304,7 +320,12 @@
           "areas": [
             {
               "area": "Bilgisayar bilimi / matematik / istatistik",
-              "min": 48
+              "min": 48,
+              "keys": [
+                "math",
+                "stats",
+                "cs"
+              ]
             }
           ],
           "note": "Rapordaki değer; resmi kaynaktan doğrulanamadı."

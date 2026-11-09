@@ -123,7 +123,8 @@
           "source": "https://www.gsefm.eu/applicants/how-to-apply.html"
         },
         "gpa": {
-          "note": "Asgari GNO yok; GSEFM'e göre kabul edilenlerin çoğunun notu 'B'nin üstünde. Çok değişkenli kalkülüs, istatistiksel çıkarım, ekonometri (lineer regresyon) ve lineer cebir biliniyor varsayılıyor."
+          "note": "Asgari GNO yok; GSEFM'e göre kabul edilenlerin çoğunun notu 'B'nin üstünde. Çok değişkenli kalkülüs, istatistiksel çıkarım, ekonometri (lineer regresyon) ve lineer cebir biliniyor varsayılıyor.",
+          "none": true
         },
         "english": {
           "ielts": 7,

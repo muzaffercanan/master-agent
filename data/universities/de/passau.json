@@ -112,7 +112,10 @@
           "areas": [
             {
               "area": "Bilgisayar bilimi",
-              "min": 110
+              "min": 110,
+              "keys": [
+                "cs"
+              ]
             }
           ]
         },

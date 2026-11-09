@@ -121,23 +121,38 @@
           "areas": [
             {
               "area": "Teorik bilgisayar bilimi (biçimsel diller, otomata, hesaplanabilirlik, karmaşıklık, mantık)",
-              "min": 12
+              "min": 12,
+              "keys": [
+                "theory"
+              ]
             },
             {
               "area": "Bilgisayar mühendisliği veya bilgi teknolojisi",
-              "min": 12
+              "min": 12,
+              "keys": [
+                "systems"
+              ]
             },
             {
               "area": "Yöntemsel-pratik bilgisayar bilimi",
-              "min": 12
+              "min": 12,
+              "keys": [
+                "programming"
+              ]
             },
             {
               "area": "Matematik",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Ek bilgisayar bilimi (bitirme tezi hariç)",
-              "min": 30
+              "min": 30,
+              "keys": [
+                "cs"
+              ]
             }
           ],
           "note": "İlk üç alan 36 CP'lik bilgisayar temelleri bloğunu oluşturuyor. Bölüm, son dönemlerde başvuranların %5'inden azının şartları karşıladığını, en çok teorik bilgisayar biliminin eksik çıktığını yazıyor. Ayrık matematik, algoritmalar, veri yapıları ve sayısal mantık dersleri teorik bilgisayar bilimi sayılmıyor."
@@ -225,15 +240,24 @@
           "areas": [
             {
               "area": "Analiz ve lineer cebir",
-              "min": 12
+              "min": 12,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Bilgisayar bilimi (en az 12 CP paralel ve dağıtık yazılım sistemleri programlama/mühendisliği)",
-              "min": 36
+              "min": 36,
+              "keys": [
+                "cs"
+              ]
             },
             {
               "area": "İktisat ve işletme (en az 6 CP finans ve muhasebe)",
-              "min": 18
+              "min": 18,
+              "keys": [
+                "business"
+              ]
             }
           ],
           "note": "Saf CS lisansında 18 CP işletme/iktisat şartı çoğu zaman eksik kalır; transkripti kontrol et."

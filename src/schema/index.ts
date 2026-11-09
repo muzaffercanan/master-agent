@@ -2,7 +2,14 @@
 // both at build time (scripts/check.ts) and when the app loads (src/data/index.ts).
 import { z } from "zod";
 
-export const DateStr = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "tarih YYYY-AA-GG olmalı");
+export const DateStr = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, "tarih YYYY-AA-GG olmalı")
+  .refine(s => {
+    const [y, m, d] = s.split("-").map(Number);
+    const x = new Date(Date.UTC(y, m - 1, d));
+    return x.getUTCFullYear() === y && x.getUTCMonth() === m - 1 && x.getUTCDate() === d;
+  }, "takvimde böyle bir gün yok");
 /** kesin = published announcement, tahmin = projected from last year's calendar */
 export const Status = z.enum(["kesin", "tahmin"]);
 /** fall/spring = Turkish güz/bahar, winter/summer = German-style Wintersemester/Sommersemester */
@@ -31,8 +38,8 @@ export const Round = z.object({
 
 export const Intake = z.object({
   term: Term,
-  /** academic year the intake belongs to, e.g. "2027-28" */
-  cycle: z.string(),
+  /** academic year the intake belongs to: "2027-28", or the calendar year for a summer term ("2027") */
+  cycle: z.string().regex(/^\d{4}(-\d{2})?$/, 'dönem yılı "2027-28" ya da "2027" biçiminde olmalı'),
   /** "no" means this term explicitly does not admit (e.g. winter-only programs) */
   offered: z.enum(["yes", "no", "unknown"]),
   rounds: z.array(Round).default([]),
@@ -44,10 +51,13 @@ export const Intake = z.object({
 export const AlesMin = z.union([
   z.number().min(0).max(100),
   z.object({
-    default: z.number(),
-    tiers: z.array(z.object({ gpa: z.number(), ales: z.number() })).min(1),
+    default: z.number().min(0).max(100),
+    tiers: z.array(z.object({ gpa: z.number().min(0).max(4), ales: z.number().min(0).max(100) })).min(1),
   }),
 ]);
+
+/** Subject areas the profile collects ECTS for. "cs" = any computer science course. */
+export const AreaKey = z.enum(["math", "stats", "theory", "programming", "systems", "ai", "cs", "business", "other"]);
 
 export const UniAssistMode = z.enum(["vpd", "full", "no"]);
 export const UniAssist = z.object({
@@ -61,19 +71,25 @@ export const Requirements = z.object({
   gpa: z
     .object({
       /** minimum on the given scale (4 or 100) */
-      min: z.number().optional(),
+      min: z.number().nonnegative().optional(),
       scale: z.union([z.literal(4), z.literal(100)]).default(4),
       /** German grade ceiling (1.0 best – 4.0 pass), compared after Bavarian-formula conversion */
       deMax: z.number().min(1).max(4).optional(),
+      /** the school states that there is no minimum grade (different from "we do not know") */
+      none: z.boolean().optional(),
       note: z.string().optional(),
     })
+    .refine(g => g.min == null || g.min <= g.scale, "GNO alt sınırı ölçeği aşıyor")
     .optional(),
   english: z
     .object({
-      ielts: z.number().optional(),
-      toefl: z.number().optional(),
-      yds: z.number().optional(),
+      ielts: z.number().min(0).max(9).optional(),
+      /** TOEFL iBT on the 0–120 scale */
+      toefl: z.number().min(0).max(120).optional(),
+      yds: z.number().min(0).max(100).optional(),
       cambridge: z.string().optional(),
+      /** tests the school says it does not accept; a missing threshold alone only means "not recorded" */
+      notAccepted: z.array(z.enum(["ielts", "toefl", "yds"])).optional(),
       /** degree taught in English may replace a test certificate */
       moiAccepted: z.boolean().optional(),
       note: z.string().optional(),
@@ -95,7 +111,8 @@ export const Requirements = z.object({
   ects: z
     .object({
       total: z.number().optional(),
-      areas: z.array(z.object({ area: z.string(), min: z.number() })).default([]),
+      /** `keys` maps the school's own wording to the profile's fixed subject areas (an approximation) */
+      areas: z.array(z.object({ area: z.string(), min: z.number(), keys: z.array(AreaKey).optional() })).default([]),
       note: z.string().optional(),
     })
     .optional(),
@@ -148,7 +165,8 @@ export const Scholarship = z.object({
   deadline: DateStr.optional(),
   audience: Audience.default("all"),
   link: z.string().url().optional(),
-  status: Status.default("kesin"),
+  /** always written out: an unverified scholarship must not pass as "kesin" by default */
+  status: Status,
   /** id of the full record in data/scholarships/, when there is one */
   ref: z.string().optional(),
 });
@@ -171,6 +189,10 @@ export const Program = z.object({
   quota: z.string().optional(),
   notes: z.string().optional(),
   links: z.array(Link).default([]),
+  /** pages this program's own facts were read from, when they differ from the school's */
+  sources: z.array(Link).default([]),
+  /** when this program was last checked against its sources; the school's date applies when absent */
+  verifiedAt: DateStr.optional(),
 });
 
 export const University = z.object({
@@ -456,6 +478,7 @@ export type Intake = z.infer<typeof Intake>;
 export type AlesMin = z.infer<typeof AlesMin>;
 export type Requirements = z.infer<typeof Requirements>;
 export type UniAssist = z.infer<typeof UniAssist>;
+export type AreaKey = z.infer<typeof AreaKey>;
 export type UniAssistMode = z.infer<typeof UniAssistMode>;
 export type Costs = z.infer<typeof Costs>;
 export type Scholarship = z.infer<typeof Scholarship>;

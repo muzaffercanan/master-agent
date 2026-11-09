@@ -107,11 +107,17 @@
           "areas": [
             {
               "area": "Temel matematik",
-              "min": 25
+              "min": 25,
+              "keys": [
+                "math"
+              ]
             },
             {
               "area": "Temel bilgisayar bilimi",
-              "min": 60
+              "min": 60,
+              "keys": [
+                "cs"
+              ]
             }
           ],
           "note": "CS yolu: en az 25 kredi matematik, 60 kredi bilgisayar; programlama, yazılım müh., veritabanları ve BT güvenliği / dağıtık sistemler / ağlar konularından en az ikisi. Matematik yolu: en az 75 kredi matematik (15'i bilgisayardan olabilir)."

@@ -111,7 +111,11 @@
           "areas": [
             {
               "area": "Matematik (analiz, lineer cebir), olasılık, istatistik, ekonometri",
-              "min": 30
+              "min": 30,
+              "keys": [
+                "math",
+                "stats"
+              ]
             }
           ],
           "note": "Nicel ağırlıklı bir lisans (iktisat, sosyal bilimler, endüstri mühendisliği, matematik, fizik örnek veriliyor)."

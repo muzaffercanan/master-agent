@@ -56,12 +56,14 @@
     {
       "name": "Koç lisansüstü bursu",
       "provider": "Koç",
-      "coverage": "Ücret muafiyeti + aylık burs + konut desteği + özel sağlık sigortası + seyahat desteği; ayrı başvuru yok"
+      "coverage": "Ücret muafiyeti + aylık burs + konut desteği + özel sağlık sigortası + seyahat desteği; ayrı başvuru yok",
+      "status": "kesin"
     },
     {
       "name": "KUIS AI bursu",
       "provider": "Koç KUIS AI",
-      "coverage": "YZ alanında ek burs; ek test veya proje istenebilir"
+      "coverage": "YZ alanında ek burs; ek test veya proje istenebilir",
+      "status": "tahmin"
     }
   ],
   "people": [
