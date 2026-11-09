@@ -1,4 +1,10 @@
 import { describe, expect, it } from "vitest";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { Readable } from "node:stream";
+import type { IncomingMessage, ServerResponse } from "node:http";
+import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
@@ -799,5 +805,64 @@ describe("unverified list", () => {
     expect(filterUnverified(items, "", false, fold)).toHaveLength(2);
     expect(filterUnverified(items, "ucret", true, fold).map(i => i.title)).toEqual(["Kiel ücreti"]);
     expect(filterUnverified(items, "ucret", false, fold)).toEqual([]);
+  });
+});
+
+describe("notesPlugin disk sync, corrupt recovery and origin guards", () => {
+  function mountTemp() {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "mla-notes-test-"));
+    const routes = new Map<string, (req: IncomingMessage, res: ServerResponse, next: () => void) => void>();
+    const plugin = notesPlugin(dir);
+    (plugin.configureServer as (s: unknown) => void)({
+      middlewares: { use: (route: string, fn: (req: IncomingMessage, res: ServerResponse, next: () => void) => void) => routes.set(route, fn) },
+    });
+    const call = async (route: string, method: string, bodyObj?: unknown, headers: Record<string, string> = { "content-type": "application/json", host: "localhost:5173", origin: "http://localhost:5173" }) => {
+      const raw = bodyObj === undefined ? "" : typeof bodyObj === "string" ? bodyObj : JSON.stringify(bodyObj);
+      const req = Object.assign(Readable.from(raw ? [raw] : []), { method, url: "/", headers }) as unknown as IncomingMessage;
+      return new Promise<{ code: number; json: Record<string, unknown> }>(resolve => {
+        const res = {
+          statusCode: 200,
+          setHeader: () => {},
+          end: (out: string) => resolve({ code: res.statusCode, json: JSON.parse(out) as Record<string, unknown> }),
+        } as unknown as ServerResponse;
+        routes.get(route)!(req, res, () => {});
+      });
+    };
+    return { dir, call, cleanup: () => fs.rmSync(dir, { recursive: true, force: true }) };
+  }
+
+  it("rejects non-JSON content-type and cross-origin writes", async () => {
+    const { call, cleanup } = mountTemp();
+    try {
+      const badType = await call("/__notes", "PUT", { notes: [] }, { "content-type": "text/plain", host: "localhost:5173" });
+      expect(badType.code).toBe(403);
+      const badOrigin = await call("/__notes", "PUT", { notes: [] }, { "content-type": "application/json", host: "localhost:5173", origin: "https://evil.example" });
+      expect(badOrigin.code).toBe(403);
+      const badFetchSite = await call("/__user", "PUT", { state: EMPTY_USER }, { "content-type": "application/json", host: "localhost:5173", "sec-fetch-site": "cross-site" });
+      expect(badFetchSite.code).toBe(403);
+    } finally {
+      cleanup();
+    }
+  });
+
+  it("moves corrupt notlar.json aside as .bozuk, reports it to the client, and continues from browser copy", async () => {
+    const { dir, call, cleanup } = mountTemp();
+    try {
+      fs.writeFileSync(path.join(dir, "notlar.json"), "{bozuk-json", "utf8");
+      const getRes = await call("/__notes", "GET");
+      expect(getRes.code).toBe(200);
+      expect(getRes.json.notes).toEqual([]);
+      expect(String(getRes.json.corrupt ?? "")).toMatch(/^notlar\.json\.bozuk/);
+      const files = fs.readdirSync(dir);
+      expect(files.some(f => f.startsWith("notlar.json.bozuk"))).toBe(true);
+
+      const n: Note = { id: "n1", title: "Deneme", body: "Metin", created: "2026-11-10T10:00:00Z", updated: "2026-11-10T10:00:00Z" };
+      const putRes = await call("/__notes", "PUT", { notes: [n] });
+      expect(putRes.code).toBe(200);
+      expect((putRes.json.notes as Note[]).map(x => x.id)).toEqual(["n1"]);
+      expect(String(putRes.json.corrupt ?? "")).toMatch(/^notlar\.json\.bozuk/);
+    } finally {
+      cleanup();
+    }
   });
 });

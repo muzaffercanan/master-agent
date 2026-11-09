@@ -28,6 +28,8 @@ interface UserState {
 export interface NotesSync {
   state: "loading" | "disk" | "local" | "error";
   at?: string;
+  /** filename moved aside as .bozuk when the disk JSON was unreadable */
+  corrupt?: string;
 }
 
 const KEY = "mla_v2_user";
@@ -92,7 +94,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       if (e.key !== KEY || !e.newValue) return;
       setState(prev => {
         const next = load();
-        return { ...next, notes: notesDiffer(next.notes, prev.notes) ? mergeNotes(next.notes, prev.notes) : next.notes };
+        let oldUpdated = "";
+        try {
+          if (e.oldValue) oldUpdated = (JSON.parse(e.oldValue) as Partial<UserState>).updated ?? "";
+        } catch {
+          /* ignore */
+        }
+        const base = prev.updated && prev.updated > oldUpdated ? normalize(mergeUser(pickUser(prev), pickUser(next)) as Partial<UserState>) : next;
+        return { ...base, notes: notesDiffer(next.notes, prev.notes) ? mergeNotes(next.notes, prev.notes) : next.notes };
       });
     };
     window.addEventListener("storage", onStorage);
@@ -114,11 +123,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const r = await fetch(NOTES_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive });
       if (!r.ok) throw new Error(String(r.status));
       lastSent.current = json;
-      const disk = ((await r.json()) as { notes: Note[] }).notes;
-      setState(s => (notesDiffer(s.notes, disk) ? { ...s, notes: mergeNotes(s.notes, disk) } : s));
-      setNotesSync({ state: "disk", at: nowIso() });
+      const d = (await r.json()) as { notes: Note[]; corrupt?: string };
+      setState(s => (notesDiffer(s.notes, d.notes) ? { ...s, notes: mergeNotes(s.notes, d.notes) } : s));
+      setNotesSync(x => ({ state: "disk", at: nowIso(), corrupt: d.corrupt ?? x.corrupt }));
     } catch {
-      setNotesSync(x => ({ state: x.state === "disk" ? "error" : "local", at: x.at }));
+      setNotesSync(x => ({ state: x.state === "disk" ? "error" : "local", at: x.at, corrupt: x.corrupt }));
     }
   }, []);
 
@@ -137,11 +146,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const r = await fetch(USER_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive });
       if (!r.ok) throw new Error(String(r.status));
       userSent.current = json;
-      const disk = ((await r.json()) as { state: UserData | null }).state;
+      const d = (await r.json()) as { state: UserData | null; corrupt?: string };
+      const disk = d.state;
       if (disk && isNewer(disk, data)) setState(cur => (isNewer(disk, cur) ? normalize({ ...(disk as Partial<UserState>), notes: cur.notes }) : cur));
-      setUserSync({ state: "disk", at: nowIso() });
+      setUserSync(x => ({ state: "disk", at: nowIso(), corrupt: d.corrupt ?? x.corrupt }));
     } catch {
-      setUserSync(x => ({ state: x.state === "disk" ? "error" : "local", at: x.at }));
+      setUserSync(x => ({ state: x.state === "disk" ? "error" : "local", at: x.at, corrupt: x.corrupt }));
     }
   }, []);
 
@@ -152,17 +162,18 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     const pull = () => {
       fetch(NOTES_URL)
         .then(json)
-        .then((d: { notes: Note[] }) => {
+        .then((d: { notes: Note[]; corrupt?: string }) => {
           if (!alive) return;
+          if (d.corrupt) setNotesSync(x => ({ ...x, corrupt: d.corrupt }));
           const merged = mergeNotes(stateRef.current.notes, d.notes);
           setState(s => (notesDiffer(s.notes, d.notes) ? { ...s, notes: mergeNotes(s.notes, d.notes) } : s));
           loaded.current = true;
           void pushNotes(merged);
         })
-        .catch(() => alive && setNotesSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local" })));
+        .catch(() => alive && setNotesSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local", corrupt: x.corrupt })));
       fetch(USER_URL)
         .then(json)
-        .then((d: { state: UserData | null }) => {
+        .then((d: { state: UserData | null; corrupt?: string }) => {
           if (!alive) return;
           userLoaded.current = true;
           const disk = d.state;
@@ -173,11 +184,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
           if (legacy) mut(cur => normalize({ ...(mergeUser(pickUser(cur), disk) as Partial<UserState>), notes: cur.notes }));
           else if (disk && isNewer(disk, local)) {
             setState(cur => (isNewer(disk, cur) ? normalize({ ...(disk as Partial<UserState>), notes: cur.notes }) : cur));
-            setUserSync({ state: "disk", at: nowIso() });
-          } else if (local.updated) void pushUser(local);
-          else setUserSync({ state: "disk" });
+            setUserSync(x => ({ state: "disk", at: nowIso(), corrupt: d.corrupt ?? x.corrupt }));
+          } else if (local.updated) {
+            if (d.corrupt) setUserSync(x => ({ ...x, corrupt: d.corrupt }));
+            void pushUser(local);
+          } else setUserSync(x => ({ state: "disk", corrupt: d.corrupt ?? x.corrupt }));
         })
-        .catch(() => alive && setUserSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local" })));
+        .catch(() => alive && setUserSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local", corrupt: x.corrupt })));
     };
     pull();
     const onShow = () => document.visibilityState === "visible" && pull();

@@ -5,25 +5,27 @@
 //           sent copy only when it was changed later than the one on disk, and returns what is on disk.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import type { IncomingMessage, ServerResponse } from "node:http";
-import { join, resolve } from "node:path";
+import { basename, join, resolve } from "node:path";
 import type { Connect, Plugin } from "vite";
 import { mergeNotes, notesMarkdown, type Note } from "../src/lib/notes";
 import { isNewer, pickUser, type UserData } from "../src/lib/userdata";
 import { iso, today } from "../src/lib/dates";
 
 /** Parsed file, or null when it is missing. A file that is not valid JSON is moved aside, never overwritten in place. */
-function readJson<T>(file: string): T | null {
+function readJson<T>(file: string, onCorrupt?: (savedAs: string) => void): T | null {
   if (!existsSync(file)) return null;
   try {
     return JSON.parse(readFileSync(file, "utf8")) as T;
   } catch {
-    renameSync(file, `${file}.bozuk-${Date.now()}`);
+    const target = `${file}.bozuk-${Date.now()}`;
+    renameSync(file, target);
+    onCorrupt?.(basename(target));
     return null;
   }
 }
 
-function readNotes(file: string): Note[] {
-  const s = readJson<{ notes?: Note[] }>(file);
+function readNotes(file: string, onCorrupt?: (savedAs: string) => void): Note[] {
+  const s = readJson<{ notes?: Note[] }>(file, onCorrupt);
   return Array.isArray(s?.notes) ? s.notes.filter(n => n && typeof n.id === "string" && typeof n.updated === "string") : [];
 }
 
@@ -33,7 +35,7 @@ function writeJson(dir: string, name: string, data: unknown): void {
   const file = join(dir, `${name}.json`);
   const backup = join(dir, "yedek", `${name}-${iso(today())}.json`);
   if (existsSync(file) && !existsSync(backup)) copyFileSync(file, backup);
-  const tmp = `${file}.tmp`;
+  const tmp = `${file}.${process.pid}-${Date.now()}.tmp`;
   writeFileSync(tmp, JSON.stringify(data, null, 2) + "\n", "utf8");
   renameSync(tmp, file);
 }
@@ -44,7 +46,10 @@ function body(req: IncomingMessage): Promise<string> {
     req.setEncoding("utf8");
     req.on("data", c => {
       s += c;
-      if (s.length > 5_000_000) fail(new Error("too large"));
+      if (s.length > 5_000_000) {
+        req.destroy();
+        fail(new Error("too large"));
+      }
     });
     req.on("end", () => ok(s));
     req.on("error", fail);
@@ -54,6 +59,8 @@ function body(req: IncomingMessage): Promise<string> {
 /** Writes come only from the app's own page: a JSON body (other sites cannot send one without a preflight) and a same-host Origin. */
 function ownRequest(req: IncomingMessage): boolean {
   if (!/^application\/json\b/i.test(req.headers["content-type"] ?? "")) return false;
+  const fetchSite = req.headers["sec-fetch-site"];
+  if (typeof fetchSite === "string" && fetchSite !== "same-origin" && fetchSite !== "none") return false;
   const origin = req.headers.origin;
   if (!origin) return true;
   try {
@@ -94,26 +101,29 @@ export function notesPlugin(folder = "notes"): Plugin {
   const dir = resolve(folder);
   const notesFile = join(dir, "notlar.json");
   const userFile = join(dir, "kullanici.json");
+  let corruptNotes: string | undefined;
+  let corruptUser: string | undefined;
 
   const notes = endpoint((method, sent) => {
-    if (method === "GET") return { code: 200, data: { notes: readNotes(notesFile) } };
+    const diskNotes = readNotes(notesFile, c => (corruptNotes = c));
+    if (method === "GET") return { code: 200, data: { notes: diskNotes, ...(corruptNotes ? { corrupt: corruptNotes } : {}) } };
     const list = (sent as { notes?: Note[] }).notes;
     if (!Array.isArray(list)) return { code: 400, data: { error: "notes missing" } };
-    const merged = mergeNotes(readNotes(notesFile), list);
+    const merged = mergeNotes(diskNotes, list);
     writeJson(dir, "notlar", { version: 1, saved: new Date().toISOString(), notes: merged });
     writeFileSync(join(dir, "notlar.md"), notesMarkdown(merged), "utf8");
-    return { code: 200, data: { notes: merged } };
+    return { code: 200, data: { notes: merged, ...(corruptNotes ? { corrupt: corruptNotes } : {}) } };
   });
 
   const user = endpoint((method, sent) => {
-    const disk = readJson<{ state?: UserData }>(userFile)?.state ?? null;
-    if (method === "GET") return { code: 200, data: { state: disk } };
+    const disk = readJson<{ state?: UserData }>(userFile, c => (corruptUser = c))?.state ?? null;
+    if (method === "GET") return { code: 200, data: { state: disk, ...(corruptUser ? { corrupt: corruptUser } : {}) } };
     const state = (sent as { state?: UserData }).state;
     if (!state || typeof state !== "object") return { code: 400, data: { error: "state missing" } };
     const mine = pickUser(state);
-    if (!isNewer(mine, disk)) return { code: 200, data: { state: disk } };
+    if (!isNewer(mine, disk)) return { code: 200, data: { state: disk, ...(corruptUser ? { corrupt: corruptUser } : {}) } };
     writeJson(dir, "kullanici", { version: 1, saved: new Date().toISOString(), state: mine });
-    return { code: 200, data: { state: mine } };
+    return { code: 200, data: { state: mine, ...(corruptUser ? { corrupt: corruptUser } : {}) } };
   });
 
   const mount = (server: { middlewares: Connect.Server }) => {

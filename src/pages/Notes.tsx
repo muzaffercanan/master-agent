@@ -22,13 +22,16 @@ const when = (iso: string) => {
 };
 
 function SyncLine({ s }: { s: NotesSync }) {
-  if (s.state === "loading") return <span className="nsync">Kayıt yeri kontrol ediliyor…</span>;
+  const corruptNote = s.corrupt ? (
+    <> · <span className="nsync warn">Bozuk dosya kenara alındı (<code>notes/{s.corrupt}</code>); tarayıcıdaki kopyadan devam edildi.</span></>
+  ) : null;
+  if (s.state === "loading") return <span className="nsync">Kayıt yeri kontrol ediliyor…{corruptNote}</span>;
   if (s.state === "disk")
-    return <span className="nsync disk" title="Proje klasöründe notes/notlar.json ve okunabilir kopyası notes/notlar.md">Diske kaydedildi: <code>notes/notlar.json</code>{s.at && <> · {when(s.at).split(" ").pop()}</>}</span>;
-  if (s.state === "error") return <span className="nsync warn">Diske yazılamadı; notlar şimdilik yalnızca bu tarayıcıda. Sunucu açıkken kendiliğinden yeniden denenir.</span>;
+    return <span className="nsync disk" title="Proje klasöründe notes/notlar.json ve okunabilir kopyası notes/notlar.md">Diske kaydedildi: <code>notes/notlar.json</code>{s.at && <> · {when(s.at).split(" ").pop()}</>}{corruptNote}</span>;
+  if (s.state === "error") return <span className="nsync warn">Diske yazılamadı; notlar şimdilik yalnızca bu tarayıcıda. Sunucu açıkken kendiliğinden yeniden denenir.{corruptNote}</span>;
   return (
     <span className="nsync warn">
-      Notlar yalnızca bu tarayıcıda. Diske de yazılması için uygulamayı <code>npm run dev</code> ile aç; ya da <Link to="/profil">Profil → Yedeği indir</Link>.
+      Notlar yalnızca bu tarayıcıda. Diske de yazılması için uygulamayı <code>npm run dev</code> ile aç; ya da <Link to="/profil">Profil → Yedeği indir</Link>.{corruptNote}
     </span>
   );
 }

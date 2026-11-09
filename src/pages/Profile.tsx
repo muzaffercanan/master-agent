@@ -8,10 +8,13 @@ import { countries } from "../state/data";
 import { Flag } from "../components/bits";
 
 function SyncLine({ s }: { s: NotesSync }) {
-  if (s.state === "loading") return <span className="nsync">Kayıt yeri kontrol ediliyor…</span>;
-  if (s.state === "disk") return <span className="nsync disk" title="Proje klasöründe notes/kullanici.json; günlük yedekleri notes/yedek/">Diske de kaydediliyor: <code>notes/kullanici.json</code></span>;
-  if (s.state === "error") return <span className="nsync warn">Diske yazılamadı; bilgiler şimdilik yalnızca bu tarayıcıda. Sunucu açıkken kendiliğinden yeniden denenir.</span>;
-  return <span className="nsync warn">Bilgiler yalnızca bu tarayıcıda. Diske de yazılması için uygulamayı <code>npm run dev</code> ile aç; ya da aşağıdan yedeğini indir.</span>;
+  const corruptNote = s.corrupt ? (
+    <> · <span className="nsync warn">Bozuk dosya kenara alındı (<code>notes/{s.corrupt}</code>); tarayıcıdaki kopyadan devam edildi.</span></>
+  ) : null;
+  if (s.state === "loading") return <span className="nsync">Kayıt yeri kontrol ediliyor…{corruptNote}</span>;
+  if (s.state === "disk") return <span className="nsync disk" title="Proje klasöründe notes/kullanici.json; günlük yedekleri notes/yedek/">Diske de kaydediliyor: <code>notes/kullanici.json</code>{corruptNote}</span>;
+  if (s.state === "error") return <span className="nsync warn">Diske yazılamadı; bilgiler şimdilik yalnızca bu tarayıcıda. Sunucu açıkken kendiliğinden yeniden denenir.{corruptNote}</span>;
+  return <span className="nsync warn">Bilgiler yalnızca bu tarayıcıda. Diske de yazılması için uygulamayı <code>npm run dev</code> ile aç; ya da aşağıdan yedeğini indir.{corruptNote}</span>;
 }
 
 export function ProfilePage() {
