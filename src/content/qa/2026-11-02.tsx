@@ -1,6 +1,7 @@
 // Questions asked on 2 Nov 2026. Reference counts come from the school records in data/ (their
-// verifiedAt dates are in the table); the pages in `sources` were not reopened for the two
-// reference-letter answers. The KIT answer (karlsruhe-belgeler) was read from the KIT pages on 2 Nov.
+// verifiedAt dates are in the table). For the two reference-letter answers only the Saarland, Bochum,
+// Sabancı and Özyeğin pages were reread (10 Nov 2026); the other rows are from the records.
+// The KIT answer (karlsruhe-belgeler) was read from the KIT pages on 2 Nov.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
 import { P, U } from "./links";
@@ -17,9 +18,9 @@ const MAIL_SEFER = `Konu: Yüksek lisans başvurularım için referans mektubu r
 
 Merhaba Emre Hocam,
 
-Umarım iyisinizdir. Temmuz'da mezun oldum; şu an [şirket] bünyesinde backend developer olarak çalışıyorum ve yüksek lisans başvurularına hazırlanıyorum (Türkiye, Almanya ve İtalya/Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri alanındaki programlar).
+Umarım iyisinizdir. Temmuz'da mezun oldum; şu an Eurtifact'te yazılım mühendisi olarak çalışıyorum ve yüksek lisans başvurularına hazırlanıyorum (Türkiye, Almanya ve İtalya/Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri alanındaki programlar).
 
-Bitirme projemde sizinle çalışmak benim için çok öğretici oldu. Başvurularım için sizden bir referans mektubu rica etmek istiyorum. Güçlü bir mektup yazabileceğinizi düşünüyorsanız çok memnun olurum; uygun değilse de anlayışla karşılarım.
+Bitirme projemde [ve sonrasındaki finansal veri bilimi çalışmasında] sizinle çalışmak benim için çok öğretici oldu. Başvurularım için sizden bir referans mektubu rica etmek istiyorum. Güçlü bir mektup yazabileceğinizi düşünüyorsanız çok memnun olurum; uygun değilse de anlayışla karşılarım.
 
 Size kolaylık olsun diye ekte gönderiyorum: CV'm, transkriptim, bitirme projesinin raporu ve başvuracağım programların tablosu (son tarihler ve mektubun nasıl yükleneceği). İlk son tarihler Ocak başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim. Çoğu portal size e-postayla bir yükleme bağlantısı gönderecek, önceden haberiniz olsun istedim.
 
@@ -257,9 +258,9 @@ export const QA_2026_11_02: QaEntry[] = [
     q: "Bazı üniversiteler hocalardan referans mektubu istiyor. Birkaç hocamdan almak istiyorum: biri bitirme projemi yaptığım Emre Sefer, diğerine karar veremedim. Nasıl bir referans mektubu almalıyım, istemek için nasıl bir mail atmalıyım?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-02",
-    checked: "2026-09-26",
+    checked: "2026-11-10",
     short:
-      "Referans şartı kayıtlı programların çoğu 2 referans istiyor; 3 hoca ayarla: Emre Sefer ana referans, ikincisi senin notunun ve katılımının iyi olduğu, Sefer'den farklı alandan bir hoca, üçüncüsü yedek. Mektup 'iyi öğrenci' demekle kalmasın, somut örnek içersin. Ocak başı son günler için hocalara bu hafta yaz, mektubu Aralık ortasına iste.",
+      "Referans şartı kayıtlı programların çoğu 2 referans istiyor; 3 hoca ayarla: Emre Sefer ana referans, ikincisi senin notunun ve katılımının iyi olduğu, Sefer'den farklı alandan bir hoca, üçüncüsü yedek. Mektup 'iyi öğrenci' demekle kalmasın, somut örnek içersin. Ocak başı son günler için hocalara hemen yaz, mektubu Aralık ortasına iste. Almanya'daki programlarının çoğu referans istemiyor; Türkiye ve Erasmus Mundus istiyor.",
     body: () => (
       <>
         <h3>Programlar kaç referans istiyor?</h3>
@@ -274,22 +275,30 @@ export const QA_2026_11_02: QaEntry[] = [
               <tr><td><U id="odtu" /></td><td>2 referans, niyet mektubu</td><td className="num">26 Eyl</td></tr>
               <tr><td><U id="hacettepe" /></td><td>Bilgisayar Müh. (İngilizce): 2 referans</td><td className="num">26 Eyl</td></tr>
               <tr><td><U id="tobb" /></td><td>2 referans, niyet mektubu</td><td className="num">26 Eyl</td></tr>
-              <tr><td><U id="sabanci" /></td><td>2 referans, niyet mektubu</td><td className="num">26 Eyl</td></tr>
+              <tr><td><U id="sabanci" /> (tezli)</td><td>2 referans, <b>ikisi de öğretim üyesi</b>. Başvuru tamamlanınca hocalara yükleme bağlantısı gidiyor; mektup son günden sonra 3 gün içinde. Adayın kendi yüklediği mektup geçersiz. <Src k="resmi" /></td><td className="num">10 Kas</td></tr>
               <tr><td><U id="itu" /></td><td>En az 2 referans, <b>biri akademik</b></td><td className="num">26 Eyl</td></tr>
               <tr><td><U id="koc" /></td><td>En az 2 referans</td><td className="num">24 Eki</td></tr>
-              <tr><td><U id="ozu" />, <U id="boun" />, <U id="gsu" /></td><td>Kayıtta referans şartı yok; bakılmadı</td><td className="num">—</td></tr>
+              <tr><td><U id="ozu" /></td><td>Bahar 2026-27 ilan sayfasında referans geçmiyor (sınav, dil belgesi, mülakat var). <Src k="resmi" /></td><td className="num">10 Kas</td></tr>
+              <tr><td><U id="boun" />, <U id="gsu" /></td><td>Kayıtta referans şartı yok; bakılmadı</td><td className="num">—</td></tr>
               <tr className="qa-group"><td colSpan={3}>Almanya</td></tr>
-              <tr><td><U id="saarland" /></td><td>2 referans; <b>formu referans veren dolduruyor</b></td><td className="num">24 Eki</td></tr>
+              <tr><td><U id="saarland" /></td><td>2 değerlendirme formu; hocalara sistemden e-posta gidiyor, isterlerse ayrıca mektup yüklüyorlar. En az biri akademik. Başvuru ancak iki form da dolunca tamamlanmış sayılıyor. <b>Ama GNO alt sınırı 3,00 ve sınıfın ilk %10'u</b>; 2,75 ile şartı karşılamıyorsun. <Src k="resmi" /></td><td className="num">10 Kas</td></tr>
               <tr><td><U id="goethe" /> (MSQ)</td><td>Değerlendirme (referans) mektupları; ilgili turun son gününe kadar</td><td className="num">24 Eki</td></tr>
-              <tr><td><U id="bochum" /></td><td>İki öğretim üyesinin <b>kurumsal e-posta adresi</b> (tavsiye için)</td><td className="num">24 Eki</td></tr>
-              <tr><td>Diğer Alman okulları, İtalya, Avusturya</td><td>Kayıtlarda referans şartı yok; bakılmadı</td><td className="num">—</td></tr>
+              <tr><td><U id="bochum" /></td><td>Başvuruda yalnızca iki öğretim üyesinin <b>kurumsal e-posta adresi</b>. Mektup yalnızca belgeler yetmezse isteniyor, en erken Ocak'ta (yaz dönemi için Mayıs'ta). <Src k="resmi" /></td><td className="num">10 Kas</td></tr>
+              <tr><td><U id="rptu" /> (Actuarial and Financial Mathematics)</td><td>En az iki tavsiye mektubu</td><td className="num">24 Eki</td></tr>
+              <tr><td><U id="konstanz" /> (Mathematical Finance)</td><td>Bir akademisyenden tavsiye mektubu</td><td className="num">5 Kas</td></tr>
+              <tr><td>Diğer Alman okulları</td><td>Kayıtlarda referans şartı yok; bakılmadı</td><td className="num">—</td></tr>
+              <tr className="qa-group"><td colSpan={3}>İtalya ve Avusturya</td></tr>
+              <tr><td><U id="polito" /></td><td>İsteğe bağlı: GRE, referans, niyet mektubu veya iş belgesinden en fazla biri</td><td className="num">kayıt</td></tr>
+              <tr><td><U id="sapienza" /></td><td>Referans mektubu isteğe bağlı</td><td className="num">kayıt</td></tr>
+              <tr><td><U id="wu" /> (Quantitative Finance)</td><td>GMAT/GRE ve/veya ilgili alandan tavsiye mektupları; hiçbiri tek başına zorunlu değil</td><td className="num">kayıt</td></tr>
+              <tr><td>Diğer İtalyan ve Avusturya programları</td><td>Kayıtlarda referans şartı yok; bakılmadı</td><td className="num">—</td></tr>
               <tr className="qa-group"><td colSpan={3}>Burslar</td></tr>
-              <tr><td><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link></td><td>Genelde 2 referans; bazı programlarda "akademik" diye yazıyor. Çoğunda hocaya portaldan yükleme bağlantısı gidiyor.</td><td className="num">—</td></tr>
+              <tr><td><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link></td><td>Genelde 2 akademik referans (EDISS, IMLEX, MIR, SMACCs, NeuroData; EMAI'de burs adayına 2). EMECS işverenden mektubu da sayıyor; Imaging 1 istiyor; DEAI, CYBERSURE ve CoDaS'ta isteğe bağlı; MultiCoM istemiyor. IFROS ve SMACCs'ta hoca mektubu sistemden kendisi yüklüyor.</td><td className="num">kayıt</td></tr>
             </tbody>
           </table>
         </div>
         <p className="hint">
-          Kayıt tarihi, uygulamadaki okul kaydının <code>verifiedAt</code> değeridir; bu soru için resmi sayfaları yeniden açmadım.
+          Tarih sütunu, uygulamadaki okul kaydının <code>verifiedAt</code> değeridir. "10 Kas" yazanların resmi sayfasını 10 Kasım 2026'da yeniden okudum; diğerleri kayıttan.
         </p>
         <p className="callout">
           <b>Kabul mektubu referans mektubu değildir.</b> İTÜ Bilgisayar Mühendisliği'nde ve Hacettepe'de çalışmak istediğin öğretim üyesinden ayrıca kabul mektubu gerekiyor. Onu kendi hocalarından değil, o okuldaki hocadan alırsın.
@@ -298,7 +307,7 @@ export const QA_2026_11_02: QaEntry[] = [
         <h3>Kimden almalısın?</h3>
         <ul>
           <li>
-            <b>1. Emre Sefer (ana referans).</b> Bitirme danışmanın olduğu için seni çalışırken görmüş. Mektup projeyi, senin payını, ne kadar bağımsız çalıştığını ve ne zorluk aştığını yazabilir. Bu, en güçlü mektup olacak.
+            <b>1. Emre Sefer (ana referans).</b> Bitirme danışmanın olduğu için seni çalışırken görmüş. Mektup projeyi, senin payını, ne kadar bağımsız çalıştığını ve ne zorluk aştığını yazabilir. Bu, en güçlü mektup olacak. Bitirme raporu (CS 402, "Commodity Price Prediction Using Technical Analysis and Deep Learning", Bahar 2025, üç kişilik ekip) ve CV'ndeki Şubat 2025 – Ocak 2026 arası finansal veri bilimi çalışması onun anlatabileceği iki iş. İkinci çalışma da onunlaysa e-postada ikisini birlikte an; değilse o çalışmayı yöneten hoca da güçlü bir aday.
           </li>
           <li>
             <b>2. İkinci hoca.</b> Sırayla şunlara bak:
@@ -311,7 +320,7 @@ export const QA_2026_11_02: QaEntry[] = [
             </ul>
           </li>
           <li>
-            <b>3. Yedek.</b> Çalıştığın yerdeki yöneticin mesleki referans olabilir. Akademik referansın yerine geçmez; İTÜ gibi "biri akademik" diyenlerde yalnızca ikinci sıraya girer. Üçüncü bir hoca varsa o daha iyi.
+            <b>3. Yedek.</b> Çalıştığın yerdeki yöneticin mesleki referans olabilir. Akademik referansın yerine geçmez: Sabancı tezli programlarda iki öğretim üyesi, Bochum iki öğretim üyesi istiyor; İTÜ ve Saarland'da yalnızca ikinci sıraya girer. Erasmus Mundus'ta EMECS işverenden mektubu açıkça kabul ediyor. Üçüncü bir hoca varsa o daha iyi.
           </li>
         </ul>
         <p>
@@ -354,8 +363,10 @@ export const QA_2026_11_02: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Özyeğin, Boğaziçi, Galatasaray, diğer Alman okulları, İtalya ve Avusturya programlarının referans şartı uygulamadaki kayıtlarda yok; sayfalar açılmadı.",
-      "Referans sayıları okul kayıtlarından (26 Eylül ve 24 Ekim 2026); bu soru için resmi sayfalar yeniden açılmadı. Hacettepe, Goethe MSQ ve Bochum için sayfa bağlantısı aşağıya eklenmedi.",
+      "Boğaziçi, Galatasaray, diğer Alman okulları, İtalya ve Avusturya programlarının referans şartı uygulamadaki kayıtlarda yok; sayfalar açılmadı. Özyeğin'in ilan sayfası referanstan söz etmiyor, ama başvuru sistemi açılmadı.",
+      "Referans sayıları okul kayıtlarından (26 Eylül – 5 Kasım 2026); 10 Kasım'da yalnızca Saarland, Bochum, Sabancı ve Özyeğin sayfaları yeniden açıldı. Hacettepe ve Goethe MSQ için sayfa bağlantısı aşağıya eklenmedi.",
+      "Erasmus Mundus satırı program kayıtlarından; bu soru için program sayfaları yeniden açılmadı.",
+      "Şubat 2025 – Ocak 2026 finansal veri bilimi çalışmasını kimin yönettiği CV'de yazmıyor.",
       "Türk okullarının Türkçe referans mektubu kabul edip etmediği.",
       "Portalın 'mektubu görmek istiyor musun?' sorusunun hangi okulda çıktığı. Erasmus Mundus programlarında referansın nasıl yüklendiği programdan programa değişiyor.",
       "Mektup içeriği ve zamanlama önerileri genel başvuru pratiğidir, resmi bir kaynağa dayanmaz.",
@@ -365,9 +376,11 @@ export const QA_2026_11_02: QaEntry[] = [
       { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
       { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/duyuru_ekler/lisansustu/202710/lu-basvurular/tc-vatandasi.php" },
       { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
-      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/admission-to-graduate-programs" },
+      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027" },
       { label: "Koç GSSE – Application Requirements", url: "https://gsse.ku.edu.tr/en/application/application-requirements/" },
-      { label: "Saarland Informatics Campus – Application Guide", url: "https://sic-playground.cs.uni-saarland.de/en/?p=19117" },
+      { label: "Saarland Informatics Campus – Application Guide", url: "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/" },
+      { label: "Bochum Informatik – MSc Computer Science başvurusu (SSS dahil)", url: "https://informatik.rub.de/en/studies/application/msc-cs/" },
+      { label: "Özyeğin FBE – Application and Admission", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
     ],
   },
   {
@@ -376,7 +389,7 @@ export const QA_2026_11_02: QaEntry[] = [
     q: "Master Atlası'nda çok program var ve hangisine başvuracağıma karar vermedim; hangi okulun nasıl bir portalı olduğunu da bilmiyorum. Hocalardan referans mektubunu şimdi mi istemeliyim, başvuru portalları açılınca mı?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-02",
-    checked: "2026-09-26",
+    checked: "2026-11-10",
     short:
       "Şimdi iste, ama yalnızca \"yazar mısınız?\" kısmını: hocanın evet demesini, belgeleri ve bir tarih sözünü bugün al. Portala hocanın e-postasını girmek ve yükleme bağlantısı, listen netleşince gelir. Bahar 2027'de Türkiye'ye başvuracaksan Sabancı 27 Kasım, Koç 5 Aralık'ta kapanıyor; mektup 3–4 hafta içinde hazır olmalı.",
     body: () => (
@@ -416,11 +429,11 @@ export const QA_2026_11_02: QaEntry[] = [
               <tr><th>Son gün</th><th>Program</th><th>Dönem</th><th>Tarih</th><th>Referans</th></tr>
             </thead>
             <tbody>
-              <tr><td className="num">15 Kas 2026</td><td><P k="saarland/computer-science">Saarland CS</P></td><td>Yaz 2027</td><td><span className="pill kesin">kesin</span></td><td>2 referans, formu hoca dolduruyor. 13 gün kaldı; mektup için gerçekçi değil.</td></tr>
-              <tr><td className="num">22 Kas 2026</td><td><U id="ozu" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>Kayıtta referans şartı yok; bak.</td></tr>
-              <tr><td className="num">27 Kas 2026</td><td><U id="sabanci" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>2 referans, niyet mektubu</td></tr>
+              <tr><td className="num">15 Kas 2026</td><td><P k="saarland/computer-science">Saarland CS</P></td><td>Yaz 2027</td><td><span className="pill kesin">kesin</span></td><td>2 değerlendirme formu; başvuru iki form dolunca tamamlanıyor. GNO alt sınırı 3,00, yani 2,75 ile başvuru şartı tutmuyor (10 Kasım'da resmi rehberden).</td></tr>
+              <tr><td className="num">22 Kas 2026</td><td><U id="ozu" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>İlan sayfasında referans geçmiyor; sözlü mülakat var (10 Kasım'da okundu).</td></tr>
+              <tr><td className="num">27 Kas 2026</td><td><U id="sabanci" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>Tezli: 2 öğretim üyesi. Başvuruyu tamamlayınca hocalara bağlantı gidiyor; mektup son günden sonra 3 gün içinde (10 Kasım'da okundu).</td></tr>
               <tr><td className="num">5 Ara 2026</td><td><U id="koc" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>En az 2 referans</td></tr>
-              <tr><td className="num">15 Ara 2026</td><td><P k="bochum/computer-science">Bochum CS</P></td><td>Kış 2027-28</td><td><span className="pill kesin">kesin</span></td><td>İki öğretim üyesinin kurumsal e-postası; portal 1 Kasım'da açıldı.</td></tr>
+              <tr><td className="num">15 Ara 2026</td><td><P k="bochum/computer-science">Bochum CS</P></td><td>Kış 2027-28</td><td><span className="pill kesin">kesin</span></td><td>Başvuruda yalnızca iki öğretim üyesinin kurumsal e-postası. Mektup gerekirse Ocak'ta isteniyor (10 Kasım'da SSS'den).</td></tr>
               <tr><td className="num">19 Ara 2026</td><td><U id="odtu" /></td><td>Bahar 2026-27</td><td><span className="pill tahmin">tahmin</span></td><td>2 referans</td></tr>
               <tr><td className="num">21 Ara 2026</td><td><U id="boun" /></td><td>Bahar 2026-27</td><td><span className="pill kesin">kesin</span></td><td>Kayıtta referans şartı yok; bak.</td></tr>
               <tr><td className="num">4–12 Oca 2027</td><td><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link> burs turları</td><td>2027-28</td><td><span className="pill kesin">kesin</span></td><td>Genelde 2 referans; 5 Ocak turunda belgeler ve referanslar 12 Ocak'a kadar.</td></tr>
@@ -439,19 +452,19 @@ export const QA_2026_11_02: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Referans sayıları ve son günler okul kayıtlarından (26 Eylül ve 24 Ekim 2026); bu soru için resmi sayfalar yeniden açılmadı. ODTÜ, Hacettepe ve İTÜ bahar tarihleri tahmin.",
-      "Özyeğin ve Boğaziçi'nin referans şartı kayıtlarda yok.",
-      "Portalların, referans verenin adresi girilir girilmez hocaya davet yollayıp yollamadığı okula göre değişir; hiçbirine bakılmadı. Bu genel pratiktir.",
-      "Okulların programa özel olmayan (genel) mektubu kabul edip etmediği. Saarland formunun nasıl çalıştığı bilinmiyor.",
+      "Referans sayıları ve son günler okul kayıtlarından (26 Eylül ve 24 Ekim 2026); 10 Kasım'da yalnızca Saarland, Bochum, Sabancı ve Özyeğin sayfaları yeniden açıldı. ODTÜ, Hacettepe ve İTÜ bahar tarihleri tahmin.",
+      "Boğaziçi'nin referans şartı kayıtlarda yok. Özyeğin'in ilan sayfası referanstan söz etmiyor; başvuru sistemi açılmadı.",
+      "Portalların, referans verenin adresi girilir girilmez hocaya davet yollayıp yollamadığı okula göre değişir. Sabancı bağlantıyı başvuru tamamlanınca yolluyor; Saarland'ın ne zaman yolladığı yazmıyor; diğerlerine bakılmadı.",
+      "Okulların programa özel olmayan (genel) mektubu kabul edip etmediği.",
     ],
     sources: [
       { label: "Özyeğin FBE – Application and Admission", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
-      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/admission-to-graduate-programs" },
+      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027" },
       { label: "Koç GSSE – Application Requirements", url: "https://gsse.ku.edu.tr/en/application/application-requirements/" },
       { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
       { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/duyuru_ekler/lisansustu/202710/lu-basvurular/tc-vatandasi.php" },
       { label: "Bochum Informatik – MSc Computer Science başvurusu", url: "https://informatik.rub.de/en/studies/application/msc-cs/" },
-      { label: "Saarland Informatics Campus – Application Guide", url: "https://sic-playground.cs.uni-saarland.de/en/?p=19117" },
+      { label: "Saarland Informatics Campus – Application Guide", url: "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/" },
     ],
   },
 ];

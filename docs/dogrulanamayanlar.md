@@ -423,8 +423,10 @@ Resmi metinden okunanlar: AB Direktifi 2016/801 (madde 25, 31), § 20 ve § 4a A
   - Neden: okul kayıtlarında referans bilgisi yok; sayfalar açılmadı.
   - Şu an: Soru-Cevap tablosunda "kayıtta referans şartı yok; bakılmadı".
   - Nereden: her programın resmi başvuru sayfası.
+  - 10 Kasım 2026: Özyeğin bahar 2026-27 ilan sayfası okundu; referanstan söz etmiyor (ALES, dil belgesi, sözlü mülakat). Başvuru sistemi açılmadığı için madde açık kalıyor. RPTU, Konstanz, PoliTo, Sapienza ve WU'nun kayıtlardaki referans şartları Soru-Cevap tablosuna eklendi (kayıttan, yeniden açılmadı).
 
 - [ ] **Referans sayılarının güncelliği (Bilkent, ODTÜ, Hacettepe, TOBB ETÜ, Sabancı, İTÜ, Koç, Saarland, Goethe MSQ, Bochum)**
+  - 10 Kasım 2026: Sabancı (tezli: 2 öğretim üyesi, mektup son günden sonra 3 gün içinde), Saarland (2 form, en az biri akademik) ve Bochum (yalnızca 2 kurumsal e-posta; mektup gerekirse Ocak/Mayıs'ta) resmi sayfadan teyit edildi; kayıtlar güncellendi. Diğerleri açık.
   - Neden: sayılar okul kayıtlarından alındı (`verifiedAt` 26 Eylül ve 24 Ekim 2026); bu soru için sayfalar yeniden açılmadı.
   - Şu an: Soru-Cevap tablosu ve okul JSON'larındaki `admissionsSummary` / `documents`.
   - Nereden: okulların resmi başvuru sayfaları.
@@ -442,11 +444,13 @@ Resmi metinden okunanlar: AB Direktifi 2016/801 (madde 25, 31), § 20 ve § 4a A
   - Nereden: her okulun bahar başvuru duyurusu.
 
 - [ ] **Portalların, referans verenin e-postası girilir girilmez hocaya davet yollayıp yollamadığı**
+  - 10 Kasım 2026: Sabancı bağlantıyı başvuru tamamlanınca yolluyor ("When the application is completed, a link will be emailed"). Saarland hocalara sistemden e-posta yolluyor ama ne zaman yolladığını yazmıyor. Diğerleri açık.
   - Neden: genel pratik; hiçbir okulun portalına bakılmadı.
   - Şu an: Soru-Cevap cevabı "çoğu sistem girer girmez davet yollar" diyor.
   - Nereden: portalların başvuru kılavuzları (uni-assist, Bochum CS portalı, Erasmus Mundus portalları).
 
 - [ ] **Okulların programa özel olmayan (genel) referans mektubunu kabul edip etmediği; Saarland formunun işleyişi**
+  - 10 Kasım 2026: Saarland kısmı çözüldü (başvuru rehberi): hoca sistemden gelen değerlendirme formunu doldurur, isterse ek mektup yükler; postayla veya başka yolla gelen mektup kabul edilmez; başvuru iki form dolunca tamamlanmış sayılır. Genel mektup sorusu açık.
   - Neden: bakılmadı.
   - Şu an: Soru-Cevap cevabı genel mektubu öneriyor, Saarland için ayrı form olduğunu yazıyor.
   - Nereden: Saarland Informatics Campus başvuru kılavuzu; diğer okulların başvuru sayfaları.
