@@ -14,6 +14,41 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 11 Kasım 2026: Master'da asistanlık ve bloke hesap (Soru-Cevap `master-asistanlik`)
+
+- [ ] **İtalya: öğrenci izniyle çalışma sınırı (haftada 20 saat, yılda 1.040 saat)**
+  - Neden: INPS belgesi `curl` ile HTML döndü, Çalışma Müfettişliği (INL) notu indirilemedi; yalnızca arama özeti ve ikincil siteler.
+  - Şu an: Soru-Cevap `master-asistanlik`, "Ülke ülke master öğrencisi işleri" tablosu, `özet` etiketiyle.
+  - Nereden: INL notu 24.05.2022 n. 1074; D.P.R. 394/1999 md. 14/4 (normattiva.it).
+- [ ] **İtalya: PoliMi dışındaki okulların öğrenci işi (collaborazioni) ücretleri**
+  - Neden: bu soru için yalnızca PoliMi 2026/27 ilanı okundu.
+  - Şu an: cevapta yalnızca PoliMi örneği var.
+  - Nereden: UniBo, PoliTo, Padova, Sapienza, Pisa, Trento "collaborazioni studentesche / 150 ore" ilanları.
+- [ ] **Avusturya: üniversitedeki öğrenci işi için AMS çalışma izni gerekir mi?**
+  - Neden: OeAD genel olarak haftada 20 saate kadar izin gerektiğini yazıyor; AuslBG'deki bilim/araştırma istisnasının öğrenci çalışanlarını kapsayıp kapsamadığı incelenmedi.
+  - Şu an: cevap "işveren AMS'ten izin alıyor" diyor.
+  - Nereden: AuslBG § 1 Abs. 2 (ris.bka.gv.at), TU Wien personel birimi.
+- [ ] **Avusturya: oturum izni uzatılırken geçim kanıtı yeniden isteniyor mu?**
+  - Neden: OeAD sayfasının uzatma bölümü para şartını yazmıyor.
+  - Şu an: cevapta yalnızca ilk başvuru için iş gelirinin kabul edildiği yazıyor.
+  - Nereden: Viyana MA 35 sayfası.
+- [ ] **Avusturya: studentische Mitarbeiter ücreti (haftada 10 saat 689,80 €)**
+  - Neden: tutar toplu sözleşmenin § 49 Abs. 5 kuralından (IIIa'nın yarısı) ve Innsbruck Tıp Üniversitesi personel temsilciliğinin 2026 tablosundan (IIIa giriş 2.759,20 €) hesaplandı; TU Wien'in bir ilanının arama özeti aynı tutarı veriyor, açık bir TU Wien ilanı okunamadı (ilanlar kapalıydı).
+  - Şu an: Soru-Cevap tablosunda `resmi` (sözleşme metni + tablo).
+  - Nereden: jobs.tuwien.ac.at → açık "Studentische Mitarbeiter_in" ilanı.
+- [ ] **Almanya: Berlin dışındaki yabancılar dairelerinde uzatmada iş sözleşmesi**
+  - Neden: Berlin açıkça "Arbeitsvertrag über Nebenjob" sayıyor; Münster ve Karlsruhe saymıyor ama listeleri "örneğin" diye başlıyor; Münih'in öğrenci uzatma sayfası okunmadı.
+  - Şu an: cevap "şehrin yabancılar dairesine önceden sor" diyor.
+  - Nereden: hedef şehirlerin (Münih, Karlsruhe, Dresden, Darmstadt…) yabancılar dairesi sayfaları.
+- [ ] **Almanya: 2027 bloke hesap tutarı**
+  - Neden: BAföG reformu 12 Ağustos 2026'da kabineden geçti (kira payı 1 Nisan 2027'de 440 €, temel ihtiyaç kış 2027/28'de 503 €), Meclis'te; yasa çıkmadı. ≈ 1.052 € ve ≈ 1.080 €/ay benim hesabım (sigorta payları değişmez varsayımıyla).
+  - Şu an: `de.json` → `proofOfFunds.note`, Soru-Cevap `master-asistanlik`; uygulamada tutar hâlâ 992 €/ay (doğru, 2026 için).
+  - Nereden: BAföG değişiklik yasasının Federal Resmî Gazete'deki metni; Auswärtiges Amt / digital.diplo.de tutar sayfası.
+- [ ] **Almanya: Werkstudent ücretlerinin HiWi'den yüksek olduğu ve HiWi ilanlarının kayıttan sonra açıldığı**
+  - Neden: genel gözlem, kaynakla teyit edilmedi.
+  - Şu an: Soru-Cevap `master-asistanlik`.
+  - Nereden: Bundesagentur für Arbeit Entgeltatlas; üniversitelerin HiWi ilan sayfaları.
+
 ## 10 Kasım 2026: tarihe bağlı veri işleri (bahar ilanları, dönem ücretleri)
 
 - [ ] **JKU Artificial Intelligence: yabancı diplomayla 2027 yazı için son başvuru günü**
