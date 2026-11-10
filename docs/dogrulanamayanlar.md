@@ -777,6 +777,25 @@ Resmi kaynaktan okunanlar: PoliMi "Foreign qualification – Deadlines" ve progr
 - [ ] **EMAI'nin "her bölüm ≥ 22" şartının yeni ölçekteki karşılığı**
   - Neden: program yalnızca eski ölçeği yazıyor. ETS tablosuna göre 22 = okuma 4,5, dinleme 5, yazma 4,5, konuşma 4; EMAI'nin bu dönüşümü kullanıp kullanmadığı bilinmiyor.
 
+### Çok başvuruda referans yükleme (`/soru-cevap?s=referans-cok-basvuru`, 11 Kasım 2026)
+
+- [ ] **Koç: mektubu hocanın bağlantıyla yüklemesi**
+  - Neden: yalnızca arama özeti (Koç uluslararası başvuru SSS'si); sayfa 404 verdi. GSSE sayfası yalnızca "2 Recommendation Letters" diyor.
+  - Şu an: Soru-Cevap tablosunda "özet" etiketiyle.
+  - Nereden: Koç başvuru portalı veya gsse@ku.edu.tr.
+- [ ] **Bilkent, Boğaziçi, Hacettepe: mektubun gönderim yolu**
+  - Neden: Bilkent MFBE sayfası yalnızca sayıyı veriyor; Boğaziçi ve Hacettepe bahar 2026-27 ilanları okunmadı.
+  - Nereden: bahar ilanları ve başvuru portalları.
+- [ ] **İTÜ bahar 2026-27 ilanında referans kuralı**
+  - Neden: okunan ilan güz 2026-27 için; bahar sayfası henüz yok (202720 adresi 404). "Her tercih için en az 2 referans" kuralının hocaya tercih başına ayrı bağlantı gönderip göndermediği yazmıyor.
+  - Şu an: `itu.json` admissionsSummary ve Soru-Cevap güz ilanındaki kuralı yazıyor.
+  - Nereden: İTÜ ÖİDB bahar lisansüstü ilanı (30 Kasım'da açılıyor).
+- [ ] **MIR, IMLEX, EMECS: mektubu kim yüklüyor**
+  - Neden: sayfalar biçimi (MIR: antetli, imzalı) veya PDF eki yazıyor; adayın mı hocanın mı yüklediği açık değil.
+  - Nereden: başvuru portalları veya program e-postaları (mir-candidate@univ-tln.fr, emecs@rptu.de).
+- [ ] **Referans mektubunun geçerlilik süresi ve sonraki döneme aktarılması**
+  - Neden: okunan hiçbir sayfada (ODTÜ, İTÜ, TOBB ETÜ, Bilkent, EDISS, IMLEX) kural yok. "Metin güzde yeniden kullanılır, yükleme yeniden yapılır" genel pratik.
+
 ---
 
 ## Önceki oturumlardan açık kalanlar
