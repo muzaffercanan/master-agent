@@ -14,20 +14,34 @@ function Src({ k }: { k: "resmi" | "yok" }) {
 
 const MAIL_NOT_FINAL = `Başvuracağım programların listesini henüz kesinleştirmedim: [Türkiye'de bahar 2027 ve güz 2027-28'e, ] Almanya, İtalya ve Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri alanındaki yüksek lisans programlarına bakıyorum. Liste netleşince programları ve son tarihlerini tek bir e-postada göndereceğim. Şimdilik mektubu yazıp yazamayacağınızı öğrenmek ve ekteki belgeleri size ulaştırmak istedim. [Bahar 2027'ye de başvurursam ilk son tarihler Aralık başında olacak.]`;
 
-const MAIL_SEFER = `Konu: Yüksek lisans başvurularım için referans mektubu rica
+const MAIL_SEFER = `Konu: Referans mektubu ricası – yüksek lisans başvuruları ([Ad Soyad], CS 2026)
 
 Merhaba Emre Hocam,
 
-Umarım iyisinizdir. Temmuz'da mezun oldum; şu an Eurtifact'te yazılım mühendisi olarak çalışıyorum ve yüksek lisans başvurularına hazırlanıyorum (Türkiye, Almanya ve İtalya/Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri alanındaki programlar).
+Umarım iyisinizdir. CS 401/402'de "Commodity Price Prediction Using Technical Analysis and Deep Learning" bitirme projemizin danışmanlığını yapmıştınız. Şubat 2025'te projeyle başlayan finansta makine öğrenmesi çalışmamızı da Ocak 2026'ya kadar sizinle sürdürmüştüm.
 
-Bitirme projemde [ve sonrasındaki finansal veri bilimi çalışmasında] sizinle çalışmak benim için çok öğretici oldu. Başvurularım için sizden bir referans mektubu rica etmek istiyorum. Güçlü bir mektup yazabileceğinizi düşünüyorsanız çok memnun olurum; uygun değilse de anlayışla karşılarım.
+Temmuz 2026'da mezun oldum. Mart'tan beri Eurtifact'te yazılım mühendisi olarak çalışıyorum. Şimdi bilgisayar bilimi, yapay zekâ ve veri bilimi alanlarında yüksek lisans başvurularına hazırlanıyorum. Ağırlığı Almanya'ya veriyorum; Türkiye, İtalya ve Avusturya'daki programlara da başvuracağım.
 
-Size kolaylık olsun diye ekte gönderiyorum: CV'm, transkriptim, bitirme projesinin raporu ve başvuracağım programların tablosu (son tarihler ve mektubun nasıl yükleneceği). İlk son tarihler Ocak başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim. Çoğu portal size e-postayla bir yükleme bağlantısı gönderecek, önceden haberiniz olsun istedim.
+Başvurularım için sizden bir referans mektubu rica etmek istiyorum. Araştırma tarafımı en iyi bilen kişi sizsiniz. Güçlü bir mektup yazabileceğinizi düşünüyorsanız çok sevinirim; yoğunluğunuz ya da başka bir nedenle uygun değilse de tamamen anlayışla karşılarım.
 
-İsterseniz yüz yüze de anlatırım. Zaman ayırdığınız için şimdiden çok teşekkür ederim.
+Hatırlatma olsun diye birlikte yaptığımız işleri kısaca yazıyorum:
+- Bitirme projesi (Bahar 2025, üç kişilik ekip): teknik göstergelerden kurulan çok kanallı zaman serileriyle ETF fiyat yönünü tahmin eden SPDPvCNN modeli.
+- Sonraki çalışma (Ocak 2026'ya kadar): teknik gösterge görselleri üzerinde ViT, ConvMixer ve MLP-Mixer ile 9 ETF için yön tahmini; 19.000'den fazla S&P 500 haber başlığı üzerinde FinBERT, DistilBERT ve RoBERTa topluluğuyla duygu analizi; 27 dönemlik walk-forward ve purged k-fold ile doğrulama.
+
+Ekte CV'm, İngilizce transkriptim, bitirme raporumuz, başvuracağım programların listesi (son tarihler ve mektubun nasıl gönderileceği) ve kısa bir hatırlatma notu var.
+
+Birkaç pratik bilgi:
+- Mektup İngilizce olacak. Çoğu okulda başvuruyu tamamlayınca size e-postayla ayrı bir yükleme bağlantısı gelecek. Her bağlantıyı ayrıca haber vereceğim.
+- Bazı okullar (ör. Bochum) mektubu yalnızca gerekirse, Ocak'ta istiyor.
+- İlk son tarih [tarih]. Mektubu [15 Aralık] civarında hazır edebilirseniz çok rahat ederim.
+
+Uygun olursanız kısa bir görüşmeye ya da online toplantıya seve seve gelirim.
+
+Vakit ayırdığınız için şimdiden çok teşekkür ederim.
 
 Saygılarımla,
 [Ad Soyad]
+Özyeğin Üniversitesi Bilgisayar Mühendisliği, 2026
 [Telefon]`;
 
 const MAIL_OTHER = `Konu: Yüksek lisans başvurusu için referans mektubu ricası
@@ -307,7 +321,7 @@ export const QA_2026_11_02: QaEntry[] = [
         <h3>Kimden almalısın?</h3>
         <ul>
           <li>
-            <b>1. Emre Sefer (ana referans).</b> Bitirme danışmanın olduğu için seni çalışırken görmüş. Mektup projeyi, senin payını, ne kadar bağımsız çalıştığını ve ne zorluk aştığını yazabilir. Bu, en güçlü mektup olacak. Bitirme raporu (CS 402, "Commodity Price Prediction Using Technical Analysis and Deep Learning", Bahar 2025, üç kişilik ekip) ve CV'ndeki Şubat 2025 – Ocak 2026 arası finansal veri bilimi çalışması onun anlatabileceği iki iş. İkinci çalışma da onunlaysa e-postada ikisini birlikte an; değilse o çalışmayı yöneten hoca da güçlü bir aday.
+            <b>1. Emre Sefer (ana referans).</b> Bitirme danışmanın olduğu için seni çalışırken görmüş. Mektup projeyi, senin payını, ne kadar bağımsız çalıştığını ve ne zorluk aştığını yazabilir. Bu, en güçlü mektup olacak. Bitirme raporu (CS 402, "Commodity Price Prediction Using Technical Analysis and Deep Learning", Bahar 2025, üç kişilik ekip) ve CV'ndeki Şubat 2025 – Ocak 2026 arası finansal veri bilimi çalışması onun anlatabileceği iki iş. Kariyer notlarına göre bu çalışma da onunla yapıldı (ETF fiyat tahmini, duygu analizi); e-postada ikisini birlikte an.
           </li>
           <li>
             <b>2. İkinci hoca.</b> Sırayla şunlara bak:
@@ -366,7 +380,6 @@ export const QA_2026_11_02: QaEntry[] = [
       "Boğaziçi, Galatasaray, diğer Alman okulları, İtalya ve Avusturya programlarının referans şartı uygulamadaki kayıtlarda yok; sayfalar açılmadı. Özyeğin'in ilan sayfası referanstan söz etmiyor, ama başvuru sistemi açılmadı.",
       "Referans sayıları okul kayıtlarından (26 Eylül – 5 Kasım 2026); 10 Kasım'da yalnızca Saarland, Bochum, Sabancı ve Özyeğin sayfaları yeniden açıldı. Hacettepe ve Goethe MSQ için sayfa bağlantısı aşağıya eklenmedi.",
       "Erasmus Mundus satırı program kayıtlarından; bu soru için program sayfaları yeniden açılmadı.",
-      "Şubat 2025 – Ocak 2026 finansal veri bilimi çalışmasını kimin yönettiği CV'de yazmıyor.",
       "Türk okullarının Türkçe referans mektubu kabul edip etmediği.",
       "Portalın 'mektubu görmek istiyor musun?' sorusunun hangi okulda çıktığı. Erasmus Mundus programlarında referansın nasıl yüklendiği programdan programa değişiyor.",
       "Mektup içeriği ve zamanlama önerileri genel başvuru pratiğidir, resmi bir kaynağa dayanmaz.",
