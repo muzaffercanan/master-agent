@@ -3,7 +3,7 @@
 import type { Checklist, ChecklistItem, Country, Funding, HintKind } from "../schema";
 import type { Profile } from "./eligibility";
 import { bavarian, checkRequirements, minAles } from "./eligibility";
-import { nextDeadline, type ProgramView } from "./programs";
+import { audienceApplies, nextDeadline, type ProgramView } from "./programs";
 import { fmt, iso, parseD } from "./dates";
 import { fmtAmount, fmtMoney } from "./money";
 
@@ -37,6 +37,44 @@ export function firstOpenPhase(items: ChecklistItem[], phases: { id: string }[],
 /** Keys of the collapsible blocks on the to-do page: "s:<section>" and "p:<section>:<phase>". */
 export const secKey = (s: string) => `s:${s}`;
 export const phaseKey = (s: string, p: string) => `p:${s}:${p}`;
+
+/** Extracts how many days before the earliest deadline a checklist item should be done. */
+export function whenOffsetDays(item: Pick<ChecklistItem, "when" | "whenDaysBefore">): number | null {
+  if (item.whenDaysBefore != null) return item.whenDaysBefore;
+  const w = item.when?.toLocaleLowerCase("tr") ?? "";
+  if (!w) return null;
+  const mMonth = w.match(/son başvurudan[^\d]*(\d+)(?:[–-](\d+))?\s*ay önce/);
+  if (mMonth) return Number(mMonth[1]) * 30;
+  const mWeek = w.match(/son başvurudan[^\d]*(\d+)(?:[–-](\d+))?\s*hafta önce/);
+  if (mWeek) return Number(mWeek[1]) * 7;
+  const mDay = w.match(/son başvurudan[^\d]*(\d+)(?:[–-](\d+))?\s*gün önce/);
+  if (mDay) return Number(mDay[1]);
+  if (w.includes("pencere açılınca")) return 14;
+  return null;
+}
+
+/** Concrete target date for a checklist task based on the earliest deadline in the user's shortlist for `codes`. */
+export function itemTargetDate(item: ChecklistItem, codes: string[], ctx: HintCtx): { date: string; deadline: string; program: string } | null {
+  const days = whenOffsetDays(item);
+  if (days == null) return null;
+  const todayStr = iso(ctx.T);
+  const vs = ctx.shortlist.filter(v => codes.includes(v.country.code));
+  let best: { deadline: string; program: string } | null = null;
+  for (const v of vs) {
+    for (const i of v.intakes) {
+      if (i.offered === "no") continue;
+      for (const r of i.rounds) {
+        if (!r.deadline || r.deadline < todayStr) continue;
+        if (!audienceApplies(r.audience ?? "all", ctx.profile.nonEU)) continue;
+        if (!best || r.deadline < best.deadline) best = { deadline: r.deadline, program: v.uni ? name(v) : v.key };
+      }
+    }
+  }
+  if (!best) return null;
+  const d = parseD(best.deadline);
+  const target = iso(new Date(d.getFullYear(), d.getMonth(), d.getDate() - days));
+  return { date: target, deadline: best.deadline, program: best.program };
+}
 
 export type HintTone = "ok" | "near" | "bad" | "na";
 export interface HintLine {

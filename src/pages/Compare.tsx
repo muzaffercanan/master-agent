@@ -1,7 +1,7 @@
-import type { ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, type ReactNode } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { data, viewByKey } from "../state/data";
-import { useStore } from "../state/store";
+import { MAX_COMPARE, useStore } from "../state/store";
 import { checkRequirements, minAles } from "../lib/eligibility";
 import { yearlyCost } from "../lib/cost";
 import { nextDeadline, offeredTerms } from "../lib/programs";
@@ -13,8 +13,19 @@ import { EligBadge, Flag } from "../components/bits";
 
 export function ComparePage() {
   const { compare, toggleCompare, clearCompare, profile } = useStore();
+  const [sp, setSp] = useSearchParams();
   const T = today();
-  const cols = compare
+  const urlKeys = (sp.get("p") ?? "").split(",").filter(k => viewByKey.has(k)).slice(0, MAX_COMPARE);
+  const activeKeys = compare.length ? compare : urlKeys;
+
+  useEffect(() => {
+    const nextP = activeKeys.join(",");
+    if ((sp.get("p") ?? "") !== nextP) {
+      setSp(nextP ? { p: nextP } : {}, { replace: true, preventScrollReset: true });
+    }
+  }, [activeKeys.join(",")]);
+
+  const cols = activeKeys
     .map(k => viewByKey.get(k))
     .filter((v): v is NonNullable<typeof v> => !!v)
     .map(v => ({ v, check: checkRequirements(v.requirements, profile, v.country), cost: yearlyCost(v, data.fx, profile.nonEU), next: nextDeadline(v.intakes, T, profile.nonEU) }));
@@ -27,10 +38,10 @@ export function ComparePage() {
       </>
     );
 
-  const row = (label: string, cell: (c: (typeof cols)[number]) => ReactNode) => {
+  const row = (label: string, cell: (c: (typeof cols)[number]) => ReactNode, diffKey?: (c: (typeof cols)[number]) => string) => {
     const vals = cols.map(cell);
-    // plain-text rows whose values are not all the same are tinted, so differences can be scanned
-    const texts = vals.map(v => (v == null ? "" : typeof v === "string" ? v : null));
+    // rows whose values are not all the same are tinted, so differences can be scanned
+    const texts = cols.map((c, i) => (diffKey ? diffKey(c) : vals[i] == null ? "" : typeof vals[i] === "string" ? (vals[i] as string) : null));
     const differs = cols.length > 1 && texts.every(t => t !== null) && new Set(texts).size > 1;
     return (
       <tr className={differs ? "diff" : undefined}>
@@ -67,7 +78,7 @@ export function ComparePage() {
             </tr>
           </thead>
           <tbody>
-            {row("Uygunluk", c => <EligBadge s={c.check.overall} unchecked={c.check.unchecked} />)}
+            {row("Uygunluk", c => <EligBadge s={c.check.overall} unchecked={c.check.unchecked} />, c => `${c.check.overall}:${c.check.unchecked.length > 0 ? "p" : "f"}`)}
             {row("THE dünya sırası", c => c.v.uni.rankings.theWorld?.rank ?? null)}
             {row("Derece", c => c.v.program.degree)}
             {row("Dil", c => c.v.program.languages.map(l => LANG_LABEL[l]).join(", "))}
@@ -101,8 +112,10 @@ export function ComparePage() {
             {row("Mülakat / sınav", c => c.v.requirements.interview ?? null)}
             {row("Başvuru yolu", c => (c.v.requirements.uniAssist ? UA_LABEL[c.v.requirements.uniAssist.mode] : c.v.requirements.portal ?? null))}
             {row("Yıllık maliyet", c => (c.cost.free ? "Ücretsiz" : c.cost.eurPerYear != null ? `${fmtAmount(Math.round(c.cost.eurPerYear), "EUR")}/yıl` : c.v.costs?.tuition.note ?? null))}
+            {row("Maliyet dökümü", c => c.cost.lines.map(l => `${l.label}: ${l.eurPerYear == null ? "?" : l.eurPerYear === 0 ? "0" : `${fmtAmount(Math.round(l.eurPerYear), "EUR")}/yıl`}`).join(" · ") || null)}
             {row("Bölgesel ücret", c => (c.v.costs?.regionalFee ? `${c.v.costs.regionalFee.region}: ${fmtMoney(c.v.costs.regionalFee.fee)}` : null))}
-            {row("Burslar", c => (c.v.scholarships.length ? c.v.scholarships.map(s => s.name).join(", ") : null))}
+            {row("Burslar (okul / program)", c => (c.v.scholarships.length ? c.v.scholarships.map(s => s.name).join(", ") : null))}
+            {row("Ulusal burslar", c => (c.v.nationalScholarships.length ? c.v.nationalScholarships.map(s => s.name).join(", ") : null))}
           </tbody>
         </table>
       </div>

@@ -53,7 +53,9 @@ export function ProgramRow({ d }: { d: Derived }) {
           <button type="button" className={`btn sm${inCmp ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!inCmp && compare.length >= MAX_COMPARE} title={!inCmp && compare.length >= MAX_COMPARE ? `En fazla ${MAX_COMPARE} program` : undefined}>
             {inCmp ? "Karşılaştırmada" : "Karşılaştır"}
           </button>
-          {!tracker[v.key] && (
+          {tracker[v.key] ? (
+            <Link className="btn sm on" to="/takip" role="status">Takipte: {tracker[v.key].status}</Link>
+          ) : (
             <button type="button" className="btn sm" onClick={() => setTrack(v.key, { status: "araştırılıyor" })}>Takibe al</button>
           )}
         </div>
@@ -71,7 +73,7 @@ export function ProgramRow({ d }: { d: Derived }) {
                 {next.kind === "deadline" ? "Son gün" : "Açılış"} <span className="num">{fmt(next.date)}</span>
                 {next.intake.status === "tahmin" && <span className="muted"> (tahmin)</span>}
               </span>
-              <Countdown s={next.kind === "open" ? next.date : undefined} e={next.kind === "deadline" ? next.date : undefined} />
+              <Countdown s={next.kind === "open" ? next.date : next.round.open} e={next.kind === "deadline" ? next.date : undefined} />
               {next.kind === "deadline" && <DeadlineBar open={next.round.open} deadline={next.date} />}
             </>
           ) : (

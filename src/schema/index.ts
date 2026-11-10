@@ -413,6 +413,8 @@ export const ChecklistItem = z.object({
   detail: z.string(),
   /** rough timing, e.g. "son başvurudan 2 ay önce" */
   when: z.string().optional(),
+  /** structured offset in days before the earliest deadline in the item's scope */
+  whenDaysBefore: z.number().int().nonnegative().optional(),
   /** only applies to some applicants, e.g. "Erkek adaylar" */
   condition: z.string().optional(),
   /** "info" = a fact to know, not a box to tick */

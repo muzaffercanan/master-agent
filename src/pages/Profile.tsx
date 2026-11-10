@@ -1,10 +1,10 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { useStore, type NotesSync } from "../state/store";
-import { AREA_KEYS, AREA_LABEL, bavarian, type Profile } from "../lib/eligibility";
+import { AREA_KEYS, AREA_LABEL, bavarian, GERMAN_LEVELS, type ExamDateKey, type GermanLevel, type Profile } from "../lib/eligibility";
 import { summarizeBackup } from "../lib/userdata";
 import { downloadText } from "../lib/ics";
-import { countries } from "../state/data";
+import { countries, uniById, viewByKey } from "../state/data";
 import { Flag } from "../components/bits";
 
 function SyncLine({ s }: { s: NotesSync }) {
@@ -18,7 +18,7 @@ function SyncLine({ s }: { s: NotesSync }) {
 }
 
 export function ProfilePage() {
-  const { profile, setProfile, exportJson, importJson, userSync, shortlist, compare, hidden, tracker, checklist, updated, notes } = useStore();
+  const { profile, setProfile, exportJson, importJson, userSync, shortlist, compare, hidden, toggleHidden, tracker, checklist, updated, notes } = useStore();
   const [msg, setMsg] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
   const flash = (m: string) => {
@@ -100,7 +100,46 @@ export function ProfilePage() {
             </select>
             <span className="hint">İngilizce eğitim belgesini (MOI) kabul eden programlarda dil şartı karşılanmış sayılır. Okulun süre ve oran koşulu olabilir; program sayfasındaki nota bak.</span>
           </div>
+          <div className="field">
+            <label htmlFor="p-de">Almanca seviyesi</label>
+            <select id="p-de" value={profile.germanLevel ?? ""} onChange={e => setProfile({ ...profile, germanLevel: (e.target.value as GermanLevel) || undefined })}>
+              <option value="">Yok / belirtmedim</option>
+              {GERMAN_LEVELS.map(l => <option key={l} value={l}>{l}</option>)}
+            </select>
+            <span className="hint">Bazı İngilizce programlar A1/A2 Almanca da ister</span>
+          </div>
+          {num("workMonths", "İş deneyimi (ay)", { min: 0, max: 240, step: 1, hint: "Tam zamanlı eşdeğer iş veya staj süresi" })}
         </div>
+        <details style={{ marginTop: 8 }}>
+          <summary className="small" style={{ cursor: "pointer" }}>Sınav tarihleri (geçerlilik kontrolü için — IELTS/TOEFL/PTE/Duolingo 2 yıl, ALES/YDS/YÖKDİL/GRE 5 yıl)</summary>
+          <div className="formgrid" style={{ marginTop: 10 }}>
+            {([
+              ["ielts", "IELTS tarihi"],
+              ["toefl", "TOEFL tarihi"],
+              ["pte", "PTE tarihi"],
+              ["duolingo", "Duolingo tarihi"],
+              ["ales", "ALES tarihi"],
+              ["yds", "YDS tarihi"],
+              ["yokdil", "YÖKDİL tarihi"],
+              ["gre", "GRE tarihi"],
+            ] as [ExamDateKey, string][]).map(([k, l]) => (
+              <div className="field" key={k}>
+                <label htmlFor={`ed-${k}`}>{l}</label>
+                <input
+                  id={`ed-${k}`}
+                  type="date"
+                  value={profile.examDates?.[k] ?? ""}
+                  onChange={e => {
+                    const examDates = { ...(profile.examDates ?? {}) };
+                    if (e.target.value) examDates[k] = e.target.value;
+                    else delete examDates[k];
+                    setProfile({ ...profile, examDates: Object.keys(examDates).length ? examDates : undefined });
+                  }}
+                />
+              </div>
+            ))}
+          </div>
+        </details>
         {de?.gpaConversion && profile.gpa != null && profile.gpaScale === 4 && (
           <p className="small">
             Alman not sistemindeki karşılığın (Bavyera formülü, <Flag c={de} /> {de.name} kuralı): <b className="num">{bavarian(profile.gpa, de.gpaConversion.nMax, de.gpaConversion.nMin).toFixed(2)}</b>
@@ -132,6 +171,24 @@ export function ProfilePage() {
           </>
         )}
       </div>
+
+      {hidden.length > 0 && (
+        <div className="panel">
+          <h3>Gizlediğim okullar ve programlar ({hidden.length})</h3>
+          <p className="small muted">Elediğin okul ve programlar varsayılan olarak listelerde ve Bugün sayfasında gizlenir; buradan geri açabilirsin.</p>
+          <div className="btnrow">
+            {hidden.map(h => {
+              const label = h.startsWith("okul:") ? `Okul: ${uniById.get(h.slice(5))?.short ?? h.slice(5)}` : viewByKey.get(h) ? `${viewByKey.get(h)!.uni.short} · ${viewByKey.get(h)!.program.name}` : h;
+              return (
+                <span key={h} className="chip">
+                  {label}
+                  <button type="button" aria-label={`${label} gizlemesini kaldır`} onClick={() => toggleHidden(h)}>×</button>
+                </span>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       <div className="panel">
         <h3>Yedekle ve taşı</h3>

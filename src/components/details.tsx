@@ -68,7 +68,7 @@ export function RequirementList({ req, check, unverified = [] }: { req: Requirem
     const parts = [e.ielts != null ? `IELTS ${e.ielts}` : null, e.toefl != null ? `TOEFL iBT ${e.toefl}` : null, e.yds != null ? `YDS/YÖKDİL ${e.yds}` : null, e.yokdil != null ? `YÖKDİL ${e.yokdil}` : null, e.pte != null ? `PTE ${e.pte}` : null, e.duolingo != null ? `Duolingo ${e.duolingo}` : null, e.cambridge ? `Cambridge ${e.cambridge}` : null, e.moiAccepted ? "İngilizce eğitim belgesi kabul" : null, e.notAccepted?.length ? `${e.notAccepted.map(t => t.toUpperCase()).join(", ")} kabul edilmiyor` : null].filter(Boolean);
     rows.push(["İngilizce", [parts.join(" / "), e.note].filter(Boolean).join(" · "), "english"]);
   }
-  if (req.otherLanguage) rows.push(["Diğer dil", req.otherLanguage, "otherLanguage"]);
+  if (req.otherLanguage) rows.push(["Diğer dil", req.otherLanguage, "german"]);
   if (req.gre) rows.push(["GRE", GRE_LABEL[req.gre.policy] + (req.gre.minQuant ? ` · Quant ≥ ${req.gre.minQuant}` : "") + (req.gre.minVerbal ? ` · Verbal ≥ ${req.gre.minVerbal}` : "") + (req.gre.minWriting ? ` · AW ≥ ${req.gre.minWriting}` : "") + (req.gre.note ? ` · ${req.gre.note}` : ""), "gre"]);
   if (req.ects) rows.push(["Ders uyumu", [req.ects.total ? `toplam ${req.ects.total} ECTS` : null, ...req.ects.areas.map(a => `${a.area} ${a.min} ECTS`), req.ects.note].filter(Boolean).join(" · "), "ects"]);
   if (req.advisorLetter) rows.push(["Danışman", req.advisorLetter === "required" ? "Öğretim üyesinden kabul mektubu zorunlu" : "Destek mektubu öneriliyor", "advisorLetter"]);

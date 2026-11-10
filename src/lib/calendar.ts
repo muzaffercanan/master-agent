@@ -1,6 +1,8 @@
 // Turns country timelines, program/university intake rounds and scholarship calls into one list of calendar events.
-import type { Country, Funding } from "../schema";
-import type { ProgramView } from "./programs";
+import type { Checklist, Country, Funding } from "../schema";
+import type { Profile } from "./eligibility";
+import { hintCountries, itemTargetDate, type HintCtx } from "./checklist";
+import { audienceApplies, type ProgramView } from "./programs";
 import { allCalls, hostsOf } from "./scholarships";
 import { TERM_LABEL } from "./text";
 
@@ -18,7 +20,7 @@ export interface CalEvent {
   href?: string;
   /** program keys this event applies to (for shortlist filtering) */
   keys: string[];
-  kind: "general" | "application" | "scholarship";
+  kind: "general" | "application" | "scholarship" | "todo";
 }
 
 /** One event per scholarship call; single-country schemes carry that country's flag. */
@@ -46,7 +48,7 @@ export function scholarshipEvents(fundings: Funding[], countries: Country[]): Ca
   );
 }
 
-export function buildCalendar(views: ProgramView[], countries: Country[], fundings: Funding[] = []): CalEvent[] {
+export function buildCalendar(views: ProgramView[], countries: Country[], fundings: Funding[] = [], nonEU = true): CalEvent[] {
   const out: CalEvent[] = [];
   for (const c of countries)
     c.timeline.forEach((ev, i) =>
@@ -61,6 +63,7 @@ export function buildCalendar(views: ProgramView[], countries: Country[], fundin
       if (intake.offered === "no") continue;
       intake.rounds.forEach((r, i) => {
         if (!r.open && !r.deadline) return;
+        if (!audienceApplies(r.audience ?? "all", nonEU)) return;
         const scope = own ? v.key : v.uni.id;
         const uid = `app-${scope}-${intake.term}-${intake.cycle}-${i}`.replace(/\//g, "_");
         const term = v.country.terms[intake.term]?.name ?? TERM_LABEL[intake.term];
@@ -86,5 +89,33 @@ export function buildCalendar(views: ProgramView[], countries: Country[], fundin
     }
   }
   out.push(...scholarshipEvents(fundings, countries));
+  return out.sort((a, b) => a.s.localeCompare(b.s));
+}
+
+/** Turns uncompleted checklist tasks with a relative `when` offset into concrete calendar events based on the user's shortlist. */
+export function checklistEvents(list: Checklist | null | undefined, shortlist: ProgramView[], countries: Country[], fundings: Funding[], profile: Profile, done: Record<string, boolean>, T: Date): CalEvent[] {
+  if (!list || !shortlist.length) return [];
+  const allCodes = countries.map(c => c.code);
+  const byCode = new Map(countries.map(c => [c.code, c]));
+  const ctx: HintCtx = { shortlist, profile, countries, fundings, T };
+  const out: CalEvent[] = [];
+  for (const item of list.items) {
+    if (item.kind !== "task" || done[item.id]) continue;
+    const codes = hintCountries(item, allCodes);
+    const target = itemTargetDate(item, codes, ctx);
+    if (!target) continue;
+    out.push({
+      uid: `todo-${item.id}`,
+      s: target.date,
+      t: `Yapılacaklar: ${item.title}`,
+      d: `${item.when ? `${item.when} · ` : ""}En erken son başvuru: ${target.program} (${target.deadline})`,
+      k: "tahmin",
+      country: codes.length === 1 ? byCode.get(codes[0]) : undefined,
+      hosts: codes,
+      href: "/yapilacaklar",
+      keys: shortlist.filter(v => codes.includes(v.country.code)).map(v => v.key),
+      kind: "todo",
+    });
+  }
   return out.sort((a, b) => a.s.localeCompare(b.s));
 }

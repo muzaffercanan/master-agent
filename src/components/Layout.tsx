@@ -41,7 +41,7 @@ function useTheme() {
     const fn = () => setDark(read());
     media.addEventListener("change", fn);
     return () => media.removeEventListener("change", fn);
-  });
+  }, []);
   const toggle = () => {
     const next = dark ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
@@ -59,7 +59,7 @@ export function Layout() {
   const { shortlist, compare, tracker, profile, notes } = useStore();
   const [bandHidden, setBandHidden] = useState(() => {
     try {
-      return sessionStorage.getItem("mla_band_hidden") === "1";
+      return localStorage.getItem("mla_band_hidden") === "1";
     } catch {
       return false;
     }
@@ -67,7 +67,7 @@ export function Layout() {
   const hideBand = () => {
     setBandHidden(true);
     try {
-      sessionStorage.setItem("mla_band_hidden", "1");
+      localStorage.setItem("mla_band_hidden", "1");
     } catch {
       /* ignore */
     }
@@ -97,21 +97,32 @@ export function Layout() {
         <div className="wrap">
           <Link to="/" className="brand"><span className="mark">MA</span><span className="full">Master Atlası</span></Link>
           <nav className="mainnav" aria-label="Ana menü">
-            <NavLink to="/" end>Bugün</NavLink>
-            {/* detail pages keep their list's tab lit */}
-            <NavLink to="/programlar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/program/") ? "active" : "")}>Programlar</NavLink>
-            <NavLink to="/okullar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/okul/") ? "active" : "")}>Okullar</NavLink>
-            <NavLink to="/ulkeler" className={({ isActive }) => (isActive || loc.pathname.startsWith("/ulke/") ? "active" : "")}>Ülkeler</NavLink>
-            {/* a scholarship's own page (/burs/:id) keeps this tab lit */}
-            <NavLink to="/burslar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/burs/") ? "active" : "")}>Burslar</NavLink>
-            <NavLink to="/takvim">Takvim</NavLink>
-            <NavLink to="/rankingler">Rankingler</NavLink>
-            <NavLink to="/karsilastir">Karşılaştır{n(compare.length)}</NavLink>
-            <NavLink to="/takip">Takip{n(liveKeys(Object.keys(tracker)).length)}</NavLink>
-            <NavLink to="/yapilacaklar">Yapılacaklar</NavLink>
-            <NavLink to="/notlar">Notlar{n(notes.filter(x => !x.deleted).length)}</NavLink>
-            <NavLink to="/soru-cevap">Soru-Cevap</NavLink>
-            <NavLink to="/profil">Profil</NavLink>
+            <span className="nav-grp" role="group" aria-label="Keşfet">
+              <span className="nav-lbl">Keşfet</span>
+              {/* detail pages keep their list's tab lit */}
+              <NavLink to="/programlar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/program/") ? "active" : "")}>Programlar</NavLink>
+              <NavLink to="/okullar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/okul/") ? "active" : "")}>Okullar</NavLink>
+              <NavLink to="/ulkeler" className={({ isActive }) => (isActive || loc.pathname.startsWith("/ulke/") ? "active" : "")}>Ülkeler</NavLink>
+              {/* a scholarship's own page (/burs/:id) keeps this tab lit */}
+              <NavLink to="/burslar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/burs/") ? "active" : "")}>Burslar</NavLink>
+              <NavLink to="/rankingler">Rankingler</NavLink>
+            </span>
+            <span className="nav-grp" role="group" aria-label="Planla">
+              <span className="nav-lbl">Planla</span>
+              <NavLink to="/" end>Bugün</NavLink>
+              <NavLink to="/takvim">Takvim</NavLink>
+              <NavLink to="/karsilastir">Karşılaştır{n(compare.length)}</NavLink>
+              <NavLink to="/takip">Takip{n(liveKeys(Object.keys(tracker)).length)}</NavLink>
+              <NavLink to="/yapilacaklar">Yapılacaklar</NavLink>
+              <NavLink to="/notlar">Notlar{n(notes.filter(x => !x.deleted).length)}</NavLink>
+            </span>
+            <span className="nav-grp" role="group" aria-label="Bilgi">
+              <span className="nav-lbl">Bilgi</span>
+              <NavLink to="/soru-cevap">Soru-Cevap</NavLink>
+            </span>
+            <span className="nav-grp" role="group" aria-label="Profil">
+              <NavLink to="/profil">Profil</NavLink>
+            </span>
           </nav>
           <form className="searchbox" onSubmit={submit} role="search">
             <span className="ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg></span>

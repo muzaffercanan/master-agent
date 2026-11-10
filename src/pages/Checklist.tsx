@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { countries, data, viewByKey } from "../state/data";
 import { useStore } from "../state/store";
 import type { ChecklistItem, Country } from "../schema";
-import { checklistHint, firstOpenPhase, hintCountries, itemsIn, phaseKey, progress, secKey, sectionOf, type HintCtx, type SectionId } from "../lib/checklist";
+import { checklistHint, firstOpenPhase, hintCountries, itemsIn, itemTargetDate, phaseKey, progress, secKey, sectionOf, type HintCtx, type SectionId } from "../lib/checklist";
 import { isProfileEmpty } from "../lib/eligibility";
 import type { ProgramView } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
@@ -22,6 +22,7 @@ function Item({ item, codes, ctx }: { item: ChecklistItem; codes: string[]; ctx:
   const { checklist, setChecked } = useStore();
   const done = !!checklist[item.id];
   const hints = item.hint ? checklistHint(item.hint, hintCountries(item, codes), ctx) : [];
+  const target = itemTargetDate(item, hintCountries(item, codes), ctx);
   const scopeTag = item.scope !== "all" && item.scope.length > 1 ? item.scope.map(c => countries.find(x => x.code === c)?.name ?? c).join(", ") : null;
   const id = `todo-${item.id}`;
   return (
@@ -35,6 +36,7 @@ function Item({ item, codes, ctx }: { item: ChecklistItem; codes: string[]; ctx:
         <div className="todo-title">
           {item.kind === "task" ? <label htmlFor={id}>{item.title}</label> : <b>{item.title}</b>}
           {item.when && <span className="todo-tag when">{item.when}</span>}
+          {target && <span className="todo-tag cond" title={`En erken son başvuru: ${target.program} (${fmt(target.deadline)})`}>hedef: ≤ {fmt(target.date)}</span>}
           {item.condition && <span className="todo-tag cond">{item.condition}</span>}
           {scopeTag && <span className="todo-tag">{scopeTag}</span>}
           {item.kind === "info" && <span className="todo-tag">bilgi</span>}

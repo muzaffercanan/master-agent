@@ -8,18 +8,18 @@ import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
-import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, type UserData } from "./userdata";
+import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
 import { audienceApplies, nextDeadline, singleTermOnly } from "./programs";
 import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
-import { checklistHint, firstOpenPhase, progress, sectionOf } from "./checklist";
+import { checklistHint, firstOpenPhase, itemTargetDate, progress, sectionOf, whenOffsetDays } from "./checklist";
 import { median, mergeTables, rankingRows, rankTier, rankValue, sortRankingRows, sourceMismatches } from "./rank";
 import { applyFilters, DEFAULT_FILTERS, isHidden, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
 import { filterUnverified, parseUnverified } from "./unverified";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
-import { scholarshipEvents } from "./calendar";
+import { buildCalendar, scholarshipEvents } from "./calendar";
 import { fold, locative, norm } from "./text";
 import { matchesQuery } from "./filters";
 import { parseDataset } from "../data/dataset";
@@ -883,5 +883,115 @@ describe("notesPlugin disk sync, corrupt recovery and origin guards", () => {
     } finally {
       cleanup();
     }
+  });
+});
+
+describe("Stage 4: profile exam validity, German CEFR, tracker fields, checklist target dates, and calendar/ICS", () => {
+  it("warns when an exam date is older than its validity period (2 yrs IELTS/TOEFL, 5 yrs ALES)", () => {
+    const ref = new Date(2026, 10, 10);
+    const fresh = checkRequirements(
+      { english: { ielts: 6.5 }, ales: { min: 75 } },
+      { ...EMPTY_PROFILE, ielts: 7.0, ales: 80, examDates: { ielts: "2025-06-01", ales: "2023-05-01" } },
+      undefined,
+      ref,
+    );
+    expect(fresh.overall).toBe("ok");
+
+    const expired = checkRequirements(
+      { english: { ielts: 6.5 }, ales: { min: 75 } },
+      { ...EMPTY_PROFILE, ielts: 7.0, ales: 80, examDates: { ielts: "2024-01-01", ales: "2021-01-01" } },
+      undefined,
+      ref,
+    );
+    expect(expired.overall).toBe("near");
+    expect(expired.items.find(i => i.key === "english")?.detail).toContain("süresi dolmuş");
+    expect(expired.items.find(i => i.key === "ales")?.detail).toContain("süresi dolmuş");
+  });
+
+  it("checks German CEFR level against otherLanguage requirement when profile has germanLevel", () => {
+    const req = { otherLanguage: "En az A2 Almanca belgesi gerekir." };
+    const unknown = checkRequirements(req, EMPTY_PROFILE);
+    expect(unknown.unchecked).toContain("En az A2 Almanca belgesi gerekir.");
+
+    const ok = checkRequirements(req, { ...EMPTY_PROFILE, germanLevel: "B1" });
+    expect(ok.unchecked).toEqual([]);
+    expect(ok.overall).toBe("ok");
+
+    const fail = checkRequirements(req, { ...EMPTY_PROFILE, germanLevel: "A1" });
+    expect(fail.unchecked).toEqual([]);
+    expect(fail.overall).toBe("fail");
+  });
+
+  it("preserves tracker paidFee, refLetters, resultAt and backward-compatible stable doc IDs", () => {
+    expect(docId("Transkript")).toBe("doc:transcript");
+    expect(docId("Referans mektubu 1")).toBe("doc:ref1");
+    expect(isDocDone({ Transkript: true }, "Transkript")).toBe(true);
+    expect(isDocDone({ "doc:transcript": true }, "Transkript")).toBe(true);
+
+    const a: Partial<UserData> = {
+      profile: { ...EMPTY_PROFILE, germanLevel: "A2", workMonths: 12, examDates: { ielts: "2025-10-01" } },
+      tracker: {
+        "tum/informatics": {
+          status: "başvuruldu",
+          docs: { "doc:transcript": true },
+          notes: "Başvuruldu",
+          updated: "2026-11-10",
+          appliedAt: "2026-11-05",
+          paidFee: "75 €",
+          refLetters: "Prof. X (2 Kas), Doç. Y (4 Kas)",
+          resultAt: "2027-01-15",
+        },
+      },
+      updated: "2026-11-10T10:00:00Z",
+    };
+    const m = mergeUser(EMPTY_USER, a);
+    expect(m.profile.germanLevel).toBe("A2");
+    expect(m.profile.workMonths).toBe(12);
+    expect(m.profile.examDates?.ielts).toBe("2025-10-01");
+    expect(m.tracker["tum/informatics"].paidFee).toBe("75 €");
+    expect(m.tracker["tum/informatics"].refLetters).toBe("Prof. X (2 Kas), Doç. Y (4 Kas)");
+    expect(m.tracker["tum/informatics"].resultAt).toBe("2027-01-15");
+  });
+
+  it("computes checklist offset days and concrete target date from earliest shortlist deadline", () => {
+    const item = { id: "c-vpd", scope: ["de"], phase: "hazirlik", kind: "task", title: "VPD", detail: "", when: "son başvurudan en az 8 hafta önce", links: [], pages: [] } as unknown as ChecklistItem;
+    expect(whenOffsetDays(item)).toBe(56);
+    const v = {
+      key: "lmu/cs",
+      country: { code: "de" },
+      intakes: [{ term: "winter", cycle: "2027-28", offered: "yes", status: "kesin", rounds: [{ name: "normal", deadline: "2027-05-15", audience: "all" }] }],
+    } as unknown as ProgramView;
+    const target = itemTargetDate(item, ["de"], { shortlist: [v], profile: EMPTY_PROFILE, countries: [], fundings: [], T: new Date(2026, 10, 10) });
+    // 56 days before 2027-05-15 is 2027-03-20
+    expect(target?.date).toBe("2027-03-20");
+  });
+
+  it("filters EU-only rounds in buildCalendar for non-EU users and emits a separate deadline VEVENT in buildIcs", () => {
+    const de = { code: "de", name: "Almanya", flag: "🇩🇪", currency: "EUR", terms: { winter: { name: "Kış", starts: "Eki" } }, summary: "", timeline: [], regionalFees: [], scholarships: [], sources: [], verifiedAt: "2026-11-01" } as unknown as Country;
+    const v = {
+      key: "x/y",
+      uni: { id: "x", short: "X" },
+      program: { id: "y", name: "Y", intakes: [] },
+      country: de,
+      intakes: [
+        {
+          term: "winter",
+          cycle: "2027-28",
+          offered: "yes",
+          status: "kesin",
+          rounds: [
+            { name: "AB dışı", open: "2027-01-01", deadline: "2027-03-31", audience: "non-eu" },
+            { name: "AB", open: "2027-01-01", deadline: "2027-07-15", audience: "eu" },
+          ],
+        },
+      ],
+    } as unknown as ProgramView;
+    const nonEuEvents = buildCalendar([v], [de], [], true);
+    expect(nonEuEvents).toHaveLength(1);
+    expect(nonEuEvents[0].e).toBe("2027-03-31");
+
+    const ics = buildIcs([{ uid: "w1", start: "2027-01-01", end: "2027-03-31", title: "X · Y başvurusu", alarmDays: [14, 3] }]);
+    expect(ics).toContain("UID:w1-son@master-atlasi");
+    expect(ics).toContain("SUMMARY:Son gün: X · Y başvurusu");
   });
 });

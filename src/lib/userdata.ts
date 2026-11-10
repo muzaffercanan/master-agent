@@ -2,8 +2,9 @@
 // mirrored to notes/kullanici.json and read back from a backup file. Pure, so the dev-server
 // plugin and the tests can use it.
 import { z } from "zod";
-import { EMPTY_PROFILE, type Profile } from "./eligibility";
+import { EMPTY_PROFILE, GERMAN_LEVELS, type ExamDateKey, type GermanLevel, type Profile } from "./eligibility";
 import { mergeNotes, type Note } from "./notes";
+import { fold } from "./text";
 
 export const TRACK_STATUSES = ["araştırılıyor", "hazırlanıyor", "başvuruldu", "mülakat", "kabul", "ret", "vazgeçildi"] as const;
 export type TrackStatus = (typeof TRACK_STATUSES)[number];
@@ -14,6 +15,35 @@ export interface TrackEntry {
   updated: string;
   /** YYYY-MM-DD the application was submitted */
   appliedAt?: string;
+  /** application fee paid, e.g. "75 €" */
+  paidFee?: string;
+  /** who wrote reference letters and when, e.g. "Prof. X (2 Kas), Doç. Y (4 Kas)" */
+  refLetters?: string;
+  /** YYYY-MM-DD the admission decision arrived */
+  resultAt?: string;
+}
+
+const DOC_IDS: Record<string, string> = {
+  "Transkript": "doc:transcript",
+  "Diploma / mezuniyet belgesi": "doc:diploma",
+  "CV": "doc:cv",
+  "Niyet mektubu": "doc:sop",
+  "Referans mektubu 1": "doc:ref1",
+  "Referans mektubu 2": "doc:ref2",
+  "İngilizce belgesi": "doc:english",
+  "ALES sonuç belgesi": "doc:ales",
+  "GRE sonucu": "doc:gre",
+  "Danışman kabul mektubu": "doc:advisor",
+};
+
+/** Stable key for a document checkbox so renaming labels does not lose ticks. */
+export function docId(label: string): string {
+  return DOC_IDS[label] ?? `doc:custom:${fold(label).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+}
+
+/** True when a document is ticked under either its stable ID or its legacy display label. */
+export function isDocDone(docs: Record<string, boolean>, label: string): boolean {
+  return !!(docs[docId(label)] || docs[label]);
 }
 
 export const MAX_COMPARE = 4;
@@ -59,6 +89,9 @@ function cleanTrackEntry(raw: unknown): TrackEntry | null {
   const updated = typeof raw.updated === "string" ? raw.updated : "";
   const e: TrackEntry = { status, docs, notes, updated };
   if (typeof raw.appliedAt === "string" && /^\d{4}-\d{2}-\d{2}$/.test(raw.appliedAt)) e.appliedAt = raw.appliedAt;
+  if (typeof raw.paidFee === "string" && raw.paidFee.trim()) e.paidFee = raw.paidFee.trim();
+  if (typeof raw.refLetters === "string" && raw.refLetters.trim()) e.refLetters = raw.refLetters.trim();
+  if (typeof raw.resultAt === "string" && /^\d{4}-\d{2}-\d{2}$/.test(raw.resultAt)) e.resultAt = raw.resultAt;
   return e;
 }
 
@@ -85,6 +118,16 @@ function cleanProfile(raw: unknown): Profile {
   }
   if (typeof raw.deGrade === "number" && Number.isFinite(raw.deGrade)) p.deGrade = raw.deGrade;
   if (raw.moi === true) p.moi = true;
+  if (typeof raw.germanLevel === "string" && (GERMAN_LEVELS as readonly string[]).includes(raw.germanLevel)) p.germanLevel = raw.germanLevel as GermanLevel;
+  if (typeof raw.workMonths === "number" && Number.isFinite(raw.workMonths) && raw.workMonths >= 0) p.workMonths = raw.workMonths;
+  if (record(raw.examDates)) {
+    const dates: Partial<Record<ExamDateKey, string>> = {};
+    for (const k of ["ales", "ielts", "toefl", "yds", "yokdil", "pte", "duolingo", "gre"] as ExamDateKey[]) {
+      const d = raw.examDates[k];
+      if (typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d)) dates[k] = d;
+    }
+    if (Object.keys(dates).length) p.examDates = dates;
+  }
   if (record(raw.ects)) {
     for (const [k, v] of Object.entries(raw.ects)) {
       if (typeof v === "number" && Number.isFinite(v)) p.ects[k] = v;
@@ -163,6 +206,12 @@ export function mergeUser(a: Partial<UserData> | null | undefined, b: Partial<Us
   const deGrade = newer.profile.deGrade ?? older.profile.deGrade;
   if (deGrade != null) profile.deGrade = deGrade;
   if (newer.profile.moi || older.profile.moi) profile.moi = true;
+  const germanLevel = newer.profile.germanLevel ?? older.profile.germanLevel;
+  if (germanLevel) profile.germanLevel = germanLevel;
+  const workMonths = newer.profile.workMonths ?? older.profile.workMonths;
+  if (workMonths != null) profile.workMonths = workMonths;
+  const examDates = { ...(older.profile.examDates ?? {}), ...(newer.profile.examDates ?? {}) };
+  if (Object.keys(examDates).length) profile.examDates = examDates;
 
   const tracker: Record<string, TrackEntry> = {};
   for (const k of uniq([...Object.keys(newer.tracker), ...Object.keys(older.tracker)])) {
@@ -180,6 +229,12 @@ export function mergeUser(a: Partial<UserData> | null | undefined, b: Partial<Us
       };
       const appliedAt = win.appliedAt ?? lose.appliedAt;
       if (appliedAt) tracker[k].appliedAt = appliedAt;
+      const paidFee = win.paidFee ?? lose.paidFee;
+      if (paidFee) tracker[k].paidFee = paidFee;
+      const refLetters = win.refLetters ?? lose.refLetters;
+      if (refLetters) tracker[k].refLetters = refLetters;
+      const resultAt = win.resultAt ?? lose.resultAt;
+      if (resultAt) tracker[k].resultAt = resultAt;
     }
   }
 
@@ -224,6 +279,9 @@ const ProfileSchema = z.object({
   greAW: z.number().min(0).max(6).optional(),
   deGrade: z.number().min(1).max(4).optional(),
   moi: z.boolean().optional(),
+  germanLevel: z.enum(["A1", "A2", "B1", "B2", "C1", "C2"]).optional(),
+  workMonths: z.number().min(0).optional(),
+  examDates: z.record(z.string()).optional(),
   nonEU: z.boolean().default(true),
   ects: z.record(z.number().min(0)).default({}),
 });
@@ -234,6 +292,9 @@ const TrackEntrySchema = z.object({
   notes: z.string().default(""),
   updated: z.string().default(""),
   appliedAt: z.string().optional(),
+  paidFee: z.string().optional(),
+  refLetters: z.string().optional(),
+  resultAt: z.string().optional(),
 });
 
 const NoteSchema = z.object({

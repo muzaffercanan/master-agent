@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { viewByKey } from "../state/data";
 import { TRACK_STATUSES, useStore, type TrackEntry } from "../state/store";
+import { docId, isDocDone } from "../lib/userdata";
 import { nextDeadline, type ProgramView } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
 import { Countdown, Flag } from "../components/bits";
@@ -22,7 +23,7 @@ function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
   const v = viewByKey.get(k);
   if (!v) return null;
   const docs = docsFor(v);
-  const done = docs.filter(d => e.docs[d]).length;
+  const done = docs.filter(d => isDocDone(e.docs, d)).length;
   const next = nextDeadline(v.intakes, today(), profile.nonEU);
   return (
     <div className="panel trow">
@@ -34,18 +35,40 @@ function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
         <select value={e.status} onChange={x => setTrack(k, { status: x.target.value as TrackEntry["status"] })} aria-label="Durum">
           {TRACK_STATUSES.map(s => <option key={s} value={s}>{s}</option>)}
         </select>
-        {next && <span className="small">{next.kind === "deadline" ? "Son gün" : "Açılış"} {fmt(next.date)} <Countdown s={next.kind === "open" ? next.date : undefined} e={next.kind === "deadline" ? next.date : undefined} /></span>}
+        {next && <span className="small">{next.kind === "deadline" ? "Son gün" : "Açılış"} {fmt(next.date)} <Countdown s={next.kind === "open" ? next.date : next.round.open} e={next.kind === "deadline" ? next.date : undefined} /></span>}
       </div>
       <div className="progress" title={`${done}/${docs.length} belge`}><i style={{ width: `${(done / docs.length) * 100}%` }} /></div>
       <details>
         <summary className="small">Belgeler ({done}/{docs.length})</summary>
         <div className="doclist" style={{ marginTop: 6 }}>
-          {docs.map(d => (
-            <label key={d} className="check"><input type="checkbox" checked={!!e.docs[d]} onChange={x => setTrack(k, { docs: { ...e.docs, [d]: x.target.checked } })} /> {d}</label>
-          ))}
+          {docs.map(d => {
+            const id = docId(d);
+            const checked = isDocDone(e.docs, d);
+            return (
+              <label key={id} className="check">
+                <input
+                  type="checkbox"
+                  checked={checked}
+                  onChange={x => {
+                    const nextDocs = { ...e.docs, [id]: x.target.checked };
+                    if (!x.target.checked) delete nextDocs[d];
+                    setTrack(k, { docs: nextDocs });
+                  }}
+                />{" "}
+                {d}
+              </label>
+            );
+          })}
         </div>
       </details>
-      <label className="subfield"><span className="hint">Başvuruyu gönderdiğim gün</span><input type="date" value={e.appliedAt ?? ""} onChange={x => setTrack(k, { appliedAt: x.target.value || undefined })} /></label>
+      <div className="formgrid" style={{ gridTemplateColumns: "1fr 1fr", gap: 8 }}>
+        <label className="subfield"><span className="hint">Başvuruyu gönderdiğim gün</span><input type="date" value={e.appliedAt ?? ""} onChange={x => setTrack(k, { appliedAt: x.target.value || undefined })} /></label>
+        <label className="subfield"><span className="hint">Sonuç tarihi</span><input type="date" value={e.resultAt ?? ""} onChange={x => setTrack(k, { resultAt: x.target.value || undefined })} /></label>
+      </div>
+      <div className="formgrid" style={{ gridTemplateColumns: "1fr 1fr", gap: 8 }}>
+        <label className="subfield"><span className="hint">Ödenen ücret</span><input type="text" placeholder="örn. 75 €" value={e.paidFee ?? ""} onChange={x => setTrack(k, { paidFee: x.target.value || undefined })} /></label>
+        <label className="subfield"><span className="hint">Referanslar (kim, ne zaman)</span><input type="text" placeholder="örn. Prof. X (5 Kas)" value={e.refLetters ?? ""} onChange={x => setTrack(k, { refLetters: x.target.value || undefined })} /></label>
+      </div>
       <textarea placeholder="Notlar (hocayla yazışma, mülakat tarihi…)" value={e.notes} onChange={x => setTrack(k, { notes: x.target.value })} />
       <div className="btnrow" style={{ justifyContent: "space-between" }}>
         <span className="hint">Güncelleme: {e.updated ? fmt(e.updated) : "—"}</span>

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import type { Country, TimelineEvent } from "../schema";
-import { AYLAR, countdown, fmtShort, parseD, today } from "../lib/dates";
+import { AYLAR, countdown, fmtShort, iso, parseD, today } from "../lib/dates";
 import { Flag, StatusPill } from "./bits";
 
 export interface TlItem extends TimelineEvent {
@@ -13,11 +13,13 @@ export interface TlItem extends TimelineEvent {
 /** Events grouped by month with live countdowns. */
 export function Timeline({ events, compact, hidePast }: { events: TlItem[]; compact?: boolean; hidePast?: boolean }) {
   const T = today();
-  const sorted = [...events].sort((a, b) => a.s.localeCompare(b.s));
+  const curMonth = iso(T).slice(0, 7);
+  const effDate = (ev: TlItem) => (hidePast && ev.e && ev.s.slice(0, 7) < curMonth && ev.e.slice(0, 7) >= curMonth ? ev.e : ev.s);
+  const sorted = [...events].sort((a, b) => effDate(a).localeCompare(effDate(b)));
   const groups = new Map<string, TlItem[]>();
   for (const ev of sorted) {
     if (hidePast && countdown(ev.s, ev.e, T).past) continue;
-    const k = ev.s.slice(0, 7);
+    const k = effDate(ev).slice(0, 7);
     groups.set(k, [...(groups.get(k) ?? []), ev]);
   }
   if (!groups.size) return <p className="muted small">Gösterilecek tarih yok.</p>;

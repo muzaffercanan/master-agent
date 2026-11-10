@@ -1,5 +1,6 @@
 // Compares an applicant profile with a program's requirements, criterion by criterion.
 import type { AlesMin, AreaKey, Country, Requirements } from "../schema";
+import { daysBetween, parseD, today } from "./dates";
 
 /** Subject areas the profile collects ECTS for, in display order. */
 export const AREA_KEYS: AreaKey[] = ["math", "stats", "theory", "programming", "systems", "ai", "cs", "business", "other"];
@@ -24,6 +25,11 @@ export function ectsFor(keys: AreaKey[], ects: Record<string, number>): number |
   return have.length ? have.reduce((a, k) => a + ects[k], 0) : undefined;
 }
 
+export type GermanLevel = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+export type ExamDateKey = "ales" | "ielts" | "toefl" | "yds" | "yokdil" | "pte" | "duolingo" | "gre";
+
+export const GERMAN_LEVELS: GermanLevel[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+
 export interface Profile {
   gpa?: number;
   gpaScale: 4 | 100;
@@ -42,6 +48,12 @@ export interface Profile {
   moi?: boolean;
   /** German grade from the uni-assist VPD; replaces the Bavarian-formula estimate when set */
   deGrade?: number;
+  /** German CEFR level when certified */
+  germanLevel?: GermanLevel;
+  /** full-time equivalent work experience in months */
+  workMonths?: number;
+  /** YYYY-MM-DD exam dates for validity checks (2 yrs IELTS/TOEFL/PTE/Duolingo, 5 yrs ALES/YDS/YÖKDİL/GRE) */
+  examDates?: Partial<Record<ExamDateKey, string>>;
   /** Turkish citizens are non-EU applicants abroad */
   nonEU: boolean;
   /** completed ECTS per subject area, e.g. { "Matematik": 30, "Programlama": 24 } */
@@ -52,7 +64,7 @@ export const EMPTY_PROFILE: Profile = { gpaScale: 4, nonEU: true, ects: {} };
 
 export type CheckStatus = "ok" | "near" | "fail" | "unknown" | "na";
 export interface CheckItem {
-  key: "gpa" | "ales" | "english" | "gre" | "ects";
+  key: "gpa" | "ales" | "english" | "gre" | "ects" | "german";
   label: string;
   status: CheckStatus;
   need: string;
@@ -87,7 +99,24 @@ export const worst = (a: CheckStatus, b: CheckStatus): CheckStatus => {
   return rank[a] >= rank[b] ? a : b;
 };
 
-export function checkRequirements(req: Requirements, p: Profile, country?: Country): CheckResult {
+const VALIDITY_YEARS: Record<ExamDateKey, number> = {
+  ielts: 2,
+  toefl: 2,
+  pte: 2,
+  duolingo: 2,
+  ales: 5,
+  yds: 5,
+  yokdil: 5,
+  gre: 5,
+};
+
+function isExamExpired(p: Profile, k: ExamDateKey, ref: Date): boolean {
+  const d = p.examDates?.[k];
+  if (!d || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return false;
+  return daysBetween(parseD(d), ref) > VALIDITY_YEARS[k] * 365 + 1;
+}
+
+export function checkRequirements(req: Requirements, p: Profile, country?: Country, refDate: Date = today()): CheckResult {
   const items: CheckItem[] = [];
   const gpa4 = p.gpa != null && p.gpaScale === 4 ? p.gpa : undefined;
 
@@ -115,10 +144,24 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
   else if (req.ales?.min != null) {
     const m = minAles(req.ales.min, gpa4);
     const byGre = m != null && req.ales.minGreQ != null && p.greQ != null && p.greQ >= req.ales.minGreQ;
+    const alesExp = isExamExpired(p, "ales", refDate);
+    const greExp = isExamExpired(p, "gre", refDate);
     if (m == null) items.push({ key: "ales", label: "ALES", status: "fail", need: "GNO kademesinin altında", detail: `Senin GNO: ${gpa4?.toFixed(2)}` });
-    else if (byGre && (p.ales == null || p.ales < m)) items.push({ key: "ales", label: "ALES", status: "ok", need: `ALES ≥ ${m} / GRE Q ≥ ${req.ales.minGreQ}`, detail: `GRE Quant (${p.greQ}) ile karşılanıyor` });
+    else if (byGre && (p.ales == null || p.ales < m))
+      items.push({
+        key: "ales",
+        label: "ALES",
+        status: greExp ? "near" : "ok",
+        need: `ALES ≥ ${m} / GRE Q ≥ ${req.ales.minGreQ}`,
+        detail: `GRE Quant (${p.greQ}) ile karşılanıyor${greExp ? " — GRE süresi dolmuş (5 yıl)" : ""}`,
+      });
     else if (p.ales == null) items.push({ key: "ales", label: "ALES", status: "unknown", need: `ALES ≥ ${m}`, detail: "Profilde ALES yok" });
-    else items.push({ key: "ales", label: "ALES", status: p.ales >= m ? "ok" : m - p.ales <= 5 ? "near" : "fail", need: `ALES ≥ ${m}`, detail: p.ales >= m ? `Senin: ${p.ales}` : `${round1(m - p.ales)} puan eksik` });
+    else {
+      const base: CheckStatus = p.ales >= m ? "ok" : m - p.ales <= 5 ? "near" : "fail";
+      const status: CheckStatus = base === "ok" && alesExp ? "near" : base;
+      const baseDetail = p.ales >= m ? `Senin: ${p.ales}` : `${round1(m - p.ales)} puan eksik`;
+      items.push({ key: "ales", label: "ALES", status, need: `ALES ≥ ${m}`, detail: alesExp ? `${baseDetail} — sınav süresi dolmuş (5 yıl)` : baseDetail });
+    }
   }
 
   const e = req.english;
@@ -131,19 +174,22 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
     if (e.yokdil != null) needs.push(`YÖKDİL ${e.yokdil}`);
     if (e.pte != null) needs.push(`PTE ${e.pte}`);
     if (e.duolingo != null) needs.push(`Duolingo ${e.duolingo}`);
-    const tests: [number | undefined, number | undefined, number][] = [
-      [p.ielts, e.ielts, 0.5],
-      [p.toefl, e.toefl, 5],
-      [p.yds, e.yds, 5],
-      [p.yokdil, e.yokdil ?? (e.notAccepted?.includes("yokdil") ? undefined : e.yds), 5],
-      [p.pte, e.pte, 4],
-      [p.duolingo, e.duolingo, 5],
+    const tests: [ExamDateKey, number | undefined, number | undefined, number][] = [
+      ["ielts", p.ielts, e.ielts, 0.5],
+      ["toefl", p.toefl, e.toefl, 5],
+      ["yds", p.yds, e.yds, 5],
+      ["yokdil", p.yokdil, e.yokdil ?? (e.notAccepted?.includes("yokdil") ? undefined : e.yds), 5],
+      ["pte", p.pte, e.pte, 4],
+      ["duolingo", p.duolingo, e.duolingo, 5],
     ];
-    const comparable = tests.filter(([mine, need]) => mine != null && need != null) as [number, number, number][];
+    const comparable = tests.filter(([, mine, need]) => mine != null && need != null) as [ExamDateKey, number, number, number][];
+    const passing = comparable.filter(([, m, n]) => m >= n);
+    const freshPassing = passing.filter(([k]) => !isExamExpired(p, k, refDate));
     let status: CheckStatus = "unknown";
-    if (comparable.some(([m, n]) => m >= n)) status = "ok";
-    else if (comparable.some(([m, n, tol]) => m >= n - tol)) status = "near";
+    if (freshPassing.length) status = "ok";
+    else if (passing.length || comparable.some(([, m, n, tol]) => m >= n - tol)) status = "near";
     else if (comparable.length) status = "fail";
+    const expiredUsed = passing.length > 0 && !freshPassing.length;
     // a test the school refuses does not help, however high the score
     const refused = (e.notAccepted ?? []).filter(t => p[t] != null).map(t => t.toUpperCase());
     const byMoi = status !== "ok" && e.moiAccepted === true && !!p.moi;
@@ -154,9 +200,11 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
       need: needs.join(" / "),
       detail: byMoi
         ? "İngilizce lisans belgesiyle (MOI); okulun koşulunu nottan kontrol et"
-        : status === "unknown"
-          ? refused.length ? `${refused.join(", ")} bu okulda kabul edilmiyor` : e.moiAccepted ? "Profilde uygun sınav yok; İngilizce eğitim belgesi kabul edilebilir" : "Profilde bu sınavlardan biri yok"
-          : undefined,
+        : expiredUsed
+          ? `Puan yetiyor ama sınav süresi dolmuş (${VALIDITY_YEARS[passing[0][0]]} yıl)`
+          : status === "unknown"
+            ? refused.length ? `${refused.join(", ")} bu okulda kabul edilmiyor` : e.moiAccepted ? "Profilde uygun sınav yok; İngilizce eğitim belgesi kabul edilebilir" : "Profilde bu sınavlardan biri yok"
+            : undefined,
     });
   } else if (e?.moiAccepted === true && p.moi) items.push({ key: "english", label: "İngilizce", status: "ok", need: "İngilizce yeterlik", detail: "İngilizce lisans belgesiyle (MOI); okulun koşulunu nottan kontrol et" });
 
@@ -171,10 +219,18 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
     const need = parts.length ? `GRE ${parts.map(([n, min]) => `${n} ≥ ${min}`).join(", ")}` : "GRE zorunlu";
     if (p.greQ == null && p.greV == null && p.greAW == null) items.push({ key: "gre", label: "GRE", status: "unknown", need, detail: "Profilde GRE yok" });
     else {
+      const greExp = isExamExpired(p, "gre", refDate);
       const missing = parts.filter(([, , mine]) => mine == null).map(([n]) => n);
       const scored = parts.flatMap(([, min, mine, tol]) => (mine == null ? [] : [mine >= min! ? "ok" : mine >= min! - tol ? "near" : "fail"]));
-      const status: CheckStatus = scored.includes("fail") ? "fail" : missing.length ? "unknown" : scored.includes("near") ? "near" : "ok";
-      items.push({ key: "gre", label: "GRE", status, need, detail: missing.length ? `Profilde GRE ${missing.join(", ")} yok` : undefined });
+      const base: CheckStatus = scored.includes("fail") ? "fail" : missing.length ? "unknown" : scored.includes("near") ? "near" : "ok";
+      const status: CheckStatus = base === "ok" && greExp ? "near" : base;
+      items.push({
+        key: "gre",
+        label: "GRE",
+        status,
+        need,
+        detail: missing.length ? `Profilde GRE ${missing.join(", ")} yok` : greExp ? "GRE sınav süresi dolmuş (5 yıl)" : undefined,
+      });
     }
   }
 
@@ -188,7 +244,23 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
   const unchecked: string[] = [];
   if (req.gpa && req.gpa.min == null && req.gpa.deMax == null && !req.gpa.none) unchecked.push("GNO");
   if (e && !hasNumEng && !(e.moiAccepted === true && p.moi)) unchecked.push("İngilizce");
-  if (req.otherLanguage) unchecked.push("Diğer dil");
+  if (req.otherLanguage) {
+    const m = /almanca/i.test(req.otherLanguage) ? req.otherLanguage.match(/\b(A1|A2|B1|B2|C1|C2)\b/i) : null;
+    if (m && p.germanLevel) {
+      const reqLvl = m[1].toUpperCase() as GermanLevel;
+      const haveIdx = GERMAN_LEVELS.indexOf(p.germanLevel);
+      const reqIdx = GERMAN_LEVELS.indexOf(reqLvl);
+      items.push({
+        key: "german",
+        label: "Almanca",
+        status: haveIdx >= reqIdx ? "ok" : "fail",
+        need: `Almanca ≥ ${reqLvl}`,
+        detail: `Senin: ${p.germanLevel}`,
+      });
+    } else {
+      unchecked.push(req.otherLanguage);
+    }
+  }
   if (req.ects && !req.ects.areas.length) unchecked.push("Ders uyumu");
   if (req.workExperience) unchecked.push("İş deneyimi");
 

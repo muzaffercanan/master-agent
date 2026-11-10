@@ -41,6 +41,7 @@ export function buildIcs(events: IcsEvent[], stamp = new Date()): string {
   const dtstamp = stamp.toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
   const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Master Atlasi//TR", "CALSCALE:GREGORIAN"];
   for (const e of events) {
+    const hasSeparateEnd = !!(e.end && e.end !== e.start);
     lines.push(
       "BEGIN:VEVENT",
       `UID:${e.uid}@master-atlasi`,
@@ -52,9 +53,27 @@ export function buildIcs(events: IcsEvent[], stamp = new Date()): string {
     );
     if (e.description) lines.push(`DESCRIPTION:${esc(e.description)}`);
     if (e.url) lines.push(`URL:${e.url}`);
-    // relative to the end: DTEND is the day after the last day, so add one day to reach its start
-    for (const d of e.alarmDays ?? []) lines.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(e.title)}`, `TRIGGER;RELATED=END:-P${d + 1}D`, "END:VALARM");
+    // if single-day event, attach alarms directly; if multi-day window, attach alarms to the dedicated deadline event below
+    if (!hasSeparateEnd) {
+      for (const d of e.alarmDays ?? []) lines.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(e.title)}`, `TRIGGER;RELATED=END:-P${d + 1}D`, "END:VALARM");
+    }
     lines.push("END:VEVENT");
+
+    if (hasSeparateEnd) {
+      const endTitle = `Son gün: ${e.title}`;
+      lines.push(
+        "BEGIN:VEVENT",
+        `UID:${e.uid}-son@master-atlasi`,
+        `DTSTAMP:${dtstamp}`,
+        `DTSTART;VALUE=DATE:${compact(e.end!)}`,
+        `DTEND;VALUE=DATE:${compact(nextDay(e.end!))}`,
+        `SUMMARY:${esc(endTitle)}`,
+      );
+      if (e.description) lines.push(`DESCRIPTION:${esc(e.description)}`);
+      if (e.url) lines.push(`URL:${e.url}`);
+      for (const d of e.alarmDays ?? []) lines.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(endTitle)}`, `TRIGGER;RELATED=END:-P${d + 1}D`, "END:VALARM");
+      lines.push("END:VEVENT");
+    }
   }
   lines.push("END:VCALENDAR");
   return lines.map(fold).join("\r\n") + "\r\n";

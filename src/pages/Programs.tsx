@@ -10,6 +10,31 @@ import { Flag } from "../components/bits";
 
 type ListKey = "country" | "city" | "uni" | "field" | "level" | "lang" | "term";
 
+interface FilterPreset {
+  id: string;
+  name: string;
+  query: string;
+  builtin?: boolean;
+}
+
+const PRESET_KEY = "mla_filter_presets";
+const BUILTIN_PRESETS: FilterPreset[] = [
+  { id: "b-free-en", name: "Ücretsiz + İngilizce", query: "lang=en&free=1", builtin: true },
+  { id: "b-tr-noales", name: "ALES'siz Türkiye", query: "scope=tr&noAles=1", builtin: true },
+  { id: "b-de-noreg", name: "Almanya (bölgesel ücretsiz)", query: "country=de&regional=no", builtin: true },
+];
+
+function loadPresets(): FilterPreset[] {
+  try {
+    const raw = localStorage.getItem(PRESET_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as unknown;
+    return Array.isArray(parsed) ? parsed.filter((x): x is FilterPreset => !!x && typeof x.id === "string" && typeof x.name === "string" && typeof x.query === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
 /** Collapsible filter section. Starts open when asked to, or when it holds an active filter. */
 function FilterGroup({ title, count = 0, clear, defaultOpen = true, children }: { title: string; count?: number; clear?: () => void; defaultOpen?: boolean; children: ReactNode }) {
   const [open, setOpen] = useState(defaultOpen || count > 0);
@@ -34,7 +59,25 @@ export function ProgramsPage() {
   const f = useMemo(() => parseFilters(sp), [sp]);
   const { profile, shortlist, hidden } = useStore();
   const [panelOpen, setPanelOpen] = useState(false);
+  const [presets, setPresets] = useState<FilterPreset[]>(loadPresets);
   const T = useMemo(today, []);
+
+  const savePresets = (next: FilterPreset[]) => {
+    setPresets(next);
+    try {
+      localStorage.setItem(PRESET_KEY, JSON.stringify(next));
+    } catch {
+      /* ignore */
+    }
+  };
+  const addPreset = () => {
+    const qStr = serializeFilters(f).toString();
+    if (!qStr) return;
+    const name = window.prompt("Bu filtre görünümü için bir ad gir:");
+    if (!name || !name.trim()) return;
+    savePresets([...presets, { id: `p-${Date.now().toString(36)}`, name: name.trim(), query: qStr }]);
+  };
+  const removePreset = (id: string) => savePresets(presets.filter(p => p.id !== id));
 
   const derived = useMemo(() => derive(views, { profile, fx: data.fx, T }), [profile, T]);
   const results = useMemo(() => applyFilters(derived, f, { shortlist, T, hidden }), [derived, f, shortlist, T, hidden]);
@@ -218,6 +261,22 @@ export function ProgramsPage() {
         </aside>
 
         <section aria-label="Sonuçlar" style={{ padding: 0, border: 0 }}>
+          <div className="chips" style={{ marginBottom: 10 }} role="group" aria-label="Kayıtlı filtre görünümleri">
+            <span className="small muted" style={{ alignSelf: "center", marginRight: 4 }}>Görünümler:</span>
+            {[...BUILTIN_PRESETS, ...presets].map(p => {
+              const cur = serializeFilters(f).toString();
+              const isOn = cur === p.query;
+              return (
+                <span key={p.id} className="chip" style={isOn ? { borderColor: "var(--accent)", background: "var(--accent-soft)", color: "var(--accent)" } : undefined}>
+                  <button type="button" style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", cursor: "pointer" }} onClick={() => setSp(new URLSearchParams(isOn ? "" : p.query), { replace: true, preventScrollReset: true })}>
+                    {p.name}
+                  </button>
+                  {!p.builtin && <button type="button" onClick={() => removePreset(p.id)} aria-label={`${p.name} görünümünü sil`}>×</button>}
+                </span>
+              );
+            })}
+            {active.length > 0 && <button type="button" className="btn sm" onClick={addPreset}>+ Bu görünümü kaydet</button>}
+          </div>
           <div className="results-bar">
             <span className="count"><b>{results.length}</b> / {views.length} program{!f.hid && hiddenCount > 0 && <span className="muted"> · {hiddenCount} gizli</span>}</span>
             <div className="btnrow">

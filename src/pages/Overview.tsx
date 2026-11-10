@@ -1,8 +1,9 @@
 import { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { countries, data, liveKeys, views } from "../state/data";
+import { countries, data, liveKeys, viewByKey, views } from "../state/data";
 import { useStore } from "../state/store";
-import { buildCalendar } from "../lib/calendar";
+import { buildCalendar, checklistEvents } from "../lib/calendar";
+import type { ProgramView } from "../lib/programs";
 import { AYLAR, countdown, daysBetween, fmt, fmtRange, parseD, today, urgency } from "../lib/dates";
 import { derive, isHidden, type Derived } from "../lib/filters";
 import { isProfileEmpty } from "../lib/eligibility";
@@ -49,7 +50,7 @@ function DueRow({ g, mine }: { g: DueGroup; mine: Set<string> }) {
       </span>
       <span className="dside">
         <EligBadge s={check.overall} short unchecked={check.unchecked} />
-        <Countdown e={g.date} />
+        <Countdown s={next!.round.open} e={g.date} />
         <DeadlineBar open={next!.round.open} deadline={g.date} />
       </span>
     </li>
@@ -57,10 +58,14 @@ function DueRow({ g, mine }: { g: DueGroup; mine: Set<string> }) {
 }
 
 export function OverviewPage() {
-  const { shortlist, profile, tracker, hidden } = useStore();
+  const { shortlist, profile, tracker, hidden, checklist } = useStore();
   const T = useMemo(today, []);
   const all = useMemo(() => derive(views.filter(v => !isHidden(v, hidden)), { profile, fx: data.fx, T }), [profile, T, hidden]);
   const mine = useMemo(() => new Set([...shortlist, ...Object.keys(tracker)]), [shortlist, tracker]);
+  const todoDue = useMemo(() => {
+    const slViews = shortlist.map(k => viewByKey.get(k)).filter((v): v is ProgramView => !!v);
+    return checklistEvents(data.checklist, slViews, countries, data.fundings, profile, checklist, T).slice(0, 5);
+  }, [shortlist, profile, checklist, T]);
 
   const due = all.filter(d => d.next?.kind === "deadline" && daysBetween(T, parseD(d.next.date)) <= HORIZON);
   const dueGroups = groupDue(due);
@@ -135,7 +140,7 @@ export function OverviewPage() {
                   <li key={k}>
                     <span className="rk"><span className="tstatus">{e.status}</span></span>
                     <span><Link to={`/program/${k}`}>{d.view.program.name}</Link><span className="small muted"> · <Flag c={d.view.country} /> {d.view.uni.short}</span></span>
-                    {d.next ? <Countdown s={d.next.kind === "open" ? d.next.date : undefined} e={d.next.kind === "deadline" ? d.next.date : undefined} /> : <span className="muted small">tarih yok</span>}
+                    {d.next ? <Countdown s={d.next.kind === "open" ? d.next.date : d.next.round.open} e={d.next.kind === "deadline" ? d.next.date : undefined} /> : <span className="muted small">tarih yok</span>}
                   </li>
                 ))}
               </ul>
@@ -164,6 +169,21 @@ export function OverviewPage() {
             )}
           </div>
 
+          {todoDue.length > 0 && (
+            <div className="panel">
+              <div className="panel-head"><h3>Sıradaki yapılacaklar</h3><Link className="small" to="/yapilacaklar">Yapılacaklar →</Link></div>
+              <ul className="reqlist datelist">
+                {todoDue.map(e => (
+                  <li key={e.uid}>
+                    <span className="rk num">≤ {fmt(e.s)}</span>
+                    <span><Link to="/yapilacaklar">{e.t.replace(/^Yapılacaklar:\s*/, "")}</Link></span>
+                    <Countdown e={e.s} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           <div className="panel">
             <div className="panel-head"><h3>Doğrulama zamanı</h3><Link className="small" to="/dogrulanacaklar">Doğrulanacaklar →</Link></div>
             {soonGuess.length ? (
@@ -174,7 +194,7 @@ export function OverviewPage() {
                     <li key={d.view.uni.id}>
                       <span className="rk num">{fmt(d.next!.date)}</span>
                       <span><Flag c={d.view.country} /> <Link to={`/okul/${d.view.uni.id}`}>{d.view.uni.short}</Link> <StatusPill k="tahmin" /></span>
-                      <Countdown s={d.next!.kind === "open" ? d.next!.date : undefined} e={d.next!.kind === "deadline" ? d.next!.date : undefined} />
+                      <Countdown s={d.next!.kind === "open" ? d.next!.date : d.next!.round.open} e={d.next!.kind === "deadline" ? d.next!.date : undefined} />
                     </li>
                   ))}
                 </ul>
