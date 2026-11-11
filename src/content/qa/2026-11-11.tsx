@@ -7,6 +7,10 @@
 // guideline on Hilfskräfte (30 Mar 2026), the BMFTR release on the BAföG cabinet decision (12 Aug 2026),
 // PoliMi's 2026/27 student collaboration call, the Austrian Universities collective agreement (§§ 30, 49)
 // with the 2026 pay table, and the OeAD page on the student residence permit.
+// For the US PhD and no-blocked-account answers: CMU SCS admissions, UIUC Graduate College and Siebel
+// School requirements, TCU CS PhD funding, the TÜBİTAK 2213-A 2026 call (PDF), ISTA PhD admission,
+// Saarbrücken Graduate School of CS pages, oesterreich.gv.at on Haftungserklärung; the GPA rows are
+// computed from profil/transkript.json.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
 import { P, U } from "./links";
@@ -252,6 +256,266 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "Avusturya üniversiteler toplu sözleşmesi 2026 (§§ 30, 49; Vetmeduni kopyası, PDF)", url: "https://www.vetmeduni.ac.at/fileadmin/v/betriebsrat/Dokumente/KVUni_2026.pdf" },
       { label: "Uni-KV maaş tabloları, 1 Ocak 2026 (Innsbruck Tıp Üniv. personel temsilciliği, PDF)", url: "https://www.i-med.ac.at/betriebsrat1/info/2026-Uni-KV-Gehaltstabelle-ab-1.1.2026.pdf" },
       { label: "OeAD: oturum izni (öğrenci)", url: "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
+    ],
+  },
+  {
+    id: "abd-dogrudan-doktora",
+    title: "ABD'de lisanstan doğrudan doktora",
+    q: "Bir yakınım bana Amerika'daki hocalara mail atmamı söyledi: mezun olduktan sonra doğrudan girilen (tümleşik) doktora programları varmış. Orada asistan olarak çalışırsan bloke hesap gibi bir şey olmazmış, kalacak yer dahil her şeyini karşılıyorlar, üstüne harçlık da veriyorlarmış. Bunu da düşünüyorum. Master atlasında bununla ilgili hiçbir şey yapmadık herhalde?",
+    topic: "Finansman",
+    asked: "2026-11-11",
+    checked: "2026-11-11",
+    short:
+      "Yakının büyük ölçüde haklı. ABD'de bilgisayar bilimi doktorasına lisanstan sonra doğrudan giriliyor ve kabul edilen öğrenciye genelde harç muafiyeti, aylık maaş ve sağlık sigortası veriliyor (CMU böyle yazıyor; TCU'da 2026–27 için yıllık 30.000 $). Bloke hesap yok; vize belgesi (I-20) için istenen para kanıtını bölümün asistanlık veya burs mektubu karşılıyor. Kalacak yeri ayrıca vermiyorlar, kirayı maaştan ödüyorsun. Senin için üç engel var: birçok okul son iki yıl için en az 3,0/4 not ortalaması istiyor (UIUC), seninki benim hesabıma göre 2,3–2,6 arası; Güz 2027'nin son günleri çok yakın (CMU 9 Aralık 2026); ABD'de doktora kabulleri 2026 güzünde %15 düştü. Atlasta ABD ve doktora yok; yalnızca YLSY bursu ABD'yi kapsıyor. GNO'n TÜBİTAK 2213-A ve YLSY'ye yetiyor ama ikisi de ALES 75 istiyor.",
+    body: () => (
+      <>
+        <h3>Yakının söylediği doğru mu?</h3>
+        <ul>
+          <li><b>Lisanstan doğrudan doktora:</b> ABD'de normal yol bu. CMU: "Doktora programına başvurmak için yüksek lisans gerekmez." <Src k="resmi" /> Yüksek lisans çoğu zaman doktoranın yolunda kendiliğinden alınıyor.</li>
+          <li><b>Para:</b> CMU doktora öğrencilerine "harç, ücretler ve aylık maaş" veriyor; kaynak araştırma asistanlığı, dış burslar veya devlet projeleri <Src k="resmi" />. TCU 2026–27'de her doktora öğrencisine harç muafiyeti ve yıllık 30.000 $ veriyor <Src k="resmi" />. Tutar okula ve şehre göre değişir.</li>
+          <li><b>"Kalacak yer dahil her şey":</b> tam doğru değil. Okullar yurt veya kira vermiyor; maaşın içinden ödüyorsun. Sağlık sigortası çoğu zaman pakete dahil.</li>
+          <li><b>Bloke hesap:</b> ABD'de yok. Vize için okul sana I-20 belgesi düzenliyor; bunun için ilk yılın masraflarını kanıtlaman gerekiyor. Bölümün asistanlık mektubu bu kanıt yerine geçiyor, ama maaş okulun hesapladığı yaşam maliyetinin altında kalırsa farkı banka dökümüyle göstermen istenebiliyor (Minnesota, Portland State) <Src k="ozet" />.</li>
+          <li><b>Asistanlık bir iş:</b> haftada belli saat ders asistanlığı (TA) veya bir hocanın projesinde araştırma (RA) yapıyorsun. Fon çoğu zaman bir hocanın projesinden geliyor; bu yüzden hoca seçimi önemli.</li>
+        </ul>
+
+        <h3>Senin profilinde asıl engel: not ortalaması</h3>
+        <p>
+          UIUC Graduate College'ın kuralı: lisansın <b>son iki yılında en az 3,0/4,0</b> <Src k="resmi" />. TCU de üst düzey derslerde 3,0 bekliyor. Mezuniyet GNO'n 2,75; ama ABD okulları son yıllara bakıyor ve senin son yılların ortalamanın altında. Transkriptinden hesapladım <Src k="hesap" />:
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Dönemler</th><th>Yalnızca son notlar</th><th>Bütün denemeler (F dahil)</th></tr></thead>
+            <tbody>
+              <tr><td>2024-25 ve 2025-26 (son iki akademik yıl)</td><td className="num">2,45 (60 AKTS)</td><td className="num">2,30 (64 AKTS)</td></tr>
+              <tr><td>2023-24 Bahar'dan sonrası</td><td className="num">2,59 (96 AKTS)</td><td className="num">2,49 (100 AKTS)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li>Her okul son iki yılı farklı hesaplıyor; bazıları WES gibi bir kuruluşun not çevirisini istiyor. Rakamlar yaklaşık, ama 3,0'ın altında olduğu açık.</li>
+          <li>UIUC'de istisna yolu var: bir şartı karşılamayan aday bölümün desteği ve Graduate College onayıyla "sınırlı statüde" alınabiliyor. Bunu güçlü bir araştırma geçmişi ya da seni çok iyi tanıyan bir hocanın mektubu sağlar.</li>
+          <li>Gerçekçi yorum: üst sıradaki fonlu CS doktoralarına bu notla doğrudan kabul çok zor. Şans, araştırma uyumunun güçlü olduğu ve bir hocanın seni kendi projesine istediği orta sıradaki okullarda daha yüksek. Bu benim değerlendirmem, kaynak değil.</li>
+        </ul>
+
+        <h3>Takvim ve maliyet: Güz 2027 başvuruları şimdi</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Okul</th><th>Son gün</th><th>Başvuru ücreti</th><th>GRE</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>Carnegie Mellon (SCS)</td><td className="num">Erken 18 Kasım 2026, son 9 Aralık 2026 (15:00 EST)</td><td className="num">100 $ (erken başvuruda 80 $); maddi zorluk muafiyeti var</td><td>Programa göre</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Purdue CS</td><td className="num">1 Aralık (doktora ve YL)</td><td>—</td><td>—</td><td><Src k="ozet" /></td></tr>
+              <tr><td>UIUC Siebel CS</td><td>Okulun tarih sayfasında</td><td className="num">90 $; muafiyet var</td><td>İstenmiyor, önerilir</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><b>Dil:</b> CMU F-1 vizesiyle gelen ve anadili İngilizce olmayan herkesten TOEFL, IELTS veya Duolingo istiyor, muafiyet vermiyor; ABD dışı lisansta puan en fazla 2 yıllık olmalı. UIUC'de TOEFL konuşma puanı 22'nin altındaysa kabul şansı düşük.</li>
+          <li><b>Bahar alımı:</b> ABD doktoralarında neredeyse yok; bir sonraki gerçek tur Güz 2028 (başvurular Aralık 2027).</li>
+          <li><b>Fulbright Türkiye:</b> 2027–28 yüksek lisans ve doktora bursunun son günü Nisan 2026'daydı <Src k="ozet" />. Sonraki tur Güz 2028 için.</li>
+        </ul>
+
+        <h3>Hocalara mail atmak işe yarar mı?</h3>
+        <ul>
+          <li>ABD'de CS doktorasına kabulü genelde bölümün komitesi veriyor; hocaya mail başvurunun yerine geçmiyor, ama hocanın senin başvurunu fark etmesini sağlayabilir.</li>
+          <li>İşe yarayan mail kısa ve somut: hocanın son bir makalesine atıf, o konuda yaptığın iş (bitirme projen, iş deneyimin), "bu yıl hangi öğrenci alıyor musunuz?" sorusu ve CV. Herkese aynı metni toplu gönderme.</li>
+          <li>Bitirme projesi danışmanının mektubu burada çok önemli; zayıf notu dengeleyebilecek tek belge o.</li>
+          <li>Bu bölüm genel tavsiye; resmi bir kaynağa dayanmıyor.</li>
+        </ul>
+
+        <h3>2026'daki ortam</h3>
+        <ul>
+          <li><b>Kabuller düştü:</b> AAU verisine göre 55 büyük araştırma üniversitesinde Güz 2026 doktora kabulleri bir önceki yıla göre %15 azaldı; ikinci yıl üst üste. Bazı üniversiteler bölümlerin yalnızca fonu kesin olan öğrenciyi almasını istiyor, bazıları alımı durdurdu <Src k="ozet" />.</li>
+          <li><b>Seyahat kısıtlamaları:</b> 1 Ocak 2026'da genişleyen giriş kısıtlamaları listesinde Türkiye yok (Washington Üniversitesi ISS, Aralık 2025) <Src k="ozet" />.</li>
+          <li><b>Vize randevusu:</b> Ankara ve İstanbul'daki F-1 randevu bekleme süreleri için güncel resmi veri bulamadım.</li>
+        </ul>
+
+        <h3>Türk devlet bursuyla yurt dışında doktora</h3>
+        <p>Senin GNO'n (2,75) iki devlet bursunun alt sınırını geçiyor. İkisinde de mecburi hizmet var.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Burs</th><th>Şartlar</th><th>Ne veriyor</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>TÜBİTAK 2213-A (yurt dışı doktora)</td>
+                <td>Lisans mezunu başvurabilir. GNO 2,50/4'ün üstünde; ALES en az 75 (veya eşdeğer GRE); dil için %100 İngilizce lisans diploması yetiyor. Alanında THE veya QS sıralamasında ilk 100'deki bir üniversiteden <b>şartsız</b> doktora kabulü ve danışmanın yazdığı konu özeti. Desteklenen alanlardan biri olmalı: yapay zekâ ve veri bilimi, siber güvenlik, nesnelerin interneti, robotik ve diğerleri. Başvuru yıl boyu açık; kayıttan sonra en fazla 12 ay içinde.</td>
+                <td>Yol, aylık yaşam gideri, öğrenim harcı, sağlık sigortası; başvuru, vize ve GRE ücretleri. <b>6 yıllık doktoranın en fazla 2 yılı</b> destekleniyor. Mecburi hizmet burs süresi kadar.</td>
+                <td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td><Link to="/burs/ylsy">YLSY</Link> (MEB)</td>
+                <td>GNO en az 2,50; ALES en az 75. ABD dahil birçok ülke; bilişim kontenjanlarının çoğu yüksek lisans + doktora.</td>
+                <td>Okul ücreti ve aylık burs devletten. Mecburi hizmet okuduğun sürenin iki katı.</td>
+                <td><Src k="kayit" /></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li>YLSY'nin 2026 çağrısı henüz çıkmadı; 2025 çağrısında başvurular 19–30 Aralık 2025'teydi.</li>
+          <li>ALES'in yoksa: 2026-ALES/3 29 Kasım 2026'da ve başvurusu Ekim'de kapandı (haber sitelerinden). Bir sonraki ALES 2027 takviminde.</li>
+          <li>2213-A ve YLSY birlikte kullanılamıyor; YLSY'li öğrenci 2213-A'ya başvuramaz.</li>
+        </ul>
+
+        <h3>Avrupa'da da lisansla doktora var</h3>
+        <p>Avrupa'da doktora çoğunlukla maaşlı bir iş; iş sözleşmesi veya tam burs olduğu için bloke hesap derdi kalmıyor. Lisansla başvurulabilen iki örnek:</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program</th><th>Ne</th><th>Son gün</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>ISTA (Avusturya, Klosterneuburg)</td>
+                <td>Lisans veya yüksek lisanslılara açık doktora programı; bilgisayar bilimi ve veri bilimi izleri var. Tam fonlu. Başlangıç her yıl 15 Eylül. Ön eleme Şubat'ta, mülakatlar Şubat sonu – Mart başı (çoğu çevrimiçi), teklifler 15 Nisan'a kadar kabul edilir.</td>
+                <td className="num">8 Ocak 2027, 15:00 CET; referans mektupları 12 Ocak 2027</td>
+                <td><Src k="resmi" /></td>
+              </tr>
+              <tr>
+                <td>Saarbrücken Graduate School of Computer Science (<U id="saarland" />)</td>
+                <td>Güçlü lisans derecesiyle gelenler için 1,5 yıllık hazırlık aşaması, sonra yeterlik sınavı ve doktora. Kabul edilen herkese hazırlık aşamasında 18 aya kadar ayda 992 € burs; harç yok, dönem ücreti yaklaşık 350 €.</td>
+                <td className="num">30 Nisan (Ekim başlangıcı), 31 Ekim (Nisan başlangıcı)</td>
+                <td><Src k="resmi" /> burs · <Src k="ozet" /> tarih</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li>İkisi de seçici; Saarbrücken açıkça "mükemmel bir lisans derecesi" diyor. Notun burada da engel; araştırma deneyimi ve mektuplar belirleyici olur.</li>
+          <li>Saarbrücken'in 992 €'luk bursu Almanya'daki bloke hesap tutarıyla aynı. Vizede burs belgesi olarak kabul edilip edilmediğini okula sor.</li>
+        </ul>
+
+        <h3>Atlasta durum</h3>
+        <p>
+          Atlas yalnızca Türkiye, Almanya, İtalya ve Avusturya'daki yüksek lisans programlarını tutuyor; ABD ve doktora programları yok. ABD'yi kapsayan tek kayıt <Link to="/burs/ylsy">YLSY</Link>. TÜBİTAK 2213-A, ISTA ve Saarbrücken Graduate School da atlasta yok.
+        </p>
+      </>
+    ),
+    unverified: [
+      "Son iki yıl not ortalaması (2,30–2,59) benim hesabım; ABD okulları ve WES gibi kuruluşlar farklı hesaplayabilir.",
+      "Purdue CS'nin 1 Aralık son günü: resmi SSS sayfası tarihsiz, yalnızca arama özetinden.",
+      "I-20'de asistanlık mektubunun yeterliliği okul okul değişiyor; Minnesota, Buffalo ve Portland State'in sayfaları yalnızca arama özetinden okundu.",
+      "AAU'nun %15 düşüş verisi: AAU sayfası 403 verdi; Washington Post ve arama özeti üzerinden.",
+      "Seyahat kısıtlaması listesi Aralık 2025 tarihli bir üniversite sayfasından; Kasım 2026 itibarıyla değişmiş olabilir.",
+      "Fulbright Türkiye 2027–28 son günü (Nisan 2026) bir üniversite sunumundan; fulbright.org.tr okunmadı.",
+      "ISTA doktora maaşı resmi sayfada yazmıyor; iş sözleşmesiyle çalıştırıldığı üçüncü taraf ilanlardan.",
+      "Saarbrücken Graduate School başvuru tarihleri arama özetinden; mali sayfa 2022 tarihli görünüyor.",
+      "Saarbrücken bursunun Alman vizesinde geçim kanıtı sayılıp sayılmadığı bilinmiyor.",
+      "2026-ALES/3 tarihi (29 Kasım 2026) haber sitelerinden; ÖSYM takvimi okunmadı.",
+      "Hocalara mail ve 'orta sıradaki okullarda şans daha yüksek' yorumları genel değerlendirme; kaynak yok.",
+      "ABD vize randevusu bekleme süreleri (Ankara, İstanbul) için güncel resmi veri bulunamadı.",
+    ],
+    sources: [
+      { label: "CMU School of Computer Science – Graduate Admissions (Güz 2027)", url: "https://www.cs.cmu.edu/education/graduate-admissions" },
+      { label: "UIUC Graduate College – Admission requirements", url: "https://grad.illinois.edu/admissions/apply/requirements" },
+      { label: "UIUC Siebel School – Application process and requirements", url: "https://siebelschool.illinois.edu/admissions/graduate/applications-process-requirements" },
+      { label: "TCU – PhD in Computer Science (2026–27 fon)", url: "https://cse.tcu.edu/computer-science/graduate/phd-in-cs.php" },
+      { label: "Purdue CS – Application FAQ", url: "https://www.cs.purdue.edu/graduate/admission/faq-application.html" },
+      { label: "University of Minnesota ISSS – Financial documentation policies", url: "https://isss.umn.edu/financial-documentation-policies" },
+      { label: "Washington Post – Top PhD programs' admissions down 15% (6 Temmuz 2026)", url: "https://www.washingtonpost.com/education/2026/07/06/admissions-top-phd-programs-down-15-amid-federal-funding-cuts-uncertainty/" },
+      { label: "University of Washington ISS – Expanded U.S. entry restrictions", url: "https://iss.washington.edu/presidential-proclamation-expanding-u-s-entry-restrictions/" },
+      { label: "TÜBİTAK 2213-A Yurt Dışı Doktora Burs Programı 2026 çağrı duyurusu (PDF)", url: "https://tubitak.gov.tr/sites/default/files/2026-10/2213_A_Programi_cagri_duyurusu_2026.pdf" },
+      { label: "ISTA – PhD application and admission", url: "https://phd.pages.ista.ac.at/phd-application-admission/" },
+      { label: "Saarbrücken Graduate School of CS – Financial matters", url: "https://www.graduateschool-computerscience.de/financial-matters/" },
+      { label: "Saarbrücken Graduate School of CS – Preparatory phase", url: "https://www.graduateschool-computerscience.de/preparatory-phase/" },
+    ],
+  },
+  {
+    id: "bloke-hesapsiz-yollar",
+    title: "12.000 € olmadan Avrupa'ya nasıl gidilir?",
+    q: "Ailemin bir anda 12.000 euro çıkarıp verebilecek durumu yok. Erasmus Mundus, İtalya bursları, DAAD bursları gibi bir sürü burs bulduk; bunlar çıkmazsa Avrupa'ya başka hangi yollarla gidebilirim?",
+    topic: "Finansman",
+    asked: "2026-11-11",
+    checked: "2026-11-11",
+    short:
+      "Parayı peşin bulmadan gitmenin yedi yolu var. En güçlüsü babanın Almanya'daki geliri: Almanya için taahhütname (Verpflichtungserklärung), Avusturya için Avusturyalı notere onaylatılan kefalet beyanı (Haftungserklärung). Bunlar olmazsa: bloke hesabın yerini tutan burslar; İtalya ve Avusturya gibi bloke hesap istemeyen ülkeler (para kilitlenmiyor ama gösterilmesi gerekiyor); GNO'nun yettiği devlet bursları (YLSY, TÜBİTAK 2213-A; ALES 75 şart); Almanya'ya öğrenci değil yazılımcı olarak gitmek (Mavi Kart); Türkiye'de burslu tezli yüksek lisans yapıp maaşlı doktoraya geçmek; bir yıl çalışıp biriktirmek.",
+    body: () => (
+      <>
+        <h3>Yollar bir bakışta</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Yol</th><th>Geçim kanıtına ne olur</th><th>Senin için şart</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>1. Babanın taahhütnamesi (Almanya)</td><td>Bloke hesaba hiç gerek kalmaz.</td><td>Babanın haczedilebilir geliri ayda 992 €'yu karşılamalı (bakmakla yükümlü kimse yoksa yaklaşık 3.010 € net).</td><td><Src k="kayit" /></td></tr>
+              <tr><td>2. Babanın kefalet beyanı (Avusturya)</td><td>Kendi hesabında para göstermen gerekmez.</td><td>Avusturyalı bir noter veya mahkemede onay, en az 5 yıl geçerlilik, babanın ödeme gücünün belgesi.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>3. Bloke hesabın yerini tutan burs</td><td>Burs belgesi geçim kanıtı olur.</td><td>Burstan burs değişir; aşağıda liste var.</td><td><Src k="kayit" /></td></tr>
+              <tr><td>4. Bloke hesap istemeyen ülke</td><td>Para hesapta serbest durur, harcanmaz; yalnızca gösterilir.</td><td>İtalya: yılda 10.179,85 €. Avusturya: 24 yaş altı ayda 722,58 € × 12.</td><td><Src k="kayit" /></td></tr>
+              <tr><td>5. Devlet bursu (YLSY, 2213-A)</td><td>Masrafları devlet öder.</td><td>GNO'n yetiyor; ALES en az 75; mecburi hizmet.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>6. Almanya'da iş (Mavi Kart)</td><td>Maaş geçimini kanıtlar; öğrenci vizesi değil.</td><td>İş teklifi; BT için 2026'da yıllık en az 45.934,20 € brüt.</td><td><Src k="ozet" /></td></tr>
+              <tr><td>7. Türkiye'de burslu master, sonra doktora</td><td>Doktora yurt dışında maaşlı iş olunca sorun kalmaz.</td><td>Tezli YL kabulü ve araştırma.</td><td><Src k="kayit" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>1–2. Babanın Almanya'daki geliri</h3>
+        <ul>
+          <li><b>Almanya:</b> baban oturduğu şehrin yabancılar dairesinde taahhütname verirse bloke hesap gerekmiyor. Şartlar ve gereken maaş <Link to="/soru-cevap?s=garantor-baba">babanın garantörlüğü</Link> cevabında. Türkiye'deki temsilcilik bu yolu açıkça kabul ediyor.</li>
+          <li><b>Avusturya:</b> öğrenci oturum izninde "Haftungserklärung" (kefalet beyanı) resmen kabul ediliyor. OeAD'ye göre AB'de yaşayan biri verebiliyor, yani Almanya'daki baban da. Belge Avusturyalı bir noter veya Avusturya mahkemesinde onaylanmalı, en az 5 yıl geçerli olmalı, geri alınamıyor; baban ödeme gücünü belgelemeli. Gereken gelir tutarı resmi sayfada yok.</li>
+          <li>Avusturya'da kaynaklar birleştirilebiliyor: biraz kendi paran, biraz babanın kefaleti olabilir (OeAD).</li>
+        </ul>
+
+        <h3>3. Bloke hesabın yerini tutan burslar</h3>
+        <ul>
+          <li><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link>: ücret ve geçim; son günler çoğunlukla Ocak–Şubat 2027.</li>
+          <li><Link to="/burs/dsu-italy">İtalya DSU</Link>: aile gelirine göre; ücret muafiyeti, nakit, yurt. Sonuçlar geç çıkıyor.</li>
+          <li><Link to="/burs/kas">Konrad-Adenauer-Stiftung</Link>: ayda 992 €, ama Almanca B2 istiyor; son gün 15 Temmuz.</li>
+          <li><Link to="/burs/stipendium-hungaricum">Stipendium Hungaricum</Link> (Macaristan): Türkiye'ye açık, son gün 15 Ocak 2027 (kayıtta).</li>
+          <li>Kısmi burslar (Deutschlandstipendium, PoliMi ve Padova başarı bursları) tek başına yetmiyor; farkı başka yolla göstermen gerekir.</li>
+          <li>DAAD'ın Türkiye'ye açık tek CS yüksek lisans bursu <Link to="/burs/daad-tev">TEV-DAAD</Link>; GNO 3,00 istediği için sana kapalı. Diğer DAAD yüksek lisans bursları Türkiye için açık değil.</li>
+        </ul>
+
+        <h3>4. Bloke hesap istemeyen ülkeler</h3>
+        <ul>
+          <li><b>İtalya:</b> yılda 10.179,85 €'yu yasal ve izlenebilir bir kaynaktan göstermen gerekiyor; kendi ya da ailenin hesabı olabilir. Para kilitlenmiyor. Ücret aile gelirine göre; ISEE parificato ile düşük olabilir.</li>
+          <li><b>Avusturya:</b> 12 aylık tutar önceden gösterilir (24 yaş altı ayda 722,58 €, yani yaklaşık 8.671 €). Kendi hesabın, kefalet beyanı, burs veya iş geliri sayılıyor. <P k="tuwien/data-science">TU Wien</P>'de AB dışı ücret 726,72 €/dönem.</li>
+          <li>Almanya'daki 11.904 € ile karşılaştırınca İtalya ve Avusturya daha az para istiyor, ama ikisinde de parayı göstermen gerekiyor; "hiç para yok" sorununu tek başına çözmüyorlar.</li>
+        </ul>
+
+        <h3>5. Devlet bursları: GNO'n yetiyor</h3>
+        <ul>
+          <li><Link to="/burs/ylsy">YLSY</Link>: GNO 2,50 ve ALES 75. Yüksek lisans ve doktora; Almanya, İtalya, Avusturya ve ABD dahil. Mecburi hizmet okuduğun sürenin iki katı. 2026 çağrısı bekleniyor (2025'te başvurular 19–30 Aralık'taydı).</li>
+          <li>TÜBİTAK 2213-A: yalnızca doktora, en fazla 2 yıl destek. Ayrıntılar <Link to="/soru-cevap?s=abd-dogrudan-doktora">ABD'de doğrudan doktora</Link> cevabında.</li>
+          <li>İkisi için de ALES en az 75 lazım. 2026'nın son ALES'i 29 Kasım'da ve başvurusu kapandı; puanın yoksa 2027'nin ilk ALES'ini hedefle.</li>
+        </ul>
+
+        <h3>6. Öğrenci olarak değil, yazılımcı olarak gitmek</h3>
+        <ul>
+          <li>Junior backend geliştiricisin. Almanya'da bir şirketten iş teklifi alırsan AB Mavi Kartı'yla gidebilirsin; maaşın geçimini kanıtladığı için bloke hesap yok.</li>
+          <li>2026 sınırları: yıllık brüt en az 50.700 €; BT gibi eleman açığı olan meslekler ve son 3 yılda mezun olanlar için 45.934,20 € <Src k="ozet" />. Diplomanın Almanya'da tanınması gerekiyor (anabin'de okulun "H+" olması gibi; Özyeğin'in durumuna bu cevapta bakmadım).</li>
+          <li>Almanya'ya yerleştikten sonra yüksek lisansa geçmek veya yarı zamanlı okumak ayrı bir konu; oturum izninin buna izin verip vermediğine bu cevapta bakmadım.</li>
+        </ul>
+
+        <h3>7. Türkiye'de burslu tezli yüksek lisans, sonra maaşlı doktora</h3>
+        <ul>
+          <li>Kendi okulun <U id="ozu" /> tam zamanlı tezli yüksek lisans öğrencilerine genelde %100 ücret muafiyeti, çoğuna ek olarak burs veriyor; <Link to="/burs/tubitak-2210">TÜBİTAK 2210</Link> da eklenebilir <Src k="kayit" />.</li>
+          <li>İki yılda yayın, araştırma deneyimi ve yüksek lisans notu, lisans notunun zayıflığını kapatır. Sonra Avrupa'da doktora maaşlı bir iş olduğu için bloke hesap sorunu kalmaz; ABD'de de fonlu doktora şansın artar.</li>
+          <li>Yüksek lisans sırasında Erasmus+ ile bir dönem Avrupa'da okumak da mümkün; bu durumda vizede hangi para kanıtının istendiğine bakmadım.</li>
+        </ul>
+
+        <h3>Ve en sade yol: bir yıl çalışıp biriktirmek</h3>
+        <p>Türkiye'de bir yıl çalışıp Güz 2028'e başvurmak da gerçek bir seçenek; o arada ALES, TOEFL/IELTS ve referansları tamamlarsın. Bloke hesap ücret değil, senin paran; Almanya'ya gidince ayda 992 € olarak sana geri ödeniyor.</p>
+
+        <h3>Önümüzdeki aylar için sıralama</h3>
+        <ul>
+          <li><b>Hemen:</b> babanla taahhütname (Almanya) ve kefalet beyanı (Avusturya) için gelirinin yetip yetmediğini konuş. Bu, en çok kapı açan tek adım.</li>
+          <li><b>Aralık 2026 – Ocak 2027:</b> YLSY çağrısını izle; ISTA (8 Ocak), Stipendium Hungaricum (15 Ocak) ve Erasmus Mundus başvuruları.</li>
+          <li><b>2027 ilkbahar:</b> ALES; Türkiye'de tezli yüksek lisans ilanları; Almanya ve Avusturya yaz/kış başvuruları.</li>
+          <li><b>2027 yaz:</b> İtalya DSU başvurusu.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "Avusturya kefalet beyanı: Almanya'da yaşayan birinin verebileceği OeAD'den (\"AB'de yaşayan biri\"); oesterreich.gv.at ikamet şartı yazmıyor. Belgenin Almanya'daki Avusturya temsilciliğinde onaylatılıp onaylatılamayacağı ve gereken gelir tutarı bulunamadı.",
+      "Mavi Kart 2026 sınırları (50.700 € ve 45.934,20 €): make-it-in-germany.com bot engeli verdi; danışmanlık sitelerinden ve arama özetinden.",
+      "Mavi Kartla Almanya'da yüksek lisans okunup okunamayacağı incelenmedi.",
+      "Erasmus+ değişim döneminde Türk öğrencinin Almanya vizesinde hangi geçim kanıtının istendiği incelenmedi.",
+      "Stipendium Hungaricum'un bloke hesap benzeri bir para kanıtı isteyip istemediği atlas kaydında 'bilinmiyor'.",
+      "2026-ALES/3 tarihi haber sitelerinden; 2027 ALES takvimi henüz okunmadı.",
+    ],
+    sources: [
+      { label: "OeAD: oturum izni (öğrenci)", url: "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
+      { label: "oesterreich.gv.at: Haftungserklärung", url: "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/Seite.120230" },
+      { label: "Almanya'nın Türkiye temsilcilikleri: eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
+      { label: "Almanya Dışişleri SSS: öğrenci vizesinde finansman", url: "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/08-finanzierung-606220" },
+      { label: "TÜBİTAK 2213-A 2026 çağrı duyurusu (PDF)", url: "https://tubitak.gov.tr/sites/default/files/2026-10/2213_A_Programi_cagri_duyurusu_2026.pdf" },
+      { label: "Blaue Karte EU – Mindestgehalt 2026 (danışmanlık sitesi)", url: "https://www.rtpartner.de/immigration/blaue-karte-eu-mindestgehalt-2026/" },
     ],
   },
 ];

@@ -14,6 +14,61 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 11 Kasım 2026: ABD'de doğrudan doktora ve bloke hesapsız yollar (Soru-Cevap `abd-dogrudan-doktora`, `bloke-hesapsiz-yollar`)
+
+- [ ] **Son iki yıl not ortalaması (2,30–2,59)**
+  - Neden: `profil/transkript.json`'dan benim hesabım; ABD okulları ve WES farklı hesaplayabilir.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora`, not tablosu (`hesap`).
+  - Nereden: hedef okulun kendi GPA hesap kuralı veya WES değerlendirmesi.
+- [ ] **Purdue CS son günü (1 Aralık)**
+  - Neden: resmi SSS sayfası tarihsiz, yalnızca arama özeti.
+  - Şu an: takvim tablosunda `özet`.
+  - Nereden: cs.purdue.edu → graduate admission FAQ.
+- [ ] **I-20'de asistanlık mektubunun yeterliliği**
+  - Neden: Minnesota, Buffalo, Portland State sayfaları yalnızca arama özetinden.
+  - Şu an: "Yakının söylediği doğru mu?" bölümü, `özet`.
+  - Nereden: kabul alınan okulun uluslararası öğrenci ofisi (ISSS) sayfası.
+- [ ] **ABD'de Güz 2026 doktora kabullerinde %15 düşüş (AAU)**
+  - Neden: AAU sayfası 403 verdi; Washington Post ve arama özeti üzerinden.
+  - Şu an: "2026'daki ortam", `özet`.
+  - Nereden: aau.edu newsroom.
+- [ ] **ABD giriş kısıtlamaları listesinde Türkiye'nin olmaması**
+  - Neden: kaynak Aralık 2025 tarihli bir üniversite sayfası; Kasım 2026'da değişmiş olabilir.
+  - Şu an: "2026'daki ortam", `özet`.
+  - Nereden: travel.state.gov, Federal Register.
+- [ ] **ABD F-1 vize randevusu bekleme süreleri (Ankara, İstanbul)**
+  - Neden: güncel resmi veri bulunamadı.
+  - Şu an: cevapta "bulamadım" yazıyor.
+  - Nereden: travel.state.gov → Visa Appointment Wait Times.
+- [ ] **Fulbright Türkiye 2027–28 son günü (Nisan 2026)**
+  - Neden: bir üniversitenin sunumundan; fulbright.org.tr okunmadı.
+  - Şu an: takvim bölümünde `özet`.
+  - Nereden: fulbright.org.tr.
+- [ ] **ISTA doktora maaşı ve iş sözleşmesi**
+  - Neden: resmi başvuru sayfası maaşı yazmıyor; iş sözleşmesi bilgisi üçüncü taraf ilanlardan.
+  - Şu an: cevapta yalnızca "tam fonlu" yazıyor.
+  - Nereden: phd.ista.ac.at, ISTA iş ilanları.
+- [ ] **Saarbrücken Graduate School başvuru tarihleri ve bursun vizede geçerliliği**
+  - Neden: tarihler arama özetinden; mali sayfa 2022 tarihli; bursun geçim kanıtı sayılıp sayılmadığı yazmıyor.
+  - Şu an: tabloda burs `resmi`, tarih `özet`.
+  - Nereden: graduateschool-computerscience.de → Admission; okulun kabul ofisi.
+- [ ] **Avusturya kefalet beyanı (Haftungserklärung): Almanya'da yaşayan kefil ve onay yeri**
+  - Neden: OeAD "AB'de yaşayan biri" diyor, oesterreich.gv.at ikamet şartı yazmıyor; belgenin Almanya'daki Avusturya temsilciliğinde onaylatılıp onaylatılamayacağı ve gereken gelir bulunamadı.
+  - Şu an: Soru-Cevap `bloke-hesapsiz-yollar`, "Babanın Almanya'daki geliri".
+  - Nereden: migration.gv.at; Viyana MA 35; BMI Haftungserklärung formu.
+- [ ] **Mavi Kart 2026 maaş sınırları (50.700 € ve 45.934,20 €)**
+  - Neden: make-it-in-germany.com bot engeli verdi; danışmanlık siteleri ve arama özeti.
+  - Şu an: `bloke-hesapsiz-yollar` tablosu, `özet`.
+  - Nereden: make-it-in-germany.com (tarayıcıda), BMI duyurusu.
+- [ ] **Mavi Kartla yüksek lisans okumak ve Erasmus+ değişiminde vize para kanıtı**
+  - Neden: incelenmedi.
+  - Şu an: cevapta "bakmadım" yazıyor.
+  - Nereden: § 18g AufenthG; Türkiye'deki Alman temsilciliklerinin değişim öğrencisi sayfası.
+- [ ] **2026-ALES/3 tarihi (29 Kasım 2026)**
+  - Neden: haber sitelerinden; ÖSYM takvimi okunmadı.
+  - Şu an: iki cevapta da geçiyor.
+  - Nereden: osym.gov.tr sınav takvimi.
+
 ## 11 Kasım 2026: Master'da asistanlık ve bloke hesap (Soru-Cevap `master-asistanlik`)
 
 - [ ] **İtalya: öğrenci izniyle çalışma sınırı (haftada 20 saat, yılda 1.040 saat)**
