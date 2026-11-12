@@ -269,7 +269,7 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr>
                 <td>{yes}</td>
                 <td>
-                  <P k="kit/computer-science">KIT CS</P> ve <P k="kit/computational-and-data-science">KIT CDS</P> (İngilizce eğitim Diploma Supplement, transkript veya diplomada açıkça yazmalı) · <P k="lmu/statistics-and-data-science">LMU Statistics and DS</P> · <P k="passau/computer-science">Passau CS</P> · <P k="wuerzburg/computer-science">Würzburg CS</P> · <P k="fau/artificial-intelligence">FAU AI</P> · <P k="fau/data-science">FAU Data Science</P> (belge istenmiyor, sınav öneriliyor) · <P k="heidelberg/mmlds">Heidelberg MMLDS</P> · <P k="mannheim/data-science">Mannheim Data Science</P>, <P k="mannheim/business-informatics">Business Informatics</P>, <P k="mannheim/social-data-science">Social Data Science</P> (derslerin en az %50'si İngilizce yeter; Data Science'ta zaten istenen GRE de İngilizce belgesi sayılıyor)
+                  <P k="kit/computer-science">KIT CS</P> ve <P k="kit/computational-and-data-science">KIT CDS</P> (İngilizce eğitim Diploma Supplement, transkript veya diplomada açıkça yazmalı) · <P k="lmu/statistics-and-data-science">LMU Statistics and DS</P> · <P k="passau/computer-science">Passau CS</P> · <P k="wuerzburg/computer-science">Würzburg CS</P> · <P k="fau/artificial-intelligence">FAU AI</P> · <P k="fau/data-science">FAU Data Science</P> (belge istenmiyor, sınav öneriliyor) · <P k="heidelberg/data-and-computer-science">Heidelberg DCS</P> (20 Mart 2024 ZO § 2(2) Nr. 5: İngilizce yürütülen lisans mezuniyeti kabul), <P k="heidelberg/scientific-computing">Scientific Computing</P> (kısa kişisel beyan/yazı kabul), <P k="heidelberg/mmlds">MMLDS</P> · <P k="tu-darmstadt/computer-science">TU Darmstadt CS</P>, <P k="tu-darmstadt/artificial-intelligence-and-machine-learning">AIM</P>, <P k="tu-darmstadt/it-security">IT Security</P> (üniversiteden İngilizce eğitim yazısı kabul) · <P k="mannheim/data-science">Mannheim Data Science</P>, <P k="mannheim/business-informatics">Business Informatics</P>, <P k="mannheim/social-data-science">Social Data Science</P> (derslerin ve sınavların en az %50'si İngilizce yeter; Data Science'ta GRE de İngilizce belgesi sayılıyor)
                 </td>
               </tr>
               <tr>
@@ -279,12 +279,12 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr>
                 <td>{no}</td>
                 <td>
-                  <P k="tu-berlin/computer-science">TU Berlin</P> (yalnızca İngilizce konuşulan ülkede okunan lisans sayılıyor; TOEFL 86 / IELTS 6,5) · <P k="bonn/computer-science">Bonn</P> · <P k="freiburg/computer-science">Freiburg</P> · <P k="tuebingen/machine-learning">Tübingen ML</P> · <P k="saarland/computer-science">Saarland</P> · <P k="bochum/computer-science">Bochum</P> · <P k="tu-dresden/computer-science">TU Dresden CS</P> · <P k="hannover/computer-science">Hannover CS</P> · <P k="stuttgart/infotech">Stuttgart INFOTECH</P> (IELTS 7 / TOEFL 95)
+                  <P k="tu-berlin/computer-science">TU Berlin</P> (yalnızca İngilizce konuşulan ülkede okunan lisans sayılıyor; TOEFL 86 / IELTS 6,5) · <P k="bonn/computer-science">Bonn</P> · <P k="freiburg/computer-science">Freiburg</P> · <P k="tuebingen/machine-learning">Tübingen ML</P> · <P k="saarland/computer-science">Saarland</P> · <P k="bochum/computer-science">Bochum</P> · <P k="tu-dresden/computer-science">TU Dresden CS</P> · <P k="hannover/computer-science">Hannover CS</P> (resmi 02/2026 listesi: MOI yok; IELTS 7 / TOEFL 95 veya 5–5,5) · <P k="stuttgart/computer-science">Stuttgart CS</P> ve <P k="stuttgart/infotech">INFOTECH</P> (yalnızca 19 İngilizce konuşulan ülkede vatandaşlık + eğitim muafiyeti, MOI yok; IELTS 7 / TOEFL 95 veya 5)
                 </td>
               </tr>
               <tr>
                 <td>{maybe("Belirsiz")}</td>
-                <td><P k="rwth/data-science">RWTH Data Science</P> ve diğer RWTH programları (kayıtta "genelde kabul edilmez") · <P k="tu-darmstadt/computer-science">TU Darmstadt</P> (sayfada MOI geçmiyor) · <P k="stuttgart/computer-science">Stuttgart CS</P> · FU Berlin · Goethe MSQ · Frankfurt UAS · TH Deggendorf · Heidelberg DCS ve Scientific Computing · TU Dresden CMS · RPTU</td>
+                <td><P k="rwth/data-science">RWTH Data Science</P> ve diğer RWTH programları (kayıtta "genelde kabul edilmez") · FU Berlin Data Science · Goethe MSQ · Frankfurt UAS (General Informatics) · TH Deggendorf · TU Dresden CMS · RPTU AFM</td>
               </tr>
             </tbody>
           </table>
@@ -300,9 +300,8 @@ export const QA_2026_10_30: QaEntry[] = [
     ),
     unverified: [
       "Hacettepe Fen Bilimleri Enstitüsü sayfası açılmadı; muafiyet kuralı bilinmiyor.",
-      "Stuttgart INFOTECH SSS'si ve Hannover SSS'si arama özetinden okundu, sayfaların kendisi açılmadı.",
       "PoliMi Türkiye satırı resmi sayfadan okundu; ancak program sayfası bot engelli, IELTS 6,0 eşiği hâlâ üçüncü taraf bilgisi.",
-      "Almanya'da 'Belirsiz' satırındaki programlar.",
+      "Almanya'da 'Belirsiz' satırındaki kalan programlar.",
     ],
     sources: [
       { label: "Özyeğin FBE – Application and Admission", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
@@ -319,6 +318,12 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "RWTH Studiencenter Informatik – FAQ", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/informatik/faq/" },
       { label: "TU Braunschweig – Data Science admission regulations (PDF)", url: "https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Fakultaeten/FK1/Data_Science/Admission_Regulations_Master_Data_Science_en_web.pdf" },
       { label: "Stuttgart INFOTECH – FAQ", url: "https://www.infotech.uni-stuttgart.de/support/faq/" },
+      { label: "Stuttgart INFOTECH – Admission requirements", url: "https://www.infotech.uni-stuttgart.de/application/requirements/" },
+      { label: "Stuttgart CS – English language skills 01-2026 (PDF)", url: "https://www.uni-stuttgart.de/studium/studienangebot_assets/computer-science/pdf/English_language_skills_MSc_CS_barrierefrei_01-2026.pdf" },
+      { label: "LUH Hannover – Accepted language certificates 02/2026 (PDF)", url: "https://www.llc.uni-hannover.de/fileadmin/fsz/Testen_Pruefen/Uebersicht_akzeptierte_Sprachnachweise_an_der_LUH.pdf" },
+      { label: "TU Darmstadt – International admission language requirements", url: "https://www.tu-darmstadt.de/studieren/studieninteressierte/internationale_studieninteressierte/bewerbung_und_zulassung_international/index.en.jsp" },
+      { label: "Heidelberg DCS – Zulassungsordnung 20.03.2024 (PDF)", url: "https://backend.uni-heidelberg.de/de/dokumente/zulassungsordnung-data-and-computer-science-ma-2024-03-20/download" },
+      { label: "Heidelberg Scientific Computing – Application FAQ", url: "https://mastersc.iwr.uni-heidelberg.de/application-admission/faq-application" },
       { label: "PoliMi – Foreign qualification requirements", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements" },
       { label: "UniBo AI – How to enrol", url: "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol" },
       { label: "TU Wien – Competence in English", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
@@ -473,7 +478,9 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr><td><P k="kit/computer-science">KIT</P></td><td>"IELTS" (tür yazmıyor); süresiz geçerli sayılıyor</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="mannheim/data-science">Mannheim Data Science</P></td><td>Academic</td><td className="num">6,0</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="rwth/data-science">RWTH</P></td><td>Academic; General kabul edilmiyor. Sınavı ayarlarken RWTH'nin kurum numarasını seçmen isteniyor (RO ID 171729).</td><td className="num">Programa göre</td><td><Src k="ozet" /></td></tr>
-              <tr><td><P k="freiburg/computer-science">Freiburg</P>, <P k="hannover/computer-science">Hannover</P>, <P k="stuttgart/infotech">Stuttgart INFOTECH</P></td><td>Academic</td><td className="num">7,0</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="hannover/computer-science">Hannover</P></td><td>Academic (yüz yüze, dijital veya Academic Online)</td><td className="num">7,0</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="stuttgart/infotech">Stuttgart INFOTECH</P></td><td>Academic (Online ve One Skill Retake yazmıyor)</td><td className="num">7,0</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="freiburg/computer-science">Freiburg</P></td><td>Academic</td><td className="num">7,0</td><td><Src k="ozet" /></td></tr>
               <tr className="qa-group"><td colSpan={4}>Erasmus Mundus</td></tr>
               <tr><td>EDISS</td><td>Academic; <b>Online kabul edilmiyor</b></td><td className="num">6,5, her bölüm ≥ 6</td><td><Src k="resmi" /></td></tr>
               <tr><td>CoDaS</td><td>Academic, Academic Online, UKVI Academic; General kabul edilmiyor. 1 Aralık 2024'ten sonra alınmış olmalı.</td><td className="num">6,5, yazma ≥ 6</td><td><Src k="resmi" /></td></tr>
@@ -505,7 +512,8 @@ export const QA_2026_10_30: QaEntry[] = [
       "IELTS türlerinin tanımları (Academic, General Training, Online, One Skill Retake, UKVI) ve 'UKVI daha pahalı' bilgisi genel bilgi; ielts.org bu oturumda okunmadı.",
       "Boğaziçi'nin IELTS şartı 2015 tarihli Senato belgesinden; 2026-27 bahar ilanı henüz yayımlanmadı.",
       "RWTH: General Training'in kabul edilmediği uygulamadaki eski kayıttan; RO ID 171729 bir RWTH sayfasının arama özetinden.",
-      "Freiburg, Hannover ve Stuttgart INFOTECH'in IELTS türü uygulamadaki kayıtlardan ve arama özetinden; Online ve One Skill Retake kuralı yazmıyor.",
+      "Freiburg'un IELTS türü uygulamadaki kayıttan; Online ve One Skill Retake kuralı yazmıyor.",
+      "Hannover (Academic Online kabul; One Skill Retake yazmıyor) ve Stuttgart INFOTECH (yalnızca IELTS Academic yazıyor) için One Skill Retake kuralı resmi belgelerde anılmıyor.",
       "ÖSYM eşdeğerlik belgesi ÖSYM sunucusundan indirilemedi; aynı dosyanın Akdeniz Üniversitesi'ndeki kopyası okundu. 11 Mart 2025'ten yeni bir sürüm olup olmadığı bilinmiyor.",
       "Çoğu Alman ve Erasmus Mundus programı IELTS Online ve One Skill Retake hakkında bir şey yazmıyor; 'riskli' değerlendirmesi bu sessizliğe dayanıyor.",
     ],
@@ -523,6 +531,8 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "Tübingen – Machine Learning admission", url: "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/studium/studierende/lehre-studienorganisation/studiengaenge/machine-learning/admission-and-application/" },
       { label: "TU Dresden – M.Sc. Computer Science admission", url: "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en" },
       { label: "KIT – Master Computer Science", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "LUH Hannover – Accepted language certificates 02/2026 (PDF)", url: "https://www.llc.uni-hannover.de/fileadmin/fsz/Testen_Pruefen/Uebersicht_akzeptierte_Sprachnachweise_an_der_LUH.pdf" },
+      { label: "Stuttgart INFOTECH – Admission requirements", url: "https://www.infotech.uni-stuttgart.de/application/requirements/" },
       { label: "EDISS – Admission requirements", url: "https://www.master-ediss.eu/admission-requirements/" },
       { label: "CoDaS – Admission", url: "https://www.unite-codas-master.eu/admission.html" },
       { label: "IMLEX – Admission criteria", url: "https://imlex.org/how-to-apply/admission-criteria/" },

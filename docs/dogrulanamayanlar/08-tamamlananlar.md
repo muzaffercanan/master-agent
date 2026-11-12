@@ -2,6 +2,26 @@
 
 Daha önce resmi kaynaklardan doğrulanıp kapatılan maddeler. Arayüzde "Doğrulanmış olanları da göster" işaretlendiğinde listelenir.
 
+## 13 Kasım 2026: Parça 1B-A — Almanya (Mannheim, Heidelberg, Stuttgart, Hannover, TU Darmstadt)
+
+- [x] **Mannheim Social Data Science, Business Informatics IELTS eşiği ve Data Science AW kuralı**
+  - `satzung_ma_mmsds_en.pdf` (29 Mayıs 2024 yönetmeliği § 4 Abs. 1), `01-2025_vom_09._Januar_2025.pdf` (§ 4 Abs. 1 Nr. 3 & § 8 Abs. 4), `satzung_ma_wifo_en.pdf` (27 Mart 2025 3. değişiklik § 4 Abs. 1 Nr. 2) ve Mannheim dil şartları sayfası okundu.
+  - Social Data Science: GNO ≤ 2,5 (sosyal/işletme/iktisat vb. ≥ 180 ECTS; ≥ 130 ECTS ile başvuru açık), ≥ 48 ECTS bilişim/matematik/istatistik/ampirik araştırma (ampirk tez danışman yazısıyla sayılır), 5.000–10.000 kelimelik İngilizce akademik deneme, TOEFL iBT ≥ 90 / IELTS ≥ 6,5 / ders ve sınavların ≥ %50'si İngilizce MOI (`mannheim.json` → `social-data-science` içindeki `unverified` kaldırıldı).
+  - Business Informatics: IELTS Academic ≥ 6,0 + TOEFL iBT 72 + ≥ %50 İngilizce MOI doğrulandı.
+  - Data Science GRE: seçim puanının `0,75×Quant + 0,25×Verbal` formülüyle hesaplandığı, Analytical Writing'in istenmediği ve sıralamada kullanılmadığı doğrulandı (`gre-verbal` ve `mannheim.json` güncellendi).
+- [x] **Heidelberg DCS İngilizce şartı, Scientific Computing MOI ve MMLDS kontenjanı**
+  - `zulassungsordnung-data-and-computer-science-ma-2024-03-20` (§ 2 Abs. 2 Nr. 5, MBl. 05.04.2024 s. 199), `zulassungsordnung-scientific-computing-ma-2022-10-05` (§ 3 Abs. 1 c), Scientific Computing başvuru/SSS sayfaları ve `modulhandbuch-mathematics-of-machine-learning-and-data-science` (15 Temmuz 2026 sürümü, s. 1) okundu.
+  - Data and Computer Science: güncel yasal yönetmelik İngilizce şartını B2 (≤ 5 yıl; IELTS Academic ≥ 5,5, TOEFL iBT ≥ 72, Cambridge ≥ 160 veya tamamen İngilizce lisans mezuniyeti `moiAccepted: true`) olarak belirliyor (bölüm web sayfası hâlâ eski 6,5 / 90 listesini gösteriyor).
+  - Scientific Computing: İngilizce eğitimi anlatan kısa kişisel beyan/yazı kabul ediliyor (`moiAccepted: true`). MMLDS: yıllık kontenjan `40 kişi/yıl (kış)` olarak `heidelberg.json` ve `ielts-muafiyet`'e işlendi.
+- [x] **Stuttgart CS, INFOTECH ve AI & Data Science yönetmelikleri**
+  - `English_language_skills_MSc_CS_barrierefrei_01-2026.pdf`, canlı INFOTECH `/application/requirements/`, `/application/selection-process/`, `/support/faq/`, `INFOTECH_ZulO_2024_BiLingual.pdf` (19 Ağustos 2024) ve AI & Data Science `bekanntm_13_2022.pdf` (15 Nisan 2022) okundu.
+  - CS ve INFOTECH her ikisi de canlı sayfalarda MOI belgesini açıkça reddediyor (`moiAccepted: false`; yalnızca sayılan 19 ülkede vatandaşlık + eğitim muafiyeti; IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 / 2026 ölçeğinde 5; IELTS Online veya One Skill Retake yazmıyor). INFOTECH seçme süreci Ek 1'de tek aşamalı (`einstufig`: 0–80 yetkinlik + 0–30 not puanı, > 74 uygun, mülakat yok; İngilizce sayfadaki 'two-stage' yazım hatası).
+  - AI & Data Science: Almanca C1 + İngilizce B1 şartlı (`§ 1 Abs. 1`), iki aşamalı seçmede 80–99 arası 15–20 dk `Eignungsgespräch` uygulanıyor (`stuttgart.json`, `ielts-muafiyet` ve `ielts-turu` güncellendi).
+- [x] **Hannover CS: İngilizce lisans reddi ve IELTS Online kabulü**
+  - CS Kabul Yönetmeliği (`zo_m_EN_Computer_Science_and_Computer_Engineering.pdf`, 25 Mart 2024 § 2 Abs. 4) ve LUH 02/2026 Dil Belgeleri Özeti PDF'i okundu: MOI muafiyeti yok (`moiAccepted: false`), IELTS Academic (yüz yüze, dijital veya **Academic Online**) ≥ 7,0 kabul ediliyor (One Skill Retake yazmıyor), TOEFL iBT ≥ 95 (Home Edition dahil, 2026 ölçeği 5,0–5,5; DI 7211, Dept 99). `hannover.json`, `ielts-muafiyet` ve `ielts-turu` güncellendi.
+- [x] **TU Darmstadt CS, AIM ve IT Security MOI kabulü ve yazılı giriş sınavı kuralı**
+  - TU Darmstadt International Admission (`index.en.jsp`), FB20 başvuru rehberi (`bewerbung_2.en.jsp`), AIM PO 2023 (§ 17a Abs. 4c Nr. 5) ve IT Security PO 2024 (§ 17a Abs. 4c Nr. 5) okundu: üç program da üniversiteden alınan resmi İngilizce öğretim onayını kabul ediyor (`moiAccepted: true`), AIM ve IT Security de CS ile aynı şekilde belgelerden netleşmezse 90 dakikalık Moodle yazılı giriş sınavı uyguluyor (GRE V ≥ 155, Q ≥ 165, AW ≥ 3,5 [ETS 2249] veya GATE ≥ 750 muaf; dönem başına CS/AIM/IT-Sec'ten yalnız biri seçilebiliyor). `tu-darmstadt.json` ve `ielts-muafiyet` güncellendi.
+
 ## 13 Kasım 2026: Parça 1A — Almanya dönem ücretleri ve tarihler
 
 - [x] **RPTU dönem katkı payı**

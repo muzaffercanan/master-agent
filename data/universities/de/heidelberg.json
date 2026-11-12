@@ -114,9 +114,10 @@
       ],
       "requirements": {
         "english": {
-          "ielts": 6.5,
-          "toefl": 90,
-          "note": "Bölüm sayfasındaki liste (B2, IELTS 6.5, TOEFL iBT 90, CAE, İngilizce lisans) Eylül 2024 öncesi yönetmeliğe ait; yeni yönetmelikte değişmiş olabilir."
+          "ielts": 5.5,
+          "toefl": 72,
+          "moiAccepted": true,
+          "note": "Güncel seçme yönetmeliği (20 Mart 2024 ZO § 2 Abs. 2 Nr. 5, MBl. 05.04.2024 s. 199; B2, ≤ 5 yıl): IELTS Academic ≥ 5,5, TOEFL iBT ≥ 72 (PBT ≥ 532), Cambridge ≥ 160, Abitur B2 veya tamamen İngilizce yürütülen bir lisans mezuniyeti (MOI kabul). Bölüm sayfası hâlâ Eylül 2024 öncesi listeyi (IELTS 6,5 / TOEFL 90) gösteriyor."
         },
         "ects": {
           "areas": [
@@ -226,7 +227,8 @@
         "english": {
           "ielts": 6.5,
           "toefl": 90,
-          "note": "B2; IELTS 6.5 veya TOEFL iBT 90. Programın başvuru sayfası (5 Kasım 2026) bölüm alt sınırı yazmıyor; DAAD kaydındaki 'her bölüm ≥ 20' resmi sayfada yok."
+          "moiAccepted": true,
+          "note": "B2; IELTS Academic 6,5 veya TOEFL iBT 90 (DAAD kaydındaki 'her bölüm ≥ 20' resmi sayfada yok). Başvuru sayfası, SSS ve 5 Ekim 2022 tarihli yönetmelik (§ 3 Abs. 1 c): lisans eğitiminin İngilizce okunduğunu anlatan kısa bir kişisel beyan/yazı sınav yerine kabul ediliyor (MOI kabul)."
         },
         "ects": {
           "areas": [
@@ -371,8 +373,8 @@
         "interview": "Ön elemede sıralamaya göre kontenjanın en az 3 katı aday çevrim içi, İngilizce seçme mülakatına çağrılır (genelde 3 kişilik grup, kişi başı yaklaşık 10 dakika); bir alan problemini çözümleme ve tartışma üzerinden puanlanır. Mülakat 24 puanın 9'u.",
         "note": "Seçim: ön eleme 15 puan (matematik bilgisi 0–9, programlama 0–3, motivasyon 0–3), sonra mülakat 9 puan."
       },
-      "quota": "Kontenjanlı (yerel seçim)",
-      "notes": "Matematik fakültesinin araştırma odaklı programı; matematik lisansı üzerine kurulu. Zorunlu: Ringvorlesung, Data Science Lab, ML ve DS semineri. Seçmeli çekirdek (5'ten 3'ü): ML için geometrik yöntemler, yüksek boyutlu sayısal yöntemler, KDD ve örüntü oluşumu, istatistiksel öğrenme ve ampirik süreçler, varyasyonel yöntemler ve sayısal optimizasyon. Almanca gerekmiyor.",
+      "quota": "40 kişi/yıl (kış)",
+      "notes": "Matematik fakültesinin araştırma odaklı programı; matematik lisansı üzerine kurulu (Module Handbook, 15 Temmuz 2026: yıllık kontenjan 40 kişi). Zorunlu: Ringvorlesung, Data Science Lab, ML ve DS semineri. Seçmeli çekirdek (5'ten 3'ü): ML için geometrik yöntemler, yüksek boyutlu sayısal yöntemler, KDD ve örüntü oluşumu, istatistiksel öğrenme ve ampirik süreçler, varyasyonel yöntemler ve sayısal optimizasyon. Almanca gerekmiyor.",
       "scholarships": [],
       "links": [
         {

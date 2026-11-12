@@ -46,6 +46,10 @@
     {
       "label": "Business Informatics",
       "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/masters-program-in-business-informatics/"
+    },
+    {
+      "label": "Mannheim Master in Social Data Science",
+      "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-social-data-science/"
     }
   ],
   "sources": [],
@@ -110,7 +114,7 @@
           "policy": "required",
           "minQuant": 162,
           "minVerbal": 151,
-          "note": "AB dışı vatandaşlar için ZORUNLU: Quant ≥ 162 ve Verbal ≥ 151, en fazla 5 yıllık. GRE gereken adaylarda seçim YALNIZCA GRE puanına göre yapılıyor. Rapor GRE şartından söz etmiyordu. Resmi program sayfasında yeniden okundu (3 Kasım 2026). ETS 2026-27 tablosunda Quant 162 = 57. yüzdelik, Verbal 151 = 43. yüzdelik."
+          "note": "AB dışı vatandaşlar için ZORUNLU: Quant ≥ 162 ve Verbal ≥ 151, en fazla 5 yıllık. Seçme Yönetmeliği (01-2025, § 4 Abs. 1 Nr. 3 & § 8 Abs. 4): GRE gereken adaylarda seçim yalnızca 0,75×Quant + 0,25×Verbal formülüyle yapılıyor; Analytical Writing istenmiyor ve sıralamada kullanılmıyor. ETS 2026-27 tablosunda Quant 162 = 57. yüzdelik, Verbal 151 = 43. yüzdelik."
         },
         "ects": {
           "total": 180,
@@ -242,9 +246,10 @@
           "note": "Hazırlık dersiyle kredi tamamlama imkânı yok. CS mezunlarında 30 ECTS işletme kredisi genelde eksik olur; transkriptini kontrol et."
         },
         "english": {
+          "ielts": 6,
           "toefl": 72,
           "moiAccepted": true,
-          "note": "İngilizce belgesi gerekli; 15 Ağustos / 15 Ocak'a kadar verilebilir. Resmi dil şartları sayfası (30 Ekim 2026): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli; sınav yolunda TOEFL iBT 72."
+          "note": "İngilizce belgesi gerekli (≤ 5 yıllık); 15 Ağustos / 15 Ocak'a kadar verilebilir. Seçme Yönetmeliği (27 Mart 2025 değişikliği, § 4 Abs. 1 Nr. 2) ve dil şartları sayfası: derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli (MOI kabul); sınav yolunda IELTS Academic 6,0, TOEFL iBT 72 (MyBest hariç), FCE C+ / CAE / CPE veya GMAT ≥ 500 / GRE eşdeğeri."
         }
       },
       "costs": {
@@ -273,7 +278,16 @@
     },
     {
       "scholarships": [],
-      "links": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-social-data-science/"
+        },
+        {
+          "label": "Seçme Yönetmeliği (İngilizce PDF)",
+          "url": "https://www.uni-mannheim.de/media/Einrichtungen/zula/Auswahlsatzungen_master/satzung_ma_mmsds_en.pdf"
+        }
+      ],
       "id": "social-data-science",
       "name": "Mannheim Master in Social Data Science",
       "degree": "M.Sc.",
@@ -313,21 +327,15 @@
           "note": "Bahar alımı yok."
         }
       ],
-      "unverified": [
-        "gpa",
-        "ects",
-        "english",
-        "documents"
-      ],
       "requirements": {
         "gpa": {
           "deMax": 2.5,
-          "note": "Rapordaki değer; resmi kaynaktan doğrulanamadı."
+          "note": "Resmi Seçme Yönetmeliği (§ 4 Abs. 1): Alman not ölçeğinde en fazla 2,5 (sosyal bilimler, işletme, iktisat veya denk ≥ 180 ECTS / 3 yıllık lisans). En az 130 ECTS tamamlanmışsa mezuniyet öncesi başvurulabilir."
         },
         "ects": {
           "areas": [
             {
-              "area": "Bilgisayar bilimi / matematik / istatistik",
+              "area": "Bilişim / matematik / istatistik / ampirik araştırma yöntemleri",
               "min": 48,
               "keys": [
                 "math",
@@ -336,12 +344,21 @@
               ]
             }
           ],
-          "note": "Rapordaki değer; resmi kaynaktan doğrulanamadı."
+          "note": "Resmi Seçme Yönetmeliği (§ 4 Abs. 1 Nr. 2): en az 48 ECTS bilişim, matematik, istatistik veya ampirik araştırma yöntemleri (danışman onaylı ampirik bitirme tezi krediye sayılır)."
+        },
+        "english": {
+          "ielts": 6.5,
+          "toefl": 90,
+          "moiAccepted": true,
+          "note": "Resmi Seçme Yönetmeliği (§ 4 Abs. 1 Nr. 3) ve dil şartları sayfası (≤ 5 yıllık; 15 Ağustos'a kadar verilebilir): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli (MOI kabul); sınav yolunda IELTS Academic 6,5, TOEFL iBT 90 (Home Edition dahil, MyBest hariç), FCE C+ / CAE / CPE veya GMAT ≥ 600 / GRE eşdeğeri."
         },
         "documents": [
-          "5.000–10.000 kelimelik İngilizce akademik metin (rapora göre)"
+          "5.000–10.000 kelimelik İngilizce akademik deneme / makale (sosyal veri bilimi alanıyla ilgili konu)",
+          "Transkript (≥ 130 ECTS) ve varsa diploma",
+          "Modül kataloğu / ders içerikleri",
+          "Varsa yurt dışı dönemi veya çalışma deneyimi (≥ 4 hafta, ≥ 39,5 saat/hafta) belgesi"
         ],
-        "note": "Sosyal bilim / işletme lisansı bekleniyor (rapora göre)."
+        "note": "Sosyal bilimler, işletme, iktisat veya denk ≥ 180 ECTS lisans bekleniyor (§ 4 Abs. 1); 48 ECTS bilişim/matematik/istatistik/ampirik yöntem şartını sağlayan adayların başvuru uygunluğu yönetmeliğe göre değerlendirilir."
       },
       "costs": {
         "tuition": {
@@ -365,7 +382,7 @@
           "per": "semester"
         }
       },
-      "notes": "Raporda 'reach/hedef'; şartlar doğrulanmadı."
+      "notes": "Sosyal bilimler ve veri bilimi kesişimi (Sowi + DS); ders ve sınavların ≥ %50'si İngilizce ise MOI kabul ediliyor. 5.000–10.000 kelimelik İngilizce akademik deneme şartı belirleyici; seçimde GNO (50), yurt dışı dönemi (5) ve çalışma deneyimi (10) üzerinden 65 puanlık sıralama uygulanıyor."
     }
   ]
 }

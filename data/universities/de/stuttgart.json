@@ -103,7 +103,10 @@
       ],
       "requirements": {
         "english": {
-          "note": "C1 seviyesi. Almanca gerekmiyor."
+          "ielts": 7,
+          "toefl": 95,
+          "moiAccepted": false,
+          "note": "C1 (01-2026 PDF, ≤ 2 yıl): IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeğinde ≥ 5), Cambridge C1/C2, Oxford Adv. C1, PTE Academic ≥ 76 veya telc B2/C1 ('very good') / C1 / C2. İngilizce lisans belgesi (MOI) kabul edilmiyor; yalnızca sayılan 19 İngilizce konuşulan ülkenin vatandaşı olup eğitimi orada tamamlayanlar muaf. Almanca gerekmiyor."
         },
         "note": "C@MPUS'ta İngilizce seçeneği ve doğru başlangıç dönemini seçmek önemli (aynı adlı Almanca 'Informatik' programıyla karışıyor). Raporda 'açık kabul' denmişti; resmi sayfa niteliğe dayalı kabul ölçütleri tarif ediyor.",
         "portal": "C@MPUS",
@@ -189,9 +192,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "INFOTECH SSS'si (30 Ekim 2026, arama özetinden): IELTS Academic 7,0, TOEFL iBT 95 (2026'dan itibaren 5), Cambridge C1/C2, PTE 76. Lisansın İngilizce okunduğunu gösteren yazı kabul edilmiyor; belge başvuru anında verilmeli. Eski 'requirements' sayfası hâlâ MOI'yi sayıyor, SSS daha yeni."
+          "note": "C1 (canlı /support/faq/ ve /application/requirements/ her ikisi de uyumlu; belge başvuru anında verilmeli): IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeğinde 5), Cambridge C1/C2, Oxford Adv. C1, PTE Academic ≥ 76 veya telc. İngilizce lisans belgesi (MOI) kabul edilmiyor (yalnızca 19 İngilizce konuşulan ülkede vatandaşlık + eğitim muafiyeti). IELTS Online veya One Skill Retake yazmıyor."
         },
-        "interview": "Enstitüye özel seçme süreci (raporda 'açık kabul' denmişti; resmi sayfa seçme süreci olduğunu söylüyor). Program çok rekabetçi.",
+        "interview": "Tek aşamalı seçme süreci (19 Ağustos 2024 ZO Ek 1, einstufig): 0–80 yetkinlik + 0–30 not puanı (2,5'in altındaki her 0,1 için 2 puan); > 74/110 alanlar uygun. Mülakat yapılmıyor (İngilizce sayfadaki 'two-stage' ifadesi yazım hatası; bağlayıcı Almanca yönetmelikte tek aşama var).",
         "note": "Bilgisayar bilimi, yazılım müh., elektrik müh. veya bilişim lisansı."
       },
       "costs": {
@@ -267,8 +270,9 @@
         }
       ],
       "requirements": {
-        "otherLanguage": "Program ALMANCA ('This degree program is not offered in English'). Raporda İngilizce yazıyordu.",
-        "note": "Veri bilimi ve/veya yapay zekâ lisansı isteniyor; bilgisayar bilimi / yazılım müh. mezunları şartlı kabul edilebiliyor."
+        "otherLanguage": "Program ALMANCA (bazı seçmeli modüller İngilizce); 15 Nisan 2022 ZO § 1 Abs. 1 ve dil sayfası gereği Almanca C1 (TestDaF 4×4, DSH-2, Goethe C1/C2, telc C1 Hochschule, ÖSD C2) + İngilizce B1 şart.",
+        "interview": "İki aşamalı seçme süreci (15 Nisan 2022 ZO Ek 1): 0–100 yetkinlik + 0–20 not puanı (3,0'ın altındaki her 0,1 için 1 puan). ≥ 100 doğrudan uygun, < 80 ret; 80–99 arası 15–20 dk Eignungsgespräch (veya ≤ 30 ECTS ek şart).",
+        "note": "Veri bilimi ve/veya yapay zekâ lisansı isteniyor; bilgisayar bilimi / yazılım müh. mezunları şartlı kabul edilebiliyor (≤ 30 ECTS)."
       },
       "costs": {
         "tuition": {

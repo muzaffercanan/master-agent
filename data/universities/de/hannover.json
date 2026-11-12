@@ -106,8 +106,9 @@
       "requirements": {
         "english": {
           "ielts": 7,
+          "toefl": 95,
           "moiAccepted": false,
-          "note": "İngilizce yolu seçilirse C1: IELTS Academic 7, UNIcert III, telc C1, PTE 76, TOEFL iBT yeni ölçekte 5 (DAAD kaydı). Almanca yolu seçilirse İngilizce yerine Almanca C1 (DSH-2, TestDaF 4×4 …). Üniversitenin SSS'si: lisansın İngilizce okunduğunu gösteren yazı yerine kabul edilen bir dil sınavı belgesi isteniyor (arama özetinden, 30 Ekim 2026)."
+          "note": "CS Kabul Yönetmeliği (25 Mart 2024) § 2(4) gereği yalnızca LUH resmi listesi (02/2026) geçerli (≤ 2 yıl): IELTS Academic ≥ 7,0 (yüz yüze, dijital veya Academic Online kabul; One Skill Retake yazmıyor), TOEFL iBT ≥ 95 (Home Edition dahil; 2026 ölçeği 5,0–5,5; DI kodu 7211, Dept 99), CAE, PTE Academic ≥ 76 (online dahil), telc B2/C1 University, UNIcert III. İngilizce lisans belgesi (MOI) muafiyeti yok. Alternatif olarak Almanca C1 (DSH-2, TestDaF 4×4) yolu da açık."
         },
         "ects": {
           "areas": [

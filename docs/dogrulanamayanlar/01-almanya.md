@@ -4,38 +4,10 @@ Resmi üniversite sayfaları, yönetmelikler (Zulassungsordnung / Prüfungsordnu
 
 ## Parça 1: Almanya — program kabul, dil ve GRE şartları
 
-- [ ] **Mannheim Social Data Science şartları**
-  - Neden: İngilizce kuralı 30 Ekim'de okundu (`mannheim.json` içinde henüz işlenmedi); GNO, ECTS ve akademik metin şartları hâlâ rapordan.
-  - Şu an: `mannheim.json` → `social-data-science` (`unverified`: `gpa`, `ects`, `english`, `documents`).
-  - Nereden: uni-mannheim.de → Mannheim Master in Social Data Science kabul/seçim yönetmeliği.
-- [ ] **Mannheim Data Science: Analytical Writing (AW) kullanılıyor mu?**
-  - Neden: program sayfası AW'den söz etmiyor; seçim ölçütü olarak yalnızca Quant ve Verbal yazıyor.
-  - Şu an: Soru-Cevap `gre-verbal`.
-  - Nereden: Mannheim seçim yönetmeliği (Auswahlsatzung).
-- [ ] **Heidelberg Data and Computer Science: Eylül 2024 sonrası yönetmelikte İngilizce şartı**
-  - Neden: 20 Mart 2024 seçim ölçütleri (GNO ≤ 2,3, 56 CP bilgisayar + 16 CP matematik, mülakat) 28 Ekim'de `heidelberg.json`'a işlendi; ancak sayfadaki dil listesi (IELTS 6,5 / TOEFL 90 / İngilizce lisans) Eylül 2024 öncesi yönetmeliğe ait.
-  - Şu an: `heidelberg.json` → `data-and-computer-science.requirements.english.note`.
-  - Nereden: Heidelberg DCS güncel kabul/sınav yönetmeliği (Almanca Zulassungsordnung).
-- [ ] **Heidelberg MMLDS: kontenjan sayısı**
-  - Neden: 28 Ekim'de Satzung okundu ama program sayfasında/belgede kontenjan sayısı yazmıyordu.
-  - Şu an: `heidelberg.json` → `mathematics-of-machine-learning-and-data-science`.
-  - Nereden: Heidelberg MMLDS program sayfası / Zulassungszahlen.
 - [ ] **TUM Mathematics in Data Science ve Mathematical Finance: CS lisansıyla uygunluk**
   - Neden: 24 Ekim Almanya genişletmesinde ders/kredi uygunluğu ayrıca teyit edilmedi.
   - Şu an: `tum.json` → ilgili iki program.
   - Nereden: tum.de → FPSO / Eignungsverfahren sayfaları.
-- [ ] **Stuttgart INFOTECH ve AI & Data Science yönetmelikleri; INFOTECH İngilizce lisans kuralı**
-  - Neden: 28 Ekim'de mülakat/sınav için bu iki programın yönetmelikleri okunmadı; 30 Ekim'de INFOTECH'in "İngilizce lisans belgesi kabul edilmiyor" bilgisi yalnızca SSS arama özetinden (eski requirements sayfası hâlâ kabul ediyor, çelişki var).
-  - Şu an: `stuttgart.json` → `infotech` `moiAccepted: false` (güvenli taraf) ve not.
-  - Nereden: infotech.uni-stuttgart.de/support/faq ve her iki programın güncel kabul yönetmeliği.
-- [ ] **Hannover CS: İngilizce lisans belgesi kabul edilmiyor**
-  - Neden: üniversite SSS'sinin arama özetinden.
-  - Şu an: `hannover.json` → `moiAccepted: false`; Soru-Cevap `ielts-muafiyet`.
-  - Nereden: uni-hannover.de → Computer Science M.Sc. kabul/dil sayfası.
-- [ ] **TU Darmstadt AIM ve IT Security'de yazılı sınav kuralı**
-  - Neden: 28 Ekim'de yalnızca CS sayfası okundu; AIM ve IT Security için yazılı giriş sınavı kuralı kontrol edilmedi.
-  - Şu an: `tu-darmstadt.json` → `artificial-intelligence-and-machine-learning`, `it-security`.
-  - Nereden: informatik.tu-darmstadt.de başvuru/giriş sınavı sayfaları.
 - [ ] **FAU IIS seçim usulü**
   - Neden: 28 Ekim'de yalnızca AI sayfası okundu; International Information Systems seçim usulü/mülakat kontrol edilmedi.
   - Şu an: `fau.json` → `international-information-systems`.
@@ -68,14 +40,14 @@ Resmi üniversite sayfaları, yönetmelikler (Zulassungsordnung / Prüfungsordnu
   - Neden: tarihler arama özetinden; mali sayfa 2022 tarihli; bursun geçim kanıtı sayılıp sayılmadığı yazmıyor.
   - Şu an: Soru-Cevap `abd-dogrudan-doktora` / `bloke-hesapsiz-yollar` tablosunda burs `resmi`, tarih `özet`.
   - Nereden: graduateschool-computerscience.de → Admission; okulun kabul ofisi.
-- [ ] **Almanya'da İngilizce lisans kuralı bilinmeyen 12 program**
-  - Neden: Soru-Cevap `ielts-muafiyet` için sayfalarında MOI kuralı doğrulanmadı.
-  - Şu an: RWTH Data Science / SSE / Media Informatics / HCIS (kayıtta "genelde kabul edilmez", kaynağı belirsiz; Data Science sayfası açıkça reddediyor), TU Darmstadt CS / AIM / IT Security (sayfada MOI geçmiyor), Stuttgart CS, FU Berlin Data Science, Goethe MSQ, Frankfurt UAS (iki program), TH Deggendorf AI & DS (yalnızca "B2 belgesi" yazıyor), Heidelberg DCS ve Scientific Computing, TU Dresden CMS, RPTU AFM, Mannheim Business Informatics IELTS eşiği (sayfada yalnızca TOEFL 72 okunabildi).
+- [ ] **Almanya'da İngilizce lisans kuralı bilinmeyen kalan programlar**
+  - Neden: Soru-Cevap `ielts-muafiyet` için sayfalarında MOI kuralı doğrulanmadı. (Parça 1B-A'da TU Darmstadt CS/AIM/IT-Sec, Heidelberg DCS/SciComp, Stuttgart CS ve Mannheim Business Informatics çözüldü.)
+  - Şu an: RWTH Data Science / SSE / Media Informatics / HCIS (kayıtta "genelde kabul edilmez", kaynağı belirsiz; Data Science sayfası açıkça reddediyor), FU Berlin Data Science, Goethe MSQ, Frankfurt UAS (General Informatics), TH Deggendorf AI & DS (yalnızca "B2 belgesi" yazıyor), TU Dresden CMS, RPTU AFM.
   - Nereden: her programın kabul yönetmeliği veya resmi başvuru/dil sayfası.
-- [ ] **Freiburg, Hannover, Stuttgart INFOTECH: IELTS Online ve One Skill Retake**
-  - Neden: sayfalar yalnızca "IELTS Academic 7,0" diyor; online ve tekrar sürümleri hakkında bilgi yok. Hannover ve INFOTECH bilgisi arama özetinden.
+- [ ] **Freiburg: IELTS Online ve One Skill Retake**
+  - Neden: sayfa yalnızca "IELTS Academic 7,0" diyor; online ve tekrar sürümleri hakkında kural teyit edilmedi. (Hannover CS ve Stuttgart INFOTECH Parça 1B-A'da çözüldü.)
   - Şu an: Soru-Cevap `ielts-turu`.
-  - Nereden: ilgili programların dil/kabul sayfaları veya SSS'leri.
+  - Nereden: Freiburg CS dil/kabul sayfası veya SSS'si.
 - [ ] **KIT, Saarland, FAU, Goethe, TU Dresden, Freiburg, Tübingen, EMECS, CYBERSURE GRE satırları**
   - Neden: Soru-Cevap `gre-verbal` için uygulama kayıtlarından alındı, bu soru için yeniden açılmadı. Goethe'nin "üst %20–25" ifadesinin yaklaşık 167–168'e karşılığı benim hesabım.
   - Şu an: Soru-Cevap `gre-verbal` tablosu.

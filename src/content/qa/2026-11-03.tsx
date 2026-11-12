@@ -55,8 +55,8 @@ export const QA_2026_11_03: QaEntry[] = [
               <tr className="qa-group"><td colSpan={6}>Almanya: Verbal alt sınırı olanlar</td></tr>
               <tr>
                 <td><P k="mannheim/data-science">Mannheim Data Science</P></td>
-                <td>{maybe("Zorunlu")}. AB dışı vatandaşlara. GRE'si istenen adaylarda <b>seçim yalnızca Quant ve Verbal puanına</b> göre yapılıyor.</td>
-                <td className="num">≥ 162 (57.)</td><td className="num">≥ 151 (43.)</td><td>Şart yok</td><td><Src k="resmi" /></td>
+                <td>{maybe("Zorunlu")}. AB dışı vatandaşlara. Seçme yönetmeliğine göre puan yalnızca <b>0,75×Quant + 0,25×Verbal</b> ile hesaplanıyor; AW istenmiyor ve kullanılmıyor.</td>
+                <td className="num">≥ 162 (57.)</td><td className="num">≥ 151 (43.)</td><td>Kullanılmıyor</td><td><Src k="resmi" /></td>
               </tr>
               <tr>
                 <td><P k="rwth/computer-science">RWTH CS</P>, <P k="rwth/data-science">Data Science</P>, <P k="rwth/software-systems-engineering">SSE</P>, <P k="rwth/human-centred-intelligent-systems">HCIS</P></td>
@@ -130,11 +130,11 @@ export const QA_2026_11_03: QaEntry[] = [
       "ÖSYM/YÖK'ün resmi GRE–ALES eşdeğerlik tablosu bulunamadı. Bilgisayar mühendisliği (ALES SAY) için yalnızca Quant'ın kullanıldığı okul sayfalarından çıkarıldı.",
       "Verbal'ı boş bırakılmış (NS) bir raporu Türk okullarının kabul edip etmediği kontrol edilmedi.",
       "RWTH'nin yüzdeliği hangi ETS tablosuna göre okuduğu (sınav günündeki rapor mu, başvuru tarihindeki güncel tablo mu) sayfada yazmıyor. 168 ve 143, 2026-27 tablosundan benim hesabım.",
-      "Mannheim sayfası AW'den söz etmiyor; AW'nin sıralamada kullanılmadığı bu sessizlikten çıkarıldı.",
       "KIT, Saarland, FAU, Goethe, TU Dresden, Freiburg, Tübingen, EMECS ve CYBERSURE satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı. Goethe'nin 'üst %20–25' ifadesinin 167–168'e karşılığı benim hesabım.",
     ],
     sources: [
       { label: "Mannheim – Mannheim Master in Data Science, admission requirements", url: "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-data-science/" },
+      { label: "Mannheim Data Science – Auswahlsatzung 01-2025 (PDF)", url: "https://www.uni-mannheim.de/media/Einrichtungen/Dezernat_VI/Rektoratsnachrichten/2025/01-2025_vom_09._Januar_2025.pdf" },
       { label: "RWTH – Data Science, Application for Admission", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/master-data-science/application-for-admission/" },
       { label: "RWTH – Informatik M.Sc., Start ins Studium", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/informatik/start-ins-studium/" },
       { label: "RWTH – Software Systems Engineering, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/sse/application-for-admission/" },

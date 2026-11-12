@@ -108,7 +108,8 @@
         "english": {
           "ielts": 7,
           "toefl": 95,
-          "note": "IELTS 7.0, TOEFL iBT 95, UNIcert III veya CEFR C1. Program sayfalarında İngilizce eğitim belgesinin (MOI) kabul edildiği yazmıyor."
+          "moiAccepted": true,
+          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul)."
         },
         "portal": "TUCaN + ek formların posta/kurye ile gönderimi",
         "ects": {
@@ -124,9 +125,9 @@
           ],
           "note": "Teorik (otomata, biçimsel diller, karar verilebilirlik, mantık, modelleme ve anlambilim), uygulamalı (algoritmalar, işletim sistemleri, ağlar, güvenlik, derleyici, yazılım müh., paralel programlama) ve teknik bilgisayar bilimi (sayısal devreler) içeriği kontrol ediliyor. Belgelerden netleşmezse yazılı giriş sınavı; en fazla 30 CP eksik varsa ilk iki dönemde telafi dersi şartıyla kabul."
         },
-        "interview": "Giriş yetkinlikleri diploma ve Diploma Supplement'tan net anlaşılmazsa yazılı sınav.",
+        "interview": "Giriş yetkinlikleri (≥ 60 ECTS) diploma ve Diploma Supplement'tan net anlaşılmazsa kampüste 90 dakikalık Moodle yazılı giriş sınavı (Mart/Eylül). GRE (Verbal ≥ 155, Quant ≥ 165, AW ≥ 3,5; ETS 2249) veya GATE ≥ 750 sınavdan muaf tutar; aynı dönem içinde CS, AIM ve IT Security'den yalnız birine başvurulabilir.",
         "documents": [
-          "'Annex Computer Science' ve 'Annex Computer Science study courses' ekleri"
+          "'Annex Computer Science' ve 'Annex Computer Science study courses' ekleri + basılı başvuru paketi (Cover Sheet ile posta/kurye: 15 Temmuz / 15 Ocak)"
         ]
       },
       "notes": "Üç uzmanlıktan biri seçiliyor: Data Science & Engineering, Visual Computing, Distributed Computing. Kabul not yerine ders içeriğine bakıyor; raporda en güçlü hedef olarak geçiyordu.",
@@ -193,7 +194,8 @@
         "english": {
           "ielts": 7,
           "toefl": 95,
-          "note": "IELTS 7.0, TOEFL iBT 95, UNIcert III veya CEFR C1. Program sayfalarında İngilizce eğitim belgesinin (MOI) kabul edildiği yazmıyor."
+          "moiAccepted": true,
+          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul)."
         },
         "portal": "TUCaN + ek formların posta/kurye ile gönderimi",
         "ects": {
@@ -208,7 +210,11 @@
             }
           ],
           "note": "Teorik (otomata, biçimsel diller, karar verilebilirlik, mantık, modelleme ve anlambilim), uygulamalı (algoritmalar, işletim sistemleri, ağlar, güvenlik, derleyici, yazılım müh., paralel programlama) ve teknik bilgisayar bilimi (sayısal devreler) içeriği kontrol ediliyor. Belgelerden netleşmezse yazılı giriş sınavı; en fazla 30 CP eksik varsa ilk iki dönemde telafi dersi şartıyla kabul."
-        }
+        },
+        "interview": "Giriş yetkinlikleri (≥ 60 ECTS) belgelerden net anlaşılmazsa kampüste 90 dakikalık Moodle yazılı giriş sınavı (Mart/Eylül; AIM PO 2023 § 17a Abs. 4c Nr. 5 & başvuru rehberi). GRE (Verbal ≥ 155, Quant ≥ 165, AW ≥ 3,5; ETS 2249) veya GATE ≥ 750 sınavdan muaf tutar; aynı dönem içinde CS, AIM ve IT Security'den yalnız birine başvurulabilir.",
+        "documents": [
+          "Program ek formları (Annex) + basılı başvuru paketi (Cover Sheet ile posta/kurye: 15 Temmuz / 15 Ocak)"
+        ]
       },
       "notes": "Araştırma odaklı YZ programı: temeller, ileri modeller, YZ sistemleri ve uygulama alanları bloklarının hepsinden ders alınıyor; entegre projeler var.",
       "scholarships": [],
@@ -273,7 +279,8 @@
         "english": {
           "ielts": 7,
           "toefl": 95,
-          "note": "IELTS 7.0, TOEFL iBT 95, UNIcert III veya CEFR C1. Program sayfalarında İngilizce eğitim belgesinin (MOI) kabul edildiği yazmıyor."
+          "moiAccepted": true,
+          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul)."
         },
         "portal": "TUCaN + ek formların posta/kurye ile gönderimi",
         "ects": {
@@ -288,7 +295,11 @@
             }
           ],
           "note": "Teorik (otomata, biçimsel diller, karar verilebilirlik, mantık, modelleme ve anlambilim), uygulamalı (algoritmalar, işletim sistemleri, ağlar, güvenlik, derleyici, yazılım müh., paralel programlama) ve teknik bilgisayar bilimi (sayısal devreler) içeriği kontrol ediliyor. Belgelerden netleşmezse yazılı giriş sınavı; en fazla 30 CP eksik varsa ilk iki dönemde telafi dersi şartıyla kabul."
-        }
+        },
+        "interview": "Giriş yetkinlikleri (≥ 60 ECTS) belgelerden net anlaşılmazsa kampüste 90 dakikalık Moodle yazılı giriş sınavı (Mart/Eylül; IT Security PO 2024 § 17a Abs. 4c Nr. 5 & başvuru rehberi). GRE (Verbal ≥ 155, Quant ≥ 165, AW ≥ 3,5; ETS 2249) veya GATE ≥ 750 sınavdan muaf tutar; aynı dönem içinde CS, AIM ve IT Security'den yalnız birine başvurulabilir.",
+        "documents": [
+          "Program ek formları (Annex) + basılı başvuru paketi (Cover Sheet ile posta/kurye: 15 Temmuz / 15 Ocak)"
+        ]
       },
       "notes": "Kriptografi, sistem ve iletişim güvenliği, yazılım ve uygulama güvenliği seçmeli alanları. Ortak diploma seçenekleri var. Aynı içerikli Almanca 'IT-Sicherheit' programı ayrıdır.",
       "scholarships": [],
