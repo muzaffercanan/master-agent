@@ -23,6 +23,15 @@ function Em({ id, children }: { id: string; children: string }) {
   return <Link to={`/burs/erasmus-mundus/${id}`}>{children}</Link>;
 }
 
+/** Status words for the per-school table. */
+const req = <b className="qa-no">Gerekli</b>;
+const notReq = <b className="qa-yes">Gerekli değil</b>;
+const byProgram = <b className="qa-maybe">Programa göre</b>;
+const unclear = (t: string) => <b className="qa-maybe">{t}</b>;
+const must = <b className="qa-no">Zorunlu</b>;
+const mustNot = <b className="qa-yes">Zorunlu değil</b>;
+const unknown = <b className="qa-maybe">Bilinmiyor</b>;
+
 export const QA_2026_11_12: QaEntry[] = [
   {
     id: "toefl-ucretsiz-rapor",
@@ -46,76 +55,109 @@ export const QA_2026_11_12: QaEntry[] = [
           Asıl soru şu: Okul puanı ETS'den mi istiyor, yoksa senin yüklediğin sonuç belgesini mi kabul ediyor? Yüklenen belgeyi kabul eden okula rapor göndermenin bir faydası yok. Hakkı ETS raporu isteyen ya da ETS koduyla doğrulama yapan okullara ayır.
         </p>
 
-        <h3>Raporu kim istiyor, kim istemiyor?</h3>
+        <h3>Okul okul: TOEFL gerekli mi, ETS raporu zorunlu mu?</h3>
+        <p>
+          <b>TOEFL</b> sütunu: İngilizce okunmuş lisans yazısı (MOI) yetiyorsa "Gerekli değil". Türkiye'de bazı okullar TOEFL yerine YDS de alıyor; bunu şartlarda yazdım. <b>ETS raporu</b> sütunu: puanın ETS'den okula resmi olarak gönderilmesi şart mı? "Bilinmiyor" olanlarda programın sayfasına bu soru için bakılmadı. TOEFL gerekmeyen okullarda bu sütun boş.
+        </p>
+        <p>
+          Kaynak sütunu satırın en zayıf bilgisini gösteriyor. Türk okullarının ve rapor kurallarının çoğu bugün resmi sayfadan okundu; yurt dışındaki eşikler ve MOI kuralları atlasın daha önce resmi sayfalardan doldurulmuş kayıtlarından (<i>kayıt</i>).
+        </p>
         <div className="tbl-wrap">
           <table className="qa-table">
-            <thead><tr><th>Okul</th><th>Ne istiyor</th><th>ETS kodu</th><th>Kaynak</th></tr></thead>
+            <thead><tr><th>Okul</th><th>TOEFL</th><th>Şartlar</th><th>ETS raporu</th><th>Kaynak</th></tr></thead>
             <tbody>
-              <tr className="qa-group"><td colSpan={4}>Rapor gönder: kod var, okul ETS'ye bakıyor</td></tr>
-              <tr><td><U id="bilkent" /></td><td>Resmi puanların en geç kayıtta gelmiş olması gerekiyor; puansız da başvurulabiliyor. Bahar başvurusu 9 Kasım'da kapandı; bu rapor güz 2027-28 için işe yarar.</td><td className="num">0620</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="odtu" /></td><td>ETS'den rapor siparişi için kod veriyor ve sonucu ETS'nin çevrimiçi doğrulama sistemiyle kontrol ediyor. Raporun zorunlu olduğunu açıkça yazmıyor. MyBest kabul edilmiyor.</td><td className="num">0692</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="koc" /></td><td>Fen Bilimleri sayfası yöntemi yazmıyor. Koç'un başka sayfalarında öğrenci kopyasının geçersiz olduğu ve resmi raporun ETS'den gelmesi gerektiği yazıyor. İki ayrı kod geçiyor.</td><td className="num">0163 veya 0668</td><td><Src k="ozet" /></td></tr>
-              <tr><td><P k="rwth/data-science">RWTH</P></td><td>Eski bir RWTH rehberine göre asıl rapor ETS'den gelmeli. Dil belgesi başvuruda değil kayıtta isteniyor.</td><td className="num">8504</td><td><Src k="ozet" /></td></tr>
-              <tr className="qa-group"><td colSpan={4}>Kod isteğe bağlı</td></tr>
-              <tr><td><U id="polito" /></td><td>Kayıt sırasında C285 girersen puan okula geçer; girmezsen taranmış belgeyi yüklersin.</td><td className="num">C285</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="emai">EMAI</Em> (UPF)</td><td>UPF'nin genel belgesinde, puan doğrudan gönderilecekse kod 0208 yazıyor. EMAI'ye özgü değil.</td><td className="num">0208</td><td><Src k="ozet" /></td></tr>
-              <tr><td><Em id="smaccs">SMACCS</Em> (UMONS)</td><td>Atlas kaydında "TOEFL sonucu doğrudan UMONS'a" yazıyor. Ama bu program İngilizce lisans yazısını genelde kabul ediyor.</td><td className="num">C194</td><td><Src k="kayit" /></td></tr>
-              <tr className="qa-group"><td colSpan={4}>Rapor gönderme: belge yüklemek yetiyor</td></tr>
-              <tr><td><U id="sabanci" /></td><td>Puanı sisteme yazıp sonuç belgesini yüklüyorsun. Sayfada TOEFL kodu yok.</td><td>—</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="boun" /></td><td>Sonuç belgesini yüklüyorsun. Doğrudan gönderim yalnızca GRE (3205) ve GMAT (0796) için isteniyor.</td><td>—</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="itu" /></td><td>TOEFL'ın internet çıktısını ve ETS hesabındaki "view order" menüsündeki onay e-postasının görüntüsünü yüklüyorsun. Başvuruda dil belgesi zorunlu da değil (aşağıya bak).</td><td>—</td><td><Src k="resmi" /></td></tr>
-              <tr><td>uni-assist üzerinden başvurulan Alman okulları</td><td>uni-assist, TOEFL sonuç belgesini (Test Taker Score Report) çevrimiçi doğrulayabildiğini yazıyor. Belgeyi yüklemen yetiyor.</td><td>—</td><td><Src k="resmi" /></td></tr>
-              <tr><td>Diğerleri (Almanya, Avusturya, İtalya, diğer Erasmus Mundus)</td><td>Atlas kayıtlarında ETS kodu ya da "doğrudan gönderilmeli" şartı yok. Program program bakılmadı.</td><td>—</td><td><Src k="yok" /></td></tr>
+              <tr className="qa-group"><td colSpan={5}>Türkiye</td></tr>
+              <tr><td><U id="odtu" /></td><td>{req}</td><td>TOEFL iBT 79 (EPE 65 karşılığı); PTE ya da ODTÜ'nün EPE sınavı da olur. YDS, IELTS ve İngilizce lisans geçmiyor. Türkiye'de devlet üniversitesi binasında alınmış olmalı; Home Edition ve MyBest kabul edilmiyor. 2 yıl geçerli.</td><td>{unclear("Yazmıyor")} Kod <b>0692</b>. ODTÜ sonucu ETS'nin sisteminden doğruluyor; raporun zorunlu olduğu yazmıyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="bilkent" /></td><td>{req}</td><td>TOEFL iBT 87 / 4,5, IELTS Academic 6,5 (her bölüm 5,5) ya da Bilkent'in PAE sınavı (C). Home Edition ve MyBest kabul edilmiyor. Devlet üniversitesi binası şartı yalnızca doktorada. Bahar başvurusu 9 Kasım'da kapandı.</td><td>{must} Kod <b>0620</b>. Puansız başvurulabiliyor; resmi puanlar en geç kayıtta gelmeli.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="boun" /></td><td>{req}</td><td>TOEFL iBT genel 4,5 ve her bölüm 4,5 (eski ölçekte 79); IELTS Academic 6,5 ve yazma 6,5 ya da BUEPT. Yazma düşükse YADYOK'un TWE sınavı. Home Edition ve IELTS Online kabul edilmiyor.</td><td>{mustNot} Sonuç belgesi yükleniyor. Doğrudan gönderim yalnızca GRE (3205) ve GMAT (0796) için.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="koc" /></td><td>{req}</td><td>TOEFL iBT 4 (21 Ocak 2026 öncesi 80) ya da YDS/e-YDS/YÖKDİL 80. Türkiye'de devlet üniversitesi binasında alınmış olmalı; Home Edition kabul edilmiyor. ALES 75 / GRE 155.</td><td>{must} Kod <b>0163 veya 0668</b>; Koç'un diğer sayfalarına göre öğrenci kopyası geçersiz. Fen Bilimleri sayfası yöntemi yazmıyor.</td><td><Src k="ozet" /></td></tr>
+              <tr><td><U id="sabanci" /></td><td>{req}</td><td>Tezli: TOEFL 80, YDS/YÖKDİL 67, PTE 69. Tezsiz: TOEFL 78, YDS 65. IELTS kabul edilmiyor. Best Score ve Home Edition yok; özel test merkezleri ve vakıf üniversiteleri kabul edilmiyor. Belgesizsen başvurudan sonra yapılan ELAE sınavına girebilirsin.</td><td>{mustNot} Puan sisteme yazılıyor, sonuç belgesi yükleniyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="itu" /></td><td>{req}</td><td>Bilgisayar programlarında TOEFL iBT 78 (yeni ölçekte 4) ya da YDS 65. Başvuruda zorunlu değil; ama İngilizce programda belge vermeden ders alınamıyor. Home Edition yok; sınav devlet üniversitesindeki merkezde olmalı.</td><td>{mustNot} Sonucun internet çıktısı ve ETS hesabındaki "view order" onay e-postasının görüntüsü yükleniyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="gsu" /></td><td>{req}</td><td><P k="gsu/bilgisayar-muhendisligi">Bilgisayar Müh.</P> (Türkçe program): TOEFL 84, YDS 70 ya da DALF C1.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="hacettepe" /></td><td>{byProgram}</td><td><P k="hacettepe/bilgisayar-muhendisligi">Bilgisayar Müh.</P>: TOEFL 84 ya da YDS 70. <P k="hacettepe/yapay-zeka">Yapay Zekâ</P> ve <P k="hacettepe/sistem-muhendisligi">Sistem Müh.</P>: YDS 55. <P k="hacettepe/bilgisayar-animasyonu-ve-oyun-teknolojileri">Animasyon ve Oyun</P>: YDS 60. <P k="hacettepe/saglik-bilisimi">Sağlık Bilişimi</P>: YDS 70. Dil şartı yok: <P k="hacettepe/yazilim-muhendisligi">Yazılım Müh.</P>, <P k="hacettepe/veri-ve-bilgi-muhendisligi">Veri ve Bilgi Müh.</P>, <P k="hacettepe/bilgi-guvenligi">Bilgi Güvenliği</P>, <P k="hacettepe/bilisim-sistemleri-bilgi-yonetimi">Bilişim Sistemleri</P>, <P k="hacettepe/istatistik-veri-bilimi">İstatistik–Veri Bilimi</P>, <P k="hacettepe/egitim-teknolojisi-bilisim-ve-fikri-mulkiyet-huk">Eğitim Teknolojisi</P>.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="tobb" /></td><td>{req}</td><td>YDS, e-YDS, YÖKDİL ya da TOBB ETÜ sınavı: tam ve %50 burs için 75, proje bursu 65, ücretli 60. TOEFL yalnızca iBT, ÖSYM eşdeğeriyle. IELTS kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="ozu" /></td><td>{notReq}</td><td>Bir yükseköğretim kurumunun İngilizce programından son 2 yıl içinde mezun olan yüksek lisans adayı muaf. Temmuz 2026 mezunusun; 2028 yazına kadar geçerli.</td><td>—</td><td><Src k="kayit" /></td></tr>
+
+              <tr className="qa-group"><td colSpan={5}>Almanya</td></tr>
+              <tr><td><P k="bochum/computer-science">Bochum CS</P></td><td>{req}</td><td>C1: TOEFL 100, IELTS 7. Muafiyet yalnızca İngilizce konuşulan ülkelerde okunan lisanslar için.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="bonn" /></td><td>{req}</td><td><P k="bonn/computer-science">CS</P>, <P k="bonn/artificial-intelligence">AI</P>, <P k="bonn/cyber-security">Cyber Security</P>: C1; TOEFL 95 (yeni ölçekte 5), IELTS 7, PTE 76. Lisansın İngilizce olduğunu gösteren yazı yetmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="fau" /></td><td>{byProgram}</td><td><P k="fau/artificial-intelligence">AI</P>: gerekmez, üniversite yazısı yetiyor. <P k="fau/data-science">Data Science</P>: belge istenmiyor, sınav öneriliyor. <P k="fau/international-information-systems">IIS</P>: TOEFL 100 / IELTS 7; MOI'den söz edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="frankfurt-uas" /></td><td>{unclear("Belirsiz")}</td><td>B2, kayıtta isteniyor; sınav ve puan yazmıyor.</td><td>{mustNot} Başvuru uni-assist üzerinden; uni-assist TOEFL belgesini çevrimiçi doğruluyor.</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="freiburg/computer-science">Freiburg CS</P></td><td>{req}</td><td>C1: TOEFL 95, IELTS 7, PTE 76. Üniversitenin İngilizce eğitim yazısı sayılmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="fu-berlin/data-science">FU Berlin DS</P></td><td>{unclear("Büyük ihtimalle")}</td><td>C1; bölüm TOEFL 95 / IELTS 7 öneriyor. MOI'den söz edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P></td><td>{notReq}</td><td>En az bir yıl İngilizce üniversite eğitimi resmi yazıyla yetiyor. Sınav yolu: TOEFL 93, IELTS 7.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="hannover/computer-science">Hannover CS</P></td><td>{req}</td><td>İngilizce yolu C1: IELTS 7, TOEFL yeni ölçekte 5. Lisans yazısı yerine sınav belgesi isteniyor. Almanca C1 yolu da var.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="heidelberg" /></td><td>{byProgram}</td><td><P k="heidelberg/mmlds">MMLDS</P>: gerekmez (İngilizce lisans yeter); sınav yolu TOEFL 72. <P k="heidelberg/data-and-computer-science">DCS</P> ve <P k="heidelberg/scientific-computing">Scientific Computing</P>: TOEFL 90 / IELTS 6,5; MOI durumu belirsiz.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="hu-berlin/statistics">HU Berlin Statistics</P></td><td>{unclear("Belirsiz")}</td><td>İngilizce en az B1; sınav yazmıyor.</td><td>{mustNot} Başvuru uni-assist üzerinden.</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="kiel/quantitative-finance">Kiel QF</P></td><td>{notReq}</td><td>İngilizce lisans yetiyor. Sınav yolu: TOEFL 79, IELTS 6,5.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="kit" /></td><td>{notReq}</td><td><P k="kit/computer-science">CS</P>, <P k="kit/computational-and-data-science">CDS</P>: lisans yalnızca İngilizceyse ve bu Diploma Supplement, transkript ya da diplomada yazıyorsa sınav gerekmiyor. Sınav yolu: TOEFL 90, IELTS 6,5.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="konstanz/mathematical-finance">Konstanz</P></td><td>{notReq}</td><td>Tamamen İngilizce lisans yetiyor. Sınav yolu: TOEFL 4,5, IELTS 6.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="lmu/statistics-and-data-science">LMU</P></td><td>{notReq}</td><td>B2; lisansın İngilizce öğretildiğini gösteren resmi yazı yetiyor.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="mannheim" /></td><td>{notReq}</td><td><P k="mannheim/data-science">Data Science</P>, <P k="mannheim/business-informatics">Business Informatics</P>, <P k="mannheim/social-data-science">Social Data Science</P>: derslerin en az %50'si İngilizce olan lisans yetiyor. Sınav yolu: TOEFL 72, IELTS 6.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="passau/computer-science">Passau CS</P></td><td>{notReq}</td><td>Tamamen İngilizce lisans yetiyor. Sınav yolu: TOEFL 72, IELTS 5,5.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="rptu/actuarial-and-financial-mathematics">RPTU</P></td><td>{notReq}</td><td>Derslerin İngilizce verildiğini gösteren belge yetiyor. Sınav yolu: TOEFL 80, IELTS 6.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="rwth" /></td><td>{byProgram}</td><td><P k="rwth/data-science">Data Science</P>, <P k="rwth/software-systems-engineering">SSE</P>, <P k="rwth/media-informatics">Media Informatics</P>, <P k="rwth/human-centred-intelligent-systems">HCIS</P>: gerekli; TOEFL 90 / 4,5, IELTS 6; MyBest yok; belge kayıtta. <P k="rwth/computer-science">Informatik</P>: B2 ve ayrıca Almanca; belirsiz.</td><td>{must} Kod <b>8504</b>; eski bir RWTH rehberine göre asıl rapor ETS'den gelmeli.</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="saarland/computer-science">Saarland CS</P></td><td>{req}</td><td>C1: TOEFL 95, IELTS 7, PTE 76. MOI kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="stuttgart" /></td><td>{byProgram}</td><td><P k="stuttgart/infotech">INFOTECH</P>: gerekli; TOEFL 95, IELTS 7; belge başvuruda verilmeli. <P k="stuttgart/computer-science">CS</P>: C1, belirsiz. <P k="stuttgart/artificial-intelligence-and-data-science">AI & DS</P> Almanca, İngilizce istemiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="th-deggendorf/artificial-intelligence-and-data-science">TH Deggendorf</P></td><td>{unclear("Belirsiz")}</td><td>B2; sınav ve puan yazmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="tu-berlin" /></td><td>{req}</td><td><P k="tu-berlin/computer-science">CS</P>, <P k="tu-berlin/information-systems-management">ISM</P>: TOEFL 86 / 4,5, IELTS 6,5. Türkiye'deki İngilizce lisans sayılmıyor; MyBest yok; belge başvuruda hazır olmalı.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="tu-braunschweig/data-science">TU Braunschweig DS</P></td><td>{unclear("Talep üzerine")}</td><td>Son 3 yılda tamamen İngilizce, en az 2 yıllık programı bitirenler isterse muaf tutulabilir; otomatik değil. Sınav yolu: TOEFL 95 (bölüm puanlarıyla), IELTS 6,5.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="tu-darmstadt" /></td><td>{unclear("Büyük ihtimalle")}</td><td><P k="tu-darmstadt/computer-science">CS</P>, <P k="tu-darmstadt/artificial-intelligence-and-machine-learning">AIML</P>, <P k="tu-darmstadt/it-security">IT Security</P>: TOEFL 95, IELTS 7. MOI'den söz edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="tu-dresden" /></td><td>{byProgram}</td><td><P k="tu-dresden/computer-science">CS</P>: gerekli; TOEFL 100 ve her bölüm 20 (yeni ölçekte 5, bölümler 4), IELTS 7; Türkiye'deki İngilizce lisans sayılmıyor. <P k="tu-dresden/computational-modeling-and-simulation">CMS</P>: B2, belirsiz.</td><td>{mustNot} Başvuru uni-assist üzerinden; TOEFL belgesini uni-assist çevrimiçi doğruluyor.</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="tuebingen/machine-learning">Tübingen ML</P></td><td>{req}</td><td>TOEFL 100 (yeni ölçekte 5), IELTS 7. MOI kabul edilmiyor; sertifika son günden sonra eklenemiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="tum" /></td><td>{unclear("Bakılmadı")}</td><td>Kayıtta dil şartı yok; TUM'u ücret yüzünden elediğin için araştırılmadı.</td><td>—</td><td><Src k="yok" /></td></tr>
+              <tr><td><P k="ulm/finance">Ulm Finance</P></td><td>{notReq}</td><td>İngilizce lisans yetiyor. Sınav yolu: TOEFL 72, IELTS 5,5.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="wuerzburg/computer-science">Würzburg CS</P></td><td>{notReq}</td><td>Tamamen İngilizce lisansı gösteren MOI belgesi yetiyor. Sınav yolu: C1 (eşik yazmıyor).</td><td>—</td><td><Src k="kayit" /></td></tr>
+
+              <tr className="qa-group"><td colSpan={5}>Avusturya</td></tr>
+              <tr><td><U id="tuwien" /></td><td>{req}</td><td><P k="tuwien/data-science">Data Science</P>, <P k="tuwien/logic-and-artificial-intelligence">Logic and AI</P>: TOEFL 87 / 4,5, IELTS 6,5. Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="jku/artificial-intelligence">JKU AI</P></td><td>{req}</td><td>TOEFL 88 ve her bölüm 22 (yeni ölçekte 4,5), Home Edition dahil; IELTS 6,5. Belge 2 yıldan yeni olmalı.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="wu/quantitative-finance">WU QF</P></td><td>{req}</td><td>C1: TOEFL 100 / 5, IELTS 7. MyBest kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+
+              <tr className="qa-group"><td colSpan={5}>İtalya</td></tr>
+              <tr><td><U id="padova" /></td><td>{req}</td><td>CS ve CE: TOEFL 86 / 4,5, IELTS 6. Türkiye'deki İngilizce lisans muaf tutmuyor. Belge 31 Temmuz 2027'ye kadar yüklenebilir.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="pisa/computer-science">Pisa CS</P></td><td>{req}</td><td>Dört becerinin hepsinde B2 sertifikası; puan eşiği ve MOI yazmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="polimi" /></td><td>{notReq}</td><td>Derslerin en az %75'inin İngilizce olduğunu gösteren resmi belge yetiyor. <b>Ama Türk adaydan GNO 3,00 isteniyor.</b> Sınav yolu: TOEFL 78 / 4,5, IELTS 6.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="polito" /></td><td>{req}</td><td>Üç program: B2 (IELTS 5,5 karşılığı). Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{mustNot} Kayıtta C285 girersen puan okula geçer; girmezsen taranmış belgeyi yüklersin.</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="sapienza" /></td><td>{req}</td><td>Beş program: TOEFL 80 (Home Edition dahil), IELTS 5,5. Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="trento" /></td><td>{notReq}</td><td>Lisansın İngilizce verildiğini gösteren üniversite yazısı yetiyor.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><U id="unibo" /></td><td>{byProgram}</td><td><P k="unibo/artificial-intelligence">AI</P>: gerekli; TOEFL 80, IELTS 5,5; belge 3 yıldan eski olmamalı; MOI yazısı kabul edilmiyor. <P k="unibo/quantitative-finance">QF</P>: gerekmez, tamamen İngilizce lisans yetiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+
+              <tr className="qa-group"><td colSpan={5}>Erasmus Mundus</td></tr>
+              <tr><td><Em id="emai">EMAI</Em></td><td>{req}</td><td>TOEFL 90 ve her bölüm 22, IELTS 6,5 (her bölüm 6,5). Home Edition kabul edilmiyor.</td><td>{unknown} UPF'nin genel belgesinde kod 0208.</td><td><Src k="ozet" /></td></tr>
+              <tr><td><Em id="ediss">EDISS</Em></td><td>{req}</td><td>TOEFL 93 / 4,5 (bölümler 4), IELTS 6,5. Home Edition kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="cybersure">CYBERSURE</Em></td><td>{req}</td><td>TOEFL 92 / her bölüm 4,5, IELTS 6,5. Home Edition 2027'de kabul.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="aiss">AISS</Em></td><td>{req}</td><td>TOEFL 92 / 4 (her bölüm 4), IELTS 6,5.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="codas">CoDaS</Em></td><td>{req}</td><td>TOEFL 92 / 4,5 (yazma 4), IELTS 6,5. Home Edition kabul.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="imlex">IMLEX</Em></td><td>{req}</td><td>TOEFL 92 / 4,5, IELTS 6,5. Home Edition ve MyBest kabul.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="imaging">Imaging</Em></td><td>{req}</td><td>TOEFL 78, IELTS 6. Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="emecs">EMECS</Em></td><td>{req}</td><td>TOEFL 95, IELTS 6,5 (her bölüm 6). MOI yetmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="multicom">MULTICOM</Em></td><td>{req}</td><td>TOEFL 105, IELTS 7,5. Home Edition kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="deai">DEAI</Em></td><td>{notReq}</td><td>Üniversite yazısı kabul, ama sınav belgesi tercih ediliyor. Sınav yolu: TOEFL 72, IELTS 5,5.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="mir">MIR</Em></td><td>{notReq}</td><td>Tamamen İngilizce lisans için üniversite yazısı (mezuniyet 3 yıldan yeniyse). Sınav yolu: TOEFL 90.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="ifros">IFROS</Em></td><td>{notReq}</td><td>Lisans %100 İngilizceyse resmi yazı yetiyor. Sınav yolu: TOEFL 72; Home Edition yok.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="maths-disc">MATHS-DISC</Em></td><td>{notReq}</td><td>İngilizce lisans için resmi yazı yetiyor. Sınav yolu: TOEFL 80.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="cde">CDE</Em></td><td>{notReq}</td><td>En az dört dönem İngilizce okunmuş program için kurum yazısı yetiyor.</td><td>—</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="smaccs">SMACCS</Em></td><td>{notReq}</td><td>İngilizce okunmuş derece için üniversite yazısı "genelde" kabul. Sınav yolu: TOEFL 90, IELTS 6,5.</td><td>{must} TOEFL verirsen sonuç doğrudan UMONS'a gitmeli, kod <b>C194</b>.</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="neurodata">NeuroData</Em></td><td>{unclear("Belirsiz")}</td><td>Bir sayfa İngilizce okunmuş dereceyi muaf sayıyor, başvuru sayfası sınavı zorunlu yazıyor. Sınav yolu: TOEFL 85, IELTS 6,5.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="cybermacs">CyberMACS</Em></td><td>{unclear("Belirsiz")}</td><td>Dil kuralı atlasta kayıtlı değil.</td><td>{unknown}</td><td><Src k="yok" /></td></tr>
+              <tr><td><Em id="cyberus">CYBERUS</Em></td><td>{unclear("Belirsiz")}</td><td>2025'te dil belgesi mülakattan sonra, seçilenlerden isteniyordu. TOEFL 72, IELTS 5,5.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
             </tbody>
           </table>
         </div>
+        <p>
+          Kısacası TOEFL, Türkiye'de Özyeğin dışında her okulda (bazılarında yerine YDS), yurt dışında ise İngilizce lisansı saymayan 40'tan fazla programda gerekiyor. ETS raporunu açıkça isteyen yerler Bilkent, Koç, RWTH ve TOEFL verirsen SMACCS; ODTÜ kodla doğruluyor.
+        </p>
 
         <h3>Önerim: 4 rapor</h3>
         <ol>
           <li><b>ODTÜ, 0692.</b> İngilizce lisansı saymıyor, YDS ve IELTS'i almıyor; yalnızca TOEFL, PTE ya da ODTÜ'nün kendi sınavı EPE geçiyor. Bahar başvurusu Aralık'ta bekleniyor.</li>
           <li><b>Bilkent, 0620.</b> Resmi puanı açıkça ETS'den istiyor. Bahara yetişmedi ama güz 2027 başvurusunda aynı puan geçerli olacak; şimdi gönderirsen 25 $ ödemezsin.</li>
-          <li><b>Koç</b> (5 Aralık bahar son günü), başvurmayı düşünüyorsan. ETS hesabında okulu <b>adıyla ara</b>; listede çıkan kaydın lisansüstü (Graduate School of Sciences and Engineering) olup olmadığına bak. Emin olamazsan Cuma'ya kadar Koç Fen Bilimleri Enstitüsü'ne sor ya da bu hakkı başka okula ver.</li>
-          <li><b>RWTH, 8504</b>, Almanya'da RWTH'nin İngilizce programlarından birini (Data Science, SSE, Media Informatics, HCIS) düşünüyorsan. Bunlar İngilizce lisansı genelde kabul etmiyor. Yoksa dördüncü hakkı PoliTo (C285) ya da EMAI'ye (UPF 0208) ver.</li>
+          <li><b>Koç</b> (5 Aralık bahar son günü), başvurmayı düşünüyorsan. ETS hesabında okulu <b>adıyla ara</b>; listede çıkan kaydın lisansüstü (Graduate School of Sciences and Engineering) olup olmadığına bak. Emin olamazsan Koç Fen Bilimleri Enstitüsü'ne sor ya da bu hakkı başka okula ver.</li>
+          <li><b>RWTH, 8504</b>, Almanya'da RWTH'nin İngilizce programlarından birini (Data Science, SSE, Media Informatics, HCIS) düşünüyorsan. Yoksa dördüncü hakkı PoliTo (C285) ya da EMAI'ye (UPF 0208) ver.</li>
         </ol>
         <p>
-          Sabancı, Boğaziçi, İTÜ, Özyeğin, TOBB ETÜ ve uni-assist kullanan Alman okullarına ücretsiz hak harcama: yüklediğin belgeyle yetiniyorlar ya da hiç istemiyorlar. Hakkı boş bırakmak da bir seçenek; sonradan gereken her okul için 25 $ ödersin.
-        </p>
-
-        <h3>TOEFL nerede gerekli: tam liste</h3>
-        <p>
-          "Gerekli" demek İngilizce lisans yazısının (MOI) yetmediği anlamına geliyor. Türkiye'de bazı okullar TOEFL yerine YDS de alıyor; o sütunda belirttim. Liste atlastaki kayıtlardan çıktı; satırlar daha önceki cevaplarda resmi sayfalardan okunmuştu, bugün yalnızca Türk okulları yeniden açıldı.
-        </p>
-        <div className="tbl-wrap">
-          <table className="qa-table">
-            <thead><tr><th>Durum</th><th>Programlar</th></tr></thead>
-            <tbody>
-              <tr className="qa-group"><td colSpan={2}>Türkiye</td></tr>
-              <tr><td><b className="qa-no">TOEFL gerekli</b> (YDS de olmaz)</td><td><U id="odtu" /> (TOEFL 79, PTE ya da ODTÜ'nün EPE sınavı) · <U id="bilkent" /> (TOEFL 87 / 4,5, IELTS 6,5 ya da Bilkent'in PAE sınavı) · <U id="boun" /> (TOEFL 4,5 ve her bölüm 4,5, IELTS 6,5 ya da BUEPT)</td></tr>
-              <tr><td><b className="qa-no">Sınav gerekli</b>, YDS de olur</td><td><U id="koc" /> (TOEFL 4 / 80 ya da YDS 80) · <U id="sabanci" /> (tezli TOEFL 80 / YDS 67; tezsiz 78 / 65) · <U id="itu" /> (TOEFL 78 ya da YDS 65; başvuruda zorunlu değil, ama İngilizce programda belge vermeden ders alınamıyor) · <P k="gsu/bilgisayar-muhendisligi">GSÜ Bilgisayar Müh.</P> (TOEFL 84 ya da YDS 70) · <U id="tobb" /> (YDS 75, TOEFL ÖSYM eşdeğeriyle) · <P k="hacettepe/bilgisayar-muhendisligi">Hacettepe Bilgisayar Müh.</P> (TOEFL 84 ya da YDS 70), <P k="hacettepe/yapay-zeka">Yapay Zekâ</P> ve <P k="hacettepe/sistem-muhendisligi">Sistem Müh.</P> (YDS 55), <P k="hacettepe/bilgisayar-animasyonu-ve-oyun-teknolojileri">Animasyon ve Oyun</P> (YDS 60), <P k="hacettepe/saglik-bilisimi">Sağlık Bilişimi</P> (YDS 70)</td></tr>
-              <tr><td><b className="qa-yes">Gerekmiyor</b></td><td><U id="ozu" /> (İngilizce lisans mezuniyetten sonraki 2 yıl muaf) · Hacettepe Bilişim Enstitüsü'nün dil şartı aranmayan programları: <P k="hacettepe/yazilim-muhendisligi">Yazılım Müh.</P>, <P k="hacettepe/veri-ve-bilgi-muhendisligi">Veri ve Bilgi Müh.</P>, <P k="hacettepe/bilgi-guvenligi">Bilgi Güvenliği</P>, <P k="hacettepe/bilisim-sistemleri-bilgi-yonetimi">Bilişim Sistemleri</P>, <P k="hacettepe/istatistik-veri-bilimi">İstatistik–Veri Bilimi</P></td></tr>
-
-              <tr className="qa-group"><td colSpan={2}>Almanya</td></tr>
-              <tr><td><b className="qa-no">TOEFL gerekli</b> (İngilizce lisans sayılmıyor)</td><td><P k="tu-berlin/computer-science">TU Berlin CS</P> ve <P k="tu-berlin/information-systems-management">ISM</P> (86) · <P k="bonn/computer-science">Bonn CS</P>, <P k="bonn/artificial-intelligence">AI</P>, <P k="bonn/cyber-security">Cyber Security</P> (95) · <P k="freiburg/computer-science">Freiburg CS</P> (95) · <P k="saarland/computer-science">Saarland CS</P> (95) · <P k="stuttgart/infotech">Stuttgart INFOTECH</P> (95) · <P k="bochum/computer-science">Bochum CS</P> (100) · <P k="tu-dresden/computer-science">TU Dresden CS</P> (100) · <P k="tuebingen/machine-learning">Tübingen ML</P> (100) · <P k="hannover/computer-science">Hannover CS</P> (yeni ölçekte 5) · <P k="rwth/data-science">RWTH Data Science</P>, <P k="rwth/software-systems-engineering">SSE</P>, <P k="rwth/media-informatics">Media Informatics</P>, <P k="rwth/human-centred-intelligent-systems">HCIS</P> (90)</td></tr>
-              <tr><td><b className="qa-maybe">Büyük ihtimalle gerekli</b> (MOI'den hiç söz edilmiyor)</td><td><P k="tu-darmstadt/computer-science">TU Darmstadt CS</P>, <P k="tu-darmstadt/artificial-intelligence-and-machine-learning">AIML</P>, <P k="tu-darmstadt/it-security">IT Security</P> (95) · <P k="fau/international-information-systems">FAU IIS</P> (100) · <P k="fu-berlin/data-science">FU Berlin Data Science</P> (95, öneri) · <P k="heidelberg/data-and-computer-science">Heidelberg DCS</P> ve <P k="heidelberg/scientific-computing">Scientific Computing</P> (90)</td></tr>
-              <tr><td><b className="qa-yes">Gerekmiyor</b> (İngilizce lisans yazısı yetiyor)</td><td><P k="kit/computer-science">KIT CS</P> ve <P k="kit/computational-and-data-science">CDS</P> · <P k="lmu/statistics-and-data-science">LMU Statistics and DS</P> · <P k="passau/computer-science">Passau CS</P> · <P k="wuerzburg/computer-science">Würzburg CS</P> · <P k="fau/artificial-intelligence">FAU AI</P> ve <P k="fau/data-science">Data Science</P> · <P k="heidelberg/mmlds">Heidelberg MMLDS</P> · <P k="mannheim/data-science">Mannheim Data Science</P>, <P k="mannheim/business-informatics">Business Informatics</P>, <P k="mannheim/social-data-science">Social Data Science</P> (derslerin en az %50'si İngilizce) · <P k="goethe/quantitative-finance-msq">Goethe MSQ</P> · <P k="kiel/quantitative-finance">Kiel QF</P> · <P k="konstanz/mathematical-finance">Konstanz</P> · <P k="rptu/actuarial-and-financial-mathematics">RPTU</P> · <P k="ulm/finance">Ulm Finance</P> · <P k="tu-braunschweig/data-science">TU Braunschweig DS</P> (talep edersen, otomatik değil)</td></tr>
-              <tr><td><b className="qa-maybe">Belirsiz</b> (yalnızca düzey yazıyor)</td><td><P k="rwth/computer-science">RWTH Informatik</P> (B2; ayrıca Almanca) · <P k="stuttgart/computer-science">Stuttgart CS</P> (C1) · <P k="th-deggendorf/artificial-intelligence-and-data-science">TH Deggendorf</P> (B2) · <P k="tu-dresden/computational-modeling-and-simulation">TU Dresden CMS</P> (B2) · <P k="frankfurt-uas/general-informatics">Frankfurt UAS</P> (B2, kayıtta) · <P k="hu-berlin/statistics">HU Berlin Statistics</P> (B1). <P k="stuttgart/artificial-intelligence-and-data-science">Stuttgart AI & DS</P> Almanca, İngilizce istemiyor.</td></tr>
-
-              <tr className="qa-group"><td colSpan={2}>Avusturya</td></tr>
-              <tr><td><b className="qa-no">TOEFL gerekli</b></td><td><P k="tuwien/data-science">TU Wien Data Science</P> ve <P k="tuwien/logic-and-artificial-intelligence">Logic and AI</P> (87 / 4,5) · <P k="jku/artificial-intelligence">JKU AI</P> (88 / 4,5) · <P k="wu/quantitative-finance">WU QF</P> (100 / 5)</td></tr>
-
-              <tr className="qa-group"><td colSpan={2}>İtalya</td></tr>
-              <tr><td><b className="qa-no">TOEFL gerekli</b></td><td><U id="padova" /> (86 / 4,5) · <U id="sapienza" /> (80; beş program) · <U id="polito" /> (B2; üç program) · <P k="unibo/artificial-intelligence">UniBo AI</P> (80) · <P k="pisa/computer-science">Pisa CS</P> (B2 sertifikası; MOI'den söz edilmiyor)</td></tr>
-              <tr><td><b className="qa-yes">Gerekmiyor</b></td><td><U id="trento" /> (üniversite yazısı yeterli) · <P k="unibo/quantitative-finance">UniBo QF</P> · <P k="polimi/computer-science-and-engineering">PoliMi CSE</P> ve <P k="polimi/mathematical-engineering">Mathematical Eng.</P> (derslerin %75'i İngilizce; ama Türk adaydan GNO 3,00 istiyor)</td></tr>
-
-              <tr className="qa-group"><td colSpan={2}>Erasmus Mundus</td></tr>
-              <tr><td><b className="qa-no">TOEFL gerekli</b></td><td><Em id="emai">EMAI</Em> (90, her bölüm 22) · <Em id="ediss">EDISS</Em> (93 / 4,5) · <Em id="cybersure">CYBERSURE</Em> · <Em id="aiss">AISS</Em> · <Em id="codas">CoDaS</Em> · <Em id="imlex">IMLEX</Em> (92) · <Em id="imaging">Imaging</Em> (78) · <Em id="emecs">EMECS</Em> (95) · <Em id="multicom">MULTICOM</Em> (105)</td></tr>
-              <tr><td><b className="qa-yes">Gerekmiyor</b></td><td><Em id="deai">DEAI</Em> · <Em id="mir">MIR</Em> · <Em id="ifros">IFROS</Em> · <Em id="maths-disc">MATHS-DISC</Em> · <Em id="cde">CDE</Em> · <Em id="smaccs">SMACCS</Em> ("genelde") · <Em id="neurodata">NeuroData</Em> (sayfalar çelişiyor). DEAI ve SMACCS yine de sınav belgesini tercih ettiğini yazıyor.</td></tr>
-              <tr><td><b className="qa-maybe">Belirsiz</b></td><td><Em id="cybermacs">CyberMACS</Em> (kural kayıtlı değil) · <Em id="cyberus">CYBERUS</Em> (2025'te belge mülakattan sonra isteniyordu)</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Kısacası TOEFL, Türkiye'de Özyeğin dışında her okulda (ya da yerine YDS), yurt dışında ise hedeflerinin yarısından fazlasında gerekiyor. Sınav senin için kesinlikle boşa değil.
+          Sabancı, Boğaziçi, İTÜ, Özyeğin ve uni-assist üzerinden başvurulan Alman okullarına ücretsiz hak harcama: yüklediğin belgeyle yetiniyorlar ya da hiç istemiyorlar. Hakkı boş bırakmak da bir seçenek; sonradan gereken her okul için 25 $ ödersin.
         </p>
 
         <h3>Sınavdan önce iki kontrol</h3>
