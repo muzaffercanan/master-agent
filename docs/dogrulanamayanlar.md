@@ -14,6 +14,33 @@ Resmi kaynaktan teyit edilemeyen her bilgi burada durur; sonra birlikte doğrula
 
 ---
 
+## 12 Kasım 2026: TOEFL ücretsiz skor raporları (Soru-Cevap `toefl-ucretsiz-rapor`)
+
+- [ ] **Koç'un TOEFL kodu (0163 mü 0668 mi) ve ETS raporu şartı**
+  - Neden: Fen Bilimleri Enstitüsü şart sayfası kod ve gönderim yöntemi yazmıyor; iki kod ve "öğrenci kopyası geçersiz" ifadesi Koç sayfalarının arama özetinden.
+  - Şu an: Soru-Cevap rapor tablosunda `özet`; `koc.json` → `english.note` iki kodu da anıyor.
+  - Nereden: Koç Fen Bilimleri Enstitüsü (e-posta) veya ETS hesabında okul adıyla arama.
+- [ ] **ODTÜ'nün lisansüstü başvuruda ETS raporunu zorunlu tutup tutmadığı**
+  - Neden: YDYO TOEFL sayfası yalnızca kodu (0692) ve ETS çevrimiçi doğrulamasını yazıyor.
+  - Şu an: `odtu.json` notları ve Soru-Cevap "kod var, ETS'ye bakıyor".
+  - Nereden: ODTÜ bahar 2026-27 lisansüstü ilanı (Aralık).
+- [ ] **RWTH: kod 8504 ve "asıl rapor ETS'den gelmeli"**
+  - Neden: eski bir RWTH rehberinin ve Bonn b-it SSS'sinin arama özeti; Bonn sayfası 404 verdi, RWTH'nin güncel dil sayfası kod yazmıyor.
+  - Şu an: Soru-Cevap rapor tablosu, `özet`.
+  - Nereden: RWTH International Office → language requirements / enrolment.
+- [ ] **UPF (EMAI) kodu 0208**
+  - Neden: UPF'nin genel bir belgesi, arama özeti; EMAI'ye özgü değil.
+  - Şu an: Soru-Cevap rapor tablosu, `özet`.
+  - Nereden: EMAI SSS veya başvuru portalı.
+- [ ] **Yurt dışı programların ETS raporu isteyip istemediği**
+  - Neden: TU Wien, JKU, WU, Padova, Sapienza, UniBo, Pisa, TU Dresden, Tübingen ve EMAI dışındaki Erasmus Mundus programlarının sayfalarına bu soru için bakılmadı.
+  - Şu an: Soru-Cevap "Diğerleri" satırı, `doğrulanamadı`.
+  - Nereden: her programın başvuru sayfası ("official score report", "ETS code").
+- [ ] **Hacettepe, GSÜ ve TOBB ETÜ'nün TOEFL belgesini nasıl istediği**
+  - Neden: bu soru için sayfaları açılmadı.
+  - Şu an: liste tablosunda yalnızca eşikler (atlas kaydı).
+  - Nereden: ilgili enstitülerin bahar 2026-27 ilanları.
+
 ## 11 Kasım 2026: ABD'de doğrudan doktora ve bloke hesapsız yollar (Soru-Cevap `abd-dogrudan-doktora`, `bloke-hesapsiz-yollar`)
 
 - [ ] **Son iki yıl not ortalaması (2,30–2,59)**
