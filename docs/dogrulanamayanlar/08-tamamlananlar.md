@@ -1,0 +1,72 @@
+# Tamamlananlar arşivi (`[x]`)
+
+Daha önce resmi kaynaklardan doğrulanıp kapatılan maddeler. Arayüzde "Doğrulanmış olanları da göster" işaretlendiğinde listelenir.
+
+## 10–13 Kasım 2026: Önceki kapananların temizliği (Parça 0)
+
+- [x] **Bonn dönem ücreti**
+  - 10 Kasım 2026'da `bonn.json` → `costs.semesterFee` = `363,07 €` olarak işlendi (226,80 € Deutschlandsemesterticket + 115 € Studierendenwerk dahil, 2026/27 kışı). (`dogrulanamayanlar.md` içindeki 24 Ekim satırı 13 Kasım 2026'da kapatıldı.)
+- [x] **RWTH İngilizce sınav puanları (DAAD örneği IELTS 5,5)**
+  - 5 Kasım 2026'da RWTH resmi dil şartları belgesi (§ 3 Abs. 9 ÜPO) okundu; `rwth.json` → Data Science ve SSE için `IELTS 6,0` / `TOEFL 90` işlendi. Tablodan satırı okunamayan Media Informatics ve HCIS ise `01-almanya.md` altında ayrıca izleniyor. (13 Kasım 2026'da kapatıldı.)
+- [x] **Heidelberg Data and Computer Science'ın 2024 sonrası seçim ölçütleri**
+  - 28 Ekim 2026'da 20 Mart 2024 tarihli seçme yönetmeliği okundu (`heidelberg.json`: GNO ≤ 2,3, 56 CP bilgisayar + 16 CP matematik, kişisel beyan, 8 dk mülakat). Yalnızca Eylül 2024 sonrası yönetmelikteki İngilizce listesi ayrıca `01-almanya.md` içinde açık tutuluyor. (13 Kasım 2026'da kapatıldı.)
+
+## 5–10 Kasım 2026: Transkript, finans/quant ve İtalya
+
+- [x] **Transkriptteki "Kredi" sütununun AKTS olduğu**
+  - 5 Kasım 2026: kullanıcı Özyeğin kredilerinin AKTS olduğunu teyit etti (resmi belgeyle değil, kendi bilgisiyle). AKTS kabul edildi.
+  - Neden: transkript birimi yazmıyor. Özyeğin'in kendi PDF'leri yalnızca CS 201, CS 202 ve CS 440 için aynı sayıyı (6) AKTS olarak veriyor; toplamın 240 olması da uyumlu. Diğer dersler tek tek teyit edilmedi.
+  - Nereden: Özyeğin Bilgisayar Mühendisliği müfredat sayfası veya öğrenci işlerinden İngilizce transkript / Diploma Supplement (AKTS'yi açıkça yazar).
+- [x] **Kiel Quantitative Finance: kabul şartı ve başvuru yolu**
+  - 5 Kasım 2026: program sayfası ve FPO §6 okundu. İngilizce; not ≤ 2,5; 35 ECTS iktisat + nicel temel, bunun en az 20'si nicel. Yurt dışı lisansla uni-assist; kış 1 Nisan – 31 Mayıs, yaz 1 Ekim – 30 Kasım. DAAD'daki 15 Ocak tarihi resmi sayfayla çelişiyor; erken tarih (30 Kasım) yazıldı.
+- [x] **Kiel dönem katkı payı**
+  - 10 Kasım 2026: AStA Kiel'in Semesterbeitrag sayfası okundu. 2026/27 kışı 403 € (226,80 € bilet + 89 € Studierendenwerk + 60 € idari + 22,10 € öğrenci birliği + 3,20 € + 1,90 €). `kiel.json` → `costs.semesterFee`.
+- [x] **Ulm M.Sc. Finance: AB dışı ücret ve kabul şartı**
+  - 5 Kasım 2026: Zulassungssatzung ve kabul ofisi sayfası okundu. Yalnızca kış, yasal son gün 15 Mart; uni-assist; TOEFL 72 / IELTS 5,5, İngilizce lisans muaf; CS lisansı "genelde uygun". AB dışı 1.500 €/dönem Baden-Württemberg kuralı (ülke dosyasında `kesin`).
+- [x] **Ulm toplam dönem katkı payı**
+  - 10 Kasım 2026: üniversitenin ücret sayfası okundu. 2027 yazı için 192 € (80 € idari + 92 € Studierendenwerk + 20 € öğrenci birliği). `ulm.json` → `costs.semesterFee`.
+- [x] **Konstanz M.Sc. Mathematical Finance: dil ve kabul şartı**
+  - 5 Kasım 2026: program sayfası okundu. Dersler hocaya göre Almanca veya İngilizce; not ≤ 3,0; matematik (50,5 ECTS) ve iktisat/finans (50 ECTS) denkliği; matematik telafisi gerekirse Almanca belgesi şart. Yaz 25 Kasım – 15 Mart, kış 7 Mayıs – 15 Eylül. Türkiye Lizbon Sözleşmesi'ne 2007'den beri taraf (Avrupa Konseyi tablosu: imza 01.12.2004, onay 08.01.2007, yürürlük 01.03.2007), bu yüzden GRE gerekmiyor.
+- [x] **HU Berlin M.Sc. Statistics: öğretim dili ve finans uzmanlığı**
+  - 5 Kasım 2026: stat.de okundu. Almanca B1 ve İngilizce B1 zorunlu; derslerin çoğu İngilizce, Stochastik I Almanca. NC: 2024/25'te birleşik not 1,88'den iyi olmalıydı. Yalnızca kış girişi.
+- [x] **FIM (Finance & Information Management): GMAT, ücret, yer**
+  - 5 Kasım 2026: TUM program ve başvuru sayfası okundu. Kabul ve kayıt TUM'da, eğitim Münih'te; AB dışı 6.000 €/dönem (2027/28 kışından itibaren bu kademe 6.800 €). GMAT Türkiye diploması için isteğe bağlı; GRE kabul edilmiyor. Bireysel yazı örneği şart. Atlasa `tum.json` altına eklendi.
+- [x] **WU Wien Quantitative Finance, PoliMi Mathematical Engineering, UniBo Quantitative Finance**
+  - 5 Kasım 2026: üçü de resmi sayfalardan okundu ve atlasa eklendi.
+
+## 30 Ekim – 4 Kasım 2026: İtalya, Rankingler ve Erasmus Mundus
+
+- [x] **Sapienza – Computer Science MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: 2026/27 şart belgesi (PDF), uluslararası kabul sayfası ve Art. 38 ücret sayfası okundu. Asgari not 75/100, 90 ECTS alan şartı, IELTS 5,5 / TOEFL 80, MOI kabul yok; AB dışı ön seçim son günü 2026/27'de 15 Mayıs; Türkiye için yabancı gelir ücreti 700 €/yıl. `sapienza.json` güncellendi; ECSAI, AI and Robotics, Data Science ve Cybersecurity eklendi.
+- [x] **PoliTo – Computer Engineering MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: "Applicants with a non-Italian qualification" sayfası, 2026/27 programa göre şartlar PDF'i ve ücret yönetmeliği okundu. IELTS 5,5, ders tanımları zorunlu, GRE isteğe bağlı ama değerli; 2026/27'de iki çağrı (13 Şubat ve 20 Nisan 2026, uzatılmış); Türkiye ücreti 1.544 €/yıl (her şey dahil). Eski bağlantı 404 veriyordu, düzeltildi. Cybersecurity Engineering ve Data Science and Engineering eklendi.
+- [x] **Padova – Computer Science MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: apply.unipd.it program sayfası, ülkeye göre giriş şartları PDF'i, İngilizce sertifika listesi ve 2026/27 ücret bildirimi okundu. 2027/28 1. tur 15 Kasım 2026, 2. tur 1 Mart 2027; Türkiye asgari GNO 2,7/4; IELTS 6,0 / TOEFL 86; AB dışı sabit ücret 2.990 €. Eski bağlantı ana sayfaya yönleniyordu, düzeltildi. Computer Engineering eklendi.
+- [x] **UniPi (Pisa) – Computer Science MSc şartları, son günleri, ücreti, İngilizce oranı**
+  - 4 Kasım 2026: bölümün AB dışı çağrısı (2026/27), yönetmelik özeti ve ücret sayfaları okundu. Program tamamen İngilizce; 2026/27 AB dışı son gün 5 Şubat 2026; 30 € başvuru ücreti; Türkiye ücreti 1.160 €/yıl. Eski bağlantı 404 veriyordu, düzeltildi.
+- [x] **UniTn (Trento) – Artificial Intelligence Systems MSc şartları, son günleri, ücreti**
+  - 4 Kasım 2026: kullanıcı uygulama içi tarayıcıda doğrulamayı geçince AIS'in AB dışı kabul sayfası ve 2026/27 DISI çağrısının İngilizce nezaket çevirisi (16 sayfa) okundu. Son gün 4 Mart 2026, 60 yer (20'si EIT), 30 € başvuru + 100 € onay ücreti, asgari not yok (100 puanlık değerlendirme, 50 ve üstü kabul), MOI yazısı kabul, ücret puana göre 0 / 1.000 / 3.000 / 6.500 / 10.000 €, 70 puan üstüne burs. `trento.json` dolduruldu, Computer Science eklendi. Bağlayıcı metin İtalyanca; yalnızca İngilizce çeviri okundu.
+- [x] **QS CS 2026 sıralarının doğrulanması**
+  - 4 Kasım 2026: QS'nin kendi sitesi uygulama içi tarayıcıda İtalya filtresiyle açıldı. Tablodaki değerler yanlıştı: doğrusu PoliMi =58, Sapienza 72, UniBo =95, PoliTo =124, Pisa =144, Trento ve Padova 201–250, UniMi 251–300, Federico II 401–450, Calabria 351–400. `rankings/it.json` düzeltildi.
+- [x] **PoliTo THE CS 2026 sırası**
+  - 4 Kasım 2026: THE'nin veri dosyasında (1.165 kurum) PoliTo yok; sırasız. Aynı dosya diğer İtalyan değerlerini de düzeltti: PoliMi 101–125 (=80 değil), Sapienza 126–150, Trento 201–250, Pisa 251–300, Federico II 301–400, Calabria 401–500. Şanghay sütununda da UniBo (201–300), PoliTo (151–200) ve Calabria (101–150) düzeltildi; kaynak bağlantısı (`RS0210`) 404 veriyordu, `AS0210` yapıldı.
+- [x] **PoliMi program şartları**
+  - 30 Ekim ve 4 Kasım 2026: şart, dil, son gün ve program sayfaları uygulama içi tarayıcıda okundu; GNO 3,00, IELTS 6,0, iki çağrı resmi.
+- [x] **İtalya ve Avusturya (IELTS muafiyeti, 30 Ekim 2026)**
+  - UniBo AI: program sayfası MOI'yi açıkça kabul etmiyor; IELTS 5,5 / TOEFL 80. Veri güncellendi.
+  - JKU AI: İngilizce lisans yalnızca listedeki ülkelerde okunduysa sayılıyor; IELTS 6,5 / TOEFL 4,5 (sayfa özetleyiciyle okundu, detaylar `03-italya-ve-avusturya.md` içinde).
+  - PoliMi CSE: IELTS 6,0 ve TOEFL 78 / 4,5 resmi dil şartları sayfasından okundu.
+- [x] **CDE (Copernicus Master in Digital Earth): dil ve GRE şartı**
+  - 2 Kasım 2026: uygunluk sayfası açıldı. İngilizce: B2 veya C1 düzeyinde, iki yıldan yeni bir sınav ya da en az dört dönem İngilizce okunmuş program için kurum yazısı. GRE geçmiyor. (Çağrı belgesindeki puanlar `02-burslar-ve-rankingler.md` içinde.)
+- [x] **EMECS: dil ve GRE şartı**
+  - 2 Kasım 2026: sayfa açıldı. IELTS 6,5 (her bölüm ≥ 6), TOEFL iBT yaklaşık 95; İngilizce eğitim belgesi yetmez. GRE önerilir, zorunlu değil. Program 2025 ve 2026'da öğrenci almadı.
+- [x] **EMAI'de GRE yok**
+  - 2 Kasım 2026: UPF'nin EMAI başvuru sayfasındaki zorunlu ve isteğe bağlı belge listelerinde GRE yok.
+- [x] **IFROS asgari dil puanları**
+  - 2 Kasım 2026: IFROS SSS'si: B2; IELTS 6,5, TOEFL iBT "72–94", Cambridge FCE; TOEFL Home Edition ve Duolingo kabul edilmiyor; %100 İngilizce lisans için üniversite yazısı yeterli.
+- [x] **AISS: Tallinn Üniversitesi'nin genel dil kuralı programa da uygulanıyor mu?**
+  - 2 Kasım 2026: AISS'in kendi başvuru sayfası aynı kuralı yazıyor: muafiyet yalnızca ABD, Kanada, Avustralya, Yeni Zelanda, BK, İsviçre ve AB/AEA'da tamamen İngilizce eğitim için.
+- [x] **EMAI: "her bölüm 6,5" şartı**
+  - 30 Ekim 2026'da UPF'nin yüksek lisans kabul sayfasındaki EMAI bölümünden doğrulandı (IELTS Academic 6,5, her bölüm 6,5; TOEFL iBT 90, her bölüm 22; Home Edition kabul edilmiyor).
+- [x] **DEAI, EMAI, MULTICOM, MIR, IFROS, CDE, SMACCs ve MATHS-DISC'in 2027 tarihleri (kısmen)**
+  - 2 Kasım 2026: DEAI (burs turu 20 Ekim 2026 – 11 Ocak 2027), EMAI (yalnızca kendi finansmanı, 25 Kasım 2026 – 5 Haziran 2027), MULTICOM (1 Kasım 2026 – 12 Şubat 2027), CDE (2 Kasım 2026 – 22 Ocak 2027) ve SMACCs (burs turu 1 Şubat 2027) yayımlanmış, işlendi. MIR, IFROS ve MATHS-DISC `02` / `06` altında açık.

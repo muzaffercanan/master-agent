@@ -1,0 +1,97 @@
+# Parça 3: İtalya ve Avusturya
+
+Resmi İtalya ve Avusturya üniversite sayfaları (tarayıcı gereken PoliMi/PoliTo/Sapienza dahil), DSU bölge bandoları, İtalyan yasaları (Normattiva) ve Avusturya mevzuatı/göç sayfalarından doğrulanabilecek maddeler.
+
+## Parça 3: İtalya açıkları
+
+- [ ] **PoliMi Mathematical Engineering: 2026/27 kabul şartları**
+  - Neden: okunan yönetmelik 2025/26 tarihli; 2026/27'den itibaren yeni sistemin (DM 96/2023) yönetmeliği geçerli ve o metin okunmadı. 60 ECTS matematik + 25 ECTS mühendislik şartı eski metinden.
+  - Şu an: `polimi.json` → `mathematical-engineering.requirements.ects`.
+  - Nereden: PoliMi program sayfası → "Programme Educational Regulations" (2026/27).
+- [ ] **PoliMi: ders tanımı (syllabus) isteyip istemediği**
+  - Neden: 28 Ekim mülakat/ek yük taramasında belgeler listesinde ders tanımı kontrol edilmedi.
+  - Şu an: `polimi.json` → `requirements.documents` içinde ders tanımı yazmıyor.
+  - Nereden: PoliMi International Admissions / Apply belgeleri listesi (tarayıcıyla).
+- [ ] **PoliMi erteleme şartları ve Cenova'nın 45 gün kuralı**
+  - Neden: PoliMi sayfasında yalnızca "2026/27 talepleri kapandı" yazıyor; Cenova (UniGe) arama özetinden.
+  - Şu an: Soru-Cevap `kabul-erteleme`.
+  - Nereden: PoliMi International Admissions; unige.it.
+- [ ] **PoliTo: 2026/27 ve 2027/28 ülke ücret tablosu**
+  - Neden: okunan yönetmelik 2025/26'dan itibaren kayıt olanlar için (Türkiye 1.544 €); 2026/27 için yeni tablo olup olmadığı görülmedi. Ücret sayfası (`tuition-fee-from-25-26`) bot isteğine 403 verdi.
+  - Şu an: `polito.json` → 1.383 € + 140 € bölge vergisi.
+  - Nereden: polito.it → Right to education and tuition fees (tarayıcıyla).
+- [ ] **PoliTo TOPoliTO bursu: seçim ölçütleri ve 2027/28 son günü**
+  - Neden: burs sayfası yalnızca "yılda 8.000 € brüt" diyor; çağrı metni bağlantısı sayfada bulunamadı. GRE'nin belirleyici olduğu bilgisi yalnızca üçüncü taraf sitelerde.
+  - Şu an: `polito.json` → `scholarships` (`tahmin`).
+  - Nereden: polito.it/en/education/international-students/financial-aid.
+- [ ] **UniBo Quantitative Finance: azami öğrenim ücreti**
+  - Neden: çağrı yalnızca "programa göre değişen azami tutar" diyor, QF'nin tutarı bulunamadı. (2027/28 tarihleri `06-tarih-bekleyenler.md` içinde.)
+  - Şu an: `unibo.json` → `quantitative-finance.costs`.
+  - Nereden: unibo.it/tuitionfees tablosu.
+- [ ] **UniBo International Talents @Unibo bursu 2026/27 ve 2027/28**
+  - Neden: resmi sayfa (2025/26) artık 404 veriyor; 2025/26'da 30 burs, GRE ile seçim, 30 yaş sınırı, son gün 30 Mayıs 2025 (arama özeti). Tutar özetlerde 4.500 € ile 6.500 € arasında çelişkili.
+  - Şu an: `unibo.json` → `fundingSummary`.
+  - Nereden: bandi.unibo.it; unibo.it → Study grants and subsidies.
+- [ ] **UniBo "birinci yıl yüksek lisans başarı muafiyeti"**
+  - Neden: ücret sayfası bu muafiyeti sayıyor ama koşulları okunmadı; yabancı diplomalılara açık olup olmadığı bilinmiyor.
+  - Şu an: veride yok.
+  - Nereden: unibo.it → Merit-based incentives.
+- [ ] **Sapienza Computer Science: mülakat**
+  - Neden: 2026/27 şart belgesi CS için mülakat yazmıyor; "bazı adaylara görüşme" bilgisi yalnızca arama özetinde. Program sayfası (`corsidilaurea.uniroma1.it`) zaman aşımına düştü.
+  - Şu an: `sapienza.json` → `computer-science.requirements.interview`.
+  - Nereden: corsidilaurea.uniroma1.it'teki CS çağrısı (Apply → Requirements).
+- [ ] **Sapienza: ön seçimde program bazında istenen ek belgeler**
+  - Neden: sayfa "çoğu program şunları ister" diye genel liste veriyor; program bazında ek belge listesi okunmadı.
+  - Şu an: `sapienza.json` → `requirements.documents`.
+  - Nereden: MoveIn platformu (sapienza.gomovein.com) veya ilgili program çağrıları.
+- [ ] **Pisa: İngilizce asgari puanları ve MOI**
+  - Neden: bölüm sayfası yalnızca "B2 sertifikası" diyor; puan tablosu ve MOI kuralı okunmadı.
+  - Şu an: `pisa.json` → `requirements.english.note`.
+  - Nereden: Pisa CLI sayfası, applymscenglish.unipi.it.
+- [ ] **Bölgesel DSU tutarları (Lombardia dışı)**
+  - Neden: ER.GO, DiSCo, DSU Toscana, EDISU ve ESU bando'ları okunmadı.
+  - Şu an: `dsu-italy.json` yalnızca PoliMi tutarlarını veriyor.
+  - Nereden: bölge kurumlarının 2026/27 bando'ları.
+- [ ] **İtalya: öğrenci izniyle çalışma sınırı (haftada 20 saat, yılda 1.040 saat)**
+  - Neden: INPS belgesi `curl` ile HTML döndü, Çalışma Müfettişliği (INL) notu indirilemedi; yalnızca arama özeti ve ikincil siteler.
+  - Şu an: Soru-Cevap `master-asistanlik`, "Ülke ülke master öğrencisi işleri" tablosu (`özet`).
+  - Nereden: INL notu 24.05.2022 n. 1074; D.P.R. 394/1999 md. 14/4 (normattiva.it).
+- [ ] **İtalya: PoliMi dışındaki okulların öğrenci işi (collaborazioni) ücretleri**
+  - Neden: `master-asistanlik` sorusu için yalnızca PoliMi 2026/27 ilanı okundu.
+  - Şu an: cevapta yalnızca PoliMi örneği var.
+  - Nereden: UniBo, PoliTo, Padova, Sapienza, Pisa, Trento "collaborazioni studentesche / 150 ore" ilanları.
+
+## Parça 3: Avusturya açıkları
+
+- [ ] **WU kabul depozitosu tutarı**
+  - Neden: son günler sayfası depozitoyu anıyor ama tutarı yazmıyor.
+  - Şu an: `wu.json` → `costs.note`.
+  - Nereden: WU "Application guide" sayfası/PDF'i.
+- [ ] **JKU Artificial Intelligence: 2027 yazı yabancı diploma son günü, genel şartlar ve TOEFL/IELTS bölüm eşikleri**
+  - Neden: jku.at uygulama içi tarayıcıda açılmıyor; register-to-enroll içeriğini betikle yüklüyor (`curl` ile boş geldi), genel kayıt 7 Ocak – 31 Mart 2027 görünse de üçüncü taraflar 31 Ekim / 30 Kasım 2026 diyor; dil bölüm eşikleri (eski 88/22, yeni 4,5/konuşma ≥ 4, IELTS 6,5) WebFetch özetinden. (28 Ekim, 30 Ekim, 5 Kasım ve 10 Kasım kayıtları birleştirildi.)
+  - Şu an: `jku.json` → yaz 2027 turu `2026-10-31` (`tahmin`) ve dil eşikleri; Soru-Cevap `bolum-esikleri`, `toefl-mi`.
+  - Nereden: jku.at → Language Proficiency in English, register-to-enroll (tarayıcı veya admission@jku.at).
+- [ ] **ISTA doktora maaşı ve iş sözleşmesi**
+  - Neden: resmi başvuru sayfası maaşı yazmıyor; iş sözleşmesi bilgisi üçüncü taraf ilanlardan.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` / `bloke-hesapsiz-yollar` içinde yalnızca "tam fonlu" yazıyor.
+  - Nereden: phd.ista.ac.at, ISTA resmi iş ilanları.
+- [ ] **Avusturya kefalet beyanı (`Haftungserklärung`): Almanya'da yaşayan kefil ve onay yeri**
+  - Neden: OeAD "AB'de yaşayan biri" diyor, oesterreich.gv.at ikamet şartı yazmıyor; belgenin Almanya'daki Avusturya temsilciliğinde onaylatılıp onaylatılamayacağı ve gereken gelir bulunamadı.
+  - Şu an: Soru-Cevap `bloke-hesapsiz-yollar`, "Babanın Almanya'daki geliri".
+  - Nereden: migration.gv.at; Viyana MA 35; BMI Haftungserklärung formu.
+- [ ] **Avusturya: üniversitedeki öğrenci işi için AMS çalışma izni gerekir mi?**
+  - Neden: OeAD genel olarak haftada 20 saate kadar izin gerektiğini yazıyor; AuslBG'deki bilim/araştırma istisnasının öğrenci çalışanlarını kapsayıp kapsamadığı incelenmedi.
+  - Şu an: Soru-Cevap `master-asistanlik` "işveren AMS'ten izin alıyor" diyor.
+  - Nereden: AuslBG § 1 Abs. 2 (ris.bka.gv.at), TU Wien personel birimi.
+- [ ] **Avusturya: oturum izni uzatılırken geçim kanıtı yeniden isteniyor mu?**
+  - Neden: OeAD sayfasının uzatma bölümü para şartını yazmıyor.
+  - Şu an: Soru-Cevap `master-asistanlik` yalnızca ilk başvuru için iş gelirinin kabul edildiğini yazıyor.
+  - Nereden: Viyana MA 35 / oesterreich.gv.at uzatma sayfası.
+- [ ] **Avusturya: `studentische Mitarbeiter` ücreti (haftada 10 saat 689,80 €)**
+  - Neden: tutar toplu sözleşmenin § 49 Abs. 5 kuralından (IIIa'nın yarısı) ve Innsbruck Tıp Üniversitesi 2026 tablosundan hesaplandı; açık bir TU Wien ilanı okunamadı (ilanlar kapalıydı).
+  - Şu an: Soru-Cevap `master-asistanlik` tablosunda `resmi` (sözleşme metni + tablo).
+  - Nereden: jobs.tuwien.ac.at → açık "Studentische Mitarbeiter_in" ilanı.
+- [ ] **Avusturya: 12 aylık arama süresinde çalışma hakkı**
+  - Neden: `migration.gv.at` sayfasında yazmıyor.
+  - Şu an: Soru-Cevap `erasmus-mundus-sonrasi-is`.
+  - Nereden: migration.gv.at / AMS iş arama vizesi koşulları.

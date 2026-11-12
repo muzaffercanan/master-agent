@@ -1,0 +1,80 @@
+# Tarih, ilan ve portal açılışı bekleyenler
+
+Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı için şu an web'den doğrulanamayan maddeler. Duyuru/tarih geldikçe kontrol edilir.
+
+## Tarih bekleyenler: Türkiye (Bahar 2026–27)
+
+- [ ] **ODTÜ, Hacettepe ve Galatasaray bahar 2026-27 başvuru tarihleri; Boğaziçi Bilgisayar Müh. bahar kontenjanı**
+  - Neden: 10 Kasım 2026'da ODTÜ FBE/Enformatik, Hacettepe FBE/Bilişim ve GSÜ FBE duyurularında bahar ilanı henüz yoktu; Boğaziçi bahar penceresi (`14–21 Aralık`) kesin ama bölüm kontenjanları henüz ilan edilmedi. (10 Kasım ve Genel kayıtları birleştirildi.)
+  - Şu an: ODTÜ 24 Kasım – 19 Aralık 2026 ve Hacettepe 4–25 Ocak 2027 `tahmin` (geçen yılın takvimi); GSÜ'de tur yok (`unknown`); `boun.json` → `bilgisayar-muhendisligi` bahar `unknown`.
+  - Nereden: enstitü duyuruları (Kasım sonu – Aralık 2026).
+- [ ] **İTÜ: SİS kontenjan sayfaları, Bilgisayar dışı dil eşikleri ve bahar 2026-27 referans kuralı**
+  - Neden: `sis.itu.edu.tr/onkayitlar` 28 Ekim ve 10 Kasım'da bağlantı kurmadı; bahar 2026-27 ilan sayfası (202720) 404 veriyor ve 30 Kasım'da açılıyor. (28 Ekim, 10 Kasım ve 11 Kasım kayıtları birleştirildi.)
+  - Şu an: `itu.json` → sekiz programda sayısal İngilizce şartı yok, üç bilgisayar programında YDS 65 / TOEFL 78; `admissionsSummary` ve Soru-Cevap `referans-cok-basvuru` güz ilanını yazıyor.
+  - Nereden: 30 Kasım 2026'da başvuru açılınca İTÜ ÖİDB bahar ilanı ve SİS tabloları.
+- [ ] **Hacettepe Bilgisayar Mühendisliği: bahar 2026-27 ölçütleri**
+  - Neden: işlenen eşikler (GNO 2,8; ALES 60; YDS 70 / TOEFL 84) 2026-27 güz koşullar belgesinden; bahar belgesi henüz yok.
+  - Şu an: `hacettepe.json` → `bilgisayar-muhendisligi.requirements`.
+  - Nereden: Hacettepe FBE başvuru işlemleri sayfası, bahar ilanı.
+
+## Tarih bekleyenler: Almanya (2027/28 ilanları, portallar ve yasa)
+
+- [ ] **Almanya: 2027 bloke hesap tutarı**
+  - Neden: BAföG reformu 12 Ağustos 2026'da kabineden geçti (kira payı 1 Nisan 2027'de 440 €, temel ihtiyaç kış 2027/28'de 503 €), Meclis'te; yasa çıkmadı. ≈ 1.052 € ve ≈ 1.080 €/ay benim hesabım (sigorta payları değişmez varsayımıyla).
+  - Şu an: `de.json` → `proofOfFunds.note`, Soru-Cevap `master-asistanlik`; uygulamada tutar hâlâ 992 €/ay (2026 için doğru).
+  - Nereden: BAföG değişiklik yasasının Federal Resmî Gazete'deki metni; Auswärtiges Amt / digital.diplo.de tutar sayfası.
+- [ ] **Bonn ve FU Berlin 2027/28 kışı başvuru tarihleri**
+  - Neden: Bonn bölüm sayfası "daha sonra duyurulacak" diyor (10 Kasım 2026); FU Berlin 2027/28 kış ilanı henüz yayımlanmadı. (24 Ekim ve 10 Kasım kayıtları birleştirildi.)
+  - Şu an: `bonn.json` → üç programda kış 2027-28 turu boş (`tahmin`); `fu-berlin.json` → `2027-04-20` kaydırılmış `tahmin`.
+  - Nereden: informatik.uni-bonn.de → Deadlines at a glance; fu-berlin.de → Application deadlines.
+- [ ] **HU Statistics 2027/28 başvuru tarihleri**
+  - Neden: 2026/27 penceresi (18 Mayıs – 14 Haziran) bir yıl kaydırıldı (`tahmin`).
+  - Şu an: `hu-berlin.json` → `statistics.intakes`.
+  - Nereden: HU "Termine & Fristen" sayfası (Mart–Nisan 2027).
+- [ ] **Ulm M.Sc. Finance: başvuru açılış günü**
+  - Neden: kabul ofisi 4 Şubat, program sayfası "1 Şubat'tan itibaren bekleniyor" diyor.
+  - Şu an: `ulm.json` → kış turu açılışı `2027-02-04`.
+  - Nereden: Şubat 2027'de başvuru portalı.
+- [ ] **Heidelberg MMLDS: 2027 için program sayfasının kendi tarih satırı**
+  - Neden: sayfa henüz 2026/27'yi gösteriyor; 2027-28 tarihleri yönetmelik ve merkezi tablodan alındı.
+  - Şu an: `heidelberg.json` → `mathematics-of-machine-learning-and-data-science.intakes`.
+  - Nereden: MMLDS program sayfası.
+- [ ] **KIT başvuru portalındaki yükleme alanları**
+  - Neden: portal 1 Aralık 2026'da açılıyor. Liste KIT'in genel başvuru sayfası ve SSS'sinden.
+  - Şu an: Soru-Cevap `karlsruhe-belgeler` belge tablosu genel sayfalara dayanıyor.
+  - Nereden: portal açılınca (1 Aralık 2026) yükleme adımları.
+- [ ] **KIT: portalın lise belgesini (HZB) yüksek lisansta zorunlu tutup tutmadığı**
+  - Neden: bilgi yalnızca İnşaat Mühendisliği bölümünün portal rehberinden ("HZB yoksa MZB yükle"); portal açılmadı.
+  - Şu an: Soru-Cevap `karlsruhe-belge-gecerlilik` "çıkarsa yüklersin" diyor.
+  - Nereden: portal açılınca (1 Aralık 2026).
+
+## Tarih bekleyenler: İtalya, Erasmus Mundus ve genel tahminler
+
+- [ ] **2027/28 başvuru tarihleri (UniBo AI, UniBo QF, PoliTo, Pisa, Sapienza)**
+  - Neden: 2027/28 çağrıları 10 Kasım 2026 itibarıyla henüz yayımlanmadı (Sapienza 403); 2026/27 takvimi bir yıl kaydırıldı. (4, 5 ve 10 Kasım kayıtları birleştirildi.)
+  - Şu an: ilgili okul JSON'larında `tahmin` (UniBo AI: 27 Kasım – 14 Ocak / 25 Şubat / 9 Nisan; PoliTo: 19 Aralık – 29 Ocak ve 2 Nisan 2027; Pisa: 5 Şubat 2027; Sapienza: 22 Aralık 2026 – 15 Mayıs 2027).
+  - Nereden: UniBo AI "How to enrol" PDF'i; PoliTo "Applicants with a non-Italian qualification"; didattica.di.unipi.it; uniroma1.it (tarayıcıyla).
+- [ ] **PoliMi: Şubat 2028 girişi ve CSE**
+  - Neden: resmi sayfa mühendislikte Şubat girişi olduğunu yazıyor ama Şubat 2028 çağrısı yok; CSE'nin Şubat'ta alıp almadığı yazmıyor.
+  - Şu an: `polimi.json` → bahar 2027-28 `unknown`.
+  - Nereden: PoliMi deadlines sayfası (Mayıs 2027 civarı).
+- [ ] **Padova ücreti: 2.990 € mü 2.950 € mü**
+  - Neden: 2026/27 ücret bildirimi B grubu için 2.990 € yazıyor; apply.unipd.it'teki 2027/28 CS ve Computer Engineering sayfaları 2.950 € yazıyor. 2027/28 bildirimi yayımlanmadı.
+  - Şu an: `padova.json` → 2.990 € ve not.
+  - Nereden: Padova 2027/28 ücret bildirimi (genelde Temmuz'da).
+- [ ] **MAECI 2026/27 uygun ülke listesinde Türkiye ve 2027/28 çağrısı**
+  - Neden: Study in Italy portalı çağrı kapandığı için listeyi göstermiyor; Marmara Üniversitesi duyurusu Türk öğrencilerin dahil olduğunu yazıyor (ikincil). (26 Ekim ve 4 Kasım kayıtları birleştirildi.)
+  - Şu an: `maeci.json` → `turkish: conditional`; `it.json` → MAECI kaydı `tahmin`.
+  - Nereden: 2027/28 çağrısı yayımlanınca studyinitaly.esteri.it; İtalya'nın Ankara Büyükelçiliği.
+- [ ] **Erasmus Mundus: 2027 tarihi olmayan altı program (IFROS, CYBERUS, EMECS, MIR, MATHS-DISC, CyberMACS)**
+  - Neden: 10 Kasım 2026'da siteler okundu. IFROS "2027–2029 başvuruları henüz açılmadı" diyor; CYBERUS 2026'da alımı durdurdu, 2027'de başka adla döneceğini yazıyor; EMECS son olarak 2024/25 tarihini gösteriyor; MIR, MATHS-DISC ve CyberMACS sayfalarında 2027 tarihi yok.
+  - Şu an: `erasmus-mundus.json` → bu programlarda `calls` boş.
+  - Nereden: program siteleri, Kasım sonu – Aralık 2026.
+- [ ] **CYBERUS: 2027 programının adı, içeriği, tarihleri, bursları ve şartları**
+  - Neden: site 2026'da alım yapılmadığını, 2027'de yeni adla açılacağını yazıyor; ayrıntılar 2025 alımına ait. (30 Ekim ve 2 Kasım kayıtları birleştirildi.)
+  - Şu an: `erasmus-mundus.json` → `cyberus.scholarships: unknown`.
+  - Nereden: https://master-cyberus.eu/.
+- [ ] **Güz 2027-28 tarihlerinin çoğu 2026 takviminden kaydırılmış `tahmin`**
+  - Neden: pek çok okul henüz 2027-28 güz çağrısını resmen ilan etmedi.
+  - Şu an: ilgili JSON'larda `status: "tahmin"`.
+  - Nereden: yıl boyunca ilanlar çıktıkça güncellenir.

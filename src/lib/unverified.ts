@@ -1,4 +1,4 @@
-// Reads docs/dogrulanamayanlar.md (the running list of claims no official source confirmed) into
+// Reads docs/dogrulanamayanlar/*.md (the running list of claims no official source confirmed) into
 // items the app can show. The file stays the place to edit; this only parses its checkbox lines.
 
 export interface UnverifiedItem {

@@ -1,10 +1,12 @@
 import { useMemo } from "react";
 import { useSearchParams } from "react-router-dom";
-import md from "../../docs/dogrulanamayanlar.md?raw";
 import { filterUnverified, parseUnverified, type UnverifiedItem } from "../lib/unverified";
 import { fold } from "../lib/text";
 
-export const UNVERIFIED: UnverifiedItem[] = parseUnverified(md);
+const partFiles = import.meta.glob<string>("../../docs/dogrulanamayanlar/*.md", { eager: true, query: "?raw", import: "default" });
+export const UNVERIFIED: UnverifiedItem[] = Object.entries(partFiles)
+  .sort(([a], [b]) => a.localeCompare(b))
+  .flatMap(([, md]) => parseUnverified(md));
 export const UNVERIFIED_OPEN = UNVERIFIED.filter(i => !i.done).length;
 
 export function UnverifiedPage() {
@@ -26,7 +28,7 @@ export function UnverifiedPage() {
         <div className="eyebrow">Veri güvenilirliği</div>
         <h1>Doğrulanacaklar</h1>
         <p className="lede">
-          Resmi kaynaktan teyit edilemeyen bilgiler. Atlasta bu konularda yazan şey tahmin, üçüncü taraf bilgisi ya da eksik olabilir; karar vermeden önce "Nereden" satırındaki kaynağa kendin bak. Liste <code>docs/dogrulanamayanlar.md</code> dosyasından okunur.
+          Resmi kaynaktan teyit edilemeyen bilgiler. Atlasta bu konularda yazan şey tahmin, üçüncü taraf bilgisi ya da eksik olabilir; karar vermeden önce "Nereden" satırındaki kaynağa kendin bak. Liste <code>docs/dogrulanamayanlar/</code> altındaki dosyalardan okunur.
         </p>
       </header>
       <div className="toolbar">

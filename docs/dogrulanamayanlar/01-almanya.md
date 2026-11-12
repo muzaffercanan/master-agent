@@ -1,0 +1,193 @@
+# Parça 1: Almanya (ücretler, program şartları, vize ve şehirler)
+
+Resmi üniversite sayfaları, yönetmelikler (Zulassungsordnung / Prüfungsordnung), DAAD, Berlin/belediye sayfaları ve federal kaynaklardan doğrulanabilecek Almanya maddeleri.
+
+## Parça 1: Almanya — dönem ücretleri ve tarihler
+
+- [ ] **HU Berlin dönem katkı payı**
+  - Neden: resmi ücret tablosu (PDF) Anubis bot korumasının arkasında; arama özetinde 2026/27 kışı toplamı 234,80 € görünüyor, belge okunamadı.
+  - Şu an: `hu-berlin.json` → `costs.note`, tutar boş.
+  - Nereden: hu-berlin.de → Semesterbeiträge und -gebühren 2026 WiSe (tarayıcıda elle).
+- [ ] **RPTU dönem katkı payı**
+  - Neden: resmi sayfa bulunamadı (denenen adresler 404); üçüncü taraf 2026/27 kışı için 381,80 € yazıyor.
+  - Şu an: `rptu.json` → Actuarial and Financial Mathematics'te `semesterFee` yok.
+  - Nereden: rptu.de Semesterbeitrag / Rückmeldung sayfası.
+- [ ] **Konstanz dönem katkı payı (toplam)**
+  - Neden: resmi sayfalardan yalnızca öğrenci birliği payı (14 €) okundu; Seezeit payı (115 €) arama özetinden, idari pay sayfası bulunamadı. (5 ve 10 Kasım kayıtları birleştirildi.)
+  - Şu an: `konstanz.json` → `costs.note`, tutar boş.
+  - Nereden: uni-konstanz.de → Semester fee / Rückmeldung sayfası.
+- [ ] **TU Braunschweig ve FU Berlin dönem ücreti**
+  - Neden: şu an yalnızca DAAD kaydındaki rakam yazılı; üniversitelerin kendi resmi ücret sayfalarından teyit edilmedi.
+  - Şu an: `tu-braunschweig.json` → 440 €; `fu-berlin.json` → 358,80 € (`costs.note` içinde uyarı var).
+  - Nereden: tu-braunschweig.de ve fu-berlin.de Semesterbeitrag / Rückmeldung sayfaları.
+- [ ] **Tübingen dönem ücreti**
+  - Neden: bölüm sayfasındaki "yaklaşık 200 €" bilgisi yazıldı; kesin güncel dönem katkı payı teyit edilmedi.
+  - Şu an: `tuebingen.json` → 200 € (`costs.note` içinde doğrulanmadı notu).
+  - Nereden: uni-tuebingen.de → Semesterbeitrag / Studierendensekretariat ücret sayfası.
+- [ ] **HU Statistics: uni-assist ile başvuranların son günü**
+  - Neden: 5 Kasım'da yalnızca merkezi 18 Mayıs – 14 Haziran penceresi kaydırıldı; uni-assist üzerinden başvuranların son günü ayrıca okunmadı. (2027/28 kesin tarihleri `06-tarih-bekleyenler.md` içinde.)
+  - Şu an: `hu-berlin.json` → `statistics.intakes`.
+  - Nereden: hu-berlin.de → Bewerbung mit ausländischer Vorbildung / uni-assist sayfası.
+- [ ] **Frankfurt UAS: kış son tarihi, M.Eng. Information Technology ve erteleme kuralı**
+  - Neden: site taşınması (Aralık 2026'ya kadar) nedeniyle M.Eng. IT ve geç geliş/erteleme sayfası 404 verdi; `general-informatics` kış son günü yok, "erteleme mümkün değil" yalnızca arama özetinden. (24, 28 Ekim ve 4 Kasım kayıtları birleştirildi.)
+  - Şu an: `frankfurt-uas.json` → `information-technology` `unverified`, `general-informatics` kış turu boş; Soru-Cevap `kabul-erteleme`.
+  - Nereden: frankfurt-university.de → Master application, M.Eng. IT, Late arrival / Verspätete Einreise.
+
+## Parça 1: Almanya — program kabul, dil ve GRE şartları
+
+- [ ] **Mannheim Social Data Science şartları**
+  - Neden: İngilizce kuralı 30 Ekim'de okundu (`mannheim.json` içinde henüz işlenmedi); GNO, ECTS ve akademik metin şartları hâlâ rapordan.
+  - Şu an: `mannheim.json` → `social-data-science` (`unverified`: `gpa`, `ects`, `english`, `documents`).
+  - Nereden: uni-mannheim.de → Mannheim Master in Social Data Science kabul/seçim yönetmeliği.
+- [ ] **Mannheim Data Science: Analytical Writing (AW) kullanılıyor mu?**
+  - Neden: program sayfası AW'den söz etmiyor; seçim ölçütü olarak yalnızca Quant ve Verbal yazıyor.
+  - Şu an: Soru-Cevap `gre-verbal`.
+  - Nereden: Mannheim seçim yönetmeliği (Auswahlsatzung).
+- [ ] **Heidelberg Data and Computer Science: Eylül 2024 sonrası yönetmelikte İngilizce şartı**
+  - Neden: 20 Mart 2024 seçim ölçütleri (GNO ≤ 2,3, 56 CP bilgisayar + 16 CP matematik, mülakat) 28 Ekim'de `heidelberg.json`'a işlendi; ancak sayfadaki dil listesi (IELTS 6,5 / TOEFL 90 / İngilizce lisans) Eylül 2024 öncesi yönetmeliğe ait.
+  - Şu an: `heidelberg.json` → `data-and-computer-science.requirements.english.note`.
+  - Nereden: Heidelberg DCS güncel kabul/sınav yönetmeliği (Almanca Zulassungsordnung).
+- [ ] **Heidelberg MMLDS: kontenjan sayısı**
+  - Neden: 28 Ekim'de Satzung okundu ama program sayfasında/belgede kontenjan sayısı yazmıyordu.
+  - Şu an: `heidelberg.json` → `mathematics-of-machine-learning-and-data-science`.
+  - Nereden: Heidelberg MMLDS program sayfası / Zulassungszahlen.
+- [ ] **TUM Mathematics in Data Science ve Mathematical Finance: CS lisansıyla uygunluk**
+  - Neden: 24 Ekim Almanya genişletmesinde ders/kredi uygunluğu ayrıca teyit edilmedi.
+  - Şu an: `tum.json` → ilgili iki program.
+  - Nereden: tum.de → FPSO / Eignungsverfahren sayfaları.
+- [ ] **Stuttgart INFOTECH ve AI & Data Science yönetmelikleri; INFOTECH İngilizce lisans kuralı**
+  - Neden: 28 Ekim'de mülakat/sınav için bu iki programın yönetmelikleri okunmadı; 30 Ekim'de INFOTECH'in "İngilizce lisans belgesi kabul edilmiyor" bilgisi yalnızca SSS arama özetinden (eski requirements sayfası hâlâ kabul ediyor, çelişki var).
+  - Şu an: `stuttgart.json` → `infotech` `moiAccepted: false` (güvenli taraf) ve not.
+  - Nereden: infotech.uni-stuttgart.de/support/faq ve her iki programın güncel kabul yönetmeliği.
+- [ ] **Hannover CS: İngilizce lisans belgesi kabul edilmiyor**
+  - Neden: üniversite SSS'sinin arama özetinden.
+  - Şu an: `hannover.json` → `moiAccepted: false`; Soru-Cevap `ielts-muafiyet`.
+  - Nereden: uni-hannover.de → Computer Science M.Sc. kabul/dil sayfası.
+- [ ] **TU Darmstadt AIM ve IT Security'de yazılı sınav kuralı**
+  - Neden: 28 Ekim'de yalnızca CS sayfası okundu; AIM ve IT Security için yazılı giriş sınavı kuralı kontrol edilmedi.
+  - Şu an: `tu-darmstadt.json` → `artificial-intelligence-and-machine-learning`, `it-security`.
+  - Nereden: informatik.tu-darmstadt.de başvuru/giriş sınavı sayfaları.
+- [ ] **FAU IIS seçim usulü**
+  - Neden: 28 Ekim'de yalnızca AI sayfası okundu; International Information Systems seçim usulü/mülakat kontrol edilmedi.
+  - Şu an: `fau.json` → `international-information-systems`.
+  - Nereden: iis.rw.fau.de kabul ve seçim yönetmeliği.
+- [ ] **TU Braunschweig DS: TOEFL bölüm puanları (24/22/25/24)**
+  - Neden: yalnızca DAAD kaydında; programın özel kabul yönetmeliği (Besondere Zulassungsordnung) bulunamadı.
+  - Şu an: Soru-Cevap `bolum-esikleri`.
+  - Nereden: TU Braunschweig Data Science "Admission Regulations" (Besondere Zulassungsordnung).
+- [ ] **RWTH Media Informatics ve HCIS: dil kuralı**
+  - Neden: RWTH dil PDF'indeki tablo düzeni yüzünden satırları okunamadı; § 3 Abs. 9 (TOEFL 90 / 4,5, IELTS 6,0) varsayıldı.
+  - Şu an: `rwth.json` → `english.ielts: 6, toefl: 90` ve notta bu varsayım yazıyor.
+  - Nereden: sc.informatik.rwth-aachen.de veya programın sınav yönetmeliği.
+- [ ] **RWTH: TOEFL kodu 8504, asıl ETS raporu şartı ve IELTS RO ID 171729**
+  - Neden: 8504 kodu ve "asıl rapor ETS'den gelmeli" ifadesi eski bir RWTH rehberinin / Bonn b-it SSS'sinin arama özetinden (Bonn 404, güncel RWTH sayfası kod yazmıyor); RO ID 171729 bilgisi arama özetinden. (IELTS General kabul edilmediği 5 Kasım PDF'iyle `rwth.json`'a işlendi.)
+  - Şu an: Soru-Cevap `toefl-ucretsiz-rapor` (`özet`) ve `ielts-turu`.
+  - Nereden: RWTH International Office → language requirements / enrolment.
+- [ ] **RWTH SSE, Media Informatics ve HCIS: kapak sayfası kuralı**
+  - Neden: 28 Ekim'de yalnızca Data Science sayfasından okundu; diğer üç program için aynı kapak sayfası zorunluluğu teyit edilmedi.
+  - Şu an: `rwth.json` → ilgili programların `ects.note` / `documents` alanları.
+  - Nereden: sc.informatik.rwth-aachen.de → SSE / Media Informatics / HCIS başvuru sayfaları.
+- [ ] **Saarland Computer Science: uni-assist yok (doğrudan bölüm portalı)**
+  - Neden: bölümün başvuru rehberi uni-assist'i ya da VPD'yi hiç anmıyor, ama "gerekmez" diyen açık bir cümle de yok. Saarland uni-assist üyesi (VPD); üniversitenin uni-assist sayfası bunu ilk dönem (lisans) başvuruları için anlatıyor.
+  - Şu an: `saarland.json` → `computer-science.requirements.uniAssist` = `no`, `tahmin`.
+  - Nereden: https://apply.cs.uni-saarland.de başvuru adımları (veya master@cs.uni-saarland.de).
+- [ ] **RPTU Actuarial and Financial Mathematics: uni-assist yok (doğrudan bölüme)**
+  - Neden: matematik bölümünün başvuru sayfası (özet araçla okundu) form, belgeler ve 60 € ücretin bölüme gönderilmesini anlatıyor, uni-assist'i hiç anmıyor. RPTU uni-assist üyesi (standart yöntem).
+  - Şu an: `rptu.json` → `actuarial-and-financial-mathematics.requirements.uniAssist` = `no`, `tahmin`.
+  - Nereden: https://math.rptu.de/en/studies/study-programmes/msc/application-master ve oradaki başvuru formu PDF'i.
+- [ ] **Saarbrücken Graduate School başvuru tarihleri ve bursun vizede geçerliliği**
+  - Neden: tarihler arama özetinden; mali sayfa 2022 tarihli; bursun geçim kanıtı sayılıp sayılmadığı yazmıyor.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` / `bloke-hesapsiz-yollar` tablosunda burs `resmi`, tarih `özet`.
+  - Nereden: graduateschool-computerscience.de → Admission; okulun kabul ofisi.
+- [ ] **Almanya'da İngilizce lisans kuralı bilinmeyen 12 program**
+  - Neden: Soru-Cevap `ielts-muafiyet` için sayfalarında MOI kuralı doğrulanmadı.
+  - Şu an: RWTH Data Science / SSE / Media Informatics / HCIS (kayıtta "genelde kabul edilmez", kaynağı belirsiz; Data Science sayfası açıkça reddediyor), TU Darmstadt CS / AIM / IT Security (sayfada MOI geçmiyor), Stuttgart CS, FU Berlin Data Science, Goethe MSQ, Frankfurt UAS (iki program), TH Deggendorf AI & DS (yalnızca "B2 belgesi" yazıyor), Heidelberg DCS ve Scientific Computing, TU Dresden CMS, RPTU AFM, Mannheim Business Informatics IELTS eşiği (sayfada yalnızca TOEFL 72 okunabildi).
+  - Nereden: her programın kabul yönetmeliği veya resmi başvuru/dil sayfası.
+- [ ] **Freiburg, Hannover, Stuttgart INFOTECH: IELTS Online ve One Skill Retake**
+  - Neden: sayfalar yalnızca "IELTS Academic 7,0" diyor; online ve tekrar sürümleri hakkında bilgi yok. Hannover ve INFOTECH bilgisi arama özetinden.
+  - Şu an: Soru-Cevap `ielts-turu`.
+  - Nereden: ilgili programların dil/kabul sayfaları veya SSS'leri.
+- [ ] **KIT, Saarland, FAU, Goethe, TU Dresden, Freiburg, Tübingen, EMECS, CYBERSURE GRE satırları**
+  - Neden: Soru-Cevap `gre-verbal` için uygulama kayıtlarından alındı, bu soru için yeniden açılmadı. Goethe'nin "üst %20–25" ifadesinin yaklaşık 167–168'e karşılığı benim hesabım.
+  - Şu an: Soru-Cevap `gre-verbal` tablosu.
+  - Nereden: program sayfaları (okul kayıtlarındaki bağlantılar).
+- [ ] **Passau, Saarland, RWTH TOEFL eşikleri**
+  - Neden: Passau (72–94, B2, TOEFL@home dahil), Saarland (95) ve RWTH (B2 90 / C1 100 veya 5) resmi sayfaların arama özetinden; RWTH verisine (Computer Science dışındakiler 5 Kasım PDF'iyle güncellendi) yeniden bakılmalı.
+  - Şu an: Saarland ve Passau verisine TOEFL eklendi; Soru-Cevap `toefl-mi`.
+  - Nereden: Passau, Saarland ve RWTH dil şartı sayfaları.
+- [ ] **Goethe Money, Macro and Finance: GRE/GMAT ve TOEFL**
+  - Neden: üçüncü taraf (Mastersportal: TOEFL 95; StudyQA: TOEFL 100). Öneri dışı bırakıldığı için araştırılmadı, atlasa eklenmedi.
+  - Nereden: uni-frankfurt.de "money-macro-and-finance-master".
+- [ ] **KIT HECTOR Financial Engineering ve RPTU Financial Engineering (uzaktan) ücretleri**
+  - Neden: HECTOR'un 36.000 € toplamı resmi SSS'den arama özeti; RPTU uzaktan programın 1.990–2.300 €/dönem ücreti üçüncü taraf. Öneri dışı bırakıldığı için araştırılmadı, atlasa eklenmedi.
+  - Nereden: hectorschool.kit.edu "tuition and fees"; rptu.de Fernstudium Financial Engineering.
+
+## Parça 1: Almanya — KIT belgeleri (`karlsruhe-belgeler`)
+
+- [ ] **KIT Computer Science: mülakat davetinde "yılın en iyi %10'u" belgesi**
+  - Neden: bölümün kendi sayfası (informatik.kit.edu) davet için üçüncü kredi koşulunun yanında üniversiteden bu belgeyi istiyor; program sayfası (sle.kit.edu) yazmıyor. Seçim yönetmeliği (§5) okunmadı.
+  - Şu an: `kit.json` → `computer-science.requirements.interview` ve `ects.note` çelişkiyi anlatıyor; Soru-Cevap "güvenme" diyor.
+  - Nereden: KIT Computer Science M.Sc. seçim yönetmeliği ("selection regulations" bağlantısı) veya admissions@informatik.kit.edu.
+- [ ] **Veri Bilimi (CDS) için GRE**
+  - Neden: program sayfası GRE'yi hiç anmıyor; "gerekmez" sonucu sessizliğe dayanıyor. Seçim ve kabul yönetmeliği PDF'i okunmadı.
+  - Şu an: `kit.json` → `computational-and-data-science.requirements`'ta GRE alanı yok; Soru-Cevap "sayfada geçmiyor" diyor.
+  - Nereden: CDS zugangssatzung (kabul yönetmeliği) veya International Students Office.
+- [ ] **Referans ve niyet mektubu (CS ve CDS)**
+  - Neden: iki program sayfası da istemiyor, ama KIT'in genel sayfası "bazı programlarda" ek belge isteneceğini söylüyor; yönetmelikler okunmadı.
+  - Şu an: Soru-Cevap "program sayfalarında geçmiyor" diyor.
+  - Nereden: seçim ve kabul yönetmelikleri.
+- [ ] **Türkiye'nin Lizbon Tanıma Sözleşmesi tarafı olması (CS'de GRE muafiyeti)**
+  - Neden: program sayfası Avrupa Konseyi'nin imza listesine bağlanıyor; liste `karlsruhe-belgeler` sorusu için ayrıca açılmadı (5 Kasım'da Konstanz araştırmasında teyit edildi, burada tekrar doğrulanıp kapatılabilir).
+  - Şu an: `kit.json` → `computer-science.requirements.gre.note`.
+  - Nereden: https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=165
+- [ ] **Onaylı (noterli) kopya gerekip gerekmediği ve apostil**
+  - Neden: SSS ve başvuru sayfası "sade kopya yeterli" diyor; KIT'in belge doğrulama sayfası (sle.kit.edu/english/vorstudium/3930.php) hangi belgelerde onaylı kopya istendiğini yazmıyor. Apostil hiçbir sayfada geçmiyor.
+  - Şu an: Soru-Cevap "istenmiyor, orijinaller kayıtta" diyor.
+  - Nereden: International Students Office; kabul mektubundaki belge listesi.
+- [ ] **Kayıt belgeleri listesi (pasaport, fotoğraf, sigorta, ödeme dekontu)**
+  - Neden: KIT'in genel SSS sayfasından; sayfa eski bölümler içeriyor.
+  - Şu an: Soru-Cevap'ta "kabulden sonra" bölümü.
+  - Nereden: kabul mektubu ve KIT kayıt sayfası.
+
+## Parça 1: Almanya — vize, iş, şehirler ve Mavi Kart
+
+- [ ] **Mavi Kart 2026 maaş sınırları (50.700 € ve 45.934,20 €)**
+  - Neden: Bundesanzeiger'deki Federal İçişleri Bakanlığı duyurusu (2 Aralık 2025) yalnızca arama özetinden okundu; make-it-in-germany.com bot doğrulaması (CAPTCHA) istediği için açılamadı, BAMF sayfası okunmadı. (30 Ekim, 3 Kasım ve 11 Kasım kayıtları birleştirildi.)
+  - Şu an: `almanya-is-sehirleri`, `erasmus-mundus-sonrasi-is` ve `bloke-hesapsiz-yollar` tablolarında `özet`.
+  - Nereden: [Bundesanzeiger PDF](https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf?inline=), § 18g AufenthG, make-it-in-germany.com veya BMI duyurusu.
+- [ ] **Mavi Kartla yüksek lisans okumak ve Erasmus+ değişiminde vize para kanıtı**
+  - Neden: incelenmedi.
+  - Şu an: Soru-Cevap `bloke-hesapsiz-yollar` içinde "bakmadım" yazıyor.
+  - Nereden: § 18g AufenthG; Türkiye'deki Alman temsilciliklerinin değişim öğrencisi sayfası.
+- [ ] **Türkiye'deki temsilciliklerin taahhütname koşulları**
+  - Neden: Türkçe sayfada yalnızca "Almanya'dan alınan taahhütname" ifadesi var; resmi olmayan taahhüt mektubunu veya belgenin yaşını kabul edip etmedikleri okunmadı.
+  - Şu an: Soru-Cevap `garantor-baba`.
+  - Nereden: tuerkei.diplo.de, temsilcilik.
+- [ ] **Gereken net maaş tablosu (3.010 / 4.170 / 4.925 / 5.260 / 5.525 €)**
+  - Neden: benim hesabım (Münih'in 992 € kuralı + 2026 haciz tablosu). Diğer şehirler farklı yöntem kullanabilir; Berlin'in Merkblatt LEA 5010'u bot engeli (429) yüzünden açılamadı.
+  - Şu an: Soru-Cevap `garantor-baba`.
+  - Nereden: babanın şehrinin yabancılar dairesi; berlin.de/einwanderung Merkblatt 5010.
+- [ ] **Türkiye'de öğrenci vizesi işlem süresi**
+  - Neden: resmi süre bulunamadı; üçüncü taraf 1–3 ay diyor.
+  - Şu an: Soru-Cevap `kabul-erteleme`.
+  - Nereden: tuerkei.diplo.de, digital.diplo.de SSS.
+- [ ] **Almanya: Berlin dışındaki yabancılar dairelerinde uzatmada iş sözleşmesi**
+  - Neden: Berlin açıkça "Arbeitsvertrag über Nebenjob" sayıyor; Münster ve Karlsruhe saymıyor ama listeleri "örneğin" diye başlıyor; Münih'in öğrenci uzatma sayfası okunmadı.
+  - Şu an: Soru-Cevap `master-asistanlik` "şehrin yabancılar dairesine önceden sor" diyor.
+  - Nereden: hedef şehirlerin (Münih, Karlsruhe, Dresden, Darmstadt…) yabancılar dairesi sayfaları.
+- [ ] **Almanya: Werkstudent ücretlerinin HiWi'den yüksek olduğu ve HiWi ilanlarının kayıttan sonra açıldığı**
+  - Neden: genel gözlem, kaynakla teyit edilmedi.
+  - Şu an: Soru-Cevap `master-asistanlik`.
+  - Nereden: Bundesagentur für Arbeit Entgeltatlas; üniversitelerin HiWi ilan sayfaları.
+- [ ] **Irkçı saldırıların eyalet başına, nüfusa oranlanmış sayısı**
+  - Neden: VBRG 2025 raporunda bu sayılar grafiklerde; PDF metninden çıkmadı. Yalnızca "doğu eyaletlerinde ve Berlin'de yüksek" cümlesi okundu.
+  - Şu an: Soru-Cevap `almanya-sehirler` içinde sayı verilmedi.
+  - Nereden: VBRG "Hintergrundbericht mit Grafiken" PDF'i (gözle) veya BKA'nın PMK istatistiği.
+- [ ] **Bochum için "siber güvenlik (Horst Görtz Enstitüsü) güçlü" ifadesi**
+  - Neden: genel bilgi, bu oturumda kaynağa bakılmadı.
+  - Şu an: Soru-Cevap `almanya-sehirler`.
+  - Nereden: Horst Görtz Enstitüsü / RUB resmi sayfası.
+- [ ] **Şehir başına şirket listesi**
+  - Neden: genel bilgi; kariyer sayfalarından tek tek doğrulanmadı (Münih'te Google, Microsoft, Apple, Amazon ofisleri; Hamburg'da Google ve Meta'nın Almanya şirket merkezleri; Dresden'de Infineon, GlobalFoundries, Bosch; Köln'de DeepL; Walldorf'ta SAP).
+  - Şu an: Soru-Cevap `almanya-is-sehirleri`.
+  - Nereden: şirketlerin kariyer sayfaları (lokasyon filtresi).
