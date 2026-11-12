@@ -34,7 +34,7 @@
       "kind": "free",
       "note": "Berlin'de öğrenim ücreti yok."
     },
-    "note": "Dönem katkı payı doğrulanamadı: HU'nun 2026/27 kışı ücret tablosu (PDF) bot korumasının arkasında; arama özetinde toplam 234,80 € görünüyor, belge okunamadı."
+    "note": "Dönem katkı payı doğrulanamadı: resmi ücret sayfası (hu-berlin.de/studium/.../rueckmeldung) Anubis Proof-of-Work bot korumasının arkasında; arama özetinde 2026/27 kışı 234,80 € görünüyor, resmi belge okunamadı."
   },
   "scholarships": [],
   "admissionsSummary": "Statistics yüksek lisansı HU, FU, TU Berlin ve Charité'nin ortak programı; başvuruyu HU işler, kabul edilen öğrenci üç üniversiteden birine yerleştirilir. İlk dönem için yalnızca kış başvurusu var.",
@@ -95,7 +95,7 @@
             }
           ],
           "status": "tahmin",
-          "note": "2026/27 kışı için başvuru 18 Mayıs – 14 Haziran 2026'ydı; bir yıl kaydırıldı. Uluslararası adayların (uni-assist) son günü ayrıca HU takviminden doğrulanmalı."
+          "note": "2026/27 kışı için stat.de/admission 18 Mayıs – 14 Haziran 2026 penceresini doğruluyor; 2027/28 için bir yıl kaydırıldı (tahmin). Uluslararası adayların (uni-assist) ayrıntısı için yönlendirilen HU Studienbüro sayfası Anubis bot korumasının arkasında."
         }
       ],
       "requirements": {

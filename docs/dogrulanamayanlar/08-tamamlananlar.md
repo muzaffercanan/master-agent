@@ -2,6 +2,19 @@
 
 Daha önce resmi kaynaklardan doğrulanıp kapatılan maddeler. Arayüzde "Doğrulanmış olanları da göster" işaretlendiğinde listelenir.
 
+## 13 Kasım 2026: Parça 1A — Almanya dönem ücretleri ve tarihler
+
+- [x] **RPTU dönem katkı payı**
+  - 13 Kasım 2026'da `rptu.de/en/studies/during-studies/study-organization/re-registration` (ve Almanca `rueckmeldung`) sayfası okundu: Kaiserslautern kampüsü 2026/27 kış dönemi katkı payı `381,80 €` (135 € Studierendenwerk + 20 € öğrenci birliği + 226,80 € Deutschland-Semesterticket; uzaktan 155 €). `rptu.json` hem okul hem program `costs.semesterFee` içine işlendi.
+- [x] **Konstanz dönem katkı payı (toplam)**
+  - 13 Kasım 2026'da `uni-konstanz.de/en/study/study-essentials/finances/other-fees/general-overview/` (ve idari/Seezeit/StuVe alt sayfaları) okundu: dönem katkı payı `209 €` (80 € idari + 115 € Seezeit [22 € Studi-Ticket dayanışma dahil] + 14 € öğrenci birliği). `konstanz.json` → `costs.semesterFee` işlendi.
+- [x] **TU Braunschweig ve FU Berlin dönem ücreti**
+  - 13 Kasım 2026'da resmi üniversite sayfaları okundu: TU Braunschweig 2026/27 kışı `472,50 €` (`tu-braunschweig.de/.../semesterbeitrag-wintersemester-2026-27`, önceki DAAD 440 € güncellendi); FU Berlin 2026/27 kışı `376,80 €` (`fu-berlin.de/.../gebuehren/index.html`: 85 € Studierendenwerk + 50 € yönetim + 10 € AStA + 226,80 € bilet + 5 € sosyal fon; 2026 yazı 358,80 € idi).
+- [x] **Tübingen dönem ücreti**
+  - 13 Kasım 2026'da `uni-tuebingen.de/.../semesterbeitraege/` (ve `rueckmeldung`) sayfası okundu: 2026/27 kışı ve 2027 yazı dönem katkı payı `194,80 €` (107,80 € Studierendenwerk + 80 € yönetim + 7 € öğrenci birliği). `tuebingen.json` → `costs.semesterFee` güncellendi.
+- [x] **Frankfurt UAS: kış son tarihleri, geç geliş/erteleme kuralı ve M.Eng. IT başvuru/İngilizce şartı**
+  - 13 Kasım 2026'da `frankfurt-university.de` resmi sayfaları okundu (`internationale-zulassung/bewerbung-fuer-ein-master-studium-mit-internationalen-zeugnissen`, `verspaetete-einreise`, `englischnachweise-fuer-master-studiengaenge`): `general-informatics` yaz son günü `15 Ocak` (`kesin`), kış son günü `15 Temmuz` (`tahmin`, Nisan–15 Temmuz kuralı); `information-technology` kış `15 Nisan` ve yaz `20 Ekim` + İngilizce B2 (30 ECTS İngilizce modül / MOI / sınav) doğrulandı; kabul ertelenemez, ders başlangıcından ≥ 2 hafta sonra gelişte katılım yok ve iade/kayıt koruma seçenekleri resmi sayfadan Soru-Cevap `kabul-erteleme`'ye işlendi. M.Eng. IT'nin site taşınmasını bekleyen GNO/AKTS/belge kısmı `06-tarih-bekleyenler.md` altına ayrıldı.
+
 ## 10–13 Kasım 2026: Önceki kapananların temizliği (Parça 0)
 
 - [x] **Bonn dönem ücreti**

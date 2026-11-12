@@ -35,11 +35,11 @@
       "note": "Öğrenim ücreti yok."
     },
     "semesterFee": {
-      "amount": 358.8,
+      "amount": 376.8,
       "currency": "EUR",
       "per": "semester"
     },
-    "note": "DAAD kaydına göre 358,80 € (50 € kayıt + 85 € studierendenWERK + 10 € öğrenci birliği + 213,80 € bilet). Berlin'de 2026/27 bileti 226,80 €'ya çıktığı için güncel tutar biraz daha yüksek olabilir; doğrulanmadı."
+    "note": "FU Berlin resmi ücret sayfasına göre 2026/27 kış dönemi katkı payı 376,80 € (85 € Studierendenwerk + 50 € yönetim + 10 € AStA + 226,80 € Deutschlandsemesterticket + 5 € sosyal fon; 2026 yazı 358,80 € idi)."
   },
   "scholarships": [],
   "admissionsSummary": "FU'nun 'Informatik' yüksek lisansı çoğunlukla Almanca (DSH istiyor), eklenmedi. İngilizce Computational Sciences ve Bioinformatics bu listeye alınmadı.",
@@ -49,6 +49,10 @@
     {
       "label": "FU başvuru tarihleri",
       "url": "https://www.fu-berlin.de/en/studium/bewerbung/bewerbungsfristen/index.html"
+    },
+    {
+      "label": "FU Berlin – Gebühren",
+      "url": "https://www.fu-berlin.de/studium/studieren/studienorganisation/gebuehren/index.html"
     }
   ],
   "verifiedAt": "2026-10-24",

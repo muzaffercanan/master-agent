@@ -47,6 +47,10 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Neden: bilgi yalnızca İnşaat Mühendisliği bölümünün portal rehberinden ("HZB yoksa MZB yükle"); portal açılmadı.
   - Şu an: Soru-Cevap `karlsruhe-belge-gecerlilik` "çıkarsa yüklersin" diyor.
   - Nereden: portal açılınca (1 Aralık 2026).
+- [ ] **Frankfurt UAS M.Eng. Information Technology: GNO, AKTS ve belge listesi**
+  - Neden: başvuru tarihleri ve İngilizce şartı 13 Kasım 2026'da resmi sayfalardan doğrulandı; ancak Frankfurt UAS'ın web sitesi taşınması nedeniyle ders programları (hedef 16 Kasım 2026) ve FB2 sınav yönetmelikleri (Aralık 2026'ya kadar) henüz çevrimdışı ("Stand 29.10.2026 noch nicht verfügbar").
+  - Şu an: `frankfurt-uas.json` → `information-technology.unverified` (`gpa`, `ects`, `documents`).
+  - Nereden: `frankfurt-university.de` → FB2 Prüfungsordnungen und Satzungen / Studiengänge sayfaları.
 
 ## Tarih bekleyenler: İtalya, Erasmus Mundus ve genel tahminler
 

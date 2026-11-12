@@ -33,7 +33,20 @@
       "url": "https://www.frankfurt-university.de/en/studies/study-at-frankfurt-uas/application-for-master-studies/"
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "label": "Frankfurt UAS – Bewerbung Master mit internationalen Zeugnissen",
+      "url": "https://www.frankfurt-university.de/internationale-zulassung/bewerbung-fuer-ein-master-studium-mit-internationalen-zeugnissen"
+    },
+    {
+      "label": "Frankfurt UAS – Englischnachweise für Masterstudiengänge",
+      "url": "https://www.frankfurt-university.de/bewerbung-und-einschreibung/master-studiengaenge/englischnachweise-fuer-master-studiengaenge"
+    },
+    {
+      "label": "Frankfurt UAS – Internationale Zulassung (Son tarihler)",
+      "url": "https://www.frankfurt-university.de/internationale-zulassung"
+    }
+  ],
   "verifiedAt": "2026-10-24",
   "programs": [
     {
@@ -66,16 +79,22 @@
               "audience": "non-eu"
             }
           ],
-          "status": "tahmin",
-          "note": "Tarih tek bir üçüncü taraf kaynaktan."
+          "status": "kesin",
+          "note": "Resmi uluslararası master sayfasında Almanca programların yaz dönemi son günü 15 Ocak 2027 (uni-assist)."
         },
         {
           "term": "winter",
           "cycle": "2027-28",
           "offered": "yes",
-          "rounds": [],
+          "rounds": [
+            {
+              "name": "AB dışı",
+              "deadline": "2027-07-15",
+              "audience": "non-eu"
+            }
+          ],
           "status": "tahmin",
-          "note": "Kış dönemi son tarihi doğrulanamadı; üniversitenin uluslararası başvuru sayfasından kontrol et."
+          "note": "Resmi uluslararası master sayfası Almanca programların kış başvurusunu Nisan – 15 Temmuz (uni-assist) veriyor; 2027/28 kesin günü henüz yayımlanmadı."
         }
       ],
       "requirements": {
@@ -84,7 +103,8 @@
           "note": "En az 6 dönemlik bilgisayar bilimi lisansı."
         },
         "english": {
-          "note": "B2 (kayıt için)."
+          "moiAccepted": true,
+          "note": "B2 (kayıt sırasında verilir): en az 25 ECTS İngilizce modül (ders tanımları ve işaretli transkript ile), İngilizce konuşulan ülkede/iki dilli kurumda lisans, DAAD B2 veya GER B2 sınavı (IELTS/TOEFL vb., en fazla 3 yıllık; TOEFL ITP/Essentials geçersiz)."
         },
         "portal": "uni-assist"
       },
@@ -123,26 +143,48 @@
         {
           "term": "winter",
           "cycle": "2027-28",
-          "offered": "unknown",
-          "rounds": [],
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "AB dışı",
+              "deadline": "2027-04-15",
+              "audience": "non-eu"
+            }
+          ],
           "status": "tahmin",
-          "note": "Dönem ve son başvuru tarihleri resmi sayfadan henüz doğrulanmadı."
+          "note": "Resmi uluslararası master sayfası kış başvurusunu Ocak – 15 Nisan (uni-assist) veriyor; 2027/28 kesin günü henüz yayımlanmadı."
+        },
+        {
+          "term": "summer",
+          "cycle": "2028",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "AB dışı",
+              "deadline": "2027-10-20",
+              "audience": "non-eu"
+            }
+          ],
+          "status": "tahmin",
+          "note": "Resmi uluslararası master sayfasında yaz başvurusu Eylül – 20 Ekim (2027 yazı için 20.10.2026 idi; 2028 yazı tahmini). 2027 yazında 3 dönemli varyant açıldı."
         }
       ],
       "unverified": [
         "gpa",
-        "english",
         "ects",
-        "intakes",
         "documents"
       ],
       "requirements": {
+        "english": {
+          "moiAccepted": true,
+          "note": "B2 (başvuruda): GER B2 sınavı (IELTS/TOEFL vb., en fazla 3 yıllık; TOEFL ITP/Essentials geçersiz), en az 30 ECTS İngilizce modül (modül el kitabı ve işaretli transkript ile; uluslararası sayfada MOI sertifikası da geçer), DAAD B2 veya İngilizce öğretim görmüş HZB."
+        },
         "documents": [
           "CV",
           "Motivasyon mektubu"
         ],
         "interview": "Komisyon seçimi.",
-        "note": "Rapordaki değer; resmi kaynaktan doğrulanamadı."
+        "note": "GNO, AKTS ve belgeler bölümü rapordan; site taşınması (Aralık 2026'ya kadar) nedeniyle FB2 sınav yönetmeliği sayfaları henüz çevrimdışı."
       },
       "costs": {
         "tuition": {
@@ -156,7 +198,7 @@
         },
         "note": "2026/27 kışı resmi dönem ücreti 406,78 €."
       },
-      "notes": "Bu programın bilgileri yalnızca rapordan; doğrulanmadı."
+      "notes": "Başvuru dönemleri/tarihleri ve İngilizce şartı resmi sayfalardan doğrulandı; GNO, AKTS ve belge listesi ise site taşınması nedeniyle henüz yayımlanmayan FB2 sınav yönetmeliğini bekliyor (rapordan)."
     }
   ]
 }

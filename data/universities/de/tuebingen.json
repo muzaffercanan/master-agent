@@ -46,11 +46,11 @@
       "note": "AB dışı öğrenci ücreti; Almanya'da lise diplomasıyla gelenler muaf. İkinci yüksek lisansta 650 €/dönem."
     },
     "semesterFee": {
-      "amount": 200,
+      "amount": 194.8,
       "currency": "EUR",
       "per": "semester"
     },
-    "note": "Bölüm sayfasına göre dönem katkı payı yaklaşık 200 € (kesin tutar doğrulanmadı); AB dışı öğrenci ayrıca 1.500 €/dönem öder."
+    "note": "Tübingen resmi ücret sayfasına göre 2026/27 kışı ve 2027 yazı dönem katkı payı 194,80 € (107,80 € Studierendenwerk + 80 € yönetim + 7 € öğrenci birliği); AB dışı öğrenci ayrıca 1.500 €/dönem öder."
   },
   "scholarships": [],
   "admissionsSummary": "Computer Science M.Sc. Almanca C1 istediği için eklenmedi (İngilizce yalnızca seçmeliler). Medical Informatics (çoğunlukla İngilizce; DAAD kaydında AB dışı için 1.700 €/dönem) ve Quantitative Data Science Methods (yaklaşık 20 kredi sosyal/davranış bilimi istiyor) bu listeye alınmadı.",
@@ -60,6 +60,10 @@
     {
       "label": "DAAD International Programmes",
       "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5634/"
+    },
+    {
+      "label": "Universität Tübingen – Semesterbeiträge",
+      "url": "https://uni-tuebingen.de/studium/studienorganisation/beitraege-und-gebuehren/semesterbeitraege/"
     }
   ],
   "verifiedAt": "2026-10-24",

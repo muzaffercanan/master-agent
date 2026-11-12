@@ -29,6 +29,18 @@
       "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/769/"
     }
   },
+  "costs": {
+    "tuition": {
+      "kind": "free",
+      "note": "Öğrenim ücreti yok."
+    },
+    "semesterFee": {
+      "amount": 381.8,
+      "currency": "EUR",
+      "per": "semester"
+    },
+    "note": "RPTU resmi geri kayıt sayfasına göre Kaiserslautern kampüsü 2026/27 kış dönemi katkı payı 381,80 € (135 € Studierendenwerk + 20 € öğrenci birliği + 226,80 € Deutschland-Semesterticket)."
+  },
   "scholarships": [],
   "people": [],
   "links": [
@@ -41,7 +53,12 @@
       "url": "https://math.rptu.de/en/studies/study-programmes/msc/application-master"
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "label": "RPTU – Re-registration / Semester fee",
+      "url": "https://rptu.de/en/studies/during-studies/study-organization/re-registration"
+    }
+  ],
   "verifiedAt": "2026-10-24",
   "programs": [
     {
@@ -149,11 +166,17 @@
           "kind": "free",
           "note": "Öğrenim ücreti yok."
         },
+        "semesterFee": {
+          "amount": 381.8,
+          "currency": "EUR",
+          "per": "semester"
+        },
         "applicationFee": {
           "amount": 60,
           "currency": "EUR",
           "per": "once"
-        }
+        },
+        "note": "Kaiserslautern kampüsü 2026/27 kışı resmi dönem katkı payı 381,80 €."
       },
       "notes": "Raporda 'reach/hedef'. Matematik ağırlıklı; matematik dersleri İngilizce, bazı seçmeliler Almanca olabilir."
     }

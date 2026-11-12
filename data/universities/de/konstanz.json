@@ -34,6 +34,11 @@
       "kind": "free",
       "note": "Öğrenim ücreti yerine eyalet ücreti."
     },
+    "semesterFee": {
+      "amount": 209,
+      "currency": "EUR",
+      "per": "semester"
+    },
     "regionalFee": {
       "region": "Baden-Württemberg",
       "fee": {
@@ -45,7 +50,7 @@
       "status": "kesin",
       "note": "AB dışı öğrenci ücreti; Almanya'da lise diplomasıyla gelenler muaf. İkinci yüksek lisansta 650 €/dönem."
     },
-    "note": "Toplam dönem katkı payı doğrulanamadı (Seezeit Studierendenwerk payı 115 €, yalnızca arama özetinden)."
+    "note": "Konstanz resmi ücret sayfasına göre dönem katkı payı 209 € (80 € idari + 115 € Seezeit [22 € Studi-Ticket dayanışma dahil] + 14 € öğrenci birliği). AB dışı öğrenciler ayrıca 1.500 €/dönem öder."
   },
   "scholarships": [
     {
@@ -68,6 +73,10 @@
     {
       "label": "Mathematical Finance – Master of Science",
       "url": "https://www.uni-konstanz.de/en/study/before-you-study/study-programmes/detail/finanzmathematik-msc/"
+    },
+    {
+      "label": "Universität Konstanz – General overview of fees",
+      "url": "https://www.uni-konstanz.de/en/study/study-essentials/finances/other-fees/general-overview/"
     }
   ],
   "verifiedAt": "2026-11-05",

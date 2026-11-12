@@ -2,37 +2,6 @@
 
 Resmi üniversite sayfaları, yönetmelikler (Zulassungsordnung / Prüfungsordnung), DAAD, Berlin/belediye sayfaları ve federal kaynaklardan doğrulanabilecek Almanya maddeleri.
 
-## Parça 1: Almanya — dönem ücretleri ve tarihler
-
-- [ ] **HU Berlin dönem katkı payı**
-  - Neden: resmi ücret tablosu (PDF) Anubis bot korumasının arkasında; arama özetinde 2026/27 kışı toplamı 234,80 € görünüyor, belge okunamadı.
-  - Şu an: `hu-berlin.json` → `costs.note`, tutar boş.
-  - Nereden: hu-berlin.de → Semesterbeiträge und -gebühren 2026 WiSe (tarayıcıda elle).
-- [ ] **RPTU dönem katkı payı**
-  - Neden: resmi sayfa bulunamadı (denenen adresler 404); üçüncü taraf 2026/27 kışı için 381,80 € yazıyor.
-  - Şu an: `rptu.json` → Actuarial and Financial Mathematics'te `semesterFee` yok.
-  - Nereden: rptu.de Semesterbeitrag / Rückmeldung sayfası.
-- [ ] **Konstanz dönem katkı payı (toplam)**
-  - Neden: resmi sayfalardan yalnızca öğrenci birliği payı (14 €) okundu; Seezeit payı (115 €) arama özetinden, idari pay sayfası bulunamadı. (5 ve 10 Kasım kayıtları birleştirildi.)
-  - Şu an: `konstanz.json` → `costs.note`, tutar boş.
-  - Nereden: uni-konstanz.de → Semester fee / Rückmeldung sayfası.
-- [ ] **TU Braunschweig ve FU Berlin dönem ücreti**
-  - Neden: şu an yalnızca DAAD kaydındaki rakam yazılı; üniversitelerin kendi resmi ücret sayfalarından teyit edilmedi.
-  - Şu an: `tu-braunschweig.json` → 440 €; `fu-berlin.json` → 358,80 € (`costs.note` içinde uyarı var).
-  - Nereden: tu-braunschweig.de ve fu-berlin.de Semesterbeitrag / Rückmeldung sayfaları.
-- [ ] **Tübingen dönem ücreti**
-  - Neden: bölüm sayfasındaki "yaklaşık 200 €" bilgisi yazıldı; kesin güncel dönem katkı payı teyit edilmedi.
-  - Şu an: `tuebingen.json` → 200 € (`costs.note` içinde doğrulanmadı notu).
-  - Nereden: uni-tuebingen.de → Semesterbeitrag / Studierendensekretariat ücret sayfası.
-- [ ] **HU Statistics: uni-assist ile başvuranların son günü**
-  - Neden: 5 Kasım'da yalnızca merkezi 18 Mayıs – 14 Haziran penceresi kaydırıldı; uni-assist üzerinden başvuranların son günü ayrıca okunmadı. (2027/28 kesin tarihleri `06-tarih-bekleyenler.md` içinde.)
-  - Şu an: `hu-berlin.json` → `statistics.intakes`.
-  - Nereden: hu-berlin.de → Bewerbung mit ausländischer Vorbildung / uni-assist sayfası.
-- [ ] **Frankfurt UAS: kış son tarihi, M.Eng. Information Technology ve erteleme kuralı**
-  - Neden: site taşınması (Aralık 2026'ya kadar) nedeniyle M.Eng. IT ve geç geliş/erteleme sayfası 404 verdi; `general-informatics` kış son günü yok, "erteleme mümkün değil" yalnızca arama özetinden. (24, 28 Ekim ve 4 Kasım kayıtları birleştirildi.)
-  - Şu an: `frankfurt-uas.json` → `information-technology` `unverified`, `general-informatics` kış turu boş; Soru-Cevap `kabul-erteleme`.
-  - Nereden: frankfurt-university.de → Master application, M.Eng. IT, Late arrival / Verspätete Einreise.
-
 ## Parça 1: Almanya — program kabul, dil ve GRE şartları
 
 - [ ] **Mannheim Social Data Science şartları**

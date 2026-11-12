@@ -35,17 +35,22 @@
       "note": "Öğrenim ücreti yok."
     },
     "semesterFee": {
-      "amount": 440,
+      "amount": 472.5,
       "currency": "EUR",
       "per": "semester"
     },
-    "note": "DAAD kaydına göre dönem katkı payı yaklaşık 440 € (toplu taşıma bileti dahil); TU Braunschweig sayfasından kesin tutar doğrulanmadı."
+    "note": "TU Braunschweig resmi duyurusuna göre 2026/27 kış dönemi katkı payı 472,50 € (Studierendenwerk, Studierendenschaft ve yönetim katkı payı + bilet dahil)."
   },
   "scholarships": [],
   "admissionsSummary": "TU9 üyesi. AB dışı adaylar için İngilizce yüksek lisanslarda pencere kış için 1 Şubat – 15 Mart, yaz için 1 Ağustos – 15 Eylül. Bilgisayar bölümünün 'Informatik' ve 'Wirtschaftsinformatik' yüksek lisansları Almanca olduğu için eklenmedi. UNITE! ortak programı CoDaS (Communications Engineering and Data Science) 8.000 €/dönem ücretli olduğu için eklenmedi.",
   "people": [],
   "links": [],
-  "sources": [],
+  "sources": [
+    {
+      "label": "TU Braunschweig – Semesterbeitrag Wintersemester 2026/27",
+      "url": "https://www.tu-braunschweig.de/i-amt/newsaktuelles/details/semesterbeitrag-wintersemester-2026-27"
+    }
+  ],
   "verifiedAt": "2026-10-24",
   "programs": [
     {

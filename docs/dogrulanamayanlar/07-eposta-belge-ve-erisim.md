@@ -117,6 +117,15 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
 
 ## İnsan doğrulaması (CAPTCHA) veya resmi statik verisi olmayanlar
 
+- [ ] **HU Berlin dönem katkı payı**
+  - Neden: 13 Kasım 2026'da tekrar denendi; `hu-berlin.de/studium/im-studium/studienorganisation/rueckmeldung` sayfası ve ücret PDF'i Anubis Proof-of-Work bot korumasının (`Protected by Anubis`) arkasında olduğu için otomatik araçlarla açılmadı/bekletilmedi. Arama özetinde 2026/27 kışı 234,80 € görünüyor, resmi belge okunamadı.
+  - Şu an: `hu-berlin.json` → `costs.note`, tutar boş.
+  - Nereden: `hu-berlin.de` → Semesterbeiträge und -gebühren 2026 WiSe (kullanıcının kendi tarayıcısında elle).
+- [ ] **HU Statistics: uni-assist ile başvuranların son günü**
+  - Neden: 13 Kasım 2026'da ortak program sayfası `stat.de/admission` doğrulandı (18 Mayıs – 14 Haziran 2026), ancak uluslararası adayların `uni-assist` ayrıntısı için `hu-berlin.de` Studienbüro sayfasına yönlendiriyor; bu sayfa da Anubis Proof-of-Work bot korumasının arkasında. (2027/28 tarih tahmini `06-tarih-bekleyenler.md` içinde.)
+  - Şu an: `hu-berlin.json` → `statistics.intakes`.
+  - Nereden: `hu-berlin.de` → Bewerbung mit ausländischer Vorbildung / uni-assist sayfası (kullanıcının kendi tarayıcısında elle).
+
 - [ ] **Trento: 2026/27 AIS sıralama listesi ve burs tutarı**
   - Neden: doğrulamanın süresi dolunca `corsi.unitn.it` yeniden "insan doğrulaması" istedi. Listede kabul edilen/burs alan kişi sayısı, puan dağılımı ve burs tutarı var.
   - Şu an: `trento.json` → UniTrento bursunda tutar yok.

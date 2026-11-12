@@ -144,7 +144,7 @@ export const QA_2026_11_04: QaEntry[] = [
       <>
         <h3>Almanya: genel kural</h3>
         <ul>
-          <li><b>Kabul bir döneme bağlı.</b> FAU Yapay Zekâ'nın SSS'si "kabulün genel olarak yalnızca o dönem için geçerli" olduğunu yazıyor. Ertelemeyi açıkça reddeden okullar da var (Frankfurt UAS: "erteleme mümkün değil", arama özetinden).</li>
+          <li><b>Kabul bir döneme bağlı.</b> FAU Yapay Zekâ'nın SSS'si "kabulün genel olarak yalnızca o dönem için geçerli" olduğunu yazıyor. Ertelemeyi açıkça reddeden okullar da var (Frankfurt UAS resmi geç geliş sayfası: "kabulün sonraki döneme ertelenmesi mümkün değil").</li>
           <li><b>Geç gelme (late arrival):</b> vizesi geciken öğrenciye dönemin ilk ayı içinde gelme izni veriliyor. TU Dresden bilgisayar bölümünde kış için son gün 31 Ekim. Daha geç gelene "çok fazla ders kaçmış olur" deniyor; kaydını sildirip dönem katkı payının iadesini istiyorsun ve bir sonraki döneme yeniden başvuruyorsun.</li>
           <li><b>Yeniden başvuru:</b> bir sonraki dönemin normal başvuru takviminde, baştan başvuru yapıyorsun. FAU Yapay Zekâ, önceki kabul mektubunu eklersen yeniden kabul olasılığının yüksek olduğunu, bu hakkın ilk kabulden sonra bir akademik yıl (2 dönem) sürdüğünü yazıyor. Diğer okulların çoğunda böyle bir öncelik yazılı değil; kontenjanlı programlarda yeniden sıralamaya girersin.</li>
           <li><b>uni-assist VPD'si bir yıl geçerli:</b> uni-assist'in resmi sayfasına göre VPD, başvuruda hangi dönemi seçtiğinden bağımsız olarak düzenlendiği günden itibaren bir yıl geçerli. Aynı okula bir sonraki döneme başvururken yeniden VPD almana genellikle gerek kalmaz; ama okula yeni başvuru ücreti ödeyebilirsin.</li>
@@ -192,9 +192,9 @@ export const QA_2026_11_04: QaEntry[] = [
               <tr>
                 <td><P k="frankfurt-uas/general-informatics">Frankfurt UAS</P></td>
                 <td>{yes}</td>
-                <td className="num">15 Ocak</td>
-                <td>Kabul yalnızca o dönem için; erteleme mümkün değil. Geç geliş sayfası var ama site taşındığı için açılmadı.</td>
-                <td><Src k="ozet" /></td>
+                <td className="num">15 Ocak (IT: 20 Ekim)</td>
+                <td>Resmi geç geliş sayfası (verspaetete-einreise): kabul ertelenemez. Ders başlangıcından ≥ 2 hafta sonra gelişte katılım mümkün değil, çevrimiçi ders yok. Kayıt öncesi çekilmede katkı payı tam iade, döneme kadar çekilmede 50 € (+ Study Chip basıldıysa 10 €) kesilir ve sonraki döneme uni-assist ile baştan başvurulur; kayıt korunursa izin (Beurlaubung) verilmez ve sigorta gerekir.</td>
+                <td><Src k="resmi" /></td>
               </tr>
 
               <tr className="qa-group"><td colSpan={5}>Yaz döneminde de alanlar (kural yazılı değil)</td></tr>
@@ -245,7 +245,6 @@ export const QA_2026_11_04: QaEntry[] = [
     ),
     unverified: [
       "Atlastaki Alman okullarının çoğu (Mannheim, Saarland, KIT, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe, Deggendorf) için yazılı bir erteleme veya geç geliş kuralı bulunamadı.",
-      "Frankfurt UAS: 'erteleme mümkün değil' cümlesi arama özetinden; okulun geç geliş sayfası site taşınması nedeniyle açılmadı.",
       "Kısmi bloke hesap ile kısmi taahhütnamenin (Verpflichtungserklärung) birleştirilip birleştirilemeyeceği resmi sayfada yazmıyor.",
       "Türkiye'deki Alman temsilciliklerinde öğrenci vizesinin ne kadar sürdüğüne dair resmi bir süre bulunamadı; üçüncü taraf kaynaklar 1–3 ay diyor.",
       "İlk dönemde izin (Urlaubssemester) alınıp alınamayacağına dair bir okul kuralı okunmadı.",
@@ -264,6 +263,7 @@ export const QA_2026_11_04: QaEntry[] = [
       { label: "Almanya Dışişleri SSS – Öğrenci vizesinde finansman", url: "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/08-finanzierung-606220" },
       { label: "Almanya'nın Türkiye temsilcilikleri – Eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
       { label: "FAU ACES – FAQ (erteleme mümkün değil)", url: "https://aces.study.fau.eu/prospective-students/faq" },
+      { label: "Frankfurt UAS – Verspätete Einreise (geç geliş ve erteleme)", url: "https://www.frankfurt-university.de/internationale-zulassung/verspaetete-einreise" },
       { label: "TU Wien – Master's programmes, other (inter)national bachelor's degree", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree" },
       { label: "PoliMi – Application status (Request to defer your admission)", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application-status" },
       { label: "Cenova Üniversitesi – International enrolment deadlines", url: "https://unige.it/en/internazionale/iscrizioni-internazionali/scadenze" },
