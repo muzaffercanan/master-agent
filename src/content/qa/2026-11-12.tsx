@@ -111,7 +111,7 @@ export const QA_2026_11_12: QaEntry[] = [
 
               <tr className="qa-group"><td colSpan={5}>Avusturya</td></tr>
               <tr><td><U id="tuwien" /></td><td>{req}</td><td><P k="tuwien/data-science">Data Science</P>, <P k="tuwien/logic-and-artificial-intelligence">Logic and AI</P>: TOEFL 87 / 4,5, IELTS 6,5. Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="jku/artificial-intelligence">JKU AI</P></td><td>{req}</td><td>TOEFL 88 ve her bölüm 22 (yeni ölçekte 4,5), Home Edition dahil; IELTS 6,5. Belge 2 yıldan yeni olmalı.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="jku/artificial-intelligence">JKU AI</P></td><td>{req}</td><td>TOEFL 88 ve her bölüm 22 (yeni ölçekte 4,5: okuma/dinleme/yazma ≥ 4,5, konuşma ≥ 4; Home Edition dahil), IELTS 6,5 (her bölüm ≥ 6,5), PTE 70 (her bölüm ≥ 70). Belge 2 yıldan yeni olmalı.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="wu/quantitative-finance">WU QF</P></td><td>{req}</td><td>C1: TOEFL 100 / 5, IELTS 7. MyBest kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
 
               <tr className="qa-group"><td colSpan={5}>İtalya</td></tr>
@@ -207,6 +207,7 @@ export const QA_2026_11_12: QaEntry[] = [
       { label: "CyberMACS – Admission requirements (TOEFL 92 / PTE 67)", url: "https://cybermacs.eu/admission-requirements-and-documents/" },
       { label: "AISS – English language requirements (DI 0449)", url: "https://aissprogram.eu/english-language-requirements/" },
       { label: "DEAI – Application manual (ULB TOEFL 0550, PDF)", url: "https://deai.ulb.be/files/application_manual_deai.pdf" },
+      { label: "JKU – Language Proficiency in English", url: "https://www.jku.at/en/degree-programs/students/start-your-studies/proof-of-language-proficiency/language-proficiency-in-english/" },
       { label: "IPCV ai – Admission criteria", url: "https://ipcv.eu/application-and-selection/application/" },
       { label: "RE_PLAY – Admissions and Requirements", url: "https://replaymasters.eu/admissions-and-requirements.html" },
       { label: "NeuroData – Online application", url: "https://www.neurodata-master.org/online-application" },

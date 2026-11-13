@@ -19,11 +19,19 @@
     "semesterFee": { "amount": 26.2, "currency": "EUR", "per": "semester" }
   },
   "scholarships": [],
-  "admissionsSummary": "Başvuru MyAdmission portalından. AB dışı son başvuru tarihleri kaynaklar arasında çelişkili; program sayfasından doğrula.",
+  "admissionsSummary": "Başvuru MyAdmission portalından ücretsiz (0 €). AB dışı ve PersGV kapsamı dışındaki adaylar başlangıçtan 6 ay önce kesin pencerede başvurur: yaz dönemi 6 Eylül – 31 Ekim, kış dönemi 6 Şubat – 31 Mart (geç başvuru aynı dönemde kabul edilmez). Türkiye Lahey Apostil listesinde; önce Apostil, ardından yeminli DE/EN tercüme ve talep üzerine posta ile asıl veya noter onaylı örnek gerekir.",
   "people": [],
-  "links": [{ "label": "Tarihler ve son başvurular", "url": "https://www.jku.at/en/degree-programs/students/dates-deadlines/" }],
-  "sources": [],
-  "verifiedAt": "2026-10-24",
+  "links": [
+    { "label": "Kabul başvurusu (Master)", "url": "https://www.jku.at/en/degree-programs/prospective-students/register-to-enroll/masters-degree-programs/" },
+    { "label": "İngilizce yeterlik", "url": "https://www.jku.at/en/degree-programs/students/start-your-studies/proof-of-language-proficiency/language-proficiency-in-english/" },
+    { "label": "Tarihler ve son başvurular", "url": "https://www.jku.at/en/degree-programs/students/dates-deadlines/" }
+  ],
+  "sources": [
+    { "label": "JKU – Master Başvuru ve Kayıt Rehberi", "url": "https://www.jku.at/en/degree-programs/prospective-students/register-to-enroll/masters-degree-programs/" },
+    { "label": "JKU – Proof of Language Proficiency in English", "url": "https://www.jku.at/en/degree-programs/students/start-your-studies/proof-of-language-proficiency/language-proficiency-in-english/" },
+    { "label": "JKU – MA Artificial Intelligence", "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/ma-artificial-intelligence/" }
+  ],
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "artificial-intelligence",
@@ -39,21 +47,21 @@
           "term": "summer",
           "cycle": "2027",
           "offered": "yes",
-          "rounds": [{ "name": "AB dışı", "deadline": "2026-10-31", "audience": "non-eu" }],
-          "status": "tahmin",
-          "note": "Kaynaklar çelişkili: 31 Ekim 2026 (StudyU) ve 30 Kasım 2026 (MastersPortal). Erken olan tarih gösteriliyor; o tarih geçti. JKU'nun tarihler sayfası (10 Kasım 2026) 2027 yazı yüksek lisans genel kayıt dönemini 7 Ocak – 31 Mart 2027 veriyor ama yabancı diplomalar için 'özel son günler olabilir' diyor; o sayfa okunamadı. Başvurmadan önce kabul ofisine sor. Başlangıç Mart 2027."
+          "rounds": [{ "name": "AB dışı", "open": "2026-09-06", "deadline": "2026-10-31", "audience": "non-eu" }],
+          "status": "kesin",
+          "note": "JKU resmi Master kabul sayfası (Non-EU/EEA, 6 ay önce kesin kural): yaz dönemi başvurusu 6 Eylül – 31 Ekim 2026 ('sonrasında yapılan başvuruyla bu dönemde başlanamaz'; 7 Ocak – 31 Mart yalnızca AB/AEA/eşdeğer kayıt içindir). Bu pencere geçti; başlangıç Mart 2027."
         },
         {
           "term": "winter",
           "cycle": "2027-28",
           "offered": "yes",
           "rounds": [{ "name": "AB dışı", "open": "2027-02-06", "deadline": "2027-03-31", "audience": "non-eu" }],
-          "status": "tahmin",
-          "note": "Kaynaklar çelişkili: 31 Mart 2027 (StudyU) ve 30 Nisan 2027 (MastersPortal). Erken olan tarih gösteriliyor."
+          "status": "kesin",
+          "note": "JKU resmi Master kabul sayfası: AB dışı adaylar için kış dönemi penceresi 6 Şubat – 31 Mart 2027 (kesin son gün; MastersPortal'daki 30 Nisan üçüncü taraf tahmini geçerli değil). Başlangıç Ekim 2027."
         }
       ],
       "requirements": {
-        "english": { "ielts": 6.5, "toefl": 88, "moiAccepted": false, "note": "B2. JKU İngilizce yeterlik sayfası (30 Ekim 2026, sayfa özetleyiciyle okundu): TOEFL iBT, Home Edition dahil; Ocak 2026'ya kadar 88 (her bölüm ≥ 22), sonrasında 4,5 (okuma, dinleme, yazma ≥ 4,5, konuşma ≥ 4). IELTS Academic 6,5, her bölüm ≥ 6,5. Belge başvuruda 2 yıldan eski olmamalı. İngilizce okunmuş en az 4 dönem yalnızca AB/AEA, İsviçre, BK, ABD, Avustralya, YZ veya Kanada'daysa sayılıyor." },
+        "english": { "ielts": 6.5, "toefl": 88, "moiAccepted": false, "note": "B2. JKU resmi İngilizce yeterlik sayfası: TOEFL iBT (Home Edition dahil) Ocak 2026'ya kadar 88 (her bölüm ≥ 22), Ocak 2026'dan sonra 4,5 (okuma, dinleme, yazma ≥ 4,5, konuşma ≥ 4); IELTS Academic 6,5 (her bölüm ≥ 6,5); PTE Academic 70 (her bölüm ≥ 70); Cambridge FCE Pass Grade B / CAE Pass Grade C. Belge başvuruda en fazla 2 yıllık olmalı. İngilizce okunmuş en az 4 dönem yalnızca AB/AEA, İsviçre, BK, ABD, Avustralya, YZ veya Kanada'daysa sayılıyor." },
         "ects": {
           "areas": [],
           "note": "Lisans, JKU Informatik (veya listelenen JKU lisansları) ile içerik ve kapsamca denk sayılırsa yalnızca 6 ECTS makine öğrenmesi gerekir; seçmelilerle tamamlanır. Denk sayılmazsa ilgili yapay zekâ ön bilgisiyle kabul edilip yüksek lisans sırasında ek 40 ECTS alınır. Mülakat veya giriş sınavı program sayfasında geçmiyor."

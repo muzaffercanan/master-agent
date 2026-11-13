@@ -58,7 +58,7 @@ export const QA_2026_11_05: QaEntry[] = [
                 <td><P k="jku/artificial-intelligence">JKU Yapay Zekâ</P></td>
                 <td className="num">88, her bölüm ≥ 22 · yeni ölçekte 4,5 (okuma, dinleme, yazma ≥ 4,5; konuşma ≥ 4)</td>
                 <td className="num">6,5, her bölüm ≥ 6,5</td>
-                <td><Src k="ozet" /></td>
+                <td><Src k="resmi" /></td>
               </tr>
               <tr>
                 <td><P k="th-deggendorf/artificial-intelligence-and-data-science">TH Deggendorf AI &amp; DS</P></td>
@@ -136,7 +136,6 @@ export const QA_2026_11_05: QaEntry[] = [
       </>
     ),
     unverified: [
-      "JKU: bölüm şartları (eski 88 / her bölüm 22; yeni 4,5 / konuşma ≥ 4; IELTS her bölüm 6,5) sayfa özetleyicisinden; jku.at uygulama içi tarayıcıda açılmıyor.",
       "Boğaziçi yüksek lisans: 'TOEFL 79, yazma 22; IELTS 6,5, yazma 6,5' uygulamadaki kayıttan; bulunan resmi belge 2017 tarihli. Yeni TOEFL ölçeğinde yüksek lisans için ne istendiği bilinmiyor.",
       "KIT, Bilkent, Pisa ve Erasmus Mundus satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı.",
       "Mannheim, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, İtalyan ve Türk okullarının bölüm şartı olmadığı yalnızca kayıtların sessizliğinden çıkarıldı.",
@@ -154,6 +153,7 @@ export const QA_2026_11_05: QaEntry[] = [
       { label: "FU Berlin – Foreign language admission requirements", url: "https://www.fu-berlin.de/en/studium/bewerbung/master/konsekutive-masterstudiengaenge/sprachliche-zugangsvoraussetzungen/index.html" },
       { label: "Passau – English as an admission requirement", url: "https://www.uni-passau.de/en/apply/requirements-for-study/english" },
       { label: "TU Wien – Competence in English", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
+      { label: "JKU – Language Proficiency in English", url: "https://www.jku.at/en/degree-programs/students/start-your-studies/proof-of-language-proficiency/language-proficiency-in-english/" },
       { label: "Heidelberg – Scientific Computing, How to apply", url: "https://mastersc.iwr.uni-heidelberg.de/application-admission/how-to-apply" },
       { label: "Boğaziçi YADYOK – Exams Equivalent to BÜYES/BUEPT", url: "https://yadyok.bogazici.edu.tr/en/pages/exams-equivalent-to-buyesbuept-and-other-exem/2446" },
       { label: "Boğaziçi – Başvuru Belgeleri (2017, PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/Assets/Documents/Dosyalar/Basvuru_Belgeleri.pdf" },

@@ -76,7 +76,7 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Şu an: `sapienza.json` → `requirements.gpa.note` (arayüzde "Ölçek farklı" görünür).
   - Nereden: recruitment@uniroma1.it.
 - [ ] **TU Wien ve JKU: kayıt son gününden sonra kabul taşınıyor mu?**
-  - Neden: TU Wien sayfası yalnızca 31 Ekim / 31 Mart son günlerini veriyor; JKU yalnızca arama özetinden.
+  - Neden: TU Wien ve JKU (`register-to-enroll/masters-degree-programs`) resmi sayfaları yalnızca 31 Ekim / 31 Mart şahsen kayıt son günlerini veriyor; sonraki döneme kabul erteleme kuralı yazmıyor.
   - Şu an: Soru-Cevap `kabul-erteleme`.
   - Nereden: TU Wien Admission Office, admission@jku.at.
 - [ ] **Verbal'ı boş (NS) GRE raporunu Türk okulları kabul ediyor mu?**

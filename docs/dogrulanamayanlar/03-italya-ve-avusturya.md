@@ -63,35 +63,4 @@ Resmi İtalya ve Avusturya üniversite sayfaları (tarayıcı gereken PoliMi/Pol
 
 ## Parça 3: Avusturya açıkları
 
-- [ ] **WU kabul depozitosu tutarı**
-  - Neden: son günler sayfası depozitoyu anıyor ama tutarı yazmıyor.
-  - Şu an: `wu.json` → `costs.note`.
-  - Nereden: WU "Application guide" sayfası/PDF'i.
-- [ ] **JKU Artificial Intelligence: 2027 yazı yabancı diploma son günü, genel şartlar ve TOEFL/IELTS bölüm eşikleri**
-  - Neden: jku.at uygulama içi tarayıcıda açılmıyor; register-to-enroll içeriğini betikle yüklüyor (`curl` ile boş geldi), genel kayıt 7 Ocak – 31 Mart 2027 görünse de üçüncü taraflar 31 Ekim / 30 Kasım 2026 diyor; dil bölüm eşikleri (eski 88/22, yeni 4,5/konuşma ≥ 4, IELTS 6,5) WebFetch özetinden. (28 Ekim, 30 Ekim, 5 Kasım ve 10 Kasım kayıtları birleştirildi.)
-  - Şu an: `jku.json` → yaz 2027 turu `2026-10-31` (`tahmin`) ve dil eşikleri; Soru-Cevap `bolum-esikleri`, `toefl-mi`.
-  - Nereden: jku.at → Language Proficiency in English, register-to-enroll (tarayıcı veya admission@jku.at).
-- [ ] **ISTA doktora maaşı ve iş sözleşmesi**
-  - Neden: resmi başvuru sayfası maaşı yazmıyor; iş sözleşmesi bilgisi üçüncü taraf ilanlardan.
-  - Şu an: Soru-Cevap `abd-dogrudan-doktora` / `bloke-hesapsiz-yollar` içinde yalnızca "tam fonlu" yazıyor.
-  - Nereden: phd.ista.ac.at, ISTA resmi iş ilanları.
-- [ ] **Avusturya kefalet beyanı (`Haftungserklärung`): Almanya'da yaşayan kefil ve onay yeri**
-  - Neden: OeAD "AB'de yaşayan biri" diyor, oesterreich.gv.at ikamet şartı yazmıyor; belgenin Almanya'daki Avusturya temsilciliğinde onaylatılıp onaylatılamayacağı ve gereken gelir bulunamadı.
-  - Şu an: Soru-Cevap `bloke-hesapsiz-yollar`, "Babanın Almanya'daki geliri".
-  - Nereden: migration.gv.at; Viyana MA 35; BMI Haftungserklärung formu.
-- [ ] **Avusturya: üniversitedeki öğrenci işi için AMS çalışma izni gerekir mi?**
-  - Neden: OeAD genel olarak haftada 20 saate kadar izin gerektiğini yazıyor; AuslBG'deki bilim/araştırma istisnasının öğrenci çalışanlarını kapsayıp kapsamadığı incelenmedi.
-  - Şu an: Soru-Cevap `master-asistanlik` "işveren AMS'ten izin alıyor" diyor.
-  - Nereden: AuslBG § 1 Abs. 2 (ris.bka.gv.at), TU Wien personel birimi.
-- [ ] **Avusturya: oturum izni uzatılırken geçim kanıtı yeniden isteniyor mu?**
-  - Neden: OeAD sayfasının uzatma bölümü para şartını yazmıyor.
-  - Şu an: Soru-Cevap `master-asistanlik` yalnızca ilk başvuru için iş gelirinin kabul edildiğini yazıyor.
-  - Nereden: Viyana MA 35 / oesterreich.gv.at uzatma sayfası.
-- [ ] **Avusturya: `studentische Mitarbeiter` ücreti (haftada 10 saat 689,80 €)**
-  - Neden: tutar toplu sözleşmenin § 49 Abs. 5 kuralından (IIIa'nın yarısı) ve Innsbruck Tıp Üniversitesi 2026 tablosundan hesaplandı; açık bir TU Wien ilanı okunamadı (ilanlar kapalıydı).
-  - Şu an: Soru-Cevap `master-asistanlik` tablosunda `resmi` (sözleşme metni + tablo).
-  - Nereden: jobs.tuwien.ac.at → açık "Studentische Mitarbeiter_in" ilanı.
-- [ ] **Avusturya: 12 aylık arama süresinde çalışma hakkı**
-  - Neden: `migration.gv.at` sayfasında yazmıyor.
-  - Şu an: Soru-Cevap `erasmus-mundus-sonrasi-is`.
-  - Nereden: migration.gv.at / AMS iş arama vizesi koşulları.
+Bu alt başlıktaki (Parça 3A) 8 Avusturya maddesinin tamamı 13 Kasım 2026'da birincil resmi kaynaklardan (WU Wien, JKU, ISTA, 2026–2027 Uni-KV + TU Graz/Uni Wien canlı ilanları, Parlament AuslBG, TU Wien Leitfaden, OeAD, BMI Form `029_2025` & 2026 Unterhaltsberechnung Broşürü, Stadt Wien MA 35, `oesterreich.gv.at`) doğrulanarak ilgili veri dosyalarına ve Soru-Cevap kayıtlarına işlendi (`08-tamamlananlar.md`). (JKU kayıt sonrası dönem taşıma e-posta maddesinin kaynak notu da `07-eposta-belge-ve-erisim.md`'de güncellendi.)

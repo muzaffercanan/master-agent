@@ -269,6 +269,7 @@ export const QA_2026_11_04: QaEntry[] = [
       { label: "Frankfurt UAS – Verspätete Einreise (geç geliş ve erteleme)", url: "https://www.frankfurt-university.de/internationale-zulassung/verspaetete-einreise" },
       { label: "KIT International – FAQ (kabul erteleme yok)", url: "https://www.intl.kit.edu/istudies/7392.php" },
       { label: "TU Wien – Master's programmes, other (inter)national bachelor's degree", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree" },
+      { label: "JKU – Master Başvuru ve Kayıt Rehberi", url: "https://www.jku.at/en/degree-programs/prospective-students/register-to-enroll/masters-degree-programs/" },
       { label: "PoliMi – Application status (Request to defer your admission)", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application-status" },
       { label: "Cenova Üniversitesi – International enrolment deadlines", url: "https://unige.it/en/internazionale/iscrizioni-internazionali/scadenze" },
       { label: "CDE – Student Agreement", url: "https://master-cde.eu/costs-funds/student-agreement/" },

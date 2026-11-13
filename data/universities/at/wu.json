@@ -34,7 +34,7 @@
       "currency": "EUR",
       "per": "semester"
     },
-    "note": "Zorunlu ÖH (öğrenci birliği) aidatı 26,20 €/dönem. Kabul teklifinden sonra 10 gün içinde bir kabul depozitosu ödeniyor; tutarı doğrulanamadı."
+    "note": "Zorunlu ÖH (öğrenci birliği) aidatı 26,20 €/dönem. İngilizce MSc kabullerinde teklif kabulüyle birlikte 10 gün içinde 200 € kayıt depozitosu (banka masrafları öğrenciye ait) yatırılır; Viyana'da şahsen kayıt ve harç/ÖH ödemesi tamamlanınca iade edilir, kayıt yaptırmayana iade edilmez."
   },
   "scholarships": [],
   "admissionsSummary": "İngilizce yüksek lisanslara üç 'öncelik son günü' ile başvuruluyor; her tarihten sonra jüri seçim yapıyor. Bir aday yalnızca bir programa kabul edilir; birden fazla programa aynı anda ve sıralı tercihle başvurulur.",
@@ -56,9 +56,13 @@
     {
       "label": "Öğrenim ücreti ve ÖH aidatı",
       "url": "https://www.wu.ac.at/en/students/administrative-information/tuition-fees-students-union-oeh-dues/"
+    },
+    {
+      "label": "Kabul depozitosu (200 €)",
+      "url": "https://www.wu.ac.at/en/programs/application-and-admission/deposit"
     }
   ],
-  "verifiedAt": "2026-11-05",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "quantitative-finance",
@@ -109,7 +113,7 @@
             }
           ],
           "status": "kesin",
-          "note": "Saat 23.59 CET. Sonuçlar: 1. tarih Aralık ortası, 2. tarih Mart sonu, 3. tarih Haziran ortası. WU, AB dışı adaylara vize süreci uzun olduğu için 1. tarihi öneriyor; o tarih (8 Ekim 2026) geçti, sıradaki 8 Ocak 2027. Kabul teklifi 10 gün içinde kabul edilip depozito ödenmeli."
+          "note": "Saat 23.59 CET. Sonuçlar: 1. tarih Aralık ortası, 2. tarih Mart sonu, 3. tarih Haziran ortası. WU, AB dışı adaylara vize süreci uzun olduğu için 1. tarihi öneriyor; o tarih (8 Ekim 2026) geçti, sıradaki 8 Ocak 2027. Kabul teklifi 10 gün içinde kabul edilip 200 € kayıt depozitosu ödenmeli (şahsen kayıt ve harç sonrası iade edilir)."
         }
       ],
       "requirements": {

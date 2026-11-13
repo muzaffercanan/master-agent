@@ -24,7 +24,7 @@
     ],
     "accepted": [
       "Kendi adına, Avusturya'dan erişilebilen (yabancı) banka veya tasarruf hesabı",
-      "AB'de yaşayan birinin kefalet beyanı (Haftungserklärung)",
+      "AB'de yaşayan birinin Avusturya noteri veya mahkemesi onaylı, en az 5 yıl geçerli kefalet beyanı (Haftungserklärung)",
       "Seyahat çeki",
       "Burs onay belgesi"
     ],
@@ -41,6 +41,8 @@
     { "label": "TU Wien: akademik takvim", "url": "https://www.tuwien.at/en/studies/admission/academic-calendar" },
     { "label": "TU Wien: İngilizce yeterlik", "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
     { "label": "OeAD: oturum izni ve geçim kanıtı", "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
+    { "label": "BMI: Haftungserklärung formu (Stand 07/2025, PDF)", "url": "https://www.bmi.gv.at/312/60a/files/b/029_2025_haftungserklaerung_v20250626_bf.pdf" },
+    { "label": "BMI: 2026 NAG Unterhaltsberechnung broşürü (PDF)", "url": "https://www.bmi.gv.at/312/files/Broschuere_Unterhaltsberechnung_Publikation_A4_2026_converted_webBF.pdf" },
     { "label": "grants.at: Avusturya resmi burs veritabanı", "url": "https://grants.at/en/" },
     { "label": "TU Graz High Potentials (Master)", "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials" },
     { "label": "FH Kärnten: TECH Scholarship", "url": "https://www.fh-kaernten.at/en/study/scholarships-grants/tech-scholarship" },

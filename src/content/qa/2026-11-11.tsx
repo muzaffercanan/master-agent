@@ -146,7 +146,7 @@ export const QA_2026_11_11: QaEntry[] = [
     asked: "2026-11-11",
     checked: "2026-11-11",
     short:
-      "Çalışabilirsin ama doktoradaki gibi değil. Almanya, İtalya ve Avusturya'da master öğrencisine ücret muafiyeti ve maaş veren bir asistanlık yok. Var olan şey saatlik öğrenci işi: Almanya'da HiWi (lisans mezununa en fazla 15,81 €/saat), Avusturya'da studentische Mitarbeiter (haftada 10 saat için ayda 689,80 € brüt, yılda 14 kez), İtalya'da PoliMi'de yılda en fazla 200 saat ve 3.500 €. Almanya'da vize için bloke hesabın yerini tutmaz: Türkiye'deki temsilcilik yalnızca bloke hesabı ve taahhütnameyi sayıyor, iş de genelde ancak geldikten sonra bulunuyor. Almanya'ya gidince, örneğin Berlin'de, iş sözleşmesi oturum izninde geçim kanıtına sayılabiliyor. Avusturya'da iş geliri resmen geçim kanıtı. Ayrıca bloke hesap bir ücret değil: para senin, her ay 992 €'su sana geri ödeniyor.",
+      "Çalışabilirsin ama doktoradaki gibi değil. Almanya, İtalya ve Avusturya'da master öğrencisine ücret muafiyeti ve maaş veren bir asistanlık yok. Var olan şey saatlik öğrenci işi: Almanya'da HiWi (lisans mezununa en fazla 15,81 €/saat), Avusturya'da studentische Mitarbeiter (2026'da haftada 10 saat için ayda 689,80 € brüt, 1 Ocak 2027'den 704,80 €, yılda 14 kez), İtalya'da PoliMi'de yılda en fazla 200 saat ve 3.500 €. Almanya'da vize için bloke hesabın yerini tutmaz: Türkiye'deki temsilcilik yalnızca bloke hesabı ve taahhütnameyi sayıyor, iş de genelde ancak geldikten sonra bulunuyor. Almanya'ya gidince, örneğin Berlin'de, iş sözleşmesi oturum izninde geçim kanıtına sayılabiliyor. Avusturya'da iş geliri hem ilk başvuruda hem oturum uzatmada (≥16 ECTS akademik başarıyla birlikte) resmen geçim kanıtı sayılıyor. Ayrıca bloke hesap bir ücret değil: para senin, her ay 992 €'su sana geri ödeniyor.",
     body: () => (
       <>
         <h3>Doktoradaki asistanlık ile master'daki iş aynı şey değil</h3>
@@ -177,9 +177,9 @@ export const QA_2026_11_11: QaEntry[] = [
               </tr>
               <tr>
                 <td>Avusturya</td>
-                <td>Studentische Mitarbeiter (C grubu): ders, araştırma veya idari destek</td>
-                <td>Haftada 20 saat için ayda 1.379,60 € brüt; 10 saat için 689,80 € (yılda 14 maaş).</td>
-                <td>Ders döneminde haftada en fazla 20 saat (Uni-KV § 30). AB dışı öğrenciye işveren AMS'ten çalışma izni alıyor; haftada 20 saate kadar iş piyasası testi yok.</td>
+                <td>Studentische Mitarbeiter (C grubu): araştırma/öğretim veya idari destek</td>
+                <td>2026'da haftada 20 saat için ayda 1.379,60 € brüt, 10 saat için 689,80 €; 1 Ocak 2027'den itibaren 20 saatte 1.409,60 €, 10 saatte 704,80 € (yılda 14 maaş: 4 çeyrekte yarım aylık ikramiye; TU Graz 2026 ilanı ve Uni Wien canlı doğrulandı).</td>
+                <td>Ders döneminde haftada en fazla 20 saat (Uni-KV § 30 Abs. 2). Araştırma ve öğretimdeki bilimsel öğrenci işleri (§ 1 Abs. 2 lit. i AuslBG, ör. <i>Studienassistent/in</i>) AMS çalışma izninden muaftır; idari/bilimsel olmayan üniversite görevleri ile dış işlerde işveren AMS'ten Beschäftigungsbewilligung alır (20 saate dek iş piyasası testi aranmaz).</td>
                 <td><Src k="resmi" /></td>
               </tr>
               <tr>
@@ -228,7 +228,7 @@ export const QA_2026_11_11: QaEntry[] = [
         <ul>
           <li><b>Bloke hesabın yerini tutan burs:</b> <Link to="/burs/erasmus-mundus">Erasmus Mundus</Link> ücreti ve geçimi karşılıyor, bloke hesabın yerine geçiyor. TEV-DAAD GNO 3,00 istediği için sana kapalı. <Link to="/burs/deutschlandstipendium">Deutschlandstipendium</Link> (300 €/ay) tek başına yetmez. Ayrıntılar <Link to="/burslar">Burslar</Link> sayfasında.</li>
           <li><b>İtalya + DSU bursu:</b> bloke hesap yok; burs çıkarsa ücret muafiyeti, nakit ve yurt veya kira desteği geliyor. Vizede 10.179,85 €'yu yine de göstermen gerekebilir, çünkü burs sonuçları geç çıkıyor.</li>
-          <li><b>Avusturya:</b> bloke hesap şart değil, iş geliri resmen geçim kanıtı sayılıyor (iş sözleşmesi + son 6 maaş bordrosu) ve farklı kaynaklar birleştirilebiliyor. İlk başvuruda 12 aylık tutarı yine önceden göstermen gerekiyor.</li>
+          <li><b>Avusturya:</b> bloke hesap şart değil, iş geliri resmen geçim kanıtı sayılıyor (iş sözleşmesi + son 6 maaş bordrosu + ödeme dekontu) ve farklı kaynaklar birleştirilebiliyor. İlk başvuruda 12 aylık tutar önceden gösterilir. <b>Oturum izni uzatılırken (Verlängerung):</b> OeAD, <i>oesterreich.gv.at</i>, Stadt Wien (MA 35) ve BMI belgelerine göre geçim kanıtı (2026'da 24 yaş altı 722,58 €, 24+ 1.308,39 € + 386,43 € üzeri kira farkı) her uzatmada yeniden istenir; buna ek olarak önceki öğrenim yılında en az 16 ECTS / 8 SSt akademik başarı (<i>Studienerfolgsnachweis</i>), devam eden kayıt belgesi, güncel KSV 1870 kredi raporu ve 218 € harç (2026) gerekir — üniversite/yan iş geliri uzatmada doğrudan geçim kanıtı olarak sunulabilir.</li>
           <li><b>Almanya'da ilk yıl bloke hesap veya taahhütname, sonra iş:</b> ilk yılı bloke hesapla ya da babanın taahhütnamesiyle geç; Almanya'da HiWi veya Werkstudent işi bulunca uzatmada iş gelirini göster.</li>
           <li><b>Türkiye'de vakıf okulunda tezli master:</b> ücret muafiyeti ve aylık burs veya asistanlık burada var. GNO şartları okul sayfalarında.</li>
         </ul>
@@ -237,8 +237,6 @@ export const QA_2026_11_11: QaEntry[] = [
     unverified: [
       "İtalya'da öğrenci izniyle haftada 20 saat ve yılda 1.040 saat sınırı: INPS ve Çalışma Müfettişliği (INL) belgeleri indirilemedi; arama özetinden ve ikincil sitelerden.",
       "İtalya'da PoliMi dışındaki okulların öğrenci işi ücretleri (UniBo, PoliTo, Padova, Sapienza, Pisa, Trento) okunmadı.",
-      "Avusturya'da üniversitenin öğrenci işi için de AMS çalışma izninin gerekip gerekmediği (AuslBG'deki bilim istisnası) incelenmedi; OeAD genel olarak 20 saate kadar izin gerektiğini yazıyor.",
-      "Avusturya'da oturum izni uzatılırken geçim kanıtının yeniden istenip istenmediği: OeAD sayfası uzatma bölümünde bunu yazmıyor.",
       "Almanya'da Berlin, Dresden, Darmstadt, Münih, Aachen, Münster ve Karlsruhe dışındaki belediyelerde uzatmada yan iş sözleşmesinin kabul edilip edilmeyeceği o şehrin yabancılar dairesine bağlı.",
       "2027 bloke hesap tutarı (≈ 1.052 € ve ≈ 1.080 €/ay) benim hesabım: BAföG reformu kabine aşamasında, yasa henüz çıkmadı; sağlık ve bakım sigortası payları da değişebilir.",
       "Almanya'daki özel sektör Werkstudent saat ücretlerini HiWi tarifeleriyle karşılaştıran resmi bir federal istatistik yok (BA Entgeltatlas yalnızca tam zamanlı çalışanları kapsıyor; bilinen yasal alt sınır 2026'da 13,90 €/saat).",
@@ -264,9 +262,14 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "BA Entgeltatlas Yardım (Werkstudent kapsam dışı)", url: "https://www.arbeitsagentur.de/hilfe-entgeltatlas" },
       { label: "BMFTR: BAföG kabine kararı (12 Ağustos 2026)", url: "https://www.bmftr.bund.de/SharedDocs/Kurzmeldungen/DE/2026/08/120826-bafoeg-kabinettsbeschluss.html" },
       { label: "PoliMi: öğrenci işbirlikleri ilanı, 2026/27 I. dönem (PDF)", url: "https://www.polimi.it/fileadmin/user_upload/campus-e-servizi/lavoro-e-collaborazioni/bando_collaborazioni_studentesche_I_sem_26_27_eng.pdf" },
-      { label: "Avusturya üniversiteler toplu sözleşmesi 2026 (§§ 30, 49; Vetmeduni kopyası, PDF)", url: "https://www.vetmeduni.ac.at/fileadmin/v/betriebsrat/Dokumente/KVUni_2026.pdf" },
-      { label: "Uni-KV maaş tabloları, 1 Ocak 2026 (Innsbruck Tıp Üniv. personel temsilciliği, PDF)", url: "https://www.i-med.ac.at/betriebsrat1/info/2026-Uni-KV-Gehaltstabelle-ab-1.1.2026.pdf" },
-      { label: "OeAD: oturum izni (öğrenci)", url: "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
+      { label: "Avusturya üniversiteler toplu sözleşmesi 2026–2027 (§§ 30, 49 Abs. 5, 54; Uni Wien PDF)", url: "https://www.univie.ac.at/fileadmin/user_upload/univie/dokumente/Kollektivvertrag/2026_2027_Uni-Kollektivvertrag.pdf" },
+      { label: "TU Graz – Studentische Mitarbeiter:innen ilanı (10 saat = 689,80 € brüt, PDF)", url: "https://www.tugraz.at/fileadmin/user_upload/Institute/BWL/Home/Startseite_Topics/Stellenausschreibung_Studasss2026.pdf" },
+      { label: "Uni Wien – Studienassistent*in ilanı (20 saat = 1.379,60 €)", url: "https://blog.univie.ac.at/people/studienassistentinnen-gesucht/" },
+      { label: "OeAD – Çalışma kuralları bilgi notu (AuslBG bilimsel faaliyet muafiyeti, 04/2025 PDF)", url: "https://oead.at/fileadmin/Dokumente/oead.at/OeAD_Stamm/Nach_Oesterreich/Einreise_und_Aufenthalt/Datenbank_Einreise_Aufenthalt/Infoblaetter/Englisch/Allgemeine_Info_-_Arbeiten_en.pdf" },
+      { label: "TU Wien – Leitfaden Fremdenrecht (Studienassistent AMS muafiyeti & idari işler)", url: "https://tiss.tuwien.ac.at/mbl/main/mbl_anhang?a=29&n=714" },
+      { label: "OeAD – Oturum izni (öğrenci) ve geçim/uzatma belgeleri", url: "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
+      { label: "oesterreich.gv.at – Aufenthaltsbewilligung Student uzatma (Verlängerungsantrag)", url: "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/2/1/1/Seite.120121" },
+      { label: "Stadt Wien (MA 35) – Aufenthaltsbewilligung Student & uzatma (218 € / 16 ECTS)", url: "https://www.wien.gv.at/amtswege/aufenthaltsbewilligung-student" },
     ],
   },
   {
@@ -375,7 +378,7 @@ export const QA_2026_11_11: QaEntry[] = [
             <tbody>
               <tr>
                 <td>ISTA (Avusturya, Klosterneuburg)</td>
-                <td>Lisans veya yüksek lisanslılara açık doktora programı; bilgisayar bilimi ve veri bilimi izleri var. Tam fonlu. Başlangıç her yıl 15 Eylül. Ön eleme Şubat'ta, mülakatlar Şubat sonu – Mart başı (çoğu çevrimiçi), teklifler 15 Nisan'a kadar kabul edilir.</td>
+                <td>Lisans veya yüksek lisanslılara açık doktora programı; bilgisayar bilimi ve veri bilimi izleri var. ISTA tarafından iş sözleşmesiyle istihdam edilir (yaklaşık 5 yıl, ÖGK tam sosyal/sağlık sigortalı, harç 0 €). 2026 brüt maaşı <b>3.053–3.673 €/ay (yılda 14 maaş</b> — Haziran ve Kasım'da çift ödeme); başlangıç lisans/YL girişine bağlı, ~1,5. yıldaki Qualifying Exam sonrası artar. Başlangıç her yıl 15 Eylül.</td>
                 <td className="num">8 Ocak 2027, 15:00 CET; referans mektupları 12 Ocak 2027</td>
                 <td><Src k="resmi" /></td>
               </tr>
@@ -406,7 +409,6 @@ export const QA_2026_11_11: QaEntry[] = [
       "AAU'nun %15 düşüş verisi: AAU sayfası 403 verdi; Washington Post ve arama özeti üzerinden.",
       "Seyahat kısıtlaması listesi Aralık 2025 tarihli bir üniversite sayfasından; Kasım 2026 itibarıyla değişmiş olabilir.",
       "Fulbright Türkiye 2027–28 son günü (Nisan 2026) bir üniversite sunumundan; fulbright.org.tr okunmadı.",
-      "ISTA doktora maaşı resmi sayfada yazmıyor; iş sözleşmesiyle çalıştırıldığı üçüncü taraf ilanlardan.",
       "Saarbrücken Graduate School'un hazırlık bursu resmi doktora bursu olsa da konsoloslukta sunulacak bireysel hibe belgesinin vize formatı temsilciliğe/okula sorularak netleştirilebilir.",
       "2026-ALES/3 tarihi (29 Kasım 2026) haber sitelerinden; ÖSYM takvimi okunmadı.",
       "Hocalara mail ve 'orta sıradaki okullarda şans daha yüksek' yorumları genel değerlendirme; kaynak yok.",
@@ -423,6 +425,8 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "University of Washington ISS – Expanded U.S. entry restrictions", url: "https://iss.washington.edu/presidential-proclamation-expanding-u-s-entry-restrictions/" },
       { label: "TÜBİTAK 2213-A Yurt Dışı Doktora Burs Programı 2026 çağrı duyurusu (PDF)", url: "https://tubitak.gov.tr/sites/default/files/2026-10/2213_A_Programi_cagri_duyurusu_2026.pdf" },
       { label: "ISTA – PhD application and admission", url: "https://phd.pages.ista.ac.at/phd-application-admission/" },
+      { label: "ISTA – Funding & Awards (2026 doktora maaşı ve istihdam)", url: "https://phd.pages.ista.ac.at/funding-and-awards/" },
+      { label: "ISTA – PhD Program FAQ (ÖGK sigorta & 0 € harç)", url: "https://phd.pages.ista.ac.at/phd-program-faq-2/" },
       { label: "Saarbrücken Graduate School of CS – Financial matters", url: "https://www.graduateschool-computerscience.de/financial-matters/" },
       { label: "Saarbrücken Graduate School of CS – Preparatory phase", url: "https://www.graduateschool-computerscience.de/preparatory-phase/" },
       { label: "Saarbrücken Graduate School of CS – Admission & Deadlines", url: "https://www.graduateschool-computerscience.de/admission/" },
@@ -437,7 +441,7 @@ export const QA_2026_11_11: QaEntry[] = [
     asked: "2026-11-11",
     checked: "2026-11-11",
     short:
-      "Parayı peşin bulmadan gitmenin yedi yolu var. En güçlüsü babanın Almanya'daki geliri: Almanya için taahhütname (Verpflichtungserklärung), Avusturya için Avusturyalı notere onaylatılan kefalet beyanı (Haftungserklärung). Bunlar olmazsa: bloke hesabın yerini tutan burslar; İtalya ve Avusturya gibi bloke hesap istemeyen ülkeler (para kilitlenmiyor ama gösterilmesi gerekiyor); GNO'nun yettiği devlet bursları (YLSY, TÜBİTAK 2213-A; ALES 75 şart); Almanya'ya öğrenci değil yazılımcı olarak gitmek (Mavi Kart); Türkiye'de burslu tezli yüksek lisans yapıp maaşlı doktoraya geçmek; bir yıl çalışıp biriktirmek.",
+      "Parayı peşin bulmadan gitmenin yedi yolu var. En güçlüsü babanın Almanya'daki geliri: Almanya için taahhütname (Verpflichtungserklärung), Avusturya için AB'de ikamet eden babanın Avusturya'daki bir noter veya mahkemede imzalayıp onaylatacağı kefalet beyanı (Haftungserklärung; yabancı noter veya konsolosluk onayı § 2 Abs. 1 Z 15 NAG'a uymaz). Bunlar olmazsa: bloke hesabın yerini tutan burslar; İtalya ve Avusturya gibi bloke hesap istemeyen ülkeler (para kilitlenmiyor ama gösterilmesi gerekiyor); GNO'nun yettiği devlet bursları (YLSY, TÜBİTAK 2213-A; ALES 75 şart); Almanya'ya öğrenci değil yazılımcı olarak gitmek (Mavi Kart); Türkiye'de burslu tezli yüksek lisans yapıp maaşlı doktoraya geçmek; bir yıl çalışıp biriktirmek.",
     body: () => (
       <>
         <h3>Yollar bir bakışta</h3>
@@ -446,7 +450,7 @@ export const QA_2026_11_11: QaEntry[] = [
             <thead><tr><th>Yol</th><th>Geçim kanıtına ne olur</th><th>Senin için şart</th><th>Kaynak</th></tr></thead>
             <tbody>
               <tr><td>1. Babanın taahhütnamesi (Almanya)</td><td>Bloke hesaba hiç gerek kalmaz.</td><td>Babanın haczedilebilir geliri ayda 992 €'yu karşılamalı (bakmakla yükümlü kimse yoksa yaklaşık 3.010 € net).</td><td><Src k="kayit" /></td></tr>
-              <tr><td>2. Babanın kefalet beyanı (Avusturya)</td><td>Kendi hesabında para göstermen gerekmez.</td><td>Avusturyalı bir noter veya mahkemede onay, en az 5 yıl geçerlilik, babanın ödeme gücünün belgesi.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>2. Babanın kefalet beyanı (Avusturya)</td><td>Kendi hesabında para göstermen gerekmez (sağlık sigortası ayrıca kanıtlanır).</td><td>AB ikameti yeterli; belge bizzat <b>Avusturyalı noter veya Avusturya mahkemesinde</b> onaylanmalı (≥ 5 yıl geçerli). 2026 net gelir eşiği: babanın kendi/hane tutarı (tek 1.308,39 €, evli hane 2.064,12 €) + senin tutarın (722,58 € &lt;24 / 1.308,39 € ≥24) + 386,43 € üzeri düzenli kira/kredi.</td><td><Src k="resmi" /></td></tr>
               <tr><td>3. Bloke hesabın yerini tutan burs</td><td>Burs belgesi geçim kanıtı olur.</td><td>Burstan burs değişir; aşağıda liste var.</td><td><Src k="kayit" /></td></tr>
               <tr><td>4. Bloke hesap istemeyen ülke</td><td>Para hesapta serbest durur, harcanmaz; yalnızca gösterilir.</td><td>İtalya: yılda 10.179,85 €. Avusturya: 24 yaş altı ayda 722,58 € × 12.</td><td><Src k="kayit" /></td></tr>
               <tr><td>5. Devlet bursu (YLSY, 2213-A)</td><td>Masrafları devlet öder.</td><td>GNO'n yetiyor; ALES en az 75; mecburi hizmet.</td><td><Src k="resmi" /></td></tr>
@@ -459,7 +463,7 @@ export const QA_2026_11_11: QaEntry[] = [
         <h3>1–2. Babanın Almanya'daki geliri</h3>
         <ul>
           <li><b>Almanya:</b> baban oturduğu şehrin yabancılar dairesinde taahhütname verirse bloke hesap gerekmiyor. Şartlar ve gereken maaş <Link to="/soru-cevap?s=garantor-baba">babanın garantörlüğü</Link> cevabında. Türkiye'deki temsilcilik bu yolu açıkça kabul ediyor.</li>
-          <li><b>Avusturya:</b> öğrenci oturum izninde "Haftungserklärung" (kefalet beyanı) resmen kabul ediliyor. OeAD'ye göre AB'de yaşayan biri verebiliyor, yani Almanya'daki baban da. Belge Avusturyalı bir noter veya Avusturya mahkemesinde onaylanmalı, en az 5 yıl geçerli olmalı, geri alınamıyor; baban ödeme gücünü belgelemeli. Gereken gelir tutarı resmi sayfada yok.</li>
+          <li><b>Avusturya:</b> öğrenci oturum izninde "Haftungserklärung" (kefalet beyanı) resmen kabul ediliyor. OeAD ve 2026 BMI Unterhaltsberechnung broşürüne göre (VwGH <i>Ra 2019/22/0165</i>) kefilin Avusturya vatandaşı olması veya Avusturya'da ikamet etmesi zorunlu değil — Almanya gibi bir AB ülkesinde yaşaması ve alacağın icra edilebilir olması yeterli. <b>Onay yeri:</b> § 2 Abs. 1 Z 15 NAG ve BMI Formu (029_2025) belgenin bizzat <b>Avusturyalı bir noter (ÖNK) veya Avusturya mahkemesi (<i>inländisches Gericht</i>)</b> tarafından onaylanmasını zorunlu kılar; Alman noteri veya Almanya'daki Avusturya konsolosluğu bu maddede yetkili onay mercii olarak yer almıyor. Belge en az 5 yıl geçerli ve geri alınamaz (ödeme gücü olmadan imza atanlara § 77 Abs. 2 NAG uyarınca 1.000–5.000 € idari para cezası uygulanır; tam kapsamlı sağlık sigortası ayrıca kanıtlanır). <b>Gereken net gelir (2026 BMI formülü):</b> icra haciz sınırı (§ 291a EO) değil ASVG eşikleri esas alınır: kefil kendisi için 1.308,39 € (eşle ortak hanede 2.064,12 €, her çocuk için +201,88 €) + senin için 722,58 € (&lt;24 yaş) veya 1.308,39 € (≥24 yaş) ve varsa tarafların 386,43 €'yu aşan düzenli kira/kredi/nafaka giderlerini net geliriyle (13./14. maaş dahil ×14/12) karşılamalıdır (ör. tek yaşayan baba ve &lt;24 yaş öğrenci için en az 2.030,97 € net; eşle ortak hanede 2.786,70 € net + 386,43 € üzeri gider farkı).</li>
           <li>Avusturya'da kaynaklar birleştirilebiliyor: biraz kendi paran, biraz babanın kefaleti olabilir (OeAD).</li>
         </ul>
 
@@ -514,13 +518,15 @@ export const QA_2026_11_11: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Avusturya kefalet beyanı: Almanya'da yaşayan birinin verebileceği OeAD'den (\"AB'de yaşayan biri\"); oesterreich.gv.at ikamet şartı yazmıyor. Belgenin Almanya'daki Avusturya temsilciliğinde onaylatılıp onaylatılamayacağı ve gereken gelir tutarı bulunamadı.",
       "Stipendium Hungaricum'un bloke hesap benzeri bir para kanıtı isteyip istemediği atlas kaydında 'bilinmiyor'.",
       "2026-ALES/3 tarihi haber sitelerinden; 2027 ALES takvimi henüz okunmadı.",
     ],
     sources: [
       { label: "OeAD: oturum izni (öğrenci)", url: "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
       { label: "oesterreich.gv.at: Haftungserklärung", url: "https://www.oesterreich.gv.at/de/themen/menschen_aus_anderen_staaten/aufenthalt/3/Seite.120230" },
+      { label: "BMI: Haftungserklärung formu (§ 2 Abs. 1 Z 15 NAG, 07/2025 PDF)", url: "https://www.bmi.gv.at/312/60a/files/b/029_2025_haftungserklaerung_v20250626_bf.pdf" },
+      { label: "BMI: 2026 NAG Unterhaltsberechnung broşürü (Bölüm 5 & 6.1, PDF)", url: "https://www.bmi.gv.at/312/files/Broschuere_Unterhaltsberechnung_Publikation_A4_2026_converted_webBF.pdf" },
+      { label: "Stadt Wien (MA 35): Gesicherter Lebensunterhalt (2026 hesaplama)", url: "https://www.wien.gv.at/zusammenleben/einwanderung-aufenthalt-gesicherter-lebensunterhalt" },
       { label: "Almanya'nın Türkiye temsilcilikleri: eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
       { label: "Almanya'nın Türkiye temsilcilikleri: Bilgi Notu 46F (Erasmus stajı eksik tutar tamamlama)", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2769646-2769646" },
       { label: "Konsolosluk Hizmet Portalı: Studies (finansman birleştirme)", url: "https://digital.diplo.de/studium" },

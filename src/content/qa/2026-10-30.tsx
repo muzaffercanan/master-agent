@@ -301,7 +301,7 @@ export const QA_2026_10_30: QaEntry[] = [
           <li><P k="polimi/computer-science-and-engineering">PoliMi</P>: {yes}. Türkiye satırı: derslerin en az %75'inin İngilizce olduğunu gösteren resmi belge yeterli. <b>Ama aynı satır başvuru için asgari GNO 3,00/4 istiyor; senin 2,75'in bu eşiğin altında.</b> Uygulamadaki kayıt bunu "%70 civarı" diye yazıyordu; düzelttim.</li>
           <li><P k="unibo/artificial-intelligence">UniBo AI</P>: {no}. Program sayfası yabancı üniversitelerin İngilizce eğitim (MOI) yazısını açıkça kabul etmiyor; muafiyet yalnızca İngilizce konuşulan ülkelerde okunan dereceler için. IELTS 5,5 / TOEFL iBT 80, belge 3 yıldan eski olmamalı.</li>
           <li><P k="tuwien/data-science">TU Wien</P>: {no}. İngilizce lisans yalnızca AB/AEA, İsviçre, Birleşik Krallık, ABD, Kanada, Avustralya veya Yeni Zelanda'da okunduysa sayılıyor. IELTS 6,5 / TOEFL 87.</li>
-          <li><P k="jku/artificial-intelligence">JKU AI</P>: {no}. İngilizce okunmuş en az 4 dönem yalnızca AB/AEA, İsviçre, BK, ABD, Avustralya, YZ veya Kanada'daysa sayılıyor. IELTS 6,5 / TOEFL 4,5 (8. soruda eklendi; sayfa özetleyiciyle okundu).</li>
+          <li><P k="jku/artificial-intelligence">JKU AI</P>: {no}. İngilizce okunmuş en az 4 dönem yalnızca AB/AEA, İsviçre, BK, ABD, Avustralya, YZ veya Kanada'daysa sayılıyor. IELTS 6,5 / TOEFL 4,5 (bkz. <Link to="/soru-cevap?s=toefl-mi">8. soru</Link>).</li>
         </ul>
       </>
     ),
@@ -595,7 +595,7 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr className="qa-group"><td colSpan={4}>Almanya ve Avusturya</td></tr>
               <tr><td><P k="tu-berlin/computer-science">TU Berlin</P></td><td className="num">86 / 4,5</td><td>{yes}. MyBest kabul edilmiyor, tek oturumdaki puan sayılıyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tuwien/data-science">TU Wien</P></td><td className="num">87 / 4,5</td><td>{yes}</td><td><Src k="resmi" /></td></tr>
-              <tr><td><P k="jku/artificial-intelligence">JKU AI</P></td><td className="num">88 / 4,5 (konuşma ≥ 4, diğerleri ≥ 4,5)</td><td>{yes}</td><td><Src k="ozet" /></td></tr>
+              <tr><td><P k="jku/artificial-intelligence">JKU AI</P></td><td className="num">88 / 4,5 (konuşma ≥ 4, diğerleri ≥ 4,5)</td><td>{yes}</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="passau/computer-science">Passau</P></td><td className="num">72–94 / 4,0–4,5 (ITP ≥ 543 de kabul)</td><td>{yes} (TOEFL@home)</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="th-deggendorf/artificial-intelligence-and-data-science">TH Deggendorf AI &amp; DS</P></td><td className="num">72–94</td><td>{no}. Test Date puanı gerekli; Home Edition, ITP ve MyBest yok (&lt; 2 yıl).</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="kit/computer-science">KIT</P></td><td className="num">90</td><td>{maybe("Yazmıyor")}. Puan süresiz geçerli sayılıyor.</td><td><Src k="resmi" /></td></tr>
@@ -640,7 +640,7 @@ export const QA_2026_10_30: QaEntry[] = [
       "ÖSYM'nin yeni 1–6 ölçeği için tablo yayımlayıp yayımlamadığı bilinmiyor; okunan 11 Mart 2025 belgesi yalnızca 0–120 ölçeğini içeriyor.",
       "Koç, Sabancı, GSÜ, Özyeğin, TOBB ETÜ ve Hacettepe'nin Home Edition'ı kabul etmediği ÖSYM'nin 'devlet üniversitesi binası' kuralından çıkarım; okulların sayfalarında açıkça okunmadı. Bu okulların eşikleri önceki cevaplardan, bugün yeniden açılmadı.",
       "Boğaziçi'nin TOEFL eşiği 2015 tarihli Senato belgesinden; Home Edition kuralı yazmıyor.",
-      "JKU sayfası tarayıcıda açılmadı, sayfa özetleyiciyle okundu. RWTH için 8504 kodu GRE PDF'inde doğrulandı; TOEFL için RWTHonline doğrulaması esas, eski rehberdeki 8504 notu teyit bekliyor.",
+      "RWTH için 8504 kodu GRE PDF'inde doğrulandı; TOEFL için RWTHonline doğrulaması esas, eski rehberdeki 8504 notu teyit bekliyor.",
       "KIT, Bonn, TU Dresden, RWTH, FU Berlin, Goethe, RPTU, TUM, Mannheim, PoliMi, UniBo ve EMAI dışındaki Erasmus Mundus programları Home Edition hakkında bir şey yazmıyor ya da bu oturumda bakılmadı.",
       "Würzburg CS sayfasında TOEFL eşiği yok. Heidelberg, Stuttgart CS, LMU, FAU (Anubis koruması), Frankfurt UAS (site yenileniyor) ile CDE, CyberMACS, CYBERUS ve EMECS'in TOEFL kurallarına bu soru için bakılmadı.",
       "EMAI'nin 'her bölüm ≥ 22' şartının yeni ölçekteki karşılığı programın sayfasında yazmıyor.",
