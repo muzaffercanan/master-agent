@@ -2,6 +2,14 @@
 
 Daha önce resmi kaynaklardan doğrulanıp kapatılan maddeler. Arayüzde "Doğrulanmış olanları da göster" işaretlendiğinde listelenir.
 
+## 13 Kasım 2026: Parça 2C — Erasmus Mundus sonrası çalışma (`erasmus-mundus-sonrasi-is`)
+
+- [x] **AB Birim Hibe Sözleşmesi & Direktif 2016/801 (mad. 25, 25/9, 31)**: Resmî AB Erasmus+ EMJM Unit Model Grant Agreement (s. 75–78) doğrulandı — mezuniyet sonrası geri dönüş/zorunlu hizmet şartı yok; Belçika (`Art. 61/1/9`), Fransa (`étudiant-programme de mobilité`) ve İsveç (`≥2 yarıyıl`) hareketlilik öğrencilerini kapsıyor (`erasmus-mundus-sonrasi-is`).
+- [x] **Hollanda (`ind.nl` + Form `7523-2026/3`)**: EMJM mezunlarının QS/THE/ARWU ilk 200 okul şartı aranmadan, mezuniyetten itibaren 3 yıl içinde 1 yıllık ücretsiz iş arama/çalışma serbestili (`TWV niet vereist`, Nuffic IDW ile) iznine başvurabildiği doğrulandı.
+- [x] **Fransa (`Service-Public F17319`) & Belçika (`DOFI`) & Avusturya (`§ 64/4 NAG`) & İtalya (`Normattiva`)**: Fransa RECE kartı geçerliyken eğitimle ilgili ve aylık brüt `> 2.800,53 €` işte çalışma serbestisi; Belçika sınırsız işgücü erişimi ve 15 gün önceden/yurt dışından 3 ayda başvuru; Avusturya ≤20 saat AMS izni + testsiz RWR geçişi; İtalya Normattiva `Art. 39-bis.1/2` kapsamında ararken çalışma serbestisi ve kota dışı dönüşüm doğrulandı.
+- [x] **İspanya (`BOE`), Danimarka (`SIRI`), Norveç (`UDI`), Estonya (`PPA`), İsveç (`Migrationsverket`)**: İspanya konsolide `Ley 14/2013 DA 17ª` & `RD 1155/2024 mad. 190.10` ile **24 ay** (çalışılamaz; Hoja 20 özetinin güncel olmayan "12 ay" notu düzeltildi); Danimarka 1 Ekim 2026 sonrası genel 1 yıl kuralına karşın **Türk vatandaşlarına 3 yıl** + **ST7** ile süresiz tam çalışma; Norveç `28.448 NOK/ay`; Estonya güncel `politsei.ee` bağlantısıyla `270 gün`; İsveç `10.656 SEK/ay`, 11 Haziran 2026 öğrenci ve 1 Haziran 2026 %75 maaş muafiyeti kuralları doğrulandı.
+- [x] **Portekiz (`AIMA`), Hırvatistan (`Zakon o strancima mad. 76`), Çekya (`IPC`), Macaristan (`OIF`), Slovenya (`ZTuj-2 mad. 44b`), Yunanistan (`5038/2023 mad. 119`), Lüksemburg (`Guichet.lu`)**: Portekiz `Art. 122/1-p` (`1 yıl`), Hırvatistan (`12 aya kadar`), Çekya (`9 ay`, serbest çalışma), Macaristan (`9 aya kadar`), Lüksemburg/Yunanistan (`12 ay`), Slovenya (`9 ay`) ile 20 EM programının güncel hareketlilik tablosu (`IPCV ai`, `RE_PLAY`, `MATHS-DISC`, `EMECS`, `CYBERSURE` dahil) işlendi.
+
 ## 13 Kasım 2026: Parça 2B — Erasmus Mundus (20 program, dil/GRE/referans ve erteleme)
 
 - [x] **AISS (Tallinn Üniversitesi Türkiye kuralı & ÕIS `DTSSM/24.DT` müfredat)**: `tlu.ee/en/turkey` Lise/Lisans + `>=%60` not koşulu, `120 ECTS` modül dağılımı ve TOEFL DI `0449` doğrulandı (`erasmus-mundus.json`, `toefl-ucretsiz-rapor`).

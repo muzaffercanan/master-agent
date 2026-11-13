@@ -150,6 +150,10 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: `auswaertiges-amt.de` Finansman SSS'si (08) menşe ülke kamu bursunu yalnızca DAAD veya başka bir Alman burs kuruluşu yerleştirmeye aracılık ettiyse (`vermittelt`) bloke hesap yerine sayıyor; MEB/YLSY ödenekleri `1.840 €/ay` eşiğin üstünde olsa da Türkiye temsilciliklerinin pratikte hangi ek belgeyi istediği resmi olarak yayımlanmıyor.
   - Şu an: `ylsy.json` → `blockedAccount: unknown`, `blockedAccountNote`.
   - Nereden: MEB YLSY / Almanya temsilciliği.
+- [ ] **Erasmus Mundus sonrası iş arama: ortak derece (joint degree) ve tam metin teyidi (IT, NO, ES, LU, EL, SI)**
+  - Neden: İtalya (`TUI mad. 39-bis.1` on Normattiva), Norveç (`udi.no`) ve İspanya (`RD 1155/2024 mad. 190.10`) ulusal metinleri derecenin o ülkede alınmış/tamamlanmış olmasını arıyor; Erasmus Mundus ortak diplomasının Questura/UDI/Extranjería pratiğinde nasıl sayıldığı resmi metinde açık değil. Ayrıca Lüksemburg (`Guichet.lu`), Yunanistan (`Yasa 5038/2023 mad. 119`) ve Slovenya (`ZTuj-2 mad. 44b`) için arama süresindeki çalışma izni kapsamı yalnızca resmi/mevzuat özetinden alındı, tam metin ayrıca teyit edilmedi.
+  - Şu an: Soru-Cevap `erasmus-mundus-sonrasi-is`.
+  - Nereden: ilgili ülkenin göç dairesi (Questura, UDI, Extranjería, Guichet.lu, Yunan Göç Bakanlığı, PISRS tam metin) veya son yıl koordinatör üniversitenin uluslararası ofisi.
 
 ## İnsan doğrulaması (CAPTCHA) veya resmi statik verisi olmayanlar
 
@@ -196,3 +200,7 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: `https://www.upf.edu/web/masters/1_requisits` sayfası canlı kontrolde Cloudflare doğrulamasına takıldığı için açılamadı (`preinscripcio` sayfasındaki `30,21 €` ücret ve EMAI SSS metni arasındaki fark doğrulanmayı bekliyor).
   - Şu an: `erasmus-mundus.json` → `emai`.
   - Nereden: UPF genel kabul sayfası (doğrudan erişim) ve `emai.eu@upf.edu`.
+- [ ] **Finlandiya (Migri): mezuniyet sonrası arama izni sayfası Cloudflare Turnstile doğrulaması arkasında**
+  - Neden: `https://migri.fi/en/seeking-work-after-graduation-or-completion-of-research` canlı kontrolde Cloudflare Turnstile (`HTTP 403 Just a moment`) ile korunduğu için doğrudan açılamadı; 2 yıl ve parçaya bölme ayrıntısı resmi özetten korundu.
+  - Şu an: Soru-Cevap `erasmus-mundus-sonrasi-is`.
+  - Nereden: `migri.fi` (kullanıcının kendi tarayıcısında elle).
