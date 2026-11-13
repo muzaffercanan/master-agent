@@ -79,6 +79,10 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: TU Wien ve JKU (`register-to-enroll/masters-degree-programs`) resmi sayfaları yalnızca 31 Ekim / 31 Mart şahsen kayıt son günlerini veriyor; sonraki döneme kabul erteleme kuralı yazmıyor.
   - Şu an: Soru-Cevap `kabul-erteleme`.
   - Nereden: TU Wien Admission Office, admission@jku.at.
+- [ ] **PoliMi: kabul erteleme (deferral) uygunluk ve süre şartları**
+  - Neden: `polimi.it/.../application-status` resmi sayfası yalnızca `"deferral requests for the 2026/2027 academic year are now closed"` ifadesini veriyor; kimlerin hangi gerekçeyle erteleyebildiğine dair ayrıntılar halka açık başvuru sayfalarında yayımlanmıyor (oturum/Online Services portalı arkasında).
+  - Şu an: Soru-Cevap `kabul-erteleme`.
+  - Nereden: PoliMi International Admissions / Online Services hesabı.
 - [ ] **Verbal'ı boş (NS) GRE raporunu Türk okulları kabul ediyor mu?**
   - Neden: hiçbir okulda yazılı olarak yayımlanmamış.
   - Şu an: Soru-Cevap `gre-verbal`.
@@ -184,6 +188,10 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: `www.unitn.it` ayrı bir Cloudflare doğrulaması istiyor. Ücret tablosu çağrıdan okundu ama vergi ve pul orada yok.
   - Şu an: `trento.json` → ücret notunda "doğrulanmadı"; `it.json` → "Trentino tutarı doğrulanmadı".
   - Nereden: `www.unitn.it/en/node/1023` (ücretler), `www.unitn.it/en/node/1328` (burslar), Opera Universitaria Trento — kullanıcının kendi tarayıcısında.
+- [ ] **Trento: `150 ore` idari/BT/rehberlik alt ekleri (`Allegati 1–4`)**
+  - Neden: `www.unitn.it/it/studiare/collabora-con-noi/150-ore` Cloudflare Turnstile (`HTTP 403`) arkasında olduğu için doğrudan açılamadı. Genel UniTn 2026/27 çağrısı (`150 saat`), All. 5 uzmanlık saati (`9,00 €/saat`) ve Opera Universitaria ücretleri (`6,00–9,00 €/saat`) ise OperaUni sitesinden doğrulandı.
+  - Şu an: Soru-Cevap `master-asistanlik` (All. 5 ve OperaUni tutarlarıyla).
+  - Nereden: `www.unitn.it/it/studiare/collabora-con-noi/150-ore` — kullanıcının kendi tarayıcısında.
 - [ ] **Büyük dört şehir dışındaki WG kira rakamları**
   - Neden: Moses Mendelssohn Enstitüsü (MMI) Kış 2026/27 bülteninde yalnızca Münih 850, Berlin 650, Hamburg 650, Köln 640, Frankfurt 630, Bonn 565 € var; diğer şehirlerin verisi yalnızca basına veriliyor. Tablodakiler Studis Online tahmini.
   - Şu an: Soru-Cevap `almanya-sehirler` tablosunda "≈" işaretli şehirler (Bochum 385 € Bahar 2026 verisi).

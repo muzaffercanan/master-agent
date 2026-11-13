@@ -33,23 +33,14 @@
   "costs": {
     "tuition": {
       "kind": "paid",
-      "feeNonEU": { "amount": 1383, "currency": "EUR", "per": "year" },
-      "note": "Ücret yönetmeliği (2025/26'dan itibaren kayıt olanlar), Ek 2: AB dışı öğrencinin yıllık ücreti vatandaşlık ülkesinin kişi başı GSYİH'sine göre 600–3.600 € arası; Türkiye satırı 1.544 €, bölge vergisi (140 €), pul (16 €) ve sigorta (5 €) dahil. Burada 1.383 € katkı payı ayrı, bölge vergisi ayrı gösterildi. 2026/27 ve 2027/28 tablosu ayrıca doğrulanmadı."
+      "feeNonEU": { "amount": 1548, "currency": "EUR", "per": "year" },
+      "note": "2026/27 ücret yönetmeliği (Rektör Kararı DR 701/2026, 10 Temmuz 2026), Ek 2: Türkiye satırı toplam 1.709 €/yıl — 1.548 € katkı payı + 161 € Extra-PoliTo (140 € EDISU bölge vergisi + 16 € pul + 5 € kaza sigortası). 2025/26 tablosunda toplam 1.544 € (1.383 € + 161 €) idi. 2027/28 ülke tablosu genelde Temmuz'da yayımlanır."
     },
     "regionalFee": { "region": "Piemonte", "fee": { "amount": 140, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin" },
     "applicationFee": { "amount": 50, "currency": "EUR", "per": "once" },
     "note": "Ayrıca 16 € pul ve 5 € kaza sigortası."
   },
   "scholarships": [
-    {
-      "name": "TOPoliTO bursu",
-      "provider": "Politecnico di Torino",
-      "coverage": "Seçilen uluslararası lisans ve yüksek lisans öğrencilerine yılda 8.000 € brüt. Çağrı metni, seçim ölçütleri ve 2027/28 son günü bu araştırmada okunamadı.",
-      "amount": { "amount": 8000, "currency": "EUR", "per": "year" },
-      "audience": "all",
-      "link": "https://www.polito.it/en/education/international-students/financial-aid",
-      "status": "tahmin"
-    },
     {
       "name": "Invest Your Talent in Italy",
       "provider": "MAECI, ICE, Uni-Italia",
@@ -61,18 +52,21 @@
     }
   ],
   "admissionsSummary": "Yabancı diplomalılar için iki başvuru çağrısı var (2026/27'de Ocak–Şubat ve Mart–Nisan). Bilgisayar alanındaki İngilizce programlar (Computer Engineering, Cybersecurity Engineering, Data Science and Engineering, ICT for Smart Societies) aynı şartları istiyor: mühendislik veya bilgisayar lisansı, ders tanımları, IELTS 5,5. GRE zorunlu değil ama 'çok değerli'. Asgari GNO yayımlanmıyor.",
-  "fundingSummary": "Türk vatandaşı için ücret zaten düşük (2025/26 tablosunda her şey dahil 1.544 €/yıl). Üstüne TOPoliTO (8.000 €/yıl), IYT ve EDISU Piemonte'nin bölgesel bursu var.",
+  "fundingSummary": "Türk vatandaşı için ücret zaten düşük (2026/27 DR 701/2026 tablosunda her şey dahil 1.709 €/yıl = 1.548 € katkı payı + 161 € EDISU/pul/sigorta). IYT ve EDISU Piemonte'nin bölgesel bursu güncel; geçmişte 8.000 €/yıl (GRE ile) verilen TOPoliTO programı ise PoliTo finansal destek sayfasında 'geçmiş akademik yıllardaki projeler' altına alındı (son lisans ve yüksek lisans çağrısı 2023/24'te kaldı, yeni çağrı yok); güncel bölüm/dış burslar Scholarships and Awards sayfasında ilan ediliyor.",
   "people": [],
   "links": [
     { "label": "PoliTo: yabancı diplomayla yüksek lisans başvurusu", "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification" },
     { "label": "PoliTo: 2026/27 programlara göre şartlar (PDF)", "url": "https://www.polito.it/sites/default/files/2025-12/A.%20Y.%2020262027%20COURSE%20SPECIFIC%20REQUIREMENTS.pdf" },
-    { "label": "PoliTo: uluslararası öğrenciler için burslar", "url": "https://www.polito.it/en/education/international-students/financial-aid" }
+    { "label": "PoliTo: uluslararası öğrenciler için burslar", "url": "https://www.polito.it/en/education/international-students/financial-aid" },
+    { "label": "PoliTo: güncel burslar ve ödüller (Scholarships and Awards)", "url": "https://www.polito.it/en/education/services-and-life-at-politecnico/right-to-education-and-tuition-fees/scholarships-and-awards" },
+    { "label": "PoliTo: TOPoliTO geçmiş çağrılar (son 2023/24)", "url": "https://www.polito.it/didattica/studenti-internazionali/supporto-economico/topolito-calls-for-scholarships" }
   ],
   "sources": [
     { "label": "PoliTo: Applicants with a non-Italian qualification (2026/27 son günleri)", "url": "https://www.polito.it/en/education/applying-studying-graduating/admissions-and-enrolment/master-s-degree-programmes/applicants-with-a-non-italian-qualification" },
-    { "label": "PoliTo: ücret yönetmeliği, 2025/26'dan itibaren kayıt olanlar (PDF)", "url": "https://www.polito.it/sites/default/files/2025-10/ENG_Regolamento%20contribuz_immatricolati_post%20CDA_from25-26.pdf" }
+    { "label": "PoliTo: 2026/27 ücret yönetmeliği, DR 701/2026 (PDF)", "url": "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20%2B%20LM_LS.pdf" },
+    { "label": "PoliTo: TOPoliTO geçmiş çağrılar arşivi (2023/24)", "url": "https://www.polito.it/didattica/studenti-internazionali/supporto-economico/topolito-calls-for-scholarships" }
   ],
-  "verifiedAt": "2026-11-04",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "computer-engineering",

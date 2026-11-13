@@ -44,7 +44,7 @@ Tek satırda onlarca okul veya programı kapsayan, veri tamlığı (`npm run aud
   - Şu an: Soru-Cevap `ielts-turu`.
   - Nereden: program sayfaları veya sınava girmeden önce e-postayla teyit.
 - [ ] **TOEFL Home Edition hakkında yazmayan programlar**
-  - Neden: KIT, Bonn, Saarland, Tübingen, TU Dresden, RWTH, Mannheim, PoliMi, UniBo AI sayfalarında Home Edition açıkça geçmiyor; EMAI dışındaki Erasmus Mundus programlarına `toefl-mi` oturumunda bakılmadı.
+  - Neden: KIT, Bonn, Saarland, Tübingen, TU Dresden, RWTH, Mannheim, UniBo AI sayfalarında Home Edition açıkça geçmiyor; EMAI dışındaki Erasmus Mundus programlarına `toefl-mi` oturumunda bakılmadı.
   - Şu an: Soru-Cevap `toefl-mi`.
   - Nereden: programların dil şartı / SSS sayfaları.
 - [ ] **TOEFL kuralına hiç bakılmayan programlar**

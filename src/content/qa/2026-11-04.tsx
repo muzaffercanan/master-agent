@@ -231,7 +231,7 @@ export const QA_2026_11_04: QaEntry[] = [
         <h3>Avusturya, İtalya ve Erasmus Mundus</h3>
         <ul>
           <li><b>Avusturya (<P k="tuwien/data-science">TU Wien</P>):</b> kabul mektubuyla şahsen kayıt kışta 31 Ekim'e, yazda 31 Mart'a kadar mümkün. Bu tarihten sonrası için ertelemeyle ilgili bir kural yazmıyor. TU Wien ve <P k="jku/artificial-intelligence">JKU</P> iki dönemde de alıyor, yani yeniden başvurursan 6 ay kaybedersin.</li>
-          <li><b>İtalya:</b> PoliMi'nin resmi sayfasında "kabulü erteleme talebi" diye ayrı bir başlık var; 2026/27 için talepler kapanmış, şartları sayfada yazmıyor. Diğer İtalyan okullarında vizesi geç çıkanlara kayıt için ek süre tanınıyor (örneğin Cenova Üniversitesi'nde geldikten sonra 45 gün; arama özetinden). İtalya'da çoğu program yalnızca güzün başlıyor.</li>
+          <li><b>İtalya:</b> PoliMi'nin resmi sayfasında "kabulü erteleme talebi" diye ayrı bir başlık var; 2026/27 için talepler kapanmış, uygunluk ve süre şartları halka açık sayfalarda yazmıyor. Diğer İtalyan okullarında vizesi geç çıkanlara kayıt için ek süre tanınıyor: Cenova Üniversitesi'nin (UniGe) resmi takvim sayfasına göre AB dışı yüksek lisans ön kaydı 30 Kasım 2026'da kapanıyor (geç kayıt ücretiyle 10 Mart 2027'ye kadar), öğrenci vizesine başvuranlar <b>İtalya'ya varıştan sonraki 45 gün içinde</b> işlemi tamamlarsa geç kayıt ücreti ödemiyor; İtalya'ya varış son günü ise 25 Ocak 2027. İtalya'da çoğu program yalnızca güzün başlıyor.</li>
           <li><b>Erasmus Mundus:</b> tek tip bir AB kabul erteleme hakkı yok; <b>kayıt öncesi giriş yılı ertelemesi</b> her konsorsiyumun kendi sözleşmesine bağlı: <b>MIR</b> SSS kesinlikle izin vermiyor, <b>IFROS</b> 500 €'luk yatırmayı yalnızca vize reddi veya mücbir sebepte sonraki alıma aktarabiliyor, <b>CDE</b> Öğrenci Sözleşmesi (§§ 3.3.1–3.3.3) vize/hastalık gecikmesinde EACEA'ya danışıldığını yazıyor. Buna karşın <b>kayıt sonrası geçici kesinti</b> (ciddi sağlık, aile veya doğum gerekçesiyle ve koordinatör onayıyla) mümkün; öğrenci fiziksel olarak dönene dek aylık ödemeler durduruluyor (CDE §§ 3.5–3.6, EMECS § 5.2.3, NeuroData SSS).</li>
         </ul>
 
@@ -250,7 +250,7 @@ export const QA_2026_11_04: QaEntry[] = [
       "İlk dönemde izin (Urlaubssemester) alınıp alınamayacağına dair bir okul kuralı okunmadı.",
       "Vizesi gecikip bir sonraki döneme yeni kabul alan adayın mevcut vize başvurusunu yeni kabul mektubuyla güncelleyip güncelleyemeyeceği bilinmiyor.",
       "TU Wien ve JKU'da kayıt son gününden sonra kabulün bir sonraki döneme taşınıp taşınmadığı yazmıyor.",
-      "PoliMi'nin erteleme talebi şartları (kim, ne zaman, kaç yıl) sayfada yok. Cenova Üniversitesi'nin 45 gün kuralı arama özetinden.",
+      "PoliMi'nin halka açık başvuru durumu sayfası yalnızca 2026/27 erteleme taleplerinin kapandığını belirtiyor; kimlerin hangi süreyle erteleyebildiğine dair şartlar halka açık sayfalarda yayımlanmıyor.",
       "Tablodaki yaz son günleri atlastaki 2026-27 kayıtlarından; bir sonraki yılın tarihleri henüz yayımlanmadı.",
     ],
     sources: [

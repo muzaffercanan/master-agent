@@ -54,10 +54,14 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
 
 ## Tarih bekleyenler: İtalya, Erasmus Mundus ve genel tahminler
 
-- [ ] **2027/28 başvuru tarihleri (UniBo AI, UniBo QF, PoliTo, Pisa, Sapienza)**
-  - Neden: 2027/28 çağrıları 10 Kasım 2026 itibarıyla henüz yayımlanmadı (Sapienza 403); 2026/27 takvimi bir yıl kaydırıldı. (4, 5 ve 10 Kasım kayıtları birleştirildi.)
-  - Şu an: ilgili okul JSON'larında `tahmin` (UniBo AI: 27 Kasım – 14 Ocak / 25 Şubat / 9 Nisan; PoliTo: 19 Aralık – 29 Ocak ve 2 Nisan 2027; Pisa: 5 Şubat 2027; Sapienza: 22 Aralık 2026 – 15 Mayıs 2027).
-  - Nereden: UniBo AI "How to enrol" PDF'i; PoliTo "Applicants with a non-Italian qualification"; didattica.di.unipi.it; uniroma1.it (tarayıcıyla).
+- [ ] **2027/28 başvuru tarihleri (UniBo AI, UniBo QF, PoliTo, Sapienza)**
+  - Neden: 2027/28 çağrıları 10 Kasım 2026 itibarıyla henüz yayımlanmadı (Sapienza 403); 2026/27 takvimi bir yıl kaydırıldı. (4, 5 ve 10 Kasım kayıtları birleştirildi. Pisa Computer Science 2027/28 AB dışı çağrısı `Bando2026_corsi_internazionali.pdf` ile **1 Şubat 2027** olarak yayımlanıp kesinleştiği için buradan çıkarıldı.)
+  - Şu an: ilgili okul JSON'larında `tahmin` (UniBo AI: 27 Kasım – 14 Ocak / 25 Şubat / 9 Nisan; PoliTo: 19 Aralık – 29 Ocak ve 2 Nisan 2027; Sapienza: 22 Aralık 2026 – 15 Mayıs 2027).
+  - Nereden: UniBo AI "How to enrol" PDF'i; PoliTo "Applicants with a non-Italian qualification"; uniroma1.it (tarayıcıyla).
+- [ ] **PoliTo: 2027/28 ülke ücret tablosu**
+  - Neden: 2026/27 ücret yönetmeliği (`DR 701/2026`, 10 Temmuz 2026; Türkiye `1.548 €` + `161 €` Extra-PoliTo = `1.709 €`) doğrulandı; 2027/28 ülke tablosu ise her yıl Temmuz civarında yeni Rektör Kararı ile yayımlanır.
+  - Şu an: `polito.json` → 2026/27 `1.548 €` katkı payı (`1.709 €` toplam).
+  - Nereden: `polito.it` ücret yönetmeliği sayfası (Temmuz 2027 civarı).
 - [ ] **PoliMi: Şubat 2028 girişi ve CSE**
   - Neden: resmi sayfa mühendislikte Şubat girişi olduğunu yazıyor ama Şubat 2028 çağrısı yok; CSE'nin Şubat'ta alıp almadığı yazmıyor.
   - Şu an: `polimi.json` → bahar 2027-28 `unknown`.

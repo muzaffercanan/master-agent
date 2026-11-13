@@ -307,7 +307,6 @@ export const QA_2026_10_30: QaEntry[] = [
     ),
     unverified: [
       "Hacettepe Fen Bilimleri Enstitüsü sayfası açılmadı; muafiyet kuralı bilinmiyor.",
-      "PoliMi Türkiye satırı resmi sayfadan okundu; ancak program sayfası bot engelli, IELTS 6,0 eşiği hâlâ üçüncü taraf bilgisi.",
       "Frankfurt UAS (General Informatics): eski İngilizce kanıt sayfası Aralık 2026'ya kadar site taşınması nedeniyle 404 veriyor.",
       "RWTH CS ve Data Science (Dipnot 3): İngilizce bitirme tezi/seminer çalışmasının sınav kurulunca kabulü takdir yetkisine bağlı; Türk diploması için uygulaması belirsiz.",
     ],
@@ -337,6 +336,7 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "Goethe GSEFM – Admission requirements", url: "https://www.gsefm.eu/applicants/requirements-and-deadlines.html" },
       { label: "RPTU Matematik – M.Sc. başvuru ve PO 16.06.2025", url: "https://math.rptu.de/en/studies/study-programmes/msc/application-master" },
       { label: "TUM CIT – MMDS ve MathFinance FPSO (§ 36)", url: "https://www.tum.de/en/studies/degree-programs/detail/mathematics-in-data-science-master-of-science-msc" },
+      { label: "PoliMi – List of documents required (IELTS ≥ 6 / TOEFL / MOI)", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application/list-of-documents-required-by-the-admissions-office" },
       { label: "Passau – English as an admission requirement & M.Sc. CS FAQ", url: "https://www.uni-passau.de/en/msc-computer-science/faq-application-msc-computer-science" },
       { label: "TH Deggendorf – Language requirements (PDF)", url: "https://www.th-deg.de/Studieninteressierte/Bewerbung/language_requirements_German-English_DEG.pdf" },
       { label: "TU Dresden – CMS Application", url: "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/computational-modeling-and-simulation/application" },
@@ -610,7 +610,7 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr><td><P k="mannheim/data-science">Mannheim Data Science</P></td><td className="num">72</td><td>{maybe("Yazmıyor")}</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="wuerzburg/computer-science">Würzburg CS</P></td><td>Eşik yazmıyor; örnek olarak yalnızca IELTS geçiyor.</td><td>—</td><td><Src k="yok" /></td></tr>
               <tr className="qa-group"><td colSpan={4}>İtalya</td></tr>
-              <tr><td><P k="polimi/computer-science-and-engineering">PoliMi</P></td><td className="num">78 / <b>4,5</b></td><td>{maybe("Yazmıyor")}. Yeni ölçekte ETS'nin önerdiği 4 değil, 4,5 istiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="polimi/computer-science-and-engineering">PoliMi</P></td><td className="num">78 / <b>4,5</b></td><td>{yes} (Home Edition dahil). Yeni ölçekte ETS'nin önerdiği 4 değil, 4,5 istiyor; ETS kodu 9795.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="unibo/artificial-intelligence">UniBo AI</P></td><td className="num">80</td><td>{maybe("Yazmıyor")}. Belge 3 yıldan eski olmamalı.</td><td><Src k="resmi" /></td></tr>
               <tr className="qa-group"><td colSpan={4}>Erasmus Mundus</td></tr>
               <tr><td>EMAI</td><td className="num">90, her bölüm ≥ 22</td><td>{no}. Açıkça kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
@@ -641,7 +641,7 @@ export const QA_2026_10_30: QaEntry[] = [
       "Koç, Sabancı, GSÜ, Özyeğin, TOBB ETÜ ve Hacettepe'nin Home Edition'ı kabul etmediği ÖSYM'nin 'devlet üniversitesi binası' kuralından çıkarım; okulların sayfalarında açıkça okunmadı. Bu okulların eşikleri önceki cevaplardan, bugün yeniden açılmadı.",
       "Boğaziçi'nin TOEFL eşiği 2015 tarihli Senato belgesinden; Home Edition kuralı yazmıyor.",
       "RWTH için 8504 kodu GRE PDF'inde doğrulandı; TOEFL için RWTHonline doğrulaması esas, eski rehberdeki 8504 notu teyit bekliyor.",
-      "KIT, Bonn, TU Dresden, RWTH, FU Berlin, Goethe, RPTU, TUM, Mannheim, PoliMi, UniBo ve EMAI dışındaki Erasmus Mundus programları Home Edition hakkında bir şey yazmıyor ya da bu oturumda bakılmadı.",
+      "KIT, Bonn, TU Dresden, RWTH, FU Berlin, Goethe, RPTU, TUM, Mannheim, UniBo ve EMAI dışındaki Erasmus Mundus programları Home Edition hakkında bir şey yazmıyor ya da bu oturumda bakılmadı.",
       "Würzburg CS sayfasında TOEFL eşiği yok. Heidelberg, Stuttgart CS, LMU, FAU (Anubis koruması), Frankfurt UAS (site yenileniyor) ile CDE, CyberMACS, CYBERUS ve EMECS'in TOEFL kurallarına bu soru için bakılmadı.",
       "EMAI'nin 'her bölüm ≥ 22' şartının yeni ölçekteki karşılığı programın sayfasında yazmıyor.",
     ],
@@ -670,6 +670,7 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "RPTU Matematik – M.Sc. application", url: "https://math.rptu.de/en/studies/study-programmes/msc/application-master" },
       { label: "TUM – Mathematics in Data Science (FPSO § 36)", url: "https://www.tum.de/en/studies/degree-programs/detail/mathematics-in-data-science-master-of-science-msc" },
       { label: "PoliMi – Language requirements, Laurea Magistrale 2026/27", url: "https://www.polimi.it/en/students/language-requirements/students-of-laurea-magistrale-study-programmes" },
+      { label: "PoliMi – List of documents required (TOEFL Home Edition)", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application/list-of-documents-required-by-the-admissions-office" },
       { label: "UniBo AI – How to enrol", url: "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol" },
       { label: "UPF – Master's admission requirements (EMAI bölümü)", url: "https://www.upf.edu/web/masters/1_requisits" },
     ],

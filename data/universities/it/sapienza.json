@@ -27,8 +27,8 @@
   "requirements": {
     "english": { "ielts": 5.5, "toefl": 80, "cambridge": "B2 First", "moiAccepted": false, "note": "2026/27 şart belgesi: B2; IELTS 5,5, TOEFL iBT 80 (Home Edition ve IELTS evden sınav dahil), Cambridge B2 First, Trinity ISE II. Muafiyet yalnızca AB/AEA/Schengen, Avustralya, Kanada, Yeni Zelanda, Birleşik Krallık veya ABD'de İngilizce alınan dereceler, IB ve GCE için. Türkiye'deki İngilizce lisans muaf tutmuyor." },
     "gpa": { "min": 75, "scale": 100, "note": "2026/27 şart belgesi: programların çoğunda asgari not 75/100 (Data Science 80/100). Sapienza 4'lük notu nasıl çevirdiğini yayımlamıyor. Doğrusal hesapla 2,75/4 = 68,75/100, yani eşiğin altında; başvurmadan önce recruitment@uniroma1.it'e sormak gerekir." },
-    "documents": ["Pasaport", "Lise ve üniversite diploması (en az 4 yıllık Lisans Diploması)", "Transkript", "İngilizce belgesi", "Referans mektubu (isteğe bağlı)", "Programın istediği ek belgeler"],
-    "portal": "MoveIn ön seçimi (başvuru başına 30 €, yılda en fazla iki program) → ön kabul mektubu → Universitaly → vize → Sapienza kaydı"
+    "documents": ["Pasaport", "Lise ve üniversite diploması (en az 4 yıllık Lisans Diploması)", "Transkript", "İngilizce belgesi (IELTS 5,5 / TOEFL 80)", "CV (Avrupa formatında, Cybersecurity ve Data Science çağrılarında Google Form ile zorunlu)", "Ders ve SSD içerik öz beyanı (Cybersecurity Google Form şablonu) / 10 € uygunluk harcı dekontu (Data Science Google Form dahil)", "Referans mektubu (isteğe bağlı)"],
+    "portal": "MoveIn ön seçimi (başvuru başına 30 €, yılda en fazla iki program; vize gereken AB dışı adaylarda ön kabul + uygunluk başvurusu en geç 15 Eylül 2026) → ön kabul mektubu → Universitaly → vize → Sapienza kaydı"
   },
   "costs": {
     "tuition": {
@@ -54,9 +54,14 @@
     { "label": "Sapienza: International Admissions 2026-2027", "url": "https://www.uniroma1.it/it/pagina/international-admissions-2026-2027" },
     { "label": "Sapienza: Admission requirements 2026/2027 (PDF, 8 Haziran 2026)", "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/academic_requirements_movein_2026-2027_web_20260608.pdf" },
     { "label": "Sapienza: Accepted qualifications by country 2026/2027 (PDF)", "url": "https://www.uniroma1.it/sites/default/files/field_file_allegati/accepted_qualifications_2026_06_26.pdf" },
-    { "label": "Sapienza: Art. 38, yabancı gelirli öğrenci ücretleri", "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts" }
+    { "label": "Sapienza: Art. 38, yabancı gelirli öğrenci ücretleri", "url": "https://www.uniroma1.it/en/content/standard-registration-fee-amounts" },
+    { "label": "Sapienza 33508 CS 2026/27 kabul çağrısı (PDF)", "url": "https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33508_e_0.pdf" },
+    { "label": "Sapienza 33514 AI & Robotics 2026/27 kabul çağrısı (PDF)", "url": "https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33514_e_0.pdf" },
+    { "label": "Sapienza 33515 Eng. in CS & AI 2026/27 kabul çağrısı (PDF)", "url": "https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33515_e_1.pdf" },
+    { "label": "Sapienza 33516 Cybersecurity 2026/27 kabul çağrısı (PDF)", "url": "https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/33516_e.pdf" },
+    { "label": "Sapienza 33519 Data Science 2026/27 kabul çağrısı (PDF)", "url": "https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33519_e_0.pdf" }
   ],
-  "verifiedAt": "2026-11-04",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "computer-science",
@@ -69,7 +74,7 @@
       "ects": 120,
       "requirements": {
         "ects": { "total": 90, "areas": [], "note": "Bilgisayar bilimi veya bilgisayar mühendisliği lisansı. Bilgisayar, bilgi mühendisliği, fizik, matematik ve istatistik alanlarında en az 90 ECTS; bunun 72'si temel alanlarda (matematik, fizik, bilgisayar bilimi, BİT, veri bilimi). Programlama dilleri, algoritma ve veri yapıları, bilgisayar mimarisi, veri tabanı, ağlar, işletim sistemleri, hesaplanabilirlik ve karmaşıklık bilgisi bekleniyor." },
-        "interview": "2026/27 şart belgesi mülakattan söz etmiyor; önceki yılın çağrısında bazı adaylar için kişisel yeterlik görüşmesi vardı (arama özeti).",
+        "interview": "2026/27 kabul çağrısı (33508_e_0.pdf §4): 100/110 ve üstü İtalyan L-31/L-8 mezunları doğrudan onaylanır; diğer adaylar ve akademik geçmişi tam yeterli görülmeyenler algoritma ve veri yapıları, programlama dilleri, bilgisayar mimarisi, veri tabanları, ağlar ve işletim sistemleri bilgisini ölçen kabul mülakatına alınır (B2 belgesi yoksa ek dil mülakatı da yapılır).",
         "note": "İletişim: info-computer-science-degrees@di.uniroma1.it."
       },
       "scholarships": [],
@@ -87,7 +92,7 @@
       "ects": 120,
       "requirements": {
         "ects": { "areas": [], "note": "Bilgisayar mühendisliği, bilgisayar bilimi veya başka bir bilim alanında lisans (diğer alanlar tek tek değerlendirilir); güçlü bilgisayar bilimi geçmişi bekleniyor." },
-        "interview": "Seçilen adaylar teknik sorular içeren çevrim içi görüşmeye çağrılıyor.",
+        "interview": "MoveIn rehberi seçilen adayların teknik Skype görüşmesine çağrıldığını, 2026/27 resmi çağrısı (33515_e_1.pdf §4) ise gerektiğinde mülakat ('an interview, if required') yapıldığını yazar.",
         "note": "İletişim: admissions@diag.uniroma1.it."
       },
       "scholarships": [],
@@ -104,7 +109,7 @@
       "ects": 120,
       "requirements": {
         "ects": { "areas": [], "note": "Bilgisayar mühendisliği, bilgisayar bilimi veya başka bir bilim alanında lisans. Beklenen konular: lineer cebir, analiz, sayısal yöntemler, temel istatistik, 3B kinematik; otomatik kontrol (dinamik sistemler, transfer fonksiyonu, geri besleme); iyi programlama (yalnızca MATLAB değil), algoritma, işletim sistemi, ağlar. Kontrol dersi almamış bilgisayar mezunu için risk." },
-        "interview": "Seçilen adaylar teknik sorular içeren çevrim içi görüşmeye çağrılıyor.",
+        "interview": "MoveIn rehberi seçilen adayların teknik Skype görüşmesine çağrıldığını, 2026/27 resmi çağrısı (33514_e_0.pdf §4) ise gerektiğinde mülakat ('an interview, if required') yapıldığını yazar.",
         "note": "İletişim: admissions@diag.uniroma1.it."
       },
       "scholarships": [],
@@ -123,7 +128,7 @@
         "gpa": { "min": 80, "scale": 100, "note": "2026/27 şart belgesi: asgari 80/100. Doğrusal hesapla 2,75/4 = 68,75/100." },
         "gre": { "policy": "recommended", "note": "GRE 'şiddetle önerilir', değerlendirmede artı sayılır." },
         "ects": { "areas": [], "note": "Bilgisayar bilimi, bilgisayar mühendisliği, istatistik, matematik, fizik, mühendislik veya ekonomi lisansı. Analiz, lineer cebir, olasılık ve programlama (C, C++, C#, Java veya Python) bilgisi ölçülüyor." },
-        "interview": "Dosya değerlendirmesini geçenler çevrim içi teste, sonra kurul mülakatına çağrılıyor."
+        "interview": "2026/27 resmi çağrısı (33519_e_0.pdf) aynı son günler içinde Google Form + 10 € dekontu gönderimini zorunlu kılar; MoveIn rehberi APP-a dosya değerlendirmesini geçenlerin çevrim içi teste (APP-b) ve ardından kurul mülakatına çağrıldığını yazar."
       },
       "scholarships": [],
       "links": []
@@ -139,6 +144,7 @@
       "ects": 120,
       "requirements": {
         "ects": { "areas": [], "note": "Bilgisayar bilimi, bilgisayar mühendisliği, matematik, fizik, istatistik, telekomünikasyon mühendisliği veya yakın alanda lisans. Program, standart bir İtalyan bilgisayar bilimi lisansının içeriğini bilinen kabul ediyor." },
+        "interview": "2026/27 çağrısı (33516_e.pdf §4): Google Form ile Avrupa CV, SSD öz beyanı (şablonla), B2 belgesi ve 10 € dekontu istenir; değerlendirmede çevrim içi yapılabilen mülakat ('an interview, which may be conducted remotely') öngörülür.",
         "note": "İletişim: venturi@di.uniroma1.it."
       },
       "scholarships": [],

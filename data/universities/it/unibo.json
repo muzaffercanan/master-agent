@@ -24,7 +24,7 @@
   "costs": {
     "tuition": {
       "kind": "varies",
-      "note": "2026/27: 157,04 € sabit kısım + programa göre değişen en yüksek tutar. ISEE veya yurt dışı gelir belgesi verilmezse tam tutar ödenir. Göstergesi 27.000 €'yu geçmeyen öğrenci yalnızca 157,04 € öder. Türkiye OECD üyesi olduğu için ülkeye göre indirimli sabit ücretten yararlanamaz."
+      "note": "2026/27: 157,04 € sabit kısım + programa göre değişen en yüksek tutar (AI ve Quantitative Finance için azami 3.060 €). ISEE veya yurt dışı gelir belgesi verilmezse tam tutar ödenir. Göstergesi 27.000 €'yu geçmeyen öğrenci yalnızca 157,04 € öder. Türkiye OECD üyesi olduğu için ülkeye göre indirimli sabit ücretten yararlanamaz. Ücret sayfasındaki 'birinci yıl yüksek lisans başarı muafiyeti' yalnızca UniBo lisansını 31 Temmuz 2026'ya kadar normal sürede ≥ 110/110 ile bitirenlere açıktır (yalnız 157,04 € öderler); yabancı lisans mezunlarına açık değildir."
     },
     "regionalFee": {
       "region": "Emilia-Romagna",
@@ -40,7 +40,7 @@
   },
   "scholarships": [],
   "admissionsSummary": "Her programın kendi çağrı (bando) belgesi var; tarihler, turlar ve İngilizce eşiği orada. AB dışı adaylar için turlar AB vatandaşlarınınkinden önce kapanır. Başvuru Studenti Online'dan yapılır; kabulden sonra birinci taksit ödenir ve Universitaly ön kaydı onaylanır.",
-  "fundingSummary": "Ücret, yurt dışı gelir belgeleri ER.GO'ya zamanında verilirse ciddi düşer (2026/27 için kişisel ve ekonomik veriler 30 Ekim, belgeler 20 Kasım 2026). Bölgesel burs ve yurt ER.GO'dan. UniBo'nun International Talents @Unibo bursu 2025/26'da 30 kişiye verildi, GRE puanıyla seçti ve 30 yaş sınırı vardı; 2026/27 ve 2027/28 çağrıları görülemedi. UniBo, IYT programında yok.",
+  "fundingSummary": "Ücret, yurt dışı gelir belgeleri ER.GO'ya zamanında verilirse ciddi düşer (2026/27 için kişisel ve ekonomik veriler 30 Ekim, belgeler 20 Kasım 2026). Bölgesel burs ve yurt ER.GO'dan. UniBo 2026–2028 Bütçe Notası (Bilancio Unico, s. 67) uyarınca 2025 çağrısının sonuçları değerlendirilerek yeni International Talents @Unibo burslarını önümüzdeki yıllar için kaldırmıştır (2026/27 yalnızca 2025/26 döneminin yenileme ödemelerini kapsar). Birinci yıl başarı muafiyeti (157,04 €) de yalnızca UniBo lisansını normal sürede ≥ 110/110 ile bitiren mezunlar içindir. UniBo, IYT programında yok.",
   "people": [],
   "links": [
     {
@@ -68,9 +68,17 @@
     {
       "label": "Emilia-Romagna: bölgesel vergi",
       "url": "https://finanze.regione.emilia-romagna.it/tributi-regionali/tasse/diritto-allo-studio/come-si-paga"
+    },
+    {
+      "label": "UniBo: Bilancio Unico 2026–2028 Nota Illustrativa (s. 67, PDF)",
+      "url": "https://www.unibo.it/it/allegati/4_NotaillustrativaBilancioUnicodiAteneodiprevisione2026_2028.pdf/@@download/file/4_NotaillustrativaBilancioUnicodiAteneodiprevisione2026_2028.pdf"
+    },
+    {
+      "label": "UniBo: birinci yıl başarı muafiyeti (Merit-based incentives)",
+      "url": "https://www.unibo.it/en/study/study-grants-and-subsidies/merit-based-incentives"
     }
   ],
-  "verifiedAt": "2026-11-04",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "artificial-intelligence",
@@ -275,8 +283,13 @@
       },
       "costs": {
         "tuition": {
-          "kind": "varies",
-          "note": "157,04 € sabit + programa göre değişen azami tutar; QF'nin azami tutarı bulunamadı. Yurt dışı gelir belgeleriyle hesaplanan gösterge 27.000 €'yu geçmezse yalnızca 157,04 €. Belgeler son günü kaçırılırsa tam tutar ödenir."
+          "kind": "paid",
+          "fee": {
+            "amount": 3217.04,
+            "currency": "EUR",
+            "per": "year"
+          },
+          "note": "2026/27 tam tutar: Tabellaimportimassimi2627.pdf (s. 7) uyarınca kod 8854 ve 6692 Quantitative Finance için azami 3.060,00 € değişken + 157,04 € sabit (140 € bölge vergisi, 16 € pul ve sigorta hariç). Yurt dışı gelir belgeleriyle hesaplanan gösterge 27.000 €'yu geçmezse yalnızca 157,04 €; belgeler son günü kaçırılırsa tam tutar ödenir."
         },
         "regionalFee": {
           "region": "Emilia-Romagna",

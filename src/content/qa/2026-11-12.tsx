@@ -116,7 +116,7 @@ export const QA_2026_11_12: QaEntry[] = [
 
               <tr className="qa-group"><td colSpan={5}>İtalya</td></tr>
               <tr><td><U id="padova" /></td><td>{req}</td><td>CS ve CE: TOEFL 86 / 4,5, IELTS 6. Türkiye'deki İngilizce lisans muaf tutmuyor. Belge 31 Temmuz 2027'ye kadar yüklenebilir.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="pisa/computer-science">Pisa CS</P></td><td>{req}</td><td>Dört becerinin hepsinde B2 sertifikası; puan eşiği ve MOI yazmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="pisa/computer-science">Pisa CS</P></td><td>{req}</td><td>B2: TOEFL iBT 72–94, IELTS 5,5–7,0 (CLI Equipollenze, 05.08.2025). MOI kesinlikle kabul edilmiyor ("A MOI will not be accepted").</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="polimi" /></td><td>{notReq}</td><td>Derslerin en az %75'inin İngilizce olduğunu gösteren resmi belge yetiyor. <b>Ama Türk adaydan GNO 3,00 isteniyor.</b> Sınav yolu: TOEFL 78 / 4,5, IELTS 6.</td><td>—</td><td><Src k="kayit" /></td></tr>
               <tr><td><U id="polito" /></td><td>{req}</td><td>Üç program: B2 (IELTS 5,5 karşılığı). Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{mustNot} Kayıtta C285 girersen puan okula geçer; girmezsen taranmış belgeyi yüklersin.</td><td><Src k="kayit" /></td></tr>
               <tr><td><U id="sapienza" /></td><td>{req}</td><td>Beş program: TOEFL 80 (Home Edition dahil), IELTS 5,5. Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
@@ -211,6 +211,8 @@ export const QA_2026_11_12: QaEntry[] = [
       { label: "IPCV ai – Admission criteria", url: "https://ipcv.eu/application-and-selection/application/" },
       { label: "RE_PLAY – Admissions and Requirements", url: "https://replaymasters.eu/admissions-and-requirements.html" },
       { label: "NeuroData – Online application", url: "https://www.neurodata-master.org/online-application" },
+      { label: "Pisa Bilgisayar Bölümü – Degrees offered in English (MOI kuralı)", url: "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/" },
+      { label: "Pisa CLI – Certificazioni internazionali (Equipollenze, 05.08.2025)", url: "https://www.cli.unipi.it/certificazioni-internazionali" },
     ],
   },
 ];

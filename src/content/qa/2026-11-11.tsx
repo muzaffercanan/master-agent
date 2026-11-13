@@ -146,7 +146,7 @@ export const QA_2026_11_11: QaEntry[] = [
     asked: "2026-11-11",
     checked: "2026-11-11",
     short:
-      "Çalışabilirsin ama doktoradaki gibi değil. Almanya, İtalya ve Avusturya'da master öğrencisine ücret muafiyeti ve maaş veren bir asistanlık yok. Var olan şey saatlik öğrenci işi: Almanya'da HiWi (lisans mezununa en fazla 15,81 €/saat), Avusturya'da studentische Mitarbeiter (2026'da haftada 10 saat için ayda 689,80 € brüt, 1 Ocak 2027'den 704,80 €, yılda 14 kez), İtalya'da PoliMi'de yılda en fazla 200 saat ve 3.500 €. Almanya'da vize için bloke hesabın yerini tutmaz: Türkiye'deki temsilcilik yalnızca bloke hesabı ve taahhütnameyi sayıyor, iş de genelde ancak geldikten sonra bulunuyor. Almanya'ya gidince, örneğin Berlin'de, iş sözleşmesi oturum izninde geçim kanıtına sayılabiliyor. Avusturya'da iş geliri hem ilk başvuruda hem oturum uzatmada (≥16 ECTS akademik başarıyla birlikte) resmen geçim kanıtı sayılıyor. Ayrıca bloke hesap bir ücret değil: para senin, her ay 992 €'su sana geri ödeniyor.",
+      "Çalışabilirsin ama doktoradaki gibi değil. Almanya, İtalya ve Avusturya'da master öğrencisine ücret muafiyeti ve maaş veren bir asistanlık yok. Var olan şey saatlik öğrenci işi: Almanya'da HiWi (lisans mezununa en fazla 15,81 €/saat), Avusturya'da studentische Mitarbeiter (2026'da haftada 10 saat için ayda 689,80 € brüt, 1 Ocak 2027'den 704,80 €, yılda 14 kez), İtalya'da saatlik 'collaborazioni studentesche' (yılda 150–200 saat, PoliMi'de 13–16 €/saat ve ≤ 3.500 €/yıl; PoliTo'da 9,50–12,50 €/saat; UniBo, Sapienza, Padova, Pisa ve Trento/OperaUni'de 6,00–9,00 €/saat; öğrenci vizesiyle haftada 20 saat, yılda 1.040 saat). Almanya'da vize için bloke hesabın yerini tutmaz: Türkiye'deki temsilcilik yalnızca bloke hesabı ve taahhütnameyi sayıyor, iş de genelde ancak geldikten sonra bulunuyor. Almanya'ya gidince, örneğin Berlin'de, iş sözleşmesi oturum izninde geçim kanıtına sayılabiliyor. Avusturya'da iş geliri hem ilk başvuruda hem oturum uzatmada (≥16 ECTS akademik başarıyla birlikte) resmen geçim kanıtı sayılıyor. Ayrıca bloke hesap bir ücret değil: para senin, her ay 992 €'su sana geri ödeniyor.",
     body: () => (
       <>
         <h3>Doktoradaki asistanlık ile master'daki iş aynı şey değil</h3>
@@ -184,17 +184,17 @@ export const QA_2026_11_11: QaEntry[] = [
               </tr>
               <tr>
                 <td>İtalya</td>
-                <td>"Collaborazioni studentesche" (PoliMi örneği): idari destek veya ders desteği</td>
-                <td>Master öğrencisine 13 €/saat (idari) ya da 16 €/saat (ders desteği). Yılda en fazla 200 saat ve 3.500 €; vergiden muaf, DSU bursuyla birlikte alınabiliyor. Ödeme iş bitince tek seferde.</td>
-                <td>Öğrenci izniyle haftada 20 saat, yılda 1.040 saat.</td>
-                <td><Src k="resmi" /> ücret · <Src k="ozet" /> sınır</td>
+                <td>"Collaborazioni studentesche" (150/200 saat): idari, kütüphane veya ders desteği</td>
+                <td>PoliMi'de 13 €/saat (idari) veya 16 €/saat (ders desteği), ≤ 200 saat ve ≤ 3.500 €/yıl. Diğer devlet okullarında: PoliTo 9,50 €/saat (hizmet) veya 12,50 €/saat (ders desteği, ≤ 200 saat); UniBo 8,50 €/saat (≤ 150 saat, en fazla 1.275 €, ER.GO DSU ile uyumlu); Sapienza 150 saat toplam 1.295 € (engelli/DSA desteği 1.500 €); Padova 7,02 € (çalışma salonu) veya 8,26 € net/saat (diğer işler, ≤ 200 saat); Pisa 7,75 €/saat (150 saat = 1.162,50 €); Trento All. 5 uzmanlık 9,00 €/saat (150 saat) ve OperaUni 6,00–9,00 €/saat. D.Lgs. 68/2012 uyarınca ≤ 3.500 €/yıl tutarlar IRPEF gelir vergisinden muaftır.</td>
+                <td>D.P.R. 394/1999 md. 14/4 (Normattiva) ve Çalışma Müfettişliği INL 24.05.2022 tarihli 1074 sayılı Notası: öğrenci izniyle haftada en fazla 20 saat, yılda en fazla 1.040 saat (52 haftada toplanabilir olsa da haftalık 20 saat sınırı yaz aylarında dahi aşılamaz).</td>
+                <td><Src k="resmi" /></td>
               </tr>
             </tbody>
           </table>
         </div>
         <ul className="small">
           <li>Almanya'daki üst tablo tutarları Länder tarifesine bağlı eyaletler (TdL) için. Eyalete göre tarife değişiyor: Berlin (TV Stud III) 1 Ocak 2026'dan beri 15,08 €/saat (2027'de 15,90 €, 2028'de 16,06 €); Bavyera / TUM lisans mezununa Kış 2026/27 itibarıyla 16,70 €/saat (Yaz 2027'den 17,44 €), lisanssız 15,20 € (Yaz 2027'den 15,90 €) ödüyor. Hessen'in (TV-H) de ayrı tarifesi var.</li>
-          <li>PoliMi'de sıralama "not ortalaması × alınan AKTS" ile yapılıyor ve önceki eğitimden gelen krediler sayılmıyor. Yani ilk dönemindeki master öğrencisi listeye sıfır puanla giriyor; bu iş ilk yıl için gerçekçi değil.</li>
+          <li>PoliMi'de sıralama "not ortalaması × alınan AKTS" ile yapılıyor ve önceki eğitimden gelen krediler sayılmıyor; bu yüzden ilk dönem master öğrencisi sıfır puanla giriyor. PoliTo, UniBo, Sapienza, Padova, Pisa ve Trento ilk yıl master öğrencilerine de açık (UniBo'da ISEE ≤ 35.000 €, ISPE ≤ 77.500 € ile 60 CFU sayılıyor), ancak pratik kısıtlar var: PoliTo ilanı akıcı İtalyanca şartı arıyor; Sapienza DIAG ilk yıl yabancı diplomalılar için SAT şartı koyabiliyor; Pisa ise DSU bursu veya &gt; 516,46 € ihtiyaç bursu alanları 150 ore hakkından açıkça hariç tutuyor.</li>
           <li>Almanya'da üniversite dışında Werkstudent olarak çalışanlar yasal asgari ücret tabanına tabi (2026'da 13,90 €/saat, 2027'de 14,60 €/saat); o iş 140 gün sınırına sayılıyor. Federal Çalışma Ajansı'nın Entgeltatlas'ı yalnız tam zamanlı çalışanları izlediği için Werkstudent saat ücretini HiWi tarifeleriyle kıyaslayan resmi bir federal veri seti yok.</li>
         </ul>
 
@@ -235,8 +235,7 @@ export const QA_2026_11_11: QaEntry[] = [
       </>
     ),
     unverified: [
-      "İtalya'da öğrenci izniyle haftada 20 saat ve yılda 1.040 saat sınırı: INPS ve Çalışma Müfettişliği (INL) belgeleri indirilemedi; arama özetinden ve ikincil sitelerden.",
-      "İtalya'da PoliMi dışındaki okulların öğrenci işi ücretleri (UniBo, PoliTo, Padova, Sapienza, Pisa, Trento) okunmadı.",
+      "Trento Üniversitesi 150 ore ana sayfası (unitn.it) Cloudflare Turnstile korumalı olduğu için idari/BT/rehberlik alt ekleri (Allegati 1–4) açılamadı; genel UniTn 2026/27 çağrısı (150 saat), All. 5 uzmanlık ücreti (9,00 €/saat) ve Opera Universitaria ücretleri (6,00–9,00 €/saat) OperaUni üzerinden resmen doğrulandı.",
       "Almanya'da Berlin, Dresden, Darmstadt, Münih, Aachen, Münster ve Karlsruhe dışındaki belediyelerde uzatmada yan iş sözleşmesinin kabul edilip edilmeyeceği o şehrin yabancılar dairesine bağlı.",
       "2027 bloke hesap tutarı (≈ 1.052 € ve ≈ 1.080 €/ay) benim hesabım: BAföG reformu kabine aşamasında, yasa henüz çıkmadı; sağlık ve bakım sigortası payları da değişebilir.",
       "Almanya'daki özel sektör Werkstudent saat ücretlerini HiWi tarifeleriyle karşılaştıran resmi bir federal istatistik yok (BA Entgeltatlas yalnızca tam zamanlı çalışanları kapsıyor; bilinen yasal alt sınır 2026'da 13,90 €/saat).",
@@ -262,6 +261,16 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "BA Entgeltatlas Yardım (Werkstudent kapsam dışı)", url: "https://www.arbeitsagentur.de/hilfe-entgeltatlas" },
       { label: "BMFTR: BAföG kabine kararı (12 Ağustos 2026)", url: "https://www.bmftr.bund.de/SharedDocs/Kurzmeldungen/DE/2026/08/120826-bafoeg-kabinettsbeschluss.html" },
       { label: "PoliMi: öğrenci işbirlikleri ilanı, 2026/27 I. dönem (PDF)", url: "https://www.polimi.it/fileadmin/user_upload/campus-e-servizi/lavoro-e-collaborazioni/bando_collaborazioni_studentesche_I_sem_26_27_eng.pdf" },
+      { label: "İtalya D.P.R. 394/1999 md. 14/4 (Normattiva)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1999-08-31;394~art14" },
+      { label: "İtalya INL Nota prot. n. 1074 (24.05.2022, haftada 20 / yılda 1.040 saat sınırı, PDF)", url: "https://www.ispettorato.gov.it/files/2023/01/INL-DCGiuridica-nota-24052022-permesso-soggiorno-per-studio-e-attivita-lavorativa.pdf" },
+      { label: "PoliTo: 2026/27 part-time öğrenci işleri ilanı (PDF)", url: "https://www.polito.it/sites/default/files/2026-06/Traduzione%20cortesia%20Bando%20collaborazioni%20%20part-time%20I%20pd%2026_27_AGGIORNATO.pdf" },
+      { label: "UniBo Bologna: 2026/27 150 ore ilanı (PDF)", url: "https://bandi.unibo.it/s/abis1/bando-collaborazione-biblioteche-strutture-campus-bologna-2026-2027/bando/bando-150-ore-bib_servizi-26_27.pdf/@@download/file/Bando%20150%20ore%20bib_servizi%2026_27.pdf" },
+      { label: "Sapienza: Borse di collaborazione (1.295 € / 1.500 €)", url: "https://www.uniroma1.it/it/pagina/borse-di-collaborazione" },
+      { label: "Sapienza DIAG: 2026/27 borsa di collaborazione ilanı (PDF)", url: "https://web.uniroma1.it/trasparenza/sites/default/files/DIAG_bando-35borse_collaborazione_2026_2027_Via-Ariosto-signed.pdf" },
+      { label: "Padova: 2026/27 200 ore ilanı (PDF)", url: "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20Collaborazioni%20Studenti_ok%202026-27.pdf" },
+      { label: "Pisa: 2025/26 150 ore ilanı (PDF)", url: "https://alboufficiale.unipi.it/wp-content/uploads/2026/01/Bando-ordinario-2025_26-2-1.pdf" },
+      { label: "Trento OperaUni: 2026/27 150 ore ilanı (PDF)", url: "https://www.operauni.tn.it/wp-content/uploads/Opera-Universitaria_Bando-per-attivita-di-collaborazione-a-tempo-parziale-a.a.-26_27.pdf" },
+      { label: "UniTrento 2026/27 150 ore & All. 5 specialistico (OperaUni kopyaları, PDF)", url: "https://www.operauni.tn.it/wp-content/uploads/All.-5-Attivita-di-tipo-specialistico.pdf" },
       { label: "Avusturya üniversiteler toplu sözleşmesi 2026–2027 (§§ 30, 49 Abs. 5, 54; Uni Wien PDF)", url: "https://www.univie.ac.at/fileadmin/user_upload/univie/dokumente/Kollektivvertrag/2026_2027_Uni-Kollektivvertrag.pdf" },
       { label: "TU Graz – Studentische Mitarbeiter:innen ilanı (10 saat = 689,80 € brüt, PDF)", url: "https://www.tugraz.at/fileadmin/user_upload/Institute/BWL/Home/Startseite_Topics/Stellenausschreibung_Studasss2026.pdf" },
       { label: "Uni Wien – Studienassistent*in ilanı (20 saat = 1.379,60 €)", url: "https://blog.univie.ac.at/people/studienassistentinnen-gesucht/" },

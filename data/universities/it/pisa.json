@@ -28,7 +28,8 @@
       "rounds": [
         {
           "name": "AB dışı (İtalya dışında oturanlar)",
-          "deadline": "2027-02-05",
+          "open": "2026-11-01",
+          "deadline": "2027-02-01",
           "audience": "non-eu"
         },
         {
@@ -37,13 +38,17 @@
           "audience": "eu"
         }
       ],
-      "status": "tahmin",
-      "note": "2026/27 çağrısından bir yıl kaydırıldı. 2026/27'de AB dışı başvurular Kasım 2025'te açıldı ve 5 Şubat 2026'da (AoE) kapandı; herkese sonuç 9 Mart 2026'da, başvuru tarihinden bağımsız. Kabul edilenler kaydı 31 Aralık 2026'ya kadar tamamlayabiliyor ama dersler Eylül ortasında başlıyor; bölüm vize için hemen başvurmayı öneriyor. AB vatandaşları için son gün 31 Ağustos ve kontenjan sınırı yok. 2027/28 çağrısı 4 Kasım 2026 itibarıyla yayımlanmadı."
+      "status": "kesin",
+      "note": "Resmi 2027/28 AB dışı çağrısı (Bando2026_corsi_internazionali.pdf): başvurular Kasım 2026 – 1 Şubat 2027 (AoE) arasında applymscenglish.unipi.it üzerinden (en fazla 2 program, her biri 30 €); kabul/ret bildirimi 1 Mart 2027. Kabul edilenler kaydı 31 Aralık 2027'ye kadar tamamlayabilir ancak dersler Eylül ortası 2027'de yüz yüze başlar; hemen vize başvurusu önerilir. 2. sınıf başarı bursu 30 Eylül 2028'e kadar ≥ 45 CFU alanlara 2. yıl başında verilir. AB vatandaşları ve İtalya'da ikamet edenler için son gün 31 Ağustos 2027."
     }
   ],
   "requirements": {
     "english": {
-      "note": "Bölüm sayfası: dört becerinin hepsinde B2, uluslararası bir sertifikayla (IELTS, TOEFL, Cambridge vb.). Asgari puanlar bölüm sayfasında yazmıyor. Sertifikası olmayanlar için Pisa Dil Merkezi (CLI) sınırlı sayıda B2 sınavı açıyor. MOI'nin kabul edilip edilmediği yazmıyor."
+      "ielts": 5.5,
+      "toefl": 72,
+      "cambridge": "B2 First",
+      "moiAccepted": false,
+      "note": "Bilgisayar Bölümü sayfası (degrees-offered-in-english) MOI belgesinin kesinlikle kabul edilmediğini açıkça yazar ('A MOI will not be accepted'). Pisa Dil Merkezi (CLI) Equipollenze tablosu (05-08-2025): B2 / B2+ eşiği IELTS 5,5–7,0, TOEFL iBT 72–94, Cambridge B2 First, Trinity ISE II, Aptis ESOL B2 veya Oxford Test of English B2. Sertifikası olmayan vize adayları için CLI sınırlı sayıda çevrim içi B2 sınavı açıyor (assessment-of-b2-level-english)."
     },
     "gpa": {
       "note": "Asgari not yayımlanmıyor. AB dışı adaylar not ortalamasına (CGPA), lisans derslerinin hedef programa yakınlığına ve CV'deki ek eğitim veya iş deneyimine göre seçiliyor."
@@ -98,7 +103,7 @@
       "ref": "invest-your-talent"
     }
   ],
-  "admissionsSummary": "Bilgisayar Bölümü'nün tamamen İngilizce üç yüksek lisansı var: Computer Science, Data Science and Business Informatics, Informatics for Digital Health. AB dışı adaylar için tek tur: 2026/27'de son gün 5 Şubat, sonuç 9 Mart. Seçim not ortalaması, ders uyumu ve CV'ye göre.",
+  "admissionsSummary": "Bilgisayar Bölümü'nün tamamen İngilizce üç yüksek lisansı var: Computer Science, Data Science and Business Informatics (IYT kapsamındadır), Informatics for Digital Health. 2027/28 AB dışı çağrısı yayımlandı: Kasım 2026 – 1 Şubat 2027, sonuç 1 Mart 2027. MOI kesin kabul edilmiyor (CLI B2 tablosu: IELTS 5,5–7,0 / TOEFL 72–94). Seçim CGPA, mezuniyet yılı, ders uyumu ve CV'ye göre.",
   "fundingSummary": "Pisa uluslararası öğrencilere kendi bursunu vermiyor (çağrı metni). Seçenekler: Toscana bölgesel DSU bursu (ücretsiz yurt, yemek, harç muafiyeti), MAECI ve IYT. Türk vatandaşı için ücret zaten düşük (1.160 € + 140 € vergi).",
   "people": [],
   "links": [
@@ -121,8 +126,20 @@
   ],
   "sources": [
     {
-      "label": "Pisa Bilgisayar Bölümü: AB dışı adaylar için 2026/27 çağrısı (PDF)",
-      "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2025/10/Bando2025_corsi_internazionali.pdf"
+      "label": "Pisa Bilgisayar Bölümü: AB dışı adaylar için 2027/28 çağrısı (PDF)",
+      "url": "https://didattica.di.unipi.it/wp-content/uploads/sites/2/2026/11/Bando2026_corsi_internazionali.pdf"
+    },
+    {
+      "label": "Pisa Bilgisayar Bölümü: İngilizce programlar ve MOI kuralı",
+      "url": "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/"
+    },
+    {
+      "label": "Pisa CLI: uluslararası sertifika denklik tablosu (Equipollenze, 05.08.2025)",
+      "url": "https://www.cli.unipi.it/certificazioni-internazionali"
+    },
+    {
+      "label": "Pisa CLI: çevrim içi B2 değerlendirme sınavı",
+      "url": "https://www.cli.unipi.it/assessment-of-b2-level-english"
     },
     {
       "label": "Pisa: ülkelere göre ücret tablosu (PDF)",
@@ -133,7 +150,7 @@
       "url": "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses/"
     }
   ],
-  "verifiedAt": "2026-11-04",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "computer-science",

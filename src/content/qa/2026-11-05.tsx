@@ -79,12 +79,6 @@ export const QA_2026_11_05: QaEntry[] = [
                 <td className="num">6,5, yazma ≥ 6,5</td>
                 <td><Src k="kayit" /></td>
               </tr>
-              <tr className="qa-group"><td colSpan={4}>İtalya</td></tr>
-              <tr>
-                <td><P k="pisa/computer-science">Pisa CS</P></td>
-                <td colSpan={2}>Dört becerinin hepsinde B2; puan yazmıyor</td>
-                <td><Src k="kayit" /></td>
-              </tr>
               <tr className="qa-group"><td colSpan={4}>Erasmus Mundus</td></tr>
               <tr><td><Em id="emai">EMAI</Em></td><td className="num">her bölüm ≥ 22 (eski ölçek); Home Edition yok</td><td className="num">6,5, her bölüm ≥ 6,5</td><td><Src k="kayit" /></td></tr>
               <tr><td><Em id="ediss">EDISS</Em></td><td className="num">yeni ölçekte 4,5, her bölüm ≥ 4</td><td className="num">her bölüm ≥ 6</td><td><Src k="kayit" /></td></tr>
@@ -114,6 +108,7 @@ export const QA_2026_11_05: QaEntry[] = [
               <tr><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P> · <P k="rptu/actuarial-and-financial-mathematics">RPTU AFM</P> · <P k="tum/mathematics-in-data-science">TUM MMDS/MathFinance</P></td><td className="num">93 · 80 · 88</td><td className="num">7,0 · 6,0 · 6,5</td><td>Üçünde de İngilizce lisans / modül yolu açık.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tuwien/data-science">TU Wien</P></td><td className="num">87 / 4,5</td><td className="num">6,5</td><td>Home Edition ve IELTS Academic Online kabul.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="heidelberg/scientific-computing">Heidelberg Scientific Computing</P></td><td className="num">90</td><td className="num">6,5</td><td>DAAD kaydı "her bölüm ≥ 20" diyor ama resmi sayfada yok.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="pisa/computer-science">Pisa CS</P></td><td className="num">72–94 (B2)</td><td className="num">5,5–7,0 (B2)</td><td>MOI kabul edilmiyor; CLI Equipollenze (05.08.2025) genel B2 aralığı verir, ayrı bölüm alt eşiği yayımlamıyor.</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
         </div>
@@ -137,8 +132,8 @@ export const QA_2026_11_05: QaEntry[] = [
     ),
     unverified: [
       "Boğaziçi yüksek lisans: 'TOEFL 79, yazma 22; IELTS 6,5, yazma 6,5' uygulamadaki kayıttan; bulunan resmi belge 2017 tarihli. Yeni TOEFL ölçeğinde yüksek lisans için ne istendiği bilinmiyor.",
-      "KIT, Bilkent, Pisa ve Erasmus Mundus satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı.",
-      "Mannheim, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, İtalyan ve Türk okullarının bölüm şartı olmadığı yalnızca kayıtların sessizliğinden çıkarıldı.",
+      "KIT, Bilkent ve Erasmus Mundus satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı.",
+      "Mannheim, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, diğer İtalyan ve Türk okullarının bölüm şartı olmadığı yalnızca kayıtların sessizliğinden çıkarıldı.",
       "EMAI'nin eski ölçekteki bölüm şartının yeni ölçek karşılığı yazmıyor.",
     ],
     sources: [
@@ -157,6 +152,9 @@ export const QA_2026_11_05: QaEntry[] = [
       { label: "Heidelberg – Scientific Computing, How to apply", url: "https://mastersc.iwr.uni-heidelberg.de/application-admission/how-to-apply" },
       { label: "Boğaziçi YADYOK – Exams Equivalent to BÜYES/BUEPT", url: "https://yadyok.bogazici.edu.tr/en/pages/exams-equivalent-to-buyesbuept-and-other-exem/2446" },
       { label: "Boğaziçi – Başvuru Belgeleri (2017, PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/Assets/Documents/Dosyalar/Basvuru_Belgeleri.pdf" },
+      { label: "Pisa Computer Science – Degrees offered in English", url: "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/" },
+      { label: "Pisa MSc Computer Science – English B2 certification", url: "https://didattica.di.unipi.it/en/master-programme-in-computer-science/english-b2-certification/" },
+      { label: "Università di Pisa CLI – Certificazioni Internazionali (Equipollenze)", url: "https://www.cli.unipi.it/certificazioni-internazionali" },
     ],
   },
 ];
