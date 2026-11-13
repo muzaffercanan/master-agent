@@ -91,6 +91,34 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: `profil/transkript.json`'dan yapılan hesap; ABD okulları ve WES farklı hesaplayabilir.
   - Şu an: Soru-Cevap `abd-dogrudan-doktora`, not tablosu (`hesap`).
   - Nereden: hedef okulun kendi GPA hesap kuralı veya WES değerlendirmesi.
+- [ ] **DEAI: geçici olarak kapalı portal, 2027 burs sayısı ve seçim ağırlıkları**
+  - Neden: 13 Kasım 2026 kontrolünde `deai.ulb.ac.be/emundus/` hâlâ `System temporarily unavailable` dönüyor; burs sayısı ve puan ağırlıkları sitede yayımlanmıyor (referans yükleyicisi ve ULB TOEFL kodu `0550` doğrulandı).
+  - Şu an: `erasmus-mundus.json` → `deai`.
+  - Nereden: https://deai.ulb.ac.be/emundus/ ve deai_admissions@cs.ulb.ac.be.
+- [ ] **EMAI: 5. dönem burs/muafiyeti, `30,21 €` ön kayıt ücretinin uygulanması ve `0208` ETS kodu**
+  - Neden: EMAI sitesi başvuru ücreti olmadığını yazarken UPF genel ön kayıt sayfasında (`preinscripcio`) `30,21 €` yer alıyor; `0208` kodu genel UPF kılavuzundan geliyor; 5. dönemdeki kesin EM burs/ücret muafiyeti sayısı sitede yazmıyor.
+  - Şu an: `erasmus-mundus.json` → `emai` ve Soru-Cevap `toefl-ucretsiz-rapor`.
+  - Nereden: emai.eu@upf.edu ve EMAI başvuru portalı.
+- [ ] **NeuroData: resmi sitedeki 2027 burs ve İngilizce eğitim muafiyeti çelişkileri**
+  - Neden: ücret tablosu (görselden çözüldü) "2027'den itibaren yalnız kendi finansmanı" derken başvuru sayfası 15 Kasım 2026 – 5 Şubat 2027 burs alımı listeliyor; koşullar sayfası İngilizce eğitimi (MOI) muafiyet sayarken başvuru sayfası sınavı zorunlu tutuyor.
+  - Şu an: `erasmus-mundus.json` → `neurodata`, Soru-Cevap `toefl-ucretsiz-rapor`.
+  - Nereden: neuro.data@biu.ac.il.
+- [ ] **EDISS, CYBERSURE, CoDaS, IMLEX, Imaging, SMACCs: 2027 kesin burs sayıları, CoDaS Premium tutarı ve puan ağırlıkları**
+  - Neden: EDISS 7. alım sayfası 15 Nisan, SSS/Değerlendirme 14 Nisan 2027 yazıyor; CYBERSURE sonuç ayı (Mart/Nisan) ve 2027 burs sayısı, CoDaS 2027 burs sayısı ve Premium güncel aylık tutarı, IMLEX 2027 burs sayısı, Imaging ve SMACCs seçim ağırlıkları koordinatör onayına/yeni duyuruya bırakılmış.
+  - Şu an: `erasmus-mundus.json` → ilgili program kayıtları.
+  - Nereden: program koordinatör e-postaları (`ediss@abo.fi`, `contact@cybersure-master.eu`, `codas@aalto.fi`, `imlex@uef.fi`, `contact@emjm-imaging.eu`, `smaccs.eu`).
+- [ ] **MULTICOM, MATHS-DISC, RE_PLAY: nihai ücretler, diploma biçimi ve %75 CGPA dönüşümü**
+  - Neden: MULTICOM ücretinin "tahmini 17.000 €/yıl" ve ortak/üçlü diploma ayrıntısının kesinleşmesi; MATHS-DISC bursuz ücret ve `%75` CGPA koşulunun 4'lük sisteme dönüşümü; RE_PLAY kesin 2027 burs sayısı sitede yer almıyor.
+  - Şu an: `erasmus-mundus.json` → `multicom`, `maths-disc`, `re-play`.
+  - Nereden: `hello@multicom-em.eu`, mathsdisc.eu / Verona portalı, replaymasters.eu.
+- [ ] **MIR, IPCV ai, EMECS: Türkiye'nin ücret grubu ve EMECS referans yükleyicisi**
+  - Neden: MIR ve IPCV ai eski Program/Partner ülke ayrımını (`4.500 / 9.000 €`), EMECS ise AB / üçüncü ülke ayrımını (`4.000 / 8.000 €`) koruyor; Türkiye'nin "Programa İlişkili Üçüncü Ülke" statüsünün bu eski metinlerde nasıl uygulandığı ile EMECS'te referans mektubunun aday/hoca tarafından nasıl yüklendiği belirtilmiyor.
+  - Şu an: `erasmus-mundus.json` → `mir`, `ipcv-ai`, `emecs` ve Soru-Cevap `referans-cok-basvuru`.
+  - Nereden: `mir-candidate@univ-tln.fr`, `ipcv.eu`, `emecs@rptu.de`.
+- [ ] **Erasmus Mundus: ETS TOEFL kurumsal gönderim kodları (AISS/DEAI/SMACCs dışı programlar)**
+  - Neden: AISS (`0449`), DEAI (`0550`), SMACCs (`C194`) dışındaki programların sayfalarında PDF yükleme dışında ETS kurumsal rapor kodu açıkça yer almıyor.
+  - Şu an: Soru-Cevap `toefl-ucretsiz-rapor`.
+  - Nereden: ilgili program koordinatörlükleri.
 
 ## Konsolosluk ve yabancılar dairesi soruları
 
@@ -164,3 +192,7 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: Federal Çalışma Ajansı'nın (BA) canlı Entgeltatlas veritabanı yalnız tam zamanlı sosyal sigortalı çalışanları (`Vollzeitbeschäftigte`) kapsıyor ve Werkstudent'leri açıkça dışlıyor (`Werkstudent` ve `studentische Hilfskraft` aramaları sıfır sonuç veriyor). Yalnız eyalet/kurum HiWi tarifeleri (`TV Stud III` `15,08 €`, `TUM` lisanslı `16,70 €`, `TdL` `15,20–15,81 €`) ve yasal asgari ücret (`2026: 13,90 €`) resmi kaynaklardan doğrulandı.
   - Şu an: Soru-Cevap `master-asistanlik`.
   - Nereden: resmi ulusal bir veri seti bulunmuyor (özel sektör ilanları veya sendika araştırmaları).
+- [ ] **EMAI / UPF: genel kabul şartları sayfası Cloudflare bot doğrulaması arkasında**
+  - Neden: `https://www.upf.edu/web/masters/1_requisits` sayfası canlı kontrolde Cloudflare doğrulamasına takıldığı için açılamadı (`preinscripcio` sayfasındaki `30,21 €` ücret ve EMAI SSS metni arasındaki fark doğrulanmayı bekliyor).
+  - Şu an: `erasmus-mundus.json` → `emai`.
+  - Nereden: UPF genel kabul sayfası (doğrudan erişim) ve `emai.eu@upf.edu`.

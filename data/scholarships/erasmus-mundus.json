@@ -30,8 +30,8 @@
     "Öğrenciler en az iki farklı ülkede en az 30'ar ECTS okur; başvuru sırasında ikamet ettiğin ülke bu iki ülkeden biri sayılmaz (EDISS sayfasındaki kural).",
     "Türkiye Erasmus+ programına katılan ülke olduğu için bursu alamayan Türk öğrenciler bazı programlarda AB öğrencisiyle aynı düşük ücreti öder (ör. DEAI: 4.500 €/yıl).",
     "Burs yalnızca en iyi sıralanan adaylara verilir; GNO, ilgili dersler, motivasyon ve referans belirleyicidir. Resmi bir GNO alt sınırı çoğu programda yok.",
-    "Sona eren veya 2027'de burs vermeyen programlar: SE4GD (sona erdi), BDMA (yerini DEAI aldı), PIONEER (artık EM bursu yok). Erişilemeyip kontrol edilemeyenler: SECCLO, IPCV ai (görüntü işleme), RE_PLAY (oyun).",
-    "2 Kasım 2026'da 18 programın resmi siteleri yeniden okundu. 2027 bursu belirsiz veya beklenmeyenler: EMAI (5. dönemde çoğunlukla kendi finansmanlı öğrenci), MIR (2025'te EM bursu yoktu, yeni duyuru yok), IFROS (2026'da yalnızca ücret indirimi), EMECS (2025–2026'da alım yok), CYBERUS (2026'da ara, 2027'de yeni adla dönecek), CyberMACS (AB fonu Kasım 2028'de bitiyor), NeuroData (sayfaları çelişiyor). MULTICOM salt bilgisayar lisansını kabul etmiyor (30 ECTS dilbilim şartı). Her programın ayrıntısı kendi sayfasında."
+    "Sona eren veya 2027'de burs vermeyen programlar: SE4GD (sona erdi), BDMA (yerini DEAI aldı), PIONEER (artık EM bursu yok), SECCLO (yerini CYBERSURE aldı). Önceden erişilemeyen IPCV ai (görüntü işleme, 2027–29 açık) ve RE_PLAY (oyun tasarımı, 4. alım açık) programları bu listeye eklendi.",
+    "13 Kasım 2026'da konsorsiyum siteleri ve belgeleri yeniden okundu (IPCV ai ve RE_PLAY dahil 20 program). 2027 bursu belirsiz veya beklenmeyenler: EMAI (5. dönemde çoğunlukla kendi finansmanlı öğrenci), MIR (2025'te EM bursu yoktu, yeni duyuru yok), IFROS (2026'da yalnızca ücret indirimi), EMECS (2025–2026'da alım yok), CYBERUS (2026'da ara, 2027'de yeni adla dönecek), CyberMACS (2027 duyurusu Kasım 2026 sonunda yapılacak; AB fonu Kasım 2028'de bitiyor), NeuroData (sayfaları çelişiyor). MULTICOM salt bilgisayar lisansını kabul etmiyor (30 ECTS dilbilim şartı). Her programın ayrıntısı kendi sayfasında."
   ],
   "programs": [
     {
@@ -45,7 +45,7 @@
       "calls": [
         { "cycle": "2027-28", "name": "Erasmus Mundus ve EDISS burs turu", "open": "2026-11-16", "deadline": "2027-01-12", "status": "kesin", "note": "Kapanış 15:00 Helsinki saati. Başvuru Studyinfo.fi üzerinden; ekler kapanıştan sonra bir hafta daha güncellenebilir." },
         { "cycle": "2027-28", "name": "Ücret muafiyeti turu", "open": "2027-02-25", "deadline": "2027-03-11", "status": "kesin", "note": "Yeni başvuru gerekir; ilk turdaki başvuru aktarılmaz." },
-        { "cycle": "2027-28", "name": "Kendi finansmanı", "open": "2027-04-06", "deadline": "2027-04-14", "status": "tahmin", "note": "Burs yok. Duyuru 15 Nisan, SSS ve değerlendirme sayfası 14 Nisan yazıyor; erken tarih gösterildi." }
+        { "cycle": "2027-28", "name": "Kendi finansmanı", "open": "2027-04-06", "deadline": "2027-04-14", "status": "tahmin", "note": "Burs yok. 1 Kasım 2026 güncellemeli turlar duyurusu 15 Nisan (15:00 Helsinki) yazarken SSS ve değerlendirme sayfası 14 Nisan yazıyor; Studyinfo'da 3. tur Nisan 2027'de açılacak." }
       ],
       "requirements": "Bilgisayar bilimi veya yakın alanda lisans, İngilizce sınavı, motivasyon videosu (2 dk), akademik referanslar.",
       "link": "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/",
@@ -115,7 +115,7 @@
           "Her tur ayrı başvuru: burs turuna başvurman seni ücret muafiyeti veya kendi finansmanı turuna taşımaz."
         ],
         "contact": "ediss@abo.fi",
-        "unverified": ["Kendi finansmanı turunun kapanışı: duyuru 15 Nisan, SSS ve değerlendirme sayfası 14 Nisan 2027 yazıyor."],
+        "unverified": ["Kendi finansmanı turunun kapanışı: 1 Kasım 2026 güncellemeli tur duyurusu 15 Nisan 2027 (15:00), SSS ve değerlendirme sayfası 14 Nisan 2027 yazıyor; Studyinfo'da 3. tur Nisan 2027'de açılacak."],
         "sources": [
           { "label": "EDISS – 7. alım başvuru turları", "url": "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/" },
           { "label": "EDISS – Admission requirements", "url": "https://www.master-ediss.eu/admission-requirements/" },
@@ -127,7 +127,7 @@
           { "label": "EDISS – Cost of living", "url": "https://www.master-ediss.eu/cost-of-living/" },
           { "label": "EDISS – FAQ", "url": "https://www.master-ediss.eu/faq/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -139,7 +139,7 @@
       "partners": "1. dönem ULB (Brüksel), 2. dönem UPC (Barselona), 3. dönem TU Wien (Avusturya), Padova (İtalya) veya Lyon 1 (Fransa), 4. dönem tez.",
       "scholarships": "yes",
       "calls": [
-        { "cycle": "2027-28", "name": "Burs turu (Erasmus Mundus)", "open": "2026-10-20", "deadline": "2027-01-11", "status": "kesin", "note": "Kapanış 12:00 GMT, kesin. Referans mektupları 18 Ocak 2027'ye kadar. Başvuru portalı 2 Kasım 2026'da yenileniyordu (\"birkaç gün içinde dönecek\")." },
+        { "cycle": "2027-28", "name": "Burs turu (Erasmus Mundus)", "open": "2026-10-20", "deadline": "2027-01-11", "status": "kesin", "note": "Kapanış 12:00 GMT, kesin. Referans mektupları 18 Ocak 2027'ye kadar. Başvuru portalı (deai.ulb.ac.be/emundus/) 2 Kasım ve 13 Kasım 2026'da 'System temporarily unavailable' durumundaydı." },
         { "cycle": "2027-28", "name": "Kendi finansmanı ve kısmi burs (AB dışı)", "open": "2027-03-01", "deadline": "2027-05-15", "status": "kesin", "note": "Referanslar 20 Mayıs, lisans diploması 15 Haziran 2027'ye kadar; ön karar Mayıs sonu. AB vatandaşları için kapanış 30 Mayıs." }
       ],
       "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
@@ -148,7 +148,7 @@
       "note": "BDMA'nın devamı; 2026–2031 için AB fonu aldı. İlk alımda (2026) yaklaşık 3.000 başvurudan 25 kişiye Erasmus Mundus bursu verildi. Türk vatandaşı 'program ülkesi' öğrencisi sayıldığı için bursuz ücret 4.500 €/yıl.",
       "link": "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
       "admission": {
-        "english": { "ielts": 5.5, "toefl": 72, "cambridge": "B2 First (FCE)", "moiAccepted": true, "note": "B2 düzeyi. İngilizce okunmuş lisans için üniversite yazısı kabul ediliyor, ama sınav belgesi tercih ediliyor. Sonuç iki yıldan eski olmamalı." },
+        "english": { "ielts": 5.5, "toefl": 72, "cambridge": "B2 First (FCE)", "moiAccepted": true, "note": "B2 düzeyi. İngilizce okunmuş lisans için üniversite yazısı kabul ediliyor, ama sınav belgesi tercih ediliyor. Sonuç iki yıldan eski olmamalı. Başvuru el kitabında ULB TOEFL ETS kodu 0550." },
         "gre": { "policy": "no" },
         "documents": [
           "Vesikalık fotoğraf",
@@ -159,7 +159,7 @@
           "İngilizce onaylı transkript",
           "Öz değerlendirme Excel dosyası (zorunlu şablon; makrolar açık doldurulmalı)",
           "İngilizce belgesi",
-          "0–3 referans mektubu (isteğe bağlı; akademik tercih ediliyor)"
+          "0–3 referans mektubu (isteğe bağlı, akademik tercih ediliyor; hakem İngilizce PDF mektubu kendi bağlantısından yükler)"
         ],
         "portal": "deai.ulb.ac.be/emundus (DEAI'nin kendi formu)",
         "note": "Her belge en fazla 2 MB ve İngilizceye çevrilmiş olmalı."
@@ -213,7 +213,7 @@
         ],
         "contact": "deai_admissions@cs.ulb.ac.be",
         "unverified": [
-          "Başvuru portalı 2 Kasım 2026'da yenileme nedeniyle kapalıydı; ne zaman açılacağı belli değil.",
+          "Başvuru portalı (deai.ulb.ac.be/emundus/) 13 Kasım 2026 itibarıyla hâlâ geçici olarak kapalı ('System temporarily unavailable'); ne zaman açılacağı belli değil.",
           "2027 için burs sayısı yayımlanmadı.",
           "Seçim ölçütlerinin puan ağırlıkları yayımlanmıyor."
         ],
@@ -227,7 +227,7 @@
           { "label": "DEAI – FAQ", "url": "https://deai.ulb.be/home/learn-more-deai/faq/" },
           { "label": "DEAI – İlk burs sonuçları (Şubat 2026)", "url": "https://deai.ulb.be/first-deai-erasmus-mundus-scholarship-recipients-selected/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -263,7 +263,7 @@
         "portal": "NTNU başvuru portalı (\"Login International Applicant\" → Erasmus Mundus Programmes)"
       },
       "detail": {
-        "about": "Siber güvenlik ve güvence (assurance) üzerine iki yıllık program; NTNU koordinatörlüğünde yedi üniversite. Kriptografi, ağ güvenliği, adli bilişim, olay müdahalesi, sızma testi, tehdit modelleme, risk yönetimi, uyum ve denetim, bulut, OT ve IoT güvenliği işleniyor. Birinci yıl herkes Norveç'te; ikinci yıl altı ortak okuldan birinde uzmanlaşılır.",
+        "about": "Eski SECCLO programının devamı olarak siber güvenlik ve güvence (assurance) üzerine iki yıllık program; NTNU koordinatörlüğünde yedi üniversite. Kriptografi, ağ güvenliği, adli bilişim, olay müdahalesi, sızma testi, tehdit modelleme, risk yönetimi, uyum ve denetim, bulut, OT ve IoT güvenliği işleniyor. Birinci yıl herkes Norveç'te; ikinci yıl altı ortak okuldan birinde uzmanlaşılır.",
         "duration": "2 yıl, 120 ECTS. Ağustos 2027'de NTNU Trondheim'da başlar. Tüm okullarda öğretim dili İngilizce.",
         "degree": "Çift diploma: NTNU'dan Master of Science in Cybersecurity and Assurance ve ikinci yıl okulunun yüksek lisans diploması (Aalto MSc Tech, DTU MSc Eng, Tartu MSc Eng Computer Science, EURECOM MSc Digital Security, KTH Teknologie Masterexamen, TU Graz Dipl.-Ing.).",
         "path": [
@@ -322,8 +322,7 @@
         "contact": "contact@cybersure-master.eu",
         "unverified": [
           "Sonuç tarihi: kabul sayfası \"en geç Mart 2027\", SSS \"Nisan\" diyor.",
-          "2027 alımının burs sayısı yayımlanmadı (2026: en fazla 18).",
-          "Uzmanlık–okul eşleşmesi sayfadaki şemadan (logoların sırası) okundu; metin olarak yazılmıyor."
+          "2027 alımının burs sayısı yayımlanmadı (2026: en fazla 18)."
         ],
         "sources": [
           { "label": "CYBERSURE – Admission", "url": "https://www.cybersure-master.eu/admission" },
@@ -331,7 +330,7 @@
           { "label": "CYBERSURE – Programme", "url": "https://www.cybersure-master.eu/programme" },
           { "label": "CYBERSURE – FAQ", "url": "https://www.cybersure-master.eu/faq" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -409,7 +408,7 @@
           { "k": "2027 bursları", "v": "Site 5. dönem için \"çoğunlukla kendi finansmanlı öğrenci seçilecek\" diyor; SSS, Erasmus Mundus bursunun ilk dört dönemde verileceğini yazıyor. Burs turu için tarih yayımlanmadı." },
           { "k": "Erasmus Mundus bursu (önceki dönemler)", "v": "24 ay boyunca 1.400 €/ay; tüm katılım giderlerini, yolu, vizeyi ve sigortayı kapsıyordu. Teklif gelirse 3–5 gün içinde kabul edilmeli." },
           { "k": "Ücret muafiyeti (önceki dönemler)", "v": "İki yılın öğrenim ücreti, etkinlikler ve sağlık sigortası; aylık yok." },
-          { "k": "Başvuru ücreti", "v": "Burs ve muafiyet adaylarından alınmıyor; kendi finansmanı için yazmıyor." }
+          { "k": "Başvuru ücreti", "v": "Burs ve muafiyet adaylarından alınmıyor; UPF genel yüksek lisans ön kayıt ücreti 30,21 € (iade edilmez) olsa da bunun kendi finansmanlı EMAI adaylarına uygulanıp uygulanmadığı EMAI sayfalarında net yazmıyor." }
         ],
         "living": [],
         "careers": "Bilgi ve iletişim teknolojileri, siber güvenlik, veri bilimi, robotik, dijital sağlık ve enerji sektörleri; ortak okulların doktora programlarına geçiş (UPF, Sapienza, Radboud, Ljubljana). Site dört dönemde 43 ülkeden 113 öğrenci ve %95 mezuniyet oranı veriyor.",
@@ -421,9 +420,8 @@
         ],
         "contact": "emai.eu@upf.edu (başvuru sorunları: admissions.emai@upf.edu)",
         "unverified": [
-          "2027–29 döneminde hiç Erasmus Mundus bursu veya ücret muafiyeti verilip verilmeyeceği: site yalnızca \"mainly self-funded\" diyor.",
-          "Kendi finansmanı adaylarından başvuru ücreti alınıp alınmadığı yazmıyor.",
-          "Şehirlere göre yaşam maliyeti sayfası okunmadı."
+          "2027–29 döneminde hiç Erasmus Mundus bursu veya ücret muafiyeti verilip verilmeyeceği: site yalnızca \"mainly self-funded\" diyor (SSS ilk dört dönemden söz ediyor).",
+          "Kendi finansmanı EMAI adaylarından UPF'nin genel 30,21 € ön kayıt ücretinin alınıp alınmadığı ve UPF ETS 0208 kodunun EMAI özelinde kullanımı (UPF genel şart sayfası Cloudflare doğrulaması arkasında)."
         ],
         "sources": [
           { "label": "EMAI – Application & Fees (şartlar, tarihler, seçim)", "url": "https://www.upf.edu/web/emai/access-admission" },
@@ -431,9 +429,10 @@
           { "label": "EMAI – Study Program", "url": "https://www.upf.edu/web/emai/syllabus" },
           { "label": "EMAI – Academic information", "url": "https://www.upf.edu/web/emai/academic-information" },
           { "label": "EMAI – About this master", "url": "https://www.upf.edu/web/emai/about-this-master" },
-          { "label": "EMAI – FAQ", "url": "https://www.upf.edu/web/emai/faqs" }
+          { "label": "EMAI – FAQ", "url": "https://www.upf.edu/web/emai/faqs" },
+          { "label": "UPF – Master ön kayıt ücreti (30,21 €)", "url": "https://www.upf.edu/web/masters/2_preinscripcio" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -469,17 +468,18 @@
       "detail": {
         "about": "Yapay zekâ, veriyle karar verme ve katılımcı tasarımı sürdürülebilirlik sorunlarına uygulayan disiplinlerarası program. Ağırlık algoritmadan çok şehir, ulaşım, kamu hizmetleri ve vatandaş katılımı gibi gerçek müşteri projelerinde. Teknik bir yapay zekâ veya yazılım yüksek lisansı değil; Tampere diploması sosyal bilimler yüksek lisansı.",
         "duration": "2 yıl, 120 ECTS. Ağustos 2027'nin üçüncü haftasında Tallinn'de oryantasyonla başlar.",
-        "degree": "Üç diploma: Tallinn Üniversitesi Master of Science in Engineering, Lusófona Master of Science, Tampere Master of Social Sciences.",
+        "degree": "Üç diploma: Tallinn Üniversitesi Master of Science in Engineering (tehnikateaduse magister, DTSSM/24.DT), Lusófona Master of Science, Tampere Master of Social Sciences.",
         "path": [
-          { "when": "1. dönem", "where": "Tallinn Üniversitesi, Dijital Teknolojiler Okulu (Estonya)", "what": "Sürdürülebilir toplumlar, yapay zekâ ve veri, tasarım temelleri." },
-          { "when": "2. dönem", "where": "Lusófona Üniversitesi, Porto (Portekiz)", "what": "Seçmeli dersler ve temel dersler." },
-          { "when": "3. dönem", "where": "Tampere Üniversitesi (Finlandiya)", "what": "Gerçek müşterilerle (şehir, STK, şirket) disiplinlerarası proje dersi." },
-          { "when": "4. dönem", "where": "Tallinn, Porto veya Tampere (seçime göre)", "what": "Mesleki staj ve yüksek lisans tezi." }
+          { "when": "1. dönem", "where": "Tallinn Üniversitesi, Dijital Teknolojiler Okulu (Estonya)", "what": "Temel modüller (resmi ÕIS müfredatında 2 yıl toplam: 54 ECTS çekirdek, 12 ECTS seçmeli, 4 ECTS uyum ve 20 ECTS araştırma yöntemleri): sürdürülebilir toplumlar, yapay zekâ ve veri, tasarım temelleri." },
+          { "when": "2. dönem", "where": "Lusófona Üniversitesi, Porto (Portekiz)", "what": "Çekirdek ve seçmeli dersler (60 ECTS içindeki ortak çekirdek ve seçmeli modüller)." },
+          { "when": "3. dönem", "where": "Tampere Üniversitesi (Finlandiya)", "what": "Gerçek müşterilerle (şehir, STK, şirket) disiplinlerarası proje dersi ve araştırma modülü." },
+          { "when": "4. dönem", "where": "Tallinn, Porto veya Tampere (seçime göre)", "what": "6 ECTS mesleki staj (placement) ve 24 ECTS yüksek lisans tezi." }
         ],
         "tracks": [],
         "eligibility": [
           "Tanınmış bir lisans veya eşdeğeri. Teknik (mühendislik, bilgisayar, BT), doğa ve çevre bilimleri, sosyal bilimler, tasarım, istatistik, matematik ve işletme kökenliler başvurabilir.",
-          "Başvuru, geçmişinin programın en az bir ayağıyla (yapay zekâ ve veri, sürdürülebilirlik, katılımcı tasarım) nasıl bağlandığını göstermeli. Eksik alanlar için uyum dersleri var.",
+          "Tallinn Üniversitesi Türkiye kuralına göre Lise Diploması + lisans diploması ve İngilizce transkript/Diploma Eki ile azami notun en az %60'ı (4'lük sistemde 2,40/4 eşiği bandı) aranır.",
+          "Başvuru, geçmişinin programın en az bir ayağıyla (yapay zekâ ve veri, sürdürülebilirlik, katılımcı tasarım) nasıl bağlandığını göstermeli. Eksik alanlar için 4 ECTS uyum dersi var.",
           "Son sınıftaysan son resmi notlarınla başvurabilirsin."
         ],
         "selection": [
@@ -508,21 +508,21 @@
           "Seçimde GNO ayrıca puanlanmıyor; belgeler ve mülakat belirleyici. GNO'su düşük ama projesi güçlü bir aday için avantaj olabilir. Portfolyoya GitHub projelerini ekleyebilirsin.",
           "Programın içeriği teknik değil, tasarım ve toplum ağırlıklı. Backend veya yapay zekâ mühendisliğinde derinleşmek istiyorsan bu programın sana katkısı sınırlı olabilir.",
           "Burs alsan bile kendi finansman planı zorunlu; ilk aylık Ekim'de geldiği için en az iki aylık masrafı yanında götürmelisin.",
-          "Tallinn Üniversitesi'nin ülkeye özel belge kurallarını (onay, çeviri) kontrol et."
+          "Tallinn Üniversitesi'nin Türkiye sayfasına (tlu.ee/en/turkey) göre lise + lisans diploması ve İngilizce transkript/Diploma Eki yanında en az %60 not başarısı şartı aranıyor."
         ],
         "contact": "emjm@aissprogram.eu (başvuru: kristi.oikimus@tlu.ee, admissions@tlu.ee)",
-        "unverified": [
-          "Türkiye için Tallinn Üniversitesi'nin ülkeye özel belge kuralı okunmadı.",
-          "Ders adları ve ECTS dağılımı Tallinn'in resmi müfredat sayfasından (ÕIS) okunmadı."
-        ],
+        "unverified": [],
         "sources": [
           { "label": "AISS – Ana sayfa (2027 takvimi)", "url": "https://aissprogram.eu/" },
           { "label": "AISS – Application procedure", "url": "https://aissprogram.eu/application-procedure/" },
           { "label": "AISS – Program ve diplomalar", "url": "https://aissprogram.eu/masters-program/" },
+          { "label": "AISS – Study programme (müfredat)", "url": "https://aissprogram.eu/study-programme/" },
+          { "label": "Tallinn Üniversitesi – Türkiye belge kuralları", "url": "https://www.tlu.ee/en/turkey" },
+          { "label": "Tallinn Üniversitesi ÕIS – DTSSM/24.DT müfredatı", "url": "https://ois2.tlu.ee/tluois/programme/DTSSM/24.DT" },
           { "label": "AISS – Scholarships eligibility and rules", "url": "https://aissprogram.eu/scholarships/" },
           { "label": "AISS – Self-funded tuition and living costs", "url": "https://aissprogram.eu/self-funded/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -571,7 +571,7 @@
           { "name": "Communications, Machine Learning, Medical Informatics & Biomedicine", "where": "TU Braunschweig (Almanya)" },
           { "name": "Communications, 5G/6G and Internet of Things, and Data Science", "where": "UPC BarcelonaTech (İspanya)" },
           { "name": "Communications and Data Science", "where": "Técnico Lisboa (Portekiz)" },
-          { "name": "Communications, Data Science, and Security", "where": "Grenoble INP-UGA (Fransa)", "note": "Yalnızca 2. yıl; güçlü bilgisayar mühendisliği altyapısı isteniyor." }
+          { "name": "Communications, Data Science, and Security", "where": "Grenoble INP-UGA (Fransa)", "note": "Yalnızca 2. yıl; 2026–28 müfredatında Cloud Computing & Data Infrastructures veya Applied AI and Interactive Systems yönlerinden 30 ECTS ders + 30 ECTS tez; güçlü bilgisayar mühendisliği altyapısı isteniyor." }
         ],
         "eligibility": [
           "180 ECTS veya üç yıllık lisans; iletişim mühendisliği, bilgisayar bilimi, elektrik mühendisliği (iletişim ağırlıklı) veya yazılım mühendisliği.",
@@ -606,17 +606,17 @@
         ],
         "contact": "codas@aalto.fi",
         "unverified": [
-          "Ders listesi (2026–2028 müfredatı) ayrı bir belgede; okunmadı.",
-          "2027 alımı için burs sayısı ve CoDaS Premium aylık tutarı yayımlanmadı.",
+          "2027 alımı için burs sayısı ve CoDaS Premium aylık tutarı yayımlanmadı (2025 alımında 208,33 €/ay).",
           "Şehirlere göre yaşam maliyeti sitede yok."
         ],
         "sources": [
           { "label": "CoDaS – Admission", "url": "https://www.unite-codas-master.eu/admission.html" },
           { "label": "CoDaS – Scholarships and fees", "url": "https://www.unite-codas-master.eu/scholarship.html" },
           { "label": "CoDaS – Programme", "url": "https://www.unite-codas-master.eu/programme.html" },
+          { "label": "CoDaS – Curriculum 2026–2028 (13.08.2026, PDF)", "url": "https://www.unite-codas-master.eu/assets/CoDaS%20Curriculum%202026-2028.pdf" },
           { "label": "CoDaS – Ana sayfa (ortak okullar)", "url": "https://www.unite-codas-master.eu/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -643,7 +643,7 @@
           "Lisans diploması ve İngilizce çevirisi",
           "Resmi transkript ve İngilizce çevirisi",
           "İngilizce belgesi",
-          "İki referans mektubu (şablon yok)",
+          "İki referans mektubu (şablon yok; Studyinfo.fi formuna PDF olarak yüklenir veya üçüncü kişi doğrudan Doğu Finlandiya Üniversitesi Joensuu'ya posta ile gönderir)",
           "Motivasyon mektubu, en fazla bir A4 sayfa; dört soruyu yanıtlar (yapay zekâ kullanımına izin var)",
           "Kronolojik CV; son beş yılda 12 aydan uzun boşluk olmamalı",
           "Pasaport veya kimlik",
@@ -688,16 +688,15 @@
         "careers": "XR (artırılmış, karma, sanal gerçeklik), görüntüleme, render, aydınlatma ve robotlu endüstriyel ortamlarda çalışan şirketler; doktora.",
         "forTurkey": [
           "Türkiye'deki İngilizce lisans sınavın yerine geçmez (Türkiye muafiyet listelerinde yok). Online IELTS, One Skill Retake ve TOEFL Home Edition kabul ediliyor; IELTS'te bölüm şartı yok, yalnızca 6,5 genel.",
-          "Not eşiği açık: ECTS ölçeğinde en az C ortalaması ve not puanı 30 üzerinden en az 10. Türk 4'lük notunun C'ye denk gelip gelmediği yazmıyor.",
+          "Not eşiği açık: ECTS ölçeğinde en az C ortalaması ve not puanı 30 üzerinden en az 10. SSS'ye göre sabit bir ülke dönüşüm formülü yayımlanmıyor; değerlendiriciler her adayın not sistemini bireysel olarak değerlendiriyor.",
           "Program bilgisayar biliminden çok optik, renk ve aydınlatma bilimine kayıyor; görüntü işleme ve XR ilgin yoksa zorlanabilirsin.",
           "Japonya dönemi için ayrıca Japon vizesi gerekir.",
           "Burs alamazsan AB dışı öğrenci olarak 9.000 €/yıl ödersin."
         ],
         "contact": "imlex@uef.fi",
         "unverified": [
-          "2027 için burs sayısı yayımlanmadı.",
-          "Şehirlere göre yaşam maliyeti sitede yok.",
-          "Türk not sisteminin ECTS C ortalamasına nasıl çevrildiği yazmıyor."
+          "2027 için burs sayısı yayımlanmadı (sitede yalnızca 'full EMJM scholarships available').",
+          "Şehirlere göre yaşam maliyeti sitede yok."
         ],
         "sources": [
           { "label": "IMLEX – How to apply", "url": "https://www.imlex.org/how-to-apply/" },
@@ -705,9 +704,10 @@
           { "label": "IMLEX – Student selection", "url": "https://www.imlex.org/how-to-apply/student-selection/" },
           { "label": "IMLEX – Fees and scholarships", "url": "https://www.imlex.org/fees-and-scholarships/" },
           { "label": "IMLEX – Studies", "url": "https://www.imlex.org/studies/" },
-          { "label": "IMLEX – Courses", "url": "https://www.imlex.org/studies/courses/" }
+          { "label": "IMLEX – Courses", "url": "https://www.imlex.org/studies/courses/" },
+          { "label": "IMLEX – FAQ", "url": "https://www.imlex.org/faq/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -719,7 +719,7 @@
       "partners": "1. yıl Politecnico di Milano (İtalya) veya Mid Sweden University, Sundsvall (İsveç); 2. yıl Mid Sweden veya Tampere (Finlandiya). Yol (track) seçimine bağlı.",
       "scholarships": "yes",
       "calls": [
-        { "cycle": "2027-28", "name": "1. tur (AB dışı dahil)", "open": "2026-11-23", "deadline": "2027-01-12", "status": "kesin", "note": "Kapanış 15:00 (UTC+2). Kısa listeye girenler 25 Şubat 2027'ye kadar PoliMi'ye ayrıca başvurmalı (Şubat ortasında e-postayla bildirilir). Mülakat Mart ortası, sonuç Nisan 2027. İkinci tur yalnızca AB/AEA vatandaşlarına." }
+        { "cycle": "2027-28", "name": "1. tur (AB dışı dahil)", "open": "2026-11-23", "deadline": "2027-01-12", "status": "kesin", "note": "Kapanış 15:00 (UTC+2). Kısa listeye girenler 25 Şubat 2027'ye kadar PoliMi'ye ayrıca başvurmalı (yalnızca EMJM Imaging için başvuranlardan PoliMi başvuru ücreti alınmıyor). Mülakat Mart ortası, sonuç Nisan 2027. İkinci tur (AB/İsviçre/ikamet) tarihleri henüz TBA." }
       ],
       "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
       "selfFundedFee": { "amount": 8000, "currency": "EUR", "per": "year" },
@@ -727,7 +727,7 @@
       "link": "https://www.emjm-imaging.eu/application-and-admission/",
       "requirements": "BİT, bilgisayar veya elektrik mühendisliği lisansı: en az 30 ECTS matematik (olasılık-istatistik, lineer cebir) ve 60 ECTS bilgisayar mühendisliği (nesneye yönelik programlama + veritabanı veya sinyal/görüntü işleme). IELTS 6, TOEFL iBT 78.",
       "admission": {
-        "english": { "ielts": 6, "toefl": 78, "cambridge": "C1 Advanced veya C2 Proficiency, C", "moiAccepted": false, "note": "Türkiye'deki İngilizce lisans muafiyet sağlamaz (yalnızca AB/AEA, İsviçre, ABD, Kanada, BK, İrlanda, Avustralya, Yeni Zelanda). Sonuç başvuru döneminde geçerli olmalı." },
+        "english": { "ielts": 6, "toefl": 78, "pte": 59, "cambridge": "C1 Advanced veya C2 Proficiency, C", "moiAccepted": false, "note": "TOEFL iBT 20 Ocak 2026 öncesi 78, 21 Ocak 2026 ve sonrası genel ≥ 4,5; TOEFL Home Edition kabul. Türkiye'deki İngilizce lisans muafiyet sağlamaz (yalnızca AB/AEA, İsviçre, ABD, Kanada, BK, İrlanda, Avustralya, Yeni Zelanda). Sonuç başvuru döneminde geçerli olmalı." },
         "gre": { "policy": "no" },
         "ects": {
           "areas": [
@@ -743,7 +743,7 @@
           "Motivasyon mektubu, en fazla 2.000 karakter",
           "Lisans diploması ve yeminli İngilizce çevirisi (son sınıfsan beklenen mezuniyet tarihini gösteren yazı)",
           "Transkript ve İngilizce çevirisi",
-          "Bir referans mektubu",
+          "Bir referans mektubu (aday doğrudan PDF yükler YA DA yükleyemezse hakem bilgisi ve kısa beyan yükleyip mektubu contact@emjm-imaging.eu'ya göndertir)",
           "İngilizce belgesi",
           "Her dosya 2 MB'tan küçük olmalı"
         ],
@@ -752,7 +752,7 @@
       "detail": {
         "about": "Çok boyutlu görüntü ve video işleme üzerine program; ağırlık makine öğrenmesi ve derin öğrenmeyle görsel sinyal işlemede. Konular arasında görsel yapay zekâ, telepresence, artırılmış ve sanal gerçeklik, sürükleyici medya içeriği ve belge sınıflandırma var. Üç yol (track) var; her yol iki üniversiteyi kapsar.",
         "duration": "2 yıl, 120 ECTS. Eylül 2027'de başlar; kayıt Eylül ortasında.",
-        "degree": "Yolun geçtiği iki üniversitenin diplomaları (ayrıntı sitede yazmıyor). Tez iki üniversiteden ortak danışmanla yazılır.",
+        "degree": "Çift diploma (120 ECTS): Visual AI'da PoliMi M.Sc. Computer Science and Engineering + MIUN M.Sc. Computer Engineering; Image Modelling and Data-intensive Imaging'de PoliMi M.Sc. CSE + Tampere M.Sc. in Technology; Immersive Imaging'de MIUN M.Sc. Computer Engineering + Tampere M.Sc. in Technology. Tez iki üniversiteden ortak danışmanla yazılır.",
         "path": [
           { "when": "1. yıl", "where": "Politecnico di Milano (İtalya) veya Mid Sweden University, Sundsvall (İsveç)", "what": "Temel yıl; PoliMi'nin görüntüleme seminerlerine ve kış okuluna katılım." },
           { "when": "2. yıl", "where": "Mid Sweden University (Visual AI) veya Tampere Üniversitesi (diğer iki yol)", "what": "Uzmanlık dersleri ve tez; staj imkânı." }
@@ -778,7 +778,7 @@
         "funding": [
           { "k": "Erasmus Mundus bursu", "v": "Yılda yaklaşık 15 burs. 24 aya kadar 1.400 €/ay; katılım bedeli ve sağlık sigortası dahil." },
           { "k": "Bursuz ücret", "v": "AB dışı vatandaş 8.000 €/yıl, AB vatandaşı 2.000 €/yıl." },
-          { "k": "Başvuru ücreti", "v": "Konsorsiyum almıyor; üniversiteler (ör. PoliMi) kendi ücretini alabilir." },
+          { "k": "Başvuru ücreti", "v": "Konsorsiyum başvuru ücreti almıyor; kısa listeye girenlerden yalnızca EMJM Imaging'e başvuranlar için PoliMi başvuru ücreti de alınmaz." },
           { "k": "Uyruk sınırı", "v": "2023–2029 boyunca aynı uyruğa bursların en fazla %10'u." }
         ],
         "living": [],
@@ -791,16 +791,19 @@
         ],
         "contact": "contact@emjm-imaging.eu",
         "unverified": [
-          "Her yolun verdiği diploma adları sitede yazmıyor.",
-          "Ders listesi yol sayfalarında; okunmadı.",
-          "Seçim ölçütlerinin ağırlıkları yayımlanmıyor."
+          "Seçim ölçütlerinin ağırlıkları yayımlanmıyor.",
+          "2. tur (AB/İsviçre/ikamet) başvuru tarihleri henüz yayımlanmadı (TBA)."
         ],
         "sources": [
           { "label": "Imaging – Application and admission", "url": "https://www.emjm-imaging.eu/application-and-admission/" },
+          { "label": "Imaging – Q&A", "url": "https://www.emjm-imaging.eu/application-and-admission/questions-and-answers/" },
           { "label": "Imaging – Costs and scholarship", "url": "https://www.emjm-imaging.eu/costs-and-scholarship/" },
-          { "label": "Imaging – About the programme", "url": "https://www.emjm-imaging.eu/about-the-programme/" }
+          { "label": "Imaging – About the programme", "url": "https://www.emjm-imaging.eu/about-the-programme/" },
+          { "label": "Imaging – Visual AI track", "url": "https://www.emjm-imaging.eu/about-the-programme/visual-ai/" },
+          { "label": "Imaging – Tampere track", "url": "https://www.emjm-imaging.eu/about-the-programme/the-tampere-track/" },
+          { "label": "Imaging – Immersive Imaging track", "url": "https://www.emjm-imaging.eu/about-the-programme/immersive-imaging/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -867,7 +870,7 @@
           { "k": "Uyruk sınırı", "v": "Her dönemde aynı uyruktan en fazla 6 öğrenci (burslu + bursuz); bursların en fazla %10'u." }
         ],
         "funding": [
-          { "k": "Erasmus Mundus bursu", "v": "Her dönem 10–15 burs: katılım bedeli (öğrenim, sigorta, idari giderler) + program boyunca 1.400 €/ay. Vize ve uçak bileti dahil değil. Burslar AB ve AB dışı arasında eşit dağıtılıyor." },
+          { "k": "Erasmus Mundus bursu", "v": "Her dönem 10–15 burs (SSS'de 15–20): katılım bedeli (öğrenim, sigorta, idari giderler) + program boyunca 1.400 €/ay. Vize ve uçak bileti dahil değil. Burslar AB ve AB dışı arasında eşit dağıtılıyor." },
           { "k": "Hedef bölge bursları", "v": "Dört dönem toplamında Sahra Altı Afrika, Latin Amerika, Asya, Batı Balkanlar vb. için ek burslar; Türkiye bu bölgelerde değil." },
           { "k": "Bursuz ücret", "v": "Tahmini 17.000 €/yıl, toplam 34.000 €." },
           { "k": "Diğer masraflar", "v": "Ücret dışı masraflar iki yılda en az 35.000 € olarak tahmin ediliyor; bursuzlar bunu karşılayabileceğini belgelemeli." }
@@ -882,16 +885,17 @@
         ],
         "contact": "hello@multicom-em.eu",
         "unverified": [
-          "Diploma türü (ortak mı çoklu mu) sitede net yazmıyor.",
-          "Bursuz ücret bir \"tahmin\"; kesin tutar her yıl belirleniyor."
+          "Diploma türü (ortak mı üçlü mü) sitede net ayrılmıyor ('co-awarded').",
+          "Bursuz ücret bir \"tahmin\" (17.000 €/yıl, toplam 34.000 €); kesin tutar her yıl ortak anlaşmayla güncelleniyor."
         ],
         "sources": [
           { "label": "MULTICOM – Admissions and how to apply", "url": "https://multicom-em.eu/admission-criteria/" },
           { "label": "MULTICOM – Costs and financial aid", "url": "https://multicom-em.eu/costs-and-financial-aid/" },
           { "label": "MULTICOM – Program", "url": "https://multicom-em.eu/program/" },
+          { "label": "MULTICOM – Degree", "url": "https://multicom-em.eu/degree/" },
           { "label": "MULTICOM – FAQ", "url": "https://multicom-em.eu/faq/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -922,7 +926,7 @@
           "İngilizce belgesi veya İngilizce eğitim yazısı",
           "İngilizce CV",
           "Motivasyon mektubu, en fazla 1.000 kelime",
-          "Profesörlerden iki referans mektubu (antetli, imzalı)",
+          "Profesörlerden iki referans mektubu (antetli kâğıtta mavi mürekkepli imzalı; aday eCandidat'a yükler YA DA hakem başvuru numarasını yazarak mir-candidate@univ-tln.fr'ye gönderip aday not ekler)",
           "MIR çevrimiçi formu (yol tercih sırası) PDF olarak"
         ],
         "portal": "eCandidat (Université de Toulon)"
@@ -968,24 +972,26 @@
         "forTurkey": [
           "2027 için burs beklentisi düşük: program 2025'te yalnızca kendi finansmanlı öğrenci aldı ve yeni bir alım duyurusu yok.",
           "Türkiye'deki İngilizce lisans için üniversite yazısı kabul ediliyor (mezuniyet 3 yıldan yeni ise); ama yalnızca B2 sayılır, iyi bir sınav puanı dil puanını artırır.",
-          "Türk vatandaşı eski Erasmus+ tanımında 'program ülkesi' öğrencisiydi; MIR ücreti hâlâ bu ayrımla veriyor (4.500 € / 9.000 €). Hangi ücretin uygulanacağını konsorsiyuma sor.",
+          "Türk vatandaşı resmi Erasmus+ ülke rehberinde 'Third countries associated to the Programme' (eski Program Ülkesi eşdeğeri: 4.500 €/yıl) grubunda yer alıyor; ancak MIR sitesi ülke listesini güncellemediğinden 4.500 € / 9.000 € uygulamasını konsorsiyuma sor.",
+          "MIR SSS'ye göre kabul erteleme kesinlikle mümkün değil ('No, you cannot').",
           "Program robotik ve kontrol ağırlıklı; backend geçmişinden geliyorsan kontrol teorisi ve robot modelleme dersleri zorlayıcı olabilir."
         ],
         "contact": "mir-candidate@univ-tln.fr",
         "unverified": [
-          "2026 ve 2027 alımlarının olup olmayacağı ve Erasmus Mundus bursu verilip verilmeyeceği.",
-          "Türk vatandaşının bugün 4.500 € mü 9.000 € mü ödeyeceği."
+          "2026 ve 2027 alımlarının olup olmayacağı ve Erasmus Mundus bursu verilip verilmeyeceği (sitede hâlâ 'No important dates').",
+          "MIR sitesi güncel Erasmus+ 'Third countries associated to the Programme' tanımını uygulamalı olarak 4.500 €/yıl sayıp saymadığını açık yazmıyor."
         ],
         "sources": [
           { "label": "MIR – Apply", "url": "https://www.master-mir.eu/application-procedure/" },
           { "label": "MIR – Admission requirements", "url": "https://www.master-mir.eu/admission-requirements/" },
           { "label": "MIR – Fees", "url": "https://www.master-mir.eu/participation-fees/" },
+          { "label": "MIR – FAQ", "url": "https://www.master-mir.eu/faq/" },
           { "label": "MIR – 2025 kendi finansmanı duyurusu", "url": "https://www.master-mir.eu/self-financed-students-recruitment-campaign-opening-on-may-8-2025/" },
           { "label": "MIR – Program ve 1. yıl", "url": "https://www.master-mir.eu/study-programme-1st-year/" },
           { "label": "MIR – Study tracks", "url": "https://www.master-mir.eu/study-tracks/" },
           { "label": "MIR – Double master's degree", "url": "https://www.master-mir.eu/double-master-degree/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1001,8 +1007,8 @@
       "link": "https://ifrosmaster.org/ifros-applicants",
       "selfFundedFee": { "amount": 7500, "currency": "EUR", "per": "year" },
       "admission": {
-        "gpa": { "note": "Seçim puanının 4/7'si GNO (0–4 ölçeği); en ağır ölçüt." },
-        "english": { "ielts": 6.5, "toefl": 72, "cambridge": "B2 First (FCE)", "moiAccepted": true, "note": "B2 düzeyi. TOEFL Home Edition ve Duolingo kabul edilmiyor. Lisans %100 İngilizceyse üniversiteden resmi yazı yeterli." },
+        "gpa": { "note": "Seçim puanının 4/8'i GNO (0–4 ölçeği); en ağır ölçüt." },
+        "english": { "ielts": 6.5, "toefl": 72, "cambridge": "B2 First (FCE)", "moiAccepted": true, "note": "B2 düzeyi (TOEFL iBT 72–94). TOEFL Home Edition ve Duolingo kabul edilmiyor. Lisans %100 İngilizceyse üniversiteden resmi yazı yeterli." },
         "gre": { "policy": "no" },
         "documents": [
           "Bir sayfalık motivasyon mektubu: alanla ilgili en az 3 başarı ve kanıt bağlantıları (isteğe bağlı 30–60 sn proje videosu bağlantısı)",
@@ -1018,7 +1024,7 @@
       "detail": {
         "about": "Saha robotiği üzerine iki yıllık program: kara, deniz ve hava robotları için algı, konumlama, planlama, manipülasyon, makine öğrenmesi ve çoklu robot sistemleri. Çok yoğun programlama içeriyor (Python). İlk yıl Girona'da; üçüncü dönemde hava ve çoklu robot (Zagreb) ya da otonom kara araçları (Budapeşte) yönü seçilir.",
         "duration": "2 yıl, 120 ECTS (4 × 30). Eylül 2027'de Girona'da başlar. Yılda en fazla 30 öğrenci.",
-        "degree": "Ortak yüksek lisans diploması (Joint Master Degree); diploma basım ücreti katılım bedeline dahil değil.",
+        "degree": "Ortak yüksek lisans diploması (120 ECTS Joint Master Degree): Universitat de Girona (UdG, koordinatör), Zagreb Üniversitesi (UNIZG) ve Eötvös Loránd Üniversitesi (ELTE); diploma basım ücreti katılım bedeline dahil değil.",
         "path": [
           { "when": "1. dönem", "where": "Universitat de Girona (İspanya)", "what": "Robot manipülasyonu, olasılıksal robotik, otonom sistemler, çok görüntülü geometri, makine öğrenmesi (6'şar ECTS)." },
           { "when": "2. dönem", "where": "Universitat de Girona (İspanya)", "what": "Uygulamalı müdahale, konumlama, algı ve planlama (6'şar ECTS); yönetim ve girişimcilik, bilimsel yazım." },
@@ -1035,15 +1041,15 @@
           "Program kariyerini robotik üzerine kuranlara yönelik; 'meraktan' gelecekler için değil (SSS)."
         ],
         "selection": [
-          { "k": "Akademik not (ağırlık 4)", "v": "Genel not ortalaması (0–4 ölçeği) ve CV." },
+          { "k": "Akademik not (ağırlık 4)", "v": "Genel not ortalaması (0–4 ölçeği)." },
           { "k": "Referanslar (ağırlık 1)", "v": "Hakemler mektup ve anket gönderir; kişisel e-postadan gelen mektup atılır." },
           { "k": "Deneyim ve uygunluk (ağırlık 1)", "v": "CV, derece alanı, yayın ve projeler." },
-          { "k": "Motivasyon (ağırlık 1)", "v": "Robotik ve programlama deneyimine göre; iki değerlendirici okur." },
-          { "k": "Uyruk sınırı", "v": "Aynı ülkeden en fazla iki burslu/indirimli öğrenci." }
+          { "k": "Motivasyon (ağırlık 1)", "v": "Bir sayfalık mektup; iki değerlendirici okur." },
+          { "k": "İsteğe bağlı Bilgi Testi (ağırlık 1)", "v": "Toplam ağırlık 8; uyruk başına en fazla iki burslu/indirimli öğrenci." }
         ],
         "funding": [
           { "k": "Erasmus Mundus bursu", "v": "2026–28 alımında yoktu. 2027–29 için fon bilgisi henüz yayımlanmadı." },
-          { "k": "Konsorsiyum indirim bursu (2026–28)", "v": "14 burs; AB dışı için 14.500 €'luk ücret indirimi. Kabul için iade edilmeyen 500 € ödenir. Aylık ve yol yok." },
+          { "k": "Konsorsiyum indirim bursu (2026–28)", "v": "14 IFRoS Consortium Excellence Grant; AB dışı için 14.500 € / AB için 8.500 € ücret indirimi. Kabul için iade edilmeyen 500 € katkı payı kalır (yalnızca vize reddi/mücbir sebepte sonraki döneme devredilebilir). Aylık ve yol yok." },
           { "k": "Bursuz ücret", "v": "AB dışı 7.500 €/yıl (2 yıl 15.000 €); AB vatandaşı veya İspanya'da ikamet eden 4.500 €/yıl." },
           { "k": "Dahil olmayanlar", "v": "Yaşam, ulaşım, yeminli çeviri, vize ve diploma basımı." }
         ],
@@ -1052,14 +1058,13 @@
         "forTurkey": [
           "Türk vatandaşı burada 'AB dışı' sayılıyor: ücret 7.500 €/yıl.",
           "Türkiye'deki %100 İngilizce lisans için üniversite yazısı kabul ediliyor; sınav şart değil.",
-          "GNO ağırlığı çok yüksek (puanın 4/7'si); 2,75 ile sıralamada dezavantajlısın, robotik projeleri ve güçlü referanslar fark yaratmalı.",
+          "GNO ağırlığı çok yüksek (puanın 4/8'i); 2,75 ile sıralamada dezavantajlısın, robotik projeleri, isteğe bağlı bilgi testi ve güçlü referanslar fark yaratmalı.",
           "Kabul sonrası diploma ve transkript Türkiye'de onaylatılıp (apostil) İspanya'da tanınan yeminli tercümana İspanyolcaya çevrilmeli.",
           "Burs yalnızca ücret indirimi olursa yaşam masrafını (Girona, Zagreb/Budapeşte) kendin karşılarsın; AB dışı öğrenci olarak vize için mali yeterlik göstermen gerekir."
         ],
         "contact": "Sitedeki iletişim formu (ifrosmaster.org/contact-us)",
         "unverified": [
-          "2027–29 başvuru tarihleri ve burs türleri (\"dates to be announced\").",
-          "Diplomanın hangi üniversitelerce verildiği (ortak diploma yazıyor, ortaklar ayrıca belirtilmemiş)."
+          "2027–29 başvuru tarihleri ve fon/burs durumu henüz yayımlanmadı (\"dates to be announced\")."
         ],
         "sources": [
           { "label": "IFROS – Applicants (2027–2029)", "url": "https://ifrosmaster.org/ifros-applicants" },
@@ -1067,7 +1072,7 @@
           { "label": "IFROS – Program", "url": "https://ifrosmaster.org/program" },
           { "label": "IFROS – FAQ", "url": "https://ifrosmaster.org/ifros-applicants/faqs" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1078,9 +1083,12 @@
       "countries": ["it", "de", "ua", "pt", "fr"],
       "partners": "Verona (İtalya), Wuppertal (Almanya), Igor Sikorsky Kyiv Politeknik (Ukrayna), Lizbon Üniversitesi (Portekiz), Grenoble Alpes (Fransa).",
       "scholarships": "yes",
-      "calls": [],
+      "calls": [
+        { "cycle": "2027-28", "name": "1. tur (burslu ve yedek)", "open": "2026-12-01", "deadline": "2027-03-05", "status": "tahmin", "note": "Resmi 2027/28 zaman çizelgesi PDF'inde 'Aralık 2026 başı – Mart 2027 ilk haftası' aralığı veriliyor (kesin gün portalda ilan edilir; UNICA bağlantısı hâlâ 2026 tarihli). Mülakatlar Mart ortası–Nisan başı, sonuçlar Nisan ortası–sonu 2027." },
+        { "cycle": "2027-28", "name": "2. tur (kendi finansmanı)", "open": "2027-05-15", "deadline": "2027-06-30", "status": "kesin", "note": "2027/28 zaman çizelgesi PDF'i: Mayıs 2027 ortası açılış, 30 Haziran 2027 17:00 kapanış; mülakatlar 15–20 Temmuz, sonuçlar Temmuz 2027 ortası–sonu." }
+      ],
       "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
-      "note": "Yılda yaklaşık 15 Erasmus Mundus ve 4 hedef bölge bursu. Ana başvuru turu her yıl Aralık–Şubat, ikinci tur Mayıs–Haziran; 2027 tarihleri henüz yayımlanmadı (sitede hâlâ 30 Haziran 2026 yazıyor). Matematik ağırlıklı; başvuruda GNO en az %75 olmalı.",
+      "note": "Yılda yaklaşık 15 Erasmus Mundus ve 4 hedef bölge bursu. Resmi 2027/28 zaman çizelgesi PDF'i yayımlandı (1. tur Aralık 2026 başı – Mart 2027 ilk haftası; 2. tur 30 Haziran 2027 kapanış), fakat UNICA başvuru düğmesi henüz eski 2026 dönemine gidiyor. Matematik ağırlıklı; başvuruda GNO en az %75 olmalı.",
       "link": "https://www.mathsdisc.eu/study-programme/scholarships-maths-master-degree/",
       "admission": {
         "gpa": { "note": "Başvuru formunda CGPA \"zorunlu olarak %75'ten büyük\" olmalı. 4'lük sistemde doğrudan oran alınırsa 3,00/4." },
@@ -1151,18 +1159,19 @@
         ],
         "contact": "Sitedeki iletişim adresleri (teknik destek: support.unicandidate@internationalwelcomedesk.it)",
         "unverified": [
-          "2027 başvuru tarihleri yayımlanmadı.",
+          "1. tur için kesin gün yayımlanmadı (resmi 2027/28 PDF'i 'Aralık 2026 başı – Mart 2027 ilk haftası' diyor; UNICA bağlantısı henüz güncel değil).",
           "Bursuz öğrenci ücreti sitede yok.",
           "%75 CGPA şartının 4'lük sistemde nasıl hesaplandığı yazmıyor."
         ],
         "sources": [
+          { "label": "MATHS-DISC – 2027/28 Admissions Timeline (PDF)", "url": "https://www.mathsdisc.eu/wp-content/uploads/Admissions-for-Academic-Year-2027-2028-Timeline.pdf" },
           { "label": "MATHS-DISC – How to apply", "url": "https://www.mathsdisc.eu/admission/how-to-apply/" },
           { "label": "MATHS-DISC – Selection procedure", "url": "https://www.mathsdisc.eu/admission/selection-procedure/" },
           { "label": "MATHS-DISC – Scholarships", "url": "https://www.mathsdisc.eu/study-programme/scholarships-maths-master-degree/" },
           { "label": "MATHS-DISC – Study programme", "url": "https://www.mathsdisc.eu/study-programme/" },
           { "label": "MATHS-DISC – Diploma certificates", "url": "https://www.mathsdisc.eu/study-programme/diploma-certificates/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1176,13 +1185,13 @@
       "calls": [
         { "cycle": "2027-28", "name": "4. dönem çağrısı (burslu ve bursuz)", "open": "2026-11-02", "deadline": "2027-01-22", "status": "kesin", "note": "Kapanış 23:59 CET; dünyanın her yerinden adaylara açık. Seçilen herkese katılım bedeli muafiyeti; en iyi sıralananlara 1.400 €/ay burs. Mart–Mayıs arası ikinci tur yalnızca Avrupalı bursuz adaylara." }
       ],
-      "note": "Uydu verisi ve coğrafi veri bilimi. 2023–2029 fon döneminde toplam 83 burs ve 34 ücret muafiyeti. 4. dönem Ekim 2027 – Eylül 2029.",
+      "note": "Uydu verisi ve coğrafi veri bilimi. 2023–2029 fon döneminde toplam 83 burs ve 34 ücret muafiyeti; 4. çağrıda 33 kontenjan (21 EMJM bursu: 14 genel + 3 Batı Balkanlar IPA III + 4 NDICI; 12 ücret muafiyetli kendi finansmanı). 4. dönem Ekim 2027 – Eylül 2029.",
       "link": "https://master-cde.eu/procedures-deadlines/",
       "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
       "selfFundedFee": { "amount": 0, "currency": "EUR", "per": "year" },
       "requirements": "Coğrafi bilgi (geospatial) veya yakın alanda 180 ECTS lisans; bilgisayar bilimi lisansı ancak yer gözlemi / CBS deneyimi belgelenirse. Uluslararası adaylar başvuruda onaylı (apostilli) belgeler ve mali yeterlik kanıtı sunar.",
       "admission": {
-        "english": { "moiAccepted": true, "note": "B2 veya C1 düzeyinde, iki yıldan yeni bir sınav sonucu; ya da en az dört dönem İngilizce okunmuş bir yükseköğretim programı için kurum yazısı. Sınav ve puan adı sayfada belirtilmiyor; çağrı belgesine bak." },
+        "english": { "moiAccepted": true, "note": "İki yıldan yeni, CEFR B2 veya C1 düzeyinde sınav belgesi (SSS'ye göre Duolingo English Test dahil; sabit kesme puanı yerine Cambridge/ExamEnglish B2–C1 eşdeğerlik tablosu kullanılır) ya da en az dört dönem İngilizce okunmuş programdan kurum yazısı." },
         "gre": { "policy": "no" },
         "documents": [
           "Onaylı (apostilli veya tam diplomatik onaylı) diploma ve transkript (uluslararası adaylar için başvuruda zorunlu)",
@@ -1190,7 +1199,7 @@
           "İngilizce belgesi",
           "Ön yazı ve motivasyon mektubu",
           "AB dışı adaylar: mali yeterlik belgesi (başvuru aşamasında)",
-          "Ayrıntılı liste çağrı belgesinde ve başvuru el kitabında"
+          "İki hakemin iletişim bilgisi zorunlu; referans mektubu isteğe bağlı PDF olarak yalnızca aday tarafından yüklenir (hakeme e-posta bağlantısı gitmez)"
         ],
         "portal": "CDE çevrimiçi başvuru formu (iki aşamalı, el kitabıyla)"
       },
@@ -1220,13 +1229,13 @@
           { "k": "Sonuç", "v": "En iyi sıralananlar Erasmus Mundus bursu alır; diğer seçilenlere ücret muafiyeti. Burs kararı EACEA onayıyla kesinleşir. Puan ağırlıkları yayımlanmıyor." }
         ],
         "funding": [
-          { "k": "Erasmus Mundus bursu", "v": "24 aya kadar 1.400 €/ay + katılım bedeli muafiyeti + sağlık sigortası. 2023–2029 döneminde toplam 83 burs; yıllık sayı çağrı belgesinde." },
-          { "k": "Bursuz seçilenler", "v": "Katılım bedeli muaf (konsorsiyum bursu); 2023–2029'da 34 kişi. Yaşamı kendin karşılarsın." },
-          { "k": "Hedef bölge bursları", "v": "Batı Balkanlar, Güney Akdeniz, Asya, Orta Asya, Orta Doğu, Pasifik vb. için ayrılmış burslar; Türkiye program ülkesi sayıldığı için bu bölgelerde değil." },
-          { "k": "Salzburg yaşam tahmini", "v": "Aylık yurt ~600 €, yemek ~300 €, diğer ~300 €." }
+          { "k": "Erasmus Mundus bursu", "v": "24 aya kadar 1.400 €/ay + katılım bedeli muafiyeti + sağlık sigortası. 4. çağrıda 21 EMJM bursu: 14 genel ('Europeans or International' — Türkiye dahil), 3 IPA III (Batı Balkanlar), 4 NDICI." },
+          { "k": "Bursuz seçilenler", "v": "4. çağrıda 12 kontenjan; katılım bedeli muaf (0 €). Yaşamı kendin karşılarsın." },
+          { "k": "Hedef bölge bursları", "v": "Batı Balkanlar (3 IPA III) ve NDICI bölgeleri (4); 4. çağrı belgesi Tablo 2 Türkiye'yi açıkça 'Third countries associated to the Programme' altında 14 genel havuzda sayıyor." },
+          { "k": "Genel yaşam tahmini", "v": "SSS'ye göre ~1.200 €/ay (yurt ~600 €, yemek ~300 €, diğer ~300 €); bursu olmayanlar için ek ~60–100 €/ay sigorta, 24 ay toplam ~30.000–32.000 €. Yerel ücretler: PLUS ÖH 25,20 €/dönem, UBS CVEC 95 €/yıl." }
         ],
         "living": [
-          { "k": "Salzburg", "v": "Aylık yurt ~600 €, yemek ~300 €, diğer ~300 €. Avusturya oturum izni için tüm riskleri kapsayan sağlık sigortası şart; program sigorta sunuyor." }
+          { "k": "Salzburg (genel konsorsiyum tahmini dahil)", "v": "Aylık ~1.200 € (yurt ~600 €, yemek ~300 €, diğer ~300 €); 24 ay toplam ~30.000–32.000 €. Yerel zorunlu ücretler: PLUS ÖH 25,20 €/dönem, UBS CVEC 95 €/yıl." }
         ],
         "careers": "Yer gözlemi ve coğrafi bilgi alanında kariyer, girişim ve doktora; uzay ve çevre kurumları, CBS şirketleri, kamu yönetimi.",
         "forTurkey": [
@@ -1238,20 +1247,21 @@
         ],
         "contact": "msc-cde@plus.ac.at",
         "unverified": [
-          "Çağrı belgesindeki 2027 burs sayısı ve İngilizce sınav puanları okunmadı (sayfalarda puan yok).",
-          "Salzburg dışındaki şehirlerin yaşam maliyeti okunmadı."
+          "Vannes ve Olomouc için şehir bazlı ayrı yaşam maliyeti tablosu sitede yok (konsorsiyum genel olarak ~1.200 €/ay tahmini veriyor)."
         ],
         "sources": [
+          { "label": "CDE – Edition 4 Call for Applications (PDF)", "url": "https://master-cde.eu/wp-content/uploads/2026/10/CDE_edition4_Call_for_Applications.pdf" },
           { "label": "CDE – Çağrı duyurusu (2 Kasım 2026)", "url": "https://master-cde.eu/call-open-emjm/" },
           { "label": "CDE – Call 4 Application", "url": "https://master-cde.eu/admission/procedures-deadlines/calls/" },
           { "label": "CDE – Eligibility criteria", "url": "https://master-cde.eu/admission/eligibility-criteria/" },
           { "label": "CDE – Scholarships", "url": "https://master-cde.eu/costs-funds/scholarships/" },
           { "label": "CDE – Self-funded", "url": "https://master-cde.eu/costs-funds/self-funded/" },
-          { "label": "CDE – Cohorts & semester", "url": "https://master-cde.eu/admission/cohorts/" },
+          { "label": "CDE – Student Agreement", "url": "https://master-cde.eu/costs-funds/student-agreement/" },
+          { "label": "CDE – FAQ", "url": "https://master-cde.eu/faq/" },
           { "label": "CDE – Curriculum", "url": "https://master-cde.eu/programme/curriculum/" },
           { "label": "CDE – Master of Science", "url": "https://master-cde.eu/programme/master-of-science/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1264,7 +1274,7 @@
       "scholarships": "yes",
       "calls": [
         { "cycle": "2027-28", "name": "Burs turu", "deadline": "2027-02-01", "status": "kesin", "note": "Bu tarihe kadar başvuran otomatik olarak burs için değerlendirilir. Referans mektupları kapanıştan sonra 15 gün içinde. Mülakatlar Nisan 2027; sonuç Mayıs 2027." },
-        { "cycle": "2027-28", "name": "Kendi finansmanı (vize gerekenler)", "deadline": "2027-04-30", "status": "kesin", "note": "Sonuç 25 Mayıs 2027'ye kadar." }
+        { "cycle": "2027-28", "name": "Kendi finansmanı (vize gerekenler)", "deadline": "2027-04-30", "status": "kesin", "note": "Sonuç 25 Mayıs 2027'ye kadar. Vize gerekmeyenler için ayrı kapanış 8 Haziran 2027 (sonuç 23 Haziran)." }
       ],
       "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
       "note": "2027–29, AB fonlu dördüncü ve son planlanan dönem; dört dönemde toplam 95 burs. Bursuz ücret program ülkeleri için 4.000 €/yıl, programla ilişkili olmayan üçüncü ülkeler için 8.000 €/yıl.",
@@ -1283,7 +1293,7 @@
           "Diploma ve transkriptlerin onaylı kopyaları (İngilizce değilse yeminli çeviri)",
           "İş deneyimi ve sertifika belgeleri",
           "Pasaportun kimlik sayfası",
-          "İki referans (en az biri akademik); hakemler mektubu sistemden yükler",
+          "İki referans (en az biri akademik); hakemler kendilerine verilen başvuru numarası ve bağlantıyla kapanıştan sonraki 15 gün içinde yükler",
           "Tüm ekler tek bir .zip dosyasında"
         ],
         "portal": "SMACCs çevrimiçi başvuru platformu"
@@ -1325,7 +1335,7 @@
         "living": [],
         "careers": "Akıllı şehir projeleri, enerji ve ulaşım şirketleri, belediyeler, Ar-Ge birimleri; enerji, ulaşım, BİT ve binalar alanında doktora.",
         "forTurkey": [
-          "Türkiye Erasmus+ programıyla ilişkili ülke olduğu için büyük olasılıkla 4.000 €/yıllık ücret grubundasın; başvurmadan konsorsiyuma teyit ettir.",
+          "Türkiye, SMACCs ücret sayfasının doğrudan atıf yaptığı resmi Erasmus+ uygun ülkeler rehberinde 'Third countries associated to the Programme' grubunda olduğu için bursuz ücret 4.000 €/yıl.",
           "Türkiye'deki İngilizce lisans için üniversite yazısı \"genelde\" kabul ediliyor, otomatik değil. Garanti için IELTS al.",
           "Bilgisayar mühendisliği lisansı uygun; ama programın çoğu enerji, şebeke ve bina dersleri. BİT uzmanlığı için 2. dönem Selanik'i seç.",
           "Diploma ve transkriptin belediye/noter onaylı kopyası ve yeminli İngilizce çevirisi başvuruda isteniyor."
@@ -1333,19 +1343,19 @@
         "contact": "Sitedeki iletişim formu (smaccs.eu/contact-form)",
         "unverified": [
           "2027 başvurusunun açılış tarihi sitede yazmıyor.",
-          "Türk vatandaşının 4.000 € mü 8.000 € mü ödeyeceği açıkça yazmıyor.",
-          "2027 dönemi için kalan burs sayısı yazmıyor."
+          "2027 dönemi (4. alım) için kalan kesin burs sayısı ayrı yayımlanmadı (2024–27 dört dönem toplamı 95 burs)."
         ],
         "sources": [
           { "label": "SMACCs – Deadlines", "url": "https://www.smaccs.eu/admissions/deadlines/" },
           { "label": "SMACCs – Fees", "url": "https://www.smaccs.eu/admissions/fees/" },
+          { "label": "Erasmus+ Programme Guide – Eligible Countries (Türkiye = Programme Country eşdeğeri)", "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries" },
           { "label": "SMACCs – Admission criteria", "url": "https://www.smaccs.eu/admissions/admission-criteria/" },
           { "label": "SMACCs – Scholarships", "url": "https://www.smaccs.eu/practical/scholarships/" },
           { "label": "SMACCs – Programme structure", "url": "https://www.smaccs.eu/the-programme/programme-structure/" },
           { "label": "SMACCs – Master's degree", "url": "https://www.smaccs.eu/the-programme/programme-structure/masters-degree/" },
           { "label": "SMACCs – Instructions", "url": "https://www.smaccs.eu/admissions/instructions/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1354,51 +1364,73 @@
       "short": "CyberMACS",
       "fields": ["sec"],
       "countries": ["tr", "de", "mk"],
-      "partners": "1. yıl Kadir Has (İstanbul, koordinatör); 2. yıl SRH Berlin (Almanya) veya Ss. Cyril and Methodius (Üsküp).",
+      "partners": "1. yıl Kadir Has (İstanbul, koordinatör); 2. yıl SRH Berlin (Almanya) veya Ss. Cyril and Methodius (Üsküp). Türkiye'de ikamet edenler 2. yarıyılda SRH veya UKIM'e değişim yapar.",
       "scholarships": "unknown",
       "calls": [],
-      "note": "AB projesi 1 Ekim 2022 – 30 Kasım 2028 arası fonlu; ilk alım 2023'te, her dönemde 15 Erasmus Mundus bursu. Dört alım (2023–2026) proje süresine sığıyor; 2027'de başlayan iki yıllık bir dönem proje bitişini aşacağı için yeni fon olmadan burslu 2027 alımı beklenmez (çıkarım, doğrulanmadı). Resmi site (cybermacs.eu) 2 Kasım 2026'da da açılmadı.",
-      "link": "https://www.srh-university.de/en/extra-pages/ex-io-hidden-pages/ex-berlin/erasmus-mundus/",
+      "note": "Resmi site (cybermacs.eu) 13 Kasım 2026'da erişilebilir: ana sayfada 2027 başvurularının ayrıntılarının Kasım 2026 sonunda yayımlanacağı duyuruluyor. AB fonu 1 Ekim 2022 – 30 Kasım 2028 arası; 2027'de burslu alım olup olmayacağı Kasım sonu çağrısıyla netleşecek. Türkiye'de ikamet eden öğrencilerin 2. yarıyılda SRH Berlin veya UKIM Üsküp'te değişim yapması şart.",
+      "link": "https://cybermacs.eu/",
       "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
+      "selfFundedFee": { "amount": 5175, "currency": "EUR", "per": "total" },
+      "requirements": "Tanınmış üniversiteden min. 180 ECTS / 4 yıllık lisans. TOEFL iBT 92 (yazma ≥ 22), PTE Academic 67 (yazma ≥ 54), C1 Adv. A–C veya C2 Prof. A–C1 (IELTS listede yok); GRE istenmiyor; en az 2 referans mektubu.",
+      "admission": {
+        "english": { "toefl": 92, "pte": 67, "cambridge": "C1 Advanced (A–C) veya C2 Proficiency (A–C1)", "moiAccepted": false, "note": "TOEFL iBT 92 (yazma ≥ 22; 2024'te Home Edition kabul, MyBest kabul edilmiyor) ve PTE Academic 67 (yazma ≥ 54); IELTS kabul listesinde yer almıyor. Belge 2 yıldan yeni olmalı. Yalnızca anadili İngilizce 7 ülkede en az 10 yıl ikamet muafiyeti var; Türkiye'deki İngilizce lisans muafiyet sağlamıyor." },
+        "gre": { "policy": "no" },
+        "documents": [
+          "Başvuru formu",
+          "Europass CV",
+          "Ön yazı (en fazla 1.000 kelime)",
+          "Pasaport taraması (başvuruda yoksa şartlı olarak ulusal kimlik)",
+          "İkamet belgesi (yeminli İngilizce çeviriyle)",
+          "180 ECTS / 4 yıllık lisans diploması ve transkript (yeminli İngilizce çeviriyle)",
+          "En az iki referans mektubu (hakem iletişim bilgileriyle)",
+          "İngilizce sınav belgesi (B2+; güncel çağrıda yayımlanan listeden)"
+        ],
+        "portal": "CyberMACS çevrimiçi başvuru portalı (cybermacs.eu/apply)"
+      },
       "detail": {
-        "about": "Uygulamalı siber güvenlik üzerine iki yıllık program; saldırıları tespit etme, önleme, hafifletme ve yönetme becerisine odaklanıyor. Koordinatör Kadir Has Üniversitesi; ortaklar SRH Berlin ve Üsküp'teki Ss. Cyril and Methodius Üniversitesi. Sanayi danışma kurulu, staj ve mentorluk var.",
-        "duration": "2 yıl, 120 ECTS, tam zamanlı. İlk alım 2023/24 kış döneminde başladı.",
+        "about": "Uygulamalı siber güvenlik üzerine iki yıllık program; saldırıları tespit etme, önleme, hafifletme ve yönetme becerisine odaklanıyor. Koordinatör Kadir Has Üniversitesi; ortaklar SRH Berlin ve Üsküp'teki Ss. Cyril and Methodius Üniversitesi (UKIM). Sanayi danışma kurulu, staj ve mentorluk var.",
+        "duration": "2 yıl, 120 ECTS, tam zamanlı.",
         "degree": "Çift diploma: Kadir Has ve ikinci yıl okulunun (SRH Berlin veya Ss. Cyril and Methodius) diplomaları.",
         "path": [
-          { "when": "1. yıl", "where": "Kadir Has Üniversitesi, İstanbul (Türkiye)", "what": "Siber güvenliğin temelleri; kültürel oryantasyon ve ortak entegrasyon haftası." },
-          { "when": "2. yıl", "where": "SRH Berlin (Almanya) veya Ss. Cyril and Methodius, Üsküp (Kuzey Makedonya)", "what": "Seçilen alanda uzmanlaşma ve tez. Kış/yaz okulları ve staj zorunlu. Beş hareketlilik yolu var." }
+          { "when": "1. yıl", "where": "Kadir Has Üniversitesi, İstanbul (Türkiye; ikameti Türkiye olanlar 2. yarıyılda SRH veya UKIM'e değişim yapar)", "what": "Siber güvenliğin temelleri; kültürel oryantasyon ve ortak entegrasyon haftası." },
+          { "when": "2. yıl", "where": "SRH Berlin (Almanya) veya Ss. Cyril and Methodius, Üsküp (Kuzey Makedonya)", "what": "Seçilen alanda uzmanlaşma ve tez. Kış/yaz okulları ve staj zorunlu." }
         ],
         "tracks": [],
         "eligibility": [
-          "Resmi site açılmadığı için 2027 şartları okunamadı.",
+          "Tanınmış bir yükseköğretim kurumundan en az 180 ECTS'lik veya dört yıllık lisans diploması (o ülkede yüksek lisansa geçiş hakkı vermeli).",
+          "İngilizce sınav barajları katı uygulanır; eşiği geçmeyen dosya değerlendirilmez. GRE veya GMAT istenmiyor.",
           "İlk alımda (2023) 731 başvurudan 334'ü uygun bulundu; 74 kişiyle yapılandırılmış mülakat yapılıp 32 kişi seçildi."
         ],
         "selection": [
-          { "k": "Süreç (2023)", "v": "Üç aşama: idari ve dil kontrolü, belge değerlendirmesi, kısa listeyle yapılandırılmış mülakat (Şubat–Mart)." }
+          { "k": "Süreç", "v": "Üç aşama: idari ve dil kontrolü, belge değerlendirmesi, kısa listeyle yapılandırılmış mülakat." }
         ],
         "funding": [
-          { "k": "Erasmus Mundus bursu", "v": "Her dönem 15 burs; 1.400 €/ay, iki yıl boyunca konaklama, yol ve yaşam için; öğrenim ücreti muaf." },
-          { "k": "Proje bütçesi", "v": "5.484.000 €, 2022–2028." },
-          { "k": "Bursuz ücret", "v": "Resmi kaynaktan okunamadı." }
+          { "k": "Erasmus Mundus bursu", "v": "Dönem başına 15 tam burs; 24 ay 1.400 €/ay + öğrenim ücreti muafiyeti. İlk ödeme varıştan 1 ay sonra; bursiyerler İstanbul'daki anlaşmalı şubeli bankada şahsen EUR hesabı açmak zorunda (Wise/neobank veya mevcut AB EUR hesabı kabul edilmiyor)." },
+          { "k": "Ücret muafiyeti / kendi finansmanı", "v": "Ücret muafiyetli Merit I / II burs yolları veya Affordable Education Track: iki yıllık programın tamamı için toplam 5.175 €." },
+          { "k": "Proje bütçesi", "v": "5.484.000 €, 1 Ekim 2022 – 30 Kasım 2028." }
         ],
         "living": [],
         "careers": "Siber güvenlik şirketlerinde doğrudan istihdam veya araştırma.",
         "forTurkey": [
-          "Birinci yıl İstanbul'da. Erasmus Mundus kuralına göre burslu öğrenci ikamet ettiği ülkede geçirdiği dönem için aylık alamaz; Türkiye'de yaşıyorsan İstanbul yılında aylık ödenmeyebilir. Bunu konsorsiyuma sor.",
-          "Ayrıca öğrencilerin ikamet ülkesi dışında iki ülkede okuması gerekir; Türkiye'de ikamet eden biri için programın yapısı uymayabilir.",
-          "2027 için burslu alım beklenmiyor; başvurmadan önce info@cybermacs.eu adresine yaz."
+          "ÖNEMLİ hareketlilik kuralı: Türkiye'de ikamet eden adaylar iki farklı ülkede okuma kuralı gereği 2. yarıyılı mutlaka SRH Berlin veya UKIM Üsküp'te değişim yarıyılı olarak geçirmek zorunda.",
+          "İstanbul yılındaki burs ödemesi için İstanbul'daki anlaşmalı tuğla-harç (şubeli) bankada bizzat EUR hesabı açılması gerekiyor; Wise, Revolut gibi dijital bankalar kabul edilmiyor.",
+          "Türkiye'deki İngilizce lisans dil sınavından muafiyet sağlamaz. Ayrıca sitedeki dil listesinde IELTS geçmiyor; TOEFL iBT (92, yazma ≥ 22), PTE Academic (67, yazma ≥ 54) veya Cambridge C1/C2 şart.",
+          "2027 başvurusu Kasım 2026 sonunda cybermacs.eu'da ilan edilecek; AB bursu verilip verilmeyeceğini duyuru açılınca kontrol et."
         ],
         "contact": "info@cybermacs.eu",
         "unverified": [
-          "Resmi site (cybermacs.eu) açılmadı (SSL hatası); 2027 alımı, şartlar, belgeler ve tarihler okunamadı.",
-          "2027 alımının hiç olup olmayacağı ve burs verilip verilmeyeceği.",
-          "Türkiye'de ikamet edenler için İstanbul yılında aylık ödenip ödenmediği."
+          "2027–29 başvuru tarihleri ve 2027 alımında AB bursu verilip verilmeyeceği (ana sayfada Kasım 2026 sonunda ilan edileceği yazıyor).",
+          "2027 çağrısında geçerli olacak güncel dil belgesi listesi ('çağrıyla birlikte yayımlanacak')."
         ],
         "sources": [
-          { "label": "SRH Berlin – Erasmus Mundus CyberMACS (proje süresi, burs sayısı)", "url": "https://www.srh-university.de/en/extra-pages/ex-io-hidden-pages/ex-berlin/erasmus-mundus/" },
-          { "label": "Kadir Has – CyberMACS haberi", "url": "https://www.khas.edu.tr/en/cybermacs" }
+          { "label": "CyberMACS – Resmi ana sayfa (Kasım 2026 sonu duyurusu)", "url": "https://cybermacs.eu/" },
+          { "label": "CyberMACS – Admission requirements and documents", "url": "https://cybermacs.eu/admission-requirements-and-documents/" },
+          { "label": "CyberMACS – Scholarships & Affordable Education Track", "url": "https://cybermacs.eu/scholarships/" },
+          { "label": "CyberMACS – Mobility (TR ikamet 2. dönem kuralı)", "url": "https://cybermacs.eu/mobility/" },
+          { "label": "CyberMACS – FAQ (İstanbul EUR banka hesabı ve ilk ödeme)", "url": "https://cybermacs.eu/frequent-qa" },
+          { "label": "SRH Berlin – Erasmus Mundus CyberMACS (proje süresi, bütçe)", "url": "https://www.srh-university.de/en/extra-pages/ex-io-hidden-pages/ex-berlin/erasmus-mundus/" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1471,7 +1503,7 @@
           { "label": "CYBERUS – Programme overview", "url": "https://master-cyberus.eu/programme/overview" },
           { "label": "CYBERUS – Mobility", "url": "https://master-cyberus.eu/programme/mobility" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1485,6 +1517,7 @@
       "calls": [],
       "note": "Program Güz 2025 ve Güz 2026'da öğrenci almadı (5 Ağustos 2024 duyurusu). 2027 alımı ve Erasmus Mundus bursu için sitede bilgi yok. Ortak okulların kendi gömülü sistemler yüksek lisansları devam ediyor (RPTU Kaiserslautern ücretsiz).",
       "link": "https://emecs.eit.uni-kl.de/admission",
+      "selfFundedFee": { "amount": 8000, "currency": "EUR", "per": "year" },
       "admission": {
         "gpa": { "note": "Not ortalaması ECTS ölçeğinde normalde 'B' veya daha iyi olmalı." },
         "english": { "ielts": 6.5, "toefl": 95, "moiAccepted": false, "note": "IELTS her bölüm ≥ 6,0. İngilizce eğitim belgesi yetmez; yalnızca listedeki ülkelerin vatandaşları muaf (Southampton'ın dil politikası)." },
@@ -1494,7 +1527,7 @@
           "Pasaport",
           "Diploma (varsa) ve transkript; İngilizce değilse çeviri",
           "Yaklaşık bir sayfalık motivasyon mektubu",
-          "Profesör veya işverenden iki referans mektubu"
+          "Profesör veya işverenden iki referans mektubu (elektronik gönderilir; adayın mı hakemin mi yüklediği yazmıyor)"
         ],
         "note": "Şartlar son alıma (2024–25) ait."
       },
@@ -1522,9 +1555,15 @@
         ],
         "funding": [
           { "k": "Erasmus Mundus bursu (geçmiş dönemler)", "v": "Öğrenim ücreti ve sağlık sigortası muafiyeti, yol ve yerleşme katkısı ve aylık ödeme. 2025 ve 2026'da alım olmadığı için burs da yok." },
+          { "k": "Bursuz öğrenim ücreti", "v": "Avrupalı öğrenciler 4.000 €/yıl (toplam 8.000 €), Avrupalı olmayanlar 8.000 €/yıl (toplam 16.000 €); Türkiye'nin hangi grupta sayıldığı sitede yazmıyor." },
           { "k": "Alternatif", "v": "RPTU'nun yerel Embedded Systems yüksek lisansı ücretsiz; NTNU, Southampton ve PoliTo'nun kendi programları da devam ediyor." }
         ],
-        "living": [],
+        "living": [
+          { "k": "Kaiserslautern", "v": "Yaklaşık 600 €/ay" },
+          { "k": "Southampton", "v": "Yıllık 7.200–8.800 £ (~670 £/ay)" },
+          { "k": "Trondheim", "v": "Kira ~4.000 NOK, yemek ~2.400 NOK, ulaşım ≥ 500 NOK (aylık)" },
+          { "k": "Torino", "v": "600–800 €/ay" }
+        ],
         "careers": "Mezunlar önde gelen teknoloji şirketlerinde ve araştırma kurumlarında çalışıyor (site).",
         "forTurkey": [
           "2027'de bu program üzerinden başvuru beklenmiyor. Gömülü sistemler ilgini çekiyorsa RPTU Kaiserslautern'in ücretsiz yerel yüksek lisansına bak (Almanya).",
@@ -1533,8 +1572,8 @@
         ],
         "contact": "Sitedeki iletişim sayfası (emecs.eit.uni-kl.de)",
         "unverified": [
-          "Programın 2027'de yeniden öğrenci alıp almayacağı.",
-          "Ücret tablosu sayfada görüntülenemedi (yalnızca açıklama metni okundu)."
+          "Programın 2027'de yeniden öğrenci alıp almayacağı (Güz 2025 ve Güz 2026'da alım yoktu).",
+          "Türkiye'nin 'European' (4.000 €/yıl) mı 'Non-European' (8.000 €/yıl) mı ücretlendirileceği ve elektronik referans mektubunu kimin yüklediği."
         ],
         "sources": [
           { "label": "EMECS – Admission (2025 ve 2026'da alım yok)", "url": "https://emecs.eit.uni-kl.de/admission" },
@@ -1542,7 +1581,7 @@
           { "label": "EMECS – Curriculum and degree", "url": "https://emecs.eit.uni-kl.de/programme/curriculum-and-degree" },
           { "label": "EMECS – Student mobility", "url": "https://emecs.eit.uni-kl.de/programme/student-mobility" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
       }
     },
     {
@@ -1605,21 +1644,26 @@
         ],
         "funding": [
           { "k": "Erasmus Mundus bursu", "v": "Dönem başına 10–15 burs; 24 ay 1.400 €/ay, öğrenim ücreti, sigorta, dil kursları ve diğer ücretler dahil. Ücretler sayfasına göre son burslu dönem 2026–27." },
-          { "k": "Kendi finansmanı", "v": "Her dönem 5 kişi; öğrenim ücreti dahil tüm masraflar öğrenciye ait. Ücret tablosu sayfada görsel olarak duruyor, okunamadı." },
+          { "k": "Kendi finansmanı", "v": "Her dönem 5 kişi; tablodaki yıllık ücretler (€): 1. yıl BIU 4.400 €; 2. yılda UPD 2.739 €, VUA 2.209 €, IST 4.000 €, JYU 10.000 € (AB vatandaşlarına JYU ücretsiz). 2 yıllık ücret toplamı 6.609–14.400 €." },
           { "k": "Ek burslar", "v": "Bar-Ilan kendi finansmanlı öğrencilere birinci yıl ücret muafiyeti ve ayda yaklaşık 740 € verebilir (duruma göre); Padova, IST, VU ve Jyväskylä'nın kendi bursları var." }
         ],
-        "living": [],
+        "living": [
+          { "k": "Ramat Gan (BIU)", "v": "Yurt 470 €/ay + geçim 500 €/ay" },
+          { "k": "Padova (UPD)", "v": "Yurt 500 €/ay + geçim 400 €/ay" },
+          { "k": "Amsterdam (VUA)", "v": "Yurt 650 €/ay + geçim 400 €/ay" },
+          { "k": "Lizbon (IST)", "v": "Yurt 700 €/ay + geçim 350 €/ay" },
+          { "k": "Jyväskylä (JYU)", "v": "Yurt 500 €/ay + geçim 400 €/ay" }
+        ],
         "careers": "Nöroteknoloji, sağlık, eğitim ve teknoloji şirketleri; beyin ve veri bilimini birleştiren araştırma ve doktora.",
         "forTurkey": [
           "Birinci yıl İsrail'de geçiyor; vize ve güvenlik durumunu kendin değerlendirmelisin.",
           "Not beklentisi çok yüksek (ilk %10); GNO 2,75 ile güçlü bir aday sayılmazsın.",
           "Türkiye'deki tamamen İngilizce lisans şartlar sayfasına göre muafiyet sağlıyor; başvuru sayfası ise sınavı zorunlu sayıyor. IELTS almak daha güvenli.",
-          "2027'de burs olup olmadığı belirsiz; bursuz okumak Bar-Ilan ücreti nedeniyle pahalı olabilir."
+          "2027'de burs olup olmadığı belirsiz; bursuz okumak toplam 6.609–14.400 € ücret nedeniyle maliyetli."
         ],
         "contact": "neuro.data@biu.ac.il",
         "unverified": [
-          "2027–28 alımında Erasmus Mundus bursu olup olmadığı (sayfalar çelişiyor).",
-          "Kendi finansmanlı öğrenci ücreti (tablo görsel, okunamadı).",
+          "2027–28 alımında Erasmus Mundus bursu olup olmadığı (ücretler sayfası 'yeniden fon alınana kadar yalnızca kendi finansmanlı', başvuru sayfası '15 Kasım 2026 – 5 Şubat 2027 burs başvurusu' yazıyor).",
           "İngilizce eğitimle muafiyet: şartlar sayfası kabul ediyor, başvuru sayfası sınavı zorunlu tutuyor."
         ],
         "sources": [
@@ -1629,7 +1673,174 @@
           { "label": "NeuroData – Selection process", "url": "https://www.neurodata-master.org/selection-process" },
           { "label": "NeuroData – Programme", "url": "https://www.neurodata-master.org/programme" }
         ],
-        "verifiedAt": "2026-11-02"
+        "verifiedAt": "2026-11-13"
+      }
+    },
+    {
+      "id": "ipcv-ai",
+      "name": "Artificial Intelligence for Image Processing and Computer Vision",
+      "short": "IPCV ai",
+      "fields": ["comp", "ai"],
+      "countries": ["hu", "es", "fr"],
+      "partners": "1. dönem Pázmány Péter Katolik Üniversitesi (Budapeşte), 2. dönem Universidad Autónoma de Madrid (İspanya), 3. dönem Université de Bordeaux (Fransa), 4. dönem staj ve tez.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "name": "Erasmus Mundus ve kendi finansmanı başvurusu", "open": "2026-11-01", "deadline": "2027-02-02", "status": "kesin", "note": "Kapanış Paris saatiyle 12:00 (eMundus portalı). 2024–26 ile başlayan dört alım için tam EMJM bursu fonlu; 2027–29 bunun 4. alımı. Resmi sonuç tarihleri sitede şimdilik 'very soon'." }
+      ],
+      "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
+      "selfFundedFee": { "amount": 9000, "currency": "EUR", "per": "year" },
+      "requirements": "Bilgisayar bilimi, mühendislik, matematik veya fizik lisansı (180 ECTS), en az 'Good' ortalama. IELTS Academic 6,5 (alt puan ≥ 6), TOEFL iBT 90 veya %100 İngilizce eğitim yazısı. 2 referans ve video yalnızca 2. aşamaya geçenlerden istenir.",
+      "note": "Her dönem 1.600+ başvurudan yaklaşık 25 öğrenci seçiliyor. Ücret tablosu 'EU: 4.500 €/yıl, Non-EU: 9.000 €/yıl' yazsa da dipnotta Erasmus+ uygun ülkeler rehberine atıf yapıyor (Türkiye Program Ülkesi eşdeğeri; konsorsiyumla teyit edilmeli).",
+      "link": "https://ipcv.eu/application-and-selection/application/",
+      "admission": {
+        "english": { "ielts": 6.5, "toefl": 90, "cambridge": "CAE/CPE B veya C", "moiAccepted": true, "note": "IELTS Academic tüm alt puanlar ≥ 6 (General kabul edilmez). TOEFL PBT 580 / CBT 237 de kabul. Tüm lisansını İngilizce okuduysan üniversiteden resmi yazı kabul ediliyor." },
+        "gre": { "policy": "no" },
+        "documents": [
+          "Europass CV",
+          "Lisans diploması ve yeminli İngilizce çevirisi (henüz mezun değilsen yazdan önce mezuniyet beklenir yazısı)",
+          "Resmi transkript ve yeminli İngilizce çevirisi",
+          "Motivasyon mektubu (en fazla 1.000 kelime)",
+          "İngilizce belgesi veya üniversiteden İngilizce eğitim yazısı",
+          "Vesikalık fotoğraf ve pasaport (bitiş tarihi programın 2 yılını kapsamalı)",
+          "Varsa iş belgesi; bursuz başvurular için mali kaynak beyanı şablonu",
+          "Yalnızca 2. aşamaya kalanlardan: 2 referans mektubu (hakeme eMundus kilitli tek seferlik bağlantı gönderir; aday yükleyemez) ve motivasyon videosu"
+        ],
+        "portal": "eMundus (Université de Bordeaux — emundus-ipcv.u-bordeaux.fr)"
+      },
+      "detail": {
+        "about": "Görüntü işleme ve bilgisayarlı görüyle yapay zekâyı birleştiren 120 ECTS'lik iki yıllık program. Birinci dönem Budapeşte'de görüntü işleme temelleri ve derin öğrenme; ikinci dönem Madrid'de çoklu kamera ve bilgisayarla görü; üçüncü dönem Bordeaux'da gelişmiş bilgisayarlı görü, tıbbi görüntüleme ve açıklanabilir yapay zekâ; dördüncü dönem staj.",
+        "duration": "2 yıl, 4 dönem, 120 ECTS, tam zamanlı. Eylül başında başlar, Temmuz'da biter.",
+        "degree": "Üç üniversiteden görüntü işleme ve bilgisayarlı görü alanında üç yüksek lisans diploması (ortak diploma hedefiyle).",
+        "path": [
+          { "when": "1. dönem", "where": "Pázmány Péter Katolik Üniversitesi (Budapeşte, Macaristan)", "what": "30 ECTS (39 ECTS havuzdan): temel görüntü işleme, veri madenciliği ve ML, derin öğrenme, çok kipli sensör füzyonu, biyomedikal sinyal işleme vb." },
+          { "when": "2. dönem", "where": "Universidad Autónoma de Madrid (İspanya)", "what": "30 ECTS (36 ECTS havuzdan): çoklu kamera görüsü, bilgisayarla görü için derin öğrenme, görsel sinyal işleme ve yüksek başarımlı hesaplama." },
+          { "when": "3. dönem", "where": "Université de Bordeaux (Fransa)", "what": "30 ECTS: tıbbi görüntüleme, ileri bilgisayarla görü, yapay zekâ ve sürdürülebilirlik, görüntülerde açıklanabilir yapay zekâ (XAII)." },
+          { "when": "4. dönem", "where": "Akademik laboratuvar veya sanayi ortağı", "what": "30 ECTS araştırma veya sanayi stajı ve yüksek lisans tezi." }
+        ],
+        "tracks": [],
+        "eligibility": [
+          "Program başlamadan önce tamamlanmış en az 180 ECTS'lik lisans; bilgisayar bilimi, mühendislik, matematik veya fizik alanında (yüksek lisansı olanlar da başvurabilir).",
+          "Önceki öğrenimde kendi ülkesinin ölçeğine göre en az 'Good' ortalama.",
+          "Son sınıftaysan üniversiteden mezuniyet beklenir yazısıyla başvurabilir, diplomayı Haziran/Temmuz'da iletirsin."
+        ],
+        "selection": [
+          { "k": "Süreç", "v": "İki aşamalı yazılı ve sözlü değerlendirme; yalnızca 2. aşamaya geçenlerden referans mektupları (antetli, mühürlü, imzalı) ve video istenir." },
+          { "k": "Kontenjan", "v": "1.600'den fazla başvurudan yaklaşık 25 öğrenci seçilir." },
+          { "k": "İtiraz", "v": "Sonuçlardan sonraki 1 hafta içinde imzalı PDF ile application-ipcv@u-bordeaux.fr adresine." }
+        ],
+        "funding": [
+          { "k": "Erasmus Mundus bursu", "v": "24 ay 1.400 €/ay + tüm öğrenim ve sigorta giderleri. 2024–26 alımıyla başlayan 4 alım için fonlu (2027–29 dördüncü alım)." },
+          { "k": "Yarı ücret muafiyeti", "v": "Bursuz öğrenciler için sınırlı sayıda %50 öğrenim ücreti muafiyeti." },
+          { "k": "Bursuz katılım bedeli", "v": "Tabloda 'EU: 4.500 €/yıl, Non-EU: 9.000 €/yıl' yazıyor; dipnot Erasmus+ uygun ülkeler listesini referans veriyor." },
+          { "k": "Diğer destekler", "v": "2–3. dönemler için PPKE üzerinden ~520 €/ay Erasmus+ öğrenim, 4. dönem için 570–620 €/ay staj hibesi; 2. yılda Eiffel bursu başvurusu açık." }
+        ],
+        "living": [
+          { "k": "Budapeşte", "v": "Konaklama ~200–250 €/ay, ulaşım ~10 €/ay, üniversite yemeği ~2–4 €" },
+          { "k": "Madrid", "v": "Konaklama 400–500 €/ay, ulaşım 20–50 €/ay, üniversite yemeği 1–5 €" },
+          { "k": "Bordeaux", "v": "Konaklama 300–600 €/ay, ulaşım 33–40 €/ay, üniversite yemeği 1,5–5,5 €" }
+        ],
+        "careers": "Sağlık görüntüleme, gözetim, endüstriyel kontrol, gömülü sistemler ve robotikte bilgisayarla görü mühendisi; doktora.",
+        "forTurkey": [
+          "Türkiye'deki tamamen İngilizce lisans için üniversiteden alacağın resmi yazı dil sınavı yerine kabul ediliyor.",
+          "Referans mektupları yalnızca 2. aşamada istendiği için ilk başvuruda hocaları hemen yormaz; ama 2. aşamada eMundus hakeme tek seferlik kilitli link gönderdiğinden e-posta yazım hatası affedilmez.",
+          "Ücret tablosu 'EU / Non-EU' başlığı yanında Erasmus+ uygun ülkeler rehberine atıf yaptığı için Türk vatandaşının 4.500 €'luk program ülkesi dilimine girip girmediğini başvuruda teyit et."
+        ],
+        "contact": "application-ipcv@u-bordeaux.fr",
+        "unverified": [
+          "2027–29 çağrısında verilecek kesin EMJM burs sayısı ve 2027 kesin sonuç tarihleri (sitede şimdilik 'very soon').",
+          "Türk vatandaşının bursuz ücrette 4.500 € (program ülkesi) mü 9.000 € ('Non-EU') mu sayıldığı."
+        ],
+        "sources": [
+          { "label": "IPCV ai – Application deadline & criteria", "url": "https://ipcv.eu/application-and-selection/application/" },
+          { "label": "IPCV ai – Apply now (eMundus ve belgeler)", "url": "https://ipcv.eu/application-and-selection/apply-now/" },
+          { "label": "IPCV ai – Costs and Funding", "url": "https://ipcv.eu/costs-and-funding/" },
+          { "label": "IPCV ai – Courses", "url": "https://ipcv.eu/masterprogram/courses/" },
+          { "label": "IPCV ai – Living expenses", "url": "https://ipcv.eu/costs-and-funding/living-expenses/" },
+          { "label": "IPCV ai – FAQ", "url": "https://ipcv.eu/how-to-apply/faq/" }
+        ],
+        "verifiedAt": "2026-11-13"
+      }
+    },
+    {
+      "id": "re-play",
+      "name": "European Master Program in Game Design",
+      "short": "RE_PLAY",
+      "fields": ["comp", "other"],
+      "countries": ["pt", "be", "fi"],
+      "partners": "1. dönem Lusófona Üniversitesi (Lizbon), 2. dönem LUCA School of Arts (Genk, Belçika), 3. dönem Aalto Üniversitesi (Helsinki), 4. dönem üç okuldan birinde tez.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "name": "4. alım başvurusu (burslu ve bursuz)", "open": "2026-10-07", "deadline": "2027-01-08", "status": "kesin", "note": "Kapanış Lizbon saatiyle 23:59 (mundus.ulusofona.pt). Burs değerlendirmesi başvuruya dahil. SSS mülakat/sonuç takvimi olarak şimdilik önceki dönemin Mart aylarını gösteriyor." }
+      ],
+      "stipend": { "amount": 1400, "currency": "EUR", "per": "month" },
+      "selfFundedFee": { "amount": 15000, "currency": "EUR", "per": "total" },
+      "requirements": "Oyun çalışmaları veya ilgili deneyimli diğer alanlarda lisans/YL; en fazla 5 oyunlu portfolyo (şablonla), 2 proje post-mortem'i, 3 dk showreel. IELTS 6,0 (tüm bölümler ≥ 6,0), TOEFL iBT 80 / 4,0 veya son 2 yıl içinde %100 İngilizce mezuniyet yazısı.",
+      "note": "Teknik yazılım mühendisliğinden çok oyun tasarımı, yaratıcı prototipleme ve toplumsal/kültürel oyun üretimine odaklanır; dönem başına en fazla 24 öğrenci alınır.",
+      "link": "https://replaymasters.eu/admissions-and-requirements.html",
+      "admission": {
+        "english": { "ielts": 6, "toefl": 80, "pte": 56, "duolingo": 110, "cambridge": "B2 First / C1 Advanced / C2 Proficiency 169 (bölümler ≥ 162)", "moiAccepted": true, "note": "IELTS tüm bileşenler ≥ 6,0. TOEFL iBT 80 (L≥17, R≥18, S≥20, W≥17) veya yeni ölçekte genel ve tüm bölümler ≥ 4,0; PTE alt puanlar ≥ 51; DET tüm alanlar ≥ 110. Sınav 2025 ve sonrası olmalı. Program başlangıcından önceki 2 yıl içinde tamamen İngilizce mezun olunmuşsa (veya Temmuz 2027'ye kadar bitiyorsa) üniversiteden resmi yazı kabul." },
+        "gre": { "policy": "no" },
+        "interview": "En yüksek puanlı adaylarla Mart ayında çevrimiçi mülakat.",
+        "documents": [
+          "Pasaport taraması (tavsiye: Ağustos 2029'a kadar geçerli) ve güncel fotoğraf",
+          "EQF Seviye 6 / NFQ Seviye 8 lisans veya YL diploması ile transkript (apostilli/yasal onaylı ve üniversite mühürlü yeminli çevirisi)",
+          "CV (Europass önerilir)",
+          "Motivasyon mektubu (boşluksuz en fazla 3.000 karakter)",
+          "En fazla 2 proje için post-mortem analizi (proje başına boşluksuz 2.000 karakter)",
+          "Oyun portfolyosu (RE_PLAY şablonuyla en fazla 5 oyun, 7 sayfa PDF)",
+          "En fazla 3 dakikalık showreel videosu (ilk 30 sn kamera konuşması; unlisted YouTube/Vimeo veya Google Drive dosya bağlantısı)",
+          "İngilizce belgesi veya son 2 yıl %100 İngilizce eğitim yazısı",
+          "İkamet belgesi (tercihen Ekim 2026 ve sonrası)"
+        ],
+        "portal": "Lusófona Erasmus Mundus portalı (mundus.ulusofona.pt)"
+      },
+      "detail": {
+        "about": "Üç Avrupa oyun üniversitesinin yürüttüğü iki yıllık oyun tasarımı programı: kültürel çeşitlilik ve oyun, platformdan bağımsız yaratıcı oyun tasarımı, prototipleme, toplumsal bağlam ve canlı oynanabilir 'vertical slice' bitirme projesi. Her yarıyıl tüm sınıf birlikte şehir değiştirir.",
+        "duration": "2 yıl, 4 dönem, 120 ECTS, zorunlu ortak hareketlilikle. Eylül 2027'de Lizbon'da başlar.",
+        "degree": "Ortak yüksek lisans diploması (joint degree diploma) ve ortak diploma ekleri.",
+        "path": [
+          { "when": "1. dönem (Eylül 2027)", "where": "Lusófona Üniversitesi, Lizbon (Portekiz)", "what": "30 ECTS: Game Seminars I (3), Critical Play (6), Experimental Play Lab (12), Design Sprint I (9)." },
+          { "when": "2. dönem (Ocak 2028)", "where": "LUCA School of Arts, Genk (Belçika)", "what": "30 ECTS: Game Seminars II (3), Speculative Design (6), Play in Context (12), Design Sprint II (9)." },
+          { "when": "3. dönem (Eylül 2028)", "where": "Aalto Üniversitesi, Helsinki (Finlandiya)", "what": "30 ECTS: Games Now! Community (6), Learning with Game Industry Professionals (15), Game Project Seminar (6), Game Jam (3)." },
+          { "when": "4. dönem (Ocak 2029)", "where": "Lusófona, LUCA, Aalto (veya resmi ortak şirket/kurum)", "what": "30 ECTS tez: bireysel/kolektif oynanabilir 'vertical slice' demo + bireysel eleştirel rapor." }
+        ],
+        "tracks": [],
+        "eligibility": [
+          "Oyun çalışmaları alanında lisans veya yüksek lisans derecesi.",
+          "Başka alanlardan (ör. bilgisayar mühendisliği) adaylar ancak oyun tasarımı, sanatı, programlaması, sesi veya yapımıyla ilgili akademik/mesleki deneyim ve portfolyo sunarsa değerlendirilir.",
+          "Temmuz 2027 sonuna kadar mezun olacak son sınıf öğrencileri kayıt belgesiyle başvurabilir."
+        ],
+        "selection": [
+          { "k": "Akademik kalite", "v": "Önceki üniversite eğitiminin notları." },
+          { "k": "Motivasyon ve portfolyo", "v": "CV, motivasyon mektubu, post-mortem, 5 oyunluk portfolyo ve showreel uyumu." },
+          { "k": "İngilizce ve mülakat", "v": "Dil belgesi ve yüksek puanlılarla çevrimiçi mülakat. İtiraz yalnız usul hatasında (5 Nisan'a kadar replaymasters@ulusofona.pt)." }
+        ],
+        "funding": [
+          { "k": "Erasmus Mundus bursu", "v": "24 ay 1.400 €/ay + öğrenim ücreti (%100) ve sigorta muafiyeti." },
+          { "k": "Bursuz ücret", "v": "4 dönem toplam 15.000 € (sigorta ve tez bütçesi dahil; ülkeler arası ulaşım ve vize dahil değil). Toplam kontenjan alım başına en fazla 24 öğrenci." }
+        ],
+        "living": [
+          { "k": "Genel yaşam tahmini", "v": "Program boyunca tüm şehirlerde ortalama 800–1.000 €/ay." }
+        ],
+        "careers": "Oyun tasarımcısı, yaratıcı yönetmen, ciddi/uygulamalı oyun geliştirici ve bağımsız oyun stüdyosu kuruculuğu.",
+        "forTurkey": [
+          "2024 ve sonrası (programdan 2 yıl öncesine kadar) %100 İngilizce lisans mezunu için üniversite yazısıyla dil muafiyeti var; ayrıca DET 110 ve TOEFL 4,0 kabul ediliyor.",
+          "Salt backend veya teorik bilgisayar bilimi profili yeterli değil: en az 1–5 somut oyun projesi, portfolyo, post-mortem ve 3 dakikalık showreel şart.",
+          "Başvuruda diploma apostilli/tasdikli uluslararası geçerliliğe sahip olmalı; müfredat oyun sanatı ve tasarımı ağırlıklıdır."
+        ],
+        "contact": "replaymasters@ulusofona.pt",
+        "unverified": [
+          "4. alım (2027) için verilecek kesin Erasmus Mundus burs sayısı sitede yazmıyor (toplam sınıf en fazla 24 kişi).",
+          "SSS'deki mülakat ve sonuç tarihleri şimdilik 2026 döneminden kalma; 2027 Mart kesin günleri ayrıca güncellenmedi."
+        ],
+        "sources": [
+          { "label": "RE_PLAY – Ana sayfa (4. alım tarihleri)", "url": "https://replaymasters.eu/" },
+          { "label": "RE_PLAY – Admissions and Requirements", "url": "https://replaymasters.eu/admissions-and-requirements.html" },
+          { "label": "RE_PLAY – Course Curriculum", "url": "https://replaymasters.eu/course-curriculum.html" },
+          { "label": "RE_PLAY – The Masters", "url": "https://replaymasters.eu/the-masters.html" },
+          { "label": "RE_PLAY – FAQ", "url": "https://replaymasters.eu/faq.html" }
+        ],
+        "verifiedAt": "2026-11-13"
       }
     }
   ],
@@ -1639,11 +1850,14 @@
   ],
   "sources": [
     { "label": "EACEA katalog (218 program, başvurular çoğunlukla Ekim–Ocak)", "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en" },
+    { "label": "Erasmus+ Programme Guide – Eligible Countries (Türkiye = Programme Country eşdeğeri)", "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries" },
     { "label": "EMAI: 1.400 €/ay, önceki EM bursu kuralı", "url": "https://www.upf.edu/web/emai/scholarships-fees" },
     { "label": "CoDaS: uyruk başına %10 kuralı, 8.000 € program ücreti", "url": "https://www.unite-codas-master.eu/scholarship.html" },
     { "label": "DEAI: 4.500 / 9.000 € kendi finansmanı ücreti", "url": "https://deai.ulb.be/home/students/tuition-fees-scholarships/" },
+    { "label": "IPCV ai: 2027–29 çağrısı, 1.400 €/ay", "url": "https://ipcv.eu/costs-and-funding/" },
+    { "label": "RE_PLAY: 4. alım, 15.000 € kendi finansmanı / 1.400 €/ay burs", "url": "https://replaymasters.eu/admissions-and-requirements.html" },
     { "label": "SE4GD: Türkiye Erasmus+ program ülkesi, katılım bedelleri", "url": "https://se4gd.lutsoftware.com/scholarships/" },
     { "label": "Almanya Dışişleri: burs geçim kanıtı yerine geçer", "url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/08-finanzierung-606220" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-13"
 }

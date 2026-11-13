@@ -232,7 +232,7 @@ export const QA_2026_11_04: QaEntry[] = [
         <ul>
           <li><b>Avusturya (<P k="tuwien/data-science">TU Wien</P>):</b> kabul mektubuyla şahsen kayıt kışta 31 Ekim'e, yazda 31 Mart'a kadar mümkün. Bu tarihten sonrası için ertelemeyle ilgili bir kural yazmıyor. TU Wien ve <P k="jku/artificial-intelligence">JKU</P> iki dönemde de alıyor, yani yeniden başvurursan 6 ay kaybedersin.</li>
           <li><b>İtalya:</b> PoliMi'nin resmi sayfasında "kabulü erteleme talebi" diye ayrı bir başlık var; 2026/27 için talepler kapanmış, şartları sayfada yazmıyor. Diğer İtalyan okullarında vizesi geç çıkanlara kayıt için ek süre tanınıyor (örneğin Cenova Üniversitesi'nde geldikten sonra 45 gün; arama özetinden). İtalya'da çoğu program yalnızca güzün başlıyor.</li>
-          <li><b>Erasmus Mundus:</b> burs belirli bir giriş yılı için veriliyor. Ertelemenin mümkün olup olmadığı konsorsiyuma bağlı ve resmi bir genel kural bulamadım. Burs kazanırsan vize sorununu hemen koordinatöre yaz.</li>
+          <li><b>Erasmus Mundus:</b> tek tip bir AB kabul erteleme hakkı yok; <b>kayıt öncesi giriş yılı ertelemesi</b> her konsorsiyumun kendi sözleşmesine bağlı: <b>MIR</b> SSS kesinlikle izin vermiyor, <b>IFROS</b> 500 €'luk yatırmayı yalnızca vize reddi veya mücbir sebepte sonraki alıma aktarabiliyor, <b>CDE</b> Öğrenci Sözleşmesi (§§ 3.3.1–3.3.3) vize/hastalık gecikmesinde EACEA'ya danışıldığını yazıyor. Buna karşın <b>kayıt sonrası geçici kesinti</b> (ciddi sağlık, aile veya doğum gerekçesiyle ve koordinatör onayıyla) mümkün; öğrenci fiziksel olarak dönene dek aylık ödemeler durduruluyor (CDE §§ 3.5–3.6, EMECS § 5.2.3, NeuroData SSS).</li>
         </ul>
 
         <h3>Senin için pratik plan</h3>
@@ -251,7 +251,6 @@ export const QA_2026_11_04: QaEntry[] = [
       "Vizesi gecikip bir sonraki döneme yeni kabul alan adayın mevcut vize başvurusunu yeni kabul mektubuyla güncelleyip güncelleyemeyeceği bilinmiyor.",
       "TU Wien ve JKU'da kayıt son gününden sonra kabulün bir sonraki döneme taşınıp taşınmadığı yazmıyor.",
       "PoliMi'nin erteleme talebi şartları (kim, ne zaman, kaç yıl) sayfada yok. Cenova Üniversitesi'nin 45 gün kuralı arama özetinden.",
-      "Erasmus Mundus bursunun ertelenip ertelenemeyeceğine dair EACEA veya konsorsiyum kuralı okunmadı.",
       "Tablodaki yaz son günleri atlastaki 2026-27 kayıtlarından; bir sonraki yılın tarihleri henüz yayımlanmadı.",
     ],
     sources: [
@@ -272,6 +271,10 @@ export const QA_2026_11_04: QaEntry[] = [
       { label: "TU Wien – Master's programmes, other (inter)national bachelor's degree", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree" },
       { label: "PoliMi – Application status (Request to defer your admission)", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application-status" },
       { label: "Cenova Üniversitesi – International enrolment deadlines", url: "https://unige.it/en/internazionale/iscrizioni-internazionali/scadenze" },
+      { label: "CDE – Student Agreement", url: "https://master-cde.eu/costs-funds/student-agreement/" },
+      { label: "MIR – FAQ (erteleme yok)", url: "https://www.master-mir.eu/faq/" },
+      { label: "IFROS – Fees & grants", url: "https://ifrosmaster.org/ifros-applicants/fees-grants" },
+      { label: "NeuroData – FAQ (kesinti/erteleme)", url: "https://www.neurodata-master.org/faq" },
     ],
   },
 ];

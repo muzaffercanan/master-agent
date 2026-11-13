@@ -2,6 +2,18 @@
 
 Daha önce resmi kaynaklardan doğrulanıp kapatılan maddeler. Arayüzde "Doğrulanmış olanları da göster" işaretlendiğinde listelenir.
 
+## 13 Kasım 2026: Parça 2B — Erasmus Mundus (20 program, dil/GRE/referans ve erteleme)
+
+- [x] **AISS (Tallinn Üniversitesi Türkiye kuralı & ÕIS `DTSSM/24.DT` müfredat)**: `tlu.ee/en/turkey` Lise/Lisans + `>=%60` not koşulu, `120 ECTS` modül dağılımı ve TOEFL DI `0449` doğrulandı (`erasmus-mundus.json`, `toefl-ucretsiz-rapor`).
+- [x] **CDE (`Call 4` PDF)**: `33` kontenjan (`21` EMJM [`14` genel TR dahil + `3` IPA III + `4` NDICI] + `12` `0 €` bursuz), CEFR B2/C1 (DET ve `>=4` yarıyıl MOI dahil), `~1.200 €/ay` + PLUS ÖH `25,20 €` + UBS CVEC `95 €` ve §§ 3.5–3.6 erteleme kuralı doğrulandı (`erasmus-mundus.json`, `kabul-erteleme`).
+- [x] **CyberMACS, IPCV ai, RE_PLAY ve SECCLO -> CYBERSURE**:
+  - `cybermacs.eu` canlı okundu: Kasım 2026 sonu duyurusu, TOEFL `92 (W>=22)` / PTE `67 (W>=54)` / CAE-CPE (IELTS ve MOI geçersiz), `gre: no`, toplam `5.175 €` bursuz ücret, TR ikamet edenler için 2. dönem SRH/UKIM değişimi ve İstanbul ayağı EUR banka kuralı işlendi.
+  - `SECCLO`nun `CYBERSURE`a devri ve `CYBERSURE` uzmanlık–okul–diploma tablosu doğrulandı.
+  - `ipcv-ai` ve `re-play` resmi sitelerinden taranarak tam program girdileri `erasmus-mundus.json` ve Q&A tablolarına eklendi (`gre: no`, `IPCV ai` Faz-2 eMundus referans yüklemesi).
+- [x] **CoDaS, IMLEX, Imaging, MULTICOM, MIR, IFROS, MATHS-DISC, SMACCs, EMECS, NeuroData, DEAI, EDISS**:
+  - `CoDaS Curriculum 2026–2028` PDF + Grenoble Y2 yolları; `IMLEX` Studyinfo/UEF referans yükleyicisi ve bireysel GPA->ECTS dönüşümü; `Imaging` 3 yol diploması/dersleri, PoliMi başvuru ücreti muafiyeti, TOEFL `4.5` (Home Ed. dahil) & `PTE 59`; `MULTICOM` SSS `15–20` burs, GMAT `570` / GRE yok ve `~17.000 €/yıl`; `IFROS` UdG/UNIZG/ELTE ortak diploması ve 8 ağırlıklı puanlama (Knowledge Test `4/8`, TOEFL `72–94`, `500 €` depozito); `MATHS-DISC` 2027–28 Zaman Çizelgesi PDF tarihleri; `SMACCs` Erasmus+ Programı İlişkili Ülke (`4.000 €/yıl`) linki ve non-visa `2027-06-08`; `EMECS` `4.000/8.000 €/yıl` ücret & 4 şehir yaşam gideri tablosu; `NeuroData` görsel ücret/yurt/yaşam tablosu (BIU/UPD/VUA/IST/JYU); `DEAI` ULB TOEFL kodu `0550` ve hakem PDF yüklemesi doğrulandı.
+- [x] **Soru-Cevap (`kabul-erteleme`, `referans-cok-basvuru`, `erasmus-mundus-gre`, `toefl-ucretsiz-rapor`)**: EACEA kayıt öncesi erteleme yasağı ve CDE/EMECS/MIR/IFROS/NeuroData sağlık/aile kesinti kuralları; MIR `eCandidat` / `mir-candidate@univ-tln.fr`, IMLEX Studyinfo/posta, IPCV ai Faz-2 eMundus referans kuralları; CyberMACS/IPCV ai/RE_PLAY/MULTICOM GRE yok doğrulamaları ve EM ETS kodları güncellendi. (Henüz portalı kapalı/belirsiz/çelişkili noktalar `06` ve `07`ye aktarıldı.)
+
 ## 13 Kasım 2026: Parça 2A ve Parça 2D — Burslar, geçim kanıtı ve Rankingler kurum notları
 
 - [x] **Heinrich Böll burs tutarı, ek ödenekler ve vize geçim kanıtı** — Aylık temel bursun `992 €` + en fazla `100 €` sağlık sigortası + `38 €` yan gider (BMBF/BMFTR fonlularda `855 € + 300 €` Studienkostenpauschale) olduğu, `blockedAccount: "replaces"` statüsüyle bloke hesabın yerine geçtiği doğrulandı; 2027 Mart sonrası yabancı lisans üstü başvuruları `06-tarih-bekleyenler.md` altında izleniyor. (`data/scholarships/heinrich-boell.json`, kaynak: `boell.de`, `stipendiumplus.de`, `auswaertiges-amt.de`)

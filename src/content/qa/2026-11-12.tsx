@@ -124,24 +124,26 @@ export const QA_2026_11_12: QaEntry[] = [
               <tr><td><U id="unibo" /></td><td>{byProgram}</td><td><P k="unibo/artificial-intelligence">AI</P>: gerekli; TOEFL 80, IELTS 5,5; belge 3 yıldan eski olmamalı; MOI yazısı kabul edilmiyor. <P k="unibo/quantitative-finance">QF</P>: gerekmez, tamamen İngilizce lisans yetiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
 
               <tr className="qa-group"><td colSpan={5}>Erasmus Mundus</td></tr>
-              <tr><td><Em id="emai">EMAI</Em></td><td>{req}</td><td>TOEFL 90 ve her bölüm 22, IELTS 6,5 (her bölüm 6,5). Home Edition kabul edilmiyor.</td><td>{unknown} UPF'nin genel belgesinde kod 0208.</td><td><Src k="ozet" /></td></tr>
-              <tr><td><Em id="ediss">EDISS</Em></td><td>{req}</td><td>TOEFL 93 / 4,5 (bölümler 4), IELTS 6,5. Home Edition kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="cybersure">CYBERSURE</Em></td><td>{req}</td><td>TOEFL 92 / her bölüm 4,5, IELTS 6,5. Home Edition 2027'de kabul.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="aiss">AISS</Em></td><td>{req}</td><td>TOEFL 92 / 4 (her bölüm 4), IELTS 6,5.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="codas">CoDaS</Em></td><td>{req}</td><td>TOEFL 92 / 4,5 (yazma 4), IELTS 6,5. Home Edition kabul.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="imlex">IMLEX</Em></td><td>{req}</td><td>TOEFL 92 / 4,5, IELTS 6,5. Home Edition ve MyBest kabul.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="imaging">Imaging</Em></td><td>{req}</td><td>TOEFL 78, IELTS 6. Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="emecs">EMECS</Em></td><td>{req}</td><td>TOEFL 95, IELTS 6,5 (her bölüm 6). MOI yetmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="multicom">MULTICOM</Em></td><td>{req}</td><td>TOEFL 105, IELTS 7,5. Home Edition kabul edilmiyor.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="deai">DEAI</Em></td><td>{notReq}</td><td>Üniversite yazısı kabul, ama sınav belgesi tercih ediliyor. Sınav yolu: TOEFL 72, IELTS 5,5.</td><td>—</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="mir">MIR</Em></td><td>{notReq}</td><td>Tamamen İngilizce lisans için üniversite yazısı (mezuniyet 3 yıldan yeniyse). Sınav yolu: TOEFL 90.</td><td>—</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="ifros">IFROS</Em></td><td>{notReq}</td><td>Lisans %100 İngilizceyse resmi yazı yetiyor. Sınav yolu: TOEFL 72; Home Edition yok.</td><td>—</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="maths-disc">MATHS-DISC</Em></td><td>{notReq}</td><td>İngilizce lisans için resmi yazı yetiyor. Sınav yolu: TOEFL 80.</td><td>—</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="cde">CDE</Em></td><td>{notReq}</td><td>En az dört dönem İngilizce okunmuş program için kurum yazısı yetiyor.</td><td>—</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="smaccs">SMACCS</Em></td><td>{notReq}</td><td>İngilizce okunmuş derece için üniversite yazısı "genelde" kabul. Sınav yolu: TOEFL 90, IELTS 6,5.</td><td>{must} TOEFL verirsen sonuç doğrudan UMONS'a gitmeli, kod <b>C194</b>.</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="neurodata">NeuroData</Em></td><td>{unclear("Belirsiz")}</td><td>Bir sayfa İngilizce okunmuş dereceyi muaf sayıyor, başvuru sayfası sınavı zorunlu yazıyor. Sınav yolu: TOEFL 85, IELTS 6,5.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
-              <tr><td><Em id="cybermacs">CyberMACS</Em></td><td>{unclear("Belirsiz")}</td><td>Dil kuralı atlasta kayıtlı değil.</td><td>{unknown}</td><td><Src k="yok" /></td></tr>
-              <tr><td><Em id="cyberus">CYBERUS</Em></td><td>{unclear("Belirsiz")}</td><td>2025'te dil belgesi mülakattan sonra, seçilenlerden isteniyordu. TOEFL 72, IELTS 5,5.</td><td>{unknown}</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="emai">EMAI</Em></td><td>{req}</td><td>TOEFL 90 ve her bölüm 22, IELTS 6,5 (her bölüm 6,5). Home Edition kabul edilmiyor.</td><td>{unknown} UPF genel belgesinde ön kayıt ücreti 30,21 €, genel ETS kodunda 0208; EMAI özelinde kullanımı yazmıyor.</td><td><Src k="ozet" /></td></tr>
+              <tr><td><Em id="ediss">EDISS</Em></td><td>{req}</td><td>TOEFL 93 / 4,5 (bölümler 4), IELTS 6,5. Home Edition kabul edilmiyor.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="cybersure">CYBERSURE</Em></td><td>{req}</td><td>TOEFL 92 / her bölüm 4,5, IELTS 6,5. Home Edition 2027'de kabul.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="aiss">AISS</Em></td><td>{req}</td><td>TOEFL 92 / 4 (her bölüm 4), IELTS 6,5.</td><td>{unknown} TOEFL için Tallinn DI kodu <b>0449</b>.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="codas">CoDaS</Em></td><td>{req}</td><td>TOEFL 92 / 4,5 (yazma 4), IELTS 6,5. Home Edition kabul.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="imlex">IMLEX</Em></td><td>{req}</td><td>TOEFL 92 / 4,5, IELTS 6,5. Home Edition ve MyBest kabul.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="imaging">Imaging</Em></td><td>{req}</td><td>TOEFL 78 / 4,5 (Home Edition kabul), IELTS 6, PTE 59. Türkiye'deki İngilizce lisans sayılmıyor.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="emecs">EMECS</Em></td><td>{req}</td><td>TOEFL 95, IELTS 6,5 (her bölüm 6). MOI yetmiyor.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="multicom">MULTICOM</Em></td><td>{req}</td><td>TOEFL 105, IELTS 7,5. Home Edition kabul edilmiyor.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="deai">DEAI</Em></td><td>{notReq}</td><td>Üniversite yazısı kabul, ama sınav belgesi tercih ediliyor. Sınav yolu: TOEFL 72, IELTS 5,5.</td><td>— Başvuru el kitabında ULB TOEFL ETS kodu <b>0550</b>.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="mir">MIR</Em></td><td>{notReq}</td><td>Tamamen İngilizce lisans için üniversite yazısı (mezuniyet 3 yıldan yeniyse). Sınav yolu: TOEFL 90.</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="ifros">IFROS</Em></td><td>{notReq}</td><td>Lisans %100 İngilizceyse resmi yazı yetiyor. Sınav yolu: TOEFL 72–94; Home Edition yok.</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="maths-disc">MATHS-DISC</Em></td><td>{notReq}</td><td>İngilizce lisans için resmi yazı yetiyor. Sınav yolu: TOEFL 80.</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="cde">CDE</Em></td><td>{notReq}</td><td>En az dört dönem İngilizce okunmuş program için kurum yazısı yetiyor (veya Duolingo dahil B2/C1).</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="smaccs">SMACCS</Em></td><td>{notReq}</td><td>İngilizce okunmuş derece için üniversite yazısı "genelde" kabul. Sınav yolu: TOEFL 90, IELTS 6,5.</td><td>{must} TOEFL verirsen sonuç doğrudan UMONS'a gitmeli, kod <b>C194</b>.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="ipcv-ai">IPCV ai</Em></td><td>{notReq}</td><td>Tamamen İngilizce lisans için resmi üniversite yazısı kabul. Sınav yolu: TOEFL 90, IELTS 6,5 (alt ≥ 6).</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="re-play">RE_PLAY</Em></td><td>{notReq}</td><td>Programdan önceki 2 yıl içinde %100 İngilizce mezuniyet için resmi yazı kabul. Sınav yolu: TOEFL 80 / 4,0 (bölümler 4,0), IELTS 6,0 (bölümler 6,0), DET 110.</td><td>—</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="neurodata">NeuroData</Em></td><td>{unclear("Çelişkili")}</td><td>13 Kasım kontrolünde çelişki sürdü: şartlar/SSS sayfası İngilizce dereceyi muaf sayıyor, online başvuru sayfası sınavı zorunlu yazıyor. Sınav yolu: TOEFL 85, IELTS 6,5.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="cybermacs">CyberMACS</Em></td><td>{req}</td><td>TOEFL 92 (yazma ≥ 22; 2024'te Home Edition kabul, MyBest yok), PTE 67 (yazma ≥ 54), CAE/CPE A–C. IELTS listede yok; Türkiye'deki İngilizce lisans muaf değil.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
+              <tr><td><Em id="cyberus">CYBERUS</Em></td><td>{unclear("Belirsiz")}</td><td>2025'te dil belgesi mülakattan sonra, seçilenlerden isteniyordu; 2027 yeni adla dönecek. TOEFL 72, IELTS 5,5.</td><td>{unknown}</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
         </div>
@@ -175,8 +177,8 @@ export const QA_2026_11_12: QaEntry[] = [
       "Koç'un TOEFL kodu: Koç sayfalarının arama özetinde 0163 ve 0668 geçiyor; Fen Bilimleri Enstitüsü'nün şart sayfası kod ya da gönderim yöntemi yazmıyor. 'Öğrenci kopyası geçersiz' ifadesi de arama özetinden.",
       "ODTÜ'nün lisansüstü başvuruda ETS raporunu zorunlu tutup tutmadığı: YDYO sayfası yalnızca kodu ve ETS doğrulamasını yazıyor.",
       "RWTH 8504 kodu GRE sayfasında doğrulandı; dil belgelerinde ise RWTHonline yükleme + çevrimiçi doğrulama esası geçerli ('asıl TOEFL raporu ETS'den gelmeli' ve Bonn b-it 404 bağlantısı eski özetten).",
-      "UPF'nin 0208 kodu UPF'nin genel bir belgesinden (arama özeti); EMAI başvurusunda kullanılıp kullanılmadığı bilinmiyor.",
-      "TU Wien, JKU, WU, Padova, Sapienza, UniBo, Pisa ve diğer Erasmus Mundus programlarının ETS raporu isteyip istemediğine program sayfasından bakılmadı.",
+      "UPF'nin 0208 kodu UPF'nin genel ETS kurumsal listesinde görünüyor; EMAI'nin kendi sayfasında ve Cloudflare korumalı UPF genel şart sayfasında bu kodun EMAI başvurusu için kullanımı doğrulanmadı.",
+      "TU Wien, JKU, WU, Padova, Sapienza, UniBo, Pisa ile ayrı ETS kodu belirtmeyen Erasmus Mundus programlarının (AISS Tallinn DI 0449, DEAI ULB 0550 ve SMACCs UMONS C194 dışında) resmi ETS raporu isteyip istemediği açıkça teyit edilmedi.",
       "Hacettepe, GSÜ ve TOBB ETÜ'nün TOEFL belgesini nasıl istediği bu soru için yeniden açılmadı.",
     ],
     sources: [
@@ -202,6 +204,12 @@ export const QA_2026_11_12: QaEntry[] = [
       { label: "TH Deggendorf – Language requirements (04.11.2026, PDF)", url: "https://www.th-deg.de/Studieninteressierte/Bewerbung/language_requirements_German-English_DEG.pdf" },
       { label: "TU Braunschweig – Data Science admission regulations (PDF)", url: "https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Fakultaeten/FK1/Data_Science/Admission_Regulations_Master_Data_Science_en_web.pdf" },
       { label: "TUM – Mathematics in Data Science (FPSO § 36)", url: "https://www.tum.de/en/studies/degree-programs/detail/mathematics-in-data-science-master-of-science-msc" },
+      { label: "CyberMACS – Admission requirements (TOEFL 92 / PTE 67)", url: "https://cybermacs.eu/admission-requirements-and-documents/" },
+      { label: "AISS – English language requirements (DI 0449)", url: "https://aissprogram.eu/english-language-requirements/" },
+      { label: "DEAI – Application manual (ULB TOEFL 0550, PDF)", url: "https://deai.ulb.be/files/application_manual_deai.pdf" },
+      { label: "IPCV ai – Admission criteria", url: "https://ipcv.eu/application-and-selection/application/" },
+      { label: "RE_PLAY – Admissions and Requirements", url: "https://replaymasters.eu/admissions-and-requirements.html" },
+      { label: "NeuroData – Online application", url: "https://www.neurodata-master.org/online-application" },
     ],
   },
 ];

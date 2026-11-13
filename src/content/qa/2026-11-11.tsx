@@ -67,11 +67,11 @@ export const QA_2026_11_11: QaEntry[] = [
             <tr><td><U id="koc" /></td><td>İki mektup isteniyor. Yöntem GSSE sayfasında yazmıyor. Koç'un uluslararası başvuru SSS'sinin arama özetine göre hoca, sistemden gelen bağlantıyla yüklüyor; e-postayla mektup kabul edilmiyor.</td><td><Src k="ozet" /></td></tr>
             <tr><td><U id="bilkent" /></td><td>İki mektup isteniyor; nasıl gönderildiği sayfada yok.</td><td><Src k="yok" /></td></tr>
             <tr><td><U id="boun" />, <U id="hacettepe" /></td><td>Bahar ilanında okunacak; şu an bilinmiyor.</td><td><Src k="yok" /></td></tr>
-            <tr><td><Em id="emai">EMAI</Em>, <Em id="smaccs">SMACCS</Em>, <Em id="ifros">IFROS</Em></td><td>Hoca portala kendisi yüklüyor. IFROS'ta kişisel e-postadan gelen mektup geçersiz; kurumsal adres şart.</td><td><Src k="kayit" /></td></tr>
+            <tr><td><Em id="emai">EMAI</Em>, <Em id="smaccs">SMACCS</Em>, <Em id="ifros">IFROS</Em>, <Em id="ipcv-ai">IPCV ai</Em></td><td>Hoca portala kendisi yüklüyor. IFROS'ta kişisel e-postadan gelen mektup geçersiz. IPCV ai'da mektup yalnız 2. aşamaya geçilirse istenir; eMundus hakeme tek seferlik kilitli link yollar.</td><td><Src k="resmi" /></td></tr>
             <tr><td><Em id="ediss">EDISS</Em></td><td><b>Mektubu sen yüklüyorsun</b>, hocanın iletişim bilgisini de veriyorsun. Yalnızca akademik mektup, imzalı olmalı.</td><td><Src k="resmi" /></td></tr>
-            <tr><td><Em id="mir">MIR</Em></td><td>Profesörlerden 2 mektup, üniversitenin antetli kâğıdında ve imzalı. Hocaların kurumsal e-posta adresleri isteniyor. Mektubu kimin yüklediği sayfada yazmıyor.</td><td><Src k="resmi" /></td></tr>
-            <tr><td><Em id="imlex">IMLEX</Em></td><td>Şablon yok. Ekler başvuru formuna PDF olarak yükleniyor; sayfa üçüncü kişinin ayrıca gönderebileceğini de yazıyor. Mektup için ayrı bir kural yok.</td><td><Src k="resmi" /></td></tr>
-            <tr><td><Em id="emecs">EMECS</Em></td><td>Hoca veya işverenden 2 mektup (en az biri akademik); belgeler elektronik. Kimin yüklediği yazmıyor.</td><td><Src k="resmi" /></td></tr>
+            <tr><td><Em id="mir">MIR</Em></td><td>Profesörlerden antetli ve mavi mürekkepli imzalı 2 mektup: adayın kendisi eCandidat'a PDF olarak yükler YA DA hakem başvuru numarasını yazarak doğrudan mir-candidate@univ-tln.fr'ye gönderir (aday not ekler).</td><td><Src k="resmi" /></td></tr>
+            <tr><td><Em id="imlex">IMLEX</Em></td><td>Şablon yok. İki referans mektubu Studyinfo.fi başvurusuna PDF ek olarak yüklenir veya üçüncü kişi doğrudan Doğu Finlandiya Üniversitesi'ne (UEF Joensuu) posta ile gönderebilir.</td><td><Src k="resmi" /></td></tr>
+            <tr><td><Em id="emecs">EMECS</Em></td><td>Hoca veya işverenden elektronik gönderilen 2 mektup (en az biri akademik); adayın mı hakemin mi yüklediği sitede açık yazmıyor.</td><td><Src k="resmi" /></td></tr>
           </tbody>
         </table>
         </div>
@@ -118,8 +118,7 @@ export const QA_2026_11_11: QaEntry[] = [
       "Koç: mektubun hocanın bağlantısıyla yüklendiği yalnızca arama özetinden (uluslararası başvuru SSS'si); sayfa 404 verdi, GSSE sayfası yöntemi yazmıyor.",
       "Bilkent, Boğaziçi ve Hacettepe'de mektubun nasıl gönderildiği bilinmiyor. Bilkent sayfası yalnızca sayıyı (2) veriyor; Boğaziçi ve Hacettepe bahar ilanı okunmadı.",
       "İTÜ kuralı güz 2026-27 ilanından; bahar 2026-27 ilan sayfası henüz yok (202720 adresi 404). 'Her tercih için' ifadesinin hocaya tercih başına ayrı bağlantı mı gönderdiği yazmıyor.",
-      "MIR, IMLEX ve EMECS'te mektubu adayın mı hocanın mı yüklediği sayfalarda açık değil.",
-      "EMAI, SMACCS, IFROS, DEAI, CYBERSURE, CODAS ve MULTICOM satırları program kayıtlarından; sayfalar bu soru için yeniden açılmadı.",
+      "EMECS'te iki elektronik referans mektubunu adayın mı hakemin mi yüklediği program sayfasında belirtilmiyor (MIR ve IMLEX resmi SSS sayfalarından netleşti).",
       "Hiçbir sayfada mektubun geçerlilik süresi veya önceki başvurudan aktarılması hakkında kural bulunamadı. 'Güzde aynı metin kullanılabilir' ifadesi genel pratiktir.",
       "Almanya'da isteğe bağlı mektubun 'diğer belgeler' alanında puanlanıp puanlanmadığı programdan programa değişir; tek tek bakılmadı.",
     ],
@@ -132,7 +131,10 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027" },
       { label: "EDISS – FAQ", url: "https://www.master-ediss.eu/faq/" },
       { label: "IMLEX – How to apply", url: "https://www.imlex.org/how-to-apply/" },
+      { label: "IMLEX – FAQ", url: "https://www.imlex.org/faq/" },
       { label: "MIR – Application procedure", url: "https://www.master-mir.eu/application-procedure/" },
+      { label: "MIR – FAQ", url: "https://www.master-mir.eu/faq/" },
+      { label: "IPCV ai – FAQ", url: "https://ipcv.eu/how-to-apply/faq/" },
       { label: "EMECS – Admission", url: "https://emecs.eit.uni-kl.de/admission" },
     ],
   },

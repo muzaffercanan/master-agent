@@ -70,10 +70,14 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Neden: Study in Italy portalı çağrı kapandığı için listeyi göstermiyor; Marmara Üniversitesi duyurusu Türk öğrencilerin dahil olduğunu yazıyor (ikincil). (26 Ekim ve 4 Kasım kayıtları birleştirildi.)
   - Şu an: `maeci.json` → `turkish: conditional`; `it.json` → MAECI kaydı `tahmin`.
   - Nereden: 2027/28 çağrısı yayımlanınca studyinitaly.esteri.it; İtalya'nın Ankara Büyükelçiliği.
-- [ ] **Erasmus Mundus: 2027 tarihi olmayan altı program (IFROS, CYBERUS, EMECS, MIR, MATHS-DISC, CyberMACS)**
-  - Neden: 10 Kasım 2026'da siteler okundu. IFROS "2027–2029 başvuruları henüz açılmadı" diyor; CYBERUS 2026'da alımı durdurdu, 2027'de başka adla döneceğini yazıyor; EMECS son olarak 2024/25 tarihini gösteriyor; MIR, MATHS-DISC ve CyberMACS sayfalarında 2027 tarihi yok.
+- [ ] **Erasmus Mundus: 2027 tam başvuru tarihi olmayan beş program (IFROS, CYBERUS, EMECS, MIR, CyberMACS)**
+  - Neden: 13 Kasım 2026 kontrolünde IFROS "2027–2029 başvuruları henüz açılmadı", CYBERUS 2026 alımını durdurup 2027'de yeni adla döneceğini, EMECS son olarak 2024/25 alımını, MIR "No important dates"i, CyberMACS ise Kasım 2026 sonunda ilan yayımlayacağını yazıyor. (MATHS-DISC 2027–28 Zaman Çizelgesi PDF'inden çözülerek bu listeden çıkarıldı.)
   - Şu an: `erasmus-mundus.json` → bu programlarda `calls` boş.
   - Nereden: program siteleri, Kasım sonu – Aralık 2026.
+- [ ] **Erasmus Mundus: 2027 alımı açık/duyurulmuş programlarda kesinleşmeyen ara tarihler (MATHS-DISC, SMACCs, EDISS 3. tur, Imaging 2. tur, IPCV ai, RE_PLAY)**
+  - Neden: MATHS-DISC 1. turu resmi Zaman Çizelgesi PDF'inde "Aralık 2026 başı – Mart 2027 ilk haftası" aralığında verilmiş olup kesin portal günü yok; SMACCs yalnız kapanış günlerini yazıyor; EDISS 3. tur Studyinfo açılış günü Nisan 2027'de netleşecek; Imaging 2. tur ve IPCV ai / RE_PLAY 2027 kesin sonuç günleri henüz TBA / sitede yer almıyor.
+  - Şu an: `erasmus-mundus.json` → ilgili programların `calls` alanları.
+  - Nereden: ilgili program siteleri ve Studyinfo.fi.
 - [ ] **CYBERUS: 2027 programının adı, içeriği, tarihleri, bursları ve şartları**
   - Neden: site 2026'da alım yapılmadığını, 2027'de yeni adla açılacağını yazıyor; ayrıntılar 2025 alımına ait. (30 Ekim ve 2 Kasım kayıtları birleştirildi.)
   - Şu an: `erasmus-mundus.json` → `cyberus.scholarships: unknown`.
