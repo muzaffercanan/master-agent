@@ -372,14 +372,14 @@ export const QA_2026_11_11: QaEntry[] = [
                 <td>Saarbrücken Graduate School of Computer Science (<U id="saarland" />)</td>
                 <td>Güçlü lisans derecesiyle gelenler için 1,5 yıllık hazırlık aşaması, sonra yeterlik sınavı ve doktora. Kabul edilen herkese hazırlık aşamasında 18 aya kadar ayda 992 € burs; harç yok, dönem ücreti yaklaşık 350 €.</td>
                 <td className="num">30 Nisan (Ekim başlangıcı), 31 Ekim (Nisan başlangıcı)</td>
-                <td><Src k="resmi" /> burs · <Src k="ozet" /> tarih</td>
+                <td><Src k="resmi" /></td>
               </tr>
             </tbody>
           </table>
         </div>
         <ul>
           <li>İkisi de seçici; Saarbrücken açıkça "mükemmel bir lisans derecesi" diyor. Notun burada da engel; araştırma deneyimi ve mektuplar belirleyici olur.</li>
-          <li>Saarbrücken'in 992 €'luk bursu Almanya'daki bloke hesap tutarıyla aynı. Vizede burs belgesi olarak kabul edilip edilmediğini okula sor.</li>
+          <li>Saarbrücken'in 992 €'luk hazırlık bursu Almanya'daki 2026 bloke hesap tutarıyla aynı. Almanya Dışişleri Bakanlığı SSS'sine göre Alman kamu kaynaklarından veya Almanya'da tanınan bir kuruluştan sağlanan burslar vizede geçim kanıtı olarak kabul ediliyor; yine de okuldan verilen burs belgesinin vize formatını okul ve temsilcilikle teyit etmekte fayda var.</li>
         </ul>
 
         <h3>Atlasta durum</h3>
@@ -396,8 +396,7 @@ export const QA_2026_11_11: QaEntry[] = [
       "Seyahat kısıtlaması listesi Aralık 2025 tarihli bir üniversite sayfasından; Kasım 2026 itibarıyla değişmiş olabilir.",
       "Fulbright Türkiye 2027–28 son günü (Nisan 2026) bir üniversite sunumundan; fulbright.org.tr okunmadı.",
       "ISTA doktora maaşı resmi sayfada yazmıyor; iş sözleşmesiyle çalıştırıldığı üçüncü taraf ilanlardan.",
-      "Saarbrücken Graduate School başvuru tarihleri arama özetinden; mali sayfa 2022 tarihli görünüyor.",
-      "Saarbrücken bursunun Alman vizesinde geçim kanıtı sayılıp sayılmadığı bilinmiyor.",
+      "Saarbrücken Graduate School'un hazırlık bursu resmi doktora bursu olsa da konsoloslukta sunulacak bireysel hibe belgesinin vize formatı temsilciliğe/okula sorularak netleştirilebilir.",
       "2026-ALES/3 tarihi (29 Kasım 2026) haber sitelerinden; ÖSYM takvimi okunmadı.",
       "Hocalara mail ve 'orta sıradaki okullarda şans daha yüksek' yorumları genel değerlendirme; kaynak yok.",
       "ABD vize randevusu bekleme süreleri (Ankara, İstanbul) için güncel resmi veri bulunamadı.",
@@ -415,6 +414,8 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "ISTA – PhD application and admission", url: "https://phd.pages.ista.ac.at/phd-application-admission/" },
       { label: "Saarbrücken Graduate School of CS – Financial matters", url: "https://www.graduateschool-computerscience.de/financial-matters/" },
       { label: "Saarbrücken Graduate School of CS – Preparatory phase", url: "https://www.graduateschool-computerscience.de/preparatory-phase/" },
+      { label: "Saarbrücken Graduate School of CS – Admission & Deadlines", url: "https://www.graduateschool-computerscience.de/admission/" },
+      { label: "Auswärtiges Amt – Finanzierungsnachweis (Stipendien / Sperrkonto)", url: "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/23-sperrkonto-606394" },
     ],
   },
   {

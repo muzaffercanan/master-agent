@@ -103,9 +103,9 @@
           "note": "Alman notuyla 2.7 veya daha iyi YA DA mezuniyet kohortunun ilk %70'i (sıralama belgesiyle, ör. 40/120)."
         },
         "english": {
-          "ielts": 5.5,
+          "ielts": 6,
           "moiAccepted": true,
-          "note": "B2; tamamen İngilizce tamamlanan lisans da kabul. Passau 'English as an admission requirement' sayfası (30 Ekim 2026, arama özeti): B2 için TOEFL iBT 72–94, TOEFL@home edition dahil; belge başvuruda 2 yıldan eski olmamalı.",
+          "note": "B2 (Passau resmi dil tablosu ve M.Sc. CS SSS): IELTS 6,0–6,5, TOEFL iBT 72–94 (yeni ölçek 4,0–4,5, TOEFL@home dahil), TOEFL ITP ≥ 543 (Silver), PTE Academic 59–75 (Home dahil), Cambridge FCE A–C; belge başvuruda 2 yıldan eski olmamalı (Duolingo ve DAAD kabul edilmez). Lisans %100 İngilizceyse ve bu durum transkript, diploma veya üniversite yazısıyla belgelenirse MOI kabul edilir.",
           "toefl": 72
         },
         "ects": {

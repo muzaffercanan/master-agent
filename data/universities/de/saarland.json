@@ -94,8 +94,9 @@
         },
         "english": {
           "ielts": 7,
-          "note": "C1 seviyesi. İngilizce eğitim belgesi (MOI) KABUL EDİLMİYOR. SIC başvuru rehberi (30 Ekim 2026, arama özeti): IELTS Academic 7,0, TOEFL iBT 95, TOEFL PBT 600, Cambridge CAE/CPE, PTE 76.",
-          "toefl": 95
+          "toefl": 95,
+          "moiAccepted": false,
+          "note": "C1 seviyesi. SIC başvuru rehberinden doğrulandı: IELTS Academic 7,0, TOEFL iBT 95 (2026 ölçeği 5/6), TOEFL PBT 600, Cambridge CAE/CPE, PTE 76. Home Edition sürümleri ve süresi dolmuş belgeler kabul; genel MOI belgesi KABUL EDİLMİYOR (yalnızca Avustralya, Kanada, İrlanda, Yeni Zelanda, BK veya ABD'de yüz yüze tamamlanan dereceler muaf)."
         },
         "documents": [
           "Kişisel beyan",
@@ -108,8 +109,8 @@
         "portal": "Doğrudan üniversiteye",
         "uniAssist": {
           "mode": "no",
-          "status": "tahmin",
-          "note": "Başvuru bilgisayar bölümünün sisteminden (apply.cs.uni-saarland.de). Başvuru rehberinde uni-assist veya VPD hiç geçmiyor; açıkça 'gerekmez' diyen bir cümle de bulunamadı.",
+          "status": "kesin",
+          "note": "SIC başvuru rehberinden doğrulandı: M.Sc. Computer Science başvurusu yalnızca bölümün kendi sisteminden (apply.cs.uni-saarland.de) yapılır; uni-assist veya VPD kullanılmaz.",
           "source": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/"
         },
         "gre": {

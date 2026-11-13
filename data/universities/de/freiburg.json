@@ -118,7 +118,7 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "C1: IELTS Academic ≥ 7.0, TOEFL iBT ≥ 95, PTE ≥ 76, CAE, UNIcert III. Üniversitenin İngilizce eğitim yazısı yeterli sayılmıyor."
+          "note": "C1: IELTS Academic (IELTS Online Academic dahil) ≥ 7.0, TOEFL iBT (Home Edition ve TOEFL Essentials dahil) ≥ 95 veya yeni ölçek ≥ 5.0, PTE Academic ≥ 76, Cambridge CAE/CPE, telc University, TOEIC, OOPT (One Skill Retake için kural yazmıyor). Yalnızca ABD, BK, Avustralya, Yeni Zelanda ve Kanada mezunları/ana dili muaf; üniversitenin İngilizce eğitim yazısı (MOI) yeterli sayılmıyor."
         },
         "gre": {
           "policy": "optional",

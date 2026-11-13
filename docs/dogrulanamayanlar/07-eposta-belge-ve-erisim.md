@@ -52,13 +52,13 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Şu an: `rwth.json` → `minQuant: 168`, `minVerbal: 143`, `minWriting: 3.5` (Media Informatics'te AW yok).
   - Nereden: sc.informatik.rwth-aachen.de veya Studiencenter'a e-posta.
 - [ ] **RWTH Informatik: "lisans tezi İngilizce yazıldıysa sınav kurulu İngilizceyi yeterli sayabilir"**
-  - Neden: resmi SSS'den okundu ama "sayabilir" ifadesi bir hak değil, takdir. Türk diploması için uygulanıp uygulanmadığı belli değil.
-  - Şu an: Soru-Cevap `ielts-muafiyet`.
+  - Neden: resmi SSS'den okundu ama "sayabilir" ifadesi bir hak değil, takdir. Türk diploması için uygulanıp uygulanmadığı belli değil. Ayrıca ÜPO/RWTHonline sayfaları belge yükleme + çevrimiçi doğrulama yazıyor; IELTS RO ID `171729` ve GRE dışındaki TOEFL `8504` zorunluluğu resmi portalda teyit edilmedi.
+  - Şu an: Soru-Cevap `ielts-muafiyet`, `ielts-turu`, `toefl-mi`, `toefl-ucretsiz-rapor`.
   - Nereden: RWTH sınav kuruluna / koordinatörlüğe e-posta.
-- [ ] **EMAI ve TU Braunschweig'ın eski ölçekteki bölüm şartlarının yeni ölçek karşılığı**
-  - Neden: programlar yalnızca eski ölçek puanlarını yazıyor, yeni 1–6 ölçeğine dönüşümü yayımlamıyor.
+- [ ] **EMAI'nin eski ölçekteki bölüm şartlarının yeni ölçek karşılığı**
+  - Neden: program yalnızca eski ölçek puanlarını yazıyor, yeni 1–6 ölçeğine dönüşümü yayımlamıyor. (TU Braunschweig Data Science Ağustos 2024 yönetmeliği § 2 Abs. 3 yalnızca toplam puan istiyor, bölüm alt sınırı yok.)
   - Şu an: Soru-Cevap `bolum-esikleri`.
-  - Nereden: program koordinatörlerine e-posta.
+  - Nereden: EMAI program koordinatörlüğüne e-posta (`emai.eu@upf.edu`).
 - [ ] **EMAI'nin "her bölüm ≥ 22" şartının yeni ölçekteki karşılığı**
   - Neden: program yalnızca eski ölçeği yazıyor. ETS tablosuna göre 22 = okuma 4,5, dinleme 5, yazma 4,5, konuşma 4; EMAI'nin bu dönüşümü kullanıp kullanmadığı bilinmiyor.
   - Şu an: Soru-Cevap `toefl-mi`.
@@ -114,8 +114,17 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: hiçbir resmi kaynakta yazılı kural yok.
   - Şu an: Soru-Cevap `kabul-erteleme`.
   - Nereden: temsilciliğe yazılı soru.
+- [ ] **Saarbrücken Graduate School bursu için vizede bireysel yazı formatı**
+  - Neden: Dışişleri Bakanlığı (Auswärtiges Amt) Finansman SSS'si Alman kamu / tanınmış kurum burslarının bloke hesap yerine geçebileceğini doğruluyor; ancak bireysel burs mektubunun konsoloslukta tek başına yeterli görülüp görülmeyeceği temsilcilik ve okul formatına göre teyit edilmeli.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` / `bloke-hesapsiz-yollar`.
+  - Nereden: Saarbrücken Graduate School of CS ofisi ve Türkiye'deki Alman temsilciliği.
 
 ## İnsan doğrulaması (CAPTCHA) veya resmi statik verisi olmayanlar
+
+- [ ] **FAU (`AI`, `Data Science`, `IIS`): GRE şartı ve güncel sayfa erişimi**
+  - Neden: 13 Kasım 2026'da tekrar denendi; `www.fau.eu/degree-program/*`, `win.rw.fau.de` ve `www.ai.study.fau.eu` Techaro Anubis Proof-of-Work bot korumasının arkasında, `iis.rw.fau.de` ise DNS çözümlemediği için GRE ve güncel program ayrıntıları otomatik araçlarla okunamadı.
+  - Şu an: `fau.json` ve Soru-Cevap `gre-verbal`.
+  - Nereden: `fau.eu` / `ai.study.fau.eu` / `win.rw.fau.de` (kullanıcının kendi tarayıcısında elle).
 
 - [ ] **HU Berlin dönem katkı payı**
   - Neden: 13 Kasım 2026'da tekrar denendi; `hu-berlin.de/studium/im-studium/studienorganisation/rueckmeldung` sayfası ve ücret PDF'i Anubis Proof-of-Work bot korumasının (`Protected by Anubis`) arkasında olduğu için otomatik araçlarla açılmadı/bekletilmedi. Arama özetinde 2026/27 kışı 234,80 € görünüyor, resmi belge okunamadı.

@@ -102,7 +102,8 @@
         "english": {
           "ielts": 7,
           "toefl": 95,
-          "note": "C1; bölüm IELTS 7 veya TOEFL iBT 95 öneriyor. Diğer kabul edilen sınavlar ve MOI durumu sayfada yazmıyor."
+          "moiAccepted": true,
+          "note": "C1 (FU Berlin dil şartları sayfası): IELTS Academic/General (Online dahil) 7,0, TOEFL iBT ≥ 95 veya yeni ölçek ≥ 5, Cambridge C1 Advanced ≥ 180 / C2 Proficiency, UNIcert III, PTE Academic ≥ 76 (Online dahil). Lisansın tamamen İngilizce öğretildiğini gösteren diploma/Diploma Supplement kaydı veya üniversite yazısı C1 kanıtı olarak kabul ediliyor."
         },
         "ects": {
           "total": 180,

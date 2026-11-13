@@ -108,7 +108,7 @@
       "requirements": {
         "gre": {
           "policy": "recommended",
-          "note": "Resmi GSEFM sayfasına göre GRE/GMAT zorunlu değil ama şiddetle öneriliyor; yalnızca Quant bölümü isteniyor, üst %20–25 güçlü kanıt sayılıyor. Puan son tarihte 4 yıldan eski olmamalı. Rapor 'zorunlu, ≥75. yüzdelik' diyordu."
+          "note": "Resmi GSEFM sayfasına göre GRE/GMAT zorunlu değil ama şiddetle öneriliyor (ETS kodu 7276); yalnızca Quant bölümü isteniyor, üst %20–25 güçlü kanıt sayılıyor (Verbal ve AW beklenmiyor). Puan son tarihte 4 yıldan eski olmamalı."
         },
         "documents": [
           "İki gizli değerlendirme mektubu (en az biri profesörden, doğrudan değerlendirenden)",

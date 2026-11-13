@@ -47,10 +47,10 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Neden: bilgi yalnızca İnşaat Mühendisliği bölümünün portal rehberinden ("HZB yoksa MZB yükle"); portal açılmadı.
   - Şu an: Soru-Cevap `karlsruhe-belge-gecerlilik` "çıkarsa yüklersin" diyor.
   - Nereden: portal açılınca (1 Aralık 2026).
-- [ ] **Frankfurt UAS M.Eng. Information Technology: GNO, AKTS ve belge listesi**
-  - Neden: başvuru tarihleri ve İngilizce şartı 13 Kasım 2026'da resmi sayfalardan doğrulandı; ancak Frankfurt UAS'ın web sitesi taşınması nedeniyle ders programları (hedef 16 Kasım 2026) ve FB2 sınav yönetmelikleri (Aralık 2026'ya kadar) henüz çevrimdışı ("Stand 29.10.2026 noch nicht verfügbar").
-  - Şu an: `frankfurt-uas.json` → `information-technology.unverified` (`gpa`, `ects`, `documents`).
-  - Nereden: `frankfurt-university.de` → FB2 Prüfungsordnungen und Satzungen / Studiengänge sayfaları.
+- [ ] **Frankfurt UAS M.Eng. Information Technology ve M.Sc. General Informatics: yeniden yapım süreci**
+  - Neden: başvuru tarihleri ve Information Technology İngilizce şartı 13 Kasım 2026'da resmi sayfalardan doğrulandı; ancak Frankfurt UAS'ın web sitesi kademeli yeniden yapım sürecinde ("schrittweise bis zum Dezember 2026") olduğu için ders programları (hedef 16 Kasım 2026), FB2 sınav yönetmelikleri ("Stand 29.10.2026 noch nicht verfügbar") ve General Informatics için eski `englischnachweise-fuer-masterstudiengaenge` sayfası (HTTP 404) Aralık 2026'ya kadar çevrimdışı/güncelleniyor.
+  - Şu an: `frankfurt-uas.json` → `information-technology.unverified` (`gpa`, `ects`, `documents`) ve `general-informatics` İngilizce kanıt kuralı.
+  - Nereden: `frankfurt-university.de` → FB2 Prüfungsordnungen und Satzungen / Studiengänge ve güncel Master dil şartı sayfaları.
 
 ## Tarih bekleyenler: İtalya, Erasmus Mundus ve genel tahminler
 

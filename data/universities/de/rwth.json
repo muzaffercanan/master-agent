@@ -117,7 +117,10 @@
           "note": "AB/AEA vatandaşı olmayan ve lise diplomasını Almanya'da almamış adaylar için zorunlu: Quantitative 75. yüzdelik dilimin üstü, Verbal 15. yüzdelik dilimin üstü, Analytical Writing en az 3.5. Sonuç başvuruyla birlikte, son günden önce yüklenmeli; sonradan kabul edilmiyor. ETS kodu 8504. ETS'nin 2026-27 yüzdelik tablosuna (Temmuz 2022 – Haziran 2025 sınavları) göre Quant 167 tam 75. yüzdelik, 168 = 80.; 'üstü' şartı için güvenli hedef 168. Verbal 143 = 16. yüzdelik, 142 = 14.; yani en az 143. Yüzdelikler her yıl yeniden hesaplanıyor, eşik puanı kayabilir."
         },
         "english": {
-          "note": "İngilizce B2."
+          "ielts": 6,
+          "toefl": 90,
+          "moiAccepted": false,
+          "note": "İngilizce B2 (§ 3 Abs. 9 ÜPO, RWTH dil şartları belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; MyBest ve IELTS General kabul edilmiyor. Dipnot 3 uyarınca İngilizce bitirme tezi veya seminer çalışması sınav kurulu incelemesiyle yeterli sayılabilir (genel MOI belgesi değil); dil belgesi kayıtta istenir."
         },
         "otherLanguage": "Almanca C1 zorunlu: zorunlu dersler ve birçok uygulama alanı yalnızca Almanca.",
         "ects": {
@@ -198,7 +201,8 @@
         "english": {
           "ielts": 6,
           "toefl": 90,
-          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor. Bu program için MOI açıkça kabul edilmiyor."
+          "moiAccepted": false,
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Data Science SSS'si genel MOI belgesini açıkça reddediyor (resmi belgedeki Dipnot 3 yalnızca İngilizce bitirme tezi/seminer çalışmasının sınav kurulunca incelenebileceğini yazar; dil belgesi kayıtta istenir)."
         },
         "ects": {
           "areas": [],
@@ -274,16 +278,22 @@
         "english": {
           "ielts": 6,
           "toefl": 90,
-          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
+          "moiAccepted": false,
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir."
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor (zorunlu değil)."
         },
         "ects": {
           "areas": [],
-          "note": "RWTH Informatik lisansındaki şu derslerin içerik eşleşmesi aranıyor: Matematik (Calculus, Ayrık Yapılar, Lineer Cebir, Olasılık), Pratik Bilgisayar (Programlama, Veri Yapıları ve Algoritmalar, Veritabanları, Yazılım Müh., Machine Learning'e giriş), Teknik Bilgisayar (Bilgisayar Mimarisi, İşletim Sistemleri, Veri İletişimi ve Güvenlik, BT Güvenliği), Teorik (Otomata ve Biçimsel Diller, Hesaplanabilirlik ve Karmaşıklık, Matematiksel Mantık). Küçük eksikler kabul edilebilir; kararı sınav kurulu verir. Başvuruya her dersin hangi şarta karşılık geldiğini gösteren bir kapak sayfası eklenmesi isteniyor."
+          "note": "RWTH Informatik lisansındaki şu derslerin içerik eşleşmesi aranıyor: Matematik (Calculus, Ayrık Yapılar, Lineer Cebir, Olasılık), Pratik Bilgisayar (Programlama, Veri Yapıları ve Algoritmalar, Veritabanları, Yazılım Müh., Machine Learning'e giriş), Teknik Bilgisayar (Bilgisayar Mimarisi, İşletim Sistemleri, Veri İletişimi ve Güvenlik, BT Güvenliği), Teorik (Otomata ve Biçimsel Diller, Hesaplanabilirlik ve Karmaşıklık, Matematiksel Mantık). Küçük eksikler kabul edilebilir; kararı sınav kurulu verir. Modül tanımları belgesinin önüne program sayfasındaki kapak sayfası (cover page) doldurulup eklenmeli."
         },
-        "portal": "RWTHonline (International Office)"
+        "portal": "RWTHonline (International Office)",
+        "documents": [
+          "GRE General Test belgesi (son günden önce RWTHonline'a yüklenmeli; ETS 8504 isteğe bağlı)",
+          "Lisans diploması ve transkript (Almanca veya İngilizce)",
+          "Aranabilir PDF modül tanımları + önünde doldurulmuş SSE kapak sayfası (cover page)"
+        ]
       },
       "notes": "Açık kabul (NC yok). En az 12 CP teorik bilgisayar ve 24 CP yazılım geliştirme yöntemleri dersi alınıyor.",
       "scholarships": [],
@@ -349,16 +359,22 @@
         "english": {
           "ielts": 6,
           "toefl": 90,
-          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. Bu programın satırı belgedeki tablo düzeni yüzünden okunamadı; İngilizce programlar için genel kural olan § 3 Abs. 9 varsayıldı, programa sor. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
+          "moiAccepted": false,
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir."
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor."
         },
         "ects": {
           "areas": [],
-          "note": "RWTH Informatik lisansındaki şu derslerin içerik eşleşmesi aranıyor: Matematik (Calculus, Ayrık Yapılar, Lineer Cebir, Olasılık), Pratik Bilgisayar (Programlama, Veri Yapıları ve Algoritmalar, Veritabanları, Yazılım Müh., Machine Learning'e giriş), Teknik Bilgisayar (Bilgisayar Mimarisi, İşletim Sistemleri, Veri İletişimi ve Güvenlik, BT Güvenliği), Teorik (Otomata ve Biçimsel Diller, Hesaplanabilirlik ve Karmaşıklık, Matematiksel Mantık). Küçük eksikler kabul edilebilir; kararı sınav kurulu verir. Başvuruya her dersin hangi şarta karşılık geldiğini gösteren bir kapak sayfası eklenmesi isteniyor."
+          "note": "RWTH Informatik lisansındaki şu derslerin içerik eşleşmesi aranıyor: Matematik (Calculus, Ayrık Yapılar, Lineer Cebir, Olasılık), Pratik Bilgisayar (Programlama, Veri Yapıları ve Algoritmalar, Veritabanları, Yazılım Müh.), Teknik Bilgisayar (Bilgisayar Mimarisi, İşletim Sistemleri, Veri İletişimi ve Güvenlik), Teorik (Otomata ve Biçimsel Diller, Hesaplanabilirlik ve Karmaşıklık, Matematiksel Mantık) — SSE/HCIS'ten farklı olarak ML ve BT güvenliği şartı yok. Küçük eksikler kabul edilebilir; kararı sınav kurulu verir. Modül tanımları belgesinin önüne eşleşmeyi ve sayfa numaralarını gösteren kendi hazırladığın bir kapak sayfası eklenmeli."
         },
-        "portal": "RWTHonline (International Office)"
+        "portal": "RWTHonline (International Office)",
+        "documents": [
+          "GRE General Test belgesi (son günden önce RWTHonline'a yüklenmeli; ETS 8504 isteğe bağlı)",
+          "Lisans diploması ve transkript (Almanca veya İngilizce)",
+          "Aranabilir PDF modül tanımları + önünde eşleşmeyi ve sayfa numaralarını gösteren kapak sayfası (cover sheet)"
+        ]
       },
       "notes": "Grafik, insan-bilgisayar etkileşimi, multimedya.",
       "scholarships": [],
@@ -421,7 +437,8 @@
         "english": {
           "ielts": 6,
           "toefl": 90,
-          "note": "B2 düzeyi. RWTH dil şartları belgesi (§ 3 Abs. 9 ÜPO, 5 Kasım 2026): TOEFL iBT en az 90 veya yeni ölçekte 4,5; IELTS en az 6,0; Cambridge B2 First (en az B), C1 Advanced, C2; PTE Academic 60; UNIcert II. Bölüm (okuma, dinleme, yazma, konuşma) alt sınırı yok. TOEFL MyBest kabul edilmiyor; asgari puan tek bir sınavda alınmış olmalı. IELTS General kabul edilmez. Bu programın satırı belgedeki tablo düzeni yüzünden okunamadı; İngilizce programlar için genel kural olan § 3 Abs. 9 varsayıldı, programa sor. MOI (İngilizce eğitim belgesi) genelde kabul edilmez. Dil belgesi başvuruda değil kayıtta isteniyor."
+          "moiAccepted": false,
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir."
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor."
@@ -457,9 +474,14 @@
               ]
             }
           ],
-          "note": "DAAD kaydına göre 22 CP'den fazla eksik varsa kabul yok. Alt kırılım: programlama 8, veri yapıları 8, veritabanı 6, ML ve veri bilimine giriş 6, yazılım teknolojisi 6; işletim sistemleri 6, BT güvenliği 4, veri iletişimi 6; biçimsel sistemler, hesaplanabilirlik, mantık 6'şar; ayrık yapılar 6, analiz 8, lineer cebir 6, olasılık 6."
+          "note": "DAAD kaydına göre 22 CP'den fazla eksik varsa kabul yok. Alt kırılım: programlama 8, veri yapıları 8, veritabanı 6, ML ve veri bilimine giriş 6, yazılım teknolojisi 6; işletim sistemleri 6, BT güvenliği 4, veri iletişimi 6; biçimsel sistemler, hesaplanabilirlik, mantık 6'şar; ayrık yapılar 6, analiz 8, lineer cebir 6, olasılık 6. Resmi başvuru sayfası ayrıca modül tanımları belgesinin önüne eşleşmeyi ve sayfa numaralarını gösteren bir kapak sayfası eklenmesini istiyor."
         },
-        "portal": "RWTHonline (International Office)"
+        "portal": "RWTHonline (International Office)",
+        "documents": [
+          "GRE General Test belgesi (son günden önce RWTHonline'a yüklenmeli; ETS 8504 isteğe bağlı)",
+          "Lisans diploması ve transkript (Almanca veya İngilizce)",
+          "Aranabilir PDF modül tanımları + önünde eşleşmeyi ve sayfa numaralarını gösteren kapak sayfası (cover sheet)"
+        ]
       },
       "notes": "YZ/ML, insan merkezli etkileşimli teknolojiler ve toplumsal etki blokları.",
       "scholarships": [],

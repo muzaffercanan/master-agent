@@ -228,13 +228,20 @@
       ],
       "requirements": {
         "english": {
-          "note": "B2."
+          "ielts": 6,
+          "toefl": 80,
+          "moiAccepted": false,
+          "note": "B2 (CMS Kabul Sayfası): TOEFL iBT ≥ 80 (yeni ölçek ≥ 4,5), IELTS ≥ 6,0, Cambridge B2, PTE Academic ≥ 60, UNIcert II. MOI muafiyeti yalnızca AB, BK, İrlanda, Norveç, İsviçre, Avustralya, Yeni Zelanda, Kanada (Quebec/NB hariç), ABD, Hong Kong ve Singapur lisansları için geçerli; Türkiye diplomasında kabul edilmiyor."
+        },
+        "gre": {
+          "policy": "optional",
+          "note": "CMS için GRE isteğe bağlıdır; sunulursa olumlu değerlendirilir."
         },
         "ects": {
           "areas": [],
           "note": "Bilgi teknolojisi, matematik, doğa bilimleri, iktisat veya mühendislik lisansı ve bilgisayarlı modellemede özel yetkinlik; yetenek değerlendirmesi yönetmeliğine göre (ayrıntıya bakılmadı)."
         },
-        "portal": "uni-assist (yabancı lise diploması) + fakültenin yetenek değerlendirmesi portalı (iki ayrı başvuru, aynı e-posta)"
+        "portal": "1. adım CMS portalı (1 Nisan'da açılır) + 2. adım uni-assist (aynı e-posta)"
       },
       "notes": "Veriden model öğrenme (veri bilimi, ML, çıkarım) ve simülasyon; yedi uygulama izinden biri seçiliyor. Fakültenin eski İngilizce Computational Logic ve Distributed Systems Engineering programları kapanıyor. Geç geliş (WS 2026/27 karşılama sunumu): vize gecikirse 31 Ekim'e kadar gelinebiliyor; sonrası için başlangıç iki dönem (bir yıl) erteleniyor ve yeniden başvuru gerekiyor.",
       "scholarships": [],

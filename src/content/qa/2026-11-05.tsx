@@ -31,7 +31,7 @@ export const QA_2026_11_05: QaEntry[] = [
     asked: "2026-11-05",
     checked: "2026-11-05",
     short:
-      "Var, ama azınlıkta. Almanya'da TU Dresden CS (TOEFL her bölüm ≥ 20, yeni ölçekte ≥ 4; IELTS her bölüm ≥ 6) ve KIT (IELTS'te hiçbir bölüm 5,5'in altında olmamalı) resmi sayfada bölüm şartı koyuyor; JKU ve TU Braunschweig'da da var ama yalnızca özetten okundu. Türkiye'de Bilkent (IELTS her bölüm ≥ 5,5) ve Boğaziçi (yazma bölümü) koyuyor. Erasmus Mundus'ta yedi programda bölüm şartı var. RWTH, TU Berlin, Bonn, Saarland, Tübingen, TU Wien ve Heidelberg yalnızca toplam puana bakıyor. Hedefin TOEFL'da genel 5,0 ve her bölüm en az 4,5, IELTS'te genel 7,0 ve her bölüm en az 6,5 olursa bulduğum bütün bölüm şartlarını geçersin.",
+      "Var, ama azınlıkta. Almanya'da TU Dresden CS (TOEFL her bölüm ≥ 20, yeni ölçekte ≥ 4; IELTS her bölüm ≥ 6), KIT (IELTS hiçbir bölüm 5,5'in altında değil) ve TH Deggendorf AI & DS (IELTS her bölüm 5,5–6,5; TOEFL'da bölüm şartı yok) alt sınır koyuyor; JKU'da da var ama özetten okundu. TU Braunschweig DS'nin Ağustos 2024 yönetmeliğinde bölüm şartı yok (24/22/25/24 yalnızca DAAD kaydındaydı). Türkiye'de Bilkent (IELTS her bölüm ≥ 5,5) ve Boğaziçi (yazma bölümü), Erasmus Mundus'ta yedi program bölüm şartı koyuyor. RWTH, TU Berlin, Bonn, Saarland, Tübingen, TU Wien ve Heidelberg yalnızca toplam puana bakıyor.",
     body: () => (
       <>
         <h3>Bölüm başına alt sınır koyanlar</h3>
@@ -61,10 +61,10 @@ export const QA_2026_11_05: QaEntry[] = [
                 <td><Src k="ozet" /></td>
               </tr>
               <tr>
-                <td><P k="tu-braunschweig/data-science">TU Braunschweig DS</P></td>
-                <td className="num">95: okuma 24, dinleme 22, konuşma 25, yazma 24</td>
-                <td className="num">6,5</td>
-                <td><Src k="ozet" /></td>
+                <td><P k="th-deggendorf/artificial-intelligence-and-data-science">TH Deggendorf AI &amp; DS</P></td>
+                <td className="num">72–94, bölüm şartı yok</td>
+                <td className="num">her bölüm 5,5–6,5 (Academic veya General)</td>
+                <td><Src k="resmi" /></td>
               </tr>
               <tr className="qa-group"><td colSpan={4}>Türkiye</td></tr>
               <tr>
@@ -103,50 +103,56 @@ export const QA_2026_11_05: QaEntry[] = [
           <table className="qa-table">
             <thead><tr><th>Program</th><th>TOEFL iBT</th><th>IELTS</th><th>Dikkat</th><th>Kaynak</th></tr></thead>
             <tbody>
-              <tr><td><P k="rwth/data-science">RWTH</P> (DS, SSE, MI, HCIS)</td><td className="num">90 / 4,5</td><td className="num">6,0</td><td>MyBest kabul edilmiyor; puan tek sınavda alınmış olmalı.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="rwth/data-science">RWTH</P> (CS, DS, SSE, MI, HCIS)</td><td className="num">90 / 4,5</td><td className="num">6,0</td><td>MyBest kabul edilmiyor; puan tek sınavda alınmış olmalı.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="tu-braunschweig/data-science">TU Braunschweig DS</P></td><td className="num">95</td><td className="num">6,5</td><td>Ağustos 2024 yönetmeliği § 2(3) bölüm barajı koymuyor (24/22/25/24 yalnızca DAAD kaydındaydı); 3 yıl geçerli.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tu-berlin/computer-science">TU Berlin CS</P>, <P k="tu-berlin/information-systems-management">ISM</P></td><td className="num">86 ("Test Date Score") / 4,5</td><td className="num">6,5</td><td>MyBest kabul edilmiyor; Home Edition kabul.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="bonn/computer-science">Bonn</P> (CS, AI, Cyber Security)</td><td className="num">95 / 5,0</td><td className="num">7,0</td><td>Avrupa dışında okuyanlara; İngilizce eğitim yazısı yetmiyor.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><P k="saarland/computer-science">Saarland CS</P></td><td className="num">95 / 5</td><td className="num">7,0</td><td>Home Edition ve süresi dolmuş sınavlar da kabul.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="saarland/computer-science">Saarland CS</P></td><td className="num">95 / 5–6</td><td className="num">7,0</td><td>Home Edition ve süresi dolmuş sınavlar da kabul.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tuebingen/machine-learning">Tübingen ML</P></td><td className="num">100 / 5,0</td><td className="num">7,0</td><td>"İstisna yok"; şart yoksa başvuru incelenmeden reddediliyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="fu-berlin/data-science">FU Berlin DS</P></td><td className="num">95 / 5</td><td className="num">7,0</td><td>C1; İngilizce lisans yazısı da kabul.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="passau/computer-science">Passau CS</P> · <P k="tu-dresden/computational-modeling-and-simulation">TU Dresden CMS</P></td><td className="num">72–94 (4–4,5) · 80 / 4,5</td><td className="num">6,0–6,5 · 6,0</td><td>Passau MOI kabul ediyor; Dresden CMS Türkiye için MOI kabul etmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P> · <P k="rptu/actuarial-and-financial-mathematics">RPTU AFM</P> · <P k="tum/mathematics-in-data-science">TUM MMDS/MathFinance</P></td><td className="num">93 · 80 · 88</td><td className="num">7,0 · 6,0 · 6,5</td><td>Üçünde de İngilizce lisans / modül yolu açık.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tuwien/data-science">TU Wien</P></td><td className="num">87 / 4,5</td><td className="num">6,5</td><td>Home Edition ve IELTS Academic Online kabul.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="heidelberg/scientific-computing">Heidelberg Scientific Computing</P></td><td className="num">90</td><td className="num">6,5</td><td>DAAD kaydı "her bölüm ≥ 20" diyor ama resmi sayfada yok.</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
         </div>
         <p className="small">
-          Uygulamadaki kayıtlarda bölüm şartı geçmeyen diğerleri: Mannheim, Passau, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FU Berlin, FAU IIS, Bochum, Hannover, Heidelberg DCS ve MMLDS; İtalya'da PoliMi, Padova, Sapienza, UniBo ve PoliTo; Türkiye'de Koç, Sabancı, İTÜ, Özyeğin ve Galatasaray. Bunları bu soru için yeniden açmadım.
+          Uygulamadaki kayıtlarda bölüm şartı geçmeyen diğerleri: Mannheim, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FAU IIS, Bochum, Hannover, Heidelberg DCS ve MMLDS; İtalya'da PoliMi, Padova, Sapienza, UniBo ve PoliTo; Türkiye'de Koç, Sabancı, İTÜ, Özyeğin ve Galatasaray. Bunları bu soru için yeniden açmadım.
         </p>
 
         <h3>Dikkat edilecek iki şey</h3>
         <ul>
-          <li><b>MyBest:</b> TOEFL'ın birkaç sınavın en iyi bölümlerini birleştiren "MyBest" puanını RWTH, TU Berlin ve Bilkent kabul etmiyor. CYBERSURE de farklı tarihlerin puanlarının birleştirilemeyeceğini yazıyor. Bölüm şartını tek bir sınavda tutturman gerekiyor.</li>
+          <li><b>MyBest:</b> TOEFL'ın birkaç sınavın en iyi bölümlerini birleştiren "MyBest" puanını RWTH, TH Deggendorf, TU Berlin ve Bilkent kabul etmiyor. CYBERSURE de farklı tarihlerin puanlarının birleştirilemeyeceğini yazıyor. Bölüm şartını tek bir sınavda tutturman gerekiyor.</li>
           <li><b>Boğaziçi değişiyor olabilir:</b> Yabancı Diller Yüksekokulu'nun eşdeğerlik sayfası 12 Haziran 2026'dan itibaren lisans öğrencileri için TOEFL'da genel 4,5 ve her bölüm ≥ 4,5 istiyor (yazma eksikse ayrı yazma sınavıyla tamamlanabiliyor) ve Home Edition'ı kabul etmiyor. Bu sayfa lisans için; yüksek lisans ilanının yeni ölçekte ne isteyeceğini bir sonraki ilanda kontrol et.</li>
         </ul>
 
         <h3>Senin için hedef</h3>
         <ul>
-          <li><b>TOEFL:</b> yeni ölçekte genel 5,0 ve her bölüm en az 4,5. Bu, yeni ölçekte yazılmış bütün bölüm şartlarını (TU Dresden ≥ 4, JKU ≥ 4,5, CYBERSURE ≥ 4,5, EDISS ve AISS ≥ 4) ve toplamda Tübingen ile Bonn'un 5,0'ını karşılar. EMAI ve TU Braunschweig yalnızca eski ölçekte yazıyor; yeni ölçek karşılığını programa sor.</li>
-          <li><b>IELTS:</b> genel 7,0 ve her bölüm en az 6,5. EMAI ve JKU'nun "her bölüm 6,5" şartı en yükseği; TU Dresden 6,0, KIT ve Bilkent 5,5 istiyor.</li>
+          <li><b>TOEFL:</b> yeni ölçekte genel 5,0 ve her bölüm en az 4,5. Bu, yeni ölçekte yazılmış bütün bölüm şartlarını (TU Dresden ≥ 4, JKU ≥ 4,5, CYBERSURE ≥ 4,5, EDISS ve AISS ≥ 4) ve toplamda Tübingen ile Bonn'un 5,0'ını karşılar. EMAI yalnızca eski ölçekte yazıyor; yeni ölçek karşılığını programa sor.</li>
+          <li><b>IELTS:</b> genel 7,0 ve her bölüm en az 6,5. EMAI ve JKU'nun "her bölüm 6,5" şartı en yükseği; TU Dresden 6,0, KIT, TH Deggendorf ve Bilkent 5,5 istiyor.</li>
           <li>Zayıf bölümün yazma veya konuşma olacaksa, onlara ayrıca çalış: Boğaziçi, CoDaS ve CYBERSURE özellikle yazmaya bakıyor.</li>
         </ul>
       </>
     ),
     unverified: [
       "JKU: bölüm şartları (eski 88 / her bölüm 22; yeni 4,5 / konuşma ≥ 4; IELTS her bölüm 6,5) sayfa özetleyicisinden; jku.at uygulama içi tarayıcıda açılmıyor.",
-      "TU Braunschweig DS: TOEFL bölüm puanları (24/22/25/24) yalnızca DAAD kaydında; programın özel kabul yönetmeliği bulunamadı.",
       "Boğaziçi yüksek lisans: 'TOEFL 79, yazma 22; IELTS 6,5, yazma 6,5' uygulamadaki kayıttan; bulunan resmi belge 2017 tarihli. Yeni TOEFL ölçeğinde yüksek lisans için ne istendiği bilinmiyor.",
-      "RWTH Media Informatics ve HCIS: dil belgesindeki tablo düzeni yüzünden bu iki programın satırı okunamadı; İngilizce programların genel kuralı (§ 3 Abs. 9) varsayıldı.",
       "KIT, Bilkent, Pisa ve Erasmus Mundus satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı.",
-      "Mannheim, Passau, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FU Berlin, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, İtalyan ve Türk okullarının bölüm şartı olmadığı yalnızca kayıtların sessizliğinden çıkarıldı.",
-      "EMAI ve TU Braunschweig'ın eski ölçekteki bölüm şartlarının yeni ölçek karşılığı yazmıyor.",
+      "Mannheim, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, İtalyan ve Türk okullarının bölüm şartı olmadığı yalnızca kayıtların sessizliğinden çıkarıldı.",
+      "EMAI'nin eski ölçekteki bölüm şartının yeni ölçek karşılığı yazmıyor.",
     ],
     sources: [
       { label: "TU Dresden – M.Sc. Computer Science, Zugangsvoraussetzungen", url: "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission" },
+      { label: "TU Braunschweig – Data Science admission regulations (PDF)", url: "https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Fakultaeten/FK1/Data_Science/Admission_Regulations_Master_Data_Science_en_web.pdf" },
+      { label: "TH Deggendorf – Language requirements (PDF)", url: "https://www.th-deg.de/Studieninteressierte/Bewerbung/language_requirements_German-English_DEG.pdf" },
       { label: "RWTH – Language Requirements (sayfa ve PDF)", url: "https://www.rwth-aachen.de/cms/root/Studium/Vor-dem-Studium/Zugangsvoraussetzungen/~zwyn/Sprachkenntnisse/lidx/1/" },
       { label: "TU Berlin – English proficiency, FAC IV master's programs", url: "https://www.tu.berlin/en/eecs/academics-teaching/study-offer/masters-programs/english-proficiency-fac-iv-masters-programs" },
       { label: "Bonn – Application for the Master's program", url: "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application" },
       { label: "Saarland Informatics Campus – Application Guide", url: "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/" },
       { label: "Tübingen – Machine Learning, Admission and Application", url: "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/studium/studierende/lehre-studienorganisation/studiengaenge/machine-learning/admission-and-application/" },
+      { label: "FU Berlin – Foreign language admission requirements", url: "https://www.fu-berlin.de/en/studium/bewerbung/master/konsekutive-masterstudiengaenge/sprachliche-zugangsvoraussetzungen/index.html" },
+      { label: "Passau – English as an admission requirement", url: "https://www.uni-passau.de/en/apply/requirements-for-study/english" },
       { label: "TU Wien – Competence in English", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
       { label: "Heidelberg – Scientific Computing, How to apply", url: "https://mastersc.iwr.uni-heidelberg.de/application-admission/how-to-apply" },
       { label: "Boğaziçi YADYOK – Exams Equivalent to BÜYES/BUEPT", url: "https://yadyok.bogazici.edu.tr/en/pages/exams-equivalent-to-buyesbuept-and-other-exem/2446" },

@@ -121,7 +121,7 @@
           "ielts": 6,
           "toefl": 80,
           "moiAccepted": true,
-          "note": "TOEFL 550/213/80 veya IELTS 6; önceki üniversitede derslerin İngilizce verildiğini gösteren belge de kabul (resmi program sayfası, 5 Kasım 2026)."
+          "note": "TOEFL iBT ≥ 80 (213 CBT / 550 PBT) veya IELTS 6; 16.06.2025 tarihli PO § 2(4) ve başvuru sayfasına göre eğitimin ağırlıklı/tamamen İngilizce yürütüldüğünü gösteren belge de kabul edilir."
         },
         "ects": {
           "areas": [
@@ -155,8 +155,8 @@
         "uniAssist": {
           "mode": "no",
           "status": "kesin",
-          "note": "Program sayfası: başvuru eksiksiz PDF olarak Matematik Graduate School'a e-postayla gönderiliyor; uni-assist geçmiyor.",
-          "source": "https://math.rptu.de/en/studium/studiengaenge/msc/fvm"
+          "note": "Resmi application-master sayfası ve 16.06.2025 tarihli PO (§ 2): başvuru formu, belgeler ve iadesiz 60 € başvuru ücreti doğrudan Matematik Bölümü / Graduate School'a (gradschool@math.rptu.de) iletiliyor; uni-assist geçmiyor.",
+          "source": "https://math.rptu.de/en/studies/study-programmes/msc/application-master"
         },
         "otherLanguage": "Başvuruda Almanca gerekmez, ama uluslararası öğrenciler ilk akademik yıl içinde bir Almanca sınavını geçmek zorunda (Ağustos ve Mart'ta kurs var).",
         "portal": "E-posta: gradschool@math.rptu.de (tek PDF, 5 MB altı); 60 € ücret önceden"

@@ -365,6 +365,16 @@
         }
       ],
       "requirements": {
+        "english": {
+          "ielts": 6.5,
+          "toefl": 88,
+          "moiAccepted": true,
+          "note": "FPSO § 36(1): TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 ECTS ya da notlandırılmış İngilizce bitirme tezi de yeterli."
+        },
+        "gre": {
+          "policy": "no",
+          "note": "GRE (Quant ≥ 157, AW ≥ 3,5; ETS 7806 / Bölüm 5199) yalnızca Bangladeş, Çin, Hindistan, İran ve Pakistan lisansları için zorunlu; Türkiye diplomasıyla gerekmiyor."
+        },
         "interview": "İki aşamalı yetenek değerlendirmesi (Eignungsverfahren): 1. aşamada not, müfredat eşleşmesi ve yazılı belgeler (deneme, niyet mektubu) puanlanır; sınırdaki adaylar 2. aşamada mülakata çağrılır.",
         "documents": [
           "uni-assist VPD",
@@ -377,7 +387,7 @@
           "CV"
         ],
         "portal": "TUMonline (+ uni-assist VPD)",
-        "note": "Matematik bölümünün programı; istatistik, optimizasyon ve ML'nin matematiği. Yetenek değerlendirmesi matematik derslerine bakar; CS lisansıyla uygunluk transkriptteki matematik yüküne bağlı (yönetmelik ayrıntısına bakılmadı)."
+        "note": "Matematik bölümünün programı; istatistik, optimizasyon ve ML'nin matematiği. FPSO § 36 ve Ek 2 Tablo B: yan dalı matematik olan bilgisayar bilimi lisansı da kabul; ancak 39 kredi Matematik + 30 kredi Bilgisayar temelinden 14 veya fazla kredi eksikse 1. aşamada elenir."
       },
       "costs": {
         "tuition": {
@@ -457,6 +467,12 @@
         }
       ],
       "requirements": {
+        "english": {
+          "ielts": 6.5,
+          "toefl": 88,
+          "moiAccepted": true,
+          "note": "FPSO § 36 Nr. 2: TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 Credits ya da İngilizce yazılmış bitirme tezi de yeterli."
+        },
         "interview": "İki aşamalı yetenek değerlendirmesi (Eignungsverfahren): 1. aşamada not, müfredat eşleşmesi ve yazılı belgeler (deneme, niyet mektubu) puanlanır; sınırdaki adaylar 2. aşamada mülakata çağrılır.",
         "documents": [
           "uni-assist VPD",
@@ -468,7 +484,7 @@
           "İngilizce belgesi"
         ],
         "portal": "TUMonline (+ uni-assist VPD)",
-        "note": "Stokastik analiz temelli; güçlü olasılık ve analiz altyapısı bekleniyor. CS lisansıyla uygunluk matematik kredisine bağlı (yönetmelik ayrıntısına bakılmadı)."
+        "note": "Stokastik analiz temelli; FPSO § 36 ve Ek 2 (Checkliste_FAS): Matematik veya denk matematik tabanlı lisans şart (işletme ağırlıklı dereceler değil). 1. aşamada (120 puan, ≥ 70 direkt kabul) 18 ECTS Aufbau Mathematik + 18 ECTS Aufbau Stochastik = 36 kredi aranır; eksik her kredi 70 üzerinden 3 puan düşürür, MA2409 Probability Theory (9 ECTS) eksiği zorunlu telafi olur."
       },
       "costs": {
         "tuition": {

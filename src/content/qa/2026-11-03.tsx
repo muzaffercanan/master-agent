@@ -69,15 +69,16 @@ export const QA_2026_11_03: QaEntry[] = [
                 <td className="num">≈ 168</td><td className="num">≈ 143</td><td>Şart yok</td><td><Src k="resmi" /></td>
               </tr>
               <tr className="qa-group"><td colSpan={6}>Almanya: Türk lisansıyla gerekmeyenler</td></tr>
-              <tr><td><P k="kit/computer-science">KIT CS</P></td><td>{no}. Lizbon Sözleşmesi ülkelerinden lisans muaf; diğerlerine Quant 164, Verbal 151, AW 4.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="saarland/computer-science">Saarland CS</P>, <P k="fau/artificial-intelligence">FAU AI</P></td><td>{no}. Saarland AEA dışından diplomaya, FAU Lizbon Sözleşmesi dışındaki ülkelerin vatandaşlarına istiyor; Türkiye ikisine de dahil.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="kit/computer-science">KIT CS</P></td><td>{no}. Lizbon Sözleşmesi ülkelerinden lisans muaf; diğerlerine Quant 164, Verbal 151, AW 4.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="saarland/computer-science">Saarland CS</P></td><td>{no}. AEA (EHEA), İsviçre veya BK dışından diplomaya GRE veya GATE istiyor; Türkiye AEA üyesi.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="fau/artificial-intelligence">FAU AI</P></td><td>{no}. Kayıtta Lizbon Sözleşmesi dışındaki ülke vatandaşlarından isteniyor (sayfa Anubis korumalı).</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="kayit" /></td></tr>
               <tr className="qa-group"><td colSpan={6}>Almanya: önerilen veya isteğe bağlı</td></tr>
-              <tr><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P></td><td>Şiddetle öneriliyor. Quant'ta üst %20–25 tek başına güçlü kanıt sayılıyor (tabloya göre yaklaşık 167–168).</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="tu-dresden/computer-science">TU Dresden CS</P></td><td>AB/AEA dışı lisanslara şiddetle öneriliyor.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="freiburg/computer-science">Freiburg CS</P></td><td>İsteğe bağlı. Sayfa "üç bölüm de önemli" diyor; düşük Verbal'ı göndermemek daha iyi olabilir.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="tuebingen/machine-learning">Tübingen ML</P></td><td>İstenmiyor; ek belge olarak yüklenebilir.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P></td><td>Zorunlu değil, şiddetle öneriliyor. Quant'ta üst %20–25 tek başına güçlü kanıt (ETS kodu 7276); Verbal ve AW beklenmiyor.</td><td colSpan={3}>Eşik yok</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="tu-dresden/computer-science">TU Dresden CS</P></td><td>AB/AEA dışı lisanslara şiddetle öneriliyor (CMS için de isteğe bağlı ve olumlu değerlendiriliyor).</td><td colSpan={3}>Eşik yok</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="freiburg/computer-science">Freiburg CS</P></td><td>İsteğe bağlı. Resmi başvuru sayfası "üç bölüm de önemli" diyor; düşük Verbal'ı göndermemek daha iyi olabilir.</td><td colSpan={3}>Eşik yok</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="tuebingen/machine-learning">Tübingen ML</P></td><td>İstenmiyor; ek belge olarak yüklenebilir.</td><td colSpan={3}>Eşik yok</td><td><Src k="resmi" /></td></tr>
               <tr className="qa-group"><td colSpan={6}>Erasmus Mundus</td></tr>
-              <tr><td><Em id="emecs">EMECS</Em>, <Em id="cybersure">CYBERSURE</Em></td><td>EMECS öneriyor, CYBERSURE "varsa" yüklenmesini istiyor. Diğer programların kayıtlarında GRE istenmiyor.</td><td colSpan={3}>Eşik yok</td><td><Src k="kayit" /></td></tr>
+              <tr><td><Em id="emecs">EMECS</Em>, <Em id="cybersure">CYBERSURE</Em></td><td>EMECS öneriyor (2025 ve 2026'da alım yok; ETS 7143), CYBERSURE "varsa" GRE/GMAT yüklenmesini istiyor. Diğer programların kayıtlarında GRE istenmiyor.</td><td colSpan={3}>Eşik yok</td><td><Src k="resmi" /></td></tr>
               <tr className="qa-group"><td colSpan={6}>Türkiye: ALES yerine GRE (yalnızca Quant)</td></tr>
               <tr><td><P k="boun/bilgisayar-muhendisligi">Boğaziçi Bilgisayar Müh.</P>, <P k="sabanci/bilgisayar-bilimi-ve-muhendisligi">Sabancı</P>, <P k="gsu/bilgisayar-muhendisligi">Galatasaray</P></td><td>{yes}, ALES yerine.</td><td className="num">≥ 153</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
               <tr><td><P k="koc/bilgisayar-bilimi-ve-muhendisligi">Koç</P></td><td>{yes}, ALES yerine.</td><td className="num">155–156</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
@@ -130,16 +131,23 @@ export const QA_2026_11_03: QaEntry[] = [
       "ÖSYM/YÖK'ün resmi GRE–ALES eşdeğerlik tablosu bulunamadı. Bilgisayar mühendisliği (ALES SAY) için yalnızca Quant'ın kullanıldığı okul sayfalarından çıkarıldı.",
       "Verbal'ı boş bırakılmış (NS) bir raporu Türk okullarının kabul edip etmediği kontrol edilmedi.",
       "RWTH'nin yüzdeliği hangi ETS tablosuna göre okuduğu (sınav günündeki rapor mu, başvuru tarihindeki güncel tablo mu) sayfada yazmıyor. 168 ve 143, 2026-27 tablosundan benim hesabım.",
-      "KIT, Saarland, FAU, Goethe, TU Dresden, Freiburg, Tübingen, EMECS ve CYBERSURE satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı. Goethe'nin 'üst %20–25' ifadesinin 167–168'e karşılığı benim hesabım.",
+      "FAU AI sayfası Anubis PoW bot koruması arkasında olduğundan bu oturumda açılamadı; satır mevcut kayıttan. Goethe'nin 'üst %20–25' ifadesinin ETS 2026-27 tablosunda ~167–168'e karşılığı benim karşılaştırmam.",
     ],
     sources: [
       { label: "Mannheim – Mannheim Master in Data Science, admission requirements", url: "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-data-science/" },
       { label: "Mannheim Data Science – Auswahlsatzung 01-2025 (PDF)", url: "https://www.uni-mannheim.de/media/Einrichtungen/Dezernat_VI/Rektoratsnachrichten/2025/01-2025_vom_09._Januar_2025.pdf" },
+      { label: "RWTH – GRE Requirements (PDF)", url: "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaacuuhvtx" },
       { label: "RWTH – Data Science, Application for Admission", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/master-data-science/application-for-admission/" },
       { label: "RWTH – Informatik M.Sc., Start ins Studium", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/informatik/start-ins-studium/" },
       { label: "RWTH – Software Systems Engineering, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/sse/application-for-admission/" },
       { label: "RWTH – Media Informatics, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/media-informatics/application-for-admission/" },
       { label: "RWTH – HCIS, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/master-hcis/hcis-application-for-admission/" },
+      { label: "KIT – Master Computer Science", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "Saarland Informatics Campus – Application Guide", url: "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/" },
+      { label: "Goethe GSEFM – Admission requirements", url: "https://www.gsefm.eu/applicants/requirements-and-deadlines.html" },
+      { label: "TU Dresden – M.Sc. Computer Science admission", url: "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en" },
+      { label: "Freiburg – M.Sc. Computer Science", url: "https://www.tf.uni-freiburg.de/en/study-programs/computer-science/m-sc-computer-science" },
+      { label: "Tübingen – Machine Learning admission", url: "https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/studium/studierende/lehre-studienorganisation/studiengaenge/machine-learning/admission-and-application/" },
       { label: "ETS – GRE General Test Structure", url: "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html" },
       { label: "ETS – Understanding Your GRE Scores", url: "https://www.ets.org/gre/test-takers/general-test/scores/understand-scores.html" },
       { label: "ETS – GRE General Test Interpretive Data, Table 1A–1C (PDF)", url: "https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-guide-table-1a.pdf" },
