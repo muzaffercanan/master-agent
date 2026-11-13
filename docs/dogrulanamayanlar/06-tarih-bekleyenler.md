@@ -40,8 +40,8 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Şu an: `heidelberg.json` → `mathematics-of-machine-learning-and-data-science.intakes`.
   - Nereden: MMLDS program sayfası.
 - [ ] **KIT başvuru portalındaki yükleme alanları**
-  - Neden: portal 1 Aralık 2026'da açılıyor. Liste KIT'in genel başvuru sayfası ve SSS'sinden.
-  - Şu an: Soru-Cevap `karlsruhe-belgeler` belge tablosu genel sayfalara dayanıyor.
+  - Neden: portal 1 Aralık 2026'da açılıyor; 2026 yönetmelikleri (2026-AB-046 ve 2026-AB-039) doğrulansa da canlı portaldaki yükleme alanlarının kendisi açılmadan görülmedi.
+  - Şu an: Soru-Cevap `karlsruhe-belgeler` canlı portal açılışını bekliyor.
   - Nereden: portal açılınca (1 Aralık 2026) yükleme adımları.
 - [ ] **KIT: portalın lise belgesini (HZB) yüksek lisansta zorunlu tutup tutmadığı**
   - Neden: bilgi yalnızca İnşaat Mühendisliği bölümünün portal rehberinden ("HZB yoksa MZB yükle"); portal açılmadı.

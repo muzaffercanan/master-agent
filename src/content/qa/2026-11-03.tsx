@@ -69,7 +69,7 @@ export const QA_2026_11_03: QaEntry[] = [
                 <td className="num">≈ 168</td><td className="num">≈ 143</td><td>Şart yok</td><td><Src k="resmi" /></td>
               </tr>
               <tr className="qa-group"><td colSpan={6}>Almanya: Türk lisansıyla gerekmeyenler</td></tr>
-              <tr><td><P k="kit/computer-science">KIT CS</P></td><td>{no}. Lizbon Sözleşmesi ülkelerinden lisans muaf; diğerlerine Quant 164, Verbal 151, AW 4.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="kit/computer-science">KIT CS</P></td><td>{no}. 2026-AB-046 § 5 Abs. 1 Nr. 2 ile Lizbon Sözleşmesi/AEA muaf; KIT 01.05.2026 GRE PDF'i Türkiye'yi (<i>Turkey / Türkei</i>) açıkça sayıyor (diğerlerine Quant 164, Verbal 151, AW 4).</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="saarland/computer-science">Saarland CS</P></td><td>{no}. AEA (EHEA), İsviçre veya BK dışından diplomaya GRE veya GATE istiyor; Türkiye AEA üyesi.</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="fau/artificial-intelligence">FAU AI</P></td><td>{no}. Kayıtta Lizbon Sözleşmesi dışındaki ülke vatandaşlarından isteniyor (sayfa Anubis korumalı).</td><td colSpan={3}>Sana uygulanmıyor</td><td><Src k="kayit" /></td></tr>
               <tr className="qa-group"><td colSpan={6}>Almanya: önerilen veya isteğe bağlı</td></tr>
@@ -143,6 +143,8 @@ export const QA_2026_11_03: QaEntry[] = [
       { label: "RWTH – Media Informatics, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/media-informatics/application-for-admission/" },
       { label: "RWTH – HCIS, Application", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/master-hcis/hcis-application-for-admission/" },
       { label: "KIT – Master Computer Science", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "KIT – CS Zugangs- und Auswahlsatzung (2026-AB-046, PDF)", url: "https://www.sle.kit.edu/downloads/AmtlicheBekanntmachungen/2026-AB-046.pdf" },
+      { label: "KIT – GRE, GATE or GMAT Requirement at KIT (01.05.2026, PDF)", url: "https://www.intl.kit.edu/download/GRE,%20GATE%20or%20GMAT%20Requirement%20at%20KIT.pdf" },
       { label: "Saarland Informatics Campus – Application Guide", url: "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/" },
       { label: "Goethe GSEFM – Admission requirements", url: "https://www.gsefm.eu/applicants/requirements-and-deadlines.html" },
       { label: "TU Dresden – M.Sc. Computer Science admission", url: "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en" },

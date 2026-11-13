@@ -203,7 +203,7 @@ export const QA_2026_11_04: QaEntry[] = [
               <tr><td><P k="lmu/statistics-and-data-science">LMU Statistics and DS</P></td><td>{yes}</td><td className="num">15 Kasım / 15 Ocak</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="hannover/computer-science">Hannover CS</P>, <P k="fau/data-science">FAU Data Science</P></td><td>{yes}</td><td className="num">30 Kasım</td><td>Bulunamadı. FAU'nun başka bir programı (ACES) ertelemeyi açıkça reddediyor.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="passau/computer-science">Passau CS</P>, <P k="freiburg/computer-science">Freiburg CS</P></td><td>{yes}</td><td className="num">15 Aralık</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
-              <tr><td><P k="kit/computer-science">KIT CS</P>, <P k="kit/computational-and-data-science">KIT CDS</P></td><td>{yes}</td><td className="num">15 Ocak</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
+              <tr><td><P k="kit/computer-science">KIT CS</P>, <P k="kit/computational-and-data-science">KIT CDS</P></td><td>{yes}</td><td className="num">15 Ocak</td><td>Ertelenemiyor (KIT SSS): sonraki dönem için yeni başvuru gerekiyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tu-darmstadt/computer-science">TU Darmstadt</P> (CS, AI&amp;ML, IT Security)</td><td>{yes}</td><td className="num">15 Ocak</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="tu-berlin/computer-science">TU Berlin CS</P>, <P k="tu-berlin/information-systems-management">ISM</P></td><td>{yes}</td><td className="num">28 Şubat / 15 Ocak</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="wuerzburg/computer-science">Würzburg CS</P>, <P k="bonn/computer-science">Bonn CS</P>, <P k="bonn/cyber-security">Bonn Cyber Security</P></td><td>{maybe("Evet, ama dar")}</td><td className="num">31 Ekim / 1 Kasım</td><td>Bulunamadı. Son gün kış döneminin hemen başında; vizenin gecikeceği belli olursa hemen başvur.</td><td><Src k="yok" /></td></tr>
@@ -244,7 +244,7 @@ export const QA_2026_11_04: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Atlastaki Alman okullarının çoğu (Mannheim, Saarland, KIT, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe, Deggendorf) için yazılı bir erteleme veya geç geliş kuralı bulunamadı.",
+      "Atlastaki Alman okullarının çoğu (Mannheim, Saarland, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe, Deggendorf) için yazılı bir erteleme veya geç geliş kuralı bulunamadı.",
       "Kısmi bloke hesap ile kısmi taahhütnamenin (Verpflichtungserklärung) birleştirilip birleştirilemeyeceği resmi sayfada yazmıyor.",
       "Türkiye'deki Alman temsilciliklerinde öğrenci vizesinin ne kadar sürdüğüne dair resmi bir süre bulunamadı; üçüncü taraf kaynaklar 1–3 ay diyor.",
       "İlk dönemde izin (Urlaubssemester) alınıp alınamayacağına dair bir okul kuralı okunmadı.",
@@ -264,6 +264,7 @@ export const QA_2026_11_04: QaEntry[] = [
       { label: "Almanya'nın Türkiye temsilcilikleri – Eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
       { label: "FAU ACES – FAQ (erteleme mümkün değil)", url: "https://aces.study.fau.eu/prospective-students/faq" },
       { label: "Frankfurt UAS – Verspätete Einreise (geç geliş ve erteleme)", url: "https://www.frankfurt-university.de/internationale-zulassung/verspaetete-einreise" },
+      { label: "KIT International – FAQ (kabul erteleme yok)", url: "https://www.intl.kit.edu/istudies/7392.php" },
       { label: "TU Wien – Master's programmes, other (inter)national bachelor's degree", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree" },
       { label: "PoliMi – Application status (Request to defer your admission)", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application-status" },
       { label: "Cenova Üniversitesi – International enrolment deadlines", url: "https://unige.it/en/internazionale/iscrizioni-internazionali/scadenze" },

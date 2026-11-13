@@ -2,33 +2,6 @@
 
 Resmi üniversite sayfaları, yönetmelikler (Zulassungsordnung / Prüfungsordnung), DAAD, Berlin/belediye sayfaları ve federal kaynaklardan doğrulanabilecek Almanya maddeleri.
 
-## Parça 1: Almanya — KIT belgeleri (`karlsruhe-belgeler`)
-
-- [ ] **KIT Computer Science: mülakat davetinde "yılın en iyi %10'u" belgesi**
-  - Neden: bölümün kendi sayfası (informatik.kit.edu) davet için üçüncü kredi koşulunun yanında üniversiteden bu belgeyi istiyor; program sayfası (sle.kit.edu) yazmıyor. Seçim yönetmeliği (§5) okunmadı.
-  - Şu an: `kit.json` → `computer-science.requirements.interview` ve `ects.note` çelişkiyi anlatıyor; Soru-Cevap "güvenme" diyor.
-  - Nereden: KIT Computer Science M.Sc. seçim yönetmeliği ("selection regulations" bağlantısı) veya admissions@informatik.kit.edu.
-- [ ] **Veri Bilimi (CDS) için GRE**
-  - Neden: program sayfası GRE'yi hiç anmıyor; "gerekmez" sonucu sessizliğe dayanıyor. Seçim ve kabul yönetmeliği PDF'i okunmadı.
-  - Şu an: `kit.json` → `computational-and-data-science.requirements`'ta GRE alanı yok; Soru-Cevap "sayfada geçmiyor" diyor.
-  - Nereden: CDS zugangssatzung (kabul yönetmeliği) veya International Students Office.
-- [ ] **Referans ve niyet mektubu (CS ve CDS)**
-  - Neden: iki program sayfası da istemiyor, ama KIT'in genel sayfası "bazı programlarda" ek belge isteneceğini söylüyor; yönetmelikler okunmadı.
-  - Şu an: Soru-Cevap "program sayfalarında geçmiyor" diyor.
-  - Nereden: seçim ve kabul yönetmelikleri.
-- [ ] **Türkiye'nin Lizbon Tanıma Sözleşmesi tarafı olması (CS'de GRE muafiyeti)**
-  - Neden: program sayfası Avrupa Konseyi'nin imza listesine bağlanıyor; liste `karlsruhe-belgeler` sorusu için ayrıca açılmadı (5 Kasım'da Konstanz araştırmasında teyit edildi, burada tekrar doğrulanıp kapatılabilir).
-  - Şu an: `kit.json` → `computer-science.requirements.gre.note`.
-  - Nereden: https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=165
-- [ ] **Onaylı (noterli) kopya gerekip gerekmediği ve apostil**
-  - Neden: SSS ve başvuru sayfası "sade kopya yeterli" diyor; KIT'in belge doğrulama sayfası (sle.kit.edu/english/vorstudium/3930.php) hangi belgelerde onaylı kopya istendiğini yazmıyor. Apostil hiçbir sayfada geçmiyor.
-  - Şu an: Soru-Cevap "istenmiyor, orijinaller kayıtta" diyor.
-  - Nereden: International Students Office; kabul mektubundaki belge listesi.
-- [ ] **Kayıt belgeleri listesi (pasaport, fotoğraf, sigorta, ödeme dekontu)**
-  - Neden: KIT'in genel SSS sayfasından; sayfa eski bölümler içeriyor.
-  - Şu an: Soru-Cevap'ta "kabulden sonra" bölümü.
-  - Nereden: kabul mektubu ve KIT kayıt sayfası.
-
 ## Parça 1: Almanya — vize, iş, şehirler ve Mavi Kart
 
 - [ ] **Mavi Kart 2026 maaş sınırları (50.700 € ve 45.934,20 €)**

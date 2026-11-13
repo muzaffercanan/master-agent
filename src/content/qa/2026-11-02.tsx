@@ -163,9 +163,9 @@ export const QA_2026_11_02: QaEntry[] = [
     q: "Karlsruhe'de bilgisayar bilimleri veya veri bilimi yüksek lisansına başvurmak için hangi belgeler gerekecek?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-02",
-    checked: "2026-11-02",
+    checked: "2026-11-13",
     short:
-      "Karlsruhe'yi KIT olarak aldım. Başvuru KIT'in kendi online portalından (uni-assist yok), belgeler PDF yüklenir, noter onayı istenmiyor. Her iki program için: lisans diploması, kredili transkript, varsa Diploma Supplement, zorunlu dersler için ders içerikleri ve İngilizce kanıtı. Türk lisansıyla GRE yok; referans ve niyet mektubu program sayfalarında geçmiyor.",
+      "Karlsruhe'yi KIT olarak aldım. Başvuru KIT'in kendi online portalından (uni-assist yok); belgeler sade kopya (PDF) yüklenir, noter onayı ve apostil istenmiyor. İki program için de diploma, kredili transkript, varsa Diploma Supplement, zorunlu ders içerikleri, sınav hakkının düşmediğine dair beyan ve İngilizce kanıtı gerekiyor; CDS ayrıca doldurulmuş erişim kontrol formu (Formblatt) istiyor. Türk lisansıyla GRE yok; 2026 yönetmeliklerinde referans ve niyet mektubu zorunlu değil.",
     body: () => (
       <>
         <p className="callout">
@@ -184,13 +184,14 @@ export const QA_2026_11_02: QaEntry[] = [
               <tr><td>Transkript</td><td>Tüm dersler, içerik ve kapsam bilgisiyle (kredi veya haftalık saat), orijinal dilinde ve resmi çevirisiyle. Transkriptte not sistemi açıklaması yoksa okuldan resmi açıklama ver: en yüksek not ve mezuniyet için asgari not. Genel not belgesi alamazsan transkript yeter; KIT ortalamayı kendisi hesaplıyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td>Diploma Supplement</td><td>Okul veriyorsa ekle.</td><td><Src k="resmi" /></td></tr>
               <tr><td>Ders içerikleri</td><td>Program sayfasında sayılan zorunlu dersler için kapsamlı ders içerikleri (Modulhandbuch gibi). Komite dersleri kredi alanlarına kendisi yerleştiriyor; içerikler eşleşmeyi belirliyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>CDS erişim formu ve sınav hakkı beyanı</td><td>Yalnızca <b>Veri Bilimi (CDS)</b> için zorunlu: doldurulmuş <i>Formblatt zur Überprüfung der Zugangsvoraussetzungen</i> (2026-AB-039 § 3 Abs. 2 Nr. 2). Ayrıca her iki programda önceki sınav hakkının kesin biçimde düşmediğine dair beyan isteniyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td>İngilizce kanıtı</td><td>Aşağıda.</td><td><Src k="resmi" /></td></tr>
-              <tr><td>GRE / GATE</td><td>Bilgisayar Bilimleri: lisansı Avrupa Yükseköğretim Alanı veya Lizbon Sözleşmesi ülkelerinden alanlar muaf, Türk lisansıyla gerekmez. Veri Bilimi sayfası GRE'yi hiç anmıyor.</td><td><Src k="resmi" /></td></tr>
-              <tr><td>Referans, niyet mektubu, CV</td><td>İki program sayfasında da yok. KIT'in genel sayfası bazı programlarda niyet veya referans mektubu istendiğini söylüyor; SSS'de CV ile niyet mektubu "isteğe bağlı".</td><td><Src k="resmi" /></td></tr>
+              <tr><td>GRE / GATE</td><td><b>İki programda da gerekmiyor.</b> Bilgisayar Bilimleri (2026-AB-046 § 5 Abs. 1 Nr. 2): AEA veya Lizbon Sözleşmesi ülkelerinden mezunlar muaf; KIT'in 01.05.2026 tarihli resmi GRE/GATE/GMAT PDF'i Türkiye'yi (<i>Turkey / Türkei</i>) açıkça muaf sayıyor. Veri Bilimi (2026-AB-039 §§ 3 ve 5 ile aynı PDF): GRE, GATE veya GMAT şartı hiç yok.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Referans, niyet mektubu, CV</td><td><b>Zorunlu değil.</b> Hem CS (2026-AB-046 § 3) hem CDS (2026-AB-039 § 3) yönetmelikleri ile ZIO (§§ 4–5) zorunlu belgeleri tüketici biçimde sayıyor; ikisinde de referans veya niyet mektubu yok. KIT SSS yalnızca "(isteğe bağlı)" olarak anıyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td>Staj belgesi</td><td>Yalnızca bazı programlarda; iki sayfada da geçmiyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td>APS belgesi</td><td>Yalnızca Çin, Vietnam ve Hindistan başvurularında. Türkiye'den gerekmez.</td><td><Src k="resmi" /></td></tr>
-              <tr><td>Noter onayı, apostil</td><td>İstenmiyor: sade kopya ve çevirinin sade kopyası yeterli. Orijinaller kayıtta gösteriliyor. Apostil hiçbir sayfada geçmiyor.</td><td><Src k="resmi" /></td></tr>
-              <tr><td>Çeviri</td><td>Belge Almanca veya İngilizce değilse yeminli tercüman çevirisi; yüklenen, çevirinin taramasıdır. İngilizce düzenlenmiş belgeyi çevirmene vermen gerekmez.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Noter onayı, apostil</td><td>İstenmiyor: 2026 CS/CDS yönetmelikleri (§ 3 Abs. 2) ve SSS başvuruda yalnızca sade kopya (PDF) istiyor; asıllar kayıtta sunulabiliyor. Resmi onay merci kurallarını anlatan <i>Amtliche Beglaubigungen</i> (3930.php) yalnız onaylı kopya gereken haller için; apostil hiçbir yönetmelikte ve KIT sayfasında geçmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Çeviri</td><td>Belge Almanca veya İngilizce değilse yeminli tercüman çevirisi; yüklenen, çevirinin taramasıdır. İngilizce düzenlenmiş belgeyi çevirmene vermen gerekmez. (Not: ZIO § 4 Abs. 4 ve CDS 2026-AB-039 § 3 Abs. 2 metni Almanca çeviriden söz etse de canlı KIT SSS Almanca veya İngilizce çeviriyi açıkça kabul ediyor.)</td><td><Src k="resmi" /></td></tr>
               <tr><td>Pasaport, kimlik</td><td>Başvuru sayfalarında geçmiyor. Kayıtta pasaport ve öğrenci vizesi lazım.</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
@@ -199,10 +200,10 @@ export const QA_2026_11_02: QaEntry[] = [
         <h3>İngilizce kanıtı</h3>
         <ul>
           <li>
-            <b>Sınav gerekmeyen yol:</b> lisans, İngilizceyi <i>tek</i> öğretim ve sınav dili olarak yaptıysa ve bu <b>Diploma Supplement'ta, transkriptte veya diplomada açıkça yazıyorsa</b> ayrı sınav yok. Özyeğin'in kendi İngilizce muafiyet kuralı KIT için geçerli değil; KIT belgenin üstündeki cümleye bakıyor. Özyeğin belgelerinde böyle bir cümle olup olmadığını görmedim, kendi belgelerine bak.
+            <b>Sınav gerekmeyen yol:</b> lisans, İngilizceyi <i>tek</i> öğretim ve sınav dili olarak yaptıysa ve bu <b>Diploma Supplement'ta, transkriptte veya diplomada açıkça yazıyorsa</b> ayrı sınav yok (CDS 2026-AB-039 § 5 Abs. 1 Nr. 4 okul yönetiminin onayıyla İngilizce ortaöğretim diplomasını da ekliyor). Özyeğin'in kendi İngilizce muafiyet kuralı KIT için geçerli değil; KIT belgenin üstündeki cümleye bakıyor. Özyeğin belgelerinde böyle bir cümle olup olmadığını görmedim, kendi belgelerine bak.
           </li>
           <li>
-            <b>Sınavla:</b> IELTS en az 6,5 ve hiçbir bölüm 5,5'in altında değil; TOEFL iBT 90; Cambridge B2 First, C1, C2; UNIcert II; PTE Academic 58,5 (bölüm asgarileri sayfada); TOEIC. Sınavların süresi dolmuş sayılmıyor. İlgili ayrıntılar için <Link to="/soru-cevap?s=ielts-muafiyet">IELTS muafiyeti</Link> ve <Link to="/soru-cevap?s=toefl-mi">TOEFL mı IELTS mi</Link> cevaplarına bak.
+            <b>Sınavla:</b> IELTS en az 6,5 ve hiçbir bölüm 5,5'in altında değil; TOEFL iBT 90 (kurumsal kod <b>0683</b>); Cambridge B2 First, C1, C2; UNIcert II; PTE Academic 58,5 (bölüm asgarileri sayfada); TOEIC. Sınavların süresi dolmuş sayılmıyor. İlgili ayrıntılar için <Link to="/soru-cevap?s=ielts-muafiyet">IELTS muafiyeti</Link> ve <Link to="/soru-cevap?s=toefl-mi">TOEFL mı IELTS mi</Link> cevaplarına bak.
           </li>
           <li>
             <b>Zaman:</b> Sayfalar belgenin tercihen başvuruda, en geç kayıt süresi sonunda verilmesini istiyor. Belge başvuru gününe yetişmezse, İngilizce bildiğini geçici olarak gösterirsen kabul edilebilirsin; asıl belge kabul mektubundaki kayıt tarihine kadar gelmeli. Gerekçeli uzatma, ders dönemi başlamadan bir güne kadar.
@@ -215,7 +216,7 @@ export const QA_2026_11_02: QaEntry[] = [
             <b>Bilgisayar Bilimleri, kredi alanları.</b> Doğrudan seçime girmek için kuramsal bilgisayar bilimi 15, uygulamalı bilgisayar bilimi 30, bilgisayar mühendisliği 8 ve matematik 25 kredi lazım. Ders içeriklerin bu alanlara nasıl yerleşecek diye transkriptini önceden bölüme gönderebilirsin: sayfa, doğrudan kabul için yeterli olup olmadığını öğrenmek üzere güncel transkriptle <code>admissions@informatik.kit.edu</code> adresine yazmanı öneriyor.
           </li>
           <li>
-            <b>Mülakat yolu.</b> Bir alanda eksik varsa (diğer üçünde 15 / 20 / 6 / 20 kredi) İngilizce mülakat var. Burada iki KIT sayfası çelişiyor: program sayfası yalnızca kredi şartını yazıyor; bölümün kendi sayfası davet için ayrıca <b>üniversiteden "yılın en iyi %10'unda" belgesi</b> istiyor. GNO'n 2,75; bu belgeyi alabileceğini bilmediğim için mülakat yoluna güvenme, dört alanı doldurmaya bak.
+            <b>Mülakat yolu.</b> Bir alanda eksik varsa (diğer üçünde 15 / 20 / 6 / 20 kredi) İngilizce mülakat var. Önceden bölüm sayfasıyla program özeti çelişiyor gibi görünse de <b>28.04.2026 tarihli yeni CS yönetmeliği (2026-AB-046 § 3 Abs. 2 Nr. 4 ve § 5 Abs. 1 Nr. 3 b) bb)) şartı hukuken kesinleştirdi:</b> mülakata davet için üniversiteden mezuniyet yılının <b>en iyi %10'unda</b> olunduğunu gösteren (ıslak/elektronik imzalı veya Nitelikli Elektronik İmzalı / QES) resmi belge sunmak zorunlu. GNO'n 2,75; bu belgeyi alabileceğini bilmediğim için mülakat yoluna güvenme, dört alanı doldurmaya bak.
           </li>
           <li>
             <b>Veri Bilimi (CDS), kredi şartı.</b> Temel matematikten 20, ayrıca üç alandan birinde 40 ve diğer ikisinde 12'şer kredi (uygulamalı matematik; bilgisayar bilimi; doğa, mühendislik veya iktisat bilimi). En az 6 kredilik bitirme tezi. CS mezunu için asıl risk üçüncü alanda (doğa, mühendislik veya iktisat) 12 krediye ulaşmak. 12 krediye kadar eksik şartlı kabulle telafi edilebilir, ama hak değil, komisyon takdiri.
@@ -237,32 +238,33 @@ export const QA_2026_11_02: QaEntry[] = [
 
         <h3>Kabulden sonra, kayıtta</h3>
         <p>
-          Bunlar başvuruda değil, kabul mektubundan sonra lazım; ama baştan bil ki çeviri ve belgeler zamanında hazır olsun. Kabul mektubundaki liste bağlayıcıdır.
+          Bunlar başvuruda değil, kabul mektubundan sonra lazım; ama baştan bil ki çeviri ve belgeler zamanında hazır olsun. Canlı uluslararası kayıt sayfası (<i>12708.php</i>) ve ZIO (<i>2025-AB-060 §§ 10–11</i>) adımları netleştiriyor; kabul mektubundaki süre ve liste bağlayıcıdır:
         </p>
         <ul>
-          <li>Kabul mektubu ve doldurulmuş kayıt formu.</li>
-          <li><b>Orijinal diploma ve transkript, orijinal resmi çevirileriyle.</b> KIT'in SSS'sine göre bunlar olmadan kayıt yapılamıyor.</li>
-          <li>Pasaport ve öğrenci vizesi veya oturum izni; bir vesikalık fotoğraf.</li>
-          <li>Sağlık sigortası kanıtı veya zorunlu sigortadan muafiyet.</li>
-          <li>Dönem katkı payı ödeme dekontu. Kayıttaki rakamlar: 184 € katkı payı ve AB dışı için 1.500 € eyalet ücreti.</li>
-          <li>Başvuruda yüklemediysen İngilizce belgenin aslı.</li>
+          <li>Kayıt son tarihinden önce portalda <i>"Apply for enrollment"</i> → <i>"Accept"</i> adımını onaylamak ve imzalı kayıt başvuru formunu (<i>Antrag auf Einschreibung</i>; yurt dışındaysan Almanya adresi boş bırakılır) yüklemek.</li>
+          <li><b>Yeni çıkan mezuniyet ve dil belgeleri (varsa) ile asıl belgeler:</b> başvurudan sonra düzenlendiyse taramalarını yükle. ZIO § 10 Abs. 4–11 uluslararası adaylardan IStO'da şahsen asıl ibrazı isteyebilse de canlı <i>12708.php</i> sayfası işlemlerin zorunlu şahsen görüşme olmadan portal yüklemesiyle yürütüldüğünü yazıyor (kayıt sonrası Almanya'da asılları hazır bulundur).</li>
+          <li><b>Sağlık sigortası elektronik bildirimi (<i>Meldegrund 10 / M10</i>):</b> yasal Alman sağlık sigortası kurumunun (TK, AOK, DAK, BARMER vb.) doğrudan KIT'e gönderdiği M10 bildirimi (özel sigorta seçtiysen yasal kurumdan muafiyet bildirimi).</li>
+          <li><b>Ödeme dekontu:</b> dönem katkı payı (184 €) ile AB dışı eyalet ücretinin (1.500 €) havale dekontu (Alman banka hesabın varsa SEPA onayı).</li>
+          <li>Almanya'da daha önce okumadıysan <i>Exmatrikulationsbescheinigung</i> yerine son transkript; giriş ve oturum için geçerli pasaport ile öğrenci vizesi veya oturum izni.</li>
         </ul>
       </>
     ),
     unverified: [
       "Özyeğin diploması ve transkriptinde İngilizcenin tek öğretim dili olduğunun yazıp yazmadığı ve Özyeğin'in Diploma Supplement verip vermediği. Belgelerin kendisi görülmedi.",
       "Başvuru portalının kendisi açılmadı (Bilgisayar Bilimleri ve Veri Bilimi portalı 1 Aralık 2026'da açılıyor). Portaldaki yükleme alanları bu sayfalardaki listeden farklı olabilir.",
-      "KIT'in seçim ve kabul yönetmelikleri (PDF) okunmadı. Referans veya niyet mektubunun istenmediği, program sayfalarının sessizliğinden çıkarıldı. Veri Bilimi sayfası GRE'yi anmıyor; 'gerekmez' sonucu bu sessizliğe dayanıyor.",
-      "Bilgisayar Bilimleri mülakat davetinde 'yılın en iyi %10'u' belgesi: yalnızca bölümün sayfasında yazıyor, program sayfasında yok. Yönetmeliğin ilgili maddesi okunmadı.",
-      "Türkiye'nin Lizbon Tanıma Sözleşmesi tarafı olması (GRE muafiyeti): program sayfası Avrupa Konseyi listesine bağlanıyor, o liste bu soru için açılmadı. Uygulamadaki okul kaydı zaten bunu yazıyor.",
-      "Onaylı kopya: KIT'in 'belge doğrulama' sayfası hangi belgelerde onaylı kopya istendiğini yazmıyor, yalnızca onayın nasıl olması gerektiğini anlatıyor. 'Sade kopya yeterli' bilgisi SSS ve başvuru sayfasından geliyor.",
-      "Kayıt belgeleri (pasaport, fotoğraf, sigorta, ödeme) KIT'in genel SSS sayfasından; sayfaların bazı bölümleri eski (başvuru sayfası eyalet ücretini hâlâ 2017/18 kış dönemindeki haliyle anıyor). Güncel liste kabul mektubunda.",
+      "Avrupa Konseyi (coe.int) Cloudflare engeli ve UNESCO imza sayfası görsel CAPTCHA verdiği için doğrudan uluslararası Lizbon Sözleşmesi imza tablosu açılamadı; ancak Türkiye'nin muafiyeti KIT'in 01.05.2026 tarihli resmi GRE/GATE/GMAT PDF'inde 'Turkey / Türkei' satırıyla doğrudan doğrulandı.",
     ],
     sources: [
       { label: "KIT International – Application for Master Studies", url: "https://www.intl.kit.edu/istudies/9074.php" },
-      { label: "KIT International – FAQ", url: "https://www.intl.kit.edu/istudies/7392.php" },
+      { label: "KIT International – FAQ (kopya, çeviri, TOEFL kodu 0683, erteleme)", url: "https://www.intl.kit.edu/istudies/7392.php" },
+      { label: "KIT International – Enrollment for international Bachelor and Master Students", url: "https://www.intl.kit.edu/istudies/12708.php" },
+      { label: "KIT International – GRE, GATE or GMAT Requirement at KIT (01.05.2026, PDF)", url: "https://www.intl.kit.edu/download/GRE,%20GATE%20or%20GMAT%20Requirement%20at%20KIT.pdf" },
       { label: "KIT Computer Science M.Sc. (program sayfası)", url: "https://www.sle.kit.edu/english/vorstudium/master-computer-science.php" },
+      { label: "KIT – CS Zugangs- und Auswahlsatzung (2026-AB-046, PDF)", url: "https://www.sle.kit.edu/downloads/AmtlicheBekanntmachungen/2026-AB-046.pdf" },
       { label: "KIT Computational and Data Science M.Sc. (program sayfası)", url: "https://www.sle.kit.edu/english/vorstudium/master-computational-data-science.php" },
+      { label: "KIT – CDS Zugangssatzung (2026-AB-039, PDF)", url: "https://www.sle.kit.edu/downloads/AmtlicheBekanntmachungen/2026-AB-039.pdf" },
+      { label: "KIT – Zulassungs- und Immatrikulationsordnung / ZIO (2025-AB-060, PDF)", url: "https://www.sle.kit.edu/downloads/AmtlicheBekanntmachungen/2025-AB-060.pdf" },
+      { label: "KIT – Amtliche Beglaubigungen (3930.php)", url: "https://www.sle.kit.edu/vorstudium/amtlichebeglaubigungen.php" },
       { label: "KIT Informatik – Admission Master Computer Science", url: "https://www.informatik.kit.edu/english/14346.php" },
     ],
   },

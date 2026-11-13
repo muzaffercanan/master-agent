@@ -2,6 +2,17 @@
 
 Daha önce resmi kaynaklardan doğrulanıp kapatılan maddeler. Arayüzde "Doğrulanmış olanları da göster" işaretlendiğinde listelenir.
 
+## 13 Kasım 2026: Parça 1C — Almanya KIT belgeleri (`karlsruhe-belgeler`)
+
+- [x] **KIT Computer Science mülakat davetinde "yılın en iyi %10'u" belgesi**
+  - 28.04.2026 tarihli yeni Zugangs- und Auswahlsatzung (`2026-AB-046.pdf`, Kış 2026/27 itibarıyla yürürlükte) § 3 Abs. 2 Nr. 4 ve § 5 Abs. 1 Nr. 3 b) bb) okundu (`informatik.kit.edu` hâlâ eski `2024_AB_027.pdf` bağlantısını taşırken `sle.kit.edu` güncel 2026 yönetmeliğini yayımladı): 4 kredi alanından birinde eksiği bulunan adayın uygunluk mülakatına çağrılabilmesi için mezuniyet yılının en iyi %10'unda olduğuna dair imzalı/Nitelikli Elektronik İmzalı (QES) resmi üniversite belgesi hukuken zorunlu kılındı (`kit.json` ve `karlsruhe-belgeler` güncellendi).
+- [x] **Veri Bilimi (CDS) ve Bilgisayar Bilimleri (CS) GRE durumu ile Türkiye'nin Lizbon Sözleşmesi / AEA muafiyeti**
+  - 28.04.2026 tarihli CDS Zugangssatzung (`2026-AB-039.pdf` §§ 3 ve 5) ve KIT International'ın 01.05.2026 tarihli resmi `GRE, GATE or GMAT Requirement at KIT.pdf` belgesi okundu: CDS için GRE/GATE/GMAT şartı bulunmuyor (`kit.json` → `computational-and-data-science.requirements.gre` eklendi). CS için (`2026-AB-046.pdf` § 5 Abs. 1 Nr. 2) `coe.int` Cloudflare ve `unesco.org` CAPTCHA nedeniyle harici imza tabloları açılmadan doğrudan KIT'in kendi resmi GRE/GATE/GMAT muafiyet PDF'inde **`Turkey / Türkei`** satırının açıkça muaf sayıldığı doğrulandı (`kit.json`, `karlsruhe-belgeler` ve `gre-puan-tablosu` güncellendi). Ayrıca TOEFL kurumsal kodu `0683` (`7392.php`) `kit.json`, `karlsruhe-belgeler` ve `toefl-ucretsiz-rapor` içine işlendi.
+- [x] **Referans ve niyet mektubu, CDS erişim formu (`Formblatt`), onaylı kopya ve apostil**
+  - `2026-AB-046.pdf` § 3 Abs. 2, `2026-AB-039.pdf` § 3 Abs. 2 ve ZIO (`2025-AB-060.pdf` §§ 4–5) zorunlu başvuru belgelerini tüketici biçimde sıralıyor: her iki programda da referans veya niyet mektubu zorunlu değil (`kit_intl_faq` CV ve niyet mektubunu yalnızca isteğe bağlı sayıyor); CDS ayrıca doldurulmuş `Formblatt zur Überprüfung der Zugangsvoraussetzungen` formunu ve modül tanımlarını zorunlu kılıyor (`kit.json` `documents` alanları eklendi). Başvuruda yalnızca sade kopya (`eine Kopie`, noter onaysız PDF) isteniyor; `Amtliche Beglaubigungen` (`3930.php`) sadece onaylı kopya gereken halleri düzenliyor ve apostil hiçbir yönetmelikte/sayfada yer almıyor.
+- [x] **Kayıt belgeleri (`12708.php` & ZIO §§ 10–11) ve kabul erteleme (`7392.php`)**
+  - Canlı uluslararası kayıt sayfası (`intl.kit.edu/istudies/12708.php`) ve ZIO (`2025-AB-060.pdf` §§ 10–11) okundu: portal üzerinden *"Apply for enrollment" → "Accept"*, imzalı *Antrag auf Einschreibung*, Alman yasal sigorta kurumundan elektronik `Meldegrund 10` (`M10`) bildirimi (veya muafiyet), katkı payı + 1.500 € eyalet ücreti ödemesi ve sonradan çıkan belgelerle yürütülen kayıt akışı `karlsruhe-belgeler`'e işlendi. Aynı FAQ'dan (`7392.php`) KIT'te kabul ertelemenin olmadığı doğrulanıp `kabul-erteleme` ve `05-toplu-eksikler.md`'ye işlendi.
+
 ## 13 Kasım 2026: Parça 1B-B — Almanya kalan program, dil ve GRE maddeleri
 
 - [x] **Saarland CS, RPTU AFM ve Saarbrücken Graduate School doğrudan doktora doğrulamaları**

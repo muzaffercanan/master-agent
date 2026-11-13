@@ -31,8 +31,8 @@ Tek satırda onlarca okul veya programı kapsayan, veri tamlığı (`npm run aud
   - Neden: Mannheim, Passau, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FU Berlin, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, İtalyan ve Türk okulları `bolum-esikleri` sorusu için yeniden açılmadı.
   - Şu an: Soru-Cevap `bolum-esikleri`.
   - Nereden: her programın dil şartı sayfası.
-- [ ] **Alman okullarının erteleme ve geç geliş kuralları (20 okul)**
-  - Neden: Mannheim, Saarland, KIT, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe ve Deggendorf'un sayfalarında yazılı bir kural bulunamadı.
+- [ ] **Alman okullarının erteleme ve geç geliş kuralları (19 okul)**
+  - Neden: Mannheim, Saarland, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe ve Deggendorf'un sayfalarında yazılı bir kural bulunamadı. (KIT için SSS kuralı ve Frankfurt UAS için resmi geç geliş sayfası 13 Kasım 2026'da kapatıldı.)
   - Şu an: Soru-Cevap `kabul-erteleme` tablosunda "bulunamadı".
   - Nereden: her okulun uluslararası ofisi veya program koordinatörü; RWTH için "latecomer" sayfası (AStA sayfası rwth-aachen.de/latecomer'a bağlanıyor, adres 404 verdi).
 - [ ] **İlk dönemde izin (`Urlaubssemester`)**
