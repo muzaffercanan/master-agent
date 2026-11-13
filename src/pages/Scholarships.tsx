@@ -172,7 +172,7 @@ export function ScholarshipsPage() {
       )}
 
       <p className="hint">
-        Avusturya için ayrı bir kayıt yok: Türk vatandaşlarına açık genel bir yüksek lisans bursu bulunamadı ve Avusturya burs veritabanı (grants.at) araştırma sırasında açılmadı. Avusturya'da burslu okumanın görünen yolu Erasmus Mundus (ör. DEAI'nin TU Wien dönemi, CDE'nin Salzburg dönemi).
+        Avusturya için ayrı bir burs dosyası yok: resmi burs veritabanı grants.at tarandığında Türk vatandaşlarına açık genel bir ulusal tam-derece yüksek lisans yaşam bursu görülmedi (OeAD Ernst Mach - weltweit ayda 1.300 € yalnızca 1–9 aylık araştırma/değişim için; Ernst Mach FH ise Türkiye'yi kapsamıyor). Kurum düzeyinde <a href="https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials" target="_blank" rel="noreferrer">TU Graz High Potentials</a> (2 yılda 17.600 €'ya kadar, 15 Şubat 2027'ye kadar açık; Cybersecurity kolu yeni uluslararası CS öğrencilerine açık) ve <a href="https://www.fh-kaernten.at/en/study/scholarships-grants/tech-scholarship" target="_blank" rel="noreferrer">FH Kärnten TECH</a> (Türkiye ve Applied Data Science dahil, 8.400 €, son gün 15 Mayıs 2027) bulunuyor; TU Wien'deki <a href="https://vcla.at/helmut-veith-stipend/" target="_blank" rel="noreferrer">Helmut Veith Stipend</a> için 30 Kasım 2026 çağrısı ise bütçe kısıtları nedeniyle iptal edildi. Avusturya'da tam burslu yüksek lisansın ana yolları Erasmus Mundus (ör. DEAI'nin TU Wien dönemi, CDE'nin Salzburg dönemi) ve YLSY.
       </p>
     </>
   );

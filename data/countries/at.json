@@ -13,7 +13,8 @@
     { "label": "ÖH ücreti", "value": "2026/27 kış dönemi için 26,20 €.", "status": "kesin" },
     { "label": "TU Wien AB dışı başvuru", "value": "Kış 2026/27 için 16 Ocak – 15 Temmuz 2026; yaz 2027 için 16 Temmuz 2026 – 15 Ocak 2027.", "status": "kesin" },
     { "label": "İngilizce", "value": "TU Wien: B2 (IELTS 6.5, TOEFL iBT 87 / yeni ölçek 4,5, Cambridge C1 Advanced 160).", "status": "kesin" },
-    { "label": "Önceki eğitim uyumu", "value": "Lisans müfredatı Avusturya'daki karşılığıyla karşılaştırılır; eksikler ek ders olarak verilebilir (TU Wien'de en fazla 30 ECTS fark).", "status": "tahmin" }
+    { "label": "Önceki eğitim uyumu", "value": "Lisans müfredatı Avusturya'daki karşılığıyla karşılaştırılır; eksikler ek ders olarak verilebilir (TU Wien'de en fazla 30 ECTS fark).", "status": "tahmin" },
+    { "label": "Burslar (grants.at)", "value": "Ulusal grants.at veritabanında Türkiye uyruğuna açık genel bir tam-derece (full-degree) yüksek lisans bursu bulunmuyor: OeAD Ernst Mach - weltweit (1.300 €/ay) yalnızca 1–9 ay araştırma/değişim için; Ernst Mach FH ülke listesinde Türkiye yok. Kurum düzeyinde TU Graz High Potentials (2 yılda 17.600 €'ya kadar; 2027/28 kışı son tarihi 15 Şubat 2027; Cybersecurity kolu yeni uluslararası CS öğrencilerine açık) ve FH Kärnten TECH Scholarship (8.400 €, Türkiye ve Applied Data Science uygun, son tarih 15 Mayıs 2027) yer alıyor; TU Wien Helmut Veith (kadın CS öğrencileri, 7.000 €/yıl + harç muafiyeti) için 30 Kasım 2026 çağrısı bütçe kısıtları nedeniyle iptal edildi.", "status": "kesin" }
   ],
   "proofOfFunds": {
     "kind": "own-funds",
@@ -39,7 +40,11 @@
     { "label": "mdw: Studienbeitrag ve ÖH", "url": "https://www.mdw.ac.at/StudienCenter/studienbeitrag/" },
     { "label": "TU Wien: akademik takvim", "url": "https://www.tuwien.at/en/studies/admission/academic-calendar" },
     { "label": "TU Wien: İngilizce yeterlik", "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
-    { "label": "OeAD: oturum izni ve geçim kanıtı", "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" }
+    { "label": "OeAD: oturum izni ve geçim kanıtı", "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
+    { "label": "grants.at: Avusturya resmi burs veritabanı", "url": "https://grants.at/en/" },
+    { "label": "TU Graz High Potentials (Master)", "url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/scholarships-for-students/scholarships-tu-graz-high-potentials" },
+    { "label": "FH Kärnten: TECH Scholarship", "url": "https://www.fh-kaernten.at/en/study/scholarships-grants/tech-scholarship" },
+    { "label": "VCLA: TU Wien Helmut Veith Stipend", "url": "https://vcla.at/helmut-veith-stipend/" }
   ],
-  "verifiedAt": "2026-10-24"
+  "verifiedAt": "2026-11-13"
 }

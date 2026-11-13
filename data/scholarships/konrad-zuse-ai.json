@@ -9,7 +9,7 @@
   "tuition": "not-covered",
   "tuitionNote": "Okul ücretini ödemez. Dresden, Leipzig ve Darmstadt devlet üniversiteleri ücretsiz; relAI'nin bulunduğu TUM ise AB dışı öğrenciden ücret alıyor.",
   "stipend": { "amount": 934, "currency": "EUR", "per": "month" },
-  "stipendNote": "SECAI tutarı 934 €/ay (gelirin 603 €'yu aşan kısmı burstan düşülür). ELIZA DAAD oranlarını uygular; relAI tutarı yıllık çağrıda yazar.",
+  "stipendNote": "SECAI tutarı 934 €/ay (gelirin 603 €'yu aşan kısmı burstan düşülür). relAI yüksek lisans bursu 934 €/ay (+ eş/çocuk ödenekleri, azami normal öğrenim süresi / 2 yıl). ELIZA DAAD oranlarını uygular.",
   "extras": ["Araştırma grubuna katılım ve tez danışmanlığı", "Aile ödeneği (koşula bağlı)", "Taşınma yardımı (ELIZA)"],
   "blockedAccount": "partial",
   "blockedAccountNote": "Alman kamu fonlu burs olduğu için geçim kanıtı sayılır; ancak SECAI'nin 934 €'su 992 €'nun 58 € altında, aradaki fark için ek kanıt gerekebilir. Burs genelde kabulden sonra verildiğinden vize zamanlamasını okula sor.",
@@ -49,9 +49,10 @@
       "partners": "Münih: TUM ve LMU (Munich Data Science Institute).",
       "scholarships": "yes",
       "calls": [
-        { "cycle": "2027-28", "open": "2026-12-01", "status": "tahmin", "note": "2026 çağrısı kapandı; site bir sonraki çağrının Aralık 2026'da açılmasını bekliyor (tarih doğrulanmadı)." }
+        { "cycle": "2027-28", "status": "tahmin", "note": "2026 yüksek lisans çağrısı kapandı; okul yüksek lisans çağrılarını genelde ilkbahar/yaz aylarında açıyor (başvuru sayfasındaki Aralık 2026 tarihi PhD çağrısı içindir). 2027 YL tarihi henüz ilan edilmedi." }
       ],
-      "requirements": "Bilgisayar bilimi, matematik, mühendislik veya ilgili alanda çok iyi lisans; İngilizce C1 (ya da ağırlıklı İngilizce eğitim belgesi); güvenilir yapay zekâ konularına ilgi. Yılda yaklaşık 15 burs (YL ve doktora birlikte).",
+      "stipend": { "amount": 934, "currency": "EUR", "per": "month" },
+      "requirements": "Bilgisayar bilimi, matematik, mühendislik veya ilgili alanda çok iyi lisans; İngilizce C1 (ya da ağırlıklı İngilizce eğitim belgesi); güvenilir yapay zekâ konularına ilgi. Yılda yaklaşık 15 burs (YL ve doktora birlikte); burs normal öğrenim süresiyle (Regelstudienzeit / en fazla 2 yıl) sınırlı.",
       "link": "https://zuseschoolrelai.de/application/"
     },
     {
@@ -77,7 +78,8 @@
   "sources": [
     { "label": "SECAI burs programları", "url": "https://secai.org/students/scholarship_programs" },
     { "label": "ELIZA araştırma odaklı YL bursu", "url": "https://eliza.school/opportunities/research-oriented-masters-scholarships/" },
-    { "label": "relAI başvuru sayfası", "url": "https://zuseschoolrelai.de/application/" }
+    { "label": "relAI başvuru sayfası", "url": "https://zuseschoolrelai.de/application/" },
+    { "label": "relAI Scholarship & Association (934 €/ay)", "url": "https://zuseschoolrelai.de/scholarship-association/" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-13"
 }

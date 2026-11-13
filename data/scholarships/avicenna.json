@@ -18,14 +18,20 @@
     "otherLanguage": "Almanca B2 veya üstü (istisna mümkün)",
     "note": "Almanya'da bir yüksek lisansa kayıt ya da en azından kabul. Ortalamanın üstünde akademik potansiyel ve sosyal, kültürel veya siyasi katılım."
   },
-  "calls": [],
-  "howToApply": ["Belgeler Almanca veya İngilizce: motivasyon mektubu (en fazla 2 sayfa), tablo CV, lise diploması, üniversite belgeleri, kayıt belgesi, sosyal katılım belgesi, iki akademik referans, pasaport, transkript.", "Güncel son tarihler programın kendi sitesinde."],
-  "notes": ["Son başvuru tarihi bu araştırmada doğrulanmadı."],
+  "calls": [
+    { "cycle": "2027-28", "open": "2027-03-01", "deadline": "2027-04-15", "status": "tahmin", "note": "Uluslararası Burs Programı (ISP) portalı şu an kapalı; son dönem başvuruları 1 Mart – 15 Nisan 2026 (1 Ekim 2026 başlangıcı için) arasındaydı. 2027 çağrısının ilkbaharda açılması beklenir (henüz ilan edilmedi). Ana sitedeki 1 Nisan / 1 Ekim tarihleri yalnızca AB vatandaşları ve Bildungsinländer (§ 8 BAföG) BMBF kolu içindir." }
+  ],
+  "howToApply": ["Belgeler Almanca veya İngilizce: motivasyon mektubu (en fazla 2 sayfa), tablo CV (en fazla 2 sayfa), lise diploması, üniversite belgeleri, kayıt veya kabul belgesi, sosyal katılım belgesi, iki akademik referans, pasaport, transkript.", "ISP başvurusu yalnızca ilkbahar penceresinde açık olan çevrim içi portaldan yapılır (2026 dönemi 1 Mart – 15 Nisan 2026 idi)."],
+  "notes": ["Bildungsinländer (lise öğrenimini Almanya'da tamamlayanlar) ISP'ye başvuramaz; BMBF kolu (§ 8 BAföG / AB) için son tarihler 1 Nisan ve 1 Ekim'dir."],
   "links": [
+    { "label": "Avicenna ISP sayfası (DE)", "url": "https://www.avicenna-studienwerk.de/internationales-stipendienprogramm/" },
+    { "label": "Avicenna Scholarship (EN)", "url": "https://www.avicenna-studienwerk.de/scholarship/" },
     { "label": "DAAD veritabanı kaydı", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=14&subjectGrps=&daad=&intention=1&q=&page=1&detail=10000633" }
   ],
   "sources": [
+    { "label": "Avicenna: Internationales Stipendienprogramm (ISP)", "url": "https://www.avicenna-studienwerk.de/internationales-stipendienprogramm/" },
+    { "label": "Avicenna: Scholarship (EN)", "url": "https://www.avicenna-studienwerk.de/scholarship/" },
     { "label": "DAAD veritabanı: International Scholarship Programme of the Avicenna Studienwerk", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=14&subjectGrps=&daad=&intention=1&q=&page=1&detail=10000633" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-13"
 }

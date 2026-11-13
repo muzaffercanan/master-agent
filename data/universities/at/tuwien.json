@@ -40,15 +40,28 @@
     "tuition": { "kind": "paid", "fee": { "amount": 726.72, "currency": "EUR", "per": "semester" }, "note": "AB dışı (üçüncü ülke) öğrenci ücreti." },
     "semesterFee": { "amount": 26.2, "currency": "EUR", "per": "semester" }
   },
-  "scholarships": [],
+  "scholarships": [
+    {
+      "name": "Helmut Veith Stipend (30 Kasım 2026 çağrısı iptal)",
+      "provider": "TU Wien ve Wolfgang Pauli Institute (VCLA)",
+      "coverage": "İngilizce CS yüksek lisansına kabul edilecek kadın öğrencilere yılda 7.000 € (en fazla 2 yıl) ve TU Wien öğrenim ücreti muafiyeti; ancak resmî VCLA sayfası 30 Kasım 2026 son tarihli güncel çağrının bütçe kısıtları nedeniyle iptal edildiğini duyurdu.",
+      "amount": { "amount": 7000, "currency": "EUR", "per": "year" },
+      "audience": "all",
+      "link": "https://vcla.at/helmut-veith-stipend/",
+      "status": "kesin"
+    }
+  ],
   "admissionsSummary": "AB dışı başvuranlar her dönem için belirli bir pencere içinde eksiksiz başvuru yapmalı. Informatics yüksek lisans programları: Business Informatics, Data Science, Embedded Computing Systems, Logic and Artificial Intelligence, Media and Human-Centered Computing, Medical Informatics, QIST, Software Engineering, Visual Computing.",
   "people": [],
   "links": [
     { "label": "Akademik takvim ve başvuru tarihleri", "url": "https://www.tuwien.at/en/studies/admission/academic-calendar" },
     { "label": "Informatics yüksek lisans programları", "url": "https://informatics.tuwien.ac.at/master" }
   ],
-  "sources": [{ "label": "İngilizce yeterlik", "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" }],
-  "verifiedAt": "2026-10-24",
+  "sources": [
+    { "label": "İngilizce yeterlik", "url": "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english" },
+    { "label": "VCLA: Helmut Veith Stipend", "url": "https://vcla.at/helmut-veith-stipend/" }
+  ],
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "logic-and-artificial-intelligence",
@@ -60,7 +73,17 @@
       "durationSemesters": 4,
       "ects": 120,
       "notes": "İngilizce; B2 şartı resmi program sayfasında.",
-      "scholarships": [],
+      "scholarships": [
+    {
+      "name": "Helmut Veith Stipend (30 Kasım 2026 çağrısı iptal)",
+      "provider": "TU Wien ve Wolfgang Pauli Institute (VCLA)",
+      "coverage": "İngilizce CS yüksek lisansına kabul edilecek kadın öğrencilere yılda 7.000 € (en fazla 2 yıl) ve TU Wien öğrenim ücreti muafiyeti; ancak resmî VCLA sayfası 30 Kasım 2026 son tarihli güncel çağrının bütçe kısıtları nedeniyle iptal edildiğini duyurdu.",
+      "amount": { "amount": 7000, "currency": "EUR", "per": "year" },
+      "audience": "all",
+      "link": "https://vcla.at/helmut-veith-stipend/",
+      "status": "kesin"
+    }
+  ],
       "links": [{ "label": "Program sayfası", "url": "https://informatics.tuwien.ac.at/master/logic-and-artificial-intelligence/" }]
     },
     {
@@ -73,7 +96,17 @@
       "durationSemesters": 4,
       "ects": 120,
       "notes": "Eğitim dili ve B2 şartı MastersPortal'dan; resmi program sayfasında doğrula.",
-      "scholarships": [],
+      "scholarships": [
+    {
+      "name": "Helmut Veith Stipend (30 Kasım 2026 çağrısı iptal)",
+      "provider": "TU Wien ve Wolfgang Pauli Institute (VCLA)",
+      "coverage": "İngilizce CS yüksek lisansına kabul edilecek kadın öğrencilere yılda 7.000 € (en fazla 2 yıl) ve TU Wien öğrenim ücreti muafiyeti; ancak resmî VCLA sayfası 30 Kasım 2026 son tarihli güncel çağrının bütçe kısıtları nedeniyle iptal edildiğini duyurdu.",
+      "amount": { "amount": 7000, "currency": "EUR", "per": "year" },
+      "audience": "all",
+      "link": "https://vcla.at/helmut-veith-stipend/",
+      "status": "kesin"
+    }
+  ],
       "links": []
     }
   ]

@@ -336,7 +336,7 @@
       "name": "Università Vita-Salute San Raffaele",
       "short": "San Raffaele",
       "city": "Milano",
-      "note": "Tıp ağırlıklı üniversite; bilgisayar bilimi yüksek lisansı yok.",
+      "note": "Tıp ağırlıklı özel üniversite (resmî katalog doğrulandı); genel bilgisayar bilimi yok, yalnız Politecnico di Milano ile ortak İngilizce 'MSc Health Informatics' (2 yıl, 120 AKTS) var.",
       "ranks": {
         "the": "=247",
         "qs": "=465",
@@ -349,7 +349,7 @@
       "name": "Humanitas University",
       "short": "Humanitas",
       "city": "Milano",
-      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "note": "Tıp üniversitesi (resmî katalog doğrulandı); genel bilgisayar bilimi yok, yalnız sağlık bilimleri odaklı İngilizce 'MSc Data Analytics and AI in Health Sciences (DAIHS)' programı var.",
       "ranks": {
         "the": "=267",
         "arwu": "901–1000",
@@ -629,7 +629,7 @@
       "name": "Università Bocconi",
       "short": "Bocconi",
       "city": "Milano",
-      "note": "Özel üniversite; öğrenim ücretli.",
+      "note": "Özel üniversite (resmî ücret tablosu doğrulandı); 2026–27 1. sınıf yüksek lisans öğrenim ücreti yıllık 18.550 € (başarı ve ihtiyaç temelli indirimler var).",
       "ranks": {
         "usn": "=538",
         "qs-cs": "301–350",
@@ -656,7 +656,7 @@
       "name": "Gran Sasso Science Institute",
       "short": "GSSI",
       "city": "L'Aquila",
-      "note": "Yalnızca doktora veren enstitü; yüksek lisans programı yok.",
+      "note": "Gran Sasso Science Institute yalnızca 4 yıllık doktora (PhD) programları sunuyor (gssi.it ve cs.gssi.it); yüksek lisans veya lisans programı yok.",
       "ranks": {
         "csr": "393"
       }

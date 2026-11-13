@@ -6,11 +6,13 @@
   "hostCountries": ["de"],
   "summary": "Almanya'da tam zamanlı yüksek lisans yapan Alman ve uluslararası öğrencilere burs. Ekoloji, demokrasi ve insan hakları gibi yeşil değerlere bağlılık ve sosyal/siyasi katılım beklenir. Lisansını kendi ülkesinde bitiren uluslararası adaylar özellikle teşvik ediliyor; başvuru sırasında hâlâ kendi ülkesinde yaşayan DAC ülkesi vatandaşlarına öncelik var (Türkiye OECD DAC listesinde).",
   "level": "partial",
-  "tuition": "not-covered",
-  "stipendNote": "Tutar vakfın 'güncel destek' sayfasında; bu araştırmada doğrulanmadı.",
-  "extras": ["Seminer ve mentorluk programı"],
-  "blockedAccount": "unknown",
-  "blockedAccountNote": "Almanya'da tanınmış bir burs kuruluşu; tutarı doğrulanamadığı için bloke hesabı tamamen karşılayıp karşılamadığı belli değil.",
+  "tuition": "varies",
+  "tuitionNote": "AB dışından gelenlere (Auswärtiges Amt fonu) Almanya'da belirli koşullarda yılda 10.000 €'ya kadar öğrenim ücreti iadesi mümkün; AB/Bildungsinländer adaylara (BMFTR) Almanya içi harç ödenmez.",
+  "stipend": { "amount": 992, "currency": "EUR", "per": "month" },
+  "stipendNote": "AB dışından gelen uluslararası öğrenciler (Auswärtiges Amt fonu): 992 €/ay temel burs + aylık 100 €'ya kadar sağlık sigortası katkısı + 38 €/ay yan gider (gerekirse 276 € aile/çocuk ödeneği ve Almanca dil kursu ücreti). AB/Bildungsinländer adaylarda BMFTR BAföG üst sınırı (azami 855 € + 300 € öğrenim gideri).",
+  "extras": ["100 €/aya kadar sağlık sigortası katkısı", "38 €/ay sabit yan gider", "Dil kursu / aile ödeneği imkânı", "Seminer ve mentorluk programı"],
+  "blockedAccount": "replaces",
+  "blockedAccountNote": "Auswärtiges Amt fonlu ve Almanya'da tanınmış bir burs kuruluşudur; aylık 992 € temel burs Almanya bloke hesap tutarına eşittir ve vizede geçim kanıtı yerine geçer.",
   "turkish": "yes",
   "cs": "yes",
   "requirements": {
@@ -18,16 +20,26 @@
     "note": "Almanya'da devlet veya devletçe tanınan bir yükseköğretim kurumunda tam zamanlı yüksek lisansa kabul. Çok iyi notlar, sosyal katılım ve siyasete ilgi, vakfa başvurma gerekçesi."
   },
   "calls": [
-    { "cycle": "2027-28", "deadline": "2027-03-01", "status": "kesin", "note": "Her yıl 1 Mart ve 1 Eylül." },
-    { "cycle": "2027-28", "deadline": "2027-09-01", "status": "kesin", "note": "Her yıl 1 Mart ve 1 Eylül." }
+    { "cycle": "2027-28", "open": "2027-01-15", "deadline": "2027-03-01", "status": "tahmin", "note": "Uluslararası YL sayfası Bahar 2027 turunu 15 Ocak – 1 Mart 2027 yazıyor; ancak başvuru ana sayfası '1 Mart 2027'den itibaren yalnızca ilk derece (Erststudium/lisans) başvuruları alınacak' uyarısı taşıyor. Başvuru öncesi teyit et." },
+    { "cycle": "2027-28", "open": "2027-07-15", "deadline": "2027-09-01", "status": "tahmin", "note": "Güz 2027 penceresi 15 Temmuz – 1 Eylül olarak listelenmiş; 1 Mart 2027 Erststudium kısıtı nedeniyle YL'nin bu turda açık kalıp kalmayacağı belirsiz." }
   ],
-  "howToApply": ["Vakfın çevrim içi başvuru portalından; belgeler ve güncel tutarlar vakfın sayfasında."],
-  "notes": ["Almanca B2 şartı İngilizce programlara gidenler için de geçerli."],
+  "howToApply": ["Vakfın çevrim içi başvuru portalından (son tarihten 6 hafta önce açılır): Almanca B2/DSH 1 belgesi, ilk derece diploması, akademik referans ve toplumsal katılım referansıyla başvurulur."],
+  "notes": [
+    "Almanca B2 / DSH 1 şartı İngilizce programlara gidenler için de geçerli.",
+    "Yalnızca en az 4 dönemlik tam zamanlı yüksek lisans programları desteklenir.",
+    "Önemli uyarı: Vakfın başvuru sayfası '1 Mart 2027'den itibaren yalnızca ilk derece (Erststudium) başvurularının kabul edileceğini' belirtirken uluslararası bilgi föyü (Eylül 2026) YL çağrılarını listelemeyi sürdürüyor; 2027 için YL uygunluğunu vakıfla teyit et."
+  ],
   "links": [
+    { "label": "Heinrich Böll başvuru sayfası", "url": "https://www.boell.de/en/applying-scholarship" },
+    { "label": "Finansal destek tutarları", "url": "https://www.boell.de/de/2025/05/14/finanzielle-foerderung" },
     { "label": "DAAD veritabanı kaydı", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=14&subjectGrps=&daad=&intention=1&q=&page=1&detail=10000124" }
   ],
   "sources": [
+    { "label": "Heinrich Böll: Finanzielle Förderung", "url": "https://www.boell.de/de/2025/05/14/finanzielle-foerderung" },
+    { "label": "Heinrich Böll: Applying for a scholarship", "url": "https://www.boell.de/en/applying-scholarship" },
+    { "label": "Heinrich Böll: Info A1-1a Studienstipendium (PDF, Eylül 2026)", "url": "https://www.boell.de/sites/default/files/2026-09/1_a1-1a-infoblatt_checkliste_bewerbung-stud_september_2026-1.pdf" },
+    { "label": "Heinrich Böll: Application Process FAQ (Eylül 2026)", "url": "https://www.boell.de/en/2025/06/15/frequently-asked-questions-about-application-process" },
     { "label": "DAAD veritabanı: Heinrich Böll Foundation Student Scholarship", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=14&subjectGrps=&daad=&intention=1&q=&page=1&detail=10000124" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-13"
 }

@@ -2,36 +2,6 @@
 
 Resmi burs kurumları, Resmî Gazete, Erasmus Mundus konsorsiyum sayfaları/çağrı PDF'leri, AB göç daireleri ve `/rankingler` kurum kataloglarından doğrulanabilecek maddeler.
 
-## Parça 2: Burslar ve geçim kanıtı (`26 Ekim 2026` açıkları)
-
-- [ ] **Heinrich Böll burs tutarı**
-  - Neden: tutar vakfın "güncel destek" sayfasında; 26 Ekim araştırmasında doğrulanmadı.
-  - Şu an: `heinrich-boell.json` → `stipendNote`, `blockedAccount: unknown`.
-  - Nereden: boell.de burs/destek sayfası.
-- [ ] **Avicenna son başvuru tarihi**
-  - Neden: DAAD veritabanı son başvuru tarihini vermiyor; programın kendi sitesinden okunmadı.
-  - Şu an: `avicenna.json` → `calls` boş, `notes`.
-  - Nereden: avicenna-studienwerk.de başvuru tarihleri sayfası.
-- [ ] **TEV-ŞÖLEN burs kapsamı ve tutarı**
-  - Neden: 26 Ekim araştırmasında TEV'in program duyurusundan tutar ve tam kapsam bulunamadı.
-  - Şu an: `tev-solen.json` → `tuition: varies`, `blockedAccount: unknown`.
-  - Nereden: tev.org.tr yurt dışı burs duyuruları / TEV-ŞÖLEN sayfası.
-- [ ] **YLSY aylık burs tutarları (Resmî Gazete 30 Eylül 2026 tebliği)**
-  - Neden: "Resmî Burslu Öğrencilere Yapılacak Ödemeler Hakkında Tebliğ" (Resmî Gazete, 30 Eylül 2026) 26 Ekim'de okunmadı.
-  - Şu an: `ylsy.json` → `tuitionNote`.
-  - Nereden: resmigazete.gov.tr (30 Eylül 2026) veya yyegm.meb.gov.tr.
-- [ ] **relAI yüksek lisans burs tutarı**
-  - Neden: tutar yıllık çağrıda yazıyor; 26 Ekim'de ayrıca çıkarılmadı.
-  - Şu an: `konrad-zuse-ai.json` → `programs[relai].stipend` yok.
-  - Nereden: zuseschoolrelai.de/application/.
-- [ ] **Avusturya burs veritabanı (`grants.at`)**
-  - Neden: 26 Ekim oturumunda `grants.at` yüklenmedi; Avusturya için ayrı burs kaydı yok.
-  - Şu an: `data/scholarships/` içinde Avusturya'ya özel burs dosyası yok (`at.json` ve `wu.json` / `tuwien.json` dışında).
-  - Nereden: grants.at (tarayıcı veya API).
-- [ ] **Fransa, Macaristan, Danimarka ve Birleşik Krallık'ın geçim kanıtı kuralları**
-  - Neden: 26 Ekim'de burs/geçim araştırmasında incelenmedi.
-  - Nereden: Campus France / service-public, Enter Hungary / NDGAP, nyidanmark.dk, gov.uk Student Visa sayfaları.
-
 ## Parça 2: Erasmus Mundus program sayfaları (`/burs/erasmus-mundus/<program>`)
 
 Her maddede "Şu an" yeri `data/scholarships/erasmus-mundus.json` → `programs[<id>]` (`calls`, `note`, `detail.unverified`) ve programın ayrıntı sayfasındaki "Doğrulanamayanlar" kutusu.
@@ -137,18 +107,3 @@ Her maddede "Şu an" yeri `data/scholarships/erasmus-mundus.json` → `programs[
 - [ ] **Program tablosundaki son yıl ülkeleri**
   - Neden: uygulamanın Erasmus Mundus kayıtlarından alındı; bu soru için program siteleri yeniden açılmadı. MATHS-DISC ve EMECS'te hangi yılın Almanya'da geçtiği kayıtta yok.
   - Nereden: `erasmus-mundus.json` ve programların kendi hareketlilik sayfaları.
-
-## Parça 2: Rankingler kurum notları (`data/rankings/{it,at,tr}.json`)
-
-- [ ] **Tıp üniversitelerinde bilgisayar bilimi yüksek lisansı yok** (MedUni Wien, MedUni Graz, MedUni Innsbruck, Humanitas; San Raffaele "tıp ağırlıklı")
-  - Neden: program katalogları açılmadı, genel bilgiye dayanıyor.
-  - Şu an: Rankingler tablosunda kurum adının altında not.
-  - Nereden: her okulun yüksek lisans program listesi.
-- [ ] **ISTA (Avusturya) ve GSSI (İtalya) yalnızca doktora veriyor**
-  - Neden: okul sayfaları açılmadı.
-  - Şu an: Rankingler tablosunda not.
-  - Nereden: ista.ac.at ve gssi.it "graduate school" sayfaları.
-- [ ] **Bocconi özel üniversite, öğrenim ücretli**
-  - Neden: ücret sayfası açılmadı; tutar yazılmadı.
-  - Şu an: Rankingler tablosunda not.
-  - Nereden: unibocconi.it ücret sayfası.

@@ -7,28 +7,31 @@
   "summary": "Danimarka Teknik Üniversitesi'nde (DTU) İngilizce yüksek lisans için tam burs: program ücreti, barınma ve diğer giderler karşılanır. Bilgisayar sistemleri, elektrik, elektronik haberleşme ve bazı diğer mühendislik alanlarında. Başvuru ve seçim TEV üzerinden.",
   "level": "full",
   "tuition": "covered",
-  "tuitionNote": "Yüksek lisans ücreti burs kapsamında.",
-  "extras": ["Barınma", "Diğer giderler"],
-  "blockedAccount": "unknown",
-  "blockedAccountNote": "Danimarka'nın oturum izni geçim kanıtı kuralı bu araştırmada incelenmedi.",
+  "tuitionNote": "Ortalama okul ücreti 225.000 DKK ve DTU başvuru ücreti (750 DKK) burs kapsamında; ayrıca TEV'e dosyasını ileten adaylardan DTU 100 € kayıt ücreti almıyor.",
+  "stipendNote": "24 aylık ortalama burs: yaşam masrafları toplam 198.000 DKK (~8.250 DKK/ay), okul ücreti 225.000 DKK, seyahat 5.000 DKK, başvuru ücreti 750 DKK; yılda 3 bursiyer seçilir.",
+  "extras": ["Yaşam masrafları (ortalama 198.000 DKK / 24 ay)", "Seyahat desteği (5.000 DKK)", "DTU 100 € başvuru ücreti muafiyeti"],
+  "blockedAccount": "replaces",
+  "blockedAccountNote": "Danimarka öğrenci oturumu (SIRI, 2026) aylık 7.426 DKK (azami 12 ay = 89.112 DKK) geçim kanıtı ister. Resmî burs belgesi veya ilk dönem okul ücretinin önceden ödendiğine dair belge banka dökümünün yerine geçer; TEV-Garring yaşam (~8.250 DKK/ay) ve okul ücretini tamamen karşılar.",
   "turkish": "yes",
   "cs": "limited",
   "csNote": "Listede 'Bilgisayar Sistemleri' ve ilgili alanlar var; DTU'nun hangi programlarının sayıldığını TEV duyurusundan kontrol et.",
   "requirements": {
-    "gpa": { "min": 3.0, "scale": 4, "note": "TEV başvuru rehberi: 4 üzerinden en az 3,00; esneklik yok." },
-    "note": "T.C. vatandaşı, lisansı Türkiye'de bitirmiş, yurt dışında yüksek lisansa başlamamış."
+    "gpa": { "min": 3.0, "scale": 4, "note": "TEV başvuru rehberi: 4 üzerinden en az 3,00 (76,5/100); esneklik yok." },
+    "note": "T.C. vatandaşı, 1 Ocak itibarıyla 35 yaş altı, lisansı Türkiye'de bitirmiş, yurt dışında yüksek lisansa başlamamış. İngilizce: TOEFL iBT 4 (eski 79) / IELTS Academic 6,5 / TOEIC 800 / PTE Academic 58."
   },
   "calls": [
-    { "cycle": "2027-28", "open": "2026-10-12", "deadline": "2027-01-11", "status": "kesin", "note": "Kapanış saati TEV sayfalarında 12:00 ve 17:00 olarak çelişiyor; 12:00'yi esas al." }
+    { "cycle": "2027-28", "open": "2026-10-12", "deadline": "2027-01-11", "status": "kesin", "note": "TEV-Garring duyurusu ve 2026 başvuru rehberi: 12 Ekim 2026 10:00 – 11 Ocak 2027 17:00. DTU başvurusu Ocak ortasında kapandığından paralel yürütülmeli." }
   ],
-  "howToApply": ["DTU'ya ayrıca başvur.", "TEV portalından TEV-Garring programını seçerek başvur; dosya değerlendirmesi ve mülakat."],
-  "notes": ["Tüm giderleri ZZ Garring Vakfı karşılar; seçimi TEV yapar."],
+  "howToApply": ["DTU'ya ayrıca başvur ve TEV-Garring adayı olduğunu belirt.", "TEV portalından (yurtdisi.tev.org.tr/login) TEV-Garring programını seçerek başvur; dosya değerlendirmesi ve mülakat."],
+  "notes": ["Tüm giderleri Garring Vakfı karşılar; seçimi TEV yapar. Her yıl 3 yeni bursiyer seçilir."],
   "links": [
+    { "label": "TEV-Garring program sayfası", "url": "https://www.tev.org.tr/burs/tr/30/garring-vakfi-danimarka-burslari" },
     { "label": "TEV yurt dışı bursları", "url": "https://www.tev.org.tr/burs/tr/15/Genel-Bilgiler" }
   ],
   "sources": [
-    { "label": "TEV: devam eden programlar ve tarihler", "url": "https://www.tev.org.tr/burs/tr/25/yurt-disi-burs-basvurulari-genel-bilgiler" },
+    { "label": "TEV-Garring Vakfı Danimarka Yüksek Lisans Bursu", "url": "https://www.tev.org.tr/burs/tr/30/garring-vakfi-danimarka-burslari" },
+    { "label": "SIRI / nyidanmark.dk: Higher education residence permit (7.426 DKK/ay)", "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education" },
     { "label": "TEV başvuru rehberi (PDF)", "url": "https://www.tev.org.tr/uploads/files/Yurt-Disi-Burslar-Basvuru-Rehberi.pdf" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-13"
 }

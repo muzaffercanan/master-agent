@@ -11,8 +11,8 @@
   "stipend": { "amount": 1200, "currency": "EUR", "per": "month" },
   "stipendNote": "1 Ocak 2026'dan beri yüksek lisans için 1.200 €/ay (doktora 2.000 €). M1'e başlayana 24, M2'ye 12, mühendislik programına 36 aya kadar.",
   "extras": ["Gidiş-dönüş uçak bileti", "Sağlık sigortası", "Konut desteği / CROUS yurt seçeneği", "Kültürel etkinlikler"],
-  "blockedAccount": "unknown",
-  "blockedAccountNote": "Fransa'nın öğrenci vizesi geçim kanıtı kuralı bu araştırmada incelenmedi.",
+  "blockedAccount": "replaces",
+  "blockedAccountNote": "Fransa öğrenci vizesinde bloke hesap yok; geçim kanıtı eşiği aylık 877,50 € (service-public.gouv.fr ve France-Visas). Eiffel bursu Fransız Hükümeti Bursu (BGF) statüsünde olduğu için banka dökümü/kefil yerine burs onay belgesiyle geçim kanıtı sağlanır ve vize ücreti muafiyeti (gratuité de visa) tanınır; aylık 1.200 € burs eşiği aşar.",
   "turkish": "yes",
   "cs": "yes",
   "csNote": "'Matematik ve Dijital Teknoloji' öncelikli alanlar arasında.",
@@ -30,7 +30,9 @@
   ],
   "sources": [
     { "label": "Eiffel 2027 yönetmeliği (PDF)", "url": "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf" },
-    { "label": "Campus France: 2027 takvimi ve yaş sınırı", "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program" }
+    { "label": "Campus France: 2027 takvimi ve yaş sınırı", "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program" },
+    { "label": "service-public.gouv.fr: öğrenci vizesi geçim kanıtı (F2231)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231" },
+    { "label": "France-Visas: Student", "url": "https://france-visas.gouv.fr/en/etudiant" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-13"
 }

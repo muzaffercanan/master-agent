@@ -127,7 +127,7 @@
       "name": "Medizinische Universität Wien",
       "short": "MedUni Wien",
       "city": "Viyana",
-      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "note": "Tıp üniversitesi (resmî katalog doğrulandı); genel bilgisayar bilimi yok, yalnız TU Wien ile ortak İngilizce B2 'Medical Informatics' YL (Dipl.-Ing., 120 AKTS) var.",
       "ranks": {
         "the": "=180",
         "arwu": "201–300",
@@ -139,7 +139,7 @@
       "name": "Medizinische Universität Graz",
       "short": "MedUni Graz",
       "city": "Graz",
-      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "note": "Tıp üniversitesi (resmî katalog doğrulandı); bilgisayar bilimi yüksek lisansı yok.",
       "ranks": {
         "the": "221",
         "arwu": "501–600",
@@ -151,7 +151,7 @@
       "name": "Medizinische Universität Innsbruck",
       "short": "MedUni Innsbruck",
       "city": "Innsbruck",
-      "note": "Tıp üniversitesi; bilgisayar bilimi yüksek lisansı yok.",
+      "note": "Tıp üniversitesi (resmî katalog doğrulandı); yalnız tıp, moleküler tıp, farmasötik bilimler, psikoterapi ve doktora programları var (bilgisayar bilimi YL yok).",
       "ranks": {
         "the": "=239",
         "arwu": "501–600",
@@ -256,7 +256,7 @@
       "name": "Institute of Science and Technology Austria",
       "short": "ISTA",
       "city": "Klosterneuburg",
-      "note": "Yalnızca doktora veren enstitü; yüksek lisans programı yok.",
+      "note": "Doğrulandı: yalnızca doğrudan doktora (PhD) veren enstitü; yüksek lisans programı yok (son başvuru 8 Ocak 2027).",
       "ranks": {
         "csr": "174"
       }

@@ -11,8 +11,8 @@
   "stipend": { "amount": 43700, "currency": "HUF", "per": "month" },
   "stipendNote": "Lisans ve yüksek lisansta aylık 43.700 HUF. Yurt ya da aylık 40.000 HUF kira yardımı ve yılda 65.000 HUF sağlık katkısı ayrıca. Aylık burs tek başına yaşam giderini karşılamaz.",
   "extras": ["Yurt veya aylık 40.000 HUF kira yardımı", "Yıllık 65.000 HUF sağlık katkısı", "Sağlık hizmeti"],
-  "blockedAccount": "unknown",
-  "blockedAccountNote": "Macaristan'ın oturum izni için geçim kanıtı kuralı araştırılmadı.",
+  "blockedAccount": "replaces",
+  "blockedAccountNote": "Macaristan öğrenci oturum izninde (OIF/NDGAP) sabit bir HUF/EUR geçim alt sınırı yayımlanmamış; resmi burs sertifikası (scholarship certificate) banka hesap dökümü yerine geçerli geçim kanıtı sayılır. Ayrıca Macar devlet bursu alanlar (Stipendium Hungaricum dahil) 24.000 HUF tutarındaki oturum izni işlem harcından muaftır.",
   "turkish": "yes",
   "cs": "yes",
   "requirements": {
@@ -36,7 +36,9 @@
   "sources": [
     { "label": "SH Operasyonel Yönetmelik: burs kalemleri (PDF)", "url": "https://stipendiumhungaricum.hu/documents/stipendium_hungaricum/OR/SH_OR.pdf" },
     { "label": "SH gönderici ortaklar: Türkiye alanları ve MEB", "url": "https://stipendiumhungaricum.hu/partners/" },
-    { "label": "SH başvuru takvimi 2026/2027", "url": "https://stipendiumhungaricum.hu/apply/" }
+    { "label": "SH başvuru takvimi 2026/2027", "url": "https://stipendiumhungaricum.hu/apply/" },
+    { "label": "Macaristan OIF: öğrenci oturumu geçim kanıtı", "url": "https://oif.gov.hu/factsheets/residence-of-the-student-pupil" },
+    { "label": "Macaristan OIF: harç muafiyeti (devlet bursiyerleri)", "url": "https://oif.gov.hu/procedural-fees" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-11-13"
 }

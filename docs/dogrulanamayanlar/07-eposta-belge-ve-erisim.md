@@ -118,8 +118,17 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: Dışişleri Bakanlığı (Auswärtiges Amt) Finansman SSS'si Alman kamu / tanınmış kurum burslarının bloke hesap yerine geçebileceğini doğruluyor; ancak bireysel burs mektubunun konsoloslukta tek başına yeterli görülüp görülmeyeceği temsilcilik ve okul formatına göre teyit edilmeli.
   - Şu an: Soru-Cevap `abd-dogrudan-doktora` / `bloke-hesapsiz-yollar`.
   - Nereden: Saarbrücken Graduate School of CS ofisi ve Türkiye'deki Alman temsilciliği.
+- [ ] **YLSY bursiyerlerinde Almanya vizesi ("vermittelt" aracılık şartı)**
+  - Neden: `auswaertiges-amt.de` Finansman SSS'si (08) menşe ülke kamu bursunu yalnızca DAAD veya başka bir Alman burs kuruluşu yerleştirmeye aracılık ettiyse (`vermittelt`) bloke hesap yerine sayıyor; MEB/YLSY ödenekleri `1.840 €/ay` eşiğin üstünde olsa da Türkiye temsilciliklerinin pratikte hangi ek belgeyi istediği resmi olarak yayımlanmıyor.
+  - Şu an: `ylsy.json` → `blockedAccount: unknown`, `blockedAccountNote`.
+  - Nereden: MEB YLSY / Almanya temsilciliği.
 
 ## İnsan doğrulaması (CAPTCHA) veya resmi statik verisi olmayanlar
+
+- [ ] **TEV-ŞÖLEN: SharePoint uygun üniversite/alan listesi ve kapsam dağılımı**
+  - Neden: `tev.org.tr/burs/tr/30/TEV-SOLEN-Bursu` sayfasındaki üniversite/alan XLSX tablosu Microsoft kurumsal oturumu (`login.microsoftonline.com`) arkasında olduğu için otomatik okunamadı; 2 yıl toplam `26.335 €` tutarının okul ücreti ile yaşam gideri arasındaki dağılımı ve geçim kanıtı sayılma durumu ilan metninde ayrıştırılmıyor.
+  - Şu an: `tev-solen.json` → `tuition: varies`, `blockedAccount: unknown`, `csNote`.
+  - Nereden: `tev.org.tr` (oturumlu indirilecek Excel) veya TEV burs ofisi.
 
 - [ ] **FAU (`AI`, `Data Science`, `IIS`): GRE şartı ve güncel sayfa erişimi**
   - Neden: 13 Kasım 2026'da tekrar denendi; `www.fau.eu/degree-program/*`, `win.rw.fau.de` ve `www.ai.study.fau.eu` Techaro Anubis Proof-of-Work bot korumasının arkasında, `iis.rw.fau.de` ise DNS çözümlemediği için GRE ve güncel program ayrıntıları otomatik araçlarla okunamadı.
