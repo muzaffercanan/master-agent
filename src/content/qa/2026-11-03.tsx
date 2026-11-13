@@ -244,7 +244,7 @@ export const QA_2026_11_03: QaEntry[] = [
         <h3>İş bulunca</h3>
         <ul>
           <li>Arama izni bir köprü. İş bulunca çalışma iznine geçiyorsun: AB Mavi Kart, Avusturya'da Kırmızı-Beyaz-Kırmızı Kart, Hollanda'da kalifiye göçmen izni gibi.</li>
-          <li>Almanya'da 2026 Mavi Kart maaş eşiği 50.700 €. Son 3 yılda mezun olanlar ve BT uzmanları için indirimli eşik 45.934,20 €. Bu iki sayı üçüncü taraf kaynaklardan; resmi sayfadan doğrulamadım.</li>
+          <li>Almanya'da 2026 Mavi Kart (§ 18g AufenthG) maaş eşiği genel 50.700 €/yıl (4.225 €/ay) brüt. Son 3 yılda mezun olanlar, darboğaz meslekleri (BT dahil) ve derecesiz BT uzmanları için indirimli eşik 45.934,20 €/yıl (3.827,85 €/ay) brüt (Bundesanzeiger ve BAMF'tan doğrulandı).</li>
         </ul>
 
         <h3>Gerçekte ne oluyor?</h3>
@@ -276,7 +276,6 @@ export const QA_2026_11_03: QaEntry[] = [
       "Portekiz: yalnızca haber ve blog kaynakları; resmi AIMA sayfası bulunamadı.",
       "Slovenya, Hırvatistan, Macaristan, Çekya, Yunanistan ve Lüksemburg'a bakılmadı.",
       "Hareketlilikle geçilen ülkelerin (madde 25/9) iş arama hakkı tanıyıp tanımadığı yalnızca Almanya (resmi) ve Belçika (özet) için kontrol edildi.",
-      "Almanya Mavi Kart 2026 eşikleri (50.700 € / 45.934,20 €) üçüncü taraf kaynaklardan.",
       "'Geri dönme zorunluluğu yok' bilgisi Komisyon'un bir bilgilendirme sunumundan; EACEA burs sözleşmesi okunmadı.",
       "Program tablosundaki ülkeler uygulamanın Erasmus Mundus kayıtlarından; bu soru için program sayfaları yeniden açılmadı.",
     ],
@@ -284,6 +283,8 @@ export const QA_2026_11_03: QaEntry[] = [
       { label: "EUR-Lex – Direktif (AB) 2016/801, madde 25 ve 31", url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016L0801" },
       { label: "Almanya – § 20 AufenthG", url: "https://www.gesetze-im-internet.de/aufenthg_2004/__20.html" },
       { label: "Almanya – § 4a AufenthG", url: "https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html" },
+      { label: "Bundesanzeiger – BMI Bekanntmachung zu § 18g AufenthG (2026)", url: "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf?inline=" },
+      { label: "BAMF – The EU Blue Card", url: "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html" },
       { label: "Avusturya – migration.gv.at, Graduates", url: "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/graduates/" },
       { label: "İtalya – TUI madde 39-bis.1 (Brocardi)", url: "https://www.brocardi.it/testo-unico-immigrazione/titolo-v/capo-ii/art39bis1.html" },
       { label: "Finlandiya – Migri, Seeking work after graduation", url: "https://migri.fi/en/seeking-work-after-graduation-or-completion-of-research" },

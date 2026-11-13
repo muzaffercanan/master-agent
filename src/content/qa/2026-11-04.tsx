@@ -27,16 +27,16 @@ export const QA_2026_11_04: QaEntry[] = [
     asked: "2026-11-04",
     checked: "2026-11-04",
     short:
-      "Baban, oturduğu şehrin yabancılar dairesinde (Ausländerbehörde) resmi bir taahhütname (Verpflichtungserklärung) verirse bloke hesaba hiç gerek kalmayabilir. Bunun için Almanya'da ana ikameti, Alman veya AB vatandaşı değilse geçerli bir oturum izni ve maaşının haczedilebilir kısmının ayda en az 992 €'yu karşılaması gerekiyor. 2026 haciz tablosuna göre bu, kimseye bakmakla yükümlü değilse yaklaşık 3.010 € net, bir kişiye bakıyorsa yaklaşık 4.170 €, iki kişiye bakıyorsa yaklaşık 4.925 € net maaş demek. Bürgergeld alıyorsa, deneme süresindeyse veya geliri yalnızca birikimse olamaz. Kısmi bloke hesabı taahhütnameyle tamamlayan somut bir forum örneği bulamadım; resmi metin kombinasyona kapı açıyor ama taahhütnamenin kendisi kısmi değil.",
+      "Baban, oturduğu şehrin yabancılar dairesinde (Ausländerbehörde) resmi bir taahhütname (Verpflichtungserklärung, §§ 66–68 AufenthG) verirse bloke hesaba hiç gerek kalmayabilir. Bunun için Almanya'da ana ikameti, Alman veya AB vatandaşı değilse geçerli bir oturum izni ve maaşının haczedilebilir kısmının ayda en az 992 €'yu karşılaması gerekiyor. 1 Temmuz 2026 haciz tablosuna göre bu, kimseye bakmakla yükümlü değilse en az 3.010,00 € net, bir kişiye bakıyorsa en az 4.170,00 € net, iki kişiye bakıyorsa en az 4.921,36 € net maaş demek (Berlin'in VAB 31.08.2026 kılavuzu da aynı tabloyu kullanıyor). Bürgergeld alıyorsa, deneme süresindeyse veya geliri yalnızca birikimse olamaz. Ankara Büyükelçiliği resmi §§ 66–68 belgesini şart koşuyor; elden/noterden mektup yerine geçmiyor. digital.diplo.de/studium finansman kaynaklarını birleştirmeye açık, ancak taahhütnamenin kendisi kısmi verilemiyor.",
     body: () => (
       <>
         <h3>Taahhütname nedir?</h3>
         <ul>
-          <li>Almanya'da yaşayan birinin, senin Almanya'daki bütün geçim masraflarını üstlendiğini yabancılar dairesi önünde imzaladığı resmi belge (§§ 66, 68 AufenthG). Öğrenim gibi uzun süreli kalışlar için yalnızca yabancılar dairesinde verilebiliyor; noterden veya elle yazılmış bir mektup yerine geçmiyor.</li>
+          <li>Almanya'da yaşayan birinin, senin Almanya'daki bütün geçim masraflarını üstlendiğini yabancılar dairesi önünde imzaladığı resmi belge (§§ 66, 68 AufenthG). Öğrenim gibi uzun süreli kalışlar için yalnızca yabancılar dairesinde resmi onaylı verilebiliyor; noterden veya elle yazılmış bir mektup yerine geçmiyor.</li>
           <li>Kefil olan kişi <b>5 yıl</b> boyunca devletin senin için yaptığı bütün masraflardan sorumlu: barınma, geçim, hastalık ve bakım, gerekirse ülkeden çıkış ve sınır dışı etme masrafları. Sonradan geri alınamıyor (Leipzig).</li>
           <li>Ücret 29 €. Gelir yetersiz çıksa da ödeniyor.</li>
-          <li>Daire geliri yetersiz bulursa belgeye "Bonität nicht nachgewiesen" (ödeme gücü kanıtlanmadı) yazıyor. Berlin'e göre bu notlu belge uzun süreli vizede geçim kanıtı sayılmıyor. Yani belgeyi almak yetmiyor, "kanıtlandı" olarak çıkması gerekiyor.</li>
-          <li>Ankara Büyükelçiliği'nin Türkçe sayfası geçim kanıtı olarak bloke hesabı ve "Almanya'dan alınan taahhütnameyi" sayıyor; yani Türkiye'den başvuruda bu yol açık.</li>
+          <li>Daire geliri yetersiz bulursa belgeye "Bonität nicht nachgewiesen" (ödeme gücü kanıtlanmadı) yazıyor. Berlin'e (VAB 2.3.1.14) ve Türkiye'deki temsilciliklerin vize notlarına göre belge üzerinde <b>"Bonität nachgewiesen"</b> (ödeme gücü kanıtlanmıştır) ile kalış amacı olarak <b>"zum Sprachkurs/Studium"</b> (veya "Studium") yazması şart; "kanıtlanmadı" notlu belge vizede geçmiyor.</li>
+          <li>Ankara Büyükelçiliği'nin Öğrenim Bilgi Notu (Stand: 18.08.2025) ile İstanbul/İzmir temsilcilik sayfaları geçim kanıtı olarak bloke hesap (11.904 €) yanında §§ 66–68 AufenthG uyarınca yabancılar dairesince imzası resmi onaylı taahhütnameyi açıkça sayıyor; Türkiye'den başvuruda bu yol açık, ancak resmi olmayan ebeveyn yazıları kabul listesinde yer almıyor.</li>
         </ul>
 
         <h3>Babanın garantör olabilmesi için şartlar</h3>
@@ -51,31 +51,32 @@ export const QA_2026_11_04: QaEntry[] = [
               <tr><td>Gelir miktarı</td><td>Maaşın haczedilebilir kısmı (§ 850c ZPO) senin aylık ihtiyacını, yani 992 €'yu karşılamalı (Münih). Gereken net maaş babanın bakmakla yükümlü olduğu kişi sayısına göre değişiyor; aşağıdaki tabloya bak.</td><td><Src k="resmi" /></td></tr>
               <tr><td>Deneme süresi</td><td>Çalışanlar genelde deneme süresini (Probezeit) bitirmiş olmalı (Leipzig).</td><td><Src k="resmi" /></td></tr>
               <tr><td>Borçlar</td><td>Kredi taksitleri haczedilebilir gelirden düşülüyor (Leipzig). Ev kredisi veya tüketici kredisi gereken maaşı yükseltir.</td><td><Src k="resmi" /></td></tr>
-              <tr><td>Birden fazla kişi</td><td>Leipzig'de yükümlülüğü birden fazla kişi paylaşamıyor. Münih iki kişinin birlikte imzalamasından söz ediyor (ücret ikiye katlanıyor). Annenle babanın gelirini toplamak şehre göre değişir.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Birden fazla kişi</td><td>Leipzig'de yükümlülüğü birden fazla kişi paylaşamıyor. Münih iki kişinin birlikte imzalamasından söz ediyor (ücret ikiye katlanıyor). Berlin (VAB 2.3.1.13) üçüncü kişilerin kısmi tutarlarla bölüşmesine izin vermiyor; ancak eşler bir kişi için birlikte verebiliyor ve özel mağduriyet (Härtefall) halinde en fazla 5 kişi ayrı harç ödeyerek müşterek borçlu (gesamtschuldnerische Haftung) olabiliyor.</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
         </div>
 
         <h3>Babanın ne kadar kazanması gerekiyor?</h3>
         <p>
-          2026 haciz tablosuna göre (1 Temmuz 2026 – 30 Haziran 2027 arası geçerli; temel muafiyet 1.587,40 €, ilk bakmakla yükümlü olunan kişi için +597,42 €, sonrakiler için +332,83 €) haczedilebilir kısmın 992 €'ya ulaştığı net maaşlar şöyle:
+          1 Temmuz 2026 – 30 Haziran 2027 arası geçerli resmi haciz tablosuna (BGBl. 2026 I Nr. 80; 4.866,30 € net tavanın üzeri %100 haczedilebilir) ve 992 €/ay BAföG öğrenci tutarına göre gereken net aylık maaşlar şöyle:
         </p>
         <div className="tbl-wrap">
           <table className="qa-table">
-            <thead><tr><th>Babanın bakmakla yükümlü olduğu kişi</th><th>Gereken net maaş (aylık, yaklaşık)</th></tr></thead>
+            <thead><tr><th>Babanın bakmakla yükümlü olduğu kişi</th><th>Gereken en az net maaş (aylık)</th></tr></thead>
             <tbody>
-              <tr><td>Hiç kimse</td><td className="num">3.010 €</td></tr>
-              <tr><td>1 kişi</td><td className="num">4.170 €</td></tr>
-              <tr><td>2 kişi</td><td className="num">4.925 €</td></tr>
-              <tr><td>3 kişi</td><td className="num">5.260 €</td></tr>
-              <tr><td>4 kişi</td><td className="num">5.525 €</td></tr>
+              <tr><td>Hiç kimse</td><td className="num">3.010,00 €</td></tr>
+              <tr><td>1 kişi</td><td className="num">4.170,00 €</td></tr>
+              <tr><td>2 kişi</td><td className="num">4.921,36 €</td></tr>
+              <tr><td>3 kişi</td><td className="num">5.255,44 €</td></tr>
+              <tr><td>4 kişi</td><td className="num">5.522,96 €</td></tr>
+              <tr><td>5 ve üzeri kişi</td><td className="num">5.723,91 €</td></tr>
             </tbody>
           </table>
         </div>
         <ul>
-          <li><b>Kimler sayılıyor (Leipzig):</b> kendi geliri yetmeyen eş, reşit olmayan çocuklar ve 25 yaşın altında olup hâlâ bakılması gereken yetişkin çocuklar. Eşinin kendi geliri varsa belgesini eklemek öneriliyor; geliri yeterliyse yükümlülük sayılmayabiliyor.</li>
-          <li><b>Senin durumun belirsiz:</b> 25 yaşın altında ve öğrenciysen babanın sana karşı da nafaka yükümlülüğü sayılabilir. Taahhütnamenin konusu olan kişinin ayrıca bakmakla yükümlü olunan kişi olarak sayılıp sayılmadığını bulamadım. Sayılırsa, örneğin evli ve eşi çalışmayan bir baba için "2 kişi" satırı geçerli olur (yaklaşık 4.925 €).</li>
-          <li>Bu rakamlar benim hesabım; Münih'in yöntemiyle (haczedilebilir kısım ≥ 992 €) resmi tablodan çıkardım. Berlin'in kendi tablosunu kullandığı söyleniyor; o belgeyi açamadım. Leipzig'in bilgi notundaki örnek hâlâ eski tabloyla ve 934 €'yla hesaplanmış.</li>
+          <li><b>Kimler sayılıyor (belediyeye göre değişiyor):</b> Leipzig kendi geliri yetmeyen eşi, reşit olmayan çocukları ve 25 yaşın altında olup hâlâ bakılması gereken yetişkin çocukları sayıyor (eşin yeterli kendi geliri varsa düşmeyebiliyor). Berlin'in VAB 2.3.1.14 kuralı ise yalnızca <b>eş ve reşit olmayan evlenmemiş çocukları</b> sayıyor ve <b>kendi gelirleri olup olmamasını tamamen önemsiz</b> görüyor.</li>
+          <li><b>Senin durumun:</b> Berlin'de reşit (&gt; 18) üniversite öğrencisi çocuk 2.3.1.14 tablosunda "reşit olmayan çocuk" sayılmıyor, ayrı § 68 taahhütnamesi veya Almanya içi uzatmada noter onaylı ebeveyn desteğiyle (2.3.5) çözülüyor. Leipzig gibi şehirlerdeyse 25 yaş altı öğrenci çocuk da yükümlülüğe eklenebiliyor; bu yüzden babanın şehrindeki daireye "başvurulan çocuğun da ek sütun sayısına dahil edilip edilmediğini" sormak en doğrusu. Örneğin eş + 1 çocuk (2 kişi) hesabına girerse eşik 4.921,36 € net olur.</li>
+          <li><b>Berlin yöntemi de doğrulandı:</b> Berlin Yabancılar Dairesi'nin resmi kılavuzu (VAB 2.3.1.14 ve 2.3.5, 31.08.2026) da öğrenci taahhütnamesinde doğrudan aynı ZPO § 850c haciz tablosunu ve 992 €/ay BAföG oranını esas alıyor (30 yaş üstü adayda aylık azami 168 € hastalık/bakım sigortası farkı eklenebiliyor). Leipzig'in bilgi notundaki örnek hâlâ eski tabloyla ve 934 €'yla hesaplanmış.</li>
         </ul>
 
         <h3>Hangi durumlarda olamaz?</h3>
@@ -89,8 +90,8 @@ export const QA_2026_11_04: QaEntry[] = [
 
         <h3>Kısmi bloke hesap + taahhütname</h3>
         <ul>
-          <li><b>Resmi metin kombinasyona kapı açıyor.</b> Almanya Dışişleri'nin bloke hesap sayfası, hesaptaki paranın geçim masraflarını karşılaması gerektiğini, "vize işleminde ek olarak başka finansman kanıtları sunulmadıkça" diye yazıyor. Managua'daki (Nikaragua) Alman temsilciliği bunu burs için açıkça uyguluyor: burs aylık tutarın altındaysa fark diğer yollarla gösteriliyor.</li>
-          <li><b>Ama taahhütname kısmi bir belge değil.</b> Kefil bütün masraflardan sorumlu oluyor ve Münih ödeme gücünü 992 €'nun tamamı için ölçüyor. Bir yabancılar dairesinin "bloke hesapta 8.000 € var, sen yalnızca kalanını karşıla" diye daha düşük bir gelirle onay verip vermediği hiçbir resmi sayfada yazmıyor.</li>
+          <li><b>Resmi portal kombinasyona açık.</b> Konsolosluk Hizmet Portalı (<a href="https://digital.diplo.de/studium" target="_blank" rel="noreferrer">digital.diplo.de/studium</a>) geçim kanıtının bloke hesap, taahhütname, burs veya <i>"farklı finansman biçimlerinin birleştirilmesiyle"</i> sunulabileceğini yazıyor; Türkiye temsilciliklerinin Bilgi Notu 46F'si de burs/maaş ile 992 € arasındaki farkın bloke hesap veya taahhütnameyle kapatılabileceğini belirtiyor.</li>
+          <li><b>Ama taahhütname kısmi kesilmiyor.</b> Kefil bütün masraflardan sorumlu oluyor; Münih ödeme gücünü 992 €'nun tamamı için ölçüyor, Berlin VAB 2.3.1.13 de birden fazla üçüncü kişinin yalnızca kısmi tutarlar için taahhütname vermesini kabul etmiyor. Yani geliri düşük bir babanın "eksik kalan kısım için" düşük eşikten taahhütname alabilmesi temsilciliğin ve belediyenin takdirine kalıyor.</li>
           <li><b>Forumlar:</b> somut, ilk elden bir örnek bulamadım.
             <ul>
               <li>Türkçe deutschstudent forumundaki bloke hesap başlıkları (2022, 2024) yalnızca havalenin yetişmemesini ve banka seçimini konuşuyor; taahhütname geçmiyor.</li>
@@ -104,21 +105,20 @@ export const QA_2026_11_04: QaEntry[] = [
 
         <h3>Pratik adımlar</h3>
         <ul>
-          <li>Babanın oturduğu şehrin yabancılar dairesinin "Verpflichtungserklärung" sayfasını bul. Berlin'in bağlayıcı olmayan bir çevrimiçi ön kontrolü var (arama özetinden); Leipzig belgeleri e-postayla inceleyip sonucu bildiriyor.</li>
-          <li>Bazı daireler taahhütnameyi vize başvurusundan önce almıyor, ödeme gücünü başvuru geldikten sonra kontrol ediyor. Böyle bir durumda Managua temsilciliği, vize dosyasına kefilin imzaladığı resmi olmayan bir taahhüt mektubu ve kimlik kopyası eklenmesini öneriyor; Türkiye'deki temsilciliğin buna ne dediğini bilmiyorum.</li>
+          <li>Babanın oturduğu şehrin yabancılar dairesinin "Verpflichtungserklärung" sayfasını bul (Berlin Service Portal 326540 belgeleri önceden sıralıyor; Leipzig belgeleri e-postayla inceleyip sonucu bildiriyor).</li>
+          <li>Türkiye'den uzun süreli öğrenim vizesinde Ankara Merkblatt (18.08.2025), yabancılar dairesince imzası resmi onaylı §§ 66–68 taahhütnamesini arıyor; resmi olmayan mektup yerine geçmiyor. (Almanya'ya yerleştikten sonra oturum iznini uzatırken ise Berlin VAB 2.3.5 noter onaylı ebeveyn taahhüdü + gelir ve son 6 ay hesap dökümünü de sayabiliyor.)</li>
           <li>Kabul mektubu gelmeden önce babanla belgeleri hazırla (bordrolar, iş sözleşmesi, kira sözleşmesi, varsa kredi belgeleri). Erteleme konusu için <Link to="/soru-cevap?s=kabul-erteleme">kabul erteleme</Link> cevabına bak.</li>
         </ul>
       </>
     ),
     unverified: [
-      "Gereken net maaşlar (3.010 / 4.170 / 4.925 / 5.260 / 5.525 €) benim hesabım: Münih'in 992 € kuralı resmi 2026 haciz tablosuna uygulandı. Her şehir aynı yöntemi kullanmayabilir; Berlin'in kendi bonite tablosu (Merkblatt LEA 5010) bot engeli yüzünden açılamadı.",
-      "Taahhütnamenin konusu olan çocuğun (sen) babanın 'bakmakla yükümlü olduğu kişi' sayılıp sayılmadığı bulunamadı.",
-      "Kısmi bloke hesabın kısmi bonite ile birleştirilip birleştirilemeyeceği: hiçbir resmi sayfada yok; forumlarda somut, ilk elden örnek bulunamadı. Reddit taranamadı.",
-      "Türkiye'deki Alman temsilciliklerinin taahhütnameyi hangi koşullarla (resmi mi, resmi olmayan mı, ne kadar eski olabilir) kabul ettiği okunmadı; yalnızca Türkçe sayfadaki 'Almanya'dan alınan taahhütname' ifadesi var.",
-      "Anne ve babanın gelirini birleştirerek ortak taahhütname verip veremeyeceği şehre göre değişiyor; yalnızca Leipzig (hayır) ve Münih (iki imzacı mümkün) okundu.",
-      "Ebeveyn gelir belgeleriyle (taahhütname olmadan) geçim kanıtı: Dışişleri SSS'si sayıyor, Türkiye sayfası saymıyor; temsilcilikle teyit edilmedi.",
+      "Berlin dışındaki belediyelerde taahhütnamenin konusu olan 25 yaş altı öğrenci çocuğun babanın 'bakmakla yükümlü olduğu kişi' sütununa eklenip eklenmediği (Berlin reşit çocuğu bu sütuna katmazken Leipzig 25 yaş altına kadar sayabiliyor).",
+      "Kısmi bloke hesabın düşük boniteli bir taahhütnameyle tamamlanıp tamamlanamayacağı: digital.diplo.de genel olarak kaynak birleştirmeye izin verse de temsilcilik ve belediye düzeyinde yazılı örnek yok; forumlarda somut, ilk elden örnek bulunamadı.",
+      "Anne ve babanın ortak taahhütname verip veremeyeceği belediyeye göre değişiyor; Leipzig (hayır), Münih (iki imzacı mümkün) ve Berlin (VAB 2.3.1.13: eşler evet, diğer üçüncü kişiler yalnız özel mağduriyet halinde) dışında tüm şehirler okunmadı.",
     ],
     sources: [
+      { label: "Berlin – Verfahrenshinweise zum Aufenthalt in Berlin (VAB 2.3.1.13–14 & 2.3.5, 31.08.2026, PDF)", url: "https://www.berlin.de/einwanderung/_assets/20191129.pdf" },
+      { label: "Ankara Büyükelçiliği – Merkblatt Studium (Stand: 18.08.2025, PDF)", url: "https://tuerkei.diplo.de/resource/blob/2730506/be9f0c7a618fa31b5375408134f3665d/merkblatt-studium-dt-data.pdf" },
       { label: "Leipzig Yabancılar Dairesi – Uzun süreli kalış için taahhütname bilgi notu (Ocak 2026, PDF)", url: "https://static.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/02.3_Dez3_Umwelt_Ordnung_Sport/32_Ordnungsamt/Auslaenderangelegenheiten/Visum-Verpflichtungserklaerung/Merkblatt-zur-Verpflichtungserklarung-fuer-langfristige-Aufenthalte.pdf" },
       { label: "Münih – Verpflichtungserklärung abgeben", url: "https://stadt.muenchen.de/service/info/verpflichtungserklarung-abgeben/1063741/" },
       { label: "Berlin – Verpflichtungserklärung (Service Berlin 326540)", url: "https://service.berlin.de/dienstleistung/326540/" },
@@ -126,6 +126,7 @@ export const QA_2026_11_04: QaEntry[] = [
       { label: "Almanya Dışişleri – Sperrkonto", url: "https://www.auswaertiges-amt.de/de/sperrkonto-375488" },
       { label: "Alman Büyükelçiliği Managua – Finanzierung im Visumsverfahren und Sperrkonto", url: "https://managua.diplo.de/ni-de/service/05-VisaEinreise/sperrkonto/2163974" },
       { label: "Almanya'nın Türkiye temsilcilikleri – Eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
+      { label: "Almanya'nın Türkiye temsilcilikleri – Bilgi Notu 46F (taahhütnamede Bonität nachgewiesen ve Studium şartı)", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2769646-2769646" },
       { label: "Konsolosluk Hizmet Portalı – Studies (992 €/ay)", url: "https://digital.diplo.de/studium" },
       { label: "deutschstudent forumu – Vize görüşmesinde bloke hesap (2022)", url: "https://community.deutschstudent.com/viewtopic.php?t=18803" },
       { label: "deutschstudent forumu – Bloke hesap (2024)", url: "https://community.deutschstudent.com/viewtopic.php?t=21705" },
@@ -155,8 +156,8 @@ export const QA_2026_11_04: QaEntry[] = [
         <ul>
           <li><b>Tutar:</b> Almanya Dışişleri'nin konsolosluk portalına göre öğrenci vizesi için ayda en az <b>992 €</b> göstermen gerekiyor. Vize genellikle bir yıllık verildiği için bu yıllık <b>11.904 €</b> demek.</li>
           <li><b>Eksik tutarla vize yok.</b> Geçim kanıtı vize başvurusunda isteniyor; 8–9 bin € ile başvurursan reddedilir. Yani bu senaryoda o dönem kaçar.</li>
-          <li><b>Kanıt yolları:</b> bloke hesap, Almanya'da yaşayan birinin verdiği taahhütname (Verpflichtungserklärung) veya burs. Uygulamadaki Almanya kaydına göre (Dışişleri SSS'si) kısmi bir bursun farkı bloke hesapla veya taahhütnameyle tamamlanabiliyor. Kısmi bloke hesap ile kısmi taahhütnamenin birleştirilip birleştirilemeyeceği yazmıyor; bunu başvurmadan önce temsilciliğe sor.</li>
-          <li>Ankara'daki temsilciliğin Türkçe sayfası yalnızca bloke hesabı ve Almanya'dan alınan taahhütnameyi sayıyor. Öğrenci vizesi başvurusu konsolosluk portalından (digital.diplo.de) çevrimiçi de yapılabiliyor.</li>
+          <li><b>Kanıt yolları:</b> bloke hesap (11.904 €), Almanya'da yaşayan birinin yabancılar dairesince onaylı resmi taahhütnamesi (§§ 66–68 AufenthG) veya burs. <a href="https://digital.diplo.de/studium" target="_blank" rel="noreferrer">digital.diplo.de/studium</a> portalı finansman biçimlerinin birleştirilebileceğini (ve kısmi burs farkının bloke hesap ya da taahhütnameyle kapatılabileceğini) açıkça yazıyor. Buna karşılık taahhütnamenin kendisi tam tutar için verildiğinden, kısmi bloke hesap + düşük boniteli taahhütnamenin Türkiye'deki temsilcilikte kabul edilip edilmeyeceğini başvurmadan önce sormak gerekir.</li>
+          <li><b>Türkiye'de vize bekleme ve işlem süresi:</b> öğrenci vizesi başvuruları çevrimiçi olarak <a href="https://digital.diplo.de/studium" target="_blank" rel="noreferrer">digital.diplo.de</a> üzerinden yapılıyor. Almanya'nın Türkiye temsilciliklerinin randevu bekleme süresi sayfası öğrenim vizesinde temsilciliğe göre <b>1–4 ay</b> arası bekleme süresi (çevrimiçi ön değerlendirme dahil birkaç aylık bekleme) bildiriyor. Evraklar tamamlanıp yabancılar dairesine iletildikten sonra Ankara Öğrenim Bilgi Notu (Stand: 18.08.2025) işlem süresini genellikle <b>yaklaşık 4–6 hafta</b> olarak veriyor; Auswärtiges Amt genel ulusal vize sayfası ise yabancılar dairesi katılımı gereken dosyalarda <b>3 aya kadar</b> (istisnai halde daha uzun) süre tanıyor.</li>
         </ul>
 
         <h3>Programdan programa fark</h3>
@@ -245,8 +246,7 @@ export const QA_2026_11_04: QaEntry[] = [
     ),
     unverified: [
       "Atlastaki Alman okullarının çoğu (Mannheim, Saarland, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe, Deggendorf) için yazılı bir erteleme veya geç geliş kuralı bulunamadı.",
-      "Kısmi bloke hesap ile kısmi taahhütnamenin (Verpflichtungserklärung) birleştirilip birleştirilemeyeceği resmi sayfada yazmıyor.",
-      "Türkiye'deki Alman temsilciliklerinde öğrenci vizesinin ne kadar sürdüğüne dair resmi bir süre bulunamadı; üçüncü taraf kaynaklar 1–3 ay diyor.",
+      "digital.diplo.de finansman biçimlerinin birleştirilmesine izin verse de kısmi bloke hesap ile düşük boniteli bir taahhütnamenin (Verpflichtungserklärung) birlikte kabul edilip edilmeyeceği temsilcilik sayfasında açıkça yazmıyor.",
       "İlk dönemde izin (Urlaubssemester) alınıp alınamayacağına dair bir okul kuralı okunmadı.",
       "Vizesi gecikip bir sonraki döneme yeni kabul alan adayın mevcut vize başvurusunu yeni kabul mektubuyla güncelleyip güncelleyemeyeceği bilinmiyor.",
       "TU Wien ve JKU'da kayıt son gününden sonra kabulün bir sonraki döneme taşınıp taşınmadığı yazmıyor.",
@@ -262,6 +262,10 @@ export const QA_2026_11_04: QaEntry[] = [
       { label: "Almanya Dışişleri – Konsolosluk Hizmet Portalı, Studies", url: "https://digital.diplo.de/studium" },
       { label: "Almanya Dışişleri SSS – Öğrenci vizesinde finansman", url: "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/08-finanzierung-606220" },
       { label: "Almanya'nın Türkiye temsilcilikleri – Eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
+      { label: "Almanya'nın Türkiye temsilcilikleri – Ulusal vize bekleme süreleri", url: "https://tuerkei.diplo.de/tr-de/service/05-visaeinreise/2729790-2729790" },
+      { label: "Ankara Büyükelçiliği – Merkblatt Studium (Stand: 18.08.2025, PDF)", url: "https://tuerkei.diplo.de/resource/blob/2730506/be9f0c7a618fa31b5375408134f3665d/merkblatt-studium-dt-data.pdf" },
+      { label: "Almanya Dışişleri – Nationale Visa (3 aya kadar işlem süresi)", url: "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/nationale-visa" },
+      { label: "Konsolosluk Hizmet Portalı – FAQ", url: "https://digital.diplo.de/faq" },
       { label: "FAU ACES – FAQ (erteleme mümkün değil)", url: "https://aces.study.fau.eu/prospective-students/faq" },
       { label: "Frankfurt UAS – Verspätete Einreise (geç geliş ve erteleme)", url: "https://www.frankfurt-university.de/internationale-zulassung/verspaetete-einreise" },
       { label: "KIT International – FAQ (kabul erteleme yok)", url: "https://www.intl.kit.edu/istudies/7392.php" },

@@ -94,22 +94,22 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
 
 ## Konsolosluk ve yabancılar dairesi soruları
 
-- [ ] **Kısmi bloke hesap + taahhütname birleştirilebilir mi?**
-  - Neden: Dışişleri sayfası ("veya" / "ek olarak başka finansman kanıtları sunulmadıkça") ve Managua (burs farkı) belirsiz; taahhütnamede kısmi bonite kabul edilip edilmediği yazmıyor. Forumlarda somut örnek yok; Reddit taranamadı. (4 Kasım `garantor-baba` ve `kabul-erteleme` kayıtları birleştirildi.)
+- [ ] **Kısmi bloke hesap + düşük boniteli taahhütname birleştirilebilir mi?**
+  - Neden: `digital.diplo.de/studium` genel olarak finansman kaynaklarını birleştirmeye izin veriyor (ve Bilgi Notu 46F burs açığı kapatmayı sayıyor); ancak Berlin VAB 2.3.1.13 kısmi taahhütnameyi kabul etmiyor ve Türkiye temsilcilikleri düşük boniteli VE + kısmi bloke hesaba dair yazılı örnek vermiyor. (4 Kasım `garantor-baba` ve `kabul-erteleme` kayıtları güncellendi.)
   - Şu an: Soru-Cevap `garantor-baba` ve `kabul-erteleme`.
-  - Nereden: Ankara Büyükelçiliği / İstanbul-İzmir Başkonsolosluğu'na yazılı soru.
-- [ ] **Taahhütnamenin konusu olan çocuk, babanın "bakmakla yükümlü olduğu kişi" sayılıyor mu?**
-  - Neden: hiçbir kaynakta yok. Leipzig 25 yaş altı yetişkin çocukları sayıyor.
+  - Nereden: Ankara Büyükelçiliği / İstanbul-İzmir Başkonsolosluğu'na ve babanın yabancılar dairesine yazılı soru.
+- [ ] **Berlin dışındaki belediyelerde taahhütnamenin konusu olan çocuk, babanın "bakmakla yükümlü olduğu kişi" sayılıyor mu?**
+  - Neden: Berlin VAB 2.3.1.14'te yalnız eş ve reşit olmayan evlenmemiş çocuklar sayılıyor (reşit > 18 çocuk sütuna eklenmiyor), Leipzig ise 25 yaş altı yetişkin öğrenci çocukları da sayabiliyor. Başka şehirlerin aynı adayı hem kefil olunan kişi hem ek bakmakla yükümlü sütununa yazıp yazmadığı belediyeden belediyeye değişiyor.
   - Şu an: Soru-Cevap `garantor-baba`.
   - Nereden: babanın yabancılar dairesi.
-- [ ] **Anne ve babanın ortak taahhütnamesi**
-  - Neden: yalnızca Leipzig (paylaşılamaz) ve Münih (iki imzacı mümkün) okundu.
+- [ ] **Berlin, Leipzig ve Münih dışındaki şehirlerde ortak taahhütname**
+  - Neden: Leipzig (paylaşılamaz), Münih (iki imzacı mümkün) ve Berlin (VAB 2.3.1.13: eşler ortak verebilir, üçüncü kişiler yalnız özel mağduriyette en fazla 5 kişi müşterek) okundu; diğer şehirler belediyeye bağlı.
   - Şu an: Soru-Cevap `garantor-baba`.
   - Nereden: babanın yabancılar dairesi.
-- [ ] **Ebeveyn gelir belgeleriyle geçim kanıtı (taahhütname olmadan)**
-  - Neden: Almanya Dışişleri SSS'si sayıyor, Türkiye temsilcilik sayfası saymıyor.
-  - Şu an: Soru-Cevap `garantor-baba`.
-  - Nereden: Türkiye'deki Alman temsilciliği.
+- [ ] **Berlin, Dresden, Darmstadt, Münih, Aachen, Münster ve Karlsruhe dışındaki şehirlerde oturum uzatmada yan iş sözleşmesi**
+  - Neden: Berlin (VAB 2.3.5 / 305244), Dresden (`≥ 1.075 € brüt` / 3 maaş) ve Darmstadt (daireye bağlı) yanında Münih ve StädteRegion Aachen (`alleinige Nebentätigkeiten` hariç) doğrulandı; adı geçmeyen diğer belediyelerin yerel uygulaması sayfaya göre değişiyor.
+  - Şu an: Soru-Cevap `master-asistanlik`.
+  - Nereden: hedef üniversite şehrinin yabancılar dairesi.
 - [ ] **Bekleyen vize başvurusu yeni dönemin kabul mektubuyla güncellenebilir mi?**
   - Neden: hiçbir resmi kaynakta yazılı kural yok.
   - Şu an: Soru-Cevap `kabul-erteleme`.
@@ -151,3 +151,7 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: güvenilir bir statik çalışma yok; iş ilanı sitelerinin sayıları anlık ve birbirini tutmuyor.
   - Şu an: Soru-Cevap `almanya-is-sehirleri` içinde rakam verilmedi.
   - Nereden: LinkedIn / StepStone anlık arama.
+- [ ] **Almanya'da özel sektör Werkstudent saat ücretini HiWi tarifeleriyle karşılaştıran ulusal istatistik**
+  - Neden: Federal Çalışma Ajansı'nın (BA) canlı Entgeltatlas veritabanı yalnız tam zamanlı sosyal sigortalı çalışanları (`Vollzeitbeschäftigte`) kapsıyor ve Werkstudent'leri açıkça dışlıyor (`Werkstudent` ve `studentische Hilfskraft` aramaları sıfır sonuç veriyor). Yalnız eyalet/kurum HiWi tarifeleri (`TV Stud III` `15,08 €`, `TUM` lisanslı `16,70 €`, `TdL` `15,20–15,81 €`) ve yasal asgari ücret (`2026: 13,90 €`) resmi kaynaklardan doğrulandı.
+  - Şu an: Soru-Cevap `master-asistanlik`.
+  - Nereden: resmi ulusal bir veri seti bulunmuyor (özel sektör ilanları veya sendika araştırmaları).

@@ -140,7 +140,7 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr><td>Aachen, Hannover, Braunschweig <span className="sub"><U id="rwth" />, <U id="hannover" />, <U id="tu-braunschweig" /></span></td><td className="num">≈ 410–470 €</td><td>—</td><td>Mühendislik ağırlıklı şehirler; kira makul. İngilizce iş sınırlı, Almanca öğrenmek gerekir.</td></tr>
               <tr><td>Würzburg, Passau, Deggendorf, Saarbrücken, Kaiserslautern <span className="sub"><U id="wuerzburg" />, <U id="passau" />, <U id="th-deggendorf" />, <U id="saarland" />, <U id="rptu" /></span></td><td className="num">≈ 400–450 €</td><td>Deggendorf: AB dışına 500 €/dönem</td><td>Ucuz ve sakin. Werkstudent ve staj için İngilizce iş çok az; büyük şehre taşınmayı ya da uzaktan çalışmayı baştan planla. Saarbrücken (Saarland) güçlü bir CS okulu, istisna sayılabilir.</td></tr>
               <tr><td>Dresden <span className="sub"><U id="tu-dresden" /></span></td><td className="num">≈ 390 €</td><td>—</td><td>Ucuz; yarı iletken sanayisi güçlü (Infineon, GlobalFoundries, Bosch). Aşağıdaki güvenlik notunu oku.</td></tr>
-              <tr><td>Bochum <span className="sub"><U id="bochum" /></span></td><td className="num">385 €</td><td>—</td><td>Ruhr bölgesinde ucuz; siber güvenlik (Horst Görtz Enstitüsü) güçlü.</td></tr>
+              <tr><td>Bochum <span className="sub"><U id="bochum" /></span></td><td className="num">385 €</td><td>—</td><td>Ruhr bölgesinde ucuz; siber güvenlik alanında Horst Görtz Enstitüsü (150+ araştırmacı, 36 profesör; DFG Mükemmeliyet Kümesi CASA) güçlü.</td></tr>
             </tbody>
           </table>
         </div>
@@ -153,7 +153,7 @@ export const QA_2026_10_30: QaEntry[] = [
           <li><b>Baden-Württemberg:</b> Stuttgart, Mannheim, Karlsruhe, Heidelberg, Freiburg, Tübingen'de AB dışı öğrenci dönem başına 1.500 € öder; iki yılda 6.000 €. Bursun yoksa bu okulları yalnızca belirgin bir avantaj varsa seç.</li>
           <li><b>Küçük şehir + Almanca yok:</b> Passau, Deggendorf, Kaiserslautern gibi yerlerde okul iyi olsa da yarı zamanlı iş ve staj bulmak zor. Ders dışı gelir planın varsa sorun olur.</li>
           <li>
-            <b>Güvenlik:</b> Irkçı şiddet mağdurlarına danışmanlık veren VBRG'nin 2025 raporu, saldırıların özellikle doğu eyaletlerinde ve Berlin'de yüksek olduğunu yazıyor. Büyük üniversite şehirlerinde günlük hayatta bu genelde hissedilmez; risk kırsal ve küçük doğu kasabalarında daha yüksek. Uygulamadaki okullardan doğu eyaletinde olan yalnızca TU Dresden. Eyalet bazında kişi başı rakama ulaşamadım.
+            <b>Güvenlik:</b> Irkçı şiddet mağdurlarına danışmanlık veren VBRG'nin 2025 raporuna göre 13 eyalette toplam 3.167 saldırıdan 1.729'u ırkçı saikli (4.298 mağdur, 604'ü çocuk ve genç). 100.000 kişi başına oranlar doğuda ve Berlin'de belirgin şekilde yüksek: Brandenburg (11,36), Saksonya-Anhalt (10,80), Berlin (10,62), Mecklenburg-Vorpommern (9,98), Thüringen (8,66), Hamburg (8,34) ve Saksonya (7,25); batıda Schleswig-Holstein (5,27), Kuzey Ren-Vestfalya (3,46), Hessen (2,85), Bavyera (2,45), Baden-Württemberg (1,24) ve Aşağı Saksonya (0,61) (Bremen, Rheinland-Pfalz ve Saarland'da bağımsız izleme merkezi yok). Büyük üniversite şehirlerinde günlük hayatta bu genelde hissedilmez; risk kırsal ve küçük doğu kasabalarında daha yüksek. Uygulamadaki okullardan doğu eyaletinde olan yalnızca TU Dresden.
           </li>
         </ul>
         <h3>Kısaca</h3>
@@ -164,13 +164,14 @@ export const QA_2026_10_30: QaEntry[] = [
     ),
     unverified: [
       "Stuttgart, Heidelberg, Mannheim, Karlsruhe, Freiburg, Tübingen, Darmstadt, Erlangen, Aachen, Hannover, Braunschweig, Würzburg, Passau, Deggendorf, Saarbrücken, Kaiserslautern ve Dresden kiraları Studis Online tahminleri; enstitünün şehir bazlı Kış 2026/27 verisi yalnızca basına veriliyor.",
-      "VBRG raporunda eyalet başına, nüfusa oranlanmış sayılar grafiklerde; metin olarak çıkaramadım.",
-      "Şehirlerdeki şirket isimleri genel bilgi; kariyer sayfalarından tek tek doğrulanmadı.",
     ],
     sources: [
       { label: "Moses Mendelssohn Institut – Studentische Wohnkosten WiSe 2026/27", url: "https://www.moses-mendelssohn-institut.de/aktuelles/WiSe2026" },
       { label: "Studis Online – WG-Zimmer-Kostenranking (Eylül 2026)", url: "https://www.studis-online.de/studienkosten/wg-zimmer-mietspiegel.php" },
       { label: "VBRG – Jahresbilanz 2025 (kısa özet, PDF)", url: "https://verband-brg.de/wp-content/uploads/2026/07/Kurzfassung-Jahresbericht-2025_final.pdf" },
+      { label: "VBRG – Jahresbilanz 2025 grafikleri (100 bin kişi başına eyalet oranları, PDF)", url: "https://verband-brg.de/wp-content/uploads/2026/07/Grafiken-zum-Download.pdf" },
+      { label: "Horst Görtz Institute for IT Security (HGI, Ruhr-Universität Bochum)", url: "https://hgi.rub.de/en/" },
+      { label: "DFG Cluster of Excellence CASA (Ruhr-Universität Bochum)", url: "https://casa.rub.de/en/" },
     ],
   },
   {
@@ -206,7 +207,7 @@ export const QA_2026_10_30: QaEntry[] = [
         <ul>
           <li><b>Mezuniyet sonrası:</b> 18 aylık iş arama izni (§20 AufenthG). Bu sürede iş bulup Mavi Kart'a geçmen gerekir.</li>
           <li>
-            <b>Mavi Kart 2026 maaş eşiği:</b> genel 50.700 € brüt/yıl. Son üç yıl içinde mezun olanlar ve darboğaz meslekleri (BT dahil) için 45.934,20 €; bu düşük eşikte Federal İş Ajansı onayı gerekir. Eşik her yıl güncellenir.
+            <b>Mavi Kart 2026 maaş eşiği (§ 18g AufenthG):</b> genel 50.700 €/yıl (4.225 €/ay) brüt. Son üç yıl içinde mezun olanlar, darboğaz meslekleri (BT dahil) ve derecesiz BT uzmanları için indirimli eşik 45.934,20 €/yıl (3.827,85 €/ay) brüt; bu düşük eşikte Federal İş Ajansı onayı gerekir. Eşik her yıl güncellenir.
           </li>
           <li><b>Piyasa:</b> Bitkom'un Eylül 2026 anketine göre Almanya'da yaklaşık 79.000 boş BT pozisyonu var (2025'te 109.000). Talep sürüyor ama rekabet arttı; yeni mezun için Almanca (en az B1) belirgin avantaj.</li>
         </ul>
@@ -216,14 +217,20 @@ export const QA_2026_10_30: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Şirket konumları genel bilgi; kariyer sayfalarından tek tek doğrulanmadı.",
       "Şehir başına İngilizce iş ilanı sayısını veren güvenilir bir çalışma bulamadım; iş ilan sitelerinin sayıları anlık ve birbirini tutmuyor.",
-      "Mavi Kart rakamları Federal İçişleri Bakanlığı'nın Bundesanzeiger'deki 2 Aralık 2025 tarihli duyurusunun arama özetinden; make-it-in-germany.com bot doğrulaması istediği için açılamadı.",
     ],
     sources: [
       { label: "Bundesanzeiger – BMI Bekanntmachung zu § 18g AufenthG (2026)", url: "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf?inline=" },
       { label: "Arbeitsagentur – Blaue Karte EU (2026)", url: "https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/newsletter-iss/03-2026/blaue-karte" },
       { label: "BAMF – The EU Blue Card", url: "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html" },
+      { label: "Google – Locations in Germany (Münih, Hamburg, Berlin)", url: "https://about.google/intl/de_ALL/company-info/locations/" },
+      { label: "Bundestag Lobbyregister (BMW, Delivery Hero, N26, Trade Republic, Airbus, Meta)", url: "https://www.lobbyregister.bundestag.de/" },
+      { label: "Siemens AG – Corporate Information (Münih & Erlangen)", url: "https://www.siemens.com/de-de/corporate-information/" },
+      { label: "SAP SE – Impressum (Walldorf)", url: "https://www.sap.com/about/legal/impressum-se.html" },
+      { label: "Robert Bosch GmbH – Impressum (Stuttgart & Dresden)", url: "https://www.bosch.de/impressum/" },
+      { label: "Infineon / GlobalFoundries – Dresden tesis sayfaları", url: "https://www.infineon.com/regional/dresden" },
+      { label: "Zalando SE (Berlin) & DeepL SE (Köln) – Künyeler", url: "https://www.deepl.com/de/publisher" },
+      { label: "Deutsche Bank AG – Imprint (Frankfurt)", url: "https://www.db.com/imprint?language_id=3" },
     ],
   },
   {
