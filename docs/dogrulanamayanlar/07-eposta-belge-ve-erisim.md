@@ -4,14 +4,26 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
 
 ## Kullanıcının kendi belgeleri ve transkript
 
-- [ ] **Derslerin İngilizce adları**
+- [x] **Derslerin İngilizce adları**
   - Neden: 10 ders Özyeğin PDF'lerinden (`nameEnOfficial: true`), 17 ders Özyeğin AKTS kataloğundan (5 Kasım) teyit edildi. Açık kalan 8 ders: ENG 101, ENG 102, ENG 303, CS 300, CS 400, CS 394, CS 395, BUS 102 (CS 394 ve CS 395 katalogda yok).
   - Şu an: `profil/transkript.json`.
   - Nereden: Özyeğin Öğrenci İşleri'nden resmi İngilizce transkript.
+  - **13 Kasım 2026:** Kalan 8 dersin adı resmi İngilizce transkriptten (02.11.2026 tarihli, `MUZO-BELGELER/yüksek lisans belgeler`) teyit edildi. Düzeltme: CS 395'in resmi adı "Computer Science Kitchen" ("Kitchen of Computer Engineering" değil). CS 394'ün resmi adı "Android OS and Mobile Applications (Certificate Elective)". `transkript.json` güncellendi.
 - [ ] **Ders tanımlarının alındığı yıl**
   - Neden: katalog bugünkü tanımı gösteriyor; dersin alındığı yıldaki (2021–2026) tanım farklı olabilir.
   - Şu an: `profil/ders-tanimlari.md`.
   - Nereden: başvuru için Özyeğin Öğrenci İşleri'nden onaylı ders içerikleri (syllabus).
+  - **13 Kasım 2026 (kısmen çözüldü):** 45 dersin, geçildiği dönem ve şubedeki syllabusu SIS → Courses Offered'dan indirildi (`profil/syllabus/`, dizin `README.md`). Açık kalanlar aşağıdaki maddede. `ders-tanimlari.md` ve `ders-uyumu.md` hâlâ bugünkü katalog tanımına dayanıyor; syllabuslarla karşılaştırılmadı.
+- [ ] **Syllabusu indirilemeyen 6 ders**
+  - Ne: ENG B1 (2020-21 Güz, M3), ENG B2 (2020-21 Bahar, M29), SEC 101 (2020-21 Bahar, A), CS 300 (2023-24 Yaz), CS 394 (2023-24 Güz, A), CS 400 (2025-26 Bahar).
+  - Neden: SIS → Courses Offered'da bu şubelere dosya yüklenmemiş. CS 394 ise Courses Offered'da hiçbir dönemde çıkmıyor. FE 301 "TD" (tek ders sınavı) şubesinde geçildi; o şubenin dosyası yok, aynı dönemin A şubesi syllabusu alındı.
+  - Şu an: `profil/syllabus/README.md` → "İndirilemeyenler".
+  - Nereden: Özyeğin Öğrenci İşleri veya Bilgisayar Mühendisliği bölüm sekreterliği (CS 394 için dersin hocası). Staj (CS 300/400) için çoğu programda staj yönergesi yeterli olabilir.
+- [ ] **Syllabuslarda küçük tutarsızlıklar**
+  - Ne: MATH 104 (2021-22 Bahar, C) dosyasının başlığında "Fall 2021-22" yazıyor, haftalık tarihler Şubat-Nisan 2022. ENG 101 K şubesinde SIS hocayı Azra Nihal Yılmaz gösteriyor, dosyada Sedef Erdoğan Gioanelli var. CS 402 dosyasının başlığında "Senior Project I" yazıyor. PE 123 dosyasında kod "BE 123".
+  - Neden: Hocanın yüklediği dosyadaki yazım hataları. Üniversite onayı yok.
+  - Şu an: `profil/syllabus/README.md` notları.
+  - Nereden: Başvuruda sorun çıkarsa Öğrenci İşleri'nden onaylı ders içeriği.
 - [ ] **Özyeğin belgelerinde İngilizcenin tek öğretim dili olduğunun yazması**
   - Neden: Özyeğin diploması, transkripti ve Diploma Supplement'ı bu oturumda görülmedi. KIT sınavsız kabul için bu cümlenin belgenin üstünde açıkça yazmasını istiyor.
   - Şu an: Soru-Cevap `karlsruhe-belgeler` "kendi belgelerine bak" diyor; `kit.json`'da `moiAccepted: true`.
