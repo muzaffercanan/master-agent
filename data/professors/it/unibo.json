@@ -1,0 +1,608 @@
+{
+  "uni": "unibo",
+  "verifiedAt": "2026-11-14",
+  "note": "Università di Bologna (DISI, ALMA-AI ve İstatistik/Ekonomi Bölümleri), Artificial Intelligence ve Quantitative Finance programlarının her ikisine de tam kadro derinlik sunar. Not: Fabrizio Lillo 2025 yılında Scuola Normale Superiore (SNS Pisa) bünyesine geçtiği için listeden çıkarılmış, yerine aktif Kantitatif Finans hocaları Umberto Cherubini, Silvia Romagnoli ve Matteo Barigozzi eklenmiştir.",
+  "professors": [
+    {
+      "id": "luigi-di-stefano",
+      "name": "Luigi Di Stefano",
+      "title": "Prof.",
+      "department": "DISI · Department of Computer Science and Engineering",
+      "lab": "Computer Vision Laboratory (CVLab)",
+      "email": "luigi.distefano@unibo.it",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "CVPR Findings 2026",
+        "ICLR 2026 Weight Space",
+        "3D Anomaly Detection",
+        "NeRF & Flow Matching"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "UniBo CVLab lideridir; 3D anomali tespiti, ağırlık uzayı (weight space) temsil öğrenmesi, akış eşleme (flow matching) ve derin monoküler/çok kipli görü çalışır.",
+      "highlights": [
+        {
+          "period": "CVPR Findings 2026 · ICLR 2026 · MIDL 2026",
+          "title": "Çok kipli 3D anomali tespiti ve NeRF ağırlık uzayı öğrenimi",
+          "detail": "2026 yılında CVPR Findings'de 'Modulate-and-Map' çapraz kipli 3D anomali tespitini, ICLR 2026'da 'Weight Space Representation Learning'i ve MIDL 2026'da flow matching'i sundu."
+        },
+        {
+          "period": "AnomalyControl · TRICKY 2025",
+          "title": "ControlNet ile az örnekli anomali üretimi ve 3D kıstasları",
+          "detail": "Endüstriyel görsel anomali üretimi (AnomalyControl, IEEE Access 2024) ve saydam nesnelerde derinlik kestirimi (TRICKY 2025) liderliğini yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Modulate-and-Map: Crossmodal Feature Mapping... for 3D Anomaly Detection' (CVPR Findings)",
+        "2026: 'Weight Space Representation Learning on Diverse NeRF Architectures' (ICLR)"
+      ],
+      "mailHook": "Çok kipli öznitelik eşleme ve görsel anomali/derin temsil öğrenimi ilgini CVPR Findings 2026 ve ICLR 2026 çalışmalarıyla doğrudan bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Luigi Di Stefano UniBo",
+          "url": "https://www.unibo.it/sitoweb/luigi.distefano/en"
+        },
+        {
+          "label": "DISI UniBo",
+          "url": "https://disi.unibo.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo DISI",
+          "url": "https://www.unibo.it/sitoweb/luigi.distefano/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "davide-maltoni",
+      "name": "Davide Maltoni",
+      "title": "Prof.",
+      "department": "DISI · Department of Computer Science and Engineering",
+      "lab": "Biometric Systems & Continual Learning Lab",
+      "email": "davide.maltoni@unibo.it",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "vision"
+      ],
+      "keywords": [
+        "Continual Learning",
+        "Avalanche / Lifelong ML",
+        "LLM Verimliliği",
+        "Biyometrik Görü"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "Sürekli/yaşam boyu makine öğrenmesi (continual learning), büyük dil modellerinde unutma kontrolü, biyometrik tanıma ve bilgisayarlı görü alanlarında öncüdür.",
+      "highlights": [
+        {
+          "period": "Continual Learning Öncüsü",
+          "title": "Açık kaynaklı Avalanche / ContinualAI ekolü",
+          "detail": "Yapay sinir ağlarının eski bilgiyi unutmadan yeni görevleri öğrenmesi (continual/lifelong learning) alanında temel mimari ve kıstaslara imza attı."
+        },
+        {
+          "period": "PSP Award · Referans Kitap & LLM Sürekli Öğrenme",
+          "title": "Ödüllü biyometri kitabı ve güncel LLM araştırmaları",
+          "detail": "Binlerce atıf alan ve PSP Award kazanan Handbook of Fingerprint Recognition yanında büyük dil modelleri ve hesaplamalı nörobilim çalışmaktadır."
+        }
+      ],
+      "recentWork": [
+        "Büyük dil modelleri ve görsel sistemler için sürekli/yaşam boyu öğrenme",
+        "Verimli bellek kullanımı ve dağılım kayması altında adaptasyon"
+      ],
+      "mailHook": "Modellerin zamanla değişen piyasa/metin dağılımlarına eski bilgiyi kaybetmeden uyum sağlaması (continual learning) fikriyle başvurabilirsin.",
+      "links": [
+        {
+          "label": "Davide Maltoni UniBo",
+          "url": "https://www.unibo.it/sitoweb/davide.maltoni/en"
+        },
+        {
+          "label": "DISI UniBo",
+          "url": "https://disi.unibo.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Davide Maltoni",
+          "url": "https://www.unibo.it/sitoweb/davide.maltoni/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "michela-milano",
+      "name": "Michela Milano",
+      "title": "Prof.",
+      "department": "DISI · ALMA-AI Director",
+      "lab": "ALMA-AI Interdepartmental Center",
+      "email": "michela.milano@unibo.it",
+      "fields": [
+        "ai",
+        "or"
+      ],
+      "topics": [
+        "ml-dl",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Google Faculty Award",
+        "EurAI Fellow",
+        "ALMA-AI Direktörü",
+        "Karar Destek & ML Optimizasyon"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "EurAI Fellow ve ALMA-AI Yapay Zekâ Merkezi Direktörüdür; derin öğrenme ile kombinatoryal/kısıt optimizasyonunun birleşimi ve sürdürülebilir politika AI çalışır.",
+      "highlights": [
+        {
+          "period": "Google Faculty Research Award",
+          "title": "Derin öğrenme ve kombinatoryal optimizasyon entegrasyonu",
+          "detail": "Sinir ağlarını kısıt programlama ve kombinatoryal karar modellerinin içine entegre eden çalışmalarıyla Google Faculty Research Award kazandı."
+        },
+        {
+          "period": "EurAI Fellow & Başkan Yardımcısı · ALMA-AI",
+          "title": "Avrupa Yapay Zekâ Derneği liderliği ve ALMA-AI",
+          "detail": "EurAI yönetim kurulu/eski başkan yardımcılığı ve İtalya ulusal AI strateji kurullarındaki rolüyle ALMA-AI merkezini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Kısıtlı derin öğrenme ve karar odaklı öğrenme (decision-focused learning)",
+        "Sürdürülebilir enerji ve kamu politikası için hibrit AI karar destek sistemleri"
+      ],
+      "mailHook": "Portföy/kaynak tahsisi gibi kısıtlı optimizasyon problemlerinde tahmin ve optimizasyonu uçtan uca birleştirmeye ilgini Google ödüllü çalışmalarıyla bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Michela Milano UniBo",
+          "url": "https://www.unibo.it/sitoweb/michela.milano/en"
+        },
+        {
+          "label": "DISI UniBo",
+          "url": "https://disi.unibo.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Michela Milano",
+          "url": "https://www.unibo.it/sitoweb/michela.milano/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "paolo-torroni",
+      "name": "Paolo Torroni",
+      "title": "Prof.",
+      "department": "DISI · Department of Computer Science and Engineering",
+      "lab": "Language Technologies Lab",
+      "email": "p.torroni@unibo.it",
+      "emailNote": "Resmi UniBo e-postası p.torroni@unibo.it (veya paolo.torroni@unibo.it) olarak geçmektedir.",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Language Technologies Lab",
+        "Argüman Madenciliği",
+        "NLP",
+        "Çoklu Ajan Mantığı"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "UniBo Language Technologies Lab başkanı ve Uluslararası AI Yüksek Lisansının eski direktörüdür; argüman madenciliği, NLP, hesaplamalı mantık ve çoklu ajanlar çalışır.",
+      "highlights": [
+        {
+          "period": "Language Technologies Lab · 200+ Yayın",
+          "title": "Argüman madenciliği ve hukuki/finansal metin analizi",
+          "detail": "Argümantasyon madenciliği, dil teknolojileri ve semantik akıl yürütme üzerine 200'ün üzerinde bilimsel yayına liderlik etti."
+        },
+        {
+          "period": "Int. Master in AI Kurucu Yönetimi",
+          "title": "UniBo AI Yüksek Lisans ekosisteminin mimarlarından",
+          "detail": "Doğal dil işleme, LLM değerlendirmesi ve çok ajanlı mantık programlama alanlarında yoğun tez danışmanlığı yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Argüman madenciliği, açıklanabilir metin sınıflandırma ve hukuki/kurumsal NLP",
+        "Çoklu ajan sistemleri ve LLM mantıksal muhakeme"
+      ],
+      "mailHook": "Şirket açıklamaları ve finansal belgelerden argüman/duygu ve mantıksal ilişki çıkarma projelerini Language Technologies Lab'de sürdürebilirsin.",
+      "links": [
+        {
+          "label": "DISI UniBo",
+          "url": "https://disi.unibo.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DISI UniBo",
+          "url": "https://disi.unibo.it/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "federico-chesani",
+      "name": "Federico Chesani",
+      "title": "Prof.",
+      "department": "DISI · Department of Computer Science and Engineering",
+      "lab": "AI, Logic & Process Verification Group",
+      "email": "federico.chesani@unibo.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Nöro-Sembolik AI",
+        "Süreç Doğrulama",
+        "Sentetik Tablo Veri",
+        "Çoklu Ajanlar"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "Bilgisayar Mühendisliği lisans programı direktörüdür; deklaratif AI, süreç madenciliği, LLM akıl yürütme ve nedensel tabanlı sentetik tablo veri üretimi çalışır.",
+      "highlights": [
+        {
+          "period": "LLM + Nedensel Sentetik Tablo Verisi",
+          "title": "Sentetik tablo veri üretimi ve otomatik akıl yürütme",
+          "detail": "Büyük dil modelleri, nedensel çerçevelerle sentetik tablo verisi üretimi ve otomatik mantıksal doğrulama üzerine yüksek lisans/doktora projeleri yönetmektedir."
+        },
+        {
+          "period": "Süreç Madenciliği & Çoklu Ajan Doğrulama",
+          "title": "Açıklanabilir süreç izleme ve kural denetimi",
+          "detail": "Çok ajanlı sistemlerde kural uyumluluğu ve zamansal davranış doğrulaması konularında köklü AI yayınlarına sahiptir."
+        }
+      ],
+      "recentWork": [
+        "Nedensel yönlendirmeli sentetik tablo verisi üretimi ve LLM muhakemesi",
+        "Olay loglarında deklaratif süreç madenciliği ve doğrulama"
+      ],
+      "mailHook": "Tablo verisi üretimi, mantıksal doğrulamalı LLM ajanları ve süreç/olay analizi konularında aktif tez danışmanlığı için güçlü bir seçenektir.",
+      "links": [
+        {
+          "label": "Federico Chesani UniBo",
+          "url": "https://www.unibo.it/sitoweb/federico.chesani/en"
+        },
+        {
+          "label": "DISI UniBo",
+          "url": "https://disi.unibo.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Federico Chesani",
+          "url": "https://www.unibo.it/sitoweb/federico.chesani/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "claudio-sartori",
+      "name": "Claudio Sartori",
+      "title": "Prof.",
+      "department": "DISI · Bologna Business School",
+      "lab": "Data Mining, Machine Learning & Quantum ML",
+      "email": "claudio.sartori@unibo.it",
+      "fields": [
+        "data",
+        "ai",
+        "fin"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "BBS Data Science Direktörü",
+        "Büyük Veri Analitiği",
+        "Veri Madenciliği",
+        "QML"
+      ],
+      "programs": [
+        "artificial-intelligence",
+        "quantitative-finance"
+      ],
+      "summary": "Bologna Business School Veri Bilimi Bilimsel Direktörü ve DISI profesörüdür; büyük ölçekli veri madenciliği, öngörücü analitik ve kuantum makine öğrenmesi çalışır.",
+      "highlights": [
+        {
+          "period": "Bologna Business School Direktörlüğü",
+          "title": "Veri bilimi ve iş analitiği endüstri köprüsü",
+          "detail": "DISI kadrosuyla iş/finans analitiği projelerini birleştirerek büyük kurumsal veri setlerinde ML uygulamalarına liderlik etmektedir."
+        },
+        {
+          "period": "Data Mining & Quantum ML",
+          "title": "Ölçeklenebilir öngörücü modeller ve bilgi keşfi",
+          "detail": "Tablo/işlem verilerinde kümeleme, anomali tespiti ve yeni nesil hesaplama yöntemleri üzerine çalışmaktadır."
+        }
+      ],
+      "recentWork": [
+        "İş ve finans uygulamaları için büyük ölçekli veri madenciliği ve ML boru hatları",
+        "Kuantum esinli makine öğrenmesi ve yüksek boyutlu veri keşfi"
+      ],
+      "mailHook": "Endüstriyel veri analitiği ve finansal tablo verisi + ML kesişiminde uygulamalı tez ve staj fırsatlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Claudio Sartori UniBo",
+          "url": "https://www.unibo.it/sitoweb/claudio.sartori/en"
+        },
+        {
+          "label": "DISI UniBo",
+          "url": "https://disi.unibo.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Claudio Sartori",
+          "url": "https://www.unibo.it/sitoweb/claudio.sartori/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "umberto-cherubini",
+      "name": "Umberto Cherubini",
+      "title": "Prof.",
+      "department": "Department of Economics",
+      "lab": "Quantitative Finance & Copula Risk Modeling",
+      "email": "umberto.cherubini@unibo.it",
+      "fields": [
+        "fin",
+        "sec"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Copula Methods in Finance",
+        "Opsiyon Fiyatlama 2025",
+        "SAFECOMP 2024 Siber Risk",
+        "Kantitatif Finans"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Finansta kopula (copula) yöntemlerinin dünyadaki önde gelen yazarlarındandır; opsiyon fiyatlama, kredi/sistemik risk bağımlılığı ve çok değişkenli siber risk modelleme çalışır.",
+      "highlights": [
+        {
+          "period": "Copula Methods in Finance · Peter Carr Gedenkschrift",
+          "title": "Dinamik kopulalar ve opsiyon fiyatlama üreteçleri",
+          "detail": "2024 Peter Carr Gedenkschrift kitabında 'Option pricing generators' bölümünü ve 2025 Decisions in Economics & Finance makalesini yayımladı."
+        },
+        {
+          "period": "SAFECOMP 2024 · Siber-Finansal Risk",
+          "title": "Kopula tabanlı çok değişkenli siber ihlal olasılığı",
+          "detail": "SAFECOMP 2024 bildirisinde Gordon-Loeb siber güvenlik yatırımı modelini çok değişkenli kopulalarla genişletti."
+        }
+      ],
+      "recentWork": [
+        "2025: 'Implied dividend bounds in option prices: anatomy of two markets' (w/ S. Mulinacci)",
+        "2024: Opsiyon fiyatlama üreteçleri & kopula tabanlı çok değişkenli güvenlik riski (SAFECOMP)"
+      ],
+      "mailHook": "Kantitatif Finans (QFin) programına başvurunda çok değişkenli bağımlılık/kopula ve risk fiyatlama altyapısını ML ile destekleme ilgini vurgulayabilirsin.",
+      "links": [
+        {
+          "label": "Umberto Cherubini UniBo",
+          "url": "https://www.unibo.it/sitoweb/umberto.cherubini/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Umberto Cherubini",
+          "url": "https://www.unibo.it/sitoweb/umberto.cherubini/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sabrina-mulinacci",
+      "name": "Sabrina Mulinacci",
+      "title": "Prof.",
+      "department": "Department of Statistical Sciences 'Paolo Fortunati'",
+      "lab": "Mathematical Finance & Risk Modeling",
+      "email": "sabrina.mulinacci@unibo.it",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Dinamik Kopulalar",
+        "Likidite Değerleme (LVA)",
+        "Opsiyon Riski",
+        "Decisions Econ. Fin. 2025"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Quantitative Finance kadrosunda matematiksel finans, stokastik süreçler, dinamik kopulalar, likidite değerleme düzeltmeleri ve türev riski üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Decisions in Economics & Finance 2025",
+          "title": "Opsiyon fiyatlarından ima edilen temettü sınırları",
+          "detail": "Umberto Cherubini ile ortak 2025 makalesinde piyasa opsiyon verisinden temettü ve arbitrajsız bağımlılık sınırlarını analiz etti."
+        },
+        {
+          "period": "LVA & Dinamik Portföy Temerrüdü",
+          "title": "Amerikan opsiyon hedgingi ve sistemik likidite riski",
+          "detail": "Likidite değerleme düzeltmeleri (LVA) ve çok varlıklı temerrüt dağılımları için stokastik modeller geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "2025: 'Implied dividend bounds in option prices: anatomy of two markets'",
+        "Likidite riski, dinamik kopulalar ve türev portföylerinde korunma"
+      ],
+      "mailHook": "Türev fiyatlama ve likidite riski modellerinde gerçek piyasa verisinden stokastik kalibrasyon yapma hedefinle QFin tez imkanlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Sabrina Mulinacci UniBo",
+          "url": "https://www.unibo.it/sitoweb/sabrina.mulinacci/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Sabrina Mulinacci",
+          "url": "https://www.unibo.it/sitoweb/sabrina.mulinacci/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "silvia-romagnoli",
+      "name": "Silvia Romagnoli",
+      "title": "Prof.",
+      "department": "Department of Statistical Sciences 'Paolo Fortunati'",
+      "lab": "Quantitative Finance & Green Energy Finance (Program Director)",
+      "email": "silvia.romagnoli@unibo.it",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Enerji & Yeşil Finans",
+        "SINC / Fourier Fiyatlama",
+        "Çok Değişkenli Kopulalar",
+        "Program Direktörü"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Finansal matematik tam profesörü ve 'Greening Energy Market and Finance' yüksek lisans direktörüdür; hızlı Fourier/SINC türev fiyatlama ve yeşil enerji finansı çalışır.",
+      "highlights": [
+        {
+          "period": "SINC & Fourier Hızlı Fiyatlama",
+          "title": "Yüksek boyutlu türev fiyatlama için sayısal hızlandırma",
+          "detail": "Karmaşık stokastik süreçler ve çok değişkenli kopula çerçeveleri altında hızlı SINC/Fourier fiyatlama algoritmalarına katkı sundu."
+        },
+        {
+          "period": "Yeşil Finans & Enerji Piyasaları Direktörlüğü",
+          "title": "Sürdürülebilirlik riski ve emtia/enerji türevleri",
+          "detail": "İklim/enerji piyasaları oynaklığı ve çok değişkenli finansal risk dağılımları alanında tezler yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Enerji piyasası oynaklığı, yeşil finans risk metrikleri ve kopula bağımlılığı",
+        "Çok değişkenli türevler için hızlı Fourier/SINC sayısal fiyatlama"
+      ],
+      "mailHook": "Sayısal türev fiyatlama hızlandırmasını enerji/finansal zaman serisi tahmini ve ML ile birleştirme konusunda QFin bünyesinde yazabilirsin.",
+      "links": [
+        {
+          "label": "Silvia Romagnoli UniBo",
+          "url": "https://www.unibo.it/sitoweb/silvia.romagnoli/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Silvia Romagnoli",
+          "url": "https://www.unibo.it/sitoweb/silvia.romagnoli/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "matteo-barigozzi",
+      "name": "Matteo Barigozzi",
+      "title": "Prof.",
+      "department": "Department of Economics",
+      "lab": "High-Dimensional Time Series & Econometric Networks · PhD Coordinator",
+      "email": "matteo.barigozzi@unibo.it",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Yüksek Boyutlu Zaman Serisi",
+        "Faktör Modelleri",
+        "Finansal Ağlar",
+        "LSE Kökeni"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "LSE geçmişli Ekonomi tam profesörü ve Ekonomi Doktora Programı Koordinatörüdür; yüksek boyutlu finansal zaman serileri, dinamik faktör modelleri ve sistemik ağlar çalışır.",
+      "highlights": [
+        {
+          "period": "LSE Ekolü · Dinamik Faktör Modelleri",
+          "title": "Yüksek boyutlu zaman serisi ve yapısal kırılma teorisi",
+          "detail": "Genelleştirilmiş dinamik faktör modelleri, volatilite/sistemik ağ tahmini ve büyük panellerde yapısal kırılma tespitinde önde gelen yayınlara sahiptir."
+        },
+        {
+          "period": "UniBo PhD Economics Coordinator",
+          "title": "Finansal ekonometri ve makine öğrenmesi köprüsü",
+          "detail": "Büyük finansal veri setlerinde öngörücü zaman serisi ve ağ bağlantılılık (connectedness) yöntemleri üzerine çalışmaktadır."
+        }
+      ],
+      "recentWork": [
+        "Yüksek boyutlu dinamik sistemler ve büyük panel zaman serilerinde yapısal değişim",
+        "Büyük finansal veri setleri için faktör ve ağ tabanlı öngörü araçları"
+      ],
+      "mailHook": "Çoklu varlık ve yüksek boyutlu finansal zaman serisi verilerinden faktör/graf tabanlı tahmin modeli geliştirme ilgini doğrudan anlatabilirsin.",
+      "links": [
+        {
+          "label": "Matteo Barigozzi UniBo",
+          "url": "https://www.unibo.it/sitoweb/matteo.barigozzi/en"
+        },
+        {
+          "label": "Personal Website",
+          "url": "https://barigozzi.eu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UniBo Matteo Barigozzi",
+          "url": "https://www.unibo.it/sitoweb/matteo.barigozzi/en"
+        },
+        {
+          "label": "barigozzi.eu",
+          "url": "https://barigozzi.eu/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

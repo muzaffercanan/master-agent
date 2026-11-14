@@ -1,0 +1,484 @@
+{
+  "uni": "tuwien",
+  "verifiedAt": "2026-11-14",
+  "note": "TU Wien Informatics; CAIML, ELLIS Unit Vienna, FORSYTE, DBAI, Data Science Unit, RecSys CD Lab ve Computer Vision Lab ekseninde Logic & AI ile Data Science yüksek lisans hatlarına bağlanır. Margrit Gelautz emekli statüsüne geçtiği için CVL'den aktif Martin Kampel eklendi; Axel Polleres'in ana kürsüsü WU Viyana sayfasındadır.",
+  "professors": [
+    {
+      "id": "thomas-gaertner",
+      "name": "Thomas Gärtner",
+      "title": "Univ.Prof. Dr.",
+      "department": "Faculty of Informatics · Machine Learning Research Unit",
+      "lab": "CAIML · ELLIS Unit Vienna",
+      "email": "thomas.gaertner@tuwien.ac.at",
+      "fields": [
+        "ai",
+        "data",
+        "core"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Çekirdek Yöntemleri",
+        "Çizge Öğrenmesi",
+        "Aktif Öğrenme",
+        "CAIML / ELLIS"
+      ],
+      "programs": [
+        "logic-and-artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "TU Wien Makine Öğrenmesi Kürsüsü başkanıdır; çekirdek yöntemleri, yapılandırılmış/çizge verisi üzerinde öğrenme ve aktif arama üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "TU Wien ML Kürsüsü · CAIML",
+          "title": "Avusturya yapay zekâ ve ELLIS Viyana yapılanması",
+          "detail": "Center for Artificial Intelligence and Machine Learning (CAIML) çatısı altında teorik temelli makine öğrenmesi grubuna liderlik etmektedir."
+        },
+        {
+          "period": "ICML & ECML PKDD",
+          "title": "Çizge öğrenmesi ve etkileşimli aktif arama",
+          "detail": "ICML ve ECML PKDD ekseninde yapılandırılmış çıktılar, çekirdek tabanlı yöntemler ve aktif öğrenme algoritmaları yayımlamaktadır."
+        }
+      ],
+      "recentWork": [
+        "Yapılandırılmış/çizge verileri için çekirdek ve derin öğrenme birleşimleri",
+        "Veri-verimli etkileşimli aktif öğrenme ve keşif"
+      ],
+      "mailHook": "Teorik sağlamlığı yüksek makine öğrenmesi, çizge yapıları ve aktif öğrenme alanlarında TU Wien ML grubu tez imkanlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "TU Wien Profile",
+          "url": "https://informatics.tuwien.ac.at/people/thomas-gaertner/"
+        },
+        {
+          "label": "Personal Homepage",
+          "url": "https://thomasgaertner.org/"
+        },
+        {
+          "label": "CAIML",
+          "url": "https://caiml.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Wien Informatics",
+          "url": "https://informatics.tuwien.ac.at/people/thomas-gaertner/"
+        },
+        {
+          "label": "thomasgaertner.org",
+          "url": "https://thomasgaertner.org/"
+        },
+        {
+          "label": "CAIML",
+          "url": "https://caiml.org/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "laura-kovacs",
+      "name": "Laura Kovács",
+      "title": "Univ.Prof. Dr.",
+      "department": "Faculty of Informatics · FORSYTE Research Unit",
+      "lab": "Automated Reasoning & Formal Methods",
+      "email": "laura.kovacs@tuwien.ac.at",
+      "fields": [
+        "core",
+        "ai",
+        "swe"
+      ],
+      "topics": [
+        "theory-stats",
+        "systems-ai"
+      ],
+      "keywords": [
+        "4× ERC Ödülü",
+        "ERC PoC LEARN 2025",
+        "ÖAW 2026",
+        "Vampire Prover",
+        "ETAPS President"
+      ],
+      "programs": [
+        "logic-and-artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "4 kez ERC hibesi almış (Ocak 2025 ERC PoC LEARN dahil) ve 2026'da ÖAW Muhabir Üyesi seçilmiş otomatik akıl yürütme ve Vampire teorem kanıtlayıcısı lideridir.",
+      "highlights": [
+        {
+          "period": "2025–2026 · 4× ERC & ÖAW",
+          "title": "Ocak 2025 ERC PoC 'LEARN' ve 2026 ÖAW Muhabir Üyeliği",
+          "detail": "Starting (2014), Consolidator (2020) ve önceki PoC hibelerinin ardından Ocak 2025'te ERC PoC LEARN projesini aldı; 2026'da ÖAW Muhabir Üyesi oldu ve ETAPS Başkanıdır."
+        },
+        {
+          "period": "Vampire & Formal Verification",
+          "title": "Vampire birinci-dereceden teorem kanıtlayıcısı",
+          "detail": "Endüstriyel yazılım doğrulama ve yapay zekâ destekli otomatik akıl yürütme alanlarında Vampire sisteminin baş geliştiricilerindendir."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: ERC PoC LEARN projesi kapsamında öğrenme destekli otomatik teorem kanıtlama",
+        "Vampire kanıtlayıcısı ve program değişmezleri (invariant) sentezi"
+      ],
+      "mailHook": "LLM/ML güdümlü formel akıl yürütme ve doğrulama ilgini Ocak 2025 ERC PoC LEARN projesi üzerinden kurgulayabilirsin.",
+      "links": [
+        {
+          "label": "TU Wien Profile",
+          "url": "https://informatics.tuwien.ac.at/people/laura-kovacs/"
+        },
+        {
+          "label": "Personal Homepage",
+          "url": "https://lkovacs.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Wien Informatics",
+          "url": "https://informatics.tuwien.ac.at/people/laura-kovacs/"
+        },
+        {
+          "label": "lkovacs.com",
+          "url": "https://lkovacs.com/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefan-woltran",
+      "name": "Stefan Woltran",
+      "title": "Univ.Prof. Dr.",
+      "department": "Faculty of Informatics · DBAI (Databases & Artificial Intelligence)",
+      "lab": "DBAI Chair · Vice Dean Academic Affairs",
+      "email": "stefan.woltran@tuwien.ac.at",
+      "fields": [
+        "ai",
+        "core",
+        "data"
+      ],
+      "topics": [
+        "theory-stats",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "Artificial Intelligence 2026",
+        "Argümantasyon",
+        "JAIR 2026",
+        "Belief Update",
+        "DBAI Chair"
+      ],
+      "programs": [
+        "logic-and-artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "TU Wien DBAI Kürsüsü başkanı ve Dekan Yardımcısıdır; biçimsel argümantasyon, inanç güncellemesi ve bilgi temsili alanlarında çalışır.",
+      "highlights": [
+        {
+          "period": "2026 · Artificial Intelligence (×2) & JAIR",
+          "title": "Artificial Intelligence 2026'da iki makale ve JAIR 2026 yayını",
+          "detail": "2026'da Artificial Intelligence dergisinde 'Body-decoupled grounding' ile 'Sets attacking sets' makalelerini ve JAIR 2026'da 'Belief Update' çalışmasını yayımladı."
+        },
+        {
+          "period": "TPLP 2025 · DBAI Liderliği",
+          "title": "Mantıksal programlama ve kurumsal argümantasyon",
+          "detail": "TPLP 2025 yayını ve TU Wien Logic & AI hattındaki bilgi temsili müfredatıyla sembolik yapay zekâ ekolüne liderlik etmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Body-decoupled grounding' ve 'Sets attacking sets' (Artificial Intelligence); 'Belief Update' (JAIR)",
+        "2025: Mantık programlama ve soyut argümantasyon karmaşıklığı (TPLP)"
+      ],
+      "mailHook": "Açıklanabilir karar alma ve LLM çıktılarının biçimsel argümantasyon ile doğrulanması ilgini 2026 AIJ/JAIR yayınlarıyla bağlayabilirsin.",
+      "links": [
+        {
+          "label": "DBAI Staff Page",
+          "url": "https://www.dbai.tuwien.ac.at/staff/woltran/"
+        },
+        {
+          "label": "TU Wien Profile",
+          "url": "https://informatics.tuwien.ac.at/people/stefan-woltran/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DBAI TU Wien",
+          "url": "https://www.dbai.tuwien.ac.at/staff/woltran/"
+        },
+        {
+          "label": "TU Wien Informatics",
+          "url": "https://informatics.tuwien.ac.at/people/stefan-woltran/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "thomas-eiter",
+      "name": "Thomas Eiter",
+      "title": "Univ.Prof. Dr.",
+      "department": "Faculty of Informatics · Knowledge-Based Systems Group",
+      "lab": "KBS Group · Institute of Logic and Computation",
+      "email": "thomas.eiter@tuwien.ac.at",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "llm-nlp",
+        "rl-agents",
+        "theory-stats",
+        "multimodal"
+      ],
+      "keywords": [
+        "Nöro-Sembolik AI",
+        "TPLP 2026",
+        "LLM to ASP",
+        "Neurosymbolic VQA",
+        "NeurIPS 2025"
+      ],
+      "programs": [
+        "logic-and-artificial-intelligence"
+      ],
+      "summary": "Bilgi temsili ve yanıt kümesi programlamanın (ASP) dünya çapındaki öncülerindendir; son dönemde LLM'lerden ASP kural damıtma, nörosembolik VQA ve RL soyutlamaları üzerine yoğunlaşmaktadır.",
+      "highlights": [
+        {
+          "period": "2026 · TPLP · IJCAI/arXiv · ACM TOCL",
+          "title": "LLM'lerden ASP kuralı damıtma, nörosembolik VQA ve RL soyutlama",
+          "detail": "2026'da 'Distilling ASP Rules from LLMs for Neurosymbolic VQA' ve 'ASP-Based Abstractions for RL' (TPLP 2026), 'Neural Decision-Propagation for ASP' (IJCAI/arXiv 2026) ve ACM TOCL 2026 yayınlarını üretti."
+        },
+        {
+          "period": "NeurIPS 2025",
+          "title": "Sinirsel ağlar ile mantıksal akıl yürütme birleşimi",
+          "detail": "NeurIPS 2025 çalışmasıyla öğrenilebilir sinirsel karar yayılımı ve sembolik kısıt sağlama yöntemlerini bir araya getirdi."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Distilling ASP Rules from LLMs for Neurosymbolic VQA' & 'ASP-Based Abstractions for RL' (TPLP)",
+        "2026: 'Neural Decision-Propagation for ASP' (IJCAI/arXiv 2026) ve ACM TOCL 2026; NeurIPS 2025"
+      ],
+      "mailHook": "LLM + çok kipli VQA ve pekiştirmeli öğrenmeyi sembolik kurallarla güvenilir hale getirme projeni TPLP 2026 çalışmalarına referansla sunabilirsin.",
+      "links": [
+        {
+          "label": "TU Wien Profile",
+          "url": "https://informatics.tuwien.ac.at/people/thomas-eiter/"
+        },
+        {
+          "label": "KBS Group",
+          "url": "https://www.kr.tuwien.ac.at/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Wien Informatics",
+          "url": "https://informatics.tuwien.ac.at/people/thomas-eiter/"
+        },
+        {
+          "label": "KBS TU Wien",
+          "url": "https://www.kr.tuwien.ac.at/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "allan-hanbury",
+      "name": "Allan Hanbury",
+      "title": "Univ.Prof. Dr.",
+      "department": "Faculty of Informatics · Data Science Research Unit",
+      "lab": "Data Science Unit Head · Complexity Science Hub Vienna",
+      "email": "allan.hanbury@tuwien.ac.at",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "systems-ai"
+      ],
+      "keywords": [
+        "Domain-Specific IR (2026)",
+        "LLM Benchmark Contamination",
+        "Left-Branching Transformers",
+        "CSH Vienna"
+      ],
+      "programs": [
+        "data-science",
+        "logic-and-artificial-intelligence"
+      ],
+      "summary": "TU Wien Veri Bilimi Birimi Başkanı ve CSH Vienna araştırmacısıdır; alana özgü bilgi erişimi (IR), LLM kıstas kirlenmesi ve veri bilimi altyapıları çalışır.",
+      "highlights": [
+        {
+          "period": "2026 · Foundations & Trends in IR",
+          "title": "Alana özgü bilgi erişimi ve LLM değerlendirme güvenilirliği",
+          "detail": "2026'da Foundations and Trends in Information Retrieval'da 'Domain-specific IR' derlemesini, 'The LLM Effect on IR Benchmarks: Contamination' ve 'Left-Branching Transformers' çalışmalarını yayımladı."
+        },
+        {
+          "period": "Data Science Unit & CSH Vienna",
+          "title": "TU Wien Veri Bilimi programı eş mimarı",
+          "detail": "Büyük ölçekli bilimsel/hukuki/tıbbi metin arama sistemleri ile karmaşıklık bilimi veri altyapılarını yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Domain-specific IR' (FnTIR), 'The LLM Effect on IR Benchmarks: Contamination' ve 'Left-Branching Transformers'",
+        "Yüksek riskli alanlarda RAG ve bilgi erişimi değerlendirme protokolleri"
+      ],
+      "mailHook": "LLM bilgi erişimi (IR/RAG) kıstaslarında veri sızıntısı ve alan uyarlaması üzerine 2026 yayınlarına atıfla Data Science tezi konuşabilirsin.",
+      "links": [
+        {
+          "label": "TU Wien Profile",
+          "url": "https://informatics.tuwien.ac.at/people/allan-hanbury/"
+        },
+        {
+          "label": "TU Wien Informatics",
+          "url": "https://informatics.tuwien.ac.at/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Wien Informatics",
+          "url": "https://informatics.tuwien.ac.at/people/allan-hanbury/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "julia-neidhardt",
+      "name": "Julia Neidhardt",
+      "title": "Ass.Prof. Dr.",
+      "department": "Faculty of Informatics · E-Commerce Research Unit",
+      "lab": "CD Lab for Recommender Systems (Head)",
+      "email": "julia.neidhardt@tuwien.ac.at",
+      "fields": [
+        "data",
+        "ai",
+        "is"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ACM TORS 2026 (Gen-CRS)",
+        "CD Lab RecSys",
+        "Conversational RecSys",
+        "İnsan Merkezli AI"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Christian Doppler Öneri Sistemleri Laboratuvarı başkanıdır; üretken sohbet tabanlı öneri sistemleri (Gen-CRS) ve kullanıcı merkezli seçim zamanlaması çalışır.",
+      "highlights": [
+        {
+          "period": "2026 · ACM Trans. Recommender Systems",
+          "title": "Gen-CRS ve öneri sistemlerinin müdahale sınırı",
+          "detail": "2026'da ACM TORS'ta 'Gen-CRS', ayrıca 'When Should Recommender Systems Not Act?' ve 'Personalized Fashion Discovery' çalışmalarını yayımladı."
+        },
+        {
+          "period": "CD Laboratory Head",
+          "title": "Endüstri ortaklı öneri sistemleri araştırma laboratuvarı",
+          "detail": "Çok taraflı değer optimizasyonu, haber/içerik çeşitliliği ve sorumlu kişiselleştirme projelerini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Gen-CRS' (ACM TORS), 'When Should Recommender Systems Not Act?' ve 'Personalized Fashion Discovery'",
+        "Büyük dil modellerinin diyalog tabanlı öneri sistemlerine entegrasyonu"
+      ],
+      "mailHook": "Üretken AI destekli öneri sistemleri (Gen-CRS) ve veri bilimi alanında endüstri-uygulamalı yüksek lisans tezi için CD Lab'e yazabilirsin.",
+      "links": [
+        {
+          "label": "TU Wien Profile",
+          "url": "https://informatics.tuwien.ac.at/people/julia-neidhardt/"
+        },
+        {
+          "label": "RecSys CD Lab",
+          "url": "https://recsys-lab.at/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Wien Informatics",
+          "url": "https://informatics.tuwien.ac.at/people/julia-neidhardt/"
+        },
+        {
+          "label": "RecSys Lab",
+          "url": "https://recsys-lab.at/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "martin-kampel",
+      "name": "Martin Kampel",
+      "title": "Assoc. Prof. Dr.",
+      "department": "Faculty of Informatics · Computer Vision Lab (CVL)",
+      "lab": "Computer Vision Lab · 3D & Sensor Vision",
+      "email": "martin.kampel@tuwien.ac.at",
+      "fields": [
+        "ai",
+        "robo",
+        "data"
+      ],
+      "topics": [
+        "vision",
+        "multimodal"
+      ],
+      "keywords": [
+        "MVA 2025 Most Influential Paper",
+        "3D Yeniden Yapılandırma",
+        "Tıbbi Görüntü",
+        "Sensör/WiFi Takibi"
+      ],
+      "programs": [
+        "data-science",
+        "logic-and-artificial-intelligence"
+      ],
+      "summary": "Computer Vision Lab bünyesinde 3B sahne yeniden yapılandırma, WiFi/sensör füzyonlu insan aktivite takibi ve tıbbi görüntü işleme üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "MVA 2025 Most Influential Paper Award",
+          "title": "On yılın en etkili makalesi ödülü (PCB veri seti)",
+          "detail": "Baskılı devre kartı (PCB) görsel analizi veri seti çalışmasıyla MVA 2025 'Most Influential Paper over the Decade Award' ödülünü kazandı."
+        },
+        {
+          "period": "3D Vision · Çok Kipli Sensörler",
+          "title": "WiFi/sensör destekli aktivite tanıma ve medikal CV",
+          "detail": "Mahremiyet koruyucu yaşlı bakımı ve tıbbi görüntüleme için çok kipli sensör-görü birleşimi projeleri yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "MVA 2025 Most Influential Paper ödüllü görsel denetim çizgisi ve 3B sahne yeniden yapılandırma",
+        "Tıbbi bilgisayarla görü ve WiFi/sensör tabanlı çok kipli insan hareketi analizi"
+      ],
+      "mailHook": "Çok kipli görsel-sensör füzyonu veya 3B bilgisayarla görü ilgini MVA 2025 ödülü referansıyla TU Wien CVL'ye yazabilirsin.",
+      "links": [
+        {
+          "label": "CVL Staff Page",
+          "url": "https://cvl.tuwien.ac.at/staff/martin-kampel/"
+        },
+        {
+          "label": "Computer Vision Lab",
+          "url": "https://www.cvl.tuwien.ac.at/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CVL TU Wien",
+          "url": "https://cvl.tuwien.ac.at/staff/martin-kampel/"
+        },
+        {
+          "label": "CVL Home",
+          "url": "https://www.cvl.tuwien.ac.at/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

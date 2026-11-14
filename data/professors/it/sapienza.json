@@ -1,0 +1,324 @@
+{
+  "uni": "sapienza",
+  "verifiedAt": "2026-11-14",
+  "note": "Sapienza Università di Roma, DIAG (Sapienza NLP, RSTLess, AI-Robotics) ve DIET/DI üzerinden Avrupa'nın en yüksek profilli NLP, RAG/Bilgi Erişimi, Çok Kipli Zaman Serisi-LM (CaTS-Bench) ve Verimli Derin Öğrenme ekiplerini barındırır.",
+  "professors": [
+    {
+      "id": "roberto-navigli",
+      "name": "Roberto Navigli",
+      "title": "Prof.",
+      "department": "DIAG · Department of Computer, Control and Management Engineering",
+      "lab": "Sapienza NLP Group · BabelNet / Babelscape",
+      "email": "roberto.navigli@uniroma1.it",
+      "emailNote": "Resmi kurumsal adresi roberto.navigli@uniroma1.it yanında navigli@diag.uniroma1.it de aktif kullanılmaktadır.",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir",
+        "multimodal"
+      ],
+      "keywords": [
+        "BabelNet",
+        "2× ERC (15 Projects)",
+        "LLM-Oasis CL 2026",
+        "ReLiK ICLR"
+      ],
+      "programs": [
+        "engineering-in-computer-science-and-ai",
+        "artificial-intelligence-and-robotics",
+        "computer-science",
+        "data-science"
+      ],
+      "summary": "BabelNet'in yaratıcısı ve Sapienza NLP Grubu lideridir; çok dilli semantik, olgusal doğrulama (LLM-Oasis) ve hızlı entity linking/ilişki çıkarımı (ReLiK) çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting (MultiJEDI) + Consolidator (MOUSSE)",
+          "title": "ERC 'Bilimi Dönüştüren 15 Proje' seçkisi ve BabelNet",
+          "detail": "Kazandığı hem ERC Starting (MultiJEDI) hem ERC Consolidator (MOUSSE) hibelerinin her ikisi de ERC tarafından '15 projects that transformed science' seçkisine alındı."
+        },
+        {
+          "period": "Computational Linguistics 2026 · ICLR ReLiK",
+          "title": "Uçtan uca olgusallık ölçümü LLM-Oasis (2026) ve ReLiK",
+          "detail": "Computational Linguistics 2026'da 'Truth or Mirage? Towards End-To-End Factuality Evaluation with LLM-Oasis' ve ICLR'de ReLiK çıkarım sistemini yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Truth or Mirage? Towards End-To-End Factuality Evaluation with LLM-Oasis' (Computational Linguistics)",
+        "ICLR ReLiK — Retriever-Reader entegre varlık bağlama ve ilişki çıkarımı"
+      ],
+      "mailHook": "FinBERT/RoBERTa ve RAG çıkarım deneyimini, grubun ICLR ReLiK bilgi çıkarımı ve 2026 LLM-Oasis olgusallık doğrulama hattıyla birleştirebilirsin.",
+      "links": [
+        {
+          "label": "Roberto Navigli DIAG",
+          "url": "https://www.diag.uniroma1.it/navigli/"
+        },
+        {
+          "label": "Babelscape",
+          "url": "https://babelscape.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sapienza DIAG Navigli",
+          "url": "https://www.diag.uniroma1.it/navigli/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "fabio-galasso",
+      "name": "Fabio Galasso",
+      "title": "Prof.",
+      "department": "Department of Computer Science (DI)",
+      "lab": "PINLab · Perception & Intelligence Lab",
+      "email": "galasso@di.uniroma1.it",
+      "emailNote": "DI kurumsal adresi galasso@di.uniroma1.it ile fabio.galasso@uniroma1.it yönlendirmeleri aktiftir.",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "CaTS-Bench ACL 2026",
+        "Zaman Serisi + LLM + Grafik",
+        "MoDiPO",
+        "Foundation/World Models"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-robotics",
+        "engineering-in-computer-science-and-ai"
+      ],
+      "summary": "PINLab başkanıdır; zaman serilerinin dil ve grafik modelleriyle yorumlanması (CaTS-Bench), görsel-işitsel hizalama ve tercih optimizasyonlu hareket üretimi çalışır.",
+      "highlights": [
+        {
+          "period": "Findings of ACL 2026 · CaTS-Bench",
+          "title": "CaTS-Bench: Dil modelleri zaman serilerini tanımlayabilir mi?",
+          "detail": "ACL 2026 Findings (arXiv:2509.20823) kapsamında zaman serisi, çizgi grafiği görseli ve metin açıklamasını birleştiren çok kipli CaTS-Bench kıstasını sundu."
+        },
+        {
+          "period": "MoDiPO · ECCV / 3DV",
+          "title": "Direct Preference Optimization ve dünya modelleri",
+          "detail": "DPO ile metinden harekete hizalama (MoDiPO), sismoloji temel modelleri ve görsel-işitsel çapraz kipli algı projelerine liderlik etmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'CaTS-Bench: Can Language Models Describe Time Series?' (ACL Findings, arXiv:2509.20823)",
+        "MoDiPO tercih optimizasyonu ve çok kipli dünya/jeo-bilim temel modelleri"
+      ],
+      "mailHook": "Özyeğin bitirme projendeki finansal grafik görseli + zaman serisi/metin sentezi ilgini CaTS-Bench (ACL 2026) çalışmasıyla birleştirdiğinde nokta atışı bir profil yakalarsın.",
+      "links": [
+        {
+          "label": "CaTS-Bench Paper (arXiv:2509.20823)",
+          "url": "https://arxiv.org/abs/2509.20823"
+        },
+        {
+          "label": "Dept. of Computer Science Sapienza",
+          "url": "https://www.di.uniroma1.it/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv CaTS-Bench",
+          "url": "https://arxiv.org/abs/2509.20823"
+        },
+        {
+          "label": "Sapienza DI",
+          "url": "https://www.di.uniroma1.it/en/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "fabrizio-silvestri",
+      "name": "Fabrizio Silvestri",
+      "title": "Prof.",
+      "department": "DIAG · Data Science PhD Coordinator",
+      "lab": "RSTLess Research Group (ex-Meta FAIR & Yahoo Labs)",
+      "email": "fabrizio.silvestri@uniroma1.it",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "RAG & QUORUM EMNLP",
+        "ACL Workshop 2026",
+        "PhD Data Science Coord.",
+        "ex-Meta FAIR"
+      ],
+      "programs": [
+        "data-science",
+        "engineering-in-computer-science-and-ai",
+        "computer-science"
+      ],
+      "summary": "Meta FAIR ve Yahoo Labs geçmişli Data Science Doktora Koordinatörüdür; RAG güvenilirliği, ajan tabanlı yapay zekâ, web arama ve pekiştirmeli öneri sistemleri çalışır.",
+      "highlights": [
+        {
+          "period": "EMNLP QUORUM & ACL Workshop 2026",
+          "title": "RAG sistemlerinde güven, gürültü direnci ve doğruluk",
+          "detail": "EMNLP QUORUM ardından ACL Workshop 2026'da 'A Tale of Trust and Accuracy: Base vs. Instruct LLMs in RAG Systems' ve belge getirim gürültü direnci çalışmalarını sundu."
+        },
+        {
+          "period": "ex-Meta FAIR · PhD Data Science Coord.",
+          "title": "Endüstriyel ölçekli arama ve ajan araştırmaları",
+          "detail": "Sapienza Data Science doktora programını koordine etmekte ve RAG + RL ajan entegrasyonu üzerine RSTLess grubunu yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'A Tale of Trust and Accuracy: Base vs. Instruct LLMs in RAG Systems' (ACL Workshop)",
+        "RAG getirim gürültüsüne dayanıklılık ve müşteri/kullanıcı davranışı için RL ajanları"
+      ],
+      "mailHook": "Geliştirdiğin RAG ve doküman akışı projelerinde getirim gürültüsü ve güvenilir LLM seçimi sorunlarını tartışarak Data Science yüksek lisans tez fırsatlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Fabrizio Silvestri",
+          "url": "https://fabsilvestri.github.io/"
+        },
+        {
+          "label": "DIAG Sapienza",
+          "url": "https://www.diag.uniroma1.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "fabsilvestri.github.io",
+          "url": "https://fabsilvestri.github.io/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "simone-scardapane",
+      "name": "Simone Scardapane",
+      "title": "Prof.",
+      "department": "DIET · Department of Information Engineering, Electronics and Telecommunications",
+      "lab": "Efficient, Topological & Explainable Deep Learning",
+      "email": "simone.scardapane@uniroma1.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Activation Sparsity ICLR",
+        "Topological DL",
+        "Green / Efficient AI",
+        "Model Compression"
+      ],
+      "programs": [
+        "engineering-in-computer-science-and-ai",
+        "data-science",
+        "computer-science"
+      ],
+      "summary": "DIET bünyesinde verimli ve açıklanabilir derin öğrenme, modern LLM'lerde aktivasyon seyrekleştirmesi, topolojik derin öğrenme ve fiziksel bilim AI üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ICLR · Modern LLM Seyrekleştirme",
+          "title": "Modern LLM'lerde aktivasyon seyrekleştirmenin evrensel özellikleri",
+          "detail": "ICLR yayını 'Universal Properties of Activation Sparsity in Modern LLMs' ve yüksek enerji fiziği çarpışma analiziyle verimli temel model tasarımlarına imza attı."
+        },
+        {
+          "period": "Topolojik Derin Öğrenme & Green AI",
+          "title": "Ağ sıkıştırma, erken çıkış (early-exit) ve çizge öğrenimi",
+          "detail": "Düşük hesaplama maliyetli çıkarım, modüler/erken çıkışlı sinir ağları ve topolojik sinyal işleme literatürünü şekillendirmektedir."
+        }
+      ],
+      "recentWork": [
+        "LLM'lerde seyrek aktivasyon, budama ve yeşil/verimli çıkarım mimarileri (ICLR)",
+        "Yüksek enerjili parçacık fiziği ve yapılandırılmış veriler için bilimsel derin öğrenme"
+      ],
+      "mailHook": "Modern LLM/Transformatör modellerini daha az bellek ve hesaplamayla verimli çalıştırma veya topolojik/çizge temelli temsil ilgini ICLR çalışmalarına atıfla yazabilirsin.",
+      "links": [
+        {
+          "label": "Simone Scardapane",
+          "url": "https://www.sscardapane.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "sscardapane.it",
+          "url": "https://www.sscardapane.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "daniele-nardi",
+      "name": "Daniele Nardi",
+      "title": "Prof.",
+      "department": "DIAG · Department of Computer, Control and Management Engineering",
+      "lab": "RoCoCo Lab · Robotics, Multi-Agent Systems & Cognitive AI",
+      "email": "daniele.nardi@uniroma1.it",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "RoboCup Past President",
+        "Multi-Agent Systems",
+        "AI*IA Rob-LAPI(S)^2",
+        "Bilişsel Robotik"
+      ],
+      "programs": [
+        "artificial-intelligence-and-robotics",
+        "engineering-in-computer-science-and-ai"
+      ],
+      "summary": "İtalyan yapay zekâ ve robotik ekolünün kurucu isimlerindendir (eski RoboCup Federasyonu Başkanı); çok ajanlı sistemler, bilişsel mimariler ve HRI çalışır.",
+      "highlights": [
+        {
+          "period": "RoboCup Federasyonu Eski Başkanı · AI*IA",
+          "title": "Çok ajanlı otonomi ve bilişsel robotik liderliği",
+          "detail": "Sapienza DIAG'da uzun yıllardır robotik algı, çok ajanlı karar alma ve AI*IA Rob-LAPI(S)^2 benzeri insan-robot etkileşim sistemlerine liderlik etmektedir."
+        },
+        {
+          "period": "AI & Robotics Program Mimarisi",
+          "title": "Bilgi temsili ile otonom eylem birleşimi",
+          "detail": "Yapılandırılmış dünya bilgisini gerçek zamanlı ajan kontrolü ve algısal topraklamayla birleştiren çalışmalar yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "İnsan-robot ve çok ajanlı koordinasyon için semantik etkileşim çerçeveleri",
+        "Dinamik ortamlarda ajan temelli akıl yürütme"
+      ],
+      "mailHook": "Artificial Intelligence and Robotics programında bilgi temsili + çok ajanlı karar verme kesişiminde çalışma hedefini vurgulayabilirsin.",
+      "links": [
+        {
+          "label": "DIAG Sapienza",
+          "url": "https://www.diag.uniroma1.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DIAG Sapienza",
+          "url": "https://www.diag.uniroma1.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

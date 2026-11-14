@@ -1,0 +1,326 @@
+{
+  "uni": "pisa",
+  "verifiedAt": "2026-11-14",
+  "note": "Università di Pisa Bilgisayar Bilimleri Bölümü (DI) ve CNR-ISTI / Scuola Normale Superiore (KDD Lab) / Sant'Anna ortak ekosistemi; çizge derin öğrenmesi (Bacciu, Micheli), açıklanabilir AI (Pedreschi, ERC XAI'li Giannotti) ve sıkıştırılmış LLM algoritmalarıyla (Ferragina) öne çıkar. Andrea Passerini Trento'ya geçmiştir.",
+  "professors": [
+    {
+      "id": "davide-bacciu",
+      "name": "Davide Bacciu",
+      "title": "Prof.",
+      "department": "Department of Computer Science (DI)",
+      "lab": "Pervasive AI & Graph Representation Learning · EU EMERGE / CoEvolution Coordinator",
+      "email": "davide.bacciu@unipi.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "rl-agents"
+      ],
+      "keywords": [
+        "EU Horizon EMERGE",
+        "CoEvolution 2024–2027",
+        "ICLR COSMO",
+        "Graph & Continual AI"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "AB Horizon EMERGE koordinatörü ve CoEvolution yürütücüsüdür; çizge temsil öğrenmesi, sürekli/yaşam boyu öğrenme, üretken yapı öğrenmesi ve dağıtık kolektif AI çalışır.",
+      "highlights": [
+        {
+          "period": "EU EMERGE (2022–2026) & CoEvolution (2024–2027)",
+          "title": "İki büyük AB Horizon AI projesinin koordinatörlüğü",
+          "detail": "Kolektif farkındalık (EMERGE) ve bağlantılı güvenli makine öğrenmesi (CoEvolution) Avrupa projelerinin baş yürütücüsüdür."
+        },
+        {
+          "period": "ICLR 2024 COSMO · PyDGN / ContinualAI",
+          "title": "Kısıtsız asiklik çizge yapı öğrenmesi ve sürekli AI",
+          "detail": "ICLR 2024'te COSMO çizge yapı öğrenme mimarisini yayımlamış ve İtalyan AI sürekli/çizge öğrenme girişimlerine liderlik etmiştir."
+        }
+      ],
+      "recentWork": [
+        "Bağlantılı/federe makine öğrenmesinde sürekli öğrenme ve güvenilirlik (CoEvolution 2024–2027)",
+        "Çizge yapı öğrenmesi ve gömülü/yaygın (pervasive) yapay zekâ sistemleri"
+      ],
+      "mailHook": "Çizge tabanlı temsiller ve ajanlar arası sürekli/dağıtık öğrenme konusundaki araştırma fikirlerinle EU CoEvolution projesindeki tez pozisyonlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Davide Bacciu Page",
+          "url": "https://pages.di.unipi.it/bacciu/"
+        },
+        {
+          "label": "DI University of Pisa",
+          "url": "https://di.unipi.it/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DI UniPi Bacciu",
+          "url": "https://pages.di.unipi.it/bacciu/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "dino-pedreschi",
+      "name": "Dino Pedreschi",
+      "title": "Prof.",
+      "department": "Department of Computer Science (DI)",
+      "lab": "KDD Lab (Knowledge Discovery and Data Mining)",
+      "email": "pedre@di.unipi.it",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "ERC PoC ILLUME-4-Science",
+        "ACM Computing Surveys 2026",
+        "XAI / LORE",
+        "Human-AI Coevolution"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "KDD Lab eş kurucusudur; açıklanabilir AI (XAI/LORE), insan-AI eş-evrimi, hibrit karar sistemleri ve ERC PoC 'ILLUME-4-Science' projesi üzerinde çalışır.",
+      "highlights": [
+        {
+          "period": "ERC PoC 2024–2026 · ILLUME-4-Science",
+          "title": "Yüksek boyutlu tablo verisinde açıklanabilir AI (ERC PoC)",
+          "detail": "2024–2026 ERC Proof of Concept 'ILLUME-4-Science' hibesiyle karmaşık tablo verilerinde post-hoc yorumlanabilir gizli uzay haritalaması geliştirmektedir."
+        },
+        {
+          "period": "ACM Computing Surveys 2026",
+          "title": "Hibrit karar sistemleri ve insan-AI eş-evrimi (2026)",
+          "detail": "2026 yılında ACM Computing Surveys'de 'Learning Paradigms for Hybrid Decision-Making Systems' ve Human-AI Coevolution çerçevelerini yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Learning Paradigms for Hybrid Decision-Making Systems' (ACM Computing Surveys)",
+        "2024–2026: Yüksek boyutlu tablo verileri için ERC ILLUME-4-Science XAI yöntemi"
+      ],
+      "mailHook": "Tablo/finansal verilerde yalnızca yüksek doğruluk değil açıklanabilir karar mekanizmaları kurma ilgini ERC ILLUME-4-Science ve LORE ekolüne bağlayabilirsin.",
+      "links": [
+        {
+          "label": "KDD Lab Pisa",
+          "url": "https://kdd.isti.cnr.it/"
+        },
+        {
+          "label": "DI University of Pisa",
+          "url": "https://di.unipi.it/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KDD Lab Pisa",
+          "url": "https://kdd.isti.cnr.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "fosca-giannotti",
+      "name": "Fosca Giannotti",
+      "title": "Prof.",
+      "department": "Scuola Normale Superiore (SNS) · KDD Lab CNR-ISTI & UniPi",
+      "lab": "KDD Lab (Explainable & Trustworthy AI)",
+      "email": "fosca.giannotti@sns.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "ERC Advanced Grant XAI",
+        "Eşdeğerli Vekil Modeller",
+        "Trustworthy AI",
+        "KDD Lab"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Scuola Normale Superiore profesörü ve UniPi/CNR-ISTI ortak KDD Lab lideridir; Avrupa'nın amiral gemisi ERC Advanced Grant 'XAI' projesini yönetmiştir.",
+      "highlights": [
+        {
+          "period": "ERC Advanced Grant · XAI",
+          "title": "Açıklanabilir yapay zekânın temel bilimi ve teknolojisi",
+          "detail": "İnsan merkezli açıklamalar üreten kara-kutu çözümleme teknolojileri için prestijli ERC Advanced Grant 'XAI' projesine liderlik etti."
+        },
+        {
+          "period": "Çok Kipli ve Matematiksel XAI",
+          "title": "Eşdeğerli vekil modeller ve etkileşimli XAI",
+          "detail": "Güncel ECAI/xAI ekosisteminde etkileşimli çok kipli XAI ve eşdeğerli vekil modellerin matematiksel temelleri üzerine yayınlar üretmektedir."
+        }
+      ],
+      "recentWork": [
+        "Yorumlanabilir eşdeğerli vekil modellerin matematiksel temelleri",
+        "Çok kipli derin modellerde etkileşimli ve güvenilir açıklama mekanizmaları"
+      ],
+      "mailHook": "UniPi CS ile KDD Lab üzerinden yakın işbirliği içindedir; çok kipli derin ağlarda açıklanabilirlik temalı ortak yüksek lisans tezi imkanını sorabilirsin.",
+      "supervisionNote": "Kadrosu Scuola Normale Superiore (SNS) bünyesindedir; ancak ortak KDD Lab üzerinden University of Pisa yüksek lisans öğrencileriyle eş danışmanlı tez çalışmaları yürütülebilmektedir.",
+      "links": [
+        {
+          "label": "KDD Lab Pisa",
+          "url": "https://kdd.isti.cnr.it/"
+        },
+        {
+          "label": "Scuola Normale Superiore",
+          "url": "https://www.sns.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KDD Lab",
+          "url": "https://kdd.isti.cnr.it/"
+        },
+        {
+          "label": "SNS",
+          "url": "https://www.sns.it/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "alessio-micheli",
+      "name": "Alessio Micheli",
+      "title": "Prof.",
+      "department": "Department of Computer Science (DI)",
+      "lab": "Computational Intelligence & Machine Learning Group",
+      "email": "micheli@di.unipi.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Graph Echo State Networks",
+        "PyDGN",
+        "Reservoir Computing",
+        "Heterophily GNNs"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Çizge ve dizi verileri için özyinelemeli/rezervuar sinir ağları, Graph Echo State Networks, heterofil çizgeler ve tekrarlanabilir PyDGN kütüphanesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Graph Echo State Networks & PyDGN",
+          "title": "Verimli rezervuar çizge ağları ve PyDGN altyapısı",
+          "detail": "Derin GNN eğitim maliyetini düşüren dinamik rezervuar yaklaşımlarını ve açık kaynak PyDGN tekrarlanabilir GNN kütüphanesini geliştirdi."
+        },
+        {
+          "period": "2026 Heterofil Çizge & Uygulamalı ML",
+          "title": "Karmaşık yapılandırılmış ve spektral/tıbbi verilerde GNN",
+          "detail": "Heterofil düğüm sınıflandırma ile 2026 yılına uzanan çevresel spektral veri ve tıbbi tanı modellerini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: Heterofil çizge ve bilimsel/spektral zaman serisi ağlarında rezervuar öğrenmesi",
+        "PyDGN ile tekrarlanabilir derin çizge öğrenme ölçütleri"
+      ],
+      "mailHook": "Ağır GPU eğitimi gerektirmeden çizge/zaman serisi temsilleri çıkarabilen rezervuar/GNN yaklaşımlarına ilgin varsa DI Pisa'da aktif tez fırsatı sunar.",
+      "links": [
+        {
+          "label": "Alessio Micheli Page",
+          "url": "https://pages.di.unipi.it/micheli/"
+        },
+        {
+          "label": "DI University of Pisa",
+          "url": "https://di.unipi.it/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DI UniPi Micheli",
+          "url": "https://pages.di.unipi.it/micheli/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "paolo-ferragina",
+      "name": "Paolo Ferragina",
+      "title": "Prof.",
+      "department": "Sant'Anna School & University of Pisa (DI)",
+      "lab": "Algorithm Engineering & Learned Data Structures (PGM-index)",
+      "email": "paolo.ferragina@unipi.it",
+      "emailNote": "Hem Sant'Anna (paolo.ferragina@santannapisa.it) hem UniPi (paolo.ferragina@unipi.it) kurumsal kimliğiyle aktif araştırmalar yürütmektedir.",
+      "fields": [
+        "core",
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "systems-ai"
+      ],
+      "keywords": [
+        "PGM-Index",
+        "Learned Data Structures",
+        "Diffusion LM Compression 2026",
+        "LLM Code Compression"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Sıkıştırılmış veri yapıları ve ML-destekli (learned) indekslerin (PGM-index) yaratıcısıdır; 2026'da difüzyon ve dil modelleriyle kayıpsız sıkıştırma üzerine çalışmaktadır.",
+      "highlights": [
+        {
+          "period": "PGM-Index · Learned Data Structures",
+          "title": "Makine öğrenmeli veri indeksleme paradigması",
+          "detail": "Klasik B-tree'lerin yerini alan öğrenilmiş PGM-index algoritmasıyla veri tabanları ve büyük ölçekli arama altyapılarında çığır açtı."
+        },
+        {
+          "period": "2026 LLM & Diffusion Compression",
+          "title": "Difüzyon ve dil modelleriyle kayıpsız veri/kod sıkıştırma",
+          "detail": "2026 yılında 'Diffuse to Compress: Leveraging Diffusion LMs for Lossless Compression', 'LLM-based Source Code Compression' ve genişletilmiş k2-trees çalışmalarını yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Diffuse to Compress: Leveraging Diffusion LMs for Lossless Compression'",
+        "2026: 'LLM-based Source Code Compression via Thresholded Symbol Ranking' & k2-trees"
+      ],
+      "mailHook": "Sistem mühendisliği + LLM/Bilgi Erişimi kesişiminde çalışmayı seviyorsan 2026 LLM ve difüzyon tabanlı sıkıştırma yayınlarına atıfla yazabilirsin.",
+      "supervisionNote": "Sant'Anna ve UniPi ortak akademik yapısı içinde her iki kurum arasındaki yüksek lisans/doktora projelerine eş danışmanlık verebilir.",
+      "links": [
+        {
+          "label": "Paolo Ferragina DI UniPi",
+          "url": "https://pages.di.unipi.it/ferragina/"
+        },
+        {
+          "label": "Sant'Anna Profile",
+          "url": "https://www.santannapisa.it/it/paolo-ferragina"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DI UniPi Ferragina",
+          "url": "https://pages.di.unipi.it/ferragina/"
+        },
+        {
+          "label": "Sant'Anna Ferragina",
+          "url": "https://www.santannapisa.it/it/paolo-ferragina"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

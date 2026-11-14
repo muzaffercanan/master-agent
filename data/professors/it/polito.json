@@ -1,0 +1,332 @@
+{
+  "uni": "polito",
+  "verifiedAt": "2026-11-14",
+  "note": "Politecnico di Torino (DAUIN / SmartData@PoliTO), özellikle VANDAL Lab (2026 Google AI Centre of Excellence seçimi), DBDMG (XAI & Vision LLMs) ve AI4CTI siber tehdit zekâsı ekibiyle çok güçlüdür.",
+  "professors": [
+    {
+      "id": "tatiana-tommasi",
+      "name": "Tatiana Tommasi",
+      "title": "Prof.",
+      "department": "DAUIN · Department of Control and Computer Engineering",
+      "lab": "VANDAL Lab (Visual and Multimodal Applied Learning) · ELLIS Unit Turin",
+      "email": "tatiana.tommasi@polito.it",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Google AI CoE 2026",
+        "ICIAP 2025 Best Paper",
+        "VANDAL Lab",
+        "Domain Adaptation"
+      ],
+      "programs": [
+        "data-science-and-engineering",
+        "computer-engineering"
+      ],
+      "summary": "VANDAL Laboratuvarı lideridir; görsel ve çok kipli öğrenme, alan adaptasyonu (domain generalization), budama ve açık dünya robotik algısı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2026 Google AI Centre of Excellence",
+          "title": "VANDAL Lab — Google AI Mükemmeliyet Merkezi seçimi (2026)",
+          "detail": "Liderliğindeki VANDAL Lab, 2026 yılında Google (Google.org) tarafından görüntü, video ve 3D verilerde verimli/güvenilir temel AI geliştirmek üzere İtalya'nın kilit merkezlerinden biri seçildi."
+        },
+        {
+          "period": "ICIAP 2025 Best Paper · ADRA / ELLIS",
+          "title": "Sıfır-örnek aktarımı koruyan model sıkıştırma ödülü",
+          "detail": "ICIAP 2025 Best Paper Award alan 'A Second-Order Perspective on Pruning at Initialization and Knowledge Transfer' çalışması ve ELLIS Turin koordinatörlüğüne imza attı."
+        }
+      ],
+      "recentWork": [
+        "2026: Verimli ve güvenilir görüntü/video/3D çok kipli temel modeller (Google AI CoE)",
+        "2025: Sıfır-örnek bilgi aktarımını koruyan ağ budama (ICIAP Best Paper Award)"
+      ],
+      "mailHook": "Bitirme projendeki ViT + metin çok kipli deneyimini, VANDAL Lab'in 2026 Google AI Centre of Excellence vizyonu ve sıfır-örnek transfer araştırmalarıyla doğrudan bağlayabilirsin.",
+      "links": [
+        {
+          "label": "VANDAL Lab PoliTO",
+          "url": "https://vandal.polito.it/"
+        },
+        {
+          "label": "Politecnico di Torino",
+          "url": "https://www.polito.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "VANDAL Lab",
+          "url": "https://vandal.polito.it/"
+        },
+        {
+          "label": "PoliTO",
+          "url": "https://www.polito.it/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "barbara-caputo",
+      "name": "Barbara Caputo",
+      "title": "Prof.",
+      "department": "DAUIN · Department of Control and Computer Engineering",
+      "lab": "VANDAL Lab · ELLIS Fellow",
+      "email": "barbara.caputo@polito.it",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ELLIS Fellow",
+        "Few-Shot Adaptation",
+        "PrAda",
+        "Federated Learning"
+      ],
+      "programs": [
+        "data-science-and-engineering",
+        "computer-engineering"
+      ],
+      "summary": "ELLIS Fellow ve IEEE TPAMI editör kurulundadır; az örnekli görsel adaptasyon (PrAda), metin-yönlendirmeli segmentasyon ve federe görsel öğrenme üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ELLIS Fellow · IEEE TPAMI",
+          "title": "Açık dünya görsel tanıma ve alan genellemesi liderliği",
+          "detail": "ICCV/TPAMI editöryal ve alan başkanlığı rolleriyle birlikte alan adaptasyonu ve robotik görsel algı alanında Avrupa'nın en yüksek atıflı isimlerindendir."
+        },
+        {
+          "period": "2024–2026 PrAda & Federe Öğrenme",
+          "title": "Metin komutlu segmentasyonda az örnekli görsel uyarlama",
+          "detail": "PrAda (Few-Shot Visual Adaptation for Text-Prompted Segmentation) ve kümelenmiş federe öğrenme mimarilerini yayımladı."
+        }
+      ],
+      "recentWork": [
+        "PrAda: Metin yönlendirmeli segmentasyon için az örnekli görsel uyarlama",
+        "Çok kipli temel modellerde alan kayması direnci ve federe öğrenme"
+      ],
+      "mailHook": "Çok kipli görsel-metin modellerinin yeni alanlara az veriyle uyarlanmasına ilgini PrAda ve ELLIS Turin çalışmalarıyla ilişkilendirerek başvurabilirsin.",
+      "links": [
+        {
+          "label": "VANDAL Lab PoliTO",
+          "url": "https://vandal.polito.it/"
+        },
+        {
+          "label": "Politecnico di Torino",
+          "url": "https://www.polito.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "VANDAL Lab",
+          "url": "https://vandal.polito.it/"
+        },
+        {
+          "label": "PoliTO",
+          "url": "https://www.polito.it/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "elena-baralis",
+      "name": "Elena Baralis",
+      "title": "Prof.",
+      "department": "DAUIN · Prorector of Politecnico di Torino",
+      "lab": "DBDMG (Database and Data Mining Group)",
+      "email": "elena.baralis@polito.it",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "ACM Computing Surveys 2026",
+        "Concept-Based XAI",
+        "DBDMG",
+        "LLM-KG Hizalama"
+      ],
+      "programs": [
+        "data-science-and-engineering",
+        "computer-engineering"
+      ],
+      "summary": "Politecnico di Torino Rektör Yardımcısı ve DBDMG lideridir; konsept tabanlı açıklanabilir AI (XAI), güvenli tasarım derin öğrenme ve LLM-bilgi grafiği hizalaması çalışır.",
+      "highlights": [
+        {
+          "period": "ACM Computing Surveys 2026",
+          "title": "'Concept-based explainable artificial intelligence: A survey'",
+          "detail": "2026 yılında ACM Computing Surveys'de yayımlanan kapsamlı Concept-Based XAI derlemesiyle şeffaf derin model mimarilerini haritaladı."
+        },
+        {
+          "period": "DBDMG · Sürekli Öğrenme & LLM-KG",
+          "title": "Üretken modellerde sürekli öğrenme ve bilgi çizgesi hizalama",
+          "detail": "Büyük veri madenciliği grubunda üretken modeller için sürekli öğrenme ve LLM'lerin yapılandırılmış bilgi grafikleriyle hizalanması projelerini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Concept-based explainable artificial intelligence: A survey' (ACM Computing Surveys)",
+        "LLM-bilgi grafiği hizalaması ve tasarım gereği güvenli (safe-by-design) derin öğrenme"
+      ],
+      "mailHook": "Açıklanabilir AI (XAI) ve LLM'lerin yapılandırılmış verilerle hizalanması konusundaki ilginle DBDMG grubunda Data Science tez ve asistanlık sorabilirsin.",
+      "supervisionNote": "PoliTO Rektör Yardımcılığı görevi nedeniyle günlük laboratuvar yürütümü sıklıkla DBDMG'deki eş danışman hocalar (örn. Paolo Garza) ile paylaşılır.",
+      "links": [
+        {
+          "label": "DBDMG Group PoliTO",
+          "url": "https://dbdmg.polito.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DBDMG PoliTO",
+          "url": "https://dbdmg.polito.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "paolo-garza",
+      "name": "Paolo Garza",
+      "title": "Prof.",
+      "department": "DAUIN",
+      "lab": "DBDMG & SmartData@PoliTO",
+      "email": "paolo.garza@polito.it",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal",
+        "data-ir"
+      ],
+      "keywords": [
+        "CIKM 2025 KIEPrompter",
+        "ACL/EMNLP Findings",
+        "Vision LLMs",
+        "ECML PKDD 2026"
+      ],
+      "programs": [
+        "data-science-and-engineering",
+        "computer-engineering"
+      ],
+      "summary": "DBDMG ve SmartData@PoliTO doçentidir; Vision LLM ile belge bilgi çıkarımı (KIEPrompter), LLM ince ayar kayıp fonksiyonları, metin özetleme ve uydu ML çalışır.",
+      "highlights": [
+        {
+          "period": "CIKM 2025 · EMNLP / ACL Findings",
+          "title": "KIEPrompter Vision LLM ve LLM fine-tuning kayıpları",
+          "detail": "EMNLP/ACL Findings (3MVRD ve CV kayıplarıyla LLM ince ayarı) ardından CIKM 2025'te maliyet-verimli Vision LLM bilgi çıkarımı 'KIEPrompter'ı yayımladı."
+        },
+        {
+          "period": "ECML PKDD 2026 · Jeo-uzamsal ML",
+          "title": "Uydu radyanslarından Dual-Encoder Transformer tahmini",
+          "detail": "ECML PKDD 2026 MACLEAN kapsamında 'PBLH Estimation from Satellite Radiances via a Dual-Encoder Transformer' çalışmasını sundu."
+        }
+      ],
+      "recentWork": [
+        "2026: Çift kodlayıcılı transformatörlerle uydu verisi tahmini (ECML PKDD)",
+        "2025: 'KIEPrompter' — Vision LLM ile maliyet-etkin belge bilgi çıkarımı (CIKM)"
+      ],
+      "mailHook": "Hem çok kipli Vision LLM belge çıkarımı (KIEPrompter) hem dual-encoder/transformatör mimarisi geçmişin nedeniyle profilinle çok hızlı rezonans kurar.",
+      "links": [
+        {
+          "label": "DBDMG Group PoliTO",
+          "url": "https://dbdmg.polito.it/"
+        },
+        {
+          "label": "SmartData@PoliTO",
+          "url": "https://smartdata.polito.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DBDMG PoliTO",
+          "url": "https://dbdmg.polito.it/"
+        },
+        {
+          "label": "SmartData@PoliTO",
+          "url": "https://smartdata.polito.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "marco-mellia",
+      "name": "Marco Mellia",
+      "title": "Prof.",
+      "department": "DET / SmartData@PoliTO",
+      "lab": "SmartData@PoliTO (MINDS)",
+      "email": "marco.mellia@polito.it",
+      "fields": [
+        "sec",
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai",
+        "ml-dl"
+      ],
+      "keywords": [
+        "AI4CTI Koordinatörü",
+        "Cyber Threat Intelligence",
+        "Şifreli Trafik ML",
+        "SmartData@PoliTO"
+      ],
+      "programs": [
+        "cybersecurity-engineering",
+        "data-science-and-engineering",
+        "computer-engineering"
+      ],
+      "summary": "SmartData@PoliTO eş yürütücüsüdür; siber tehdit zekâsı için yapay zekâ (AI4CTI), şifreli ağ trafiği sınıflandırma ve büyük ölçekli sistem analitiği çalışır.",
+      "highlights": [
+        {
+          "period": "AI4CTI Ulusal FISA Projesi",
+          "title": "Artificial Intelligence for Cyber Threat Intelligence koordinatörlüğü",
+          "detail": "İtalyan FISA fonlu büyük ölçekli AI4CTI (Siber Tehdit Zekâsı için Yapay Zekâ) konsorsiyumunu koordine etmektedir."
+        },
+        {
+          "period": "SmartData@PoliTO · ML for Networks",
+          "title": "Şifreli ağ verisi ve büyük ölçekli loglarda makine öğrenmesi",
+          "detail": "Yüksek hızlı ağ telemetrisi, siber saldırı algılama ve dağıtık makine öğrenmesi üzerinde IEEE/ACM yayınları üretmektedir."
+        }
+      ],
+      "recentWork": [
+        "AI4CTI kapsamında LLM ve ML destekli siber tehdit zekâsı otomasyonu",
+        "Şifreli ağ trafiği sınıflandırmasında dağılım kayması ve temel modeller"
+      ],
+      "mailHook": "Cybersecurity Engineering ve Data Science kesişiminde şifreli trafik veya log verisinden ML/NLP tehdit analizi projeleri için doğrudan başvurabilirsin.",
+      "links": [
+        {
+          "label": "SmartData@PoliTO",
+          "url": "https://smartdata.polito.it/"
+        },
+        {
+          "label": "Politecnico di Torino",
+          "url": "https://www.polito.it/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SmartData@PoliTO",
+          "url": "https://smartdata.polito.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

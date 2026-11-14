@@ -1,0 +1,448 @@
+{
+  "uni": "polimi",
+  "verifiedAt": "2026-11-14",
+  "note": "Politecnico di Milano, DEIB (AIRLab / Data Science / Game Theory / RecSys) ve Matematik Bölümü MOX (DADS doktora programı) ekseninde hem CSE hem Mathematical Engineering hatlarına hitap eder. Stefano Ceri 2026 sonu itibarıyla emekli statüsüne geçtiği için aktif tez danışmanı kadrosuna odaklanılmıştır.",
+  "professors": [
+    {
+      "id": "marcello-restelli",
+      "name": "Marcello Restelli",
+      "title": "Prof.",
+      "department": "DEIB · Dipartimento di Elettronica, Informazione e Bioingegneria",
+      "lab": "AIRLab (Artificial Intelligence and Robotics Lab) · RL Group",
+      "email": "marcello.restelli@polimi.it",
+      "fields": [
+        "ai",
+        "fin",
+        "robo"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl",
+        "fin-ml"
+      ],
+      "keywords": [
+        "ICML Outstanding Paper",
+        "Reinforcement Learning",
+        "State Entropy Exploration",
+        "Sequential Decision-Making"
+      ],
+      "programs": [
+        "computer-science-and-engineering",
+        "mathematical-engineering"
+      ],
+      "summary": "Avrupa'nın önde gelen pekiştirmeli öğrenme (RL) araştırmacılarındandır; maksimum durum entropisi keşfi, sıralı karar verme ve çok ajanlı RL üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ICML Outstanding Paper Award",
+          "title": "Maksimum durum entropisi keşfi ile ICML Outstanding Paper ödülü",
+          "detail": "M. Mutti ve R. De Santi ile birlikte doğrusal olmayan/Markov-dışı ortamlarda keşif üzerine yazdığı çalışmayla ICML Outstanding Paper Award kazandı."
+        },
+        {
+          "period": "NeurIPS 2024–2025 · CLINT / I3LUNG",
+          "title": "NeurIPS yayınları ve Ulusal AI Doktora Kurulu",
+          "detail": "NeurIPS 2024–2025 yayınlarının yanı sıra CLINT ve I3LUNG AB projelerinin yürütücüsü ve İtalya Ulusal AI Doktora Programı yönetim kurulu üyesidir."
+        }
+      ],
+      "recentWork": [
+        "2024–2025: Pekiştirmeli öğrenmede keşif, ödül şekillendirme ve güvenli politika öğrenmesi (NeurIPS)",
+        "Sıralı karar verme ve iklim/sağlık/finans odaklı çok aşamalı RL modelleri"
+      ],
+      "mailHook": "Pekiştirmeli öğrenme, sıralı karar verme ve nicel risk-getiri optimizasyonu ilgini ICML Outstanding Paper çalışması üzerinden kurgulayarak AIRLab tez olanaklarını sorabilirsin.",
+      "links": [
+        {
+          "label": "AIRLab Polimi",
+          "url": "https://airlab.deib.polimi.it/"
+        },
+        {
+          "label": "DEIB Faculty Directory",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AIRLab Polimi",
+          "url": "https://airlab.deib.polimi.it/"
+        },
+        {
+          "label": "Polimi DEIB",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "nicola-gatti",
+      "name": "Nicola Gatti",
+      "title": "Prof.",
+      "department": "DEIB · Artificial Intelligence Observatory",
+      "lab": "Algorithmic Game Theory & Multi-Agent Systems",
+      "email": "nicola.gatti@polimi.it",
+      "fields": [
+        "ai",
+        "fin",
+        "or"
+      ],
+      "topics": [
+        "rl-agents",
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ELLIS Fellow",
+        "Algoritmik Oyun Kuramı",
+        "Multi-Agent Systems",
+        "AI Act Advisory Forum"
+      ],
+      "programs": [
+        "computer-science-and-engineering",
+        "mathematical-engineering"
+      ],
+      "summary": "ELLIS Fellow ve AB AI Act Danışma Forumu üyesidir; algoritmik oyun kuramı, mekanizma tasarımı, pişmanlık minimizasyonu ve çok ajanlı öğrenme çalışır.",
+      "highlights": [
+        {
+          "period": "ELLIS Fellow · AB AI Act Advisory Forum",
+          "title": "Avrupa AI yönetişimi ve çok ajanlı öğrenme liderliği",
+          "detail": "ELLIS Fellow unvanına sahiptir, AIxIA Best Italian Young Researcher ödülünü almış ve PoliMi Yapay Zekâ Gözlemevi eş direktörlüğünü yürütmektedir."
+        },
+        {
+          "period": "Artificial Intelligence & TCS 2025",
+          "title": "Stratejik denge hesaplama ve çevrimiçi öğrenme",
+          "detail": "2025'te Artificial Intelligence ve Theoretical Computer Science dergilerinde çok oyunculu sıralı karar alma ve online learning yayınları üretti."
+        }
+      ],
+      "recentWork": [
+        "2025: Stratejik oyunlarda denge hesaplama ve çevrimiçi öğrenme (Artificial Intelligence / TCS)",
+        "Çok ajanlı sistemlerde mekanizma tasarımı ve AI yönetişimi"
+      ],
+      "mailHook": "Çoklu ajan koordinasyonu, piyasa mikroyapısında stratejik ajanlar veya online karar verme konularında hem CSE hem Mathematical Engineering bağlantısıyla başvurabilirsin.",
+      "links": [
+        {
+          "label": "DEIB Faculty Directory",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        },
+        {
+          "label": "Politecnico di Milano",
+          "url": "https://www.polimi.it/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Polimi DEIB",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "matteo-matteucci",
+      "name": "Matteo Matteucci",
+      "title": "Prof.",
+      "department": "DEIB · AIRLab",
+      "lab": "Artificial Intelligence and Robotics Lab (AIRLab)",
+      "email": "matteo.matteucci@polimi.it",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilgisayarlı Görü",
+        "ReSeg",
+        "NeurIPS 2024–2025",
+        "Sensör Füzyonu & SLAM"
+      ],
+      "programs": [
+        "computer-science-and-engineering"
+      ],
+      "summary": "AIRLab bünyesinde bilgisayarlı görü, örüntü tanıma, sensör füzyonu ve çok kipli sahne segmentasyonu (ReSeg) üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "NeurIPS 2024–2025 · ReSeg",
+          "title": "Derin sahne anlama ve çok kipli algı",
+          "detail": "NeurIPS 2024–2025 konferans yayınlarının yanı sıra ReSeg görsel segmentasyon mimarisi ve otonom algı kıstaslarında yüksek atıflı çalışmalar verdi."
+        },
+        {
+          "period": "RockEU2 / SciRoc / METRICS PI",
+          "title": "Avrupa otonom sistem kıyaslama liderliği",
+          "detail": "RockEU2, SciRoc ve METRICS AB robotik ve AI değerlendirme projelerinde Politecnico di Milano baş araştırmacısıdır."
+        }
+      ],
+      "recentWork": [
+        "2024–2025: 3D/6DoF algı, sensör füzyonu ve örüntü tanıma (NeurIPS)",
+        "Çoklu sensör verisinden sağlam görsel temsil çıkarımı"
+      ],
+      "mailHook": "ViT tabanlı görsel temsiller ve sensör/görüntü füzyonuna ilgini ReSeg ve AIRLab bilgisayarlı görü araştırmaları üzerinden paylaşabilirsin.",
+      "links": [
+        {
+          "label": "AIRLab Polimi",
+          "url": "https://airlab.deib.polimi.it/"
+        },
+        {
+          "label": "DEIB Faculty Directory",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AIRLab Polimi",
+          "url": "https://airlab.deib.polimi.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "marco-brambilla",
+      "name": "Marco Brambilla",
+      "title": "Prof.",
+      "department": "DEIB · Data Science Lab",
+      "lab": "DEIB Data Science Lab · CSE Curriculum Director",
+      "email": "marco.brambilla@polimi.it",
+      "fields": [
+        "data",
+        "ai",
+        "swe"
+      ],
+      "topics": [
+        "multimodal",
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "ICLR CBM",
+        "CVPR 2026",
+        "Data Science Lab",
+        "Sentetik Veri & XAI"
+      ],
+      "programs": [
+        "computer-science-and-engineering"
+      ],
+      "summary": "DEIB Data Science Lab başkanı ve CS müfredat yöneticilerindendir; açıklanabilir konsept modelleri (CBM), çok kipli AI, sentetik veri üretimi ve veri yoğun sistemler çalışır.",
+      "highlights": [
+        {
+          "period": "ICLR CBM & CVPR 2026",
+          "title": "Konsept darboğaz modelleri (CBM) ve çok kipli görü",
+          "detail": "ICLR konsept darboğaz (Concept Bottleneck Models) yorumlanabilirliği ve CVPR 2026 görsel/çok kipli öğrenme yayınlarıyla aktif araştırmalar yürütmektedir."
+        },
+        {
+          "period": "DEIB Data Science Lab",
+          "title": "Sentetik veri ve insan merkezli büyük veri sistemleri",
+          "detail": "Sentetik veri üretimi, COCTEAU sosyal etkileşim sistemleri ve kentsel/kurumsal analitik projelerine liderlik etmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: Çok kipli görsel-metin temsilleri ve yorumlanabilir konsept modelleri (CVPR 2026 / ICLR)",
+        "Üretken AI destekli sentetik veri ve bilgi çıkarma boru hatları"
+      ],
+      "mailHook": "CSE programından doğrudan ulaşabileceğin bir isimdir; ViT+NLP çok kipli projeni Data Science Lab'deki CBM/XAI ve çok kipli çalışmalara bağlayabilirsin.",
+      "links": [
+        {
+          "label": "DEIB Faculty Directory",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        },
+        {
+          "label": "Politecnico di Milano",
+          "url": "https://www.polimi.it/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Polimi DEIB",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "paolo-cremonesi",
+      "name": "Paolo Cremonesi",
+      "title": "Prof.",
+      "department": "DEIB · Information Retrieval & Recommender Systems",
+      "lab": "RecSys & Quantum ML Group",
+      "email": "paolo.cremonesi@polimi.it",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ACM RecSys Best Paper",
+        "QuantumCLEF",
+        "Quantum ML 2026",
+        "Bilgi Erişimi"
+      ],
+      "programs": [
+        "computer-science-and-engineering"
+      ],
+      "summary": "Bilgi erişimi ve öneri sistemlerinin küresel otoritelerindendir; sinirsel öneri sistemlerinin titiz değerlendirilmesi ve kuantum makine öğrenmesi (QuantumCLEF) üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ACM RecSys Best Paper Ekolü",
+          "title": "Sinirsel öneri sistemlerinin ampirik eleştirisi",
+          "detail": "Derin öğrenme tabanlı öneri algoritmalarını klasik baz modellerle kıyaslayarak ölçüt metodolojisini değiştiren ödüllü RecSys makalelerine imza attı."
+        },
+        {
+          "period": "2026 Quantum Machine Intelligence & QuantumCLEF",
+          "title": "Bilgi erişimi ve RL için kuantum tavlama",
+          "detail": "QuantumCLEF yarışmalarını düzenlemekte ve 2026'da Quantum Machine Intelligence'da Hamiltonian ifade gücü/pekiştirmeli gömme üzerine yayınlar yapmaktadır."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Quantum Machine Intelligence' — pekiştirmeli öğrenme ile kuantum tavlama gömmeleri",
+        "Öneri sistemleri ve bilgi erişiminde ölçüt tutarlılığı ile QuantumCLEF"
+      ],
+      "mailHook": "Arama/öneri ve RAG sıralama kalitesi ya da deneysel model kıyaslama disiplininle ilgileniyorsan RecSys/QuantumCLEF grubuyla görüşebilirsin.",
+      "links": [
+        {
+          "label": "DEIB Faculty Directory",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Polimi DEIB",
+          "url": "https://www.deib.polimi.it/eng/people/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "piercesare-secchi",
+      "name": "Piercesare Secchi",
+      "title": "Prof.",
+      "department": "Department of Mathematics (DMAT)",
+      "lab": "MOX Laboratory for Modeling and Scientific Computing · DADS PhD Coordinator",
+      "email": "piercesare.secchi@polimi.it",
+      "fields": [
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "theory-stats",
+        "fin-ml"
+      ],
+      "keywords": [
+        "DADS Doktora Koordinatörü",
+        "Bayesyen İstatistik",
+        "Fonksiyonel Veri",
+        "MOX"
+      ],
+      "programs": [
+        "mathematical-engineering",
+        "computer-science-and-engineering"
+      ],
+      "summary": "MOX laboratuvarında Applied Statistics ve DADS (Data Analytics & Decision Sciences) ortak doktora başkanıdır; Bayesyen, mekansal ve fonksiyonel istatistik çalışır.",
+      "highlights": [
+        {
+          "period": "DADS PhD Kurulu Başkanı",
+          "title": "DEIB–DIG–DMAT–Human Technopole veri bilimi köprüsü",
+          "detail": "Politecnico di Milano'nun bölümlerarası Data Analytics and Decision Sciences (DADS) doktora kuruluna başkanlık ederek istatistik ile AI/karar bilimlerini birleştirir."
+        },
+        {
+          "period": "Scientific Reports · J. Regional Science",
+          "title": "Bayesyen ve karmaşık veri istatistiksel modellemesi",
+          "detail": "Ekonomik, kentsel hareketlilik ve karmaşık yapılandırılmış veriler üzerinde Bayesyen ve fonksiyonel veri analizi yöntemleri yayımlamaktadır."
+        }
+      ],
+      "recentWork": [
+        "Yüksek boyutlu ekonomik ve mekansal akışlar için Bayesyen/fonksiyonel istatistik",
+        "Karar bilimleri için belirsizlik sayısallaştırma modelleri"
+      ],
+      "mailHook": "Mathematical Engineering veya DADS doktora hattına ilgin varsa Bayesyen istatistik + veri analitiği profilinle doğrudan iletişime geçebilirsin.",
+      "links": [
+        {
+          "label": "MOX Laboratory",
+          "url": "https://www.mox.polimi.it/"
+        },
+        {
+          "label": "Polimi Mathematics (DMAT)",
+          "url": "https://www.mate.polimi.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MOX Polimi",
+          "url": "https://www.mox.polimi.it/"
+        },
+        {
+          "label": "DMAT Polimi",
+          "url": "https://www.mate.polimi.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "simone-vantini",
+      "name": "Simone Vantini",
+      "title": "Prof.",
+      "department": "Department of Mathematics (DMAT)",
+      "lab": "MOX Laboratory · Nonparametric & Functional Statistics",
+      "email": "simone.vantini@polimi.it",
+      "fields": [
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Fonksiyonel Veri Analizi",
+        "Parametrik Olmayan İstatistik",
+        "Ağ Verisi",
+        "MOX"
+      ],
+      "programs": [
+        "mathematical-engineering"
+      ],
+      "summary": "MOX laboratuvarında istatistik profesörüdür; fonksiyonel veri analizi, yüksek boyutlu ve ağ üzerinde dağılmış veriler için parametrik olmayan çıkarım çalışır.",
+      "highlights": [
+        {
+          "period": "MOX DMAT · Fonksiyonel Veri",
+          "title": "Eğri, dağılım ve ağ verilerinde parametrik olmayan testler",
+          "detail": "Sürekli zaman serileri, olasılık yoğunlukları ve çizge yapılı yüksek boyutlu gözlemler için permütasyon ve fonksiyonel çıkarım kuramı geliştirdi."
+        },
+        {
+          "period": "Endüstri & Sürdürülebilirlik Analitiği",
+          "title": "İş analitiği ve karmaşık veri modelleme",
+          "detail": "Finans, enerji ve endüstriyel süreç verilerinde dayanıklı istatistiksel öğrenme projelerini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Karmaşık ve ağ-dağıtımlı fonksiyonel veriler için istatistiksel öğrenme",
+        "Yüksek boyutlu verilerde parametrik olmayan hipotez sınaması"
+      ],
+      "mailHook": "Mathematical Engineering yolunda zaman serisi eğrileri ve yüksek boyutlu veri dağılımlarını istatistiksel temelde modelleme ilgini paylaşabilirsin.",
+      "links": [
+        {
+          "label": "MOX Laboratory",
+          "url": "https://www.mox.polimi.it/"
+        },
+        {
+          "label": "Polimi Mathematics (DMAT)",
+          "url": "https://www.mate.polimi.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MOX Polimi",
+          "url": "https://www.mox.polimi.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

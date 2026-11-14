@@ -240,3 +240,20 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: `https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html` canlı tarayıcı kontrolünde Cloudflare Turnstile/challenge (`Just a moment...`) nedeniyle açılamadı; giriş kısıtlamaları için Aralık 2025 tarihli UW ISS sayfası korundu ve F-1 bekleme süreleri okunamadı.
   - Şu an: Soru-Cevap `abd-dogrudan-doktora`.
   - Nereden: `travel.state.gov` (kullanıcının kendi tarayıcısında elle).
+
+## Akademik Kadro (Hocalar) E-posta, Profil URL'si ve Bot-Engeli Kayıtları
+
+- [ ] **Doğrudan kurumsal e-posta adresi dizinden doğrulanamayan öğretim üyeleri (8 hoca)**
+  - Neden: Aşağıdaki 8 akademisyenin kurumsal e-posta adresi halka açık rehberlerde yer almadığı, yalnızca eski/kişisel adres paylaşıldığı, web iletişim formuna yönlendirildiği veya 2026 yeni ataması henüz dizine yansımadığı için uydurulmadan `email` alanı boş bırakıldı ve `emailNote` / `unverified` ile işaretlendi: KIT Alexander Waibel (`de/kit.json`), LMU Hinrich Schütze (`de/lmu.json`), Saarland Sara Magliacane (`de/saarland.json`), TU Dresden Martin Keller-Ressel (`de/tu-dresden.json`), TUM Georg Groh (`de/tum.json`), Boğaziçi Lale Akarun & Ali Taylan Cemgil (`tr/boun.json`), Özyeğin Çiğdem Eroğlu Erdem (`tr/ozu.json`).
+  - Şu an: `data/professors/{de,tr}/*.json` içinde `email` alanı tanımlı değil; yalnızca doğrulanabilen kurum sekreterliği/dizin rehberine yönlendirme yapıldı.
+  - Nereden: İlgili bölüm/enstitü fakülte dizinleri veya kişisel web iletişim formları üzerinden manuel doğrulama.
+
+- [ ] **Padova Üniversitesi (`*.unipd.it`) kişisel ve bölüm sayfaları (6 hoca: Lamberto Ballan, Nicolò Navarin, Alessandro Sperduti, Francesco Silvestri, Fabio Aiolli, Gianfranco Bilardi)**
+  - Neden: `math.unipd.it`, `vimp.math.unipd.it` ve `dei.unipd.it` alt alan adları otomatik HTTP kontrollerinde tutarlı şekilde ağ zaman aşımına düştüğü için doğrulanmış canlı `arxiv.org` yayın sayfaları ve Google Scholar indeksi kullanıldı.
+  - Şu an: `data/professors/it/padova.json`.
+  - Nereden: `math.unipd.it` ve `dei.unipd.it` üzerinden kullanıcının kendi tarayıcısında kontrol.
+
+- [ ] **Trento Üniversitesi ana portalı (`www.unitn.it/en`) ve diğer erişim/404/SSL engelleri**
+  - Neden: `www.unitn.it/en` canlı kontrolde bot koruması/403 döndüğü için Elisa Ricci (`it/trento.json`) kaydında HTTP-200 veren resmi DISI fakülte portalı kullanıldı; `wu.ac.at/.../bgruen` ve `research.wu.ac.at` 404 / `polleres.net` bağlantı reddi (`at/wu.json`), `graphics.tu-bs.de` SSL sertifika zinciri uyarısı (`de/tu-braunschweig.json`), `web.itu.edu.tr` 500 ve `akademi.itu.edu.tr/cataltepe/` kaldırma (`tr/itu.json`) ile `user.ceng.metu.edu.tr/~seyda` 403 (`tr/odtu.json`) nedenleriyle yalnızca erişilebilir resmi dizin/yayın URL'leri tutuldu.
+  - Şu an: `data/professors/{at,de,it,tr}/*.json` ilgili hocaların `unverified` alanları.
+  - Nereden: İlgili okul portallarının tarayıcı üzerinden doğrudan ziyareti; ayrıca `tr/*` kayıtlarında yer alan 2026–2027 dönemi bireysel YL burslu kontenjan/kota soruları için doğrudan hocaya e-posta öncesi teyit.

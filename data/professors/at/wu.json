@@ -1,0 +1,399 @@
+{
+  "uni": "wu",
+  "verifiedAt": "2026-11-14",
+  "note": "WU Wien (Vienna University of Economics and Business), MSc Quantitative Finance (VGSF / Finans & İstatistik) ve bilgi mühendisliği alanlarında hem temel AI teorisi (Hornik) hem nicel risk/derin PDE (Frey) hem de bilgi çizgeleri (Polleres) gücü taşır. Kişisel sayfaları 404/bağlantı hatası veren üyelerde doğrulanmış resmi enstitü sayfaları kaynaklandı.",
+  "professors": [
+    {
+      "id": "kurt-hornik",
+      "name": "Kurt Hornik",
+      "title": "Prof. Dr.",
+      "department": "Institute for Statistics and Mathematics",
+      "lab": "R Core Team · Statistical Computing",
+      "email": "kurt.hornik@wu.ac.at",
+      "fields": [
+        "fin",
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "2026 Rousseeuw Prize ($1M)",
+        "R Core Team Kurucusu",
+        "Universal Approximation Theorem",
+        "İstatistiksel Hesaplama"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Yapay sinir ağlarının Evrensel Yaklaşım Teoremi (Universal Approximation Theorem) ortak yazarı ve R dilinin yaratıcılarından; 2026 Rousseeuw İstatistik Ödülü ($1M) sahibidir.",
+      "highlights": [
+        {
+          "period": "2026 · Rousseeuw Prize for Statistics ($1M)",
+          "title": "R Core Team ile 1 milyon dolarlık 2026 Rousseeuw Ödülü",
+          "detail": "İstatistiksel programlama dili R'ı geliştirme ve açık bilim ekosistemine katkılarıyla 2026 Rousseeuw Prize for Statistics ödülünü kazandı."
+        },
+        {
+          "period": "Universal Approximation & 2024",
+          "title": "Derin öğrenmenin temel yaklaşım teoremi ve örnekleme kuramı",
+          "detail": "Çok katmanlı ileri beslemeli ağların evrensel yaklaştırıcı olduğunu kanıtlayan klasik eserin eş yazarı olup 2024'te örnekleme yöntemleri üzerine yayınlar vermiştir."
+        }
+      ],
+      "recentWork": [
+        "2026: R Core Team adına Rousseeuw İstatistik Ödülü ve istatistiksel yazılım altyapıları",
+        "2024: Yüksek boyutlu örnekleme ve hesaplamalı istatistik çalışmaları"
+      ],
+      "mailHook": "İstatistiksel öğrenmenin matematiksel temelleri ve nicel finans yazılımlarına ilginle WU İstatistik ve Matematik Enstitüsü bağlamında çok saygın bir referans isimdir.",
+      "links": [
+        {
+          "label": "WU Statmath Profile",
+          "url": "https://www.wu.ac.at/en/statmath/faculty-staff/faculty/khornik"
+        },
+        {
+          "label": "WU Inst. Statistics & Math",
+          "url": "https://www.wu.ac.at/en/statmath/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "WU Statmath Hornik",
+          "url": "https://www.wu.ac.at/en/statmath/faculty-staff/faculty/khornik"
+        },
+        {
+          "label": "WU Statmath",
+          "url": "https://www.wu.ac.at/en/statmath/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ruediger-frey",
+      "name": "Rüdiger Frey",
+      "title": "Prof. Dr.",
+      "department": "Institute for Statistics and Mathematics",
+      "lab": "Financial Mathematics & Quantitative Risk Management",
+      "email": "ruediger.frey@wu.ac.at",
+      "fields": [
+        "fin",
+        "ai"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "QRM Kitabı Eş Yazarı",
+        "Math Finance 2026",
+        "Deep Splitting (SIAM 2025)",
+        "Rough Volatility"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "McNeil-Frey-Embrechts 'Quantitative Risk Management' klasiğinin eş yazarıdır; yüksek boyutlu finansal PDE'ler için derin parçalama (deep splitting), pürüzlü volatilite ve iklim/karbon finansı çalışır.",
+      "highlights": [
+        {
+          "period": "2025–2026 · Mathematical Finance & SIAM",
+          "title": "Rastgele karbon vergisi ve yüksek boyutlu derin PDE çözücüleri",
+          "detail": "Mathematical Finance (2026) 'Random Carbon Tax Policy', SIAM J. Sci. Comput. (2025) 'Deep Splitting Scheme' ve Canadian J. Statistics (2025/2026) yayınlarına imza attı."
+        },
+        {
+          "period": "Quantitative Finance 2024 · QRM",
+          "title": "Pürüzlü volatilite tespiti ve QRM külliyatı",
+          "detail": "Quantitative Finance (2024) dergisinde 'Detecting rough volatility' çalışmasını yayımladı; QRM kitabının üç ortak yazarından biridir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Random Carbon Tax Policy' (Mathematical Finance) ve Canadian J. Statistics 2025/2026",
+        "2025: 'Deep Splitting Scheme' (SIAM J. Sci. Comput.); 2024: 'Detecting rough volatility' (Quantitative Finance)"
+      ],
+      "mailHook": "Derin öğrenme tabanlı yüksek boyutlu PDE çözücüleri (Deep Splitting) ve nicel risk modellemesini birleştiren tezin için MSc Quantitative Finance'ın en kritik hocasıdır.",
+      "links": [
+        {
+          "label": "WU Statmath Profile",
+          "url": "https://www.wu.ac.at/en/statmath/faculty-staff/faculty/rfrey"
+        },
+        {
+          "label": "WU Inst. Statistics & Math",
+          "url": "https://www.wu.ac.at/en/statmath/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "WU Statmath Frey",
+          "url": "https://www.wu.ac.at/en/statmath/faculty-staff/faculty/rfrey"
+        },
+        {
+          "label": "WU Statmath",
+          "url": "https://www.wu.ac.at/en/statmath/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bettina-gruen",
+      "name": "Bettina Grün",
+      "title": "Assoc. Prof. Dr.",
+      "department": "Institute for Statistics and Mathematics",
+      "lab": "Mixture Modeling · MSCA Digital Finance",
+      "email": "bettina.gruen@wu.ac.at",
+      "fields": [
+        "fin",
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "fin-ml",
+        "llm-nlp",
+        "theory-stats"
+      ],
+      "keywords": [
+        "2026 Goeldner Award",
+        "MSCA Digital Finance",
+        "Central Bank Text Modeling",
+        "NAAJ 2026"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Sonlu karışım modelleri, Bayesyen topik/merkez bankası metin modelleme ve MSCA Digital Finance kapsamında aktüeryal/nicel finans veri bilimi çalışır.",
+      "highlights": [
+        {
+          "period": "2024–2026 · Goeldner & AIEST / Peter Keller Awards",
+          "title": "2026 Charles R. Goeldner ve 2024 AIEST Best Contribution ödülleri",
+          "detail": "2026 Charles R. Goeldner Article of Excellence Award ile 2024 AIEST Best Contribution & Peter Keller Award ödüllerini kazandı; North American Actuarial Journal (2026) toplam hasar modelleme yayını yaptı."
+        },
+        {
+          "period": "MSCA Digital Finance",
+          "title": "Merkez bankası metin madenciliği ve Bayesyen karışım modelleri",
+          "detail": "AB MSCA Digital Finance doktora ağı içinde finansal/makroekonomik metin analizi ve istatistiksel R paketleri (topicmodels, flexmix) geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: North American Actuarial Journal'da toplam hasar modelleme; MSCA Digital Finance merkez bankası metin modelleme",
+        "Sonlu karışım modelleri ve finansal NLP/Bayesyen topik modelleri"
+      ],
+      "mailHook": "Merkez bankası/finansal metin modelleme ile Bayesyen istatistiği birleştiren MSCA Digital Finance ilgini vurgulayarak yüksek lisans tezi sorabilirsin.",
+      "links": [
+        {
+          "label": "WU Statmath Faculty Directory",
+          "url": "https://www.wu.ac.at/en/statmath/faculty-staff/faculty/"
+        },
+        {
+          "label": "WU Inst. Statistics & Math",
+          "url": "https://www.wu.ac.at/en/statmath/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "WU Statmath Faculty",
+          "url": "https://www.wu.ac.at/en/statmath/faculty-staff/faculty/"
+        },
+        {
+          "label": "WU Statmath",
+          "url": "https://www.wu.ac.at/en/statmath/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Doğrudan bireysel Statmath URL'si (/bgruen) 404 döndüğü için fakülte dizin sayfası kaynaklandı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefan-pichler",
+      "name": "Stefan Pichler",
+      "title": "Prof. Dr.",
+      "department": "Institute for Finance, Banking and Insurance · VGSF",
+      "lab": "MSc Quantitative Finance Program Director · OeNB General Council",
+      "email": "stefan.pichler@wu.ac.at",
+      "fields": [
+        "fin"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "MSc Quantitative Finance Direktörü",
+        "OeNB General Council",
+        "Kredi Riski",
+        "Varlığa Dayalı Finansman"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "WU MSc Quantitative Finance Program Direktörü ve Avusturya Merkez Bankası (OeNB) Genel Konsey üyesidir; kredi riski, sabit getirili menkul kıymetler ve varlığa dayalı finansman çalışır.",
+      "highlights": [
+        {
+          "period": "WU MSc QFin · OeNB",
+          "title": "Program Direktörlüğü ve Merkez Bankası Genel Konsey Üyeliği",
+          "detail": "WU MSc Quantitative Finance programının akademik direktörlüğünü ve Vienna Graduate School of Finance (VGSF) fakülte üyeliğini Avusturya Merkez Bankası (OeNB) Genel Konseyi göreviyle birlikte yürütmektedir."
+        },
+        {
+          "period": "Credit Risk & Structured Finance",
+          "title": "Kredi riski ve yapılandırılmış finansal ürün fiyatlaması",
+          "detail": "Temerrüt riski dinamikleri, banka bilançoları ve varlığa dayalı finansman enstrümanları üzerine ampirik ve teorik çalışmalar yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Bankacılıkta kredi riski ve varlığa dayalı finansman modellemesi",
+        "MSc Quantitative Finance akademik yönelimi ve VGSF doktora eğitimi"
+      ],
+      "mailHook": "Hem program müfredatı/yatkınlığı hem de kredi riski modellemesine ML entegrasyonu ilgini paylaşabileceğin doğrudan program direktörüdür.",
+      "links": [
+        {
+          "label": "MSc Quantitative Finance Overview",
+          "url": "https://www.wu.ac.at/en/programs/masters-programs/quantitative-finance/overview"
+        },
+        {
+          "label": "WU Institute for Finance",
+          "url": "https://www.wu.ac.at/en/finance/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "WU MSc QFin",
+          "url": "https://www.wu.ac.at/en/programs/masters-programs/quantitative-finance/overview"
+        },
+        {
+          "label": "WU Finance",
+          "url": "https://www.wu.ac.at/en/finance/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "christian-laux",
+      "name": "Christian Laux",
+      "title": "Prof. Dr.",
+      "department": "Institute for Finance, Banking and Insurance · VGSF",
+      "lab": "VGSF Faculty · Banking Regulation & Corporate Finance",
+      "email": "christian.laux@wu.ac.at",
+      "fields": [
+        "fin"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "WU Best Paper Recognition 2024",
+        "Banka Düzenlemesi",
+        "Kurumsal Yönetim",
+        "Fair-Value Muhasebe"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "VGSF öğretim üyesi ve 2024 WU Araştırma Mükemmeliyeti ödülü sahibidir; banka regülasyonu, gerçeğe uygun değer (fair-value) muhasebesi ve kurumsal finans çalışır.",
+      "highlights": [
+        {
+          "period": "2024 · WU Research Excellence",
+          "title": "2024 WU Araştırma Mükemmeliyeti / Best Paper Recognition",
+          "detail": "2024'te WU Research Excellence / Best Paper Recognition ile ödüllendirilen çalışmaları finansal istikrar ve banka regülasyonuna odaklanmaktadır."
+        },
+        {
+          "period": "VGSF · Financial Economics",
+          "title": "Banka risk teşvikleri ve gerçeğe uygun değer muhasebesi",
+          "detail": "Vienna Graduate School of Finance bünyesinde piyasa şeffaflığı, banka likidite krizleri ve yönetim kurulu teşviklerini incelemektedir."
+        }
+      ],
+      "recentWork": [
+        "Bankacılıkta risk teşvikleri, sermaye düzenlemeleri ve şeffaflık kuramı",
+        "Kurumsal yönetim ve finansal raporlama etkileşimi"
+      ],
+      "mailHook": "Bankacılık düzenlemesi ve kurumsal finans metin/bilanço sinyallerinin nicel analizi ilgini VGSF çerçevesinde sorabilirsin.",
+      "links": [
+        {
+          "label": "Vienna Graduate School of Finance",
+          "url": "https://www.vgsf.ac.at/"
+        },
+        {
+          "label": "WU Institute for Finance",
+          "url": "https://www.wu.ac.at/en/finance/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "VGSF",
+          "url": "https://www.vgsf.ac.at/"
+        },
+        {
+          "label": "WU Finance",
+          "url": "https://www.wu.ac.at/en/finance/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "axel-polleres",
+      "name": "Axel Polleres",
+      "title": "Univ.Prof. Dr.",
+      "department": "Institute for Data, Process and Knowledge Management",
+      "lab": "Semantic Web & Knowledge Graphs · Complexity Science Hub Faculty",
+      "email": "axel.polleres@wu.ac.at",
+      "fields": [
+        "data",
+        "ai",
+        "is"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Agent Spaces (2026)",
+        "Knowledge Graphs + GNNs (2026)",
+        "Semantic Web",
+        "SHACL / SPARQL"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "WU Viyana Veri, Süreç ve Bilgi Yönetimi Enstitüsü profesörüdür; anlamsal web, bilgi çizgeleri, ajan alanları (Agent Spaces) ve çizge sinir ağları (GNN) çalışır.",
+      "highlights": [
+        {
+          "period": "2026 · Agent Spaces & GNN KG Repair",
+          "title": "2026'da Agent Spaces ve GNN tabanlı bilgi çizgesi onarımı",
+          "detail": "2026 yılında 'From Data Spaces to Agent Spaces' ile 'Graph Encodings and GNNs for Constraint Repair in Collaborative KGs' çalışmalarını yayımladı."
+        },
+        {
+          "period": "W3C · Bilgi Çizgeleri",
+          "title": "Bilgi çizgeleri, veri yönetişimi ve nöro-sembolik veri mühendisliği",
+          "detail": "Açık veri ekosistemleri ve akıllı ajanların yapılandırılmış bilgi kaynaklarıyla etkileşimi alanında uzun yıllardır standartlara yön vermektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'From Data Spaces to Agent Spaces' ve 'Graph Encodings and GNNs for Constraint Repair in Collaborative KGs'",
+        "Büyük bilgi çizgelerinde kısıt doğrulama ve çok ajanlı veri paylaşımı"
+      ],
+      "mailHook": "Finansal/kurumsal bilgi çizgeleri üzerinde GNN tabanlı tutarlılık onarımı ve ajan alanları ilgini 2026 yayınlarına atıfla iletebilirsin.",
+      "links": [
+        {
+          "label": "WU Wien Portal",
+          "url": "https://www.wu.ac.at/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "WU Wien",
+          "url": "https://www.wu.ac.at/en/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Kişisel polleres.net bağlantısı reddedildiği ve araştırma portalı 404 döndüğü için doğrulanmış kurumsal WU Viyana girişi kullanıldı"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

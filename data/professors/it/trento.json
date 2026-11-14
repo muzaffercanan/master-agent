@@ -1,0 +1,252 @@
+{
+  "uni": "trento",
+  "verifiedAt": "2026-11-14",
+  "note": "Università di Trento (DISI) bünyesinde çift ERC sahibi Elisa Ricci, Nicu Sebe, Pisa'dan Trento'ya geçen Andrea Passerini ve Paolo Giorgini öne çıkmaktadır. Not: www.unitn.it ana portalı otomatik isteklerde HTTP 403 engeli döndürdüğü için resmi DISI bölüm/laboratuvar URL'leri kullanılmıştır.",
+  "professors": [
+    {
+      "id": "elisa-ricci",
+      "name": "Elisa Ricci",
+      "title": "Prof.",
+      "department": "DISI · Department of Information Engineering and Computer Science",
+      "lab": "Deep Visual Learning Lab · Fondazione Bruno Kessler (FBK)",
+      "email": "e.ricci@unitn.it",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ERC Starting + ERC Advanced",
+        "Horizon ELLIOT",
+        "Üretken Video & World Models",
+        "Playable Environments"
+      ],
+      "programs": [
+        "artificial-intelligence-systems",
+        "computer-science"
+      ],
+      "summary": "ERC Starting ve ERC Advanced Grant sahibi bilgisayarlı görü profesörüdür; Horizon Europe ELLIOT çok kipli temel modeller, üretken video ve robotik algı çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting & ERC Advanced Grant",
+          "title": "Çift ERC hibesi ve Avrupa çok kipli temel model koordinasyonu",
+          "detail": "2009 ERC Starting ve 2021 ERC Advanced Grant sahibi olup Horizon Europe çok kipli temel modeller girişimi ELLIOT'u koordine etmektedir."
+        },
+        {
+          "period": "2024–2026 CVPR / NeurIPS · Playable Environments",
+          "title": "Etkileşimli video dünya modelleri ve çok kipli öğrenme",
+          "detail": "Playable Environments, video üretimi ve açık kaynak büyük çok kipli temel modeller üzerine en üst düzey görü/ML yayınları üretmektedir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Horizon ELLIOT açık çok kipli temel modeller ve etkileşimli video ortamları",
+        "Çok kipli temsil uyarlaması ve robotik görsel algı"
+      ],
+      "mailHook": "Çok kipli görsel-metin temel modelleri ve FBK bağlantılı yüksek lisans tezi imkanları için Artificial Intelligence Systems programından başvururken ilk temas kurulacak isimdir.",
+      "links": [
+        {
+          "label": "DISI UniTrento",
+          "url": "https://www.disi.unitn.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DISI UniTrento",
+          "url": "https://www.disi.unitn.it/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "www.unitn.it ana portalı bot koruması/403 engeli döndürdüğü için resmi DISI fakülte portalı listelendi"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "nicu-sebe",
+      "name": "Nicu Sebe",
+      "title": "Prof.",
+      "department": "DISI · Department of Information Engineering and Computer Science",
+      "lab": "Multimedia and Human Understanding Group (MHUG)",
+      "email": "sebe@disi.unitn.it",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "data-ir"
+      ],
+      "keywords": [
+        "MHUG Lab",
+        "Vision-Language Pretraining",
+        "3D Scene Encoding",
+        "AI4Media"
+      ],
+      "programs": [
+        "artificial-intelligence-systems",
+        "computer-science"
+      ],
+      "summary": "MHUG laboratuvarı başkanıdır; görme-dil ön eğitimi, çoklu öğretmen damıtma, 3D sahne kodlama ve insan davranışı anlama üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "AI4Media · IEEE Fellow / ACM MM / CVPR",
+          "title": "Multimedya ve çok kipli insan-bilgisayar anlama liderliği",
+          "detail": "Avrupa AI4Media mükemmellik ağı ortağı olup CVPR, ACM Multimedia ve IEEE TPAMI'de çok sayıda görme-dil ve davranış analizi yayınına liderlik etmektedir."
+        },
+        {
+          "period": "2024–2026 Multi-Teacher Pretraining & 3D",
+          "title": "Görme-dil mimarileri ve 3D sahne temsilleri",
+          "detail": "Çoklu öğretmen (multi-teacher) ön eğitimi ve verimli görme-dil hizalama modelleri geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: 3D sahne kodlama, multi-teacher ön eğitimi ve vision-language modelleri",
+        "Çok kipli duygu ve insan davranışı kestirimi"
+      ],
+      "mailHook": "ViT + NLP çok kipli birleşimi ve çok kipli duygu/içerik analizi projeni MHUG laboratuvarının görme-dil ve davranış anlama çalışmalarına bağlayabilirsin.",
+      "links": [
+        {
+          "label": "MHUG Lab",
+          "url": "https://mhug.disi.unitn.it/"
+        },
+        {
+          "label": "DISI UniTrento",
+          "url": "https://www.disi.unitn.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MHUG DISI UniTrento",
+          "url": "https://mhug.disi.unitn.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "andrea-passerini",
+      "name": "Andrea Passerini",
+      "title": "Prof.",
+      "department": "DISI · Department of Information Engineering and Computer Science",
+      "lab": "Structured Machine Learning (SML) Group",
+      "email": "andrea.passerini@unitn.it",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Nöro-Sembolik AI",
+        "Horizon Europe TANGO",
+        "Auto-Formalizing 2026",
+        "Structured ML"
+      ],
+      "programs": [
+        "artificial-intelligence-systems",
+        "computer-science"
+      ],
+      "summary": "Structured Machine Learning (SML) grubu lideridir; nöro-sembolik yapay zekâ, mantıksal kısıtlarla derin öğrenme ve güvenilir hibrit AI sistemleri (TANGO) çalışır.",
+      "highlights": [
+        {
+          "period": "2026 Auto-Formalizing Neuro-Symbolic Predictors",
+          "title": "Nöro-sembolik öngörücülerin otomatik biçimselleştirilmesi",
+          "detail": "2026 sonuna doğru yayımlanan 'Auto-Formalizing Neuro-Symbolic Predictors' çalışmasıyla mantıksal kısıtları sinir ağlarına doğrudan entegre etti."
+        },
+        {
+          "period": "Horizon Europe TANGO",
+          "title": "Güvenilir insan-merkezli hibrit AI sistemleri",
+          "detail": "Horizon Europe amiral projesi TANGO kapsamında tercih öğrenimi ve sembolik/alt-sembolik hizalama araştırmalarını yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Auto-Formalizing Neuro-Symbolic Predictors'",
+        "Horizon Europe TANGO kapsamında açıklanabilir ve kısıt-bilgili öğrenme"
+      ],
+      "mailHook": "LLM ve sinir ağı kararlarının güvenilir/doğrulanabilir kısıtlara uyumasını sağlama fikriyle SML grubunun nöro-sembolik çalışmalarına başvurabilirsin.",
+      "links": [
+        {
+          "label": "Structured Machine Learning Lab",
+          "url": "https://sml.disi.unitn.it/"
+        },
+        {
+          "label": "DISI UniTrento",
+          "url": "https://www.disi.unitn.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SML Lab DISI",
+          "url": "https://sml.disi.unitn.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "paolo-giorgini",
+      "name": "Paolo Giorgini",
+      "title": "Prof.",
+      "department": "DISI · Department of Information Engineering and Computer Science",
+      "lab": "Software & Security Requirements Engineering",
+      "email": "paolo.giorgini@unitn.it",
+      "fields": [
+        "swe",
+        "sec",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai",
+        "rl-agents"
+      ],
+      "keywords": [
+        "ERC Lucretius Co-PI",
+        "Tropos & STS",
+        "Güvenlik Mühendisliği",
+        "Sosyo-Teknik Sistemler"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-systems"
+      ],
+      "summary": "Çoklu ajan gereksinim metodolojisi Tropos ve STS'nin ortak geliştiricisidir; sosyo-teknik sistem güvenliği ve yazılım evrimi (ERC Advanced Lucretius) üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Advanced Grant Lucretius Co-PI",
+          "title": "Sosyo-teknik evrim ve güvenlik gereksinimleri",
+          "detail": "John Mylopoulos liderliğindeki ERC Advanced Grant 'Lucretius' projesinde kilit araştırmacı olarak uyarlanabilir yazılım evrimini çalıştı."
+        },
+        {
+          "period": "Tropos & STS Metodolojileri",
+          "title": "Hedef-odaklı güvenli çoklu ajan modellemesi",
+          "detail": "Ajan tabanlı sistemlerin güvenlik ve güven ilişkilerini modelleyen STS ve Tropos çerçevelerinin ortak kurucusudur."
+        }
+      ],
+      "recentWork": [
+        "Otonom ve çok ajanlı sosyo-teknik sistemler için güvenlik gereksinimleri mühendisliği",
+        "Uyarlanabilir sistem mimarilerinde hedef-odaklı risk ve uyum analizi"
+      ],
+      "mailHook": "Kurumsal/ajan sistemlerinde güvenli mimari tasarlama ve yazılım mühendisliği ilgini Computer Science programında Paolo Giorgini ile değerlendirebilirsin.",
+      "links": [
+        {
+          "label": "DISI UniTrento",
+          "url": "https://www.disi.unitn.it/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DISI UniTrento",
+          "url": "https://www.disi.unitn.it/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

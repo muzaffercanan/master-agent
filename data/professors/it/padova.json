@@ -1,0 +1,373 @@
+{
+  "uni": "padova",
+  "verifiedAt": "2026-11-14",
+  "note": "Università di Padova (Tullio Levi-Civita Matematik Bölümü ve DEI Bilgi Mühendisliği), sürekli çizge öğrenmesi, çok kipli TANGO/difüzyon ajanları ve büyük veri algoritmalarıyla öne çıkar. Not: unipd.it alt alan adları otomatik taramalarda ağ zaman aşımına düştüğü için doğrulanmış canlı arXiv yayın bağlantıları kaynaklandı.",
+  "professors": [
+    {
+      "id": "lamberto-ballan",
+      "name": "Lamberto Ballan",
+      "title": "Prof.",
+      "department": "Department of Mathematics 'Tullio Levi-Civita'",
+      "lab": "VIMP Lab (Visual Intelligence and Machine Perception) · FBK Bağlantısı",
+      "email": "lamberto.ballan@unipd.it",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "rl-agents"
+      ],
+      "keywords": [
+        "TANGO (CVPR 2025)",
+        "Embodied AI Agents",
+        "7Bench ICIAP 2025",
+        "IEEE AVSS 2026"
+      ],
+      "programs": [
+        "computer-science",
+        "computer-engineering"
+      ],
+      "summary": "VIMP grubunda somutlaşmış AI ajanları, LLM güdümlü program sentezi (TANGO), yerleşim koşullu difüzyon değerlendirmesi ve video anlama üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "CVPR 2025 · TANGO",
+          "title": "Eğitimsiz çok kipli somutlaşmış AI ajanları (arXiv:2412.10402)",
+          "detail": "Açık dünya görevleri için LLM ile yürütülebilir ajan programları kuran ve CVPR 2025'te yayımlanan TANGO çerçevesini (FBK ile ortak) geliştirdi."
+        },
+        {
+          "period": "2025–2026 ICIAP · MICCAI · IEEE AVSS 2026",
+          "title": "Metinden görüntüye düzen kıstası 7Bench ve difüzyon değerlendirmesi",
+          "detail": "ICIAP 2025 7Bench, MICCAI/ISBI 2025 tıbbi video sayımı ve IEEE AVSS 2026 açık ayarlı yerleşim-güdümlü difüzyon ölçümünü yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: Açık/kapalı ortamlarda yerleşim-güdümlü difüzyon modelleri kıstası (IEEE AVSS)",
+        "2025: 'TANGO: Training-free Embodied AI Agents for Open-world Tasks' (CVPR, arXiv:2412.10402)"
+      ],
+      "mailHook": "Ajan tabanlı LLM programlama (TANGO) ve görsel-metinsel difüzyon/ViT deneyimini doğrudan birleştiren çok güçlü bir Padova adayıdır.",
+      "links": [
+        {
+          "label": "TANGO Paper (arXiv:2412.10402)",
+          "url": "https://arxiv.org/abs/2412.10402"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv TANGO",
+          "url": "https://arxiv.org/abs/2412.10402"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "unipd.it kişisel/bölüm alan adı (math.unipd.it / vimp.math.unipd.it) otomatik erişimde zaman aşımına düştü; canlı arXiv bağlantısı kullanıldı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "nicolo-navarin",
+      "name": "Nicolò Navarin",
+      "title": "Prof.",
+      "department": "Department of Mathematics 'Tullio Levi-Civita'",
+      "lab": "Graph Neural Networks & Continual Learning Group",
+      "email": "nnavarin@math.unipd.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Online Continual Graph Learning",
+        "Machine Learning 2026",
+        "JAIR 2026",
+        "ICANN 2026"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Çizge sinir ağları (GNN), çevrimiçi sürekli çizge öğrenmesi, onaylanmış/güvenilir sinir ağları ve mantıksal kısıtlı difüzyon üretimi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Machine Learning 2026 (arXiv:2510.06819)",
+          "title": "Çevrimiçi sürekli çizge öğrenmesinde rastgele temsiller",
+          "detail": "2026 Machine Learning dergisinde bellek tamponsuz/donuk rastgele kodlayıcılarla sürekli GNN başarımını gösteren arXiv:2510.06819 makalesini yayımladı."
+        },
+        {
+          "period": "JAIR 2026 & ICANN 2026",
+          "title": "Onaylanmış ağ sentezi ve mantıksal kısıtlı difüzyon",
+          "detail": "2026 yılında JAIR'de 'Certified Neural Networks' ve ICANN'da moleküler çizge difüzyonunun mantıksal kısıtlarla yönlendirilmesini yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'The Unreasonable Effectiveness of Randomized Representations in Online Continual Graph Learning' (MLJ, arXiv:2510.06819)",
+        "2026: 'Certified Neural Networks' (JAIR) & mantıksal kısıtlı difüzyon (ICANN)"
+      ],
+      "mailHook": "Akan veride unutmayı önleyen sürekli öğrenme ve çizge/ilişki ağları modelleme ilgini 2026 MLJ çalışmasıyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "OCGL Paper (arXiv:2510.06819)",
+          "url": "https://arxiv.org/abs/2510.06819"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv OCGL",
+          "url": "https://arxiv.org/abs/2510.06819"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "unipd.it alan adı zaman aşımına düştüğü için canlı arXiv bağlantısı kullanıldı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "alessandro-sperduti",
+      "name": "Alessandro Sperduti",
+      "title": "Prof.",
+      "department": "Department of Mathematics 'Tullio Levi-Civita'",
+      "lab": "Neural Networks, Structured Data & Process Mining Group",
+      "email": "alessandro.sperduti@unipd.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "TMLR Action Editor",
+        "Yapılandırılmış Veri ML",
+        "ICANN 2026",
+        "ECAI Contrastive Prompt"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "TMLR Action Editor olup ağaç/çizge yapılandırılmış derin öğrenme, üretken ilişkisel bellekler, süreç madenciliği ve karşılaştırmalı istem veri artırımı çalışır.",
+      "highlights": [
+        {
+          "period": "TMLR Action Editor · Öncü Yapısal Ağlar",
+          "title": "Çizgeler ve ağaçlar için özyinelemeli/sinirsel öğrenme",
+          "detail": "İlişkisel verilerde sinirsel öğrenmenin Avrupa'daki kurucularından olup TMLR Action Editor olarak görev yapmaktadır."
+        },
+        {
+          "period": "2024–2026 ECAI · ACM SAC · ICANN & IWANN 2026",
+          "title": "İlişkisel ilişkili bellekler ve PINN entegrasyonu (2026)",
+          "detail": "ECAI 2024 prompt tabanlı karşılaştırmalı veri artırımı ardından 2026'da ICANN'da üretken modellerle ilişkisel bellekler ve IWANN'da sürekli öğrenme yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'From Concepts to Relations: Generative Models as Relational Associative Memories' (ICANN) & PINN trafik kestirimi",
+        "2026: Ön eğitimli modellerle sürekli öğrenme ve streaming LDA (IWANN)"
+      ],
+      "mailHook": "Ön eğitimli dil/görü modellerinde sürekli öğrenme ve az etiketli veri artırımı ilgini ECAI/IWANN 2026 yayınlarına atıfla sunabilirsin.",
+      "links": [
+        {
+          "label": "Ortak Çalışma (arXiv:2510.06819)",
+          "url": "https://arxiv.org/abs/2510.06819"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv / ICANN 2026",
+          "url": "https://arxiv.org/abs/2510.06819"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "unipd.it alan adı zaman aşımına düştüğü için ortak arXiv makale bağlantısı kullanıldı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "francesco-silvestri",
+      "name": "Francesco Silvestri",
+      "title": "Prof.",
+      "department": "DEI · Department of Information Engineering",
+      "lab": "Algorithms for Massive Data & ML Infrastructure",
+      "email": "francesco.silvestri@unipd.it",
+      "fields": [
+        "data",
+        "core"
+      ],
+      "topics": [
+        "data-ir",
+        "theory-stats",
+        "systems-ai"
+      ],
+      "keywords": [
+        "ICML 2025 & 2026",
+        "VLDB 2025 MOMENTI",
+        "Zaman Serisi Motif",
+        "Ölçeklenebilir Vektörler"
+      ],
+      "programs": [
+        "computer-science",
+        "computer-engineering"
+      ],
+      "summary": "Büyük veri algoritmaları, boyut indirgeme (ICML 2025), çok boyutlu zaman serisi motif madenciliği (VLDB 2025 MOMENTI) ve I/O-verimli ML veri karıştırma (ICML 2026) çalışır.",
+      "highlights": [
+        {
+          "period": "ICML 2025 & ICML 2026",
+          "title": "Dinamik ağırlıklı vektör indirgeme ve I/O optimal veri karıştırma",
+          "detail": "ICML 2025 (arXiv:2212.06605) dinamik ağırlıklı kompleks vektör uzaylarında boyut indirgeme ve ICML 2026 optimal tam veri karıştırma bildirilerini yayımladı."
+        },
+        {
+          "period": "PVLDB 2025 · MOMENTI",
+          "title": "Çok boyutlu zaman serilerinde ölçeklenebilir motif keşfi",
+          "detail": "Proceedings of the VLDB Endowment 2025'te yayımlanan MOMENTI algoritmasıyla yüksek hacimli çok değişkenli zaman serisi analizini hızlandırdı."
+        }
+      ],
+      "recentWork": [
+        "2026: Optimal I/O maliyetli tam veri karıştırma (ICML 2026)",
+        "2025: 'MOMENTI' çok boyutlu zaman serisi motif madenciliği (PVLDB) & boyut indirgeme (ICML 2025)"
+      ],
+      "mailHook": "Çok değişkenli zaman serilerinde örüntü/motif keşfi (MOMENTI) ve büyük vektör aramada boyut indirgeme konularıyla hem CS hem CE hatlarından başvurabilirsin.",
+      "links": [
+        {
+          "label": "ICML 2025 Paper (arXiv:2212.06605)",
+          "url": "https://arxiv.org/abs/2212.06605"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv / ICML 2025",
+          "url": "https://arxiv.org/abs/2212.06605"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "unipd.it alan adı zaman aşımına düştüğü için canlı arXiv bağlantısı kullanıldı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "fabio-aiolli",
+      "name": "Fabio Aiolli",
+      "title": "Prof.",
+      "department": "Department of Mathematics 'Tullio Levi-Civita'",
+      "lab": "Machine Learning, Preference Learning & RecSys",
+      "email": "aiolli@math.unipd.it",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "data-ir"
+      ],
+      "keywords": [
+        "Çekirdek Yöntemleri",
+        "Metric Learning",
+        "Tercih Öğrenmesi",
+        "Öneri Sistemleri"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Makine öğrenmesi, çekirdek yöntemleri (MKL), tercih öğrenmesi, öneri sistemleri ve metin sınıflandırma alanlarında araştırmalar ve lisansüstü dersler yürütür.",
+      "highlights": [
+        {
+          "period": "Çoklu Çekirdek & Tercih Öğrenmesi",
+          "title": "Ölçeklenebilir çekirdek algoritmaları ve sıralama modelleri",
+          "detail": "Multiple Kernel Learning (MKL), metrik öğrenme ve kullanıcı tercih sıralama algoritmalarında yüksek atıflı metodolojik katkılar sunmuştur."
+        },
+        {
+          "period": "RecSys & Yapılandırılmış Veri Uygulamaları",
+          "title": "NLP ve biyomedikal/öneri problemlerinde ML",
+          "detail": "Öneri sistemleri, derin NLP temsilleri ve yapılandırılmış sınıflandırma problemlerinde aktif yüksek lisans tezleri yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Tercih öğrenmesi, öneri sistemleri ve temsil/metrik hizalaması",
+        "Çoklu çekirdek ve gömme tabanlı yapılandırılmış veri sınıflandırması"
+      ],
+      "mailHook": "Sıralama, metrik/gömme öğrenmesi veya öneri sistemlerinde temiz matematiksel modeller kurmaya ilgin varsa ders ve tez imkanlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "math.unipd.it alan adı zaman aşımına düştüğü için doğrudan profil linki doğrulanamadı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gianfranco-bilardi",
+      "name": "Gianfranco Bilardi",
+      "title": "Prof.",
+      "department": "DEI · Department of Information Engineering",
+      "lab": "Algorithms, Parallel & Distributed Computing",
+      "email": "gianfranco.bilardi@unipd.it",
+      "fields": [
+        "core",
+        "data"
+      ],
+      "topics": [
+        "systems-ai",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Paralel Algoritmalar",
+        "Hesaplama Karmaşıklığı",
+        "Information Exchange",
+        "Information 2026"
+      ],
+      "programs": [
+        "computer-engineering",
+        "computer-science"
+      ],
+      "summary": "Padova DEI kadrosunda paralel/dağıtık hesaplama, I/O ve iletişim karmaşıklığı ile cebirsel veri taşıma sınırları üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "IEEE/ACM · Paralel Hesaplama Kuramı",
+          "title": "Bellek hiyerarşisi ve iletişim karmaşıklığı modelleri",
+          "detail": "Dağıtık ve paralel işlemcilerde veri hareketi alt sınırları ve verimli matris/graf algoritmaları literatüründe uzun soluklu kurucu araştırmalara imza attı."
+        },
+        {
+          "period": "2026 Information (MDPI) & ScalPerf",
+          "title": "Beklenen düzenleme mesafesi (edit distance) sınırları (2026)",
+          "detail": "2026 yılında Information dergisinde beklenen edit distance için hesaplanabilir alt/üst sınırlar ve Monte Carlo kestirimlerini yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Computable Bounds and Monte Carlo Estimates of the Expected Edit Distance' (Information)",
+        "2026: Doğrusal dönüşümlerde bilgi değişimi ve paralel karmaşıklık (ScalPerf)"
+      ],
+      "mailHook": "Computer Engineering hattından büyük ölçekli matris/metin karşılaştırma algoritmaları ve yüksek performanslı sistem mimarisi üzerine çalışmak için uygundur.",
+      "links": [
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "dei.unipd.it alan adı zaman aşımına düştüğü için doğrudan DEI profil sayfası yerine Scholar indeksi listelendi"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

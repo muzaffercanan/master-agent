@@ -1,0 +1,349 @@
+{
+  "uni": "jku",
+  "verifiedAt": "2026-11-14",
+  "note": "Johannes Kepler University Linz (Institute for Machine Learning, Institute of Computational Perception ve LIT AI Lab), Avusturya'nın Bilateral AI Mükemmeliyet Kümesi'nin ana merkezlerinden biridir ve yüksek lisans düzeyinde doğrudan İngilizce Artificial Intelligence programına bağlanır.",
+  "professors": [
+    {
+      "id": "sepp-hochreiter",
+      "name": "Sepp Hochreiter",
+      "title": "Prof. Dr.",
+      "department": "Institute for Machine Learning · LIT AI Lab",
+      "lab": "ELLIS Unit Linz (Kurucu Başkan) · Bilateral AI Cluster",
+      "email": "hochreit@ml.jku.at",
+      "fields": [
+        "ai",
+        "data",
+        "bio",
+        "fin"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "systems-ai"
+      ],
+      "keywords": [
+        "Wilhelm Exner Medal 2025",
+        "xLSTM",
+        "TiRex (2025)",
+        "Bilateral AI",
+        "NeurIPS Posner Lecture"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "LSTM ve modern derin öğrenmenin öncülerindendir; son dönemde doğrusal ölçeklenen xLSTM dizin modelleri, sıfır-atışlı zaman serisi tahmini (TiRex) ve endüstriyel/bilimsel temel modeller üzerinde çalışmaktadır.",
+      "highlights": [
+        {
+          "period": "2024–2025 · Wilhelm Exner & INNS Helmholtz",
+          "title": "Wilhelm Exner Madalyası (2025) ve INNS Hermann von Helmholtz Ödülü",
+          "detail": "Wilhelm Exner Medal (2025) ve INNS Hermann von Helmholtz Award (2024/2025) ile onurlandırıldı; NeurIPS'te 'Toward Industrial Artificial Intelligence' başlıklı Posner Lecture konuşmasını verdi ve ÖAW üyesidir."
+        },
+        {
+          "period": "2024–2025 · xLSTM & TiRex",
+          "title": "xLSTM dizin mimarisi ve TiRex zaman serisi temel modeli",
+          "detail": "xLSTM (arXiv:2405.04517), pLSTM, dağılım kaymasına dayanıklı AP-OOD ve 2025 çıkışlı TiRex sıfır-atışlı uzun/kısa ufuk tahmin modellerine liderlik etmektedir."
+        }
+      ],
+      "recentWork": [
+        "2025: TiRex sıfır-atışlı uzun ve kısa ufuklu zaman serisi tahmin modeli; xLSTM & pLSTM çalışmaları",
+        "Bilateral AI Cluster of Excellence ve ELLIS Unit Linz çatısı altında endüstriyel temel modeller"
+      ],
+      "mailHook": "xLSTM ve özellikle finans/makro serilere çok yakın olan TiRex sıfır-atışlı zaman serisi tahmin mimarisi üzerinden JKU'da araştırma stajı veya yüksek lisans tezi ilgini paylaşabilirsin.",
+      "links": [
+        {
+          "label": "JKU Institute for Machine Learning",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/"
+        },
+        {
+          "label": "xLSTM (arXiv:2405.04517)",
+          "url": "https://arxiv.org/abs/2405.04517"
+        },
+        {
+          "label": "Bilateral AI Cluster",
+          "url": "https://www.bilateral-ai.net/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "JKU IML",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/"
+        },
+        {
+          "label": "arXiv xLSTM",
+          "url": "https://arxiv.org/abs/2405.04517"
+        },
+        {
+          "label": "Bilateral AI",
+          "url": "https://www.bilateral-ai.net/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "guenter-klambauer",
+      "name": "Günter Klambauer",
+      "title": "Assoc. Prof. Dr.",
+      "department": "Institute for Machine Learning",
+      "lab": "Self-Normalizing Networks & Molecular ML · Bilateral AI",
+      "email": "klambauer@ml.jku.at",
+      "fields": [
+        "ai",
+        "bio",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Self-Normalizing Networks",
+        "TiRex (2025)",
+        "VN-EGNN",
+        "Recurrent Reasoning",
+        "Bilateral AI"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "Öz-normalleşen sinir ağları (SNN), az-örnekli ilaç/molekül öğrenmesi, eşdeğer çizge ağları ve nöro-sembolik tekrarlı akıl yürütme modelleri geliştirir.",
+      "highlights": [
+        {
+          "period": "2025 · TiRex & Bilateral AI",
+          "title": "Zaman serisi tahmini ve sembol-eşdeğer tekrarlı akıl yürütme",
+          "detail": "2025'te TiRex zaman serisi temel modeli ve Symbol-Equivariant Recurrent Reasoning Models çalışmalarıyla derin öğrenme ile sembolik akıl yürütme köprüsüne katkı sağladı."
+        },
+        {
+          "period": "ICLR · J. Cheminformatics · JCIM",
+          "title": "VN-EGNN ve MHNfs molekül öğrenmesi modelleri",
+          "detail": "Bağlanma bölgesi tahmini için VN-EGNN (ICLR / Journal of Cheminformatics) ve düşük verili tarama için MHNfs (JCIM) mimarilerini geliştirdi."
+        }
+      ],
+      "recentWork": [
+        "2025: TiRex sıfır-atışlı zaman serisi tahmin modeli ve Symbol-Equivariant Recurrent Reasoning Models",
+        "VN-EGNN eşdeğer çizge ağları ve Self-Normalizing Neural Networks (SNN) ailesi"
+      ],
+      "mailHook": "Teorik derin öğrenme, sembolik-tekrarlı akıl yürütme veya TiRex zaman serisi modellemesi ekseninde Institute for Machine Learning bünyesinde çalışma ilgini yazabilirsin.",
+      "links": [
+        {
+          "label": "IML Team",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/about-us/team/"
+        },
+        {
+          "label": "JKU Institute for Machine Learning",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "JKU IML Team",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/about-us/team/"
+        },
+        {
+          "label": "JKU IML",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "johannes-brandstetter",
+      "name": "Johannes Brandstetter",
+      "title": "Prof. Dr.",
+      "department": "Institute for Machine Learning",
+      "lab": "Physics-Inspired & Generative AI · Bilateral AI",
+      "email": "brandstetter@ml.jku.at",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "ml-dl",
+        "systems-ai",
+        "theory-stats"
+      ],
+      "keywords": [
+        "ClimaX",
+        "xLSTM",
+        "GyroSwin (NeurIPS)",
+        "Einstein Fields (ICLR)",
+        "WIND Diffusion"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "Fizik esinli derin öğrenme, sinirsel PDE vekil modelleri, bilimsel temel modeller (ClimaX) ve xLSTM/difüzyon tabanlı yüksek boyutlu simülasyonlar üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "NeurIPS & ICLR",
+          "title": "GyroSwin 5D plazma vekilleri ve Einstein Fields",
+          "detail": "NeurIPS'te GyroSwin 5D plazma simülasyon vekil modelini ve PINC'i; ICLR'da Einstein Fields çalışmasını ve WIND hava durumu ters difüzyon modelini yayımladı."
+        },
+        {
+          "period": "ClimaX & xLSTM",
+          "title": "Hava-iklim temel modeli ve xLSTM ortak yazarlığı",
+          "detail": "ClimaX temel modelinin (arXiv:2301.10343) yanı sıra xLSTM mimari çalışmasının ortak yazarları arasında yer almaktadır."
+        }
+      ],
+      "recentWork": [
+        "GyroSwin 5D plazma vekilleri (NeurIPS), Einstein Fields (ICLR) ve WIND difüzyon modellemesi",
+        "Büyük ölçekli bilimsel dizin ve PDE vekil mimarileri"
+      ],
+      "mailHook": "Difüzyon modelleri ve büyük dizin mimarilerini yüksek boyutlu dinamik sistem simülasyonlarında uygulama ilgini GyroSwin ve xLSTM çalışmalarına atıfla iletebilirsin.",
+      "links": [
+        {
+          "label": "JKU Institute for Machine Learning",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/"
+        },
+        {
+          "label": "ClimaX (arXiv:2301.10343)",
+          "url": "https://arxiv.org/abs/2301.10343"
+        }
+      ],
+      "sources": [
+        {
+          "label": "JKU IML",
+          "url": "https://www.jku.at/en/institute-for-machine-learning/"
+        },
+        {
+          "label": "arXiv ClimaX",
+          "url": "https://arxiv.org/abs/2301.10343"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gerhard-widmer",
+      "name": "Gerhard Widmer",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computational Perception · LIT AI Lab",
+      "lab": "Computational Perception & Music AI · Bilateral AI",
+      "email": "gerhard.widmer@jku.at",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ERC Advanced Grant WHITHER MUSIC",
+        "ÖAW Üyesi",
+        "Bilateral AI",
+        "Hesaplamalı Algı"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "Hesaplamalı algı, çok kipli ses/müzik yapay zekâsı ve zamansal yapı anlama alanında ÖAW üyesi lider araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "ERC Advanced Grant · ÖAW",
+          "title": "WHITHER MUSIC? ERC Advanced Grant yürütücülüğü",
+          "detail": "Avusturya Bilimler Akademisi (ÖAW) üyesidir ve 2026 itibarıyla aktif olan 'WHITHER MUSIC?' ERC Advanced Grant projesini yürütmektedir."
+        },
+        {
+          "period": "Bilateral AI Cluster",
+          "title": "Bilateral AI Mükemmeliyet Kümesi çekirdek araştırmacısı",
+          "detail": "JKU Institute of Computational Perception ve LIT AI Lab bünyesinde öğrenme ile sembolik yapıların birleşimi üzerine çalışmaktadır."
+        }
+      ],
+      "recentWork": [
+        "ERC Advanced Grant WHITHER MUSIC? kapsamında çok kipli zamansal algı ve ifade modelleme",
+        "Bilateral AI ekseninde yapılandırılmış temsil öğrenmesi"
+      ],
+      "mailHook": "Çok kipli zamansal veri modelleme ve ERC WHITHER MUSIC? eksenindeki hesaplamalı algı projelerinde yüksek lisans tezi/asistanlık imkanlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Institute of Computational Perception",
+          "url": "https://www.jku.at/en/institute-of-computational-perception/"
+        },
+        {
+          "label": "Bilateral AI Cluster",
+          "url": "https://www.bilateral-ai.net/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "JKU ICP",
+          "url": "https://www.jku.at/en/institute-of-computational-perception/"
+        },
+        {
+          "label": "Bilateral AI",
+          "url": "https://www.bilateral-ai.net/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "markus-schedl",
+      "name": "Markus Schedl",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computational Perception · LIT AI Lab",
+      "lab": "Multimedia Mining and Search · Bilateral AI Board",
+      "email": "markus.schedl@jku.at",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "data-ir",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilateral AI Board",
+        "TIMELY Fairness",
+        "Bilgi Erişimi",
+        "Çok Kipli Öneri Sistemleri"
+      ],
+      "programs": [
+        "artificial-intelligence"
+      ],
+      "summary": "Multimedya bilgi erişimi, öneri sistemleri, algoritmik adalet (TIMELY) ve çok kipli kullanıcı modelleme konularında çalışır.",
+      "highlights": [
+        {
+          "period": "Bilateral AI Cluster of Excellence",
+          "title": "Bilateral AI yönetim/çekirdek araştırmacı rolü",
+          "detail": "Bilateral AI Mükemmeliyet Kümesi yönetim kurulu ve çekirdek araştırmacı kadrosunda yer almakta, TIMELY adalet/tarafsızlık projesini yürütmektedir."
+        },
+        {
+          "period": "LIT AI Lab · ICP",
+          "title": "Çok kipli öneri sistemleri ve kullanıcı merkezli IR",
+          "detail": "Metin, ses ve etkileşim verilerini birleştiren şeffaf bilgi erişim ve öneri mimarileri üzerine yayınlar vermektedir."
+        }
+      ],
+      "recentWork": [
+        "TIMELY projesi kapsamında öneri ve bilgi erişim modellerinde adalet ve açıklanabilirlik",
+        "Çok kipli temsil öğrenmesi ile büyük ölçekli arama sistemleri"
+      ],
+      "mailHook": "Çok kipli bilgi erişimi (IR) ve adil/açıklanabilir öneri sistemleri ilgini TIMELY çalışması üzerinden bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Institute of Computational Perception",
+          "url": "https://www.jku.at/en/institute-of-computational-perception/"
+        },
+        {
+          "label": "Bilateral AI Cluster",
+          "url": "https://www.bilateral-ai.net/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "JKU ICP",
+          "url": "https://www.jku.at/en/institute-of-computational-perception/"
+        },
+        {
+          "label": "Bilateral AI",
+          "url": "https://www.bilateral-ai.net/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}
