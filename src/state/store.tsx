@@ -6,6 +6,7 @@ import { EMPTY_PROFILE, type Profile } from "../lib/eligibility";
 import { mergeNotes, newNote, notesDiffer, type Note } from "../lib/notes";
 import { hasUserData, isNewer, MAX_COMPARE, mergeUser, parseBackup, pickUser, TRACK_STATUSES, type TrackEntry, type TrackStatus, type UserData } from "../lib/userdata";
 import { iso, today } from "../lib/dates";
+import type { QaEdit, QaEdits } from "../lib/qaedit";
 
 export { MAX_COMPARE, TRACK_STATUSES, type TrackEntry, type TrackStatus };
 
@@ -18,6 +19,8 @@ interface UserState {
   tracker: Record<string, TrackEntry>;
   /** ticked to-do items by id (data/checklist.json) */
   checklist: Record<string, boolean>;
+  /** the user's edits and deletions of Soru-Cevap answers, by answer id */
+  qa: QaEdits;
   /** personal notes, deleted ones kept as tombstones */
   notes: Note[];
   /** ISO time of the user's last change to anything but notes; decides which copy (browser or disk) is current */
@@ -33,7 +36,7 @@ export interface NotesSync {
 }
 
 const KEY = "mla_v2_user";
-const EMPTY: UserState = { profile: EMPTY_PROFILE, shortlist: [], compare: [], hidden: [], tracker: {}, checklist: {}, notes: [] };
+const EMPTY: UserState = { profile: EMPTY_PROFILE, shortlist: [], compare: [], hidden: [], tracker: {}, checklist: {}, qa: {}, notes: [] };
 const NOTES_URL = "./__notes";
 const USER_URL = "./__user";
 const nowIso = () => new Date().toISOString();
@@ -42,7 +45,8 @@ const JSON_HEAD = { "Content-Type": "application/json" };
 
 /** Older saves lack newer fields; fill them in instead of dropping the save. */
 function normalize(s: Partial<UserState>): UserState {
-  return { ...EMPTY, ...s, profile: { ...EMPTY_PROFILE, ...(s.profile ?? {}) }, notes: Array.isArray(s.notes) ? s.notes : [] };
+  const qa = s.qa && typeof s.qa === "object" && !Array.isArray(s.qa) ? s.qa : {};
+  return { ...EMPTY, ...s, profile: { ...EMPTY_PROFILE, ...(s.profile ?? {}) }, qa, notes: Array.isArray(s.notes) ? s.notes : [] };
 }
 
 function load(): UserState {
@@ -63,6 +67,14 @@ interface Store extends UserState {
   setTrack: (key: string, patch: Partial<TrackEntry>) => void;
   removeTrack: (key: string) => void;
   setChecked: (id: string, done: boolean) => void;
+  /** stores the user's version of a Soru-Cevap answer (fields equal to the original are left out by the caller) */
+  saveQa: (id: string, edit: QaEdit) => void;
+  /** hides an answer; it stays restorable */
+  deleteQa: (id: string) => void;
+  /** brings a deleted answer back, with any edit it had */
+  restoreQa: (id: string) => void;
+  /** drops the user's edit, so the original shows again */
+  resetQa: (id: string) => void;
   notesSync: NotesSync;
   /** same for everything that is not a note (notes/kullanici.json) */
   userSync: NotesSync;
@@ -257,6 +269,16 @@ export function StoreProvider({ children }: { children: ReactNode }) {
           else delete checklist[id];
           return { ...s, checklist };
         }),
+      // a reset keeps an empty, newer entry so an older copy (disk, backup) cannot bring the edit back
+      saveQa: (id, edit) => mut(s => ({ ...s, qa: { ...s.qa, [id]: { ...edit, updated: nowIso() } } })),
+      deleteQa: id => mut(s => ({ ...s, qa: { ...s.qa, [id]: { ...(s.qa[id] ?? {}), deleted: true, updated: nowIso() } } })),
+      restoreQa: id =>
+        mut(s => {
+          const rest: QaEdit = { ...(s.qa[id] ?? { updated: "" }) };
+          delete rest.deleted;
+          return { ...s, qa: { ...s.qa, [id]: { ...rest, updated: nowIso() } } };
+        }),
+      resetQa: id => mut(s => ({ ...s, qa: { ...s.qa, [id]: { updated: nowIso() } } })),
       notesSync,
       userSync,
       addNote: link => {

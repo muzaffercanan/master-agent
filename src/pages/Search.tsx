@@ -10,6 +10,7 @@ import { fold, norm } from "../lib/text";
 import { Flag } from "../components/bits";
 import { UNVERIFIED } from "./Unverified";
 import { filterUnverified } from "../lib/unverified";
+import { applyQaEdits } from "../lib/qaedit";
 
 const MAX = 8;
 
@@ -28,7 +29,7 @@ function Group({ title, count, more, children }: { title: string; count: number;
 export function SearchPage() {
   const [sp, setSp] = useSearchParams();
   const q = sp.get("q") ?? "";
-  const { notes } = useStore();
+  const { notes, qa } = useStore();
   const r = useMemo(() => {
     const words = fold(q).split(/\s+/).filter(Boolean);
     const has = (text: string) => words.every(w => fold(text).includes(w));
@@ -40,11 +41,11 @@ export function SearchPage() {
         ...(has(`${f.name} ${f.provider} ${f.summary}`) ? [{ key: f.id, to: `/burs/${f.id}`, name: f.name, sub: f.provider }] : []),
         ...f.programs.filter(p => has(`${p.name} ${p.short} ${p.partners}`)).map(p => ({ key: `${f.id}/${p.id}`, to: `/burs/${f.id}/${p.id}`, name: p.name, sub: f.name })),
       ]),
-      qa: qaFilter(QA, q, "", norm),
+      qa: qaFilter(applyQaEdits(QA, qa), q, "", norm),
       notes: visibleNotes(notes, q, norm),
       unverified: filterUnverified(UNVERIFIED, q, false, fold),
     };
-  }, [q, notes]);
+  }, [q, notes, qa]);
   const total = r ? r.programs.length + r.unis.length + r.fundings.length + r.qa.length + r.notes.length + r.unverified.length : 0;
 
   return (

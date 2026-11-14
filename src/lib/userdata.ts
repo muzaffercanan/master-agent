@@ -4,6 +4,7 @@
 import { z } from "zod";
 import { EMPTY_PROFILE, GERMAN_LEVELS, type ExamDateKey, type GermanLevel, type Profile } from "./eligibility";
 import { mergeNotes, type Note } from "./notes";
+import { cleanQaEdits, mergeQaEdits, type QaEdits } from "./qaedit";
 import { fold } from "./text";
 
 export const TRACK_STATUSES = ["araştırılıyor", "hazırlanıyor", "başvuruldu", "mülakat", "kabul", "ret", "vazgeçildi"] as const;
@@ -56,6 +57,8 @@ export interface UserData {
   hidden?: string[];
   tracker: Record<string, TrackEntry>;
   checklist: Record<string, boolean>;
+  /** the user's edits and deletions of Soru-Cevap answers, by answer id (see qaedit.ts) */
+  qa?: QaEdits;
   updated?: string;
 }
 
@@ -67,7 +70,7 @@ export const EMPTY_USER: UserData = {
   checklist: {},
 };
 
-const FIELDS = ["profile", "shortlist", "compare", "hidden", "tracker", "checklist", "updated"] as const;
+const FIELDS = ["profile", "shortlist", "compare", "hidden", "tracker", "checklist", "qa", "updated"] as const;
 const SCORE_KEYS = ["gpa", "ales", "ielts", "toefl", "yds", "yokdil", "pte", "duolingo", "greQ", "greV", "greAW"] as const;
 
 const strings = (x: unknown): x is string[] => Array.isArray(x) && x.every(v => typeof v === "string");
@@ -147,6 +150,8 @@ export function normalizeUser(raw: unknown): UserData {
     checklist: cleanChecklist(raw.checklist),
   };
   if (strings(raw.hidden) && raw.hidden.length) out.hidden = uniq(raw.hidden);
+  const qa = cleanQaEdits(raw.qa);
+  if (Object.keys(qa).length) out.qa = qa;
   if (typeof raw.updated === "string" && raw.updated) out.updated = raw.updated;
   return out;
 }
@@ -169,7 +174,7 @@ export function hasUserData(u: Partial<UserData> | null | undefined): boolean {
   const n = normalizeUser(u);
   if (n.updated) return true;
   if (n.shortlist.length || n.compare.length || (n.hidden?.length ?? 0) > 0) return true;
-  if (Object.keys(n.tracker).length || Object.keys(n.checklist).length) return true;
+  if (Object.keys(n.tracker).length || Object.keys(n.checklist).length || Object.keys(n.qa ?? {}).length) return true;
   if (Object.keys(n.profile.ects).length) return true;
   if (n.profile.gpaScale !== 4 || n.profile.nonEU !== true) return true;
   return SCORE_KEYS.some(k => n.profile[k] != null);
@@ -183,7 +188,8 @@ export function hasUserData(u: Partial<UserData> | null | undefined): boolean {
  * 3. `shortlist` and `hidden`: set union preserving `newer` order first.
  * 4. `compare`: set union preserving `newer` order first, capped at `MAX_COMPARE` (4).
  * 5. `checklist`: union of all `true` ticks.
- * 6. `tracker`: union of program keys; when both sides track the same key, the entry with the later
+ * 6. `qa` (Soru-Cevap edits): union of answer ids; the later change to each answer wins.
+ * 7. `tracker`: union of program keys; when both sides track the same key, the entry with the later
  *    `updated` wins for `status`, non-empty `notes` are kept if the newer edit left `notes` blank, and
  *    ticked `docs` are unioned.
  */
@@ -248,6 +254,8 @@ export function mergeUser(a: Partial<UserData> | null | undefined, b: Partial<Us
     checklist: { ...older.checklist, ...newer.checklist },
   };
   if (hidden.length) out.hidden = hidden;
+  const qa = mergeQaEdits(older.qa, newer.qa);
+  if (Object.keys(qa).length) out.qa = qa;
   if (updated) out.updated = updated;
   return out;
 }
@@ -308,6 +316,19 @@ const NoteSchema = z.object({
   deleted: z.boolean().optional(),
 });
 
+const QaEditSchema = z.object({
+  updated: z.string().min(1),
+  deleted: z.boolean().optional(),
+  title: z.string().optional(),
+  q: z.string().optional(),
+  topic: z.string().optional(),
+  short: z.string().optional(),
+  body: z.string().optional(),
+  unverified: z.array(z.string()).optional(),
+  sources: z.array(z.object({ label: z.string(), url: z.string() })).optional(),
+  base: z.string().optional(),
+});
+
 export const BackupSchema = z.object({
   version: z.union([z.literal(1), z.literal(2)]).optional(),
   profile: ProfileSchema,
@@ -317,6 +338,7 @@ export const BackupSchema = z.object({
   tracker: z.record(TrackEntrySchema).default({}),
   checklist: z.record(z.boolean()).default({}),
   notes: z.array(NoteSchema).default([]),
+  qa: z.record(QaEditSchema).optional(),
   updated: z.string().optional(),
 });
 
@@ -359,7 +381,7 @@ export function parseBackup(text: string): BackupData {
     throw new Error(`Desteklenmeyen yedek sürümü: ${String(raw.version)} (yalnızca sürüm 1 ve 2 destekleniyor).`);
   }
   for (const k of ["shortlist", "compare", "hidden"]) if (raw[k] !== undefined && !strings(raw[k])) throw new Error(`Yedekteki "${k}" alanı bozuk.`);
-  for (const k of ["tracker", "checklist"]) if (raw[k] !== undefined && !record(raw[k])) throw new Error(`Yedekteki "${k}" alanı bozuk.`);
+  for (const k of ["tracker", "checklist", "qa"]) if (raw[k] !== undefined && !record(raw[k])) throw new Error(`Yedekteki "${k}" alanı bozuk.`);
   if (raw.notes !== undefined && !Array.isArray(raw.notes)) throw new Error('Yedekteki "notes" alanı bozuk.');
   const r = BackupSchema.safeParse(raw);
   if (!r.success) {

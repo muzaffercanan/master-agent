@@ -4,9 +4,14 @@ import { QA, type QaEntry } from "../content/qa";
 import { fmt, fmtShort } from "../lib/dates";
 import { norm } from "../lib/text";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "../lib/qa";
+import { applyQaEdit, applyQaEdits, deletedQa, isQaEdited, qaEditFromDraft, type QaShown } from "../lib/qaedit";
+import { useStore } from "../state/store";
+import { QaEditor, sanitizeHtml } from "../components/QaEditor";
+
+type Shown = QaShown<QaEntry>;
 
 /** Section headings inside an answer body, given ids so the "Bu cevapta" links can jump to them. */
-function useToc(key: string) {
+function useToc(key: string, version: string) {
   const ref = useRef<HTMLDivElement>(null);
   const [toc, setToc] = useState<{ id: string; text: string }[]>([]);
   useEffect(() => {
@@ -17,7 +22,7 @@ function useToc(key: string) {
         return { id: h.id, text: h.textContent ?? "" };
       }),
     );
-  }, [key]);
+  }, [key, version]);
   return { ref, toc };
 }
 
@@ -29,13 +34,76 @@ function jumpTo(id: string) {
   window.scrollTo({ top: h.getBoundingClientRect().top + window.scrollY - bar - 12, behavior: "instant" });
 }
 
-function Answer({ e, prev, next, onOpen, onBack }: { e: QaEntry; prev?: QaEntry; next?: QaEntry; onOpen: (id: string) => void; onBack: () => void }) {
-  const { ref, toc } = useToc(e.id);
+/** ISO time as "14 Kas 2026 18:05". */
+const when = (t: string) => new Date(t).toLocaleString("tr-TR", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+
+interface AnswerProps {
+  e: Shown;
+  /** the entry as written in src/content/qa, without the user's edit */
+  original: QaEntry;
+  topics: string[];
+  prev?: Shown;
+  next?: Shown;
+  onOpen: (id: string) => void;
+  onBack: () => void;
+  onDelete: () => void;
+}
+
+function Answer({ e, original, topics, prev, next, onOpen, onBack, onDelete }: AnswerProps) {
+  const { qa, saveQa, resetQa } = useStore();
+  const [editing, setEditing] = useState<string | null>(null);
+  const { ref, toc } = useToc(e.id, `${e.editedAt ?? ""}${editing === null ? "" : "e"}`);
+  const bodyRef = useRef<HTMLDivElement>(null);
+  const html = useMemo(() => (e.bodyHtml !== undefined ? sanitizeHtml(e.bodyHtml) : undefined), [e.bodyHtml]);
+  const edited = isQaEdited(qa[e.id]);
+
+  if (editing !== null) {
+    return (
+      <article className="qa-read" aria-labelledby="qa-title">
+        <button type="button" className="qa-back" onClick={onBack}>← Bütün sorular</button>
+        <div className="eyebrow">{e.topic} · soruldu {fmt(e.asked)}</div>
+        <h2 id="qa-title" className="qa-title">Düzenle: {qaTitle(e)}</h2>
+        <QaEditor
+          initial={{ title: qaTitle(e), q: e.q, topic: e.topic, short: e.short, unverified: e.unverified, sources: e.sources }}
+          bodyHtml={editing}
+          topics={topics}
+          onCancel={() => setEditing(null)}
+          onSave={d => {
+            // saveQa stamps the time
+            saveQa(e.id, qaEditFromDraft(original, d, qa[e.id]?.body, ""));
+            setEditing(null);
+            window.scrollTo(0, 0);
+          }}
+        />
+      </article>
+    );
+  }
+
   return (
     <article className="qa-read" aria-labelledby="qa-title" ref={ref}>
       <button type="button" className="qa-back" onClick={onBack}>← Bütün sorular</button>
-      <div className="eyebrow">{e.topic} · soruldu {fmt(e.asked)}</div>
+      <div className="qa-head">
+        <div className="eyebrow">
+          {e.topic} · soruldu {fmt(e.asked)}
+          {e.editedAt && <> · <span className="qa-edited" title={`Son düzenleme: ${when(e.editedAt)}`}>düzenledin</span></>}
+        </div>
+        <div className="qa-tools">
+          <button type="button" className="btn sm" onClick={() => setEditing(bodyRef.current?.innerHTML ?? "")}>Düzenle</button>
+          {edited && (
+            <button type="button" className="btn sm" title="Düzenlemeni sil, asıl cevabı göster" onClick={() => window.confirm("Düzenlemen silinip asıl cevap gösterilsin mi?") && resetQa(e.id)}>
+              Asıl cevaba dön
+            </button>
+          )}
+          <button type="button" className="btn sm danger" onClick={onDelete}>Sil</button>
+        </div>
+      </div>
       <h2 id="qa-title" className="qa-title">{qaTitle(e)}</h2>
+
+      {e.revised && (
+        <div className="callout warn">
+          Bu cevap sen düzenledikten sonra güncellendi (son okuma {fmt(e.checked)}). Ekranda hâlâ senin sürümün var; yeni sürümü görmek için <b>Asıl cevaba dön</b>.
+        </div>
+      )}
 
       <figure className="qa-ask">
         <figcaption>Sorduğun</figcaption>
@@ -54,7 +122,11 @@ function Answer({ e, prev, next, onOpen, onBack }: { e: QaEntry; prev?: QaEntry;
         </nav>
       )}
 
-      <div className="qa-body">{e.body()}</div>
+      {html !== undefined ? (
+        <div className="qa-body" ref={bodyRef} dangerouslySetInnerHTML={{ __html: html }} />
+      ) : (
+        <div className="qa-body" ref={bodyRef}>{original.body()}</div>
+      )}
 
       {e.unverified.length > 0 && (
         <div className="callout warn qa-unverified">
@@ -63,14 +135,16 @@ function Answer({ e, prev, next, onOpen, onBack }: { e: QaEntry; prev?: QaEntry;
         </div>
       )}
 
-      <details className="qa-sources">
-        <summary>Kaynaklar ({e.sources.length}) <span className="hint">· {fmt(e.checked)} tarihinde okundu</span></summary>
-        <ol>
-          {e.sources.map(s => (
-            <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a></li>
-          ))}
-        </ol>
-      </details>
+      {e.sources.length > 0 && (
+        <details className="qa-sources">
+          <summary>Kaynaklar ({e.sources.length}) <span className="hint">· {fmt(e.checked)} tarihinde okundu</span></summary>
+          <ol>
+            {e.sources.map(s => (
+              <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a></li>
+            ))}
+          </ol>
+        </details>
+      )}
 
       <nav className="qa-pager" aria-label="Diğer sorular">
         {prev ? <button type="button" className="qa-pg prev" onClick={() => onOpen(prev.id)}><span className="qa-label">← Önceki</span>{qaTitle(prev)}</button> : <span />}
@@ -81,16 +155,20 @@ function Answer({ e, prev, next, onOpen, onBack }: { e: QaEntry; prev?: QaEntry;
 }
 
 export function QAPage() {
+  const { qa, deleteQa, restoreQa } = useStore();
   const [sp, setSp] = useSearchParams();
   const [q, setQ] = useState("");
   const topic = sp.get("t") ?? "";
-  const topics = useMemo(() => qaTopics(QA), []);
-  const list = useMemo(() => qaFilter(QA, q.trim(), topic, norm), [q, topic]);
+  const all = useMemo(() => applyQaEdits(QA, qa), [qa]);
+  // deleted answers are listed under the title the user gave them
+  const trash = useMemo(() => deletedQa(QA, qa).map(e => applyQaEdit(e, qa[e.id])), [qa]);
+  const topics = useMemo(() => qaTopics(all), [all]);
+  const list = useMemo(() => qaFilter(all, q.trim(), topic, norm), [all, q, topic]);
   const groups = useMemo(() => qaGroups(list), [list]);
   // reading order follows the list as shown, group by group
   const order = groups.flatMap(g => g.items);
-  const picked = QA.find(e => e.id === sp.get("s"));
-  const sel = picked ?? order[0] ?? QA[0];
+  const picked = all.find(e => e.id === sp.get("s"));
+  const sel = picked ?? order[0] ?? all[0];
   const at = order.findIndex(e => e.id === sel?.id);
 
   const setParams = (patch: Record<string, string | null>) => {
@@ -102,13 +180,19 @@ export function QAPage() {
     setParams({ s: id });
     window.scrollTo(0, 0);
   };
+  const remove = (e: Shown) => {
+    if (!window.confirm(`"${qaTitle(e)}" silinsin mi? Listenin altındaki "Silinenler" bölümünden geri alabilirsin.`)) return;
+    const nextUp = at >= 0 ? (order[at + 1] ?? order[at - 1]) : undefined;
+    deleteQa(e.id);
+    setParams({ s: picked && nextUp ? nextUp.id : null });
+  };
 
   return (
     <>
       <header className="page-head">
         <div className="eyebrow">Sorduğun sorular</div>
         <h1>Soru-Cevap</h1>
-        <p className="lede">Sohbette sorduğun soruların araştırılmış cevapları. Her cevabın altında kaynaklar ve resmi kaynaktan teyit edilemeyenler ayrıca yazıyor.</p>
+        <p className="lede">Sohbette sorduğun soruların araştırılmış cevapları. Her cevabın altında kaynaklar ve resmi kaynaktan teyit edilemeyenler ayrıca yazıyor. Cevapları düzenleyebilir ya da silebilirsin; değişiklikler yalnızca senin kopyanda tutulur.</p>
       </header>
 
       {/* on narrow screens an opened answer replaces the list; "Bütün sorular" brings it back */}
@@ -116,7 +200,7 @@ export function QAPage() {
         <aside className="qa-index" aria-label="Sorular">
           <input type="search" value={q} onChange={ev => setQ(ev.target.value)} placeholder="Sorularda ara" aria-label="Sorularda ara" />
           <div className="chips qa-topics" role="group" aria-label="Konu">
-            <button type="button" className="chipbtn" aria-pressed={!topic} onClick={() => setParams({ t: null })}>Hepsi <span className="n">{QA.length}</span></button>
+            <button type="button" className="chipbtn" aria-pressed={!topic} onClick={() => setParams({ t: null })}>Hepsi <span className="n">{all.length}</span></button>
             {topics.map(([t, n]) => (
               <button key={t} type="button" className="chipbtn" aria-pressed={topic === t} onClick={() => setParams({ t: topic === t ? null : t })}>
                 {t} <span className="n">{n}</span>
@@ -140,14 +224,46 @@ export function QAPage() {
               </section>
             ))
           ) : (
-            <p className="muted small">Aramana uyan soru yok.</p>
+            <p className="muted small">{all.length ? "Aramana uyan soru yok." : "Bütün soruları sildin."}</p>
+          )}
+          {trash.length > 0 && (
+            <details className="qa-trash">
+              <summary>Silinenler <span className="n">{trash.length}</span></summary>
+              <ul>
+                {trash.map(e => (
+                  <li key={e.id}>
+                    <span className="qi-t">{qaTitle(e)}</span>
+                    <button
+                      type="button"
+                      className="btn sm"
+                      onClick={() => {
+                        restoreQa(e.id);
+                        open(e.id);
+                      }}
+                    >
+                      Geri al
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </details>
           )}
         </aside>
 
         {sel ? (
-          <Answer key={sel.id} e={sel} prev={at > 0 ? order[at - 1] : undefined} next={at >= 0 && at < order.length - 1 ? order[at + 1] : undefined} onOpen={open} onBack={() => setParams({ s: null })} />
+          <Answer
+            key={sel.id}
+            e={sel}
+            original={QA.find(x => x.id === sel.id) ?? sel}
+            topics={topics.map(([t]) => t)}
+            prev={at > 0 ? order[at - 1] : undefined}
+            next={at >= 0 && at < order.length - 1 ? order[at + 1] : undefined}
+            onOpen={open}
+            onBack={() => setParams({ s: null })}
+            onDelete={() => remove(sel)}
+          />
         ) : (
-          <div className="panel nplace"><p className="muted">Henüz soru yok.</p></div>
+          <div className="panel nplace"><p className="muted">{trash.length ? "Gösterilecek soru kalmadı. Silinenleri listenin altından geri alabilirsin." : "Henüz soru yok."}</p></div>
         )}
       </div>
     </>

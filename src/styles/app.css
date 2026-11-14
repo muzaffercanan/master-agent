@@ -602,6 +602,31 @@ details[open] > summary .todo-chev{transform:rotate(45deg)}
 .qa-sources{border-top:1px solid var(--line);padding-top:12px}
 .qa-sources summary{cursor:pointer;font-family:var(--display);font-weight:600;font-size:.98rem;color:var(--ink)}
 .qa-sources ol{margin:10px 0 0;padding-left:20px;display:grid;gap:4px;font-size:.86rem;overflow-wrap:anywhere}
+/* user's edits and deletions */
+.qa-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px}
+.qa-read > .qa-head{max-width:none}
+.qa-tools{display:flex;flex-wrap:wrap;gap:6px}
+.qa-edited{color:var(--copper)}
+.qa-trash{border-top:1px solid var(--line);padding-top:10px;font-size:.84rem}
+.qa-trash summary{cursor:pointer;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-left:10px}
+.qa-trash summary .n{color:var(--ink)}
+.qa-trash ul{list-style:none;margin:8px 0 0;padding:0 0 0 10px;display:grid;gap:6px}
+.qa-trash li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;color:var(--muted)}
+.qa-read > .qa-edit{max-width:none}
+.qa-edit{display:grid;gap:14px}
+.qa-edit .hint{margin:0}
+.qa-edit .field > span{font-size:.7rem;color:var(--muted);font-family:var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.qa-edit .field input{font-family:var(--sans);width:100%}
+.qa-edit textarea{font-family:var(--sans);font-size:.9rem}
+.qa-edit textarea.mono{font-family:var(--mono);font-size:.8rem}
+.qa-edit-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px}
+.qa-rte-bar{display:flex;flex-wrap:wrap;gap:4px;position:sticky;top:var(--topbar-h);z-index:2;background:var(--paper);padding:4px 0}
+.qa-rte{border:1px solid var(--line-2);border-radius:6px;background:var(--paper);padding:14px 16px;min-height:240px;max-height:70vh;overflow:auto;overflow-wrap:anywhere}
+.qa-rte:focus-visible{border-color:var(--accent);outline:2px solid color-mix(in srgb,var(--focus) 35%,transparent);outline-offset:0}
+.qa-edit-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:14px}
+.qa-edit-foot .push{margin-left:auto}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+@media (max-width:640px){ .qa-edit-row{grid-template-columns:minmax(0,1fr)} }
 
 /* ---------- uni-assist badge ---------- */
 .ua{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;line-height:1.2;white-space:nowrap;vertical-align:middle}

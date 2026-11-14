@@ -6,6 +6,7 @@ import { Readable } from "node:stream";
 import type { IncomingMessage, ServerResponse } from "node:http";
 import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
+import { applyQaEdits, cleanQaEdits, deletedQa, isQaEdited, mergeQaEdits, parseSourceLines, qaEditFromDraft, sourceLines, type QaEditable } from "./qaedit";
 import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
@@ -993,5 +994,46 @@ describe("Stage 4: profile exam validity, German CEFR, tracker fields, checklist
     const ics = buildIcs([{ uid: "w1", start: "2027-01-01", end: "2027-03-31", title: "X · Y başvurusu", alarmDays: [14, 3] }]);
     expect(ics).toContain("UID:w1-son@master-atlasi");
     expect(ics).toContain("SUMMARY:Son gün: X · Y başvurusu");
+  });
+});
+
+describe("Soru-Cevap edits", () => {
+  const base: QaEditable = { id: "a", q: "Soru bir?", topic: "Dil", asked: "2026-11-01", checked: "2026-11-02", short: "Kısa.", unverified: ["x"], sources: [{ label: "L", url: "https://e.org" }] };
+  const other: QaEditable = { ...base, id: "b", q: "Soru iki?" };
+
+  it("keeps only the fields that differ from the original", () => {
+    const e = qaEditFromDraft(base, { title: "Soru bir?", q: "Soru bir?", topic: "Dil şartı", short: " Kısa. ", unverified: ["x"], sources: base.sources }, undefined, "t1");
+    expect(e).toEqual({ updated: "t1", base: "2026-11-02", topic: "Dil şartı" });
+    // the body saved earlier is kept when the draft leaves the body alone
+    expect(qaEditFromDraft(base, { title: "", q: base.q, topic: base.topic, short: base.short, unverified: [], sources: base.sources }, "<p>eski</p>", "t2")).toMatchObject({ body: "<p>eski</p>", unverified: [] });
+  });
+
+  it("lays edits over entries, hides deleted ones and flags a revised original", () => {
+    const edits = cleanQaEdits({ a: { updated: "t1", short: "Yeni.", body: "<p>b</p>", base: "2026-11-01" }, b: { updated: "t1", deleted: true }, junk: { short: "no time" } });
+    expect(Object.keys(edits)).toEqual(["a", "b"]);
+    const shown = applyQaEdits([base, other], edits);
+    expect(shown.map(e => e.id)).toEqual(["a"]);
+    expect(shown[0]).toMatchObject({ short: "Yeni.", bodyHtml: "<p>b</p>", editedAt: "t1", revised: true });
+    expect(deletedQa([base, other], edits).map(e => e.id)).toEqual(["b"]);
+    // a reset leaves an empty edit: the original shows unchanged
+    expect(isQaEdited({ updated: "t2" })).toBe(false);
+    expect(applyQaEdits([base], { a: { updated: "t2" } })[0]).toBe(base);
+  });
+
+  it("merges by answer, the later change winning, and survives the user-data mirror", () => {
+    const m = mergeQaEdits({ a: { updated: "2", short: "x" }, b: { updated: "1" } }, { a: { updated: "1", deleted: true }, b: { updated: "1", deleted: true } });
+    expect(m.a).toEqual({ updated: "2", short: "x" });
+    expect(m.b.deleted).toBe(true);
+    const u = mergeUser({ ...EMPTY_USER, qa: { a: { updated: "2026-11-14T10:00:00Z", deleted: true } }, updated: "2026-11-14T10:00:00Z" }, { ...EMPTY_USER, qa: { a: { updated: "2026-11-13T10:00:00Z", short: "eski" }, c: { updated: "2026-11-13T10:00:00Z", topic: "T" } }, updated: "2026-11-13T10:00:00Z" });
+    expect(u.qa?.a.deleted).toBe(true);
+    expect(u.qa?.c.topic).toBe("T");
+    expect(pickUser({ ...EMPTY_USER, qa: { a: { updated: "t", title: "B" } } }).qa).toEqual({ a: { updated: "t", title: "B" } });
+    expect(hasUserData({ ...EMPTY_USER, qa: { a: { updated: "t", deleted: true } } })).toBe(true);
+    expect(() => parseBackup(JSON.stringify({ profile: { gpaScale: 4, nonEU: true, ects: {} }, qa: { a: { short: "zamansız" } } }))).toThrow("qa");
+  });
+
+  it("reads sources back from 'label | url' lines", () => {
+    const text = sourceLines([{ label: "ETS | rapor", url: "https://ets.org" }, { label: "Y", url: "https://y.org" }]);
+    expect(parseSourceLines(text + "\n\nhttps://z.org\n")).toEqual([{ label: "ETS | rapor", url: "https://ets.org" }, { label: "Y", url: "https://y.org" }, { label: "https://z.org", url: "https://z.org" }]);
   });
 });
