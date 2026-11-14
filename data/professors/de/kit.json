@@ -1,0 +1,330 @@
+{
+  "uni": "kit",
+  "verifiedAt": "2026-11-14",
+  "note": "Karlsruhe Institute of Technology (KIT) Enformatik Fakültesi yapay zekâ, dil teknolojileri, robotik ve bilimsel ML çekirdek öğretim üyeleri.",
+  "professors": [
+    {
+      "id": "jan-niehues",
+      "name": "Jan Niehues",
+      "title": "Prof. Dr.",
+      "department": "Institute for Anthropomatics and Robotics (IAR)",
+      "lab": "AI for Language Technology (AI4LT)",
+      "email": "jan.niehues@kit.edu",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "Konuşma Çevirisi",
+        "Çok Kipli LLM",
+        "Uzun Bağlamlı Dil Modelleri",
+        "IWSLT"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-and-data-science"
+      ],
+      "summary": "Büyük dil modelleriyle çok kipli konuşma çevirisi, ses-metin yönerge izleme ve çok dilli öğrenme arkadaşları (BOOM) üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ACL · EACL · IWSLT 2026",
+          "title": "Maastricht sonrası KIT AI4LT Liderliği & MTM 2026",
+          "detail": "IWSLT çok dilli konuşma çevirisi ve EACL 2026 'BOOM' çok kipli ders asistanı hatlarında ACL/EMNLP/NAACL çekirdeğinde yer alır."
+        }
+      ],
+      "recentWork": [
+        "EACL 2026 Demo: 'BOOM: Beyond Only One Modality KIT's Multimodal Multilingual Lecture Companion'",
+        "ACL 2026 & Interspeech 2026: 'Beyond Transcripts' ve 'Do What I Say' konuşma yönerge veri seti"
+      ],
+      "mailHook": "Madlen stajındaki ders/eğitim odaklı çoklu-LLM orkestrasyon pratiklerini hocanın EACL 2026 'BOOM' ders asistanı çalışmasına bağla.",
+      "links": [
+        {
+          "label": "AI4LT Lab",
+          "url": "https://ai4lt.iar.kit.edu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KIT AI4LT",
+          "url": "https://ai4lt.iar.kit.edu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "rainer-stiefelhagen",
+      "name": "Rainer Stiefelhagen",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Institute for Anthropomatics and Robotics (IAR)",
+      "lab": "Computer Vision for Human-Computer Interaction (cv:hci) · ACCESS@KIT",
+      "email": "rainer.stiefelhagen@kit.edu",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Bilgisayarlı Görü",
+        "İnsan-Bilgisayar Etkileşimi",
+        "Erişilebilirlik AI",
+        "VLA"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-and-data-science"
+      ],
+      "summary": "İnsan merkezli bilgisayarla görü, bakış/aktivite kestirimi, Vision-Language-Action (VLA) modelleri ve erişilebilirlik için çok kipli AI çalışır.",
+      "highlights": [
+        {
+          "period": "ACCESS@KIT · IncluDocs BW",
+          "title": "cv:hci ve ACCESS@KIT Erişilebilirlik AI Merkezi",
+          "detail": "Çok kipli görsel algıyı erişilebilirlik (IncluDocs BW) ve insan-robot iş birliğiyle birleştiren köklü grubun başkanıdır."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: Vision-Language-Action / dünya-eylem modelleri ve erişilebilirlik için belge/görsel anlama"
+      ],
+      "mailHook": "ViT tabanlı görsel temsillerle metin/arayüz anlayışını birleştirme deneyimini cv:hci çok kipli VLA hattına bağla.",
+      "links": [
+        {
+          "label": "KIT Resmi Portal",
+          "url": "https://www.kit.edu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KIT",
+          "url": "https://www.kit.edu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "pascal-friederich",
+      "name": "Pascal Friederich",
+      "title": "Prof. Dr.",
+      "department": "Institute of Theoretical Informatics / IAR",
+      "lab": "AI for Materials Sciences (AiMat)",
+      "email": "pascal.friederich@kit.edu",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "AI4Science",
+        "Graf Sinir Ağları",
+        "Manfred Fuchs 2025",
+        "Nature Machine Intelligence"
+      ],
+      "programs": [
+        "computational-and-data-science",
+        "computer-science"
+      ],
+      "summary": "Bilimsel makine öğrenmesi, malzeme keşfi için graf sinir ağları ve büyük dil modellerinin kavram grafikleriyle bilimsel akıl yürütmesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2025 · Manfred Fuchs Ödülü",
+          "title": "W3 Kürsüsü (Eylül 2025) & Manfred Fuchs Ödülü 2025",
+          "detail": "Toronto postdoc sonrası KIT'de W3 profesörlüğüne atandı ve 2025 Manfred Fuchs Ödülü ile ödüllendirildi."
+        }
+      ],
+      "recentWork": [
+        "Nature Machine Intelligence: Kavram grafikleri ve LLM'lerle bilimsel keşif çalışmaları",
+        "2025–2026: Graf ve difüzyon tabanlı malzeme tasarım modelleri"
+      ],
+      "mailHook": "LLM + yapısal veri (graf/zaman serisi) birleştirme ilgini doğrudan AiMat'ın Nature Machine Intelligence hattına bağla.",
+      "links": [
+        {
+          "label": "AiMat Lab",
+          "url": "https://www.aimat.iar.kit.edu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KIT AiMat",
+          "url": "https://www.aimat.iar.kit.edu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gerhard-neumann",
+      "name": "Gerhard Neumann",
+      "title": "Prof. Dr.",
+      "department": "Institute for Anthropomatics and Robotics (IAR)",
+      "lab": "Autonomous Learning Robots (ALR)",
+      "email": "gerhard.neumann@kit.edu",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Pekiştirmeli Öğrenme",
+        "Taklit Öğrenme",
+        "ERC Consolidator",
+        "Difüzyon Politikaları"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-and-data-science"
+      ],
+      "summary": "Derin pekiştirmeli öğrenme (RL), hareket ilkesi öğrenimi, çok yönlü taklit öğrenimi ve robotikte difüzyon politikaları üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Consolidator · SMARTI³",
+          "title": "ERC Consolidator 'SMARTI³' Hibesi ve ALR Grubu",
+          "detail": "Lincoln Üniversitesi sonrası KIT'de ALR grubunu kurarak yüksek örnek-verimli RL ve beceri genellemesi çalışmaktadır."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Dinamik robot manipülasyonu için enerji/difüzyon tabanlı politika öğrenimi ve güvenli RL"
+      ],
+      "mailHook": "Karar alma ve sıralı politika optimizasyonuna ilgini pekiştirmeli öğrenme ve genelleme ekseniyle bağla.",
+      "links": [
+        {
+          "label": "ALR Lab",
+          "url": "https://alr-kit.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KIT ALR",
+          "url": "https://alr-kit.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tamim-asfour",
+      "name": "Tamim Asfour",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Institute for Anthropomatics and Robotics (IAR)",
+      "lab": "High Performance Humanoid Technologies (H2T)",
+      "email": "asfour@kit.edu",
+      "fields": [
+        "robo",
+        "ai"
+      ],
+      "topics": [
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "İnsansı Robotik",
+        "ARMAR-7",
+        "Greve Ödülü 2026",
+        "Epizodik Bellek"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "ARMAR insansı robot serisi, bedenselleştirilmiş LLM epizodik belleği ve robotikte çok kipli algı-eylem entegrasyonu üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2026 · Greve Ödülü €250.000",
+          "title": "2026 Leopoldina Greve Ödülü ve RIG Sözcülüğü",
+          "detail": "Ulusal Alman Bilimler Akademisi Leopoldina tarafından 2026 Greve Ödülü'ne layık görüldü ve Robotics Institute Germany (RIG) sözcülüğünü yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Humanoids 2025: 'Episodic Memory Verbalization Using Hierarchical Representations of Life-Long Robot Experience' (A. Waibel ortaklı)"
+      ],
+      "mailHook": "Büyük dil modellerinde hiyerarşik bellek/ajan orkestrasyon deneyimini epizodik bellek verbalizasyonu çalışmasına bağla.",
+      "links": [
+        {
+          "label": "H2T Lab",
+          "url": "https://h2t.iar.kit.edu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KIT H2T",
+          "url": "https://h2t.iar.kit.edu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "alexander-waibel",
+      "name": "Alexander Waibel",
+      "title": "Prof. Dr.",
+      "department": "Institute for Anthropomatics and Robotics (IAR)",
+      "lab": "Interactive Systems Lab (ISL · KIT & CMU)",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "Konuşma Çevirisi",
+        "TDNN Öncüsü",
+        "EACL 2026 BOOM",
+        "Çok Kipli AI"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-and-data-science"
+      ],
+      "summary": "KIT ve Carnegie Mellon ortaklığında konuşma tanıma, eşzamanlı konuşma çevirisi ve çok kipli eğitim/diyalog asistanları çalışır.",
+      "highlights": [
+        {
+          "period": "IEEE Fellow · ACL · Interspeech",
+          "title": "TDNN Öncüsü ve Çift Kıtalı ISL Laboratuvarı",
+          "detail": "Evrişimli ağların atası sayılan Time-Delay Neural Network (TDNN) mucitlerinden olup IEEE Fellow unvanına sahiptir."
+        }
+      ],
+      "recentWork": [
+        "ACL 2026: 'Beyond Transcripts: A Renewed Perspective on Audio Chaptering'",
+        "WACV 2026: 'CAPE: A CLIP-Aware Pointing Ensemble of Complementary Heatmap Cues' ve EACL 2026 BOOM"
+      ],
+      "mailHook": "EACL 2026 'BOOM' çok kipli ders asistanı çalışmasına Madlen'deki eğitim LLM/RAG deneyiminden referans vererek yaz.",
+      "emailNote": "Resmi kurumsal e-posta adresi oturum taramasında kesinleştirilemedi; KIT IAR ISL sekreterliği üzerinden doğrulanmalıdır.",
+      "links": [
+        {
+          "label": "KIT Resmi Portal",
+          "url": "https://www.kit.edu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KIT AI4LT (ortak yayın)",
+          "url": "https://ai4lt.iar.kit.edu/"
+        }
+      ],
+      "status": "tahmin",
+      "unverified": [
+        "Doğrudan kurumsal e-posta adresi"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

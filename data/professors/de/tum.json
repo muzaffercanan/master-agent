@@ -1,0 +1,436 @@
+{
+  "uni": "tum",
+  "verifiedAt": "2026-11-14",
+  "note": "TUM School of Computation, Information and Technology (CIT) ve Sosyal Bilimler/Eğitim Teknolojileri hatlarından AI, Bilgisayarlı Görü, Güvenilir Veri Bilimi, Çoklu Kipli Modeller ve Finansal Matematik hocaları. Zeynep Akata Ocak 2024'te Tübingen'den TUM/Helmholtz Munich bünyesine geçmiştir.",
+  "professors": [
+    {
+      "id": "zeynep-akata",
+      "name": "Zeynep Akata",
+      "title": "Prof. Dr.",
+      "department": "School of Computation, Information and Technology (CIT) · Helmholtz Munich",
+      "lab": "Explainable Machine Learning Lab",
+      "email": "zeynep.akata@helmholtz-munich.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Açıklanabilir Yapay Zekâ (XAI)",
+        "Vision-Language",
+        "Zero-Shot Öğrenme",
+        "Mechanistic Interpretability"
+      ],
+      "programs": [
+        "informatics",
+        "data-engineering-and-analytics",
+        "robotics-cognition-intelligence"
+      ],
+      "summary": "Görüntü-dil modelleri (VLM), açıklanabilir derin öğrenme (XAI), sıfır-örnek öğrenme ve çok kipli modellerde mekanistik yorumlanabilirlik üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2024 · Liesel Beckmann",
+          "title": "Liesel Beckmann Distinguished Professor & Helmholtz Enstitü Direktörlüğü",
+          "detail": "Ocak 2024'te Tübingen Üniversitesi'nden TUM ve Helmholtz Munich Explainable Machine Learning Enstitüsü direktörlüğüne geçti."
+        },
+        {
+          "period": "ERC Starting · PAMI Young",
+          "title": "ERC Starting Grant ve AI-XAI öncü çalışmaları",
+          "detail": "Avrupa Araştırma Konseyi (ERC) Starting Grant sahibi olup sıfır-örnek öğrenme ve açıklanabilir görsel temsillerde yüksek atıflı eserler verdi."
+        }
+      ],
+      "recentWork": [
+        "2026: 'CapTrack: Multifaceted Evaluation of Forgetting in LLM Post-Training'",
+        "2025: MLLM/SAE tabanlı temsiller ve 'Noise Hypernetworks' çalışmaları"
+      ],
+      "mailHook": "Bitirme projendeki ViT ve FinBERT/RoBERTa çok kipli bileşimini, hocanın XAI ve çok kipli modellerde unutma/yorumlanabilirlik çalışmalarına bağlayarak yaz.",
+      "supervisionNote": "TUM Informatics ve DEA öğrencilerine Helmholtz Munich ortak şemsiyesi altında tez danışmanlığı verebilir.",
+      "links": [
+        {
+          "label": "Explainable ML Lab",
+          "url": "https://www.eml-munich.de"
+        },
+        {
+          "label": "MCML",
+          "url": "https://mcml.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "EML Munich",
+          "url": "https://www.eml-munich.de"
+        },
+        {
+          "label": "TUM CIT",
+          "url": "https://www.cs.cit.tum.de/cs/home/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stephan-guennemann",
+      "name": "Stephan Günnemann",
+      "title": "Prof. Dr.",
+      "department": "School of Computation, Information and Technology (CIT)",
+      "lab": "Data Analytics and Machine Learning Group (DAML)",
+      "email": "s.guennemann@tum.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "data-ir",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Graf Sinir Ağları",
+        "Güvenilir ML",
+        "Çekişmeli Dayanıklılık",
+        "Bilimsel ML"
+      ],
+      "programs": [
+        "informatics",
+        "data-engineering-and-analytics",
+        "mathematics-in-data-science"
+      ],
+      "summary": "Graf sinir ağları (GNN), zamansal/ilişkisel verilerde belirsizlik ve dayanıklılık (adversarial robustness) ile bilimsel makine öğrenmesi çalışır.",
+      "highlights": [
+        {
+          "period": "MDSI Direktörlüğü · MCML",
+          "title": "Munich Data Science Institute (MDSI) İcra Direktörü",
+          "detail": "TUM bünyesindeki veri bilimi ve makine öğrenmesi enstitüsü MDSI'nın liderliğini ve MCML çekirdek üyeliğini yürütür."
+        },
+        {
+          "period": "NeurIPS · ICLR · ICML",
+          "title": "Graf derin öğrenmesi ve sertifikalı dayanıklılık",
+          "detail": "GNN'ler için Nettack ve sertifikalı savunma literatürünün öncü gruplarından birini yönetir."
+        }
+      ],
+      "recentWork": [
+        "NeurIPS 2025: 'TreeGen' ve 'NicheFlow' üretken modelleme çalışmaları",
+        "2026: ICLR ve ICML yayınlı graf ve bilimsel makine öğrenmesi çalışmaları"
+      ],
+      "mailHook": "Finansal zaman serisi ve GNN/dayanıklılık (robustness) ekseninde Bitirme ve Madlen pratiklerini belirterek DAML grubundaki dayanıklı zaman serisi temalarını hedefle.",
+      "supervisionNote": "TUM Informatics, DEA ve Mathematics in Data Science tezlerinde aktif.",
+      "links": [
+        {
+          "label": "DAML Lab",
+          "url": "https://www.cs.cit.tum.de/daml/startseite/"
+        },
+        {
+          "label": "TUM CIT",
+          "url": "https://www.cs.cit.tum.de/cs/home/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TUM DAML",
+          "url": "https://www.cs.cit.tum.de/daml/startseite/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "daniel-cremers",
+      "name": "Daniel Cremers",
+      "title": "Prof. Dr.",
+      "department": "School of Computation, Information and Technology (CIT)",
+      "lab": "Computer Vision Group (CVG)",
+      "email": "cremers@tum.de",
+      "fields": [
+        "ai",
+        "robo",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "3B Görü",
+        "SLAM",
+        "4B Yeniden Yapılandırma",
+        "Sinirsel İşleme"
+      ],
+      "programs": [
+        "informatics",
+        "robotics-cognition-intelligence",
+        "informatics-games-engineering"
+      ],
+      "summary": "3B/4B bilgisayarlı görü, görsel SLAM, nöral rendering ve çoklu görüş yeniden yapılandırma alanlarında dünyanın en etkili araştırma gruplarından birini yönetir.",
+      "highlights": [
+        {
+          "period": "2016 · Gottfried Wilhelm Leibniz",
+          "title": "Gottfried Wilhelm Leibniz Ödülü & ERC Advanced Grant",
+          "detail": "Almanya'nın en prestijli bilim ödülü olan DFG Leibniz Ödülü ve çoklu ERC hibeleri (Consolidator/Advanced) ile tanınır."
+        },
+        {
+          "period": "CVPR 2025 · ECCV 2026",
+          "title": "Konferans başına çift haneli kabul",
+          "detail": "CVG grubu CVPR 2025'te 12, ECCV 2026'da 11 makale kabulü alarak üretkenliğini sürdürdü."
+        }
+      ],
+      "recentWork": [
+        "ICML 2026: 'DynaTok: Token-Based 4D Reconstruction from Partial Point Clouds'",
+        "WACV 2025: 'On Neural BRDFs: A Thorough Comparison of State-of-the-Art Approaches'"
+      ],
+      "mailHook": "ViT ve ConvMixer mimarileriyle yaptığın görsel omurga karşılaştırmalarını CVG'nin token tabanlı 3B/4B yeniden yapılandırma hattına bağla.",
+      "links": [
+        {
+          "label": "Computer Vision Group",
+          "url": "https://cvg.cit.tum.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TUM CVG",
+          "url": "https://cvg.cit.tum.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "matthias-niessner",
+      "name": "Matthias Nießner",
+      "title": "Prof. Dr.",
+      "department": "School of Computation, Information and Technology (CIT)",
+      "lab": "Visual Computing and Artificial Intelligence Lab",
+      "email": "niessner@tum.de",
+      "fields": [
+        "ai",
+        "game",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal"
+      ],
+      "keywords": [
+        "3B Sahne Anlama",
+        "Gaussian Splatting",
+        "Nöral Rendering",
+        "Üretken 3B"
+      ],
+      "programs": [
+        "informatics",
+        "informatics-games-engineering",
+        "robotics-cognition-intelligence"
+      ],
+      "summary": "3B sahne anlama, hacimsel nöral rendering, Gaussian Splatting tabanlı dinamik avatarlar ve görsel hesaplama üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting · Google/Meta",
+          "title": "ERC Starting Grant ve 3B derin öğrenme öncülüğü",
+          "detail": "VoxelHashing, Face2Face ve ScanNet ile 3B derin öğrenme veri seti-algoritma altyapısında standart kurucu isimlerdendir."
+        },
+        {
+          "period": "ECCV 2026 · NeurIPS 2026",
+          "title": "ECCV 2026'da 9 makale ve NeurIPS Spotlight",
+          "detail": "NeurIPS 2026 Spotlight alan 'OneCanvas' ve ECCV 2026'daki 9 kabulüyle 3B üretken modellerde aktif."
+        }
+      ],
+      "recentWork": [
+        "NeurIPS 2026 Spotlight: 'OneCanvas: 3D Scene Understanding via Panoramic Reprojection'",
+        "ECCV 2026: 'Head Avatars with Dynamic Explicit Hair' ve 'Seen2Scene'"
+      ],
+      "mailHook": "Görsel temsil öğrenme ve yüksek verimli ViT/MLP-Mixer mimari ilgini ECCV/NeurIPS 2026 3B sahne anlama projelerine bağla.",
+      "links": [
+        {
+          "label": "Visual Computing Lab",
+          "url": "https://niessnerlab.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Nießner Lab",
+          "url": "https://niessnerlab.org/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gjergji-kasneci",
+      "name": "Gjergji Kasneci",
+      "title": "Prof. Dr.",
+      "department": "School of Social Sciences and Technology (SOT) · CIT",
+      "lab": "Human-Centered Technologies for Learning (HCTL)",
+      "email": "gjergji.kasneci@tum.de",
+      "fields": [
+        "ai",
+        "data",
+        "is"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Sorumlu Veri Bilimi",
+        "LLM Güvenliği",
+        "Akıl Yürütme",
+        "İnsan-AI Etkileşimi"
+      ],
+      "programs": [
+        "data-engineering-and-analytics",
+        "informatics",
+        "information-systems"
+      ],
+      "summary": "Büyük dil modellerinin muhakeme güvenilirliği, insan merkezli eğitim teknolojileri, açıklanabilirlik ve yapay zekâ sistemlerinde risk/enstrümantasyon boşlukları üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Eğitim & Güvenilir AI",
+          "title": "Eğitimde LLM uygulamaları ve XAI öncüleri",
+          "detail": "TUM SOT/CIT kesişiminde Büyük Dil Modellerinin eğitim ve kritik altyapılardaki güven/risk ölçütlerini araştırır."
+        }
+      ],
+      "recentWork": [
+        "2026: Kritik AI sistemlerindeki gizli güvenlik açıkları ve ölçümleme boşlukları üzerine çalışmalar",
+        "2025–2026: Eğitim amaçlı LLM ajanları ve güvenilir veri bilimi çerçeveleri"
+      ],
+      "mailHook": "Madlen'de geliştirdiğin öğrenci odaklı çoklu-LLM orkestrasyon deneyimini hocanın eğitimde/sorumlu AI grubuyla doğrudan eşleştirerek yaz.",
+      "supervisionNote": "SOT bağlantılı olsa da TUM CIT Informatics / DEA / IS öğrencileriyle ortak danışmanlık ihtimalini sorman gerekir.",
+      "links": [
+        {
+          "label": "TUM HCTL Lab",
+          "url": "https://www.edu.sot.tum.de/hctl/startseite/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TUM HCTL",
+          "url": "https://www.edu.sot.tum.de/hctl/startseite/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "rudi-zagst",
+      "name": "Rudi Zagst",
+      "title": "Prof. Dr.",
+      "department": "School of Computation, Information and Technology (Mathematics)",
+      "lab": "Chair of Mathematical Finance",
+      "email": "zagst@tum.de",
+      "fields": [
+        "fin",
+        "or",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Kantitatif Finans",
+        "Portföy Optimizasyonu",
+        "GARCH",
+        "Risk Yönetimi"
+      ],
+      "programs": [
+        "mathematical-finance-and-actuarial-science",
+        "finance-and-information-management",
+        "mathematics-in-data-science"
+      ],
+      "summary": "Stokastik finans, davranışsal ve dinamik portföy yönetimi (GARCH/CPPI), kredi riski ve kantitatif varlık yönetimi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ERNST & ERM",
+          "title": "TUM Finansal Matematik Kürsüsü Başkanı & FIM Koordinasyonu",
+          "detail": "TUM'un amiral gemisi Mathematical Finance ve Finance & Information Management programlarının akademik çekirdeğindendir."
+        }
+      ],
+      "recentWork": [
+        "Management Science 2026: 'Behavioral Portfolio Decisions in a GARCH World'",
+        "Quantitative Finance 2026: Dinamik CPPI ve risk bütçeleme çalışmaları"
+      ],
+      "mailHook": "Bitirme projendeki ETF fiyat/yön tahmini modelini finansal matematik ve portföy karar teorisiyle birleştirme motivasyonunu paylaş.",
+      "links": [
+        {
+          "label": "Mathematical Finance Chair",
+          "url": "https://www.math.cit.tum.de/mathfinance/home/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TUM MathFinance",
+          "url": "https://www.math.cit.tum.de/mathfinance/home/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "georg-groh",
+      "name": "Georg Groh",
+      "title": "Prof. Dr.",
+      "department": "School of Computation, Information and Technology (CIT)",
+      "lab": "Social Computing Research Group",
+      "fields": [
+        "ai",
+        "data",
+        "is"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "Sosyal Bilişim",
+        "Metin Sadeleştirme",
+        "Makine Üretimi Metin Tespiti",
+        "NLP"
+      ],
+      "programs": [
+        "informatics",
+        "data-engineering-and-analytics",
+        "information-systems"
+      ],
+      "summary": "Sosyal bilişim odaklı doğal dil işleme, metin sadeleştirme, bilişsel yanlılıklar ve makine üretimi metin / çekişmeli saldırı tespiti üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "TUM Sosyal NLP",
+          "title": "Toplumsal bağlamlı NLP ve metin sadeleştirme",
+          "detail": "TUM CIT içinde sosyal etkileşim verileri, bilgi kirliliği ve dil modellerinin toplumsal analizlerini yönetir."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: Bağlam duyarlı AI metin analizi, metin sadeleştirme ve makine üretimi metin/saldırı tespiti"
+      ],
+      "mailHook": "Madlen'de gördüğün LLM yanıt güvenilirliği ve değerlendirme otomasyonunu sosyal NLP/saldırı tespiti hattına bağla.",
+      "emailNote": "Doğrudan e-posta adresi oturum taramasında kesinleştirilemedi; TUM CIT fakülte rehberinden teyit edilmelidir.",
+      "links": [
+        {
+          "label": "TUM CIT CS Ana Sayfa",
+          "url": "https://www.cs.cit.tum.de/cs/home/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TUM CIT",
+          "url": "https://www.cs.cit.tum.de/cs/home/"
+        }
+      ],
+      "status": "tahmin",
+      "unverified": [
+        "Doğrudan kurumsal e-posta adresi ve bireysel grup sayfası URL'si"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

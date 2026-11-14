@@ -1,0 +1,333 @@
+{
+  "uni": "stuttgart",
+  "verifiedAt": "2026-11-14",
+  "note": "University of Stuttgart Bilgisayar Bilimleri Fakültesi (Fak. 5), IMS (Hesaplamalı Dilbilim), VIS, SimTech Mükemmeliyet Kümesi ve ELLIS Unit Stuttgart çekirdek hocaları.",
+  "professors": [
+    {
+      "id": "mathias-niepert",
+      "name": "Mathias Niepert",
+      "title": "Prof. Dr.",
+      "department": "Institute for Artificial Intelligence · SimTech",
+      "lab": "Machine Learning and Simulation Lab (MLS) · ELLIS Stuttgart",
+      "email": "mathias.niepert@simtech.uni-stuttgart.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Eşdeğer (Equivariant) Ağlar",
+        "Graf Öğrenmesi",
+        "SimTech",
+        "NeurIPS 2025 Oral"
+      ],
+      "programs": [
+        "artificial-intelligence-and-data-science",
+        "computer-science"
+      ],
+      "summary": "Graf sinir ağları, simetri/eşdeğer (equivariant) derin mimariler, uyarlanabilir genişlikli ağlar ve bilimsel simülasyonlarda makine öğrenmesi çalışır.",
+      "highlights": [
+        {
+          "period": "NeurIPS 2025 Oral · ICLR 2026",
+          "title": "SimTech W3 Kürsüsü ve NeurIPS 2025 Oral Seçkisi",
+          "detail": "NEC Labs Europe baş araştırmacılığı sonrası kurduğu MLS grubunda NeurIPS 2025 Oral ve üst üste ICLR kabulleri aldı."
+        }
+      ],
+      "recentWork": [
+        "ICLR 2026 & ICLR 2024: Uyarlanabilir genişlikli sinir ağları ('Adaptive Width NNs' / 'FACET')",
+        "NeurIPS 2025 Oral & NeurIPS 2024: Eşdeğer (equivariant) sinir ağları üzerine çalışmalar"
+      ],
+      "mailHook": "Modern mimari verimliliği (ViT/MLP-Mixer) ve dinamik kapasite tahsisi ilgini ICLR 2026 Adaptive Width NNs çalışmasına bağla.",
+      "links": [
+        {
+          "label": "MLS Lab",
+          "url": "https://mls-lab.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MLS Lab",
+          "url": "https://mls-lab.org/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "andreas-bulling",
+      "name": "Andreas Bulling",
+      "title": "Prof. Dr.",
+      "department": "Institute for Visualization and Interactive Systems (VIS)",
+      "lab": "Collaborative AI (CAI) · ELLIS Unit Stuttgart",
+      "email": "andreas.bulling@vis.uni-stuttgart.de",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "vision",
+        "multimodal"
+      ],
+      "keywords": [
+        "ELLIS Stuttgart Direktörü",
+        "İnsan Merkezli AI",
+        "Optik Akış Sağlamlığı",
+        "Göz Takibi"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-data-science",
+        "infotech"
+      ],
+      "summary": "İnsan merkezli bilgisayarlı görü, dikkat/bakış kestirimi, optik akış dayanıklılığı ve çok kipli insan-bilgisayar etkileşimi çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting · ELLIS",
+          "title": "ELLIS Unit Stuttgart Kurucu Direktörlüğü",
+          "detail": "ERC Starting Grant sahibi olup ELLIS Unit Stuttgart ve SimTech bünyesinde insan-AI iş birliğini yönetir."
+        }
+      ],
+      "recentWork": [
+        "ICLR 2026: 'RobustSpring' optik akış sağlamlığı çalışması"
+      ],
+      "mailHook": "Görsel algı sağlamlığı ve insan merkezli AI değerlendirmesi eksenini Madlen + Bitirme tecrübenle birleştir.",
+      "links": [
+        {
+          "label": "VIS Institute Stuttgart",
+          "url": "https://www.vis.uni-stuttgart.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "VIS Stuttgart",
+          "url": "https://www.vis.uni-stuttgart.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sebastian-pado",
+      "name": "Sebastian Padó",
+      "title": "Prof. Dr.",
+      "department": "Institute for Natural Language Processing (IMS)",
+      "lab": "Theoretical Computational Linguistics",
+      "email": "sebastian.pado@ims.uni-stuttgart.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "Hesaplamalı Anlambilim",
+        "CLIP Yorumlanabilirliği",
+        "TMLR 2025",
+        "IMS Direktörü"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-data-science"
+      ],
+      "summary": "Dağıtımsal ve hesaplamalı anlambilim, çok kipli (CLIP) modellerin ikinci mertebeden öznitelik atıflarıyla açıklanması ve haber öneri açıklanabilirliği çalışır.",
+      "highlights": [
+        {
+          "period": "IMS Yönetici Direktörü · TMLR",
+          "title": "IMS Direktörlüğü ve çok kipli model yorumlanabilirliği",
+          "detail": "Avrupa'nın en köklü hesaplamalı dilbilim enstitülerinden IMS'in yönetici direktörüdür."
+        }
+      ],
+      "recentWork": [
+        "TMLR 2025: 'Explaining Caption-Image Interactions in CLIP Models with Second-Order Attributions'",
+        "ACM TIST 2025: 'Explaining Neural News Recommendation with Attributions onto Reading Histories'"
+      ],
+      "mailHook": "ViT + FinBERT metin-görüntü benzerliği ve finansal haber yorumlama tecrübeni hocanın TMLR 2025 CLIP ve ACM TIST 2025 haber açıklaması çalışmalarına bağla.",
+      "links": [
+        {
+          "label": "NLPado Homepage",
+          "url": "https://nlpado.de/~sebastian/"
+        },
+        {
+          "label": "IMS Stuttgart",
+          "url": "https://www.ims.uni-stuttgart.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NLPado",
+          "url": "https://nlpado.de/~sebastian/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "jonas-kuhn",
+      "name": "Jonas Kuhn",
+      "title": "Prof. Dr.",
+      "department": "Institute for Natural Language Processing (IMS)",
+      "lab": "Foundations of Computational Linguistics",
+      "email": "jonas.kuhn@ims.uni-stuttgart.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "Anlamsal Değişim",
+        "DURel",
+        "Sözdizimsel Ayrıştırma",
+        "Dijital Beşeri Bilimler"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-data-science"
+      ],
+      "summary": "Sözlüksel anlambilim, tarihsel ve bağlamsal anlamsal değişim ölçümü (DURel) ile derin dilbilimsel NLP kıyaslamaları çalışır.",
+      "highlights": [
+        {
+          "period": "EACL 2024 · IMS",
+          "title": "IMS Kurucu Çekirdeği ve DURel Anlamsal Değişim Ekosistemi",
+          "detail": "Metinlerde bağlamsal anlam kaymasını insan ve model düzeyinde ölçen DURel aracını geliştirmiştir."
+        }
+      ],
+      "recentWork": [
+        "EACL 2024 Demo: 'The DURel Annotation Tool: Human and Computational Measurement of Semantic Proximity, Sense Clusters and Semantic Change'"
+      ],
+      "mailHook": "Finansal ve Türkçe metinlerde bağlam/anlam kayması ve rubrikli LLM değerlendirme pratiğini DURel çerçevesiyle ilişkilendir.",
+      "links": [
+        {
+          "label": "IMS Stuttgart",
+          "url": "https://www.ims.uni-stuttgart.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IMS Stuttgart",
+          "url": "https://www.ims.uni-stuttgart.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ingo-steinwart",
+      "name": "Ingo Steinwart",
+      "title": "Prof. Dr. rer. nat.",
+      "department": "Institute for Stochastics and Applications (ISA)",
+      "lab": "Chair for Stochastics · ELLIS Stuttgart",
+      "email": "ingo.steinwart@mathematik.uni-stuttgart.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "İstatistiksel Öğrenme Teorisi",
+        "Tablo Verisi ML",
+        "SVM & Çekirdek",
+        "NeurIPS 2024"
+      ],
+      "programs": [
+        "artificial-intelligence-and-data-science",
+        "computer-science"
+      ],
+      "summary": "İstatistiksel öğrenme teorisi, çekirdek yöntemleri ve tablo verilerinde derin öğrenme-ağaç yöntemleri kıyaslamaları ('Better by default') çalışır.",
+      "highlights": [
+        {
+          "period": "SVM Kuramı · NeurIPS 2024",
+          "title": "'Support Vector Machines' referans kitabı ve Tablo ML",
+          "detail": "İstatistiksel öğrenme teorisinin standart ders kitabının eş yazarı olup modern tablo ML ağları üzerine çalışmaktadır."
+        }
+      ],
+      "recentWork": [
+        "NeurIPS 2024: 'Better by default: Strong Pre-Tuned MLPs and Boosted Trees on Tabular Data'"
+      ],
+      "mailHook": "Tablo/zaman serisi verilerinde MLP-Mixer ve klasik/derin modellerin sistematik kıyaslama tecrübeni NeurIPS 2024 tablo makalesine bağla.",
+      "links": [
+        {
+          "label": "ISA Institute",
+          "url": "https://www.isa.uni-stuttgart.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stuttgart ISA",
+          "url": "https://www.isa.uni-stuttgart.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "dirk-pflueger",
+      "name": "Dirk Pflüger",
+      "title": "Prof. Dr. rer. nat.",
+      "department": "Institute for Parallel and Distributed Systems (IPVS)",
+      "lab": "Scientific Computing · SimTech",
+      "email": "dirk.pflueger@ipvs.uni-stuttgart.de",
+      "fields": [
+        "core",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilimsel Hesaplama",
+        "Seyrek Izgara",
+        "Yüksek Başarımlı ML",
+        "SimTech"
+      ],
+      "programs": [
+        "computer-science",
+        "infotech",
+        "artificial-intelligence-and-data-science"
+      ],
+      "summary": "IPVS Başkanı olarak yüksek başarımlı hesaplama (HPC), uyarlanabilir seyrek ızgara yöntemleri ve fiziksel simülasyonlar için ML vekil modelleri çalışır.",
+      "highlights": [
+        {
+          "period": "IPVS Başkanı · SimTech",
+          "title": "Bilimsel Bilişim ve Yüksek Başarımlı AI Donanım Ortak Tasarımı",
+          "detail": "SimTech mükemmeliyet kümesinde veri güdümlü sayısal çözücüler ve yüksek başarımlı öğrenme algoritmaları geliştirir."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: Bilimsel simülasyonlarda ML vekil modelleri ve yüksek başarımlı uyarlanabilir sayısal çözücüler"
+      ],
+      "mailHook": "Ölçeklenebilir sistemler/Kubernetes deneyimini HPC ve bilimsel makine öğrenmesi hesaplama hatlarıyla ilişkilendir.",
+      "links": [
+        {
+          "label": "IPVS Stuttgart",
+          "url": "https://www.ipvs.uni-stuttgart.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IPVS Stuttgart",
+          "url": "https://www.ipvs.uni-stuttgart.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

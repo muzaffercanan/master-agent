@@ -1,0 +1,278 @@
+{
+  "uni": "heidelberg",
+  "verifiedAt": "2026-11-14",
+  "note": "Heidelberg University Hesaplamalı Dilbilim (CL), IWR Bilimsel Hesaplama ve Bilgisayar Bilimleri bölümleri AI/NLP/Görü profesörleri.",
+  "professors": [
+    {
+      "id": "anette-frank",
+      "name": "Anette Frank",
+      "title": "Prof. Dr.",
+      "department": "Department of Computational Linguistics",
+      "lab": "NLP Research Group Heidelberg",
+      "email": "frank@cl.uni-heidelberg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "Graph Language Models",
+        "Sağlam Muhakeme",
+        "Çok Kipli Anlambilim",
+        "RAG"
+      ],
+      "programs": [
+        "data-and-computer-science"
+      ],
+      "summary": "Bilgi grafikleriyle tümleşik dil modelleri (Graph Language Models), sadık RAG muhakemesi ve anlamsal argümantasyon çalışır.",
+      "highlights": [
+        {
+          "period": "ACL Fellow / Öncü",
+          "title": "Graph Language Models ve Nöro-Sembolik NLP",
+          "detail": "Heidelberg CL kürsü başkanı olarak grafik-metin füzyonu ve açıklanabilir dil modeli muhakemesinde öne çıkar."
+        }
+      ],
+      "recentWork": [
+        "2026: 'GLM-RAG' graf-dil modeli destekli getirim-artırımlı üretim çalışmaları",
+        "ACL 2024: 'Graph Language Models' ve sadakat (faithfulness) ölçütleri"
+      ],
+      "mailHook": "Madlen stajındaki RAG + LLM doğruluk denetimlerini hocanın Graph Language Models / GLM-RAG hattına bağlayarak yaz.",
+      "links": [
+        {
+          "label": "Heidelberg NLP Group",
+          "url": "https://www.cl.uni-heidelberg.de/nlpgroup/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heidelberg CL NLP",
+          "url": "https://www.cl.uni-heidelberg.de/nlpgroup/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefan-riezler",
+      "name": "Stefan Riezler",
+      "title": "Prof. Dr.",
+      "department": "Department of Computational Linguistics · IWR",
+      "lab": "Statistical NLP & Structured Prediction",
+      "email": "riezler@cl.uni-heidelberg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Yapısal Tahmin",
+        "Pekiştirmeli NLP",
+        "Tıbbi LLM Muhakemesi",
+        "VELMA"
+      ],
+      "programs": [
+        "data-and-computer-science",
+        "scientific-computing"
+      ],
+      "summary": "Embodied görsel-dilsel navigasyon ajanları (VELMA), insan geri bildirimli/yapısal öğrenme ve klinik/tıbbi LLM muhakemesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "AAAI · TACL · IWR",
+          "title": "Google Research kökenli istatistiksel NLP ve ajan muhakemesi",
+          "detail": "TACL, ACL ve AAAI'de yapısal NLP öğrenmesi ve dilsel navigasyon ajanları alanında etkili yayınlar yapar."
+        }
+      ],
+      "recentWork": [
+        "Dec 2025 (arXiv:2512.03838): Tıbbi LLM muhakemesi çalışması",
+        "AAAI 2024 & TACL 2024: 'VELMA' ve 'Text-to-OverpassQL'"
+      ],
+      "mailHook": "Dönemsel/sıralı karar alma ile metin tabanlı sorgulama-ajancılık ilgini 'VELMA' ve Dec 2025 arXiv çalışmasına bağla.",
+      "links": [
+        {
+          "label": "Department of CL",
+          "url": "https://www.cl.uni-heidelberg.de/"
+        },
+        {
+          "label": "arXiv:2512.03838",
+          "url": "https://arxiv.org/abs/2512.03838"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heidelberg CL",
+          "url": "https://www.cl.uni-heidelberg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "carsten-rother",
+      "name": "Carsten Rother",
+      "title": "Prof. Dr.",
+      "department": "Interdisciplinary Center for Scientific Computing (IWR)",
+      "lab": "Visual Learning Lab Heidelberg",
+      "email": "carsten.rother@iwr.uni-heidelberg.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilgisayarlı Görü",
+        "Koşullu Difüzyon",
+        "6DoF Poz",
+        "GrabCut"
+      ],
+      "programs": [
+        "data-and-computer-science",
+        "scientific-computing"
+      ],
+      "summary": "Bilgisayarlı görü, koşullu görüntü üretimi (ControlNet-XS), 6DoF nesne poz kestirimi ve üretken/ayrımcı hibrit görsel öğrenme çalışır.",
+      "highlights": [
+        {
+          "period": "Microsoft Research · ERC",
+          "title": "GrabCut / Cambridge & TU Dresden sonrası Heidelberg IWR Visual Learning",
+          "detail": "Microsoft Research Cambridge geçmişi ve yüksek atıflı görsel segmentasyon-difüzyon çalışmalarıyla tanınır."
+        }
+      ],
+      "recentWork": [
+        "ECCV 2024: 'ControlNet-XS: Rethinking the Control of Text-to-Image Diffusion Models' ve BOP 2024"
+      ],
+      "mailHook": "Görsel mimari verimliliği (ViT/ConvMixer) ve kontrol edilebilir difüzyon (ControlNet-XS) ekseninden tez/staj sorman mantıklı.",
+      "links": [
+        {
+          "label": "IWR Heidelberg",
+          "url": "https://www.iwr.uni-heidelberg.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heidelberg IWR",
+          "url": "https://www.iwr.uni-heidelberg.de/en"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ullrich-koethe",
+      "name": "Ullrich Köthe",
+      "title": "Prof. Dr.",
+      "department": "Interdisciplinary Center for Scientific Computing (IWR)",
+      "lab": "Visual Learning and Inverse Problems (IWR)",
+      "email": "ullrich.koethe@iwr.uni-heidelberg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats",
+        "vision"
+      ],
+      "keywords": [
+        "Normalizing Flows",
+        "Ters Problemler",
+        "Belirsizlik Ölçümü",
+        "Bilimsel ML"
+      ],
+      "programs": [
+        "scientific-computing",
+        "data-and-computer-science"
+      ],
+      "summary": "Normalleştirici akışlar (BayesFlow / INN), benzetim tabanlı çıkarsama (SBI), ters problemler ve değişmez küme model doğrulaması çalışır.",
+      "highlights": [
+        {
+          "period": "ELLIS · BayesFlow",
+          "title": "Tersinir Sinir Ağları (INN) ve BayesFlow Çerçevesi",
+          "detail": "Bilimsel verilerde amortize Bayesçi çıkarsama için yaygın kullanılan BayesFlow ve cINN mimarilerinin öncü mimarlarındandır."
+        }
+      ],
+      "recentWork": [
+        "AISTATS 2025: 'TRADE' akış tabanlı yoğunluk tahmini ve 2026 değişmez küme model doğrulama çalışması"
+      ],
+      "mailHook": "Finansal zaman serilerinde belirsizlik ölçümü ve yoğunluk tahmini ilgini BayesFlow/AISTATS akış modellerine bağla.",
+      "links": [
+        {
+          "label": "IWR Heidelberg",
+          "url": "https://www.iwr.uni-heidelberg.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Heidelberg IWR",
+          "url": "https://www.iwr.uni-heidelberg.de/en"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "michael-gertz",
+      "name": "Michael Gertz",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Database Systems Research Group (DBIS)",
+      "email": "gertz@informatik.uni-heidelberg.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "NeSy-RAG",
+        "Bilgi Getirimi",
+        "Metin Analizi",
+        "SIGIR 2025"
+      ],
+      "programs": [
+        "data-and-computer-science"
+      ],
+      "summary": "Bilgi getirimi (IR), nöro-sembolik RAG (NeSy-RAG), diyalog tabanlı doküman keşfi (ClusterChat) ve büyük metin derlemi madenciliği çalışır.",
+      "highlights": [
+        {
+          "period": "SIGIR · ACL BioNLP · NeSy",
+          "title": "DBIS grubunun bilgi getirimi + RAG dönüşümü",
+          "detail": "Klasik metin/veri tabanı getirimi uzmanlığını RAG, dinamik k seçimi ve açıklanabilir nöro-sembolik soru yanıtlama sistemlerine taşıdı."
+        }
+      ],
+      "recentWork": [
+        "NeSy 2026: 'NeSy-RAG: Neuro-Symbolic RAG for Explainable Question Answering'",
+        "SIGIR 2025 & ACL BioNLP 2025: 'ClusterChat' ve 'Query-dependent-k for RAG'"
+      ],
+      "mailHook": "Doğrudan 'NeSy-RAG' ve query-dependent-k RAG çalışmalarını referans alıp Madlen çoklu-LLM + RAG deneyiminden yaz.",
+      "links": [
+        {
+          "label": "DBLP Profili",
+          "url": "https://dblp.uni-trier.de/pid/g/MichaelGertz.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DBLP",
+          "url": "https://dblp.uni-trier.de/pid/g/MichaelGertz.html"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

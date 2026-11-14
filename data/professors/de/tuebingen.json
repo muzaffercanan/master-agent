@@ -1,0 +1,305 @@
+{
+  "uni": "tuebingen",
+  "verifiedAt": "2026-11-14",
+  "note": "University of Tübingen Machine Learning Mükemmeliyet Kümesi, Tübingen AI Center ve MPI-IS ortak ekolojisi. Zeynep Akata (TUM) ve Seong Joon Oh (KAIST) ayrıldığı için hariç tutuldu.",
+  "professors": [
+    {
+      "id": "andreas-geiger",
+      "name": "Andreas Geiger",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Department of Computer Science · Tübingen AI Center",
+      "lab": "Autonomous Vision Group (AVG)",
+      "email": "a.geiger@uni-tuebingen.de",
+      "fields": [
+        "ai",
+        "robo",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "rl-agents"
+      ],
+      "keywords": [
+        "3B/4B Görü",
+        "Dünya Modelleri",
+        "Otonom Sürüş",
+        "ERC Consolidator 2025"
+      ],
+      "programs": [
+        "machine-learning"
+      ],
+      "summary": "Nöral 3B yeniden yapılandırma, üretken sürüş dünya modelleri (Vista) ve dinamik sahne simülasyonu üzerine dünyanın önde gelen gruplarından birini yönetir.",
+      "highlights": [
+        {
+          "period": "ERC Starting · ERC Consolidator 2025",
+          "title": "Çift ERC Hibesi: LEGO-3D ve CASIDO (2026–2031)",
+          "detail": "KITTI veri setinin kurucularından olan Geiger, ERC Starting sonrası 2025 yılında CASIDO için ERC Consolidator Grant kazandı."
+        },
+        {
+          "period": "ICLR · NeurIPS · ICCV",
+          "title": "Dünya modelleri ve nöral 3B/4B sahne üretimi",
+          "detail": "WildFusion (ICLR 2024), Vista (NeurIPS 2024), Easi3R (ICCV 2025) ve ReSim (NeurIPS 2025) ile üst üste en üst kademe kabul aldı."
+        }
+      ],
+      "recentWork": [
+        "ICCV 2025 & NeurIPS 2025: 'Easi3R' ve 'ReSim' dinamik 3B sahne/simülasyon çalışmaları",
+        "ICLR 2024 & NeurIPS 2024: 'WildFusion' ve 'Vista' genel sürüş dünya modeli"
+      ],
+      "mailHook": "Görsel omurgalar (ViT/ConvMixer) ve zamansal tahmin deneyimini AVG'nin dinamik dünya modelleri/temsil öğrenme hattına bağla.",
+      "links": [
+        {
+          "label": "Kişisel & AVG Portal (cvlibs)",
+          "url": "https://www.cvlibs.net/"
+        },
+        {
+          "label": "Tübingen AI Center",
+          "url": "https://tuebingen.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "cvlibs.net",
+          "url": "https://www.cvlibs.net/"
+        },
+        {
+          "label": "Tübingen AI Center",
+          "url": "https://tuebingen.ai/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "matthias-bethge",
+      "name": "Matthias Bethge",
+      "title": "Prof. Dr.",
+      "department": "Department of Physics / Computer Science · Tübingen AI Center",
+      "lab": "Computational Neuroscience & Machine Learning (Bethge Lab)",
+      "email": "matthias.bethge@uni-tuebingen.de",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Çok Kipli Genelleme",
+        "Neural Style Transfer",
+        "Tübingen AI Direktörü",
+        "Model Birleştirme"
+      ],
+      "programs": [
+        "machine-learning"
+      ],
+      "summary": "Derin ağlarda algısal sağlamlık, biyolojik ve yapay görsel temsiller, çok kipli veri ölçekleme ve model birleştirme (model merging) üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Tübingen AI Center Direktörü",
+          "title": "Tübingen AI Center Kurucu Direktörlüğü & Neural Style Transfer",
+          "detail": "Derin nöral stil transferi (Gatys/Ecker/Bethge) çalışmasının yazarlarındandır ve Tübingen AI Center'ın eş direktörüdür."
+        }
+      ],
+      "recentWork": [
+        "CVPR 2025: Model birleştirme (Z. Akata ortaklı)",
+        "ICLR 2024 & NeurIPS 2024: CLIP üretken modelleme ve çok kipli veri ölçekleme yasaları"
+      ],
+      "mailHook": "Çok kipli görsel-metin modellerinde sağlam temsil öğrenme eksenini bitirme projendeki ViT+FinBERT birleşimine referansla yaz.",
+      "links": [
+        {
+          "label": "Bethge Lab",
+          "url": "https://bethgelab.org/"
+        },
+        {
+          "label": "Tübingen AI Center",
+          "url": "https://tuebingen.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bethge Lab",
+          "url": "https://bethgelab.org/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "philipp-hennig",
+      "name": "Philipp Hennig",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science · Tübingen AI Center",
+      "lab": "Methods of Machine Learning",
+      "email": "philipp.hennig@uni-tuebingen.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Olasılıksal Sayısal Yöntemler",
+        "Bayesçi Öğrenme",
+        "ERC Consolidator 2024",
+        "AlgoPerf"
+      ],
+      "programs": [
+        "machine-learning"
+      ],
+      "summary": "Olasılıksal sayısal yöntemler (Probabilistic Numerics), büyük derin ağlar için ölçeklenebilir Bayesçi çıkarım ve optimizasyon algoritması kıyaslamaları çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting · Consolidator 2024",
+          "title": "Çift ERC Hibesi: PANAMA ve ANUBIS (2024)",
+          "detail": "Tübingen AI Center eş direktörü olarak PANAMA ve ANUBIS projeleriyle iki kez ERC hibesi kazandı."
+        }
+      ],
+      "recentWork": [
+        "ICLR 2025: AlgoPerf eğitim algoritması kıyaslaması",
+        "NeurIPS 2025: Derin ağlarda yaklaşık Gaussçu çıkarım yöntemleri"
+      ],
+      "mailHook": "Finansal ve zaman serisi öğrenmesinde belirsizlik ölçümü ile optimizer kıyaslama disiplinini AlgoPerf / ANUBIS eksenine bağla.",
+      "links": [
+        {
+          "label": "Tübingen AI Center",
+          "url": "https://tuebingen.ai/"
+        },
+        {
+          "label": "University of Tübingen",
+          "url": "https://uni-tuebingen.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tübingen AI Center",
+          "url": "https://tuebingen.ai/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "matthias-hein",
+      "name": "Matthias Hein",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Machine Learning Group (Bosch Endowed Chair)",
+      "email": "matthias.hein@uni-tuebingen.de",
+      "fields": [
+        "ai",
+        "sec"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "vision"
+      ],
+      "keywords": [
+        "Sağlam AI",
+        "LLM Unlearning",
+        "VLM Halüsinasyonları",
+        "MSc ML Koordinatörü"
+      ],
+      "programs": [
+        "machine-learning"
+      ],
+      "summary": "Dayanıklı (robust) makine öğrenmesi, LLM/VLM'lerde kalıcı unutma (unlearning), bilgisayar-kullanımı güvenliği ve halüsinasyon azaltımı çalışır.",
+      "highlights": [
+        {
+          "period": "Bosch Chair · MSc ML Koordinatörü",
+          "title": "MSc Machine Learning Program Koordinatörü ve Bosch Kürsüsü",
+          "detail": "Programın doğrudan akademik koordinatörü olup çekişmeli sağlamlık ve VLM/LLM güvenliği literatüründe belirleyici yayınlar üretir."
+        }
+      ],
+      "recentWork": [
+        "NeurIPS 2026 / CVPR 2026 / COLM 2026: 'Unlearning That Lasts' ve 'Preference Redirection via Attention Concentration' ile VLM halüsinasyon çalışmaları"
+      ],
+      "mailHook": "Program koordinatörü olarak Madlen'de gördüğün LLM güvenilirliği ve halüsinasyon/ajan güvenliği meselelerini 2026 COLM/CVPR/NeurIPS hattına bağla.",
+      "supervisionNote": "MSc Machine Learning program koordinatörüdür.",
+      "links": [
+        {
+          "label": "University of Tübingen",
+          "url": "https://uni-tuebingen.de/"
+        },
+        {
+          "label": "Tübingen AI Center",
+          "url": "https://tuebingen.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "University of Tübingen",
+          "url": "https://uni-tuebingen.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bernhard-schoelkopf",
+      "name": "Bernhard Schölkopf",
+      "title": "Prof. Dr.",
+      "department": "MPI for Intelligent Systems · University of Tübingen (Honorary Prof.)",
+      "lab": "Empirical Inference Department · ELLIS Institute Tübingen",
+      "email": "bernhard.schoelkopf@tuebingen.mpg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Nedensel Temsil Öğrenme",
+        "Çekirdek Yöntemleri",
+        "Dünya Modelleri",
+        "ELLIS Kurucusu"
+      ],
+      "programs": [
+        "machine-learning"
+      ],
+      "summary": "Çekirdek yöntemleri (SVM/kernel) ve nedensel makine öğrenmesinin (causal representation learning) dünyadaki en önde gelen kurucularındandır.",
+      "highlights": [
+        {
+          "period": "Leibniz · Körber · ELLIS",
+          "title": "DFG Leibniz Ödülü, Körber Bilim Ödülü ve ELLIS Kurucu Liderliği",
+          "detail": "MPI-IS Empirical Inference departman direktörü ve Tübingen Fahri Profesörüdür; nedensel dünya modelleri üzerine çalışır."
+        }
+      ],
+      "recentWork": [
+        "ICLR 2025 & NeurIPS 2025: Nedensel temsil öğrenmesi, 'SPARTAN' ve karşıt-olgusal çıkış (counterfactual emergence) çalışmaları"
+      ],
+      "mailHook": "Finansal ve çok kipli veride korelasyon vs nedensellik ayrımı ilgini belirterek MPI-IS/ELLIS tez veya araştırma asistanlığı olanaklarını sor.",
+      "supervisionNote": "MPI-IS direktörü ve fahri profesördür; yüksek lisans tez danışmanlığı genelde laboratuvar grup liderleri üzerinden yürütülür.",
+      "links": [
+        {
+          "label": "MPI-IS Profile",
+          "url": "https://ei.is.mpg.de/person/bs"
+        },
+        {
+          "label": "ELLIS",
+          "url": "https://ellis.eu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MPI-IS",
+          "url": "https://ei.is.mpg.de/person/bs"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

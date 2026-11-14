@@ -1,0 +1,345 @@
+{
+  "uni": "fau",
+  "verifiedAt": "2026-11-14",
+  "note": "FAU Erlangen-Nürnberg Veri Bilimi ve Yapay Zekâ çekirdek kadrosu. Björn Eskofier 2025 sonunda LMU'ya, Goran Glavaš ise Würzburg'a geçtiği için hariç tutuldu.",
+  "professors": [
+    {
+      "id": "andreas-maier",
+      "name": "Andreas Maier",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Department of Computer Science",
+      "lab": "Pattern Recognition Lab (LME)",
+      "email": "andreas.maier@fau.de",
+      "fields": [
+        "ai",
+        "bio",
+        "data"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "Örüntü Tanıma",
+        "Bilinen Operatör Öğrenmesi",
+        "Tıbbi Görüntüleme",
+        "Difüzyon Modelleri"
+      ],
+      "programs": [
+        "artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "Fizik/matematiksel operatörleri derin ağlara gömen 'Known Operator Learning', tıbbi görüntü yeniden yapılandırma ve difüzyon modelleri çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Synergy · MICCAI",
+          "title": "FAU Pattern Recognition Lab Liderliği ve hibrit ML",
+          "detail": "Sinyal işleme, tomografi ve derin öğrenme mimarilerini birleştiren bilinen operatör öğrenmesi yaklaşımıyla tanınır."
+        }
+      ],
+      "recentWork": [
+        "IEEE ISBI 2026 / arXiv:2601.16060: 'ProGiDiff' (V. Belagiannis ortaklı)"
+      ],
+      "mailHook": "Görüntü tabanlı derin mimariler ve yapısal/indüktif ön-bilgi ekleme fikrini 'ProGiDiff' hattıyla eşleştirerek yaz.",
+      "links": [
+        {
+          "label": "Pattern Recognition Lab (LME)",
+          "url": "https://lme.tf.fau.de"
+        },
+        {
+          "label": "arXiv:2601.16060",
+          "url": "https://arxiv.org/abs/2601.16060"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAU LME",
+          "url": "https://lme.tf.fau.de"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "vasileios-belagiannis",
+      "name": "Vasileios Belagiannis",
+      "title": "Prof. Dr.",
+      "department": "Department of Electrical, Electronic and Communication Engineering / AI",
+      "lab": "Chair of Multimedia Communications and Signal Processing (LMS)",
+      "email": "vasileios.belagiannis@fau.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "Belirsizlik Ölçümü",
+        "Üretken Modeller",
+        "Görsel Temsil",
+        "Otonom Algılama"
+      ],
+      "programs": [
+        "artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "Bilgisayarlı görüde belirsizlik kestirimi, kendi kendine gözetimli öğrenme (self-supervised), bilgi damıtma ve üretken difüzyon modelleri çalışır.",
+      "highlights": [
+        {
+          "period": "DFG · Endüstri Projeleri",
+          "title": "Görsel algıda belirsizlik ve hafif modeller",
+          "detail": "Ulm sonrası FAU'da multimedya sinyal işleme ve görsel makine öğrenmesi kürsüsünü yönetir."
+        }
+      ],
+      "recentWork": [
+        "2026 (arXiv:2601.16060 / ISBI 2026): 'ProGiDiff' üretken model çalışması",
+        "2024–2026: Öz-denetimli görsel temsil öğrenme ve belirsizlik tahmini"
+      ],
+      "mailHook": "ConvMixer ve ViT temsilleriyle belirsizlik/dağılım dışı genelleme denemelerini LMS laboratuvarının görsel algı projelerine bağla.",
+      "links": [
+        {
+          "label": "LMS FAU Lab",
+          "url": "https://www.lms.tf.fau.eu"
+        },
+        {
+          "label": "arXiv:2601.16060",
+          "url": "https://arxiv.org/abs/2601.16060"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAU LMS",
+          "url": "https://www.lms.tf.fau.eu"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bernhard-egger",
+      "name": "Bernhard Egger",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Cognitive Computer Vision (adidas Endowed Chair)",
+      "email": "bernhard.egger@fau.de",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "3B Morfable Modeller",
+        "Gaussian Splatting",
+        "Çok Kipli Klinik NLP",
+        "TPAMI"
+      ],
+      "programs": [
+        "artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "3B yüz/nesne şekil modelleri, nöral renk/ışık temsilleri, tek görüntüden 3B sahne çıkarımı ve çok kipli (yüz+LLM) klinik tespit çalışır.",
+      "highlights": [
+        {
+          "period": "MIT Postdoc · adidas Chair",
+          "title": "MIT CBMM sonrası FAU Cognitive Computer Vision Kürsüsü",
+          "detail": "Tersine grafik (analysis-by-synthesis) ve çok kipli bilişsel görü alanında TPAMI/ACL/3DV yayınları üretir."
+        }
+      ],
+      "recentWork": [
+        "IEEE TPAMI 2026: 'RENI++: A Rotation-Equivariant, Scale-Invariant, Natural Illumination Prior'",
+        "2026 (ACL Anthology / CGF): 'Cross-Corpus Depression Detection' ve 'Multi-Spectral Gaussian Splatting'"
+      ],
+      "mailHook": "Hem görüntü hem LLM birleştiren bitirme/staj hattını hocanın multimodal depresyon tespiti (LLM+yüz) ve 3DV çalışmalarına bağla.",
+      "links": [
+        {
+          "label": "FAU Engineering",
+          "url": "https://www.tf.fau.eu/"
+        },
+        {
+          "label": "FAU Ana Sayfa",
+          "url": "https://www.fau.eu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAU",
+          "url": "https://www.fau.eu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "christian-riess",
+      "name": "Christian Riess",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Multimedia Security / IT Security Infrastructures",
+      "email": "christian.riess@fau.de",
+      "fields": [
+        "ai",
+        "sec"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Medya Adli Bilişimi",
+        "Sentetik Görüntü Tespiti",
+        "OOD Tanıma"
+      ],
+      "programs": [
+        "artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "Yapay zekâ üretimi görsellerin tespiti, görsel adli bilişim (image forensics) ve dağılım dışı (OOD) sentetik medya analizi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "SPRIN-D 2024–2026",
+          "title": "SPRIN-D destekli derin sahtecilik (deepfake) doğrulama projeleri",
+          "detail": "Alman Federal Yıkıcı İnovasyon Ajansı SPRIN-D destekli AI üretimi görsel doğrulama çalışmalarını yürütür."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: 'Reliable Out-of-Distribution Recognition of Synthetic Images' ve copy-move görüntü sahteciliği derlemesi"
+      ],
+      "mailHook": "Görsel sınıflandırıcıların dağılım dışı (OOD) dayanıklılığına yönelik ilgini sentetik medya tespiti eksenine bağla.",
+      "links": [
+        {
+          "label": "FAU",
+          "url": "https://www.fau.eu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAU",
+          "url": "https://www.fau.eu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "marc-stamminger",
+      "name": "Marc Stamminger",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Visual Computing / Chair of CS 9",
+      "email": "marc.stamminger@fau.de",
+      "fields": [
+        "ai",
+        "game",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal"
+      ],
+      "keywords": [
+        "3B Gaussian Splatting",
+        "Nöral Nokta Bulutu",
+        "TOG",
+        "ECCV"
+      ],
+      "programs": [
+        "artificial-intelligence",
+        "data-science"
+      ],
+      "summary": "Büyük ölçekli nöral görüş sentezi (NePOs), foveated Gaussian splatting ve gerçek zamanlı hacimsel 3B yeniden yapılandırma çalışır.",
+      "highlights": [
+        {
+          "period": "Eurographics Fellow · TOG",
+          "title": "Visual Computing kürsüsü ve yüksek etkili grafik-görü yayınları",
+          "detail": "ACM TOG, Computer Graphics Forum ve ECCV'de gerçek zamanlı nöral rendering standartlarını ilerleten gruba liderlik eder."
+        }
+      ],
+      "recentWork": [
+        "ECCV 2026: 'Fus3D: Decoding Consolidated 3D Geometry from Feed-Forward Geometry Transformer Latents'",
+        "ACM TOG 2026: 'MAROON' ve VR-Splatting / NePOs çalışmaları"
+      ],
+      "mailHook": "Transformer latent temsilleriyle 3B geometri çözümleme (Fus3D) ilgini ViT temsil deneyiminle birleştir.",
+      "links": [
+        {
+          "label": "FAU Engineering",
+          "url": "https://www.tf.fau.eu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAU Engineering",
+          "url": "https://www.tf.fau.eu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "michael-kohlhase",
+      "name": "Michael Kohlhase",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Knowledge Representation and Processing (KWARC)",
+      "email": "michael.kohlhase@fau.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "Nöro-Sembolik AI",
+        "Flexiformal Bilgi",
+        "Matematiksel Bilgi Yönetimi",
+        "Anlamsal Dokümanlar"
+      ],
+      "programs": [
+        "artificial-intelligence",
+        "data-science",
+        "international-information-systems"
+      ],
+      "summary": "Matematiksel ve teknik belgelerin biçimsel-anlamsal temsili (OMDoc/MMT), nöro-sembolik akıl yürütme ve sağlam argümantasyon makineleri çalışır.",
+      "highlights": [
+        {
+          "period": "CICM · DFG",
+          "title": "KWARC Grubu ve Matematiksel Bilgi İşleme öncülüğü",
+          "detail": "Biçimsel mantık, dil işleme ve argümantasyon sistemlerini birleştiren KWARC laboratuvarını kurup yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "CICM 2026: 'Towards a Flexiformal Legal Domain Model' ve GF tabanlı AST dönüşümleri"
+      ],
+      "mailHook": "LLM ajanlarının yapısal doğruluk/mantıksal tutarlılık sınırları üzerinden KWARC'ın sembolik+anlamsal doküman hattına yaz.",
+      "links": [
+        {
+          "label": "KWARC Lab",
+          "url": "https://kwarc.info/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KWARC",
+          "url": "https://kwarc.info/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

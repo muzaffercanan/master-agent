@@ -1,0 +1,270 @@
+{
+  "uni": "passau",
+  "verifiedAt": "2026-11-14",
+  "note": "University of Passau FIM (Faculty of Computer Science and Mathematics) Veri Bilimi, AI Mühendisliği ve NLP grupları.",
+  "professors": [
+    {
+      "id": "michael-granitzer",
+      "name": "Michael Granitzer",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science and Mathematics (FIM)",
+      "lab": "Chair of Data Science",
+      "email": "michael.granitzer@uni-passau.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Açık Web İndeksi",
+        "Çoklu Ajan LLM",
+        "Bilgi Getirimi",
+        "OpenWebSearch"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Büyük ölçekli web bilgi getirimi (SINIR/OpenWebSearch.eu), açıklanabilir öneri sistemleri ve çoklu-ajan LLM sosyal davranış dinamikleri çalışır.",
+      "highlights": [
+        {
+          "period": "Horizon Europe · DFG SINIR",
+          "title": "OpenWebSearch.eu ve DFG SINIR koordinasyonu",
+          "detail": "Avrupa çapında açık web arama ve bilgi getirimi altyapısı kurma girişimlerinin çekirdek koordinatörlerindendir."
+        }
+      ],
+      "recentWork": [
+        "2026: Çoklu ajan AI sosyal davranışı üzerine 'Moltbook' çalışması (J. Mitrović ortaklı)",
+        "DFG SINIR kapsamında nöral bilgi getirimi ve RAG kıyaslamaları"
+      ],
+      "mailHook": "Madlen'de kurduğun çoklu-LLM ajan değerlendirme/orkestrasyon mimarisini hocanın 2026 'Moltbook' çoklu ajan çalışmasına bağlayarak yaz.",
+      "links": [
+        {
+          "label": "Data Science Chair",
+          "url": "https://www.fim.uni-passau.de/data-science/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Passau FIM",
+          "url": "https://www.fim.uni-passau.de/data-science/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "steffen-herbold",
+      "name": "Steffen Herbold",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science and Mathematics (FIM)",
+      "lab": "Chair of AI Engineering",
+      "email": "steffen.herbold@uni-passau.de",
+      "fields": [
+        "ai",
+        "swe"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl",
+        "systems-ai"
+      ],
+      "keywords": [
+        "AI Engineering",
+        "LLM Kod & Test",
+        "Temsil Öğrenme (ICLR)",
+        "TMLR"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Yapay zekâ mühendisliği, LLM'lerde ezberleme vs genelleme analizi, kod/mutasyon testi kıyaslamaları ve sinir ağlarında yanlılık/özellik öğrenimi çalışır.",
+      "highlights": [
+        {
+          "period": "ICSE · ICLR · TMLR",
+          "title": "AI Engineering ve empirik LLM mühendisliği",
+          "detail": "Hem ICSE/EMSE hem de ICLR/ACL/TMLR hatlarında ML sistem testi ve LLM genelleme analizi yayınları üretir."
+        }
+      ],
+      "recentWork": [
+        "ICLR 2026: 'GRADIEND: Feature Learning within Neural Networks Exemplified through Biases'",
+        "ACL 2026 / EMSE 2026: 'CDBench' LLM mutasyon testi ve dil modellerinde ezberleme analizleri"
+      ],
+      "mailHook": "Eurtifact üretim backend/K8s geçmişini ve Madlen LLM değerlendirme testlerini doğrudan AI Engineering kürsüsünün CDBench hattına bağla.",
+      "links": [
+        {
+          "label": "AI Engineering Chair",
+          "url": "https://www.fim.uni-passau.de/ai-engineering"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Passau AI Engineering",
+          "url": "https://www.fim.uni-passau.de/ai-engineering"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "florian-lemmerich",
+      "name": "Florian Lemmerich",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science and Mathematics (FIM)",
+      "lab": "Chair of Applied Machine Learning",
+      "email": "florian.lemmerich@uni-passau.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "ml-dl",
+        "data-ir",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Temsil Benzerliği (ReSi)",
+        "Alt Grup Keşfi",
+        "Uygulamalı ML",
+        "bidt AI-PROP"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Sinir ağlarında temsilsel benzerlik (ReSi), örüntü/alt grup madenciliği ve dijital platformlarda/verilerde insan-AI etkileşimi çalışır.",
+      "highlights": [
+        {
+          "period": "2025–2028 · bidt",
+          "title": "bidt 'AI-PROP' (2025–2028) hibesi ve ReSi kıyaslaması",
+          "detail": "Bavyera Dijital Dönüşüm Araştırma Enstitüsü (bidt) destekli projesiyle ve ICLR/NeurIPS ReSi çalışmasıyla öne çıkar."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: Temsil benzerliği (ReSi) kıyaslama ve AI-PROP insan-makine ayrımı araştırmaları"
+      ],
+      "mailHook": "Bitirme projesindeki ViT vs ConvMixer vs MLP-Mixer katman davranışlarını karşılaştırma deneyimini ReSi temsil benzerliği ölçütlerine bağla.",
+      "links": [
+        {
+          "label": "Passau FIM",
+          "url": "https://www.fim.uni-passau.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Passau FIM",
+          "url": "https://www.fim.uni-passau.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "jelena-mitrovic",
+      "name": "Jelena Mitrović",
+      "title": "Dr.",
+      "department": "Faculty of Computer Science and Mathematics (FIM)",
+      "lab": "CAROLL BMBF AI Junior Research Group",
+      "email": "jelena.mitrovic@uni-passau.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "HateBERT",
+        "Söylem & Retorik NLP",
+        "Çoklu Ajan Davranışı"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "BMBF destekli CAROLL grubunun lideri olarak nefret söylemi tespiti (HateBERT), söylem analizi ve otonom LLM ajan toplulukları üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "BMBF AI Group",
+          "title": "CAROLL BMBF Genç Araştırma Grubu ve HateBERT",
+          "detail": "Alman Federal Eğitim ve Araştırma Bakanlığı destekli bağımsız AI grubunun başında çok yüksek atıflı HateBERT çalışmasına imza attı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Moltbook' LLM ajanlarının sosyal etkileşim dinamikleri (M. Granitzer ortaklı)"
+      ],
+      "mailHook": "Çoklu-LLM ajan değerlendirmesi ve Türkçe/çok dilli NLP geçmişini CAROLL grubunun ajanik NLP hattına bağla.",
+      "links": [
+        {
+          "label": "Passau Data Science",
+          "url": "https://www.fim.uni-passau.de/data-science/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Passau FIM",
+          "url": "https://www.fim.uni-passau.de/data-science/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefanie-scherzinger",
+      "name": "Stefanie Scherzinger",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science and Mathematics (FIM)",
+      "lab": "Chair of Scalable Database Systems",
+      "email": "stefanie.scherzinger@uni-passau.de",
+      "fields": [
+        "data",
+        "swe"
+      ],
+      "topics": [
+        "data-ir",
+        "systems-ai"
+      ],
+      "keywords": [
+        "NoSQL Şema Evrimi",
+        "Veri Mühendisliği",
+        "Ölçeklenebilir DB"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Ölçeklenebilir veri tabanları, şemasız veri modellerinde şema evrimi ve büyük veri boru hatlarında mühendislik güvenilirliği çalışır.",
+      "highlights": [
+        {
+          "period": "VLDB · SIGMOD",
+          "title": "NoSQL şema yönetimi ve tekrarlanabilir veri mühendisliği",
+          "detail": "Veri mühendisliği altyapılarının sağlamlığı ve veritabanı sistemleri alanında güçlü yayın siciline sahiptir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Yarı yapısal/NoSQL veri modellerinde şema evrimi ve veri mühendisliği analizleri"
+      ],
+      "mailHook": "Eurtifact'taki üretim veri tabanı/Kubernetes servis mimarisi deneyimini veri mühendisliği tez konularıyla ilişkilendir.",
+      "links": [
+        {
+          "label": "Passau FIM",
+          "url": "https://www.fim.uni-passau.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Passau FIM",
+          "url": "https://www.fim.uni-passau.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

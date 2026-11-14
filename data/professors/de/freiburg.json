@@ -1,0 +1,287 @@
+{
+  "uni": "freiburg",
+  "verifiedAt": "2026-11-14",
+  "note": "University of Freiburg Enformatik (Computer Science) ve ELLIS Unit Freiburg çekirdek hocaları. Wolfram Burgard (UTN) ve Margret Keuper (Mannheim) ayrıldığı için hariç tutuldu.",
+  "professors": [
+    {
+      "id": "frank-hutter",
+      "name": "Frank Hutter",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science · ELLIS Unit Freiburg",
+      "lab": "Machine Learning Lab",
+      "email": "fh@cs.uni-freiburg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "systems-ai",
+        "theory-stats"
+      ],
+      "keywords": [
+        "TabPFN (Nature 2025)",
+        "AutoML",
+        "Hiperparametre Optimizasyonu",
+        "ELLIS Freiburg"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "AutoML, SMAC/BOHB ve tablo/zaman serisi verisi için temel modeller (TabPFN ailesi) üzerine dünyaca ünlü araştırma grubunu yönetir.",
+      "highlights": [
+        {
+          "period": "Nature 2025 · ERC Starting",
+          "title": "Nature 2025 TabPFN-v2 ve ELLIS Unit Freiburg Direktörlüğü",
+          "detail": "Küçük ve orta ölçekli tablo verilerinde derin öğrenmeyi dönüştüren TabPFN-v2 makalesini 2025'te Nature'da yayımladı."
+        }
+      ],
+      "recentWork": [
+        "Nature 2025: TabPFN-v2 (tablo temel modeli)",
+        "TMLR 2026 & 2026: 'TabPFN-v2 Time Series' ve 'TabPFN-3' ile NeurIPS 2024 'Drift-Resilient TabPFN' / 'TuneTables'"
+      ],
+      "mailHook": "Bitirme ve finansal zaman serisi deneylerini doğrudan TabPFN-v2 Time Series ve Drift-Resilient TabPFN hattına bağlayarak yaz.",
+      "supervisionNote": "PriorLabs girişimi sebebiyle kısmi izin durumu bulunabilir; grup içi ekip üzerinden de tez imkânı sor.",
+      "links": [
+        {
+          "label": "Machine Learning Lab",
+          "url": "https://ml.informatik.uni-freiburg.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Freiburg ML Lab",
+          "url": "https://ml.informatik.uni-freiburg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "thomas-brox",
+      "name": "Thomas Brox",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Computer Vision Group (LMB)",
+      "email": "brox@cs.uni-freiburg.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "U-Net",
+        "Optik Akış",
+        "Vision-Language",
+        "SmallData CRC 1597"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "U-Net ve FlowNet'in doğduğu laboratuvarın yöneticisi olarak yoğun görsel kestirim, veri-verimli CLIP eğitimi (GCPR 2025) ve VLA modelleri çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting · Longuet-Higgins",
+          "title": "U-Net / FlowNet Mimarları ve SmallData CRC 1597",
+          "detail": "Biomedical segmentasyonun standart mimarisi U-Net ve optik akış derin öğrenmesi (FlowNet) ile tarihî atıf etkisine sahiptir."
+        }
+      ],
+      "recentWork": [
+        "GCPR 2025 (arXiv:2505.02746): 'Using Knowledge Graphs to Harvest Datasets for Efficient CLIP Model Training' (H. Bast ortaklı)",
+        "CoRL 2025 WS (arXiv:2507.02190): 'cVLA: Towards Efficient Camera-Space VLAs' (A. Valada ortaklı)"
+      ],
+      "mailHook": "Görsel omurga (ViT/ConvMixer) deneyiminden yola çıkıp veri-verimli CLIP ve çok kipli SmallData projelerine odaklan.",
+      "links": [
+        {
+          "label": "Computer Vision Group (LMB)",
+          "url": "https://lmb.informatik.uni-freiburg.de/"
+        },
+        {
+          "label": "arXiv:2505.02746",
+          "url": "https://arxiv.org/abs/2505.02746"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Freiburg LMB",
+          "url": "https://lmb.informatik.uni-freiburg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "abhinav-valada",
+      "name": "Abhinav Valada",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Robot Learning Lab (W3) · ELLIS Freiburg",
+      "email": "valada@cs.uni-freiburg.de",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "Robotik Algı",
+        "cVLA",
+        "Çok Kipli Öğrenme",
+        "ELLIS"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Otonom robotlarda görsel-dilsel-eylem (VLA) politikaları, çok kipli sahne anlama ve az-örnekli manipülasyon öğrenimi çalışır.",
+      "highlights": [
+        {
+          "period": "ELLIS · IEEE RAS",
+          "title": "Freiburg W3 Robot Learning Lab Lideri",
+          "detail": "Çok kipli görsel algıyı gerçek dünya robotik politikalarına dönüştüren hızlı büyüyen grubun yöneticisidir."
+        }
+      ],
+      "recentWork": [
+        "CoRL 2025 WS (arXiv:2507.02190): 'cVLA: Towards Efficient Camera-Space VLAs' (T. Brox ortaklı)"
+      ],
+      "mailHook": "Görsel dönüştürücü (ViT) ve çok kipli model deneyimini verimli kamera-uzayı VLA mimarilerine bağlayarak yaz.",
+      "links": [
+        {
+          "label": "arXiv:2507.02190 (cVLA)",
+          "url": "https://arxiv.org/abs/2507.02190"
+        },
+        {
+          "label": "Freiburg CS",
+          "url": "https://uni-freiburg.de/tf-cs/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "arXiv:2507.02190",
+          "url": "https://arxiv.org/abs/2507.02190"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "joschka-boedecker",
+      "name": "Joschka Bödecker",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Neurorobotics Lab",
+      "email": "jboedeck@informatik.uni-freiburg.de",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Pekiştirmeli Öğrenme",
+        "Nedensellik & TabPFN",
+        "Nörorobotik"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Derin pekiştirmeli öğrenme, dünya modelleri, örnek-verimli kontrol ve temel modellerin nedensel yapıları kavrama kapasitesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "RL & Nedensellik",
+          "title": "Freiburg Neurorobotics ve Frank Hutter ortak çalışmaları",
+          "detail": "Klasik kontrol-RL çizgisini modern temel modellerin nedensel çıkarım kabiliyetiyle birleştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "EurIPS / NeurIPS WS 2025: 'Does TabPFN Understand Causal Structures?' (F. Hutter ortaklı)"
+      ],
+      "mailHook": "Tablo/zaman serisi karar modellerinde nedensel yapı keşfi ve sıralı RL ilgini belirterek tez imkânlarını sor.",
+      "links": [
+        {
+          "label": "Freiburg CS",
+          "url": "https://uni-freiburg.de/tf-cs/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Freiburg CS",
+          "url": "https://uni-freiburg.de/tf-cs/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "hannah-bast",
+      "name": "Hannah Bast",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Chair of Algorithms and Data Structures",
+      "email": "bast@informatik.uni-freiburg.de",
+      "fields": [
+        "core",
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "Bilgi Getirimi & QA",
+        "Bilgi Grafikleri",
+        "CLIP Veri Hasadı",
+        "QLever"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Dev ölçekli bilgi grafiği sorgu motorları (QLever), anlamsal arama, soru yanıtlama (QA) ve bilgi grafikleriyle çok kipli CLIP eğitimi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "QLever · SmallData CRC 1597",
+          "title": "QLever SPARQL Motoru ve Yüksek Ölçekli IR/QA",
+          "detail": "Milyarlarca üçlüyü milisaniyede sorgulayan açık kaynaklı QLever motoru ve çok kipli veri hasadı projeleriyle bilinir."
+        }
+      ],
+      "recentWork": [
+        "GCPR 2025 (arXiv:2505.02746): 'Using Knowledge Graphs to Harvest Datasets for Efficient CLIP Model Training'",
+        "MICCAI 2026: SmallData bünyesinde 3B BT görüntü-dil ön eğitimi"
+      ],
+      "mailHook": "Büyük bilgi yapıları + RAG + çok kipli ön-eğitim hattında hem algoritmik hem pratik deneyimle katkıda bulunmak istediğini yaz.",
+      "links": [
+        {
+          "label": "Chair of Algorithms (AD)",
+          "url": "https://ad.informatik.uni-freiburg.de/"
+        },
+        {
+          "label": "arXiv:2505.02746",
+          "url": "https://arxiv.org/abs/2505.02746"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Freiburg AD",
+          "url": "https://ad.informatik.uni-freiburg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

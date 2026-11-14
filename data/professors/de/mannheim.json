@@ -1,0 +1,329 @@
+{
+  "uni": "mannheim",
+  "verifiedAt": "2026-11-14",
+  "note": "University of Mannheim Data and Web Science (DWS) Grubu ve Sosyal Veri Bilimi öğretim üyeleri. Margret Keuper Freiburg/MPI-INF hattından Mannheim ML/CV kürsüsüne geçmiştir; Steffen Eger UTN'ye ayrıldığı için hariç tutuldu.",
+  "professors": [
+    {
+      "id": "simone-paolo-ponzetto",
+      "name": "Simone Paolo Ponzetto",
+      "title": "Prof. Dr.",
+      "department": "School of Business Informatics and Mathematics · DWS",
+      "lab": "Natural Language Processing Group",
+      "email": "ponzetto@uni-mannheim.de",
+      "fields": [
+        "ai",
+        "data",
+        "sec"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "LLM Güvenliği",
+        "Jailbreaking",
+        "Anlamsal Ağlar",
+        "Çok Dilli NLP"
+      ],
+      "programs": [
+        "data-science",
+        "business-informatics"
+      ],
+      "summary": "Doğal dil işleme, bilgi tabanı inşası (BabelNet kökeni) ve güncel olarak büyük dil modellerinde güvenlik ile jailbreaking savunmaları üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "DWS NLP · DFG",
+          "title": "Anlamsal ağlardan LLM güvenliğine uzanan DWS NLP Kürsüsü",
+          "detail": "Mannheim DWS içindeki NLP grubunu yöneterek kaynak-bilgi etkileşimi ve LLM dayanıklılığı çalışmaları yürütür."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Büyük dil modellerinde jailbreak analizi, LLM güvenliği ve kaynak tabanlı NLP"
+      ],
+      "mailHook": "Madlen stajındaki LLM yanıt güvenilirliği ve çoklu-model orkestrasyon değerlendirmesini güvenlik ve sağlamlık ekseninde sun.",
+      "links": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "margret-keuper",
+      "name": "Margret Keuper",
+      "title": "Prof. Dr.",
+      "department": "School of Business Informatics and Mathematics · MPI-INF",
+      "lab": "Chair of Machine Learning and Computer Vision",
+      "email": "keuper@uni-mannheim.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Görsel Sağlamlık",
+        "VLM",
+        "Üretken Değerlendirme",
+        "MPI-INF"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Bilgisayarlı görü mimarilerinde derin sağlamlık (adversarial & corruption robustness), üretken model değerlendirmesi ve görüntü-dil modelleri (VLM) çalışır.",
+      "highlights": [
+        {
+          "period": "MPI-INF Eş Bağlantı",
+          "title": "Freiburg/Siegen sonrası Mannheim ML/CV Kürsüsü & MPI-INF",
+          "detail": "Derin görsel ağların dağılım dışı sağlamlığı ve sentetik üretken modellerin analizi konusunda Avrupa'nın öncü araştırmacılarındandır."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: ViT/CNN görsel sağlamlık kıyaslamaları, üretken difüzyon değerlendirmesi ve VLM analizleri"
+      ],
+      "mailHook": "Bitirme projendeki ViT, ConvMixer ve MLP-Mixer görsel mimari kıyaslamalarını doğrudan hocanın görsel sağlamlık ve VLM eksenine bağla.",
+      "links": [
+        {
+          "label": "Mannheim DWS Profesörleri",
+          "url": "https://www.uni-mannheim.de/dws/people/professors/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/people/professors/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "heiko-paulheim",
+      "name": "Heiko Paulheim",
+      "title": "Prof. Dr.",
+      "department": "School of Business Informatics and Mathematics · DWS",
+      "lab": "Chair of Data Science",
+      "email": "paulheim@informatik.uni-mannheim.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "RDF2vec",
+        "Bilgi Grafikleri",
+        "AutoML",
+        "Anlamsal Web"
+      ],
+      "programs": [
+        "data-science",
+        "business-informatics"
+      ],
+      "summary": "Bilgi grafiği gömmeleri (RDF2vec), otomatik bilgi grafiği tamamlama/iyileştirme ve tablo-graf kesişimli AutoML üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "RDF2vec · ESWC/ISWC",
+          "title": "RDF2vec bilgi grafiği temsilleri yaratıcılarından",
+          "detail": "Bilgi grafiği gömmeleri ve bilgi tabanı iyileştirme (KG refinement) literatüründe en çok atıf alan gruplardan birini yönetir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Bilgi grafikleriyle LLM entegrasyonu ve yapılandırılmış bilgi doğrulama çalışmaları"
+      ],
+      "mailHook": "RAG ve bilgi getirimi pratiklerini bilgi grafiği gömme / KG doğrulama çalışmalarıyla birleştirme ilgini paylaş.",
+      "links": [
+        {
+          "label": "Heiko Paulheim Profili",
+          "url": "https://www.uni-mannheim.de/dws/people/professors/prof-dr-heiko-paulheim/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/people/professors/prof-dr-heiko-paulheim/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "rainer-gemulla",
+      "name": "Rainer Gemulla",
+      "title": "Prof. Dr.",
+      "department": "School of Business Informatics and Mathematics · DWS",
+      "lab": "Data Analytics Group",
+      "email": "rgemulla@uni-mannheim.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "ml-dl",
+        "data-ir",
+        "systems-ai"
+      ],
+      "keywords": [
+        "Ölçeklenebilir ML",
+        "Graf Mixup",
+        "Bilgi Grafiği Gömmeleri",
+        "KGEBench"
+      ],
+      "programs": [
+        "data-science",
+        "business-informatics"
+      ],
+      "summary": "Büyük ölçekli dağıtık veri analitiği, bilgi grafiği gömme sistemleri (LibKGE) ve grafiklerde veri büyütme/mixup yöntemleri çalışır.",
+      "highlights": [
+        {
+          "period": "Max Planck / IBM · ICML",
+          "title": "Ölçeklenebilir optimizasyon ve LibKGE kıyaslamaları",
+          "detail": "ICML/VLDB ekseninde büyük ölçekli bilgi grafiği gömme eğitim ve dağıtık ML algoritmalarıyla tanınır."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Graf mixup yöntemleri ve büyük ölçekli graf temsili öğrenimi"
+      ],
+      "mailHook": "Dağıtık sistem/Kubernetes geçmişini büyük ölçekli ML optimizasyonu ve bilgi grafiği eğitimine bağlayarak yaz.",
+      "links": [
+        {
+          "label": "Rainer Gemulla Profili",
+          "url": "https://www.uni-mannheim.de/dws/people/professors/prof-dr-rainer-gemulla/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/people/professors/prof-dr-rainer-gemulla/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "christian-bizer",
+      "name": "Christian Bizer",
+      "title": "Prof. Dr.",
+      "department": "School of Business Informatics and Mathematics · DWS",
+      "lab": "Web-Based Systems Group",
+      "email": "christian.bizer@uni-mannheim.de",
+      "fields": [
+        "data",
+        "is",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "MaDI-Bench",
+        "LLM Veri Entegrasyonu",
+        "Web Data Commons",
+        "DBpedia"
+      ],
+      "programs": [
+        "data-science",
+        "business-informatics"
+      ],
+      "summary": "Web veri entegrasyonu, DBpedia/Linked Data mirası ve büyük dil modeli ajanlarıyla şema/varlık eşleştirme (MaDI-Bench) üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "DBpedia · Web Data Commons",
+          "title": "DBpedia ve Web Data Commons kurucu ortaklarından",
+          "detail": "Açık web verisi ekosistemini kuran öncü isimlerden olup güncel çalışmalarında ajanik LLM'lerle veri entegrasyonunu kıyaslamaktadır."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: 'MaDI-Bench' ve veri entegrasyonu görevlerinde otonom LLM ajanları kıyaslaması"
+      ],
+      "mailHook": "Madlen'de kurduğun LLM ajan kıyaslama pratiklerini doğrudan hocanın 'MaDI-Bench' veri entegrasyonu ajanlarına bağla.",
+      "links": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "florian-keusch",
+      "name": "Florian Keusch",
+      "title": "Prof. Dr.",
+      "department": "School of Social Sciences · MCDS",
+      "lab": "Social Data Science & Methodology",
+      "email": "f.keusch@uni-mannheim.de",
+      "fields": [
+        "data",
+        "is"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "Sosyal Veri Bilimi",
+        "LLM ve Anket/Veri Kalitesi",
+        "MCDS Kurulu"
+      ],
+      "programs": [
+        "social-data-science",
+        "data-science"
+      ],
+      "summary": "Mannheim Center for Data Science (MCDS) kurulunda dijital iz verisi, sentetik yanıtlayıcılar için LLM kullanımı ve ölçüm kalitesi çalışır.",
+      "highlights": [
+        {
+          "period": "MCDS Yönetim · Social Data Science",
+          "title": "Sosyal Veri Bilimi Programı ve Veri Kalitesi Liderliği",
+          "detail": "Dijital davranışsal veriler ile LLM tabanlı sosyal araştırma yöntemlerini birleştiren yüksek lisans hattının merkezindedir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Büyük dil modellerinin sosyal veri bilimi ve dijital ölçüm süreçlerindeki güvenilirliği"
+      ],
+      "mailHook": "Sosyal Veri Bilimi veya Veri Bilimi yüksek lisansında LLM değerlendirme güvenirliği çalışması için ulaş.",
+      "links": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mannheim DWS",
+          "url": "https://www.uni-mannheim.de/dws/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "uni": "th-deggendorf",
+  "verifiedAt": "2026-11-14",
+  "note": "Deggendorf Institute of Technology (THD) Applied AI / Computer Science fakültesi uygulamalı yapay zekâ, istatistik ve MLOps öğretim üyeleri.",
+  "professors": [
+    {
+      "id": "patrick-glauner",
+      "name": "Patrick Glauner",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Applied Computer Science",
+      "lab": "Artificial Intelligence",
+      "email": "patrick.glauner@th-deg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "vision",
+        "systems-ai"
+      ],
+      "keywords": [
+        "Uygulamalı AI",
+        "Üretken AI",
+        "Kuantum Hesaplama",
+        "AI Yönetişimi"
+      ],
+      "programs": [
+        "artificial-intelligence-and-data-science"
+      ],
+      "summary": "Üretken yapay zekâ modelleri, bilgisayarla görü, kuantum hesaplama uygulamaları ve Avrupa AI düzenlemeleri ekseninde uygulamalı araştırma yürütür.",
+      "highlights": [
+        {
+          "period": "2024–2026 · Yayın & Kitap",
+          "title": "Üretken AI teknik temelleri ve IFF Global AI Rekabet Raporu",
+          "detail": "Alman endüstrisi ve sağlık/inşaat alanlarında üretken AI uygulamaları üzerine editoryal kitaplar ve teknik yayınlar kaleme aldı."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: 'Künstliche Intelligenz in der Bau- und Immobilienwirtschaft' ve sağlıkta kuantum/AI dönüşümü kitap bölümleri",
+        "2024: IEEE Transactions on Industrial Cyber-Physical Systems çalışması"
+      ],
+      "mailHook": "Uygulamalı AI ve üretim seviyesinde LLM servisleştirme (Eurtifact + Madlen) geçmişinle tez veya proje asistanlığı sor.",
+      "links": [
+        {
+          "label": "THD Resmi Portal",
+          "url": "https://www.th-deg.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "THD",
+          "url": "https://www.th-deg.de/en"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "robert-hable",
+      "name": "Robert Hable",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Applied Computer Science",
+      "lab": "Artificial Intelligence and Statistics",
+      "email": "robert.hable@th-deg.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "İstatistiksel Öğrenme",
+        "Destek Vektör Makineleri",
+        "Tıbbi ML Tanısı"
+      ],
+      "programs": [
+        "artificial-intelligence-and-data-science"
+      ],
+      "summary": "Matematiksel istatistik, büyük veri uygulamalarında istatistiksel tutarlılık ve tıbbi teşhis için makine öğrenmesi yöntemleri geliştirir.",
+      "highlights": [
+        {
+          "period": "İstatistik & ML",
+          "title": "Destek vektör makineleri teorisi ve uygulamalı tıbbi AI",
+          "detail": "İstatistiksel dayanıklılık teorisinden endüstriyel/tıbbi uygulamalı veri bilimi projelerine köprü kurar."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Uygulamalı AI, istatistiksel model doğrulama ve büyük veri teşhis projeleri"
+      ],
+      "mailHook": "Finansal ve sayısal zaman serisi modellerinde istatistiksel doğrulama titizliğini vurgulayarak proje imkânlarını sor.",
+      "links": [
+        {
+          "label": "Kişisel / Akademik Sayfa",
+          "url": "https://www.statistik-hable.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Statistik Hable",
+          "url": "https://www.statistik-hable.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "karsten-becker",
+      "name": "Karsten Becker",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Applied Computer Science",
+      "lab": "Software Engineering & MLOps",
+      "email": "karsten.becker@th-deg.de",
+      "fields": [
+        "swe",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai",
+        "ml-dl"
+      ],
+      "keywords": [
+        "MLOps",
+        "Üretim AI Boru Hatları",
+        "Yazılım Mühendisliği"
+      ],
+      "programs": [
+        "artificial-intelligence-and-data-science"
+      ],
+      "summary": "Siemens endüstri kökeninden 2024/2025 döneminde TH Deggendorf'a katılarak yazılım mühendisliği ve üretim seviyesinde MLOps hatları öğretir ve araştırır.",
+      "highlights": [
+        {
+          "period": "2024/2025 · Siemens -> THD",
+          "title": "Endüstriyel MLOps deneyiminin akademiye aktarımı",
+          "detail": "Siemens tecrübesini endüstri ortaklı yüksek lisans tezleri ve MLOps müfredatına taşır."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Üretim ölçekli MLOps mimarileri ve endüstriyel yazılım-AI entegrasyonu"
+      ],
+      "mailHook": "Eurtifact'taki Docker/Kubernetes tabanlı backend dağıtım pratiğini ve Madlen LLM değerlendirme hattını doğrudan MLOps eksenine bağla.",
+      "links": [
+        {
+          "label": "THD Resmi Portal",
+          "url": "https://www.th-deg.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "THD",
+          "url": "https://www.th-deg.de/en"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "andreas-berl",
+      "name": "Andreas Berl",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Applied Computer Science (Dean)",
+      "lab": "Distributed Systems & M-AID Coordination",
+      "email": "andreas.berl@th-deg.de",
+      "fields": [
+        "core",
+        "swe",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai"
+      ],
+      "keywords": [
+        "Dağıtık Sistemler",
+        "Bulut Altyapısı",
+        "M-AID Koordinasyonu"
+      ],
+      "programs": [
+        "artificial-intelligence-and-data-science"
+      ],
+      "summary": "Bilgisayar Bilimleri Fakültesi dekanı ve AI & Data Science yüksek lisans programı koordinatörü olarak dağıtık sistemler ve bulut altyapısı çalışır.",
+      "highlights": [
+        {
+          "period": "Dekanlık & Koordinasyon",
+          "title": "M-AID Program Koordinatörü ve Dekan",
+          "detail": "Program müfredatı, endüstri projeleri ve araştırma yönlendirmelerinde kilit akademik muhataptır."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Dağıtık veri işleme altyapıları ve AI sistemleri için bulut mimarileri"
+      ],
+      "mailHook": "Hem M-AID program koordinasyonu hem Kubernetes/dağıtık sistemler altyapı ilgini belirterek tez/hiwi yönlendirmesi sor.",
+      "links": [
+        {
+          "label": "THD Resmi Portal",
+          "url": "https://www.th-deg.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "THD",
+          "url": "https://www.th-deg.de/en"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

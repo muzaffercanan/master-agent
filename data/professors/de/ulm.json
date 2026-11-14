@@ -1,0 +1,270 @@
+{
+  "uni": "ulm",
+  "verifiedAt": "2026-11-14",
+  "note": "Ulm University Matematik-Ekonomi (Finance) ve Yapay Zekâ / Visual Computing bölümleri. Rüdiger Kiesel Duisburg-Essen'e geçtiği için hariç tutuldu.",
+  "professors": [
+    {
+      "id": "mitja-stadje",
+      "name": "Mitja Stadje",
+      "title": "Prof. Dr.",
+      "department": "Institute of Insurance Science / Faculty of Math and Economics",
+      "lab": "Financial and Actuarial Mathematics",
+      "email": "mitja.stadje@uni-ulm.de",
+      "fields": [
+        "fin",
+        "or"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Stokastik Kontrol",
+        "Dinamik Risk Ölçütleri",
+        "Matematiksel Finans",
+        "MOR 2026"
+      ],
+      "programs": [
+        "finance"
+      ],
+      "summary": "Dinamik tutarlı risk ölçütleri, stokastik kontrol, eksik piyasalar ve aktüeryal finansal matematik üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Finance & Stochastics · MOR",
+          "title": "Princeton / Tilburg sonrası Ulm Finansal Matematik Liderliği",
+          "detail": "Stokastik optimizasyon ve finansal risk teorisinde üst düzey uluslararası yayın siciline sahiptir."
+        }
+      ],
+      "recentWork": [
+        "Mathematics of Operations Research 2026 ve Insurance: Mathematics and Economics 2025 yayınları"
+      ],
+      "mailHook": "Finance yüksek lisansı çerçevesinde kantitatif risk ve dinamik portföy/zaman serisi modellerini derinleştirme ilgini yaz.",
+      "links": [
+        {
+          "label": "Faculty MaWi Ulm",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ulm MaWi",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gunter-loeffler",
+      "name": "Gunter Löffler",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Mathematics and Economics",
+      "lab": "Institute of Finance (Director)",
+      "email": "gunter.loeffler@uni-ulm.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Kredi Riski",
+        "Sürdürülebilir Finans",
+        "Empirik Varlık Fiyatlama",
+        "Piyasa Verisi"
+      ],
+      "programs": [
+        "finance"
+      ],
+      "summary": "Kredi riski modellemesi, kredi derecelendirme kuruluşları, yeşil tahvil etki analizleri ve empirik sermaye piyasası araştırmaları yapar.",
+      "highlights": [
+        {
+          "period": "Ulm Institute of Finance Direktörü",
+          "title": "Empirik Finans ve Risk Yönetimi Kürsüsü",
+          "detail": "Ulm Finance yüksek lisans programının kredi ve sermaye piyasaları omurgasını yöneten direktördür."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: S&P Global yeşil derecelendirmeleri ve yeşil tahvil etki raporları üzerine çalışma makaleleri"
+      ],
+      "mailHook": "Bitirme projesindeki ETF fiyat ve haber/metin sinyali birleştirme fikrini empirik sermaye piyasası analitiğine bağlayarak yaz.",
+      "links": [
+        {
+          "label": "Faculty MaWi Ulm",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ulm MaWi",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "timo-ropinski",
+      "name": "Timo Ropinski",
+      "title": "Prof. Dr.",
+      "department": "Institute of Media Informatics",
+      "lab": "Visual Computing Group (VisCom)",
+      "email": "timo.ropinski@uni-ulm.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Visual Computing",
+        "3B Sahne Segmentasyonu",
+        "DFG GRK KEMAI",
+        "ICCV 2025"
+      ],
+      "programs": [
+        "finance"
+      ],
+      "summary": "Görsel hesaplama, 3B öz-denetimli sahne segmentasyonu (CutS3D), difüzyon/süreklilik modelleri (S2D) ve açıklanabilir tıbbi AI (KEMAI) çalışır.",
+      "highlights": [
+        {
+          "period": "DFG GRK KEMAI Sözcüsü (2025–2029)",
+          "title": "KEMAI 2025–2029 Sözcülüğü & Üst Düzey Görü Yayınları",
+          "detail": "Açıklanabilir tıbbi AI doktora okulu KEMAI'nin eş sözcüsü olup ICCV/NeurIPS yayınlarıyla öne çıkar."
+        }
+      ],
+      "recentWork": [
+        "ICCV 2025: 'CutS3D' ve NeurIPS 2026 (arXiv:2512.14440): 'S2D' ile IEEE TVCG 2024 ViT çalışmaları"
+      ],
+      "mailHook": "Görsel/ViT omurga kıyaslama deneyimini KEMAI/VisCom grubunun temsil öğrenmesiyle birleştir; Finance öğrencileri için ortak proje ihtimalini sor.",
+      "supervisionNote": "Medya Enformatik bölümündedir; MSc Finance öğrencileri için seçmeli/çapraz danışmanlık izni sorulmalıdır.",
+      "links": [
+        {
+          "label": "VisCom Lab Ulm",
+          "url": "https://viscom.uni-ulm.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ulm VisCom",
+          "url": "https://viscom.uni-ulm.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "birte-glimm",
+      "name": "Birte Glimm",
+      "title": "Prof. Dr.",
+      "department": "Institute of Artificial Intelligence (Head) · Univ. Vice President",
+      "lab": "Knowledge Representation and Reasoning",
+      "email": "birte.glimm@uni-ulm.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "Akış Akıl Yürütme",
+        "Ontolojiler",
+        "KEMAI Eş Sözcüsü",
+        "ESWC 2025"
+      ],
+      "programs": [
+        "finance"
+      ],
+      "summary": "Anlamsal web, ontoloji akıl yürütme motorları (HermiT mirası), akan veri üzerinde artımlı akıl yürütme ve açıklanabilir AI (KEMAI) çalışır.",
+      "highlights": [
+        {
+          "period": "ESWC 2025 · Temmuz 2026 Rektör Yrd.",
+          "title": "AI Enstitüsü Başkanı, KEMAI Eş Sözcüsü ve Temmuz 2026 Rektör Yrd.",
+          "detail": "ESWC 2025 En İyi Makale adaylığı aldı ve Temmuz 2026'da Ulm Üniversitesi Rektör Yardımcısı seçildi."
+        }
+      ],
+      "recentWork": [
+        "ESWC 2025: 'Delete/Rederive with Marking for Update Streams' (Best Paper adaylığı)"
+      ],
+      "mailHook": "Veri akışlarında gerçek zamanlı tutarlılık ve nöro-sembolik bilgi çıkarımı ekseninde seçmeli/ortak araştırma sorman mantıklı.",
+      "supervisionNote": "AI Enstitüsündedir ve Temmuz 2026 itibarıyla Rektör Yardımcılığı görevi nedeniyle ekip içi danışmanlık teyidi gerekir.",
+      "links": [
+        {
+          "label": "Faculty MaWi Ulm",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ulm MaWi",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "evgeny-spodarev",
+      "name": "Evgeny Spodarev",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Mathematics and Economics",
+      "lab": "Institute of Stochastics (Director)",
+      "email": "evgeny.spodarev@uni-ulm.de",
+      "fields": [
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "theory-stats",
+        "vision"
+      ],
+      "keywords": [
+        "Mekansal İstatistik",
+        "Stokastik Geometri",
+        "Görüntü Analizi",
+        "Bernoulli 2025"
+      ],
+      "programs": [
+        "finance"
+      ],
+      "summary": "Mekansal istatistik, stokastik ve fraktal geometri ile görüntü ve rastgele alan analizi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Stokastik Direktörü",
+          "title": "Ulm Institute of Stochastics Direktörü",
+          "detail": "Rastgele alanlar ve stokastik geometri alanında uluslararası dergilerde süreklilik gösteren bir teorik grup yönetir."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: Bernoulli (2025) ve Stochastic Processes and their Applications (2026) yayınları"
+      ],
+      "mailHook": "İstatistiksel rastgele süreçler ve zaman/mekan verisi modellemesi ilgini vurgulayarak yüksek lisans tez imkânını sor.",
+      "links": [
+        {
+          "label": "Faculty MaWi Ulm",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ulm MaWi",
+          "url": "https://www.uni-ulm.de/en/mawi/mathematics-and-economics/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

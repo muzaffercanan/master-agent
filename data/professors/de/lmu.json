@@ -1,0 +1,341 @@
+{
+  "uni": "lmu",
+  "verifiedAt": "2026-11-14",
+  "note": "LMU Munich Statistics & Data Science, CIS (Hesaplamalı Dilbilim) ve AI in Management birimleri. Björn Eskofier 2025 sonu itibarıyla FAU'dan LMU Klinikum Yapay Zekâ Enstitüsü direktörlüğüne geçmiştir.",
+  "professors": [
+    {
+      "id": "bernd-bischl",
+      "name": "Bernd Bischl",
+      "title": "Prof. Dr.",
+      "department": "Department of Statistics",
+      "lab": "Statistical Learning and Data Science (SLDS) · MCML",
+      "email": "bernd.bischl@stat.uni-muenchen.de",
+      "fields": [
+        "data",
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats",
+        "systems-ai"
+      ],
+      "keywords": [
+        "AutoML",
+        "Hiperparametre Optimizasyonu",
+        "mlr3",
+        "Tablo Verisi ML"
+      ],
+      "programs": [
+        "statistics-and-data-science"
+      ],
+      "summary": "Otomatik makine öğrenmesi (AutoML), hiperparametre optimizasyonu, kıyaslama (OpenML/mlr3) ve yorumlanabilir istatistiksel öğrenme üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "MCML Eş Direktörü · mlr3",
+          "title": "Munich Center for Machine Learning (MCML) Eş Direktörlüğü",
+          "detail": "Almanya'nın ulusal AI mükemmeliyet merkezi MCML'in eş direktörü ve mlr3/OpenML açık kaynak ekosisteminin kurucu isimlerindendir."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: İnteraktif/açıklanabilir AutoML (ixAutoML) ve çok amaçlı hiperparametre optimizasyonu çalışmaları"
+      ],
+      "mailHook": "Madlen ve Eurtifact'taki ölçülebilir LLM/model değerlendirme ve deney kıyaslama disiplinini SLDS AutoML/benchmark hattına bağla.",
+      "links": [
+        {
+          "label": "SLDS Group LMU",
+          "url": "https://www.slds.stat.uni-muenchen.de/"
+        },
+        {
+          "label": "MCML",
+          "url": "https://mcml.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SLDS LMU",
+          "url": "https://www.slds.stat.uni-muenchen.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "barbara-plank",
+      "name": "Barbara Plank",
+      "title": "Prof. Dr.",
+      "department": "Center for Information and Language Processing (CIS)",
+      "lab": "MaiNLP Lab · MCML",
+      "email": "bplank@cis.lmu.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "İnsan Merkezli NLP",
+        "Etiket Varyasyonu",
+        "Düşük Kaynaklı LLM",
+        "MaiNLP"
+      ],
+      "programs": [
+        "statistics-and-data-science"
+      ],
+      "summary": "İnsan merkezli doğal dil işleme, etiketleyici belirsizliği/varyasyonu (human label variation), çok dillilik ve dil modellerinde verimli uyarlama çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Consolidator · DIALECT",
+          "title": "ERC Consolidator Grant 'DIALECT' ve Alexander von Humboldt bağlantısı",
+          "detail": "İnsan merkezli NLP ve diyalekt/varyasyon odaklı dil modelleri araştırmaları için ERC Consolidator hibesi aldı."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: İnsan etiket varyasyonu altında kalibrasyon, çok dilli LLM değerlendirmesi ve tercih hizalama"
+      ],
+      "mailHook": "Madlen stajındaki LLM değerlendirme rubrikleri ve insan/otomatik hakem tutarsızlıkları gözlemini hocanın human label variation eksenine bağlayarak yaz.",
+      "supervisionNote": "CIS kadrosundadır; Statistics & Data Science öğrencileri ortak danışmanlık/seçmeli ders üzerinden çalışabilir.",
+      "links": [
+        {
+          "label": "MaiNLP Lab",
+          "url": "https://mainlp.github.io"
+        },
+        {
+          "label": "LMU CIS",
+          "url": "https://www.cis.uni-muenchen.de"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MaiNLP Lab",
+          "url": "https://mainlp.github.io"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "hinrich-schuetze",
+      "name": "Hinrich Schütze",
+      "title": "Prof. Dr.",
+      "department": "Center for Information and Language Processing (CIS)",
+      "lab": "CIS Computational Linguistics",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir",
+        "multimodal"
+      ],
+      "keywords": [
+        "Çok Dilli LLM",
+        "Bilgi Getirimi",
+        "Temsil Öğrenme",
+        "NLP Tarihi"
+      ],
+      "programs": [
+        "statistics-and-data-science"
+      ],
+      "summary": "Bilgi getirimi (IR), çok dilli dil modelleri, alt-kelime/tokenizasyon temsilleri ve nefret söylemiyle mücadele odaklı NLP çalışır.",
+      "highlights": [
+        {
+          "period": "ACL Test of Time · ERC PoC",
+          "title": "ACL Test of Time Ödülü ve ERC Proof of Concept 'Respond2Hate'",
+          "detail": "'Introduction to Information Retrieval' kitabının yazarıdır ve temsil öğrenme/IR alanında ACL Test of Time ödülü ile ERC PoC hibesi almıştır."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: Respond2Hate projesi, çok dilli LLM tokenizasyonu ve RAG/IR eksenli çalışmalar"
+      ],
+      "mailHook": "Finansal ve Türkçe RAG iş akışlarındaki bilgi getirimi/yeniden sıralama (reranking) tecrübeni referans vererek iletişim kur.",
+      "emailNote": "Resmi sayfada yalnızca kişisel hotmail adresi paylaşıldığından CIS resmi iletişim rehberinden güncel adresi doğrulayarak yaz.",
+      "supervisionNote": "CIS birimindedir; Statistics & Data Science yüksek lisans tezlerinde ortak danışmanlık teyidi gerekir.",
+      "links": [
+        {
+          "label": "LMU CIS",
+          "url": "https://www.cis.uni-muenchen.de"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LMU CIS",
+          "url": "https://www.cis.uni-muenchen.de"
+        }
+      ],
+      "status": "tahmin",
+      "unverified": [
+        "Kurumsal @cis.lmu.de e-posta adresi"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefan-feuerriegel",
+      "name": "Stefan Feuerriegel",
+      "title": "Prof. Dr.",
+      "department": "LMU Munich School of Management · Statistics",
+      "lab": "Institute of AI in Management · MCML",
+      "email": "feuerriegel@lmu.de",
+      "fields": [
+        "ai",
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl",
+        "fin-ml"
+      ],
+      "keywords": [
+        "Nedensel ML",
+        "Yönetimde AI",
+        "Dezenformasyon",
+        "Ajanik Sistemler"
+      ],
+      "programs": [
+        "statistics-and-data-science"
+      ],
+      "summary": "Nedensel makine öğrenmesi (causal ML), karar destek algoritmaları, dezenformasyon tespiti ve otonom ajanik araştırma sistemleri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "SNSF Eccellenza · MCML",
+          "title": "ETH Zürich sonrası LMU AI in Management Enstitüsü Kurucu Liderliği",
+          "detail": "SNSF Eccellenza bursu sonrası LMU'da işletme, istatistik ve AI kesişimini yöneten ana enstitüyü kurdu."
+        }
+      ],
+      "recentWork": [
+        "Scientific Reports 2026: 'Causal machine learning reveals heterogeneous effects of loss versus gain framing on retirement savings'",
+        "2026: 'AUTOSYNTHESIS: An agentic system for automated meta-analysis' ve grup yanlılığı azaltma"
+      ],
+      "mailHook": "Finansal karar alma + nedensel ML + ajanik LLM değerlendirme ilgini AUTOSYNTHESIS çalışmasına bağlayarak yaz.",
+      "emailNote": "Enstitü iletişim adresi ai@bwl.lmu.de olarak da geçmektedir.",
+      "links": [
+        {
+          "label": "AI in Management LMU",
+          "url": "https://www.som.lmu.de/ai/en/index.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LMU AI in Management",
+          "url": "https://www.som.lmu.de/ai/en/index.html"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "goeran-kauermann",
+      "name": "Göran Kauermann",
+      "title": "Prof. Dr.",
+      "department": "Department of Statistics",
+      "lab": "Chair of Applied Statistics · Elite MSc Data Science",
+      "email": "goeran.kauermann@stat.uni-muenchen.de",
+      "fields": [
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Uygulamalı İstatistik",
+        "Belirsizlik Ölçümü",
+        "GAM / Spline",
+        "Ağ Analizi"
+      ],
+      "programs": [
+        "statistics-and-data-science"
+      ],
+      "summary": "Genelleştirilmiş toplamsal modeller (GAM), istatistiksel ağ analizi, mekansal-zamansal modelleme ve derin öğrenmede belirsizlik ölçümü (UQ) çalışır.",
+      "highlights": [
+        {
+          "period": "Elite Data Science · JRSS-C",
+          "title": "Elite Master Program Data Science Sözcülüğü",
+          "detail": "LMU'nun Elite Network of Bavaria destekli Data Science yüksek lisans programının akademik sözcüsüdür."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Capturing Aleatoric Uncertainty in Climate Models'",
+        "2025: 'There Is No Free Bayesian Uncertainty Quantification' ve JRSS Series C 2025/2026"
+      ],
+      "mailHook": "Doğrudan programa başvuran biri olarak belirsizlik ölçümü (UQ) ilgini programın istatistiksel temel hedefleriyle ilişkilendir.",
+      "links": [
+        {
+          "label": "Department of Statistics LMU",
+          "url": "https://www.stat.lmu.de/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LMU Statistics",
+          "url": "https://www.stat.lmu.de/en/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bjoern-eskofier",
+      "name": "Björn Eskofier",
+      "title": "Prof. Dr.",
+      "department": "LMU Klinikum · Institute for AI in Medicine",
+      "lab": "Chair of AI-Supported Therapy Decisions · MCML",
+      "email": "eskofier@lmu.de",
+      "fields": [
+        "ai",
+        "bio",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "Dijital Sağlık",
+        "Giyilebilir Sensör AI",
+        "Klinik Zaman Serisi",
+        "Derin Üretken Modelleme"
+      ],
+      "programs": [
+        "statistics-and-data-science"
+      ],
+      "summary": "2025 sonu FAU Erlangen-Nürnberg'den LMU'ya geçerek dijital sağlık, giyilebilir sensör zaman serileri ve klinik karar destek için yapay zekâ grubunu kurdu.",
+      "highlights": [
+        {
+          "period": "2025 Sonu · Geçiş",
+          "title": "FAU MaD Lab'den LMU Klinikum AI Enstitüsü Direktörlüğüne",
+          "detail": "Tıbbi zaman serisi ve dijital sağlık AI araştırmalarını 2025 sonunda MCML/LMU çatısına taşıdı."
+        }
+      ],
+      "recentWork": [
+        "npj Digital Medicine 2026: 'Conditional deep generative modeling of blood-based infrared spectra enables controlled in-silico phenotyping studies'"
+      ],
+      "mailHook": "Çok kipli zaman serisi deneyimini klinik sensör/spektrum çok kipli verilerine uyarlama motivasyonuyla yaz.",
+      "supervisionNote": "Tıp/klinik fakültesi merkezli olduğu için Statistics & Data Science programında dış/ortak tez danışmanlığı şartlarını sormalısın.",
+      "links": [
+        {
+          "label": "MCML",
+          "url": "https://mcml.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MCML",
+          "url": "https://mcml.ai/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

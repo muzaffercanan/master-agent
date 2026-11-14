@@ -1,0 +1,280 @@
+{
+  "uni": "konstanz",
+  "verifiedAt": "2026-11-14",
+  "note": "University of Konstanz Matematiksel Finans (Wirtschaftsmathematik/Economics) ve Bilgisayar Bilimleri/Görselleştirme grupları.",
+  "professors": [
+    {
+      "id": "michael-kupper",
+      "name": "Michael Kupper",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics and Statistics",
+      "lab": "Stochastics and Financial Mathematics",
+      "email": "kupper@uni-konstanz.de",
+      "fields": [
+        "fin",
+        "or",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Model Belirsizliği",
+        "Optimal Transport",
+        "Dinamik Risk Ölçütleri",
+        "Matematiksel Finans"
+      ],
+      "programs": [
+        "mathematical-finance"
+      ],
+      "summary": "Finansal matematikte model belirsizliği, dinamik risk ölçütleri, doğrusal olmayan yarı-gruplar ve optimal taşımacılık (optimal transport) temelli risk kuramı çalışır.",
+      "highlights": [
+        {
+          "period": "Annals of Applied Prob · MOR",
+          "title": "Model belirsizliği ve konveks risk ölçütleri ekolü",
+          "detail": "Matematiksel finans literatüründe dinamik risk ölçütleri ve Knightian belirsizliği alanındaki yüksek etkili teorik çalışmalarıyla bilinir."
+        }
+      ],
+      "recentWork": [
+        "Mathematics of Operations Research 2026: 'Representation Theorems for Convex Expectations and Semigroups on Path Space'",
+        "SIAM J. Math. Analysis 2026 & arXiv:2605.21759: 'An optimal transport foundation for a class of dynamically consistent risk measures'"
+      ],
+      "mailHook": "Matematiksel finans programına başvururken finansal zaman serisi belirsizliği ve risk ölçümü ilgini optimal transport çalışmasına bağla.",
+      "links": [
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=v1Pe2qsAAAAJ"
+        },
+        {
+          "label": "arXiv:2605.21759",
+          "url": "https://arxiv.org/abs/2605.21759"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=v1Pe2qsAAAAJ"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "jens-jackwerth",
+      "name": "Jens Carsten Jackwerth",
+      "title": "Prof. Dr.",
+      "department": "Department of Economics",
+      "lab": "Chair of Financial Econometrics",
+      "email": "jens.jackwerth@uni-konstanz.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Empirik Varlık Fiyatlama",
+        "Opsiyonlar",
+        "Türev Piyasalar",
+        "RFS 2024"
+      ],
+      "programs": [
+        "mathematical-finance"
+      ],
+      "summary": "Opsiyonlardan çıkarılan risk-nötr olasılık dağılımları, temettü şeridi getirileri, riskten kaçınma ölçümü ve empirik varlık fiyatlama çalışır.",
+      "highlights": [
+        {
+          "period": "RFS · Journal of Finance",
+          "title": "London Business School / Wisconsin sonrası Konstanz Finansal Ekonometri",
+          "detail": "Opsiyon-üstü olasılık dağılımlarının parametrik olmayan tahmini (Jackwerth & Rubinstein) alanının temel kurucularındandır."
+        }
+      ],
+      "recentWork": [
+        "Review of Financial Studies (RFS) 2024: 'Holding Period Effects in Dividend Strip Returns'"
+      ],
+      "mailHook": "ETF ve varlık fiyatlama kestirimi projeni finansal ekonometri ve türev piyasa sinyalleri ile derinleştirmek istediğini vurgula.",
+      "links": [
+        {
+          "label": "Department of Economics Konstanz",
+          "url": "https://www.wiwi.uni-konstanz.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Konstanz WiWi",
+          "url": "https://www.wiwi.uni-konstanz.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "daniel-keim",
+      "name": "Daniel A. Keim",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer and Information Science",
+      "lab": "Data Analysis and Visualization Group (DBVIS)",
+      "email": "Daniel.Keim@uni-konstanz.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "Visual Analytics Öncüsü",
+        "LLM Gerçekçilik Analizi",
+        "Çok Boyutlu Projeksiyon"
+      ],
+      "programs": [
+        "mathematical-finance"
+      ],
+      "summary": "Görsel analitik (Visual Analytics) disiplininin kurucularından olup güncel olarak LLM olgu notlandırması ve anlamsal kayma analizi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "IEEE Vis Lifetime · VGTC",
+          "title": "Visual Analytics alanının kurucu öncüsü",
+          "detail": "IEEE Visualization Career Ödülü sahibi olup çok boyutlu finans/metin verilerinin insan-makine keşfinde standart yöntemler kurmuştur."
+        }
+      ],
+      "recentWork": [
+        "Computer Graphics Forum 2025: 'FluidMap' (O. Deussen ortaklı) ve 2025 'Dissecting Atomic Facts: Visual Analytics for Improving Fact Annotations in Language Models'",
+        "IEEE VDS 2024: 'Seeing the Shift: Keep an Eye on Semantic Changes in Times of LLMs'"
+      ],
+      "mailHook": "Madlen'de LLM olgu/kalite denetimi ve bitirme projesinde çok boyutlu piyasa sinyali analizi pratiklerini DBVIS grubuna bağla.",
+      "supervisionNote": "Bilgisayar Bilimleri bölümündedir; Mathematical Finance öğrencilerinin yan dal/ortak tez danışmanlığı şartlarını teyit etmesi gerekir.",
+      "links": [
+        {
+          "label": "Konstanz VIS Portal",
+          "url": "https://www.vis.uni-konstanz.de/de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Konstanz VIS",
+          "url": "https://www.vis.uni-konstanz.de/de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bastian-goldluecke",
+      "name": "Bastian Goldlücke",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer and Information Science",
+      "lab": "Computer Vision and Image Analysis",
+      "email": "bastian.goldluecke@uni-konstanz.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilgisayarlı Görü",
+        "3B Poz Kestirimi",
+        "Nöral Doku",
+        "CVPR"
+      ],
+      "programs": [
+        "mathematical-finance"
+      ],
+      "summary": "Bilgisayarlı görü, varyasyonel yöntemler, nöral doku/geometri işleme ve 3B anahtar nokta kestirimi çalışır.",
+      "highlights": [
+        {
+          "period": "SFB-TRR 161",
+          "title": "3B Görü ve Davranışsal Bilim Veri Kümeleri",
+          "detail": "Konstanz Kolektif Davranış Araştırma Merkezi ve SFB-TRR 161 ile otomatik görüntü yorumlama ve 3B poz projeleri yürütür."
+        }
+      ],
+      "recentWork": [
+        "CVPR Workshops 2025: 'Towards texture- and shape-independent 3d keypoint estimation in birds'"
+      ],
+      "mailHook": "Görsel temsil öğrenmesi ilgini paylaş; ancak Mathematical Finance programında dış danışmanlık imkânını teyit et.",
+      "supervisionNote": "CS bölümündedir; MathFinance programında dış danışmanlık için onay gerekebilir.",
+      "links": [
+        {
+          "label": "Konstanz Informatics",
+          "url": "https://www.informatik.uni-konstanz.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Konstanz CS",
+          "url": "https://www.informatik.uni-konstanz.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "oliver-deussen",
+      "name": "Oliver Deussen",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer and Information Science",
+      "lab": "Computer Graphics and Media",
+      "email": "oliver.deussen@uni-konstanz.de",
+      "fields": [
+        "ai",
+        "game",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "data-ir"
+      ],
+      "keywords": [
+        "Nöral Rendering",
+        "Çok Boyutlu Projeksiyon",
+        "SFB-TRR 161"
+      ],
+      "programs": [
+        "mathematical-finance"
+      ],
+      "summary": "Bilgisayar grafiği, geometrik modelleme, çok boyutlu veri yerleştirme (FluidMap) ve nöral görüntü işleme çalışır.",
+      "highlights": [
+        {
+          "period": "Eurographics Fellow · SFB-TRR 161",
+          "title": "SFB-TRR 161 ve Eurographics Fellow",
+          "detail": "Görsel bilişim ve yüksek boyutlu veri temsili alanında DFG SFB-TRR 161 çekirdeğinde yer alır."
+        }
+      ],
+      "recentWork": [
+        "Computer Graphics Forum 2025: 'FluidMap' (D. Keim ortaklı) ve IEEE VDS 2024 'The Categorical Data Map'"
+      ],
+      "mailHook": "Yüksek boyutlu gömme (embedding) projeksiyonu ve görsel bilişim tarafıyla ilgilenirsen CS seçmeli/ortak proje üzerinden iletişime geç.",
+      "supervisionNote": "CS bölümündedir; MathFinance programında ortak tez teyidi gerekir.",
+      "links": [
+        {
+          "label": "DBLP Profili",
+          "url": "https://dblp.org/pid/d/OliverDeussen.html"
+        },
+        {
+          "label": "Konstanz VIS",
+          "url": "https://www.vis.uni-konstanz.de/de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DBLP",
+          "url": "https://dblp.org/pid/d/OliverDeussen.html"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

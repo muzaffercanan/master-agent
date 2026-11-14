@@ -1,0 +1,288 @@
+{
+  "uni": "goethe",
+  "verifiedAt": "2026-11-14",
+  "note": "Goethe University Frankfurt Kantitatif Finans (House of Finance / SAFE Leibniz Enstitüsü) ve hessian.AI Computer Vision hocaları. Pelster (Duisburg-Essen), Mundt (Bremen) ve Vilkov (Frankfurt School) ayrıldığı için hariç tutuldu.",
+  "professors": [
+    {
+      "id": "holger-kraft",
+      "name": "Holger Kraft",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Economics and Business · House of Finance",
+      "lab": "Chair of Asset Pricing",
+      "email": "assetpricing@finance.uni-frankfurt.de",
+      "fields": [
+        "fin",
+        "or"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "ETF Portföy Seçimi (2026)",
+        "Pasif Fon Fiyatlama",
+        "Varlık Fiyatlama",
+        "Stokastik Kontrol"
+      ],
+      "programs": [
+        "quantitative-finance-msq"
+      ],
+      "summary": "Dinamik portföy optimizasyonu, ETF yatırımlarının fiyatlama tuzakları (2026), pasif fonların aracı varlık fiyatlaması ve stokastik faiz modelleri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2026 · ETF Araştırması",
+          "title": "ETF portföy seçimi ve pasif fon varlık fiyatlama öncülüğü",
+          "detail": "2026 yılında yayımlanan 'Portfolio Choice with ETFs: Pitfalls and Progress' ve 'Intermediary Asset Pricing with Passive Funds' çalışmalarıyla ETF mikro-makro dinamiğini inceler."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Portfolio Choice with ETFs: Pitfalls and Progress'",
+        "2025–2026: 'Intermediary Asset Pricing with Passive Funds'"
+      ],
+      "mailHook": "Sektörel ETF'ler üzerinde geliştirdiğin bitirme projeni doğrudan hocanın 2026 'Portfolio Choice with ETFs: Pitfalls and Progress' makalesine bağlayarak yaz; mükemmel bir eşleşme.",
+      "links": [
+        {
+          "label": "WiWi Goethe Portal",
+          "url": "https://www.wiwi.uni-frankfurt.de/start"
+        },
+        {
+          "label": "SAFE Frankfurt",
+          "url": "https://safe-frankfurt.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Goethe WiWi",
+          "url": "https://www.wiwi.uni-frankfurt.de/start"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "christian-schlag",
+      "name": "Christian Schlag",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Economics and Business · SAFE",
+      "lab": "Chair of Derivatives and Financial Engineering",
+      "email": "schlag@finance.uni-frankfurt.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Hisse Getirisi Tahmini",
+        "Dinamik Model Seçimi",
+        "Türevler",
+        "Management Science 2025"
+      ],
+      "programs": [
+        "quantitative-finance-msq"
+      ],
+      "summary": "Dinamik model seçimiyle hisse senedi getiri tahmini, sürdürülebilirlik-CDS ayrışması, makro-finansal varlık fiyatlama ve türev enstrümanlar üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Management Science 2025",
+          "title": "Hisse getiri tahmininde dinamik model seçimi ve varlık fiyatlama",
+          "detail": "'A New Model Every Month? Dynamic Model Selection for Stock Return Prediction' çalışmasıyla ML destekli getiri tahmini tartışmalarına yön verir."
+        }
+      ],
+      "recentWork": [
+        "2026 Working Paper: 'Equity Returns, CDS Prices, and Sustainability'",
+        "Management Science 2025: 'Nonsubstitutable Consumption Growth Risk' & hisse getiri tahmininde dinamik model seçimi"
+      ],
+      "mailHook": "Aylık/dönemsel ETF yön/fiyat tahmininde model değişimi deneylerini doğrudan 'A New Model Every Month?' makalesine referansla yaz.",
+      "links": [
+        {
+          "label": "SAFE Frankfurt",
+          "url": "https://safe-frankfurt.de/"
+        },
+        {
+          "label": "WiWi Goethe Portal",
+          "url": "https://www.wiwi.uni-frankfurt.de/start"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAFE Frankfurt",
+          "url": "https://safe-frankfurt.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tobias-berg",
+      "name": "Tobias Berg",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Economics and Business · SAFE",
+      "lab": "Chair of Banking and Finance",
+      "email": "berg@finance.uni-frankfurt.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "data-ir"
+      ],
+      "keywords": [
+        "FinTech",
+        "Kredi Piyasaları",
+        "JFE 2025",
+        "Finansal Veri Bilimi"
+      ],
+      "programs": [
+        "quantitative-finance-msq"
+      ],
+      "summary": "FinTech kredi teknolojileri (BNPL, dijital ayak izi ile kredi skorlama), bankacılık sermaye mekanizmaları ve büyük finansal veri setleri çalışır.",
+      "highlights": [
+        {
+          "period": "RFS · JFE · JF",
+          "title": "Dijital ayak izi ile kredi riski tahmini ve top-3 finans dergileri",
+          "detail": "Fintech/dijital veri ile finansal risk tahmini alanında en üst düzey finans dergilerinde (JFE/RFS) yayınlar üretir."
+        }
+      ],
+      "recentWork": [
+        "Journal of Financial Economics 2025: 'The Economics of Buy Now, Pay Later: A Merchant's Perspective'",
+        "JMCB 2026: 'Market-Triggered Contingent Capital with Incomplete Information'"
+      ],
+      "mailHook": "Alternatif ve metin/dijital verilerden finansal sinyal çıkarımı ilgini JFE 2025 ve fintech kredi analitiğine bağla.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://tobiasberg.net/"
+        },
+        {
+          "label": "SAFE Frankfurt",
+          "url": "https://safe-frankfurt.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tobias Berg",
+          "url": "https://tobiasberg.net/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "loriana-pelizzon",
+      "name": "Loriana Pelizzon",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Economics and Business · SAFE",
+      "lab": "Department of Financial Markets (Director)",
+      "email": "pelizzon@safe-frankfurt.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Piyasa Mikroyapısı",
+        "Hedge Fon / Repo",
+        "ESG Derecelendirme",
+        "Management Science 2026"
+      ],
+      "programs": [
+        "quantitative-finance-msq"
+      ],
+      "summary": "Devlet tahvili ve repo piyasası mikroyapısı, OTC piyasa iskontoları, ESG puanlarına yatırımcı tepkisi ve sistematik piyasa likiditesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Management Science 2026",
+          "title": "SAFE Finansal Piyasalar Direktörü & İki MS 2026 Yayını",
+          "detail": "Leibniz Enstitüsü SAFE'te Finansal Piyasalar departman direktörü olup 2026'da Management Science'ta iki makale yayımladı."
+        }
+      ],
+      "recentWork": [
+        "Management Science 2026: 'Investor Reliance on ESG Ratings and Stock Price Performance' ve 'OTC Discount'",
+        "2026: 'Elastic in Cash, Inelastic in Repo: Hedge Funds in the Treasury and Repo Markets'"
+      ],
+      "mailHook": "Piyasa mikroyapısı ve fiyatlama etkinsizliklerine (ESG tepkisi / likidite) finansal ML uygulama ilgini paylaş.",
+      "links": [
+        {
+          "label": "SAFE Frankfurt",
+          "url": "https://safe-frankfurt.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SAFE Frankfurt",
+          "url": "https://safe-frankfurt.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "visvanathan-ramesh",
+      "name": "Visvanathan Ramesh",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science · hessian.AI",
+      "lab": "Center for Cognition and Computation / Vision Systems",
+      "email": "vramesh@em.uni-frankfurt.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilgisayarlı Görü",
+        "OOD Tespiti",
+        "Sağlam AI",
+        "hessian.AI"
+      ],
+      "programs": [
+        "quantitative-finance-msq"
+      ],
+      "summary": "Bilgisayarlı görü, dağılım dışı (OOD) güvenilirlik (DISC/CRISP), derin sistemlerde kalibrasyon ve belirsizlik altında sağlam öğrenme çalışır.",
+      "highlights": [
+        {
+          "period": "Siemens Corporate Research · hessian.AI",
+          "title": "Endüstriyel AI kökeni ve hessian.AI üyeliği",
+          "detail": "Siemens Corporate Research vizyon liderliği sonrasında Frankfurt'ta mühendislik temelli derin görsel sistemler grubunu yönetir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Dağılım dışı (OOD) tespiti için DISC ve CRISP yöntemleri ile bilgisayarlı görü sağlamlığı"
+      ],
+      "mailHook": "OOD tespit ve sağlam derin temsil ilgini paylaş; MSQ Quantitative Finance içinde CS/hessian.AI yan dal seçmeli danışmanlığı için sor.",
+      "supervisionNote": "Bilgisayar Bilimleri bölümündedir; MSQ Quantitative Finance öğrencileri için ortak tez onayı teyit edilmelidir.",
+      "links": [
+        {
+          "label": "hessian.AI",
+          "url": "https://www.hessian.ai/"
+        },
+        {
+          "label": "Goethe Informatik (FB 12)",
+          "url": "https://www.fb12.uni-frankfurt.de/103015587/Startseite_Informatik"
+        }
+      ],
+      "sources": [
+        {
+          "label": "hessian.AI",
+          "url": "https://www.hessian.ai/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

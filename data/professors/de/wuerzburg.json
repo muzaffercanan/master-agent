@@ -1,0 +1,268 @@
+{
+  "uni": "wuerzburg",
+  "verifiedAt": "2026-11-14",
+  "note": "University of Würzburg Bilgisayar Bilimleri Enstitüsü ve CAIDAS (Center for Artificial Intelligence and Data Science) çekirdek profesörleri. Goran Glavaš FAU'dan Würzburg NLP kürsüsüne geçmiştir.",
+  "professors": [
+    {
+      "id": "goran-glavas",
+      "name": "Goran Glavaš",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science · CAIDAS",
+      "lab": "Chair of Natural Language Processing",
+      "email": "goran.glavas@uni-wuerzburg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Çok Dilli LLM",
+        "Kaynak Verimli NLP",
+        "Bilgi Grafikleri",
+        "Adapter/LoRA"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Çok dilli doğal dil işleme, parametre-verimli ince ayar (PEFT), düşük kaynaklı diller için dil modelleri ve muhakeme aktarımı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "CAIDAS Kürsü",
+          "title": "CAIDAS NLP Kürsü Başkanı",
+          "detail": "Mannheim ve FAU sonrası Würzburg CAIDAS bünyesinde Avrupa'nın güçlü NLP laboratuvarlarından birini kurmuştur."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Çok dilli ve kaynak-verimli büyük dil modelleri ile bilgi destekli muhakeme çalışmaları"
+      ],
+      "mailHook": "Madlen'de gördüğün Türkçe/çok dilli LLM orkestrasyonunu ve FinBERT/RoBERTa deneyimini kaynak-verimli çok dilli LLM grubuna bağla.",
+      "links": [
+        {
+          "label": "Würzburg Informatik",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Würzburg CS",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "radu-timofte",
+      "name": "Radu Timofte",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science · CAIDAS",
+      "lab": "Computer Vision Lab · ELLIS Unit Franconia",
+      "email": "radu.timofte@uni-wuerzburg.de",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Süper Çözünürlük",
+        "Verimli Görü",
+        "Alexander von Humboldt",
+        "NTIRE"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Görüntü süper çözünürlüğü, düşük seviyeli görüntü işleme, verimli vizyon transformatörleri ve mobil cihazlarda bilgisayarla görü çalışır.",
+      "highlights": [
+        {
+          "period": "2022 · AvH Professorship",
+          "title": "Alexander von Humboldt Profesörü ve ELLIS Franconia Direktörü",
+          "detail": "ETH Zürich sonrası Almanya'nın en büyük bireysel araştırma ödülü olan Humboldt Profesörlüğü ile Würzburg'a geldi; NTIRE yarışmalarının kurucusudur."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: NTIRE/CVPR görüntü iyileştirme, süper çözünürlük ve hafif görsel omurga çalışmaları"
+      ],
+      "mailHook": "ViT, ConvMixer ve MLP-Mixer karşılaştırma projeni verimli/hafif görsel mimari tasarım ilgisiyle Computer Vision Lab'a bağla.",
+      "links": [
+        {
+          "label": "Computer Vision Würzburg",
+          "url": "https://www.informatik.uni-wuerzburg.de/computervision/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Würzburg CV Lab",
+          "url": "https://www.informatik.uni-wuerzburg.de/computervision/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "andreas-hotho",
+      "name": "Andreas Hotho",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science · CAIDAS",
+      "lab": "Data Mining and Information Retrieval (DMIR)",
+      "email": "andreas.hotho@uni-wuerzburg.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Veri Madenciliği",
+        "Öneri Sistemleri",
+        "CAIDAS Sözcüsü",
+        "Metin Madenciliği"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Veri madenciliği, bilgi getirimi, ardışık öneri sistemleri (RecSys) ve iklim/metin verileri için derin öğrenme çalışır.",
+      "highlights": [
+        {
+          "period": "CAIDAS İcra Sözcüsü",
+          "title": "CAIDAS Yapay Zekâ Merkezi İcra Sözcülüğü",
+          "detail": "Würzburg'daki çok kürsülü CAIDAS merkezinin yönetici sözcülüğünü ve DMIR grubunu üstlenir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Doğal dil destekli öneri sistemleri, metin madenciliği ve çok kipli veri analitiği"
+      ],
+      "mailHook": "Öneri/sıralama ve metin+sayısal sinyal birleştirme deneyimini DMIR'in RecSys ve bilgi getirimi eksenine bağla.",
+      "links": [
+        {
+          "label": "Würzburg Informatik",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Würzburg CS",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ingo-scholtes",
+      "name": "Ingo Scholtes",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science · CAIDAS",
+      "lab": "Chair of Machine Learning for Complex Networks",
+      "email": "ingo.scholtes@uni-wuerzburg.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "data-ir",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Graf Sinir Ağları",
+        "Zamansal Ağlar",
+        "Yüksek Mertebe Graflar",
+        "CAIDAS"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Zamansal ve yüksek mertebeli karmaşık ağlar üzerinde graf sinir ağları (pathpyG) ve dinamik sistem temelli makine öğrenmesi çalışır.",
+      "highlights": [
+        {
+          "period": "CAIDAS Sözcü Yrd. · ERC/SNF",
+          "title": "CAIDAS Sözcü Yardımcılığı ve PathPy ekosistemi",
+          "detail": "ETH/Wuppertal sonrası CAIDAS başkan yardımcısı olarak zamansal ağ temsili ve pathpy açık kaynak ekosistemine liderlik eder."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Yüksek mertebeli zamansal ağlarda GNN ve etkileşim dinamikleri çalışmaları"
+      ],
+      "mailHook": "Finansal varlık ilişkileri ve zamansal bağımlılık modelleme ilgini zamansal GNN ekolüne bağlayarak yaz.",
+      "links": [
+        {
+          "label": "Würzburg Informatik",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Würzburg CS",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "birgit-lugrin",
+      "name": "Birgit Lugrin",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science",
+      "lab": "Socially Interactive Agents (SIA)",
+      "email": "birgit.lugrin@uni-wuerzburg.de",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "Sosyal Etkileşimli Ajanlar",
+        "Çok Kipli Diyalog",
+        "İnsan-Ajan Etkileşimi"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Çok kipli sanal/sosyal etkileşimli ajanlar, kültürel/duygusal uyum sağlayan insan-ajan diyaloğu ve sanal eğitmenler üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "SIA Kürsü",
+          "title": "Socially Interactive Agents Kürsü Liderliği",
+          "detail": "Almanya'da sosyal ajanlar ve sanal eğitmen arayüzleri üzerine özelleşmiş öncü araştırma gruplarından birini yönetir."
+        }
+      ],
+      "recentWork": [
+        "2024–2026: Eğitim ve diyalog bağlamında çok kipli sosyal etkileşimli ajan çalışmaları"
+      ],
+      "mailHook": "Madlen'de geliştirdiğin öğrenci-LLM etkileşim araçlarını SIA grubunun çok kipli ajan tasarımıyla birleştirme fikrini paylaş.",
+      "links": [
+        {
+          "label": "Würzburg Informatik",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Würzburg CS",
+          "url": "https://www.informatik.uni-wuerzburg.de/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}
