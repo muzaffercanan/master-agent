@@ -1,0 +1,421 @@
+{
+  "uni": "sabanci",
+  "verifiedAt": "2026-11-14",
+  "note": "Sabancı Üniversitesi Mühendislik ve Doğa Bilimleri Fakültesi (MDBF / CS ve Veri Bilimi) kadrosundan bilgisayarlı görü, sosyal veri bilimi, çoklu-ajan akıl yürütme, federe gizlilik, biyo-ML ve Türkçe NLP alanlarında aktif 6 araştırmacı derlenmiştir.",
+  "professors": [
+    {
+      "id": "onur-varol",
+      "name": "Onur Varol",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Bilimi ve Mühendisliği",
+      "lab": "VIRAL Lab (Social Data Science)",
+      "email": "onurvarol@sabanciuniv.edu",
+      "fields": [
+        "data",
+        "ai",
+        "is"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "BAGEP 2022",
+        "TÜBİTAK 2247-D",
+        "CHIST-ERA",
+        "10.000+ atıf",
+        "hesaplamalı sosyal bilim"
+      ],
+      "programs": [
+        "bilgisayar-bilimi-ve-muhendisligi",
+        "veri-bilimi",
+        "veri-analitigi"
+      ],
+      "summary": "Indiana University / Northeastern University kökenli; sosyal ağlarda bot tespiti (Botometer), dezenformasyon, büyük ağ verisi ve nedensel/hesaplamalı sosyal veri bilimi üzerine 10.300+ atıflı BAGEP 2022 ve TÜBİTAK 2247-D ödüllü araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2017-2020",
+          "title": "Botometer & Nature Communications / CACM sosyal bot çalışmaları (10.000+ atıf)",
+          "detail": "Çevrimiçi sosyal platformlarda koordineli manipülasyon ve bot tespiti üzerine geliştirdiği yöntemler dünya çapında yaygın atıf ve kullanım gördü."
+        },
+        {
+          "period": "2022-günümüz",
+          "title": "BAGEP 2022, TÜBİTAK 2247-D Ulusal Genç Liderler & CHIST-ERA Avrupa Projesi",
+          "detail": "Sabancı Üniversitesi'nde VIRAL Lab'i kurarak büyük ölçekli sosyal medya, dijital seçim güvenliği ve nedensel veri bilimi projeleri yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Bluesky gibi yeni nesil açık sosyal platformlarda ağ dinamikleri, nedensellik ve çevrimiçi söylem analizi çalışmaları (2025-2026).",
+        "Büyük dil modelleriyle yanlış bilgi ve koordineli kampanya tespiti araştırmaları."
+      ],
+      "mailHook": "Finansal haber ve sosyal medya akışlarını gerçek zamanlı işleyen bitirme projen ile Eurtifact/Madlen ölçeklenebilir veri/LLM mühendisliği geçmişini birleştirip, VIRAL Lab'de sosyal veri bilimi + LLM kesişiminde çalışmak istediğini anlat.",
+      "supervisionNote": "Veri Bilimi ve Bilgisayar Bilimi programları arasında çok aktif, açık veri ve ürün odaklı mühendislik becerisine değer veren bir laboratuvar.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://www.onurvarol.com/"
+        },
+        {
+          "label": "VIRAL Lab",
+          "url": "https://varollab.com/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5031461158"
+        }
+      ],
+      "sources": [
+        {
+          "label": "VIRAL Lab",
+          "url": "https://varollab.com/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5031461158"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi VIRAL Lab burslu YL kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "berrin-yanikoglu",
+      "name": "Berrin Yanıkoğlu",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Bilimi ve Mühendisliği",
+      "lab": "VPA Lab / VERİM Direktörü",
+      "email": "berrin@sabanciuniv.edu",
+      "fields": [
+        "ai",
+        "data",
+        "bio"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Dartmouth PhD / IBM Almaden",
+        "Sabancı VERİM Direktörü",
+        "ViT EMA & VPOS 2026",
+        "biyometri ve imza tanıma"
+      ],
+      "programs": [
+        "bilgisayar-bilimi-ve-muhendisligi",
+        "veri-bilimi",
+        "veri-analitigi"
+      ],
+      "summary": "Dartmouth College doktorası ve IBM Almaden Research geçmişli; Sabancı VERİM (Veri Analitiği Mükemmeliyet Merkezi) direktörü ve VPA Lab lideri olarak Vision Transformer mimarileri, çok kipli duygu/yüz analizi ve imza/biyometri sistemleri çalışır.",
+      "highlights": [
+        {
+          "period": "1995-2016",
+          "title": "IBM Almaden geçmişi ve VPA Lab'in Sabancı'da kuruluşu",
+          "detail": "Çevrim içi el yazısı/imza doğrulamadan bitki/tıbbi görüntü tanımaya uzanan yüksek atıflı bilgisayarlı görü ve örüntü tanıma ekolü kurdu."
+        },
+        {
+          "period": "2020-günümüz",
+          "title": "Sabancı VERİM Direktörlüğü ve 2026 Vision Transformer çalışmaları",
+          "detail": "Türkiye'nin önde gelen üniversite veri analitiği merkezlerinden VERİM'in direktörlüğünü yürütürken güncel ViT optimizasyon teknikleri üretmektedir."
+        }
+      ],
+      "recentWork": [
+        "VPOS PCA ve ViT EMA (Vision Transformers with Exponential Moving Average) üzerine 2026 görsel öğrenme çalışmaları.",
+        "Çok kipli duygu analizi, tarımsal/tıbbi görsel sınıflandırma ve öz-denetimli görsel modeller (2024-2026)."
+      ],
+      "mailHook": "Senin ViT, ConvMixer ve MLP-Mixer görsel omurgalarını kendi elinle eğitip karşılaştırdığın çalışma ile Berrin Hoca'nın 2026 ViT EMA ve görsel temsil araştırmaları doğrudan örtüşüyor; görsel mimari deneylerinden spesifik sonuç vererek yaz.",
+      "supervisionNote": "VERİM merkezi üzerinden hem Bilgisayar Bilimi hem Veri Bilimi öğrencilerine proje destekli burs imkânı sunabiliyor.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "http://myweb.sabanciuniv.edu/berrin/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5057031258"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sabancı Web Sayfası",
+          "url": "http://myweb.sabanciuniv.edu/berrin/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5057031258"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 güz dönemi VERİM burslu pozisyon sayısı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "esra-erdem",
+      "name": "Esra Erdem",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Bilimi ve Mühendisliği",
+      "lab": "KRR / Cognitive Robotics Group",
+      "email": "esraerdem@sabanciuniv.edu",
+      "fields": [
+        "ai",
+        "robo",
+        "core"
+      ],
+      "topics": [
+        "rl-agents",
+        "theory-stats"
+      ],
+      "keywords": [
+        "UT Austin PhD",
+        "çoklu-ajan yol bulma (MAPF)",
+        "Answer Set Programming (ASP)",
+        "AAAI / KR",
+        "bilişsel robotik"
+      ],
+      "programs": [
+        "bilgisayar-bilimi-ve-muhendisligi",
+        "mekatronik-elektronik-endustri-matematik-mbg-ve"
+      ],
+      "summary": "UT Austin doktoralı; mantıksal bilgi gösterimi (ASP), çoklu-ajan yol planlama (MAPF), bilişsel robotik ve sembolik yapay zekâ planlama alanlarında dünya çapında AAAI/IJCAI/ICRA düzeyinde yayınları olan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2002-2020",
+          "title": "UT Austin sonrası Answer Set Programming & Çoklu-Ajan Planlama liderliği",
+          "detail": "Robotik görev planlama, lojistik çoklu-ajan yönlendirme (MAPF) ve otomatik muhakeme konularında 2.300+ atıflı temel eserler verdi."
+        }
+      ],
+      "recentWork": [
+        "Çoklu-ajan yol planlama (MAPF), açıklanabilir robotik görev planlama ve sembolik/alt-sembolik hibrit karar mekanizmaları (2023-2026)."
+      ],
+      "mailHook": "Madlen'de çoklu LLM yönlendirme ve görev dağıtımı altyapısı geliştirmiş olmandan hareketle, modern LLM tabanlı ajanların sembolik planlama ve doğrulanabilir kısıt çözücülerle (ASP/MAPF) birleştiği nöro-sembolik ajan problemlerine ilgin olduğunu vurgula.",
+      "supervisionNote": "Temel CS teorisi, otomatik akıl yürütme ve robotik planlama meraklısı öğrenciler için ideal.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://people.sabanciuniv.edu/~esraerdem/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5016455314"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sabancı Web Sayfası",
+          "url": "https://people.sabanciuniv.edu/~esraerdem/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5016455314"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi aktif YL öğrenci kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "kamer-kaya",
+      "name": "Kamer Kaya",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Bilimi ve Mühendisliği",
+      "email": "kaya@sabanciuniv.edu",
+      "fields": [
+        "sec",
+        "comp",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai",
+        "ml-dl"
+      ],
+      "keywords": [
+        "mahremiyet koruyucu federe ML",
+        "homomorfik şifreleme + DP",
+        "yüksek başarımlı hesaplama (HPC)",
+        "GPU çizge algoritmaları"
+      ],
+      "programs": [
+        "bilgisayar-bilimi-ve-muhendisligi",
+        "siber-guvenlik",
+        "veri-bilimi"
+      ],
+      "summary": "Bilkent doktorası, CERFACS (Fransa) ve Ohio State sonrası Sabancı'da görev yapan; yüksek başarımlı paralel/GPU hesaplama ile homomorfik şifreleme + diferansiyel mahremiyetli federe derin öğrenme çalışan sistem ve AI mühendisidir.",
+      "highlights": [
+        {
+          "period": "2015-günümüz",
+          "title": "HPC Çizge/Matris Algoritmalarından Güvenli Federe Öğrenmeye Geçiş",
+          "detail": "Paralel seyrek matris/çizge hızlandırma birikimini büyük ölçekli şifreli ve gizlilik koruyucu makine öğrenmesi sistemlerine uyarladı (2.080+ atıf)."
+        }
+      ],
+      "recentWork": [
+        "Homomorfik şifreleme ve diferansiyel mahremiyeti (HE + DP) birleştiren federe öğrenme sistemleri (2026).",
+        "GPU hızlandırmalı çizge madenciliği ve seyrek sinir ağı/tensör hesaplamaları (2024-2026)."
+      ],
+      "mailHook": "Eurtifact'taki Kubernetes/backend sistem altyapısı deneyimin ve Madlen'deki çoklu LLM yönlendirme optimizasyonun ile Kamer Hoca'nın ölçeklenebilir sistemler + mahremiyet koruyucu AI altyapıları eksenine doğrudan bağlan.",
+      "supervisionNote": "Sistem/altyapı ve HPC + ML performans mühendisliğinden hoşlanan öğrenciler için en doğru adreslerden biri.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://people.sabanciuniv.edu/kaya/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5083404536"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sabancı Web Sayfası",
+          "url": "https://people.sabanciuniv.edu/kaya/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5083404536"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi YL burslu kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "oznur-tastan",
+      "name": "Öznur Taştan",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Bilimi ve Mühendisliği",
+      "email": "otastan@sabanciuniv.edu",
+      "fields": [
+        "bio",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "multimodal",
+        "data-ir"
+      ],
+      "keywords": [
+        "CMU doktorası",
+        "MatchMaker ilaç sinerjisi",
+        "biyoinformatik derin öğrenme",
+        "çoklu-omik entegrasyonu"
+      ],
+      "programs": [
+        "bilgisayar-bilimi-ve-muhendisligi",
+        "veri-bilimi"
+      ],
+      "summary": "Carnegie Mellon University (CMU) doktoralı ve Microsoft Research New England geçmişli; çok kipli derin sinir ağlarını ilaç kombinasyonu sinerjisi (MatchMaker), protein-etkileşim tahmini ve biyomedikal veri entegrasyonuna uygular.",
+      "highlights": [
+        {
+          "period": "2010-2023",
+          "title": "CMU & Microsoft Research sonrası MatchMaker ve biyomedikal ML birikimi",
+          "detail": "İlaç çiftlerinin kanser hücre hatlarındaki sinerjisini çok kipli derin öğrenmeyle öngören MatchMaker ve genetik etkileşim çalışmalarıyla 1.300+ atıf aldı."
+        }
+      ],
+      "recentWork": [
+        "İlaç sinerjisi, biyolojik çizge temsilleri ve sağlık/biyoinformatik için yorumlanabilir derin öğrenme modelleri (2024-2026)."
+      ],
+      "mailHook": "Çok kipli farklı veri kanallarını (zaman serisi + görsel + metin) tek sinir ağında birleştirme deneyiminin, sağlık ve çoklu-omik veri entegrasyonuna aktarılabilir metodolojik altyapı sunduğunu anlat.",
+      "supervisionNote": "Temiz makine öğrenmesi pratiğine ve biyomedikal problem ilgisine önem veren nitelikli bir araştırma grubu.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://people.sabanciuniv.edu/otastan/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5051657734"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sabancı Web Sayfası",
+          "url": "https://people.sabanciuniv.edu/otastan/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5051657734"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi öğrenci alım kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "inanc-arin",
+      "name": "İnanç Arın",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Bilimi ve Mühendisliği",
+      "email": "inanc.arin@sabanciuniv.edu",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Türkçe NLP ve LLM",
+        "nefret söylemi / sosyal metin",
+        "CASE 2024 HSD-2Lang",
+        "duygu ve duruş analizi"
+      ],
+      "programs": [
+        "bilgisayar-bilimi-ve-muhendisligi",
+        "veri-bilimi",
+        "bilgi-teknolojileri"
+      ],
+      "summary": "Sabancı MDBF bünyesinde Ağustos 2024 itibarıyla fakülte öğretim üyesi kadrosuna geçen; Türkçe ve çok dilli sosyal medya metin madenciliği, nefret söylemi/duygu analizi ve büyük dil modelleri üzerine çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2023-2024",
+          "title": "CASE 2024 (ACL) HSD-2Lang Ortak Görev Organizasyonu",
+          "detail": "Türkçe ve Arapça sosyal medya metinlerinde nefret söylemi tespiti üzerine ACL CASE 2024 ortak görevinin genel değerlendirme raporuna ve açık veri altyapısına liderlik etti."
+        }
+      ],
+      "recentWork": [
+        "Overview of the Hate Speech Detection in Turkish and Arabic Tweets (HSD-2Lang) shared task at CASE 2024.",
+        "Büyük dil modelleriyle Türkçe sosyal medya metin analizi ve veri kümesi geliştirme çalışmaları (2024-2025)."
+      ],
+      "mailHook": "FinBERT/RoBERTa ince ayarı yaptığın finansal metin boru hattı ile Madlen'deki çoklu LLM yönlendirme tecrübeni belirterek Türkçe/çok dilli NLP ve uygulamalı LLM görevleri için tez öğrenciliği sorabilirsin.",
+      "supervisionNote": "MDBF'de yeni fakülte kadrosuna geçmiş genç bir hoca olduğu için ilk yüksek lisans öğrencilerini kabul etme konusunda açık ve ulaşılabilir olabilir.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://myweb.sabanciuniv.edu/inancarin/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5062695576"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sabancı Web Sayfası",
+          "url": "https://myweb.sabanciuniv.edu/inancarin/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5062695576"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2025-2026 yayın listesinin güncelliği ve tezli YL kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "uni": "odtu",
+  "verifiedAt": "2026-11-14",
+  "note": "ODTÜ Bilgisayar Mühendisliği (CENG), ROMER/KOVAN ve Uygulamalı Matematik Enstitüsü (IAM — Finansal Matematik) kadrolarından yapay zekâ, NLP, bilgisayarlı görü, robotik ve hesaplamalı finans araştırmacıları derlenmiştir. Boğaziçi'nden ODTÜ CENG kadrosuna katıldığı doğrulanan Emre Uğur güncel kadrosuyla eklenmiştir.",
+  "professors": [
+    {
+      "id": "sinan-kalkan",
+      "name": "Sinan Kalkan",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "KOVAN Research Lab / ROMER",
+      "email": "skalkan@ceng.metu.edu.tr",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal",
+        "rl-agents"
+      ],
+      "keywords": [
+        "BAGEP 2020",
+        "TPAMI dengesiz öğrenme",
+        "VLA hata tespiti",
+        "bilişsel robotik",
+        "nesne tespiti"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "bilgisayar-muhendisligi-2",
+        "yapay-zeka-muhendisligi",
+        "robotik",
+        "coklu-ortam-bilisimi"
+      ],
+      "summary": "Göttingen doktorası sonrasında ODTÜ KOVAN ve ROMER merkezlerinde öncülük yapan; derin öğrenmede sınıf dengesizliği (630+ atıflı TPAMI taraması), güvenilir nesne algılama ve görme-dil-eylem (VLA) modellerinin güvenliği çalışan BAGEP ödüllü araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2020",
+          "title": "Bilim Akademisi BAGEP 2020 Ödülü",
+          "detail": "Derin öğrenmede sınıf dengesizliği, olasılıksal nesne tespiti ve bilişsel robotik katkılarıyla BAGEP 2020 ödülüne layık görüldü."
+        },
+        {
+          "period": "2021",
+          "title": "IEEE TPAMI Imbalance Review — 630+ atıflı temel referans",
+          "detail": "Nesne tespitinde sınıf ve örnek dengesizliği (class/scale imbalance) problemlerini sistematiklaştıran TPAMI makalesi alanda başucu kaynağı oldu."
+        }
+      ],
+      "recentWork": [
+        "SAFER (IJCNN 2026): Vision-Language-Action (VLA) modellerinde başarısızlık tespiti ve güvenli eylem doğrulama.",
+        "Bilişsel robotik algısı, belirsizlik tahmini ve nesne tespiti kayıp fonksiyonları üzerine çalışmalar (2024-2026)."
+      ],
+      "mailHook": "Görsel sınıflandırmada sınıf/dağılım kaymalarına duyarlı deneyimlerini ve LLM çıktı güvenilirliği üzerine yaptığın gözlemleri, Sinan Hoca'nın TPAMI dengesizlik hattı ve 2026 SAFER (VLA failure detection) çalışmasıyla birleştirerek yaz.",
+      "supervisionNote": "Hem CENG hem Yapay Zekâ Mühendisliği / Robotik ekseninde düzenli lisansüstü tez açan verimli bir laboratuvar.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://user.ceng.metu.edu.tr/~skalkan/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5032424779"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ODTÜ CENG Sayfası",
+          "url": "https://user.ceng.metu.edu.tr/~skalkan/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5032424779"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemine özel YL öğrenci kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "emre-akbas",
+      "name": "Emre Akbaş",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "METU Vision Lab",
+      "email": "emre@ceng.metu.edu.tr",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "UIUC PhD",
+        "BAGEP 2022",
+        "CLIP açıklanabilirliği",
+        "MLLM konseyi",
+        "biyolojik görme modelleri"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "yapay-zeka-muhendisligi",
+        "coklu-ortam-bilisimi",
+        "bilissel-bilim"
+      ],
+      "summary": "UIUC doktoralı ve UC Santa Barbara doktora sonrası araştırmacılığı yapmış; nesne/kutup/saliency tespiti, derin ağlarda sınıf dengesizliği (Sinan Kalkan ile) ve güncel olarak CLIP açıklanabilirliği ile çok kipli LLM değerlendirmesi üzerine çalışan BAGEP 2022 ödüllü hocadır.",
+      "highlights": [
+        {
+          "period": "2011-2022",
+          "title": "UIUC doktorası, BAGEP 2022 Ödülü ve CenterNet/Dengesiz Öğrenme katkıları",
+          "detail": "Foveated görsel dikkat modelleri, tek aşamalı nesne tespitinde merkez/denge kaybı tasarımları ve yüksek atıflı TPAMI/CVPR çalışmalarıyla BAGEP 2022 aldı."
+        }
+      ],
+      "recentWork": [
+        "CBX-Bench (2026): Çok kipli büyük dil modelleri (MLLM) değerlendirmesi ve konsey yaklaşımı.",
+        "CLIP açıklanabilirliği ve çok kipli görsel-metin temsillerinin yorumlanması (2025-2026)."
+      ],
+      "mailHook": "Birden fazla LLM'i hakem/yönlendirici mantığıyla orkestre ettiğin Madlen projen ile görsel mimari kıyaslaması yaptığın bitirme projenden bahsederek, MLLM Konseyi (CBX-Bench) ve CLIP yorumlanabilirliği araştırmalarına katkı sunmak istediğini belirt.",
+      "supervisionNote": "ODTÜ CENG'de kodlama/deneysel titizliğe önem veren, güncel MLLM ve bilgisayarlı görü yayınlarıyla öne çıkan bir grup.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://user.ceng.metu.edu.tr/~emre/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5076398399"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ODTÜ CENG Sayfası",
+          "url": "https://user.ceng.metu.edu.tr/~emre/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5076398399"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemi YL kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gokberk-cinbis",
+      "name": "Ramazan Gökberk Cinbiş",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "gcinbis@ceng.metu.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "INRIA LEAR PhD",
+        "zayıf/az verili öğrenme",
+        "TPAMI MIL",
+        "prototip damıtma",
+        "görsel-dil entegrasyonu"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "yapay-zeka-muhendisligi",
+        "coklu-ortam-bilisimi"
+      ],
+      "summary": "INRIA Grenoble (LEAR grubu) doktoralı; zayıf denetimli nesne yerelleştirme, az verili/sıfır-örnekli öğrenme (zero/few-shot learning), prototip damıtma ve görsel-dil entegrasyonu alanlarında uzmanlaşmıştır.",
+      "highlights": [
+        {
+          "period": "2014-2017",
+          "title": "INRIA doktorası ve TPAMI Weakly Supervised Object Localization (420+ atıf)",
+          "detail": "Çoklu-örnekli öğrenme (MIL) ile ek kutu etiketi olmadan nesne yerelleştirme çalışması literatürde temel referanslardan biridir."
+        },
+        {
+          "period": "2020-günümüz",
+          "title": "Genelleştirilmiş sıfır-örnekli öğrenme ve görsel temsil damıtma",
+          "detail": "ODTÜ'de az etiketli görsel anlama ve veri/model damıtma konularında CVPR/ICCV/ECCV düzeyinde araştırmalar yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Random Prototype Distillation (2026): Prototip tabanlı temsil damıtma ve sınıf-süreksiz genelleme çalışmaları.",
+        "Sıfır-örnekli ve zayıf denetimli görsel-dil uyarlaması yayınları (2024-2026)."
+      ],
+      "mailHook": "Düşük etiketli ya da gürültülü finansal/görsel veri kümelerinde farklı hafif omurgaların (ConvMixer, MLP-Mixer, ViT) genelleme farklarını incelemiş olmanı Gökberk Hoca'nın az verili öğrenme ve Random Prototype Distillation yaklaşımıyla eşleştir.",
+      "supervisionNote": "ODTÜ CENG Bölüm Başkan Yardımcılığı da yapmış, teorik sağlamlığı yüksek bilgisayarlı görü araştırmacısı.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://user.ceng.metu.edu.tr/~gcinbis/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5051499142"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ODTÜ CENG Sayfası",
+          "url": "https://user.ceng.metu.edu.tr/~gcinbis/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5051499142"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemi YL kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "seyda-ertekin",
+      "name": "Şeyda Ertekin",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "seyda@ceng.metu.edu.tr",
+      "fields": [
+        "data",
+        "ai",
+        "fin"
+      ],
+      "topics": [
+        "ml-dl",
+        "data-ir",
+        "multimodal",
+        "fin-ml"
+      ],
+      "keywords": [
+        "PSU PhD / MIT",
+        "aktif öğrenme",
+        "ARIMA-ANN zaman serisi",
+        "büyük veri analitiği",
+        "görsel-dil ARC-CT"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "yapay-zeka-muhendisligi",
+        "veri-ve-karar-bilimi",
+        "veri-bilisimi"
+      ],
+      "summary": "Penn State Üniversitesi doktorası ve MIT CSAIL/Sloan geçmişli; hızlı çekirdek aktif öğrenme (610+ atıf), hibrit ARIMA-ANN zaman serisi kestirimi (340+ atıf), karar analitiği ve güncel olarak çok kipli görsel-dil modelleri çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2007-2013",
+          "title": "MIT Sloan / CSAIL geçmişi ve CIKM/TPAMI Aktif Öğrenme çalışmaları",
+          "detail": "Dengesiz verilerde Fast Kernel Active Learning çalışmasıyla 610+ atıf alarak büyük veri aktif öğrenme hattına öncülük etti."
+        },
+        {
+          "period": "2011-2023",
+          "title": "Hibrit Zaman Serisi Kestirimi (ARIMA-ANN)",
+          "detail": "İstatistiksel ve sinir ağı modellerini birleştiren zaman serisi öngörü çerçevesi finans, enerji ve talep kestiriminde yaygın atıf aldı."
+        }
+      ],
+      "recentWork": [
+        "ARC-CT (2026): Tıbbi 3B görüntülemede görsel-dil (vision-language) tabanlı raporlama ve akıl yürütme.",
+        "Büyük veri akışları, zaman serisi kestirimi ve çok kipli karar destek çalışmaları (2024-2026)."
+      ],
+      "mailHook": "Hibrit ARIMA-ANN geleneğine modern bir karşılık olarak klasik/görsel fiyat sinyallerini ViT/Mixer + FinBERT ile birleştirdiğin bitirme projeni doğrudan Şeyda Hoca'nın hem zaman serisi hem de 2026 vision-language çizgisiyle bağla.",
+      "supervisionNote": "ODTÜ CENG ve Veri Bilimi / Karar Bilimi programlarına köprü kuran deneyimli öğretim üyesi.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://user.ceng.metu.edu.tr/~seyda/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5066382032"
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5066382032"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Kişisel sayfa dış erişim durumu (403 döndü)",
+        "2026-2027 dönemi aktif YL öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "cagri-toraman",
+      "name": "Çağrı Toraman",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "METU NLP Lab",
+      "email": "ctoraman@ceng.metu.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "METU NLP Lab başkanı",
+        "Türkçe tokenizasyon (TALLIP)",
+        "LLM bilgi erişimi (RAG)",
+        "Türkî diller aktarımı",
+        "üretici AI"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "yapay-zeka-muhendisligi",
+        "veri-bilisimi"
+      ],
+      "summary": "Bilkent doktorası sonrasında ASELSAN Yapay Zekâ ve ardından ODTÜ CENG kadrosunda METU NLP Lab'i yöneten; Türkçe tokenizasyonun dil modellerine etkisi (ACM TALLIP), Türkî diller arası aktarım ve LLM bilgi erişimi çalışan genç araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2023",
+          "title": "ACM TALLIP — Türkçe Büyük Dil Modellerinde Tokenizasyonun Etkisi",
+          "detail": "120+ atıf alan bu çalışma, eklemeli dillerde BPE/WordPiece kelime dağarcığı seçiminin LLM başarımı üzerindeki etkisini sistematik ortaya koydu."
+        },
+        {
+          "period": "2023-günümüz",
+          "title": "METU NLP Lab Kuruluşu ve Çok Dilli LLM Erişim Sistemleri",
+          "detail": "Türkçe açık kaynak dil modelleri, toplumsal medya söylem analizi ve erişim destekli dil modeli (RAG) araştırmalarını yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Türkî Diller Arası Çapraz-Dil Aktarımı (Turkic Cross-Lingual Transfer, 2026) çalışmaları.",
+        "Büyük dil modelleri ve bilgi erişimi / RAG (LLM Retrieval) entegrasyonu yayınları (2025-2026)."
+      ],
+      "mailHook": "Madlen'de farklı büyük dil modellerinin maliyet-gecikme-kalite performansını canlı ortamda yönetip orkestre etmiş olmanı ve FinBERT/RoBERTa tokenizer/ince ayar pratiklerini, METU NLP Lab'in bilgi erişimi ve dil modeli mühendisliği hattına sun.",
+      "supervisionNote": "Aktif büyüyen NLP grubu; özellikle LLM mühendisliği, RAG ve Türkçe/çok dilli NLP odaklı öğrenciler için çok uygun.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://user.ceng.metu.edu.tr/~ctoraman/"
+        },
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.metu.edu.tr/ctoraman"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ODTÜ AVESİS",
+          "url": "https://avesis.metu.edu.tr/ctoraman"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5040060728"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemine özel YL öğrenci kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "emre-ugur",
+      "name": "Emre Uğur",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "emreugur@ceng.metu.edu.tr",
+      "fields": [
+        "robo",
+        "ai"
+      ],
+      "topics": [
+        "rl-agents",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ODTÜ'ye yeni geçiş",
+        "bilişsel robotik",
+        "görev ve hareket planlama (TAMP)",
+        "ATR / Innsbruck",
+        "pekiştirmeli öğrenme"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "robotik",
+        "yapay-zeka-muhendisligi"
+      ],
+      "summary": "Japonya ATR ve Innsbruck Üniversitesi deneyiminin ardından uzun yıllar Boğaziçi CMPE COLORS Lab'i yönetmiş, yakın dönemde ODTÜ CENG / Robotik kadrosuna katılmıştır; derin sembolik/alt-sembolik planlama (TAMP) ve etkileşimli robotik öğrenme uzmanıdır.",
+      "highlights": [
+        {
+          "period": "2011-2024",
+          "title": "ATR (Japonya), Innsbruck ve Boğaziçi COLORS Lab bilişsel robotik liderliği",
+          "detail": "Robotların nesnelerle etkileşiminden otomatik sembol ve davranış kuralları çıkaran DeepSym/affordance öğrenme çerçeveleriyle uluslararası AB projelerinde yürütücü oldu."
+        },
+        {
+          "period": "2025-2026",
+          "title": "ODTÜ CENG'e geçiş ve iki düzeyli (bilevel) TAMP planlama",
+          "detail": "ODTÜ'ye geçerek görev ve hareket planlama (TAMP) ile görsel-eylem öğrenmesini birleştiren yeni araştırmalara devam etmektedir."
+        }
+      ],
+      "recentWork": [
+        "IEEE Robotics and Automation Letters (RA-L 2026): Bilevel / TAMP (Task and Motion Planning) için derin öğrenmeli planlama modelleri.",
+        "Çok kipli dokunsal ve görsel robot manipulasyonu çalışmaları (2024-2026)."
+      ],
+      "mailHook": "Fiziksel robotikte görsel temsil ve sıralı karar verme problemlerine geçmek istediğini belirterek, görsel mimariler (ViT/Mixer) ve üretim sistemleri/orkestrasyon altyapısı (Kubernetes, Python) kurma becerinin robotik yazılım/öğrenme hattına değer katacağını vurgula.",
+      "supervisionNote": "ODTÜ CENG'de grubunu yeni kurduğu/genişlettiği için tam zamanlı yeni lisansüstü öğrenci alma olasılığı yüksek olabilir.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://emreugur.org/"
+        },
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.metu.edu.tr/emreugur"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ODTÜ AVESİS",
+          "url": "https://avesis.metu.edu.tr/emreugur"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5048165304"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "ODTÜ ROMER/CENG bünyesindeki 2026-2027 yeni lab alım kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "omur-ugur",
+      "name": "Ömür Uğur",
+      "title": "Prof. Dr.",
+      "department": "Uygulamalı Matematik Enstitüsü (IAM) — Finansal Matematik",
+      "email": "ougur@metu.edu.tr",
+      "fields": [
+        "fin",
+        "comp",
+        "ai"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "An Introduction to Computational Finance",
+        "stokastik volatilite",
+        "fizik-bilgili sinir ağları (PINN)",
+        "reasürans ve türev fiyatlama",
+        "kantitatif finans"
+      ],
+      "programs": [
+        "bilimsel-hesaplama-kriptografi-finansal-matemati",
+        "veri-ve-karar-bilimi"
+      ],
+      "summary": "Imperial College London yayınlı 'An Introduction to Computational Finance' kitabının yazarıdır; ODTÜ Uygulamalı Matematik Enstitüsü'nde stokastik finansal matematik, sigorta/reasürans fiyatlaması ve son yıllarda finansal diferansiyel denklemler için fizik-bilgili sinir ağları (PINN) üzerine çalışmaktadır.",
+      "highlights": [
+        {
+          "period": "2008",
+          "title": "Imperial College Press — An Introduction to Computational Finance",
+          "detail": "Finansal mühendislik ve hesaplamalı finans eğitiminde uluslararası referans alınan ders kitabını yayımladı."
+        },
+        {
+          "period": "2020-2026",
+          "title": "Finansal matematik ile derin sinir ağlarının kesişimi",
+          "detail": "Klasik stokastik PDE ve aktüeryal/reasürans fiyatlama modellerini güncel sinir ağı çözücüleriyle birleştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "Fizik-bilgili sinir ağları (PINN) ve reasürans / karma finansal fiyatlama problemleri üzerine 2026 çalışmaları.",
+        "Stokastik optimizasyon ve türev portföy modelleme araştırmaları (2024-2026)."
+      ],
+      "mailHook": "Doğrudan finansal mühendislik / hesaplamalı finans hattına ilgi duyan bir bilgisayar mühendisi adayı olarak ETF fiyat kestirimi bitirme projeni ve derin öğrenme mimari bilgini anlat; IAM Finansal Matematik veya Bilimsel Hesaplama tezi için yönlendirme iste.",
+      "supervisionNote": "ODTÜ IAM Finansal Matematik programı bilgisayar mühendisliği mezunlarını kabul ediyor; temel stokastik analiz hazırlığı mailde artı puan sağlar.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://ougur.iam.metu.edu.tr/"
+        },
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.metu.edu.tr/ougur"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ODTÜ AVESİS",
+          "url": "https://avesis.metu.edu.tr/ougur"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5017077810"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "CENG vs IAM Finansal Matematik kabul şartlarının 2026 güncellemesi"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

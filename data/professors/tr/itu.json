@@ -1,0 +1,501 @@
+{
+  "uni": "itu",
+  "verifiedAt": "2026-11-14",
+  "note": "İTÜ Bilgisayar ve Bilişim Fakültesi (Bilgisayar Mühendisliği ile Yapay Zekâ ve Veri Mühendisliği bölümleri) kadrosundan NLP, finansal bilgi çıkarımı, çok kipli görü, öneri sistemleri ve otonom ajanlar alanında 7 araştırmacı derlenmiştir.",
+  "professors": [
+    {
+      "id": "gulsen-eryigit",
+      "name": "Gülşen Eryiğit",
+      "title": "Prof. Dr.",
+      "department": "Yapay Zekâ ve Veri Mühendisliği",
+      "lab": "İTÜ Doğal Dil İşleme Grubu",
+      "email": "gulsenc@itu.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal",
+        "data-ir"
+      ],
+      "keywords": [
+        "İTÜ NLP Grubu kurucusu",
+        "Türkçe dependency parsing",
+        "SemEval ABSA 1.300+ atıf",
+        "instruction-following LLMs",
+        "çok kipli deyimsellik"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "bilgisayar-bilimleri",
+        "buyuk-veri-ve-is-analitigi"
+      ],
+      "summary": "İTÜ Türkçe Doğal Dil İşleme Grubu'nun kurucusu ve Türkiye'deki NLP ekosisteminin lokomotif isimlerindendir; Türkçe bağımlılık ayrıştırma (MaltParser), SemEval duygu/görüş madenciliği ve güncel yönerge-takip eden LLM araştırmalarına öncülük eder.",
+      "highlights": [
+        {
+          "period": "2008-2016",
+          "title": "İTÜ Türkçe NLP Pipeline & MaltParser (800+ atıf) ve SemEval ABSA (1.390+ atıf)",
+          "detail": "Türkçe sözdizimi ayrıştırma ve duygu analizi değerlendirmelerinde tüm dünyada temel alınan standart kaynak ve modelleri geliştirdi."
+        },
+        {
+          "period": "2024-2026",
+          "title": "Yönerge izleyen LLM'ler ve çok kipli dil anlayışı (LREC 2026)",
+          "detail": "Metin + görsel deyimsellik (multimodal idiomaticity) ve Türkçe büyük dil modellerinin yönerge takibi üzerine uluslararası konferans yayınları üretmektedir."
+        }
+      ],
+      "recentWork": [
+        "Instruction-Following LLMs (2026): Büyük dil modellerinin karmaşık çok adımlı yönergeleri izleme ve hata kalıpları üzerine inceleme.",
+        "LREC 2026: Çok kipli bağlamda deyimsel ifadelerin anlaşılması (Multimodal Idiomaticity)."
+      ],
+      "mailHook": "Madlen'de gerçek kullanıcı yönlendirmesi için çoklu LLM orkestrasyonu ve prompt/yönerge değerlendirme hattı kurmuş olman ile FinBERT/RoBERTa ince ayar deneyimini birleştirip İTÜ NLP Grubu'nda Türkçe/çok kipli LLM tezine talip olabilirsin.",
+      "supervisionNote": "Türkiye'deki en köklü NLP araştırma gruplarından birinin yöneticisi; hem akademik hem sektörel iş birlikleri güçlüdür.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://web.itu.edu.tr/gulsenc/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5030279774"
+        }
+      ],
+      "sources": [
+        {
+          "label": "İTÜ Web Sayfası",
+          "url": "https://web.itu.edu.tr/gulsenc/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5030279774"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi İTÜ NLP Grubu YL öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ahmet-cuneyd-tantug",
+      "name": "Ahmet Cüneyd Tantuğ",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "tantug@itu.edu.tr",
+      "fields": [
+        "ai",
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "llm-nlp",
+        "fin-ml",
+        "data-ir"
+      ],
+      "keywords": [
+        "Türkçe finans haberlerinden LLM bilgi grafı",
+        "BERT2D",
+        "TurkLink",
+        "bilgi çıkarımı",
+        "arama motorları"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "bilgisayar-bilimleri",
+        "buyuk-veri-ve-is-analitigi"
+      ],
+      "summary": "Türkçe makine çevirisi, morfolojik/subword temelli dönüştürücü mimariler (BERT2D) ve varlık bağlama (TurkLink) sonrası 2026 itibarıyla doğrudan Türkçe finans haberlerinden çok aşamalı LLM ile bilgi grafı çıkarımı üzerine çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2007-2020",
+          "title": "Türkçe İstatistiksel Makine Çevirisi, Bilgi Erişimi ve TurkLink / BERT2D",
+          "detail": "Türkçe-Türkî diller makine çevirisi ile iki boyutlu karakter/alt-kelime dikkat mimarisi (BERT2D) ve Türkçe varlık bağlama araçlarını geliştirdi."
+        },
+        {
+          "period": "2026",
+          "title": "Türkçe Finans Haberlerinden Çok Aşamalı LLM Çıkarımı ile Bilgi Grafı",
+          "detail": "Finansal metin akışlarından varlık-olay-ilişki yapılarını otomatik çıkaran çok aşamalı büyük dil modeli mimarisi yayımladı."
+        }
+      ],
+      "recentWork": [
+        "Türkçe Finans Haberlerinden Çok Aşamalı LLM Çıkarımı ile Bilgi Grafı Oluşturma (2026).",
+        "Türkçe büyük dil modelleri, RAG bilgi çıkarımı ve BERT tabanlı sınıflandırma araştırmaları (2024-2026)."
+      ],
+      "mailHook": "Senin profiline Türkiye'deki en doğrudan örtüşen hatlardan biri: FinBERT/RoBERTa ile finans haberlerinden sinyal çıkaran bitirme projeni ve Madlen çoklu LLM orkestrasyonunu Cüneyd Hoca'nın 2026 Türkçe Finans Haberleri Bilgi Grafı çalışmasıyla birebir birleştir.",
+      "supervisionNote": "Doğrudan finansal metin madenciliği + LLM çalışan nadir İTÜ öğretim üyelerinden.",
+      "links": [
+        {
+          "label": "İTÜ Akademi",
+          "url": "https://akademi.itu.edu.tr/tantug/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5086282318"
+        }
+      ],
+      "sources": [
+        {
+          "label": "İTÜ Akademi Profili",
+          "url": "https://akademi.itu.edu.tr/tantug/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5086282318"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "web.itu.edu.tr kişisel sayfası (500 döndü; akademi.itu.edu.tr güncel)",
+        "2026-2027 dönemi aktif YL kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gozde-unal",
+      "name": "Gözde Ünal",
+      "title": "Prof. Dr.",
+      "department": "Yapay Zekâ ve Veri Mühendisliği (Bölüm Başkanı)",
+      "email": "unalgo@itu.edu.tr",
+      "fields": [
+        "ai",
+        "bio",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "BRATS 7.200+ atıf",
+        "L'Oréal-UNESCO Ödülü",
+        "Georgia Tech / Siemens",
+        "tıbbi ve çok kipli görü",
+        "PI-NOMT"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "bilgisayar-bilimleri",
+        "hesaplamali-bilim-ve-muhendislik"
+      ],
+      "summary": "North Carolina State doktorası, Georgia Tech ve Siemens Corporate Research araştırmacılığı sonrası İTÜ Yapay Zekâ ve Veri Mühendisliği Bölüm Başkanı olan; 12.400+ atıfla bilgisayarlı görü ve tıbbi görüntü analizinin Türkiye'deki önde gelen bilim insanlarındandır.",
+      "highlights": [
+        {
+          "period": "2015",
+          "title": "BRATS Beyin Tümörü Segmentasyon Kıyaslaması — 7.200+ atıflı dönüm noktası",
+          "detail": "Tıbbi görüntülemede küresel standart hâline gelen BRATS (Multimodal Brain Tumor Image Segmentation Benchmark) çalışmasının çekirdek yazarları arasında yer aldı."
+        },
+        {
+          "period": "2008-günümüz",
+          "title": "L'Oréal-UNESCO Bilim Kadınları Ödülü & İTÜ Yapay Zekâ Bölümü Liderliği",
+          "detail": "İTÜ'de Yapay Zekâ ve Veri Mühendisliği Bölümü başkanlığını yürütürken üretici modeller, tıbbi görüntüleme ve görsel öğrenme alanında yüksek lisans/doktora grupları yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "PI-NOMT (2026): Fizik-bilgili / yeni nesil görsel ve medikal temsil öğrenme çalışmaları.",
+        "Difüzyon tabanlı görüntü sentezi, kendine denetlemeli tıbbi segmentasyon ve görsel Transformer mimarileri (2024-2026)."
+      ],
+      "mailHook": "ViT, ConvMixer ve MLP-Mixer görsel mimarilerini tek düzenekte eğitip kıyasladığın bitirme projenin mimari duyarlılığını öne çıkarıp, İTÜ Yapay Zekâ bölümü çatısında üretici/görsel temsil öğrenme araştırmalarına katılmak istediğini yaz.",
+      "supervisionNote": "Bölüm başkanı olduğu için oldukça yoğun bir takvime sahip; net, özlü ve mimari/kod odaklı bir ilk mesaj kritik.",
+      "links": [
+        {
+          "label": "İTÜ Akademi",
+          "url": "https://akademi.itu.edu.tr/unalgo/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5024107070"
+        }
+      ],
+      "sources": [
+        {
+          "label": "İTÜ Akademi Profili",
+          "url": "https://akademi.itu.edu.tr/unalgo/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5024107070"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi doğrudan tez kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "hazim-kemal-ekenel",
+      "name": "Hazım Kemal Ekenel",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "SiMiT Lab (Smart Interaction and Machine Intelligence)",
+      "email": "ekenel@itu.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "KIT doktorası",
+        "BAGEP 2018",
+        "Cycle-Dehaze 720+ atıf",
+        "FUNSD belge analizi",
+        "SMART Multimodal"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "bilgisayar-bilimleri",
+        "oyun-ve-etkilesim-teknolojileri"
+      ],
+      "summary": "Karlsruhe Institute of Technology (KIT) doktorası sonrası SiMiT Lab'i kuran; görüntü iyileştirme (Cycle-Dehaze), taranmış form/belge anlama (FUNSD), yüz analizi ve çok kipli etkileşim teknolojileri alanlarında çalışan BAGEP ödüllü profesördür.",
+      "highlights": [
+        {
+          "period": "2018",
+          "title": "BAGEP 2018 Ödülü & Cycle-Dehaze (CVPRW, 720+ atıf)",
+          "detail": "Eşleştirilmemiş görüntülerle sis giderme ve görsel iyileştirmede yüksek atıflı Cycle-Dehaze mimarisiyle aynı yıl BAGEP Genç Bilim İnsanı Ödülü kazandı."
+        },
+        {
+          "period": "2019",
+          "title": "FUNSD Form/Belge Anlama Kıyaslama Veri Seti (ICDARW, 460+ atıf)",
+          "detail": "Görsel + metinsel belge analizi (Document AI) alanında dünya genelinde referans alınan FUNSD veri setinin yazarlarındandır."
+        }
+      ],
+      "recentWork": [
+        "SMART Multimodal (2026): Çok kipli görsel-metinsel etkileşim ve akıllı ortam analizi çalışmaları.",
+        "Yüz/ifade analizi, belge OCR sonrası yapılandırılmış anlama ve gerçek zamanlı görsel modeller (2024-2026)."
+      ],
+      "mailHook": "Hem görsel yamaları işleyen derin omurgalar (ViT, ConvMixer, MLP-Mixer) hem de metin Transformer'ları (FinBERT/RoBERTa) aynı projede kullanmış olmanı vurgulayarak, Document AI / SMART Multimodal hattında çalışmak istediğini anlat (ayrıca Almanya KIT kökeni de ortak ilgi bağı kurabilir).",
+      "supervisionNote": "KIT Almanya bağlantıları güçlü olan ve hem Bilgisayarlı Görü hem Belge/Çok Kipli AI tarafında düzenli YL tezi yöneten bir laboratuvar.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://web.itu.edu.tr/ekenel/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5009982931"
+        }
+      ],
+      "sources": [
+        {
+          "label": "İTÜ Web Sayfası",
+          "url": "https://web.itu.edu.tr/ekenel/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5009982931"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi SiMiT Lab öğrenci kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sule-gunduz-oguducu",
+      "name": "Şule Gündüz Öğüdücü",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği / Yapay Zekâ ve Veri Mühendisliği",
+      "email": "sgunduz@itu.edu.tr",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "zamansal çizge ağları",
+        "TMLR 2026 Graph Generation",
+        "öneri sistemleri adaleti",
+        "büyük veri analitiği",
+        "talep tahmini"
+      ],
+      "programs": [
+        "buyuk-veri-ve-is-analitigi",
+        "bilgisayar-muhendisligi",
+        "bilgisayar-bilimleri"
+      ],
+      "summary": "İstanbul Teknik Üniversitesi'nde öneri sistemleri, zamansal çizge üretimi/sinir ağları (Temporal GNN), büyük ölçekli talep tahmini ve algoritmik adalet (fairness) üzerine çalışan kıdemli veri bilimi ve makine öğrenmesi profesörüdür.",
+      "highlights": [
+        {
+          "period": "2003-2020",
+          "title": "Web madenciliği ve öneri sistemlerinde İTÜ veri bilimi ekolü",
+          "detail": "Kullanıcı davranış modelleme, çok boyutlu öneri sistemleri ve büyük veri akışı analitiği konularında on yıllara yayılan akademik literatür ve kitap bölümleri üretti."
+        },
+        {
+          "period": "2025-2026",
+          "title": "TMLR 2026 zamansal çizge üretimi & PeerJ 2026 adil öneri sistemleri",
+          "detail": "Zamana duyarlı rastgele yürüyüşlerle çizge üretimi (TMLR 2026) ve öneri sistemlerinin veri/model odaklı adalet değerlendirmesi üzerine güncel çalışmalar yayımladı."
+        }
+      ],
+      "recentWork": [
+        "Graph Generation via Temporal-Aware Biased Walks (Transactions on Machine Learning Research — TMLR, 2026).",
+        "Fair assessment of fair recommender systems: an experimental framework on model and data characteristics (PeerJ Computer Science, 2026).",
+        "Adaptive Intrusion Detection for Evolving RPL IoT Attacks Using Incremental Learning (IEEE CCNC, 2026)."
+      ],
+      "mailHook": "Zamansal veri akışlarından örüntü çıkarma ve ölçeklenebilir veri sistemleri (Eurtifact'taki backend/Kubernetes altyapısı + finansal zaman serisi projesi) deneyimini Şule Hoca'nın TMLR 2026 zamansal çizge ve büyük ölçekli öneri/tahmin hattıyla bağdaştır.",
+      "supervisionNote": "Büyük Veri ve İş Analitiği ile Bilgisayar Mühendisliği lisansüstü programlarında çok aktif tez danışmanı.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://web.itu.edu.tr/sgunduz/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "İTÜ Web Sayfası",
+          "url": "https://web.itu.edu.tr/sgunduz/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex tam ID eşleşmesi ve 2026-2027 dönemine özel YL kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sanem-sariel",
+      "name": "Sanem Sarıel",
+      "title": "Prof. Dr.",
+      "department": "Yapay Zekâ ve Veri Mühendisliği",
+      "lab": "AIRLab (Artificial Intelligence and Robotics)",
+      "email": "sariel@itu.edu.tr",
+      "fields": [
+        "robo",
+        "ai"
+      ],
+      "topics": [
+        "rl-agents",
+        "multimodal",
+        "vision"
+      ],
+      "keywords": [
+        "çok kipli robotik hata tespiti",
+        "IEEE RA-L / IROS 2025",
+        "çoklu robot planlama",
+        "görsel hikâyeleme (AI Magazine 2026)"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "kontrol-ve-otomasyon-mekatronik",
+        "bilgisayar-bilimleri"
+      ],
+      "summary": "Georgia Tech ziyaretçi araştırmacılığı sonrasında İTÜ Yapay Zekâ ve Veri Mühendisliği Bölümü'nde AIRLab'i yöneten; otonom manipülasyonda çok kipli hata tespiti, çoklu robot görev paylaşımı ve güncel olarak görsel-metin hikâyeleme/mizah üreten yapay zekâ konularında çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2007-2020",
+          "title": "Çoklu robot görev dağıtımı ve bilişsel robotik planlama",
+          "detail": "Dinamik ortamlarda robotların belirsizlik altında görev paylaşımı ve fiziksel sahne keşfi üzerine çok atıflı sistemler geliştirdi."
+        },
+        {
+          "period": "2024-2026",
+          "title": "IEEE RA-L çok kipli hata tespiti, IROS 2025 & AI Magazine 2026",
+          "detail": "Görsel/dokunsal çok kipli sinyallerden robot manipülasyon hatalarını gerçek zamanlı algılama ve Metin Sezgin ile yaratıcı çok kipli AI üzerine yayınlar yaptı."
+        }
+      ],
+      "recentWork": [
+        "Hybrid humor: Investigating AI's potential in cartoon caption writing (AI Magazine, 2026 — Metin Sezgin ile).",
+        "Real-Time Manipulation Action Recognition with a Factorized Graph Sequence Encoder (IROS 2025).",
+        "Multimodal Detection and Classification of Robot Manipulation Failures (IEEE RA-L, 2024)."
+      ],
+      "mailHook": "Görsel + zamansal çok kipli öğrenme ve gerçek zamanlı yazılım orkestrasyonu geçmişini anlatarak, Sanem Hoca'nın çok kipli olay/hata tespiti ve çizge dizi kodlayıcıları üzerine çalışma isteğini paylaş.",
+      "supervisionNote": "Çok disiplinli çalışmalara açık, hem robotik ajanlara hem çok kipli AI projelerine destek veren bir araştırma ortamı.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://web.itu.edu.tr/sariel/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "İTÜ Web Sayfası",
+          "url": "https://web.itu.edu.tr/sariel/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex tam ID eşleşmesi ve 2026-2027 öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "zehra-cataltepe",
+      "name": "Zehra Çataltepe",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "cataltepe@itu.edu.tr",
+      "fields": [
+        "ai",
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "fin-ml",
+        "ml-dl",
+        "data-ir"
+      ],
+      "keywords": [
+        "Borsa İstanbul gün içi CNN kestirimi",
+        "TAZI AI kurucu CEO",
+        "Caltech doktorası",
+        "akan veri (streaming ML)",
+        "açıklanabilir AI"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "buyuk-veri-ve-is-analitigi"
+      ],
+      "summary": "Caltech doktoralı, Bell Labs ve Siemens Research geçmişli; İTÜ Bilgisayar Mühendisliği'nde profesörlüğünün yanı sıra TAZI AI kurucu ortağı ve CEO'su olarak finansal gün içi fiyat tahmini, akan veri makine öğrenmesi ve kurumsal karar zekâsı alanlarında tanınır.",
+      "highlights": [
+        {
+          "period": "1998-2016",
+          "title": "Caltech / Bell Labs ve akan veri (continuous ML) araştırmaları",
+          "detail": "Konsept kayması (concept drift) altında uyarlanabilir modeller ve özellik seçimi konusunda uluslararası literatür oluşturdu."
+        },
+        {
+          "period": "2020-2024",
+          "title": "Borsa İstanbul (BIST) gün içi derin öğrenme tahmini (200+ atıf)",
+          "detail": "Çoklu derin ağlarla gün içi Borsa İstanbul hisse/endeks yön kestirimini inceleyen öncü finansal ML çalışması yüksek atıf aldı."
+        }
+      ],
+      "recentWork": [
+        "Açıklanabilir ve uyarlanabilir kurumsal ML (TAZI AI & akademik iş birlikleri) ile finans/sigorta karar analitiği çalışmaları."
+      ],
+      "mailHook": "BIST/ETF üzerinde zaman serisi + görsel teknik grafik yamaları + NLP sinyallerini birleştirdiğin bitirme çalışmanı Zehra Hoca'nın Borsa İstanbul gün içi derin öğrenme çalışmasıyla doğrudan kıyaslayarak yaz; endüstriyel ML ürünü çıkarma refleksini (Madlen/Eurtifact) de belirt.",
+      "supervisionNote": "İTÜ Bilgisayar Mühendisliği kadrosunda profesör olarak yer almakla birlikte TAZI AI CEO'luğu nedeniyle İTÜ Akademi profili (kullanıcı bulunamadi döndü) ve aktif tez danışmanlığı kotası önceden mutlaka teyit edilmelidir.",
+      "links": [
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5077508472"
+        },
+        {
+          "label": "TAZI AI",
+          "url": "https://tazi.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5077508472"
+        },
+        {
+          "label": "TAZI AI Liderlik",
+          "url": "https://tazi.ai/"
+        }
+      ],
+      "status": "tahmin",
+      "unverified": [
+        "İTÜ Akademi sayfası (akademi.itu.edu.tr/cataltepe/ kaldırılmış görünüyor)",
+        "2026 yılı itibarıyla İTÜ bünyesinde aktif YL tez danışmanlığı kabul edip etmediği"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

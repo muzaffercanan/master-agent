@@ -1,0 +1,338 @@
+{
+  "uni": "gsu",
+  "verifiedAt": "2026-11-14",
+  "note": "Galatasaray Üniversitesi Mühendislik ve Teknoloji Fakültesi (Bilgisayar Mühendisliği ve Endüstri Mühendisliği) AVESİS profillerinden aktif 5 yapay zekâ ve veri bilimi araştırmacısı doğrulanmıştır. GSÜ küçük ama Frankofon (ENS Lyon / CNRS / Bourgogne bağlantılı) güçlü bir akademik kadroya sahiptir.",
+  "professors": [
+    {
+      "id": "gunce-keziban-orman",
+      "name": "Günce Keziban Orman",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "korman@gsu.edu.tr",
+      "fields": [
+        "ai",
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "fin-ml",
+        "data-ir",
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "CNRS / Bourgogne PhD",
+        "finansal varlık seçimi karmaşık ağlar (Machine Learning 2026)",
+        "görsel+başlık LLM çıkarımı",
+        "çizge madenciliği"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Fransa Université de Bourgogne / CNRS doktoralı; karmaşık ağlarda topluluk/yapı madenciliği sonrası 2026 itibarıyla doğrudan *Machine Learning* dergisinde yayımlanan karmaşık ağ tabanlı finansal varlık seçimi ve emlak ilanı görüntü+metin LLM çıkarımı üzerine çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2011-2023",
+          "title": "CNRS / Bourgogne doktorası ve karmaşık ağ topoloji değerlendirmesi",
+          "detail": "Gerçekçi sentetik ağ üreteçleri (LFR kıyaslamaları) ve çizge merkezilik ölçütleriyle ağ bilimi alanında 730+ atıf aldı."
+        },
+        {
+          "period": "2026",
+          "title": "Machine Learning (2026) Finansal Varlık Seçimi & Çok Kipli LLM Bilgi Çıkarımı",
+          "detail": "Finansal varlık korelasyonlarını karmaşık ağlarla modelleyip portföy/varlık seçimi yapan *Machine Learning* dergi makalesi ve görüntü+metin başlıklarından LLM ile öznitelik çıkaran çalışmalar yayımladı."
+        }
+      ],
+      "recentWork": [
+        "Complex Network-Based Financial Asset Selection (Machine Learning dergisi, 2026).",
+        "Real Estate Image + Title Attribute Extraction with Large Language Models (2026)."
+      ],
+      "mailHook": "Senin profiline olağanüstü uyumlu: Hem ETF/varlık finansal tahminin (2026 *Machine Learning* finansal varlık seçimi makalesiyle), hem de görüntü+metin çok kipli LLM çıkarımı deneyiminle Günce Hoca'nın iki 2026 yayınına birden dokunuyorsun — ikisini de mutlaka an.",
+      "supervisionNote": "İstanbul'da Frankofon ağları (Bourgogne/Lyon/CNRS) güçlü, finansal ML + çok kipli LLM çalışan çok niş ve değerli bir danışman.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.gsu.edu.tr/gkorman"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5040564534"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GSÜ AVESİS",
+          "url": "https://avesis.gsu.edu.tr/gkorman"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5040564534"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi Bilgisayar Mühendisliği YL tez kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gulfem-isiklar-alptekin",
+      "name": "Gülfem Işıklar Alptekin",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği (Bölüm Başkanı)",
+      "email": "gisiklar@gsu.edu.tr",
+      "fields": [
+        "swe",
+        "ai",
+        "is"
+      ],
+      "topics": [
+        "llm-nlp",
+        "systems-ai",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ENS Lyon geçmişi",
+        "çoklu-LLM iş akışı (2026)",
+        "ML test etiketleme",
+        "akıllı karar sistemleri"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "ENS Lyon ziyaretçi araştırmacılığı da yapmış Galatasaray Üniversitesi Bilgisayar Mühendisliği Bölüm Başkanıdır; akıllı sistemler ve çok kriterli karar destekten 2026 itibarıyla çoklu-LLM iş akışıyla makine öğrenmesi test etiketleme hatlarına yönelmiştir.",
+      "highlights": [
+        {
+          "period": "2008-2023",
+          "title": "Hizmet odaklı bilgi sistemleri, eniyileme ve karar destek sistemleri",
+          "detail": "Karmaşık mühendislik ve bilişim sistemlerinde oyun kuramı, kalite odaklı servis seçimi ve akıllı karar destek üzerine çok sayıda yayın üretti."
+        },
+        {
+          "period": "2026",
+          "title": "Multi-LLM Workflow for Machine Learning Test Annotation (2026)",
+          "detail": "Birden fazla büyük dil modelini iş birliği/iş akışı içinde koşturarak otomatik veri/test etiketleme doğruluğunu artıran çerçeve geliştirdi."
+        }
+      ],
+      "recentWork": [
+        "Multi-LLM Workflow for Machine Learning Test Annotation (2026)."
+      ],
+      "mailHook": "Madlen'de farklı büyük dil modellerini tek orkestrasyon akışında yönlendirip çalıştırmış olman, Gülfem Hoca'nın 2026 Multi-LLM Workflow çalışmasının birebir endüstriyel karşılığı; bunu vurgulayarak danışmanlık talep et.",
+      "supervisionNote": "GSÜ Bilgisayar Mühendisliği Bölüm Başkanı olduğu için hem bölüm kabul koşulları hem tez danışmanlığı açısından doğrudan en etkili kapı.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.gsu.edu.tr/gisiklar"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5044826467"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GSÜ AVESİS",
+          "url": "https://avesis.gsu.edu.tr/gisiklar"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5044826467"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "GSÜ İngilizce/Fransızca dil şartı ve 2026-2027 dönemine özel YL kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "uzay-cetin",
+      "name": "Uzay Çetin",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "ucetin@gsu.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Türkçe Dense Retriever sağlamlığı (2026)",
+        "OCR gürültüsüne dayanıklı RAG",
+        "karmaşık sistemler",
+        "veri bilimi"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Karmaşık ağ dinamikleri ve hesaplamalı veri biliminin ardından günümüzde bilgi erişimi, vektör arama (dense retrieval) sağlamlığı ve Türkçe doğal dil işleme boru hatları üzerine odaklanan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2026",
+          "title": "Türkçe Dense Retriever Modellerinin OCR Gürültüsüne Dayanıklılığı (2026)",
+          "detail": "Arşiv/belge taramalarından gelen bozuk OCR çıktıları üzerinde RAG ve yoğun vektör erişicilerinin (dense retrievers) performans düşüşünü ölçümleyip iyileştirdi."
+        }
+      ],
+      "recentWork": [
+        "Robustness of Turkish Dense Retrievers to OCR Noise (2026).",
+        "Türkçe metin temsilleri, RAG ve toplumsal/ağ veri bilimi çalışmaları (2024-2026)."
+      ],
+      "mailHook": "Madlen'de LLM yönlendirme/RAG altyapısı kurmuş olman ile FinBERT/RoBERTa tokenizer hassasiyeti üzerine gözlemlerini birleştirerek Uzay Hoca'nın 2026 Türkçe Dense Retriever gürültü dayanıklılığı hattıyla bağlantı kur.",
+      "supervisionNote": "Pratik NLP, RAG arama kalitesi ve veri bilimi odaklı genç araştırmacı.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.gsu.edu.tr/ucetin"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5075046515"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GSÜ AVESİS",
+          "url": "https://avesis.gsu.edu.tr/ucetin"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5075046515"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi aktif YL öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "serhan-danis",
+      "name": "F. Serhan Daniş",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "sdanis@gsu.edu.tr",
+      "fields": [
+        "robo",
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "parçacık filtreleri",
+        "olasılıksal takip",
+        "sensör füzyonu",
+        "robotik konumlama"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Boğaziçi/GSÜ ekolünden olasılıksal robotik, parçacık filtreleri (particle filters), hedef takibi ve çoklu-sensör füzyonu üzerine çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2017-günümüz",
+          "title": "Gürültülü sinyallerde Bayesçi parçacık filtreleme ve sensör füzyonu",
+          "detail": "İç mekân konumlama ve otonom sistem takibinde olasılıksal durum kestirimi yöntemleri geliştirdi."
+        }
+      ],
+      "recentWork": [
+        "Sensör füzyonu, parçacık filtresi ve robotik/otonom algılama çalışmaları (2023-2025)."
+      ],
+      "mailHook": "Farklı sinyal kanallarını (görsel + metin + sayısal zaman serisi) gürültülü veri altında birleştirme yaklaşımını sensör füzyonu ve olasılıksal takip problemlerine uyarlama ilgin üzerinden ulaşabilirsin.",
+      "supervisionNote": "Robotik, otonom sistem ve Bayesçi kestirim ağırlıklı konularla ilgilenenler için.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.gsu.edu.tr/sdanis"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5040215804"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GSÜ AVESİS",
+          "url": "https://avesis.gsu.edu.tr/sdanis"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5040215804"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026 yılı itibarıyla güncel yeni yayınları"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sadettin-emre-alptekin",
+      "name": "S. Emre Alptekin",
+      "title": "Prof. Dr.",
+      "department": "Endüstri Mühendisliği (Fakülte Dekanı)",
+      "email": "ealptekin@gsu.edu.tr",
+      "fields": [
+        "or",
+        "ai",
+        "is"
+      ],
+      "topics": [
+        "ml-dl",
+        "data-ir"
+      ],
+      "keywords": [
+        "yöneylem araştırması + AI",
+        "karar destek sistemleri",
+        "tahminleme ve talep analitiği",
+        "Mühendislik Dekanı"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Galatasaray Üniversitesi Mühendislik ve Teknoloji Fakültesi Dekanıdır; yöneylem araştırması, bulanık/çok kriterli karar destek sistemleri ve makine öğrenmesi tabanlı tahminleme üzerine çalışmalar yürütmektedir.",
+      "highlights": [
+        {
+          "period": "2010-günümüz",
+          "title": "Karar Destek Sistemleri & Yapay Öğrenme Tabanlı Endüstriyel Analitik",
+          "detail": "Endüstriyel süreç optimizasyonu ile tahmin modellerini birleştiren karar destek sistemleri literatüründe ortak çalışmalar üretti."
+        }
+      ],
+      "recentWork": [
+        "Makine öğrenmesi ve optimizasyon destekli karar analitiği araştırmaları (2023-2025)."
+      ],
+      "mailHook": "Bilgisayar Mühendisliği bünyesinde ortak danışmanlı veya karar-destek/optimizasyon kesişimli bir tez planlıyorsan, Madlen LLM yönlendirme ve Eurtifact optimizasyon deneyimlerini anlatabilirsin.",
+      "supervisionNote": "Endüstri Mühendisliği profesörü ve Fakülte Dekanı olduğundan Bilgisayar Müh. programı tezi için ortak danışmanlık statüsünü netleştirmek gerekir.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.gsu.edu.tr/ealptekin"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5044746848"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GSÜ AVESİS",
+          "url": "https://avesis.gsu.edu.tr/ealptekin"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5044746848"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Bilgisayar Mühendisliği yüksek lisans programında doğrudan tek başına tez alıp alamadığı"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "uni": "tobb",
+  "verifiedAt": "2026-11-14",
+  "note": "TOBB ETÜ Bilgisayar Mühendisliği ve Yapay Zekâ Mühendisliği akademik kadro sayfalarından 5 aktif araştırmacı derlenmiştir. Daha önce TOBB ETÜ ile ilişkilendirilen Mücahid Kutlu'nun Katar Üniversitesi'ne, Tansel Özyer'in Ankara Medipol Üniversitesi'ne, Burçin Çakır'ın da Bilkent EE kadrosuna geçiş yaptığı teyit edildiğinden çıkarılmışlardır.",
+  "professors": [
+    {
+      "id": "ahmet-murat-ozbayoglu",
+      "name": "Ahmet Murat Özbayoğlu",
+      "title": "Prof. Dr.",
+      "department": "Yapay Zekâ Mühendisliği (Bölüm Başkanı) / Bilgisayar Mühendisliği",
+      "email": "mozbayoglu@etu.edu.tr",
+      "fields": [
+        "fin",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "vision",
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "CNN-TA (zaman serisini görüntüye çevirme)",
+        "CNN-TA + FinBERT 2026",
+        "10.400+ atıf",
+        "algoritmik trade",
+        "Financial DL Review"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Missouri S&T doktoralı, Türkiye'nin ilk Yapay Zekâ Mühendisliği bölümlerinden birinin başkanı ve 10.400+ atıflı finansal derin öğrenme öncüsüdür; 2018'de CNN-TA ile finansal zaman serisini 2B görüntüye dönüştürüp CNN ile trade etmeyi literatüre kazandırmış, 2026'da bunu doğrudan FinBERT duygu füzyonuyla birleştirmiştir.",
+      "highlights": [
+        {
+          "period": "2018-2020",
+          "title": "CNN-TA (Applied Soft Computing 2018) & Deep Learning for Financial Applications Survey (2020)",
+          "detail": "Teknik göstergeleri 2 boyutlu görüntü matrislerine dönüştürüp derin evrişimli ağlarla al-sat sinyali üreten CNN-TA ve 1.000+ atıflı finansal derin öğrenme taramasıyla dünya çapında tanındı."
+        },
+        {
+          "period": "2025-2026",
+          "title": "Çok Kipli Hisse Tahmini (ICAART 2025) & CNN-TA + FinBERT Duygu Füzyonu (IEEE SIU 2026)",
+          "detail": "Görsel teknik gösterge haritalarıyla haber duygu modellerini (FinBERT) birleştiren çok kipli finansal tahmin çalışmaları üretti."
+        }
+      ],
+      "recentWork": [
+        "CNN-TA + FinBERT Sentiment Fusion for Algorithmic Stock Prediction (IEEE SIU 2026, Bahaeddin Eravcı ile).",
+        "Multimodal Stock Trend Prediction with Technical Indicators & Financial News (ICAART 2025)."
+      ],
+      "mailHook": "Türkiye'de profilinle %100 birebir örtüşen akademisyen: Senin Özyeğin bitirme projen (ViT/ConvMixer/MLP-Mixer + FinBERT/RoBERTa ile ETF fiyat tahmini), doğrudan Murat Hoca'nın CNN-TA ve 2026 CNN-TA + FinBERT Sentiment Fusion çizgisinin üstüne oturuyor. Mimari kıyaslama sonuçlarını sunarak doğrudan ortak proje / YL tezi iste.",
+      "supervisionNote": "TOBB ETÜ ortak eğitim (co-op) ekosistemiyle iç içe, uygulamalı finansal yapay zekâ tezi yapmak isteyenler için Türkiye'deki bir numaralı eşleşme.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu (AI Müh.)",
+          "url": "https://www.etu.edu.tr/tr/bolum/yapay-zeka-muhendisligi/akademik-kadro"
+        },
+        {
+          "label": "Bölüm Kadrosu (Bilgisayar)",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TOBB ETÜ AI Mühendisliği Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/yapay-zeka-muhendisligi/akademik-kadro"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex tam ID eşleşmesi ve 2026-2027 dönemi burslu öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bahaeddin-eravci",
+      "name": "Bahaeddin Eravcı",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği (Bölüm Bşk. Yrd.) / Yapay Zekâ Mühendisliği",
+      "email": "beravci@etu.edu.tr",
+      "fields": [
+        "ai",
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "CNN-TA + FinBERT 2026",
+        "Türkçe atıf niyeti LLM / DSPy",
+        "GNN quantization (CIKM 2023)",
+        "verimli LLM"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "TOBB ETÜ Bilgisayar Mühendisliği Bölüm Başkan Yardımcısı ve Yapay Zekâ Mühendisliği öğretim üyesidir; çizge sinir ağları niceleme (CIKM 2023), DSPy/LLM optimizasyonu (2025) ve Murat Özbayoğlu ile CNN-TA + FinBERT finansal tahmin (IEEE SIU 2026) çalışmaları yürütür.",
+      "highlights": [
+        {
+          "period": "2023-2025",
+          "title": "CIKM 2023 GNN Kuantizasyonu & DSPy ile Türkçe Bilimsel Atıf Niyeti (arXiv:2509.21907)",
+          "detail": "Çizge ağlarının bellek/hız sıkıştırmasının ardından DSPy programatik prompt optimizasyonuyla Türkçe dil modellerini değerlendirdi."
+        },
+        {
+          "period": "2026",
+          "title": "IEEE SIU 2026 — CNN-TA + FinBERT Duygu Füzyonu",
+          "detail": "Ahmet Murat Özbayoğlu ile birlikte teknik analiz görüntü temsilleri ve FinBERT haber sinyallerini birleştiren hibrit borsa modeli yayımladı."
+        }
+      ],
+      "recentWork": [
+        "CNN-TA + FinBERT Sentiment Fusion (IEEE SIU 2026).",
+        "Turkish Citation Intent Classification with LLMs and DSPy (arXiv:2509.21907, 2025)."
+      ],
+      "mailHook": "Hem bitirme projendeki FinBERT + görsel borsa sinyali füzyonu (2026 SIU makalesi), hem de Madlen'deki çoklu LLM yönlendirme ve sistematik prompt optimizasyonu deneyimin (2025 DSPy çalışması) Bahaeddin Hoca'yla çift koldan örtüşüyor.",
+      "supervisionNote": "Genç ve çok erişilebilir bölüm yöneticisi; hem finansal AI hem LLM mühendisliği tezleri için harika bir alternatif.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        },
+        {
+          "label": "AI Müh. Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/yapay-zeka-muhendisligi/akademik-kadro"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TOBB ETÜ Bilgisayar Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex tam ID eşleşmesi ve 2026-2027 dönemi YL kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "semih-yumusak",
+      "name": "Semih Yumuşak",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "syumusak@etu.edu.tr",
+      "fields": [
+        "ai",
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir",
+        "fin-ml"
+      ],
+      "keywords": [
+        "RAG ve LLM ajanları",
+        "bilgi çizgeleri (Knowledge Graphs)",
+        "IEEE Big Data finansal sosyal medya",
+        "anlamsal web"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Bilgi çizgeleri (Knowledge Graphs), anlamsal veri mühendisliği, IEEE Big Data finansal sosyal medya manipülasyonu analizi ve 2026 itibarıyla RAG (Retrieval-Augmented Generation) tabanlı LLM sistemleri üzerine çalışmaktadır.",
+      "highlights": [
+        {
+          "period": "2018-2025",
+          "title": "Sosyal Medyada Borsa Manipülasyonu (IEEE Big Data) & Bilgi Çizgeleri",
+          "detail": "Finansal piyasa spekülatörlerinin sosyal medya ağ davranışlarını büyük veri ve çizge analiziyle inceledi."
+        },
+        {
+          "period": "2026",
+          "title": "Eğitsel ve Kurumsal RAG Tabanlı LLM Mimarileri",
+          "detail": "Erişim destekli üretim (RAG) ve bilgi çizgesi destekli akıl yürütme sistemleri üzerine yayınlar yaptı."
+        }
+      ],
+      "recentWork": [
+        "RAG (Retrieval-Augmented Generation) tabanlı LLM öğretim/rehberlik sistemleri (2026).",
+        "Bilgi çizgesi zenginleştirme ve büyük veri akışı analitiği çalışmaları (2024-2026)."
+      ],
+      "mailHook": "Madlen'de farklı büyük dil modellerini yönlendiren üretim orkestrasyonu kurmuş olman ve Eurtifact Kubernetes/backend sistem tecrüben, Semih Hoca'nın RAG ve kurumsal bilgi çizgesi destekli LLM mimarileri için güçlü bir zemin sunuyor.",
+      "supervisionNote": "Uygulamalı RAG, LLM ve veri mühendisliği ağırlıklı yüksek lisans tezlerine sıcak bakıyor.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TOBB ETÜ Bilgisayar Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex tam ID eşleşmesi ve 2026-2027 dönemi YL kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "cigdem-avci",
+      "name": "Çiğdem Avcı",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "cigdemavci@etu.edu.tr",
+      "fields": [
+        "swe",
+        "sec",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Wageningen PhD 2024",
+        "yapay zekâ güvenliği ve mimarisi",
+        "açıklanabilir AI",
+        "Cluster Computing Transformer tasarımı"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Mart 2024 Wageningen Üniversitesi (Hollanda) veri-yoğun sistemlerin siber güvenlik tasarımı doktorasının ardından TOBB ETÜ Bilgisayar Mühendisliği kadrosunda yapay zekâ mühendisliği, açıklanabilir AI ve Transformer/LSTM tabanlı siber güvenlik sistemleri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2024",
+          "title": "Wageningen Üniversitesi doktorası & Cluster Computing Transformer Mimarisi",
+          "detail": "Veri-yoğun ve AI tabanlı sistemlerde siber güvenlik mimari tasarım taktikleri (tailoring transformer architectures to cybersecurity) üzerine doktora tezi ve dergi makalesi yayımladı."
+        }
+      ],
+      "recentWork": [
+        "Design tactics for tailoring transformer architectures to cybersecurity challenges (Cluster Computing, 2024).",
+        "Cybersecurity design of data-intensive systems ve güvenli/açıklanabilir AI sistem mimarileri (2024-2025)."
+      ],
+      "mailHook": "Eurtifact'teki backend + Kubernetes altyapı tecrübenle Madlen'deki çoklu LLM yönlendirme mimarisi deneyimlerini birleştirip, veri-yoğun ve güvenli AI sistem tasarımı konusunda YL tezi ilgini yazabilirsin.",
+      "supervisionNote": "Yeni doktorasını tamamlamış ve yazılım mimarisi + AI kesişiminde öğrenci almakta olan genç bir kadro üyesi.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TOBB ETÜ Bilgisayar Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026 yılı bireysel yayın güncellemeleri ve YL kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "oguz-ergin",
+      "name": "Oğuz Ergin",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "oergin@etu.edu.tr",
+      "fields": [
+        "comp",
+        "sec",
+        "ai"
+      ],
+      "topics": [
+        "systems-ai"
+      ],
+      "keywords": [
+        "bilgisayar mimarisi",
+        "RISC-V işlemciler",
+        "çizge hızlandırıcılar (Halis)",
+        "SUNY Binghamton PhD",
+        "Intel geçmişi"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "SUNY Binghamton doktorası ve Intel Labs geçmişli; Türkiye'nin açık kaynak RISC-V işlemci ekosistemi (Kasırga Lab) ve büyük çizge/yapay zekâ iş yükleri için donanım hızlandırıcıları (Halis vb.) üzerine çalışan önde gelen sistem/donanım profesörüdür.",
+      "highlights": [
+        {
+          "period": "2006-günümüz",
+          "title": "Kasırga Araştırma Laboratuvarı ve Ulusal Açık Kaynak RISC-V İşlemci Ekosistemi",
+          "detail": "Çok sayıda yerli işlemci ve donanım güvenliği projesiyle Türkiye'de donanım-yazılım ortak tasarımının önde gelen okullarından birini kurdu."
+        }
+      ],
+      "recentWork": [
+        "Halis: Büyük ölçekli çizge örüntü madenciliği donanım hızlandırıcısı ve RISC-V yapay zekâ/bellek mimarisi çalışmaları (2023-2025)."
+      ],
+      "mailHook": "Ana odağın saf ML/LLM olsa da, çıkarım (inference) verimliliği ve donanım-farkındalıklı AI sistemleri perspektifinle sistem/mimari yönlü seçenek arıyorsan Eurtifact altyapı geçmişini vurgulayabilirsin.",
+      "supervisionNote": "Donanım/işlemci ve AI hızlandırıcıları kesişimi ağırlıklı; saf NLP/finans isteyenler için Murat Özbayoğlu, Bahaeddin Eravcı ve Semih Yumuşak önceliklidir.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5052707216"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TOBB ETÜ Bilgisayar Kadrosu",
+          "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5052707216"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026 yılı itibarıyla saf AI çıkarım hızlandırma açık tez konusu olup olmadığı"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

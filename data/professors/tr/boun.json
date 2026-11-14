@@ -1,0 +1,479 @@
+{
+  "uni": "boun",
+  "verifiedAt": "2026-11-14",
+  "note": "Boğaziçi Üniversitesi Bilgisayar Mühendisliği (CMPE) ve Finans Mühendisliği/Ekonomi hattından aktif yapay zekâ, NLP, çok kipli öğrenme ve kantitatif finans araştırmacıları derlenmiştir. Daha önce burada yer alan Emre Uğur'un güncel kadrosunun ODTÜ CENG'e taşındığı teyit edilip listeden çıkarılmıştır.",
+  "professors": [
+    {
+      "id": "arzucan-ozgur",
+      "name": "Arzucan Özgür",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "TABI Lab (Text Analytics and Bioinformatics)",
+      "email": "arzucan.ozgur@bogazici.edu.tr",
+      "fields": [
+        "ai",
+        "bio",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl",
+        "data-ir"
+      ],
+      "keywords": [
+        "ERC Consolidator LifeLU",
+        "BAGEP",
+        "NLP ve dil modelleri",
+        "DeepDTA",
+        "biyoinformatik metin madenciliği"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "veri-bilimi-ve-yapay-zeka",
+        "bilissel-bilim"
+      ],
+      "summary": "Michigan Üniversitesi doktorası sonrasında Boğaziçi CMPE Bölüm Başkanlığı ve TABI Lab liderliğini yürüten; hem Türkçe/çok dilli NLP hem de protein-ilaç etkileşimi (DeepDTA) gibi alanlarda ERC Consolidator sahibi üst düzey araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2016",
+          "title": "Bilim Akademisi BAGEP Genç Bilim İnsanı Ödülü",
+          "detail": "Doğal dil işleme ve biyomedikal metin/sekans madenciliğindeki katkılarıyla BAGEP ödülü aldı."
+        },
+        {
+          "period": "2018",
+          "title": "DeepDTA (Bioinformatics) — 1.800+ atıflı dönüm noktası çalışması",
+          "detail": "İlaç-hedef bağlanma afinitesini derin öğrenme ile dizi temsilleri üzerinden öngören DeepDTA çalışması alanda standart referans hâline geldi."
+        },
+        {
+          "period": "2022-günümüz",
+          "title": "ERC Consolidator Grant (LifeLU) & Boğaziçi CMPE Bölüm Başkanlığı",
+          "detail": "Avrupa Araştırma Konseyi (ERC) Consolidator hibesi alan LifeLU projesiyle dil modellerini ve biyolojik dil temsillerini aynı çatı altında birleştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "PUFFIN (2026): Protein/sekans ve yapısal temsilleri birleştiren güncel derin öğrenme çalışması.",
+        "ERC LifeLU kapsamında düşük kaynaklı diller, Türkçe NLP ve biyolojik dizi modellerine dönük yayınlar (2024-2026)."
+      ],
+      "mailHook": "FinBERT/RoBERTa ve uzmanlaşmış sekans tokenlaştırması üzerine inşa ettiğin bitirme projeni ile Madlen'deki çoklu LLM yönlendirme tecrübeni, Arzucan Hoca'nın LifeLU dil temsil ve sekans öğrenme vizyonuyla bağdaştırarak mail at.",
+      "supervisionNote": "Türkiye'de ERC Consolidator yürüten sayılı Bilgisayar Mühendisliği hocalarından; güçlü araştırma motivasyonu ve Türkçe/İngilizce NLP geçmişiyle öne çıkan adayları önceliklendiriyor.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5030252794"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boğaziçi CMPE Kadro",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5030252794"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 ERC LifeLU doktora/YL bursiyer kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "inci-baytas",
+      "name": "İnci Meliha Baytaş",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "inci.baytas@boun.edu.tr",
+      "fields": [
+        "ai",
+        "data",
+        "bio"
+      ],
+      "topics": [
+        "ml-dl",
+        "multimodal",
+        "theory-stats"
+      ],
+      "keywords": [
+        "zaman serisi derin öğrenmesi",
+        "Time-Aware LSTM",
+        "çok kipli sağlık AI",
+        "fizik/Lagrangian sinir ağları",
+        "BAGEP 2026"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "veri-bilimi-ve-yapay-zeka"
+      ],
+      "summary": "Michigan State Üniversitesi doktorası sonrası Boğaziçi CMPE Bölüm Başkan Yardımcılığı yapan; düzensiz aralıklı zaman serileri (T-LSTM), sürekli zaman dinamikleri ve çok kipli biyomedikal ML konularında uzmanlaşmış BAGEP 2026 ödüllü araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2017",
+          "title": "Time-Aware LSTM (ACM KDD 2017) — 680+ atıflı temel mimari",
+          "detail": "Düzensiz zaman aralıklarına sahip hasta ve olay kayıtlarını modelleyen T-LSTM mimarisi zamansal derin öğrenmede temel referanslar arasına girdi."
+        },
+        {
+          "period": "2026",
+          "title": "Bilim Akademisi BAGEP 2026 Ödülü",
+          "detail": "Düzensiz zaman serileri, çok kipli öğrenme ve dinamik sistem tabanlı sinir ağları üzerine araştırmalarıyla BAGEP 2026 ödülünü kazandı."
+        }
+      ],
+      "recentWork": [
+        "Multimodal Alzheimer ilerleme ve çok kipli zamansal veri modelleme çalışmaları (2026).",
+        "Lagrangian Neural Networks ve fiziksel/yapısal kısıtlı sürekli zaman sinir ağları üzerine yayınlar (2026)."
+      ],
+      "mailHook": "Piyasa zaman serilerindeki düzensiz/olay-odaklı örüntüleri ve haber sinyallerini çok kipli olarak birleştiren bitirme çalışmanın, İnci Hoca'nın T-LSTM ve 2026 çok kipli zaman serisi + Lagrangian sinir ağı hattıyla ne kadar doğal kesiştiğini anlat.",
+      "supervisionNote": "Aktif ve dinamik grubu olan, Veri Bilimi ve Yapay Zekâ yüksek lisans programıyla da doğrudan ilişkili bir öğretim üyesi.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5014649156"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boğaziçi CMPE Kadro",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5014649156"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Kişisel lab web sayfasının güncel adresi ve 2026-2027 öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tunga-gungor",
+      "name": "Tunga Güngör",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "gungort@bogazici.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Türkçe ve Türkî diller NLP",
+        "morfolojik çözümleme",
+        "deyim ve mecaz anlama",
+        "LLM benchmark"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "veri-bilimi-ve-yapay-zeka",
+        "bilissel-bilim"
+      ],
+      "summary": "Boğaziçi Bilgisayar Mühendisliği'nin kıdemli NLP profesörüdür; 25 yılı aşkın süredir Türkçe morfolojik/sözdizimsel kaynaklardan günümüz büyük dil modellerinin Türkî dillerdeki değerlendirme benchmark'larına uzanan çalışmalara öncülük etmektedir.",
+      "highlights": [
+        {
+          "period": "2008-2019",
+          "title": "Türkçe derlemler ve morfolojik/sözdizimsel NLP altyapısı (BOUN Web Corpus)",
+          "detail": "Türkçe doğal dil işleme araştırmalarında uzun yıllar temel altyapı olarak kullanılan açık derlem ve morfolojik analiz araçlarını kazandırdı."
+        },
+        {
+          "period": "2024-2026",
+          "title": "Türkî diller ve deyim anlama için çok dilli LLM benchmark'ları",
+          "detail": "Çalışmalarını ince anlam, deyimsellik ve akraba diller arası aktarım performansının ölçülmesine genişletti."
+        }
+      ],
+      "recentWork": [
+        "Unified Turkic Idiom Benchmark (2026): Türkçe ve akraba Türkî dillerde büyük dil modellerinin deyimsel ve bağlamsal anlam çıkarmasını sınayan birleşik değerlendirme seti.",
+        "Türkçe ve düşük kaynaklı dillerde LLM ince ayar ve temsil kalitesi çalışmaları (2024-2026)."
+      ],
+      "mailHook": "Madlen'de farklı büyük dil modellerinin maliyet-kalite yönlendirmesi ve performans karşılaştırmasını ürünleştirmiş olmanı, Tunga Hoca'nın Unified Turkic Idiom Benchmark gibi LLM değerlendirme hatlarıyla ilişkilendir.",
+      "supervisionNote": "Boğaziçi CMPE ve Bilişsel Bilim yüksek lisans programlarında düzenli NLP tezleri yürütmektedir.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5030496360"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boğaziçi CMPE Kadro",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5030496360"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemine özel YL öğrenci kabul kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "lale-akarun",
+      "name": "Lale Akarun",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "emailNote": "Doğrudan kurum e-postası herkese açık dizinde erişilemedi; bölüm sekreterliği / fakülte dizini üzerinden teyit edilmeli.",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "IAPR Başkanı 2026-2028",
+        "işaret dili tanıma",
+        "3B yüz ve biyometri",
+        "Bosphorus 3D Face",
+        "video aksiyon analizi"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "veri-bilimi-ve-yapay-zeka",
+        "hesaplamali-bilim-ve-muhendislik"
+      ],
+      "summary": "Polytechnic/NYU doktorası ve Türkiye yapay zekâ/örüntü tanıma ekolünün öncülerinden; 3B yüz analizi, biyometri ve Türk İşaret Dili (TİD) çok kipli video tanıma çalışmalarının ardından Ağustos 2026'da Uluslararası Örüntü Tanıma Derneği (IAPR) Başkanı seçilmiştir.",
+      "highlights": [
+        {
+          "period": "2008-2020",
+          "title": "Bosphorus 3D Face & BosphorusSign22k veri setleri",
+          "detail": "Uluslararası biyometri ve işaret dili araştırmalarında binlerce atıf alan Bosphorus 3D Face ve TİD çok kipli video veri setlerini oluşturdu."
+        },
+        {
+          "period": "2026-2028",
+          "title": "International Association for Pattern Recognition (IAPR) Başkanlığı",
+          "detail": "Ağustos 2026'da IAPR'ın 2026-2028 dönemi başkanı seçilerek dünya örüntü tanıma ve bilgisayarlı görü topluluğunun en üst liderlik görevine geldi."
+        }
+      ],
+      "recentWork": [
+        "Çok kipli işaret dili tanıma ve sürekli video temsil öğrenmesi çalışmaları (2024-2026).",
+        "İnsan hareket analizi, 3B yüz biyometrisi ve görsel örüntü tanıma yayınları."
+      ],
+      "mailHook": "Görsel sınıflandırma omurgaları (ViT, ConvMixer, MLP-Mixer) üzerindeki deneylerini, video ve çok kipli işaret dili/insan davranışı tanıma gibi zamansal görsel problemlere taşımak istediğini belirterek IAPR başkanlığı tebriğiyle samimi ve saygılı bir ilk mail kur.",
+      "supervisionNote": "Boğaziçi CMPE kadrolu tam zamanlı profesörü ve Bilim Akademisi üyesi; kıdemli bir isim olduğu için aktif YL danışmanlık durumu maille sorulmalıdır.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boğaziçi CMPE Kadro",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Doğrudan kurum e-posta adresi",
+        "2026-2028 IAPR başkanlığı döneminde YL öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "suzan-uskudarli",
+      "name": "Suzan Üsküdarlı",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "suzan.uskudarli@bogazici.edu.tr",
+      "fields": [
+        "ai",
+        "data",
+        "is"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "sosyal medya analitiği",
+        "Türkçe NLP",
+        "hesaplamalı sosyal bilim",
+        "anlamsal web",
+        "afet/halk sağlığı metin madenciliği"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "veri-bilimi-ve-yapay-zeka"
+      ],
+      "summary": "Vrije Universiteit / Amsterdam doktoralı; doğal dil işleme, bilgi gösterimi ve sosyal ağ/kriz iletişimi dinamiklerini özellikle Türkçe dijital platformlar üzerinden inceleyen araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2014-günümüz",
+          "title": "TABI Lab ve sosyal veri bilimi / kriz iletişimi araştırmaları",
+          "detail": "Arzucan Özgür ve Boğaziçi ekibiyle birlikte Türkçe sosyal medya metin madenciliği, toplumsal mobilizasyon ve halk sağlığı iletişimi üzerine disiplinlerarası projeler yürüttü."
+        }
+      ],
+      "recentWork": [
+        "Sosyal medyada dijital aktivizm, halk sağlığı iletişimi ve Türkçe olay/ifade çıkarımı çalışmaları (2024-2025)."
+      ],
+      "mailHook": "Özyeğin'deki finansal haber + tweet duygu analizi boru hattını ve Madlen LLM orkestrasyon pratiğini, Suzan Hoca'nın Türkçe sosyal medya ve büyük ölçekli toplumsal söylem analizi problemlerine nasıl uyarlayabileceğini anlat.",
+      "supervisionNote": "TABI Lab bünyesinde ortak NLP projeleri ve veri bilimi tezleri için ulaşılabilir.",
+      "links": [
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boğaziçi CMPE Kadro",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026 yılı bireysel yayın listesi detayı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ali-taylan-cemgil",
+      "name": "Ali Taylan Cemgil",
+      "title": "Prof. Dr. (Yarı Zamanlı / Adjunct)",
+      "department": "Bilgisayar Mühendisliği",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Google DeepMind",
+        "Bayesçi çıkarım",
+        "AlphaDev Nature 2023",
+        "olasılıksal modelleme",
+        "zaman serisi"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "veri-bilimi-ve-yapay-zeka",
+        "hesaplamali-bilim-ve-muhendislik"
+      ],
+      "summary": "Cambridge/Radboud geçmişli ve Google DeepMind'ın 2023 Nature kapaklı AlphaDev (RL ile sıralama algoritması keşfi) yazarlarından; Boğaziçi CMPE'de bağlı/adjunct profesör olarak Bayesçi makine öğrenmesi, olasılıksal zaman serileri ve bilimsel keşif için yapay zekâ alanlarında yer almaktadır.",
+      "highlights": [
+        {
+          "period": "2004-2019",
+          "title": "Negatif olmayan matris ayrışımı ve Bayesçi sinyal/müzik işleme literatürü",
+          "detail": "Olasılıksal gizil değişken modelleri ve Monte Carlo çıkarım yöntemlerinde binlerce atıf alan temel çalışmalar üretti."
+        },
+        {
+          "period": "2023",
+          "title": "Nature 2023 — Faster sorting algorithms discovered using deep reinforcement learning (AlphaDev)",
+          "detail": "Google DeepMind ekibiyle derin pekiştirmeli öğrenme kullanarak LLVM standart kütüphanesine giren daha hızlı sıralama algoritmalarını keşfetti."
+        }
+      ],
+      "recentWork": [
+        "Olasılıksal yapay zekâ, algoritmik keşif ve istatistiksel öğrenme üzerine DeepMind/Boğaziçi ortaklı araştırmalar (2023-2025)."
+      ],
+      "mailHook": "Tam zamanlı yurt dışı/DeepMind görevi nedeniyle doğrudan tek danışmanlık zor olsa da, olasılıksal modelleme ve sıralama/karar ajanlarına olan merakın üzerinden ortak proje veya Boğaziçi içi yardımcı danışman önerisi isteyebilirsin.",
+      "supervisionNote": "Boğaziçi CMPE'de affiliated/adjunct statüsündedir; aktif tek başına tez danışmanlığı kotası kısıtlı olabileceği için bölüm içi ortak danışman opsiyonuyla sorulmalıdır.",
+      "links": [
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5064633247"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boğaziçi CMPE Kadro",
+          "url": "https://cmpe.bogazici.edu.tr/en/people/faculty"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5064633247"
+        }
+      ],
+      "status": "tahmin",
+      "unverified": [
+        "Doğrudan kurum e-posta adresi",
+        "2026 yılı itibarıyla aktif Boğaziçi YL öğrenci kabul durumu"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "burak-saltoglu",
+      "name": "Burak Saltoğlu",
+      "title": "Prof. Dr.",
+      "department": "Ekonomi / Finans Mühendisliği",
+      "email": "burak.saltoglu@bogazici.edu.tr",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats",
+        "data-ir"
+      ],
+      "keywords": [
+        "kantitatif finans",
+        "MIDAS volatilite modelleme",
+        "sistemik risk ağları",
+        "finansal ekonometri",
+        "türev ve risk analitiği"
+      ],
+      "programs": [
+        "finans-muhendisligi-tibbi-sistemler-ve-bilisim-m",
+        "veri-bilimi-ve-yapay-zeka"
+      ],
+      "summary": "Boğaziçi Ekonomi Bölümü Başkanı ve Finans Mühendisliği programının çekirdek isimlerindendir; karma frekanslı (MIDAS) volatilite tahmini, sistemik finansal ağ riskleri ve nicel risk analitiği konularında tanınır.",
+      "highlights": [
+        {
+          "period": "1998-günümüz",
+          "title": "Finansal ekonometri, yüksek frekanslı volatilite ve Risktürk ekosistemi",
+          "detail": "Akademik finans ekonometrisi araştırmalarının yanı sıra Türkiye'de finansal risk yönetimi ve nicel modelleme alanının önemli endüstriyel girişimlerinden Risktürk'ün kurucuları arasında yer aldı."
+        }
+      ],
+      "recentWork": [
+        "Karma frekanslı (MIDAS) volatilite öngörüsü ve finansal sistemik risk ağ modelleri (2023-2026)."
+      ],
+      "mailHook": "Senin bitirme projendeki fiyat + teknik görüntü + FinBERT haber katmanlarını birleştiren ETF tahmini çalışmanı, Burak Hoca'nın yüksek/karma frekanslı volatilite (MIDAS) ve piyasa risk modelleriyle nasıl zenginleştirebileceğini anlat.",
+      "supervisionNote": "Finans Mühendisliği (Financial Engineering) programı üzerinden bilgisayar/veri bilimi kökenli öğrencilere en yakın ekonomi-finans hocalarındandır.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "http://web.boun.edu.tr/saltoglu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boğaziçi Ekonomi Profili",
+          "url": "http://web.boun.edu.tr/saltoglu/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Bilgisayar mühendisliği mezunu adayların Finans Mühendisliği tezsiz/tezli program seçimi için danışmanlık detayı"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "uni": "bilkent",
+  "verifiedAt": "2026-11-14",
+  "note": "Bilkent Bilgisayar Mühendisliği kadrosundan yapay zekâ, bilgisayarla görü, çok kipli öğrenme, veri analitiği ve güvenli yapay zekâ alanında aktif öğretim üyeleri derlenmiştir. Her araştırmacının temel ödülleri, tarihsel kilometre taşları ve 2024-2026 yayınları OpenAlex ve Bilkent dizini üzerinden doğrulanmıştır.",
+  "professors": [
+    {
+      "id": "aysegul-dundar",
+      "name": "Ayşegül Dündar",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "Dündar Vision Lab",
+      "email": "adundar@cs.bilkent.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "üretici yapay zekâ",
+        "difüzyon modelleri",
+        "görüntü düzenleme",
+        "2D/3D sentez",
+        "SPADE / GauGAN",
+        "NVIDIA geçmişi"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "NVIDIA Research kökenli; yüksek çözünürlüklü görüntü sentezi, difüzyon modelleri ve çok kipli görsel düzenleme üzerine çalışan Türkiye'nin en yüksek etkili bilgisayarlı görü araştırmacılarından biridir.",
+      "highlights": [
+        {
+          "period": "2018-2020",
+          "title": "NVIDIA Research & Purdue doktora sonrası yüksek etkili sentez çalışmaları",
+          "detail": "Purdue Üniversitesi doktorası ve NVIDIA'daki araştırmacılık döneminde GauGAN/SPADE ve yüksek çözünürlüklü koşulsuz/koşullu görüntü üretimi hattındaki çalışmalarla uluslararası bilinirlik kazandı."
+        },
+        {
+          "period": "2020",
+          "title": "Marie Skłodowska-Curie Bireysel Bursu & Bilkent'e dönüş",
+          "detail": "Avrupa Komisyonu Marie Curie desteğiyle Bilkent Üniversitesi'ne katılarak üretici görsel yapay zekâ grubunu kurdu."
+        },
+        {
+          "period": "2024-2025",
+          "title": "BAGEP 2024 Genç Bilim İnsanı ve 2025 ODTÜ Prof. Dr. Mustafa Parlar Araştırma Teşvik Ödülü",
+          "detail": "Bilim Akademisi BAGEP 2024 ve ardından 2025 ODTÜ Mustafa Parlar Araştırma Teşvik Ödülü ile üst üste ulusal araştırma ödüllerine layık görüldü."
+        }
+      ],
+      "recentWork": [
+        "Inst-Inpaint (IJCV 2026 / Aykut & Erkut Erdem ekibiyle): Doğal dil yönergeleriyle nesne silme ve sahne içi görüntü tamamlama.",
+        "RoPEMover (2026): Pozisyonel kodlama uyarlamasıyla tutarlı görsel nesne taşıma ve sahne düzenleme.",
+        "Difüzyon tabanlı stil transferi, 3B sahne üretimi ve metin-koşullu görsel sentez yayınları (2024-2026)."
+      ],
+      "mailHook": "CV'deki ViT, ConvMixer ve MLP-Mixer görsel omurgalarını tek başına eğitip karşılaştırmış olmanı, görsel mimari ayrıntılarına hâkimiyetinin kanıtı olarak öne çıkarıp RoPEMover ve Inst-Inpaint hattındaki metin-görüntü etkileşimli difüzyon düzenleme problemlerine ilgi duyduğunu vurgula.",
+      "supervisionNote": "Bilkent Bilgisayar Mühendisliği lisansüstü başvuru sürecinde danışman uyumu doğrudan araştırma önerisi ve kod/yayın portföyü üzerinden değerlendirilir.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://cs.bilkent.edu.tr/~adundar/"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bilkent CS Profili",
+          "url": "https://cs.bilkent.edu.tr/~adundar/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5041525280"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemine özel aktif YL burslu kontenjan sayısı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "hamdi-dibeklioglu",
+      "name": "Hamdi Dibeklioğlu",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "dibeklioglu@cs.bilkent.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "duygusal bilişim",
+        "mikro-ifade analizi",
+        "yüz ve davranış analizi",
+        "çok kipli derin öğrenme",
+        "sağlık yapay zekâsı"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Boğaziçi ve Amsterdam/TU Delft kökenli; yüz ifadeleri, insan davranışı, mikro-ifade analizi ve görsel+metin/sinyal birleştiren çok kipli (multimodal) derin öğrenme konusunda uzmanlaşmıştır.",
+      "highlights": [
+        {
+          "period": "2008-2016",
+          "title": "Bosphorus 3D Face ve TU Delft / UvA yüz-davranış analizi birikimi",
+          "detail": "Bosphorus 3B yüz veri setinin çekirdek yazarlarından biri olarak yüz ifadesi, yaş/duygu tahmini ve gerçek/sahte gülümseme ayrımında literatüre yerleşmiş temel yayınlar üretti."
+        },
+        {
+          "period": "2018-günümüz",
+          "title": "Bilkent'te davranışsal bilgisayarla görü ve sağlık/psikoloji kesişimi",
+          "detail": "Depresyon şiddeti tahmini, aldatma tespiti ve ince yüz dinamiği analizini derin zaman-mekânsal ağlarla modelleyen araştırmalar yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Shift-ACT (2025): İnce davranışsal ve görsel-zamansal örüntülerde kayma farkındalıklı eylem/ifade modelleme.",
+        "DECEPTIcON (2025): Çok kipli ipuçları üzerinden aldatma ve davranış analizi çalışması."
+      ],
+      "mailHook": "Zaman serisi ve görsel yamaları ayrı ayrı modelleyip çapraz-Modal birleştirdiğin bitirme projen ile, çok kipli davranış/yüz/sinyal füzyonu yapan Shift-ACT ve DECEPTIcON hattı arasında doğrudan mimari köprü kurabilirsin.",
+      "supervisionNote": "Bilkent CS bünyesinde tam zamanlı öğretim üyesi.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://cs.bilkent.edu.tr/~dibeklioglu/"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bilkent CS Profili",
+          "url": "https://cs.bilkent.edu.tr/~dibeklioglu/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5035668831"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemine özel açık YL öğrenci sayısı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "selim-aksoy",
+      "name": "Selim Aksoy",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "saksoy@cs.bilkent.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "data-ir"
+      ],
+      "keywords": [
+        "uzaktan algılama",
+        "hiperspektral/uydu görüntüsü",
+        "örüntü tanıma",
+        "büyük ölçekli görsel analiz",
+        "IEEE TGRS"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "University of Washington doktorası sonrası 20 yılı aşkın süredir Bilkent Bilgisayar Mühendisliği'nde (2021-2026 arası bölüm başkanı) örüntü tanıma, uzaktan algılama ve ölçeklenebilir görsel öğrenme çalışmaları yürütmektedir.",
+      "highlights": [
+        {
+          "period": "2001-günümüz",
+          "title": "Uzaktan algılama ve uydu görüntüsü madenciliğinde IEEE TGRS/TPAMI birikimi",
+          "detail": "Çok bantlı/hiperspektral uydu görüntülerinden yapısal örüntü çıkarma, mekânsal ilişki grafikleri ve tıbbi patoloji slayt analizinde uluslararası standart oluşturan araştırmalar yönetti."
+        },
+        {
+          "period": "2021-2026",
+          "title": "Bilkent Bilgisayar Mühendisliği Bölüm Başkanlığı",
+          "detail": "Bölümün lisansüstü araştırma ekosistemini yönetirken derin görsel öğrenme ve veri mühendisliği projelerini sürdürmektedir."
+        }
+      ],
+      "recentWork": [
+        "CODI (IEEE Transactions on Geoscience and Remote Sensing, 2026): Uydu ve uzaktan algılama görüntülerinde yeni nesil değişim ve nesne odaklı analiz çerçevesi.",
+        "Hiperspektral ve yüksek çözünürlüklü mekânsal görüntülerde kendini denetlemeli öğrenme araştırmaları (2024-2026)."
+      ],
+      "mailHook": "Hacim/bant ve yapısal yama verilerini görsel sınıflandırma omurgalarına (ViT, ConvMixer) dönüştüren yaklaşımının, çok bantlı/mekânsal uydu ve patoloji yamalarıyla çalışan Selim Hoca'nın araştırma problemleriyle ortak zeminini anlat.",
+      "supervisionNote": "Büyük ölçekli görsel veri setleri (patoloji ve uydu) üzerinde düzenli yüksek lisans tezi yönetiyor.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://cs.bilkent.edu.tr/~saksoy/"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bilkent CS Profili",
+          "url": "https://cs.bilkent.edu.tr/~saksoy/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5003826893"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026 sonrası bölüm başkanlığı devri veya yeni dönem YL kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "halil-altay-guvenir",
+      "name": "H. Altay Güvenir",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "guvenir@cs.bilkent.edu.tr",
+      "fields": [
+        "ai",
+        "data",
+        "fin"
+      ],
+      "topics": [
+        "ml-dl",
+        "fin-ml",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "VFI algoritması",
+        "finansal zaman serisi",
+        "kripto risk modelleme",
+        "bilgi çizgesi + LLM",
+        "denetimli öğrenme"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Lehigh Üniversitesi doktorası sonrası Bilkent'in kurucu yapay zekâ hocalarından; klasik öznitelik oylama algoritmalarından (VFI) güncel kripto finans derin öğrenmesi ve bilgi çizgesi + LLM birleşimlerine uzanan geniş bir yelpazede çalışır.",
+      "highlights": [
+        {
+          "period": "1997-2000",
+          "title": "VFI (Voting Feature Intervals) ve maliyet-duyarlı sınıflandırma literatürü",
+          "detail": "Tıbbi karar destek ve yüksek boyutlu tablo verilerinde yorumlanabilir sınıflandırma sağlayan VFI ve ilgili aralık temelli öğrenme algoritmalarını geliştirdi."
+        },
+        {
+          "period": "2025-2026",
+          "title": "Finansal risk derin öğrenmesi ve LLM + Bilgi Çizgesi geçişi",
+          "detail": "Son dönemde dijital varlık/kripto ölüm riski tahmini ve bilgi çizgeleriyle desteklenen büyük dil modeli uygulamalarına yöneldi."
+        }
+      ],
+      "recentWork": [
+        "Kripto varlıklarda çöküş/ölüm riski kestirimi için derin öğrenme çalışması (2025).",
+        "Bilgi Çizgesi (Knowledge Graph) ve LLM birleşimiyle otomatik çoktan seçmeli soru üretimi ve değerlendirme çalışması (2026)."
+      ],
+      "mailHook": "Doğrudan ETF ve finansal piyasa kestiriminde zaman serisi + NLP haber birleştiren bitirme projen ile Altay Hoca'nın 2025 kripto risk derin öğrenmesi ve 2026 KG+LLM çalışmaları birebir örtüşüyor; bu nadir çift ekseni ilk paragrafta söyle.",
+      "supervisionNote": "Kıdemli öğretim üyesi; uygulamalı finansal ML ve bilgi temelli LLM projelerine yakın duruyor.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "http://www.cs.bilkent.edu.tr/~guvenir/"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bilkent CS Profili",
+          "url": "http://www.cs.bilkent.edu.tr/~guvenir/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5088849430"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Yeni yüksek lisans öğrencisi alma sıklığı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sinem-sav",
+      "name": "Sinem Sav",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "sinem.sav@cs.bilkent.edu.tr",
+      "fields": [
+        "sec",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl",
+        "systems-ai"
+      ],
+      "keywords": [
+        "mahremiyet koruyucu ML",
+        "federated learning",
+        "RAG güvenliği",
+        "homomorfik şifreleme",
+        "LLM zafiyetleri"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "EPFL doktorası (POSEIDON NDSS) sonrası Bilkent'e katılan; mahremiyet koruyucu derin öğrenme, federe öğrenme, kriptografik ML sistemleri ve güncel olarak RAG/LLM saldırı vektörleri üzerine çalışan genç nesil araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2021",
+          "title": "EPFL doktora & POSEIDON (NDSS 2021) mahremiyet koruyucu federe sinir ağları",
+          "detail": "Çok partili homomorfik şifreleme ile dağılmış veriler üzerinde gizliliği bozmadan sinir ağı eğitimi sağlayan POSEIDON mimarisinin baş yazarı oldu."
+        },
+        {
+          "period": "2022-günümüz",
+          "title": "Bilkent'te güvenli RAG ve LLM sağlamlığı (robustness) hattı",
+          "detail": "Mahremiyet ve güvenli sistemler odağını kurumsal RAG zehirlenme saldırıları ve büyük dil modellerinin veri sızıntısı güvenliğine taşıdı."
+        }
+      ],
+      "recentWork": [
+        "SNAPRAG (2026): Erişim destekli üretim (RAG) hatlarına yönelik zafiyet ve saldırı analizi.",
+        "BrainwashedLLM (2026): Büyük dil modellerinde manipülasyon, hizalama bozma ve güvenlik incelemeleri."
+      ],
+      "mailHook": "Madlen'de çoklu LLM yönlendirme/orkestrasyon mimarisi geliştirmiş olmanı ve kurumsal ajan/RAG sistemlerinin güvenlik ve yönlendirme sınırlarına (SNAPRAG, BrainwashedLLM) duyduğun ilgiyi vurgulayarak ulaşabilirsin.",
+      "supervisionNote": "EPFL çıkışlı aktif genç hoca olarak üretken AI güvenliği alanında düzenli lisansüstü tez açıyor.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://cs.bilkent.edu.tr/~sinem.sav/"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bilkent CS Profili",
+          "url": "https://cs.bilkent.edu.tr/~sinem.sav/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5025665736"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel açık araştırma asistanlığı ilanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "anil-koyuncu",
+      "name": "Anıl Koyuncu",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "anil.koyuncu@cs.bilkent.edu.tr",
+      "fields": [
+        "swe",
+        "ai"
+      ],
+      "topics": [
+        "llm-nlp",
+        "systems-ai",
+        "data-ir"
+      ],
+      "keywords": [
+        "yazılım mühendisliği için LLM",
+        "otomatik test ve yama üretimi",
+        "kod ajanları",
+        "IEEE TOSEM / ICSE"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Lüksemburg Üniversitesi / SnT doktorası sonrasında Bilkent'te kod analizi, otomatik program onarımı ve yazılım mühendisliği görevleri için büyük dil modeli ajanları üzerine çalışmaktadır.",
+      "highlights": [
+        {
+          "period": "2019-2021",
+          "title": "AVATAR / iFixR (ICSE / ISSTA / ASE) otomatik yama üretim sistemleri",
+          "detail": "Statik analiz bulguları ve hata raporlarından otomatik hata onarımı (Automated Program Repair) yapan erken dönem yüksek etkili araçlara liderlik etti."
+        },
+        {
+          "period": "2024-2026",
+          "title": "LLM tabanlı test ve kod üretim ajanları (IEEE TOSEM)",
+          "detail": "Klasik APR tekniklerini çok adımlı LLM ajanları ve birim test üretim mimarileriyle birleştirdi."
+        }
+      ],
+      "recentWork": [
+        "LLM tabanlı birim test üretimi ve doğrulama değerlendirmeleri (IEEE Transactions on Software Engineering and Methodology - TOSEM, 2026).",
+        "Büyük ölçekli kod tabanlarında bağlam penceresi ve ajan-destekli hata ayıklama araştırmaları (2024-2026)."
+      ],
+      "mailHook": "Madlen'de farklı LLM'leri maliyet/performansa göre dinamik yönlendiren bir orkestratör yazmış olman ve Eurtifact'teki backend/Kubernetes altyapısı tecrüben, Anıl Hoca'nın kod/test ajanları hattıyla neredeyse 1'e 1 uyumlu.",
+      "supervisionNote": "Aktif olarak kod/test LLM ajanları konusunda yeni YL ve doktora öğrencileri yetiştiriyor.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://anilkoyuncu.github.io/"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://anilkoyuncu.github.io/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5070518954"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel proje asistanlığı bütçesi"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ercument-cicek",
+      "name": "A. Ercüment Çiçek",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "CICEKLAB",
+      "email": "ercument.cicek@bilkent.edu.tr",
+      "fields": [
+        "bio",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "biyoenformatik",
+        "genomik yapay zekâ",
+        "RNA/protein tasarımı",
+        "derin üretici modeller",
+        "CMU adjunct"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Carnegie Mellon Üniversitesi yardımcı öğretim üyeliğini de sürdüren; derin öğrenme, üretici dizin modelleri ve çizge tabanlı ML tekniklerini genomik, RNA tasarımı ve nadir hastalık genetiğine uygulayan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2015-günümüz",
+          "title": "CICEKLAB ve Carnegie Mellon Üniversitesi ortak bilimsel ağı",
+          "detail": "Case Western Reserve doktorası ve CMU'daki akademik bağlarıyla Bilkent'te yüksek yayın çıktılı bir hesaplamalı biyoloji/ML grubu kurdu."
+        },
+        {
+          "period": "2020-2023",
+          "title": "TÜBA Üstün Başarılı Genç Bilim İnsanı (GEBİP) & bilim ödülleri",
+          "detail": "Hesaplamalı genomik ve derin öğrenme kesişimindeki özgün yöntemleriyle TÜBA ve çeşitli uluslararası biyoinformatik konferanslarında tanındı."
+        }
+      ],
+      "recentWork": [
+        "Yapay zekâ ve üretici dizi modelleriyle RNA tasarımı ve biyolojik sekans mühendisliği çalışmaları (2024-2026).",
+        "Tek hücre verileri ve genomik varyant önceliklendirmesi için derin öğrenme modelleri (2024-2026)."
+      ],
+      "mailHook": "Biyoinformatik kökenli olmasan bile, uzun sekanslarda (finansal zaman serisi / metin tokenizasyonu) derin temsil öğrenen mimariler üzerindeki tecrübenin genomik/RNA dizi tasarımına (generative sequence modeling) aktarılabilir olduğunu vurgula.",
+      "supervisionNote": "CMU ve uluslararası ortaklı projelerde güçlü kodlama/ML pratiği arayan, seçici ancak çok verimli bir laboratuvar.",
+      "links": [
+        {
+          "label": "CICEKLAB",
+          "url": "http://ciceklab.cs.bilkent.edu.tr/"
+        },
+        {
+          "label": "Bölüm Kadrosu",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CICEKLAB",
+          "url": "http://ciceklab.cs.bilkent.edu.tr/"
+        },
+        {
+          "label": "Bilkent CS Kadro",
+          "url": "https://w3.cs.bilkent.edu.tr/en/faculty-members/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex tam ID eşleşmesi ve 2026-2027 CICEKLAB burs kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "uni": "hacettepe",
+  "verifiedAt": "2026-11-14",
+  "note": "Hacettepe Üniversitesi Bilgisayar Mühendisliği ile Yapay Zekâ ve Veri Mühendisliği bölümlerinden 7 aktif öğretim üyesi AVESİS profilleri üzerinden doğrulanmıştır. Hacettepe'den ayrıldığı teyit edilen Burcu Can listeye dahil edilmemiştir.",
+  "professors": [
+    {
+      "id": "erkut-erdem",
+      "name": "Erkut Erdem",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği / Yapay Zekâ ve Veri Mühendisliği",
+      "lab": "HUCVL (Hacettepe University Computer Vision Lab)",
+      "email": "erkut@hacettepe.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "HUCVL eş-kurucusu",
+        "TÜBA-GEBİP & BAGEP",
+        "BIG-bench",
+        "Inst-Inpaint IJCV 2026",
+        "Türkçe MLLM"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-muhendisligi",
+        "veri-ve-bilgi-muhendisligi"
+      ],
+      "summary": "HUCVL eş-kurucusu ve TÜBA-GEBİP / BAGEP ödüllü; 7.100+ atıfla çok kipli görsel-dil modelleri, yönerge tabanlı görüntü düzenleme, görsel hikâyeleştirme ve Türkçe MLLM araştırmalarında Türkiye'nin en tanınmış gruplarından birini yönetir.",
+      "highlights": [
+        {
+          "period": "2018-2022",
+          "title": "TÜBA-GEBİP & Bilim Akademisi BAGEP Ödülleri + Google BIG-bench",
+          "detail": "Hacettepe'de güçlü bir görsel-dil (vision-language) araştırma ekolü kurarak hem ulusal genç bilim insanı ödüllerini aldı hem BIG-bench konsorsiyumuna katıldı."
+        },
+        {
+          "period": "2026",
+          "title": "Inst-Inpaint (IJCV 2026) & Türkçe 3B BT Çok Kipli Büyük Dil Modelleri",
+          "detail": "Koç Üniversitesi (Aykut Erdem) ve Bilkent (Ayşegül Dündar) ekipleriyle yönerge-tabanlı difüzyon ve Türkçe tıbbi MLLM yayınları üretti."
+        }
+      ],
+      "recentWork": [
+        "Inst-Inpaint: Instructing to Remove Objects with Diffusion Models (IJCV 2026).",
+        "Türkçe MLLM tabanlı 3B bilgisayarlı tomografi (3D CT) anlama ve raporlama (2026)."
+      ],
+      "mailHook": "ViT/Mixer görsel omurgalarını ve transformer metin modellerini aynı boru hattında birleştirdiğin bitirme çalışmanla, Erkut Hoca'nın yönerge-tabanlı difüzyon ve Türkçe MLLM projeleri arasındaki doğrudan kesişimi anlat.",
+      "supervisionNote": "Hacettepe Yapay Zekâ ve Veri Mühendisliği yüksek lisans programı kapsamında çok güçlü ve üretken bir yayın atmosferine sahip.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.hacettepe.edu.tr/erkut"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5074809120"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hacettepe AVESİS",
+          "url": "https://avesis.hacettepe.edu.tr/erkut"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5074809120"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi HUCVL yüksek lisans kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "nazli-ikizler-cinbis",
+      "name": "Nazlı İkizler Cinbiş",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği / Yapay Zekâ ve Veri Mühendisliği",
+      "lab": "HUCVL",
+      "email": "inazli@hacettepe.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "HUCVL eş-direktörü",
+        "RecipeQA (EMNLP)",
+        "MRL-LLaVA 2026",
+        "az verili öğrenme",
+        "insan eylem tanıma"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "HUCVL eş-direktörüdür; insan hareket/eylem tanıma, yemek/tarif çok kipli soru yanıtlama (RecipeQA EMNLP), az verili/sıfır örnekli öğrenme ve 2026'da verimli çok kipli dil modelleri (MRL-LLaVA) üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2018",
+          "title": "RecipeQA (EMNLP 2018) — çok kipli tarif/görsel anlama kıyaslaması",
+          "detail": "Çok adımlı metin ve görsel dizilerini eşzamanlı anlama görevleri için yüksek atıflı RecipeQA veri setinin öncülerindendir."
+        },
+        {
+          "period": "2024-2026",
+          "title": "Matryoshka Temsil Öğrenmeli Çok Kipli LLM (MRL-LLaVA, 2026)",
+          "detail": "Görsel-dil modellerinin çok çözünürlüklü/verimli temsil kapasitesini artıran MRL-LLaVA mimarisini sundu."
+        }
+      ],
+      "recentWork": [
+        "MRL-LLaVA (2026): Matryoshka temsil öğrenmesiyle çok kipli büyük dil modellerinde esnek ve verimli görsel token temsili.",
+        "Sıfır-örnekli aksiyon tanıma ve işaret dili / çok kipli video anlama çalışmaları (2024-2026)."
+      ],
+      "mailHook": "Madlen'de modellerin maliyet/gecikmeye göre yönlendirilmesi tecrübeni ve ViT yama görsel deneylerini, Nazlı Hoca'nın MRL-LLaVA (esnek boyutlu verimli görsel-dil temsili) çalışmasıyla birleştirerek mail at.",
+      "supervisionNote": "HUCVL bünyesinde verimli VLM/MLLM ve az etiketli video anlama çalışan öğrenciler için güçlü bir danışman.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://web.cs.hacettepe.edu.tr/~nazli/"
+        },
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.hacettepe.edu.tr/inazli"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hacettepe AVESİS",
+          "url": "https://avesis.hacettepe.edu.tr/inazli"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5090096127"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi YL öğrenci kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "pinar-duygulu",
+      "name": "Pınar Duygulu Şahin",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği / Yapay Zekâ ve Veri Mühendisliği",
+      "email": "pinar.duygulu@hacettepe.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "data-ir"
+      ],
+      "keywords": [
+        "ECCV 2002 1.630+ atıf",
+        "5.590+ toplam atıf",
+        "tarihi belge/el yazması AI",
+        "NSYNC metin-görüntü",
+        "UC Berkeley geçmişi"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "yapay-zeka",
+        "veri-ve-bilgi-muhendisligi"
+      ],
+      "summary": "ODTÜ ve UC Berkeley (David Forsyth grubu) sonrası Türkiye'de görsel-kelime eşleştirmenin öncüsü olan (ECCV 2002 çalışması 1.630+ atıf); güncel olarak metin-görüntü üretimi (NSYNC 2026) ve tarihi belge analizi çalışan 5.590+ atıflı profesördür.",
+      "highlights": [
+        {
+          "period": "2002",
+          "title": "ECCV 2002 — Object Recognition as Machine Translation (1.630+ atıf)",
+          "detail": "Görsel bölgeleri kelimelerle hizalayarak günümüz vision-language modellerinin tarihsel öncüllerinden birini ortaya koydu."
+        },
+        {
+          "period": "2024-2026",
+          "title": "Çoklu ortam bilgi erişimi ve üretici metin-görüntü hizalaması (NSYNC 2026)",
+          "detail": "Metin-koşullu görsel sentezde tutarlılık ve tarihi/çoklu-ortam doküman madenciliği üzerine yayınları sürmektedir."
+        }
+      ],
+      "recentWork": [
+        "NSYNC (2026): Metinden görüntü üretimi (T2I) modellerinde anlamsal senkronizasyon ve hizalama.",
+        "Tarihi Osmanlı/el yazması belgelerde çizgi, sayfa ve görsel unsur madenciliği (2024-2026)."
+      ],
+      "mailHook": "Görsel temsillerle metinsel bağlamı hizalama problemini ETF fiyat grafiği + finans haberi birleştirmesinde pratik olarak kurmuş olmanı anlatıp NSYNC ve görsel-metin eşleştirme çizgisine ilgini paylaş.",
+      "supervisionNote": "Kıdemli ve çok atıflı araştırmacı; görsel-dil ve multimedya bilgi erişiminde düzenli YL/PhD tezi yürütüyor.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "http://web.cs.hacettepe.edu.tr/~pinar/"
+        },
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.hacettepe.edu.tr/pinar.duygulu"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hacettepe AVESİS",
+          "url": "https://avesis.hacettepe.edu.tr/pinar.duygulu"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5048195433"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi aktif YL öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tunca-dogan",
+      "name": "Tunca Doğan",
+      "title": "Prof. Dr.",
+      "department": "Yapay Zekâ ve Veri Mühendisliği",
+      "lab": "HUBioDataLab",
+      "email": "tuncadogan@hacettepe.edu.tr",
+      "fields": [
+        "bio",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "17.900+ atıf",
+        "EMBL-EBI / UniProt geçmişi",
+        "SELFormerMM çok kipli",
+        "UniProtKB LLM sorgu arayüzü",
+        "ilaç keşfi AI"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "saglik-bilisimi",
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "EMBL-EBI / UniProt (Cambridge) geçmişli ve 17.900+ atıflı; protein fonksiyon tahmini, molekül çok kipli temsil öğrenimi (SELFormerMM 2026) ve bilimsel veri tabanları için LLM sorgu arayüzleri (ProQuest UniProtKB 2026) geliştiren bilim insanıdır.",
+      "highlights": [
+        {
+          "period": "2016-2021",
+          "title": "EMBL-EBI / Cambridge UniProt Çekirdek Katkıları (17.900+ atıf)",
+          "detail": "Küresel biyoinformatik altyapısı UniProt konsorsiyumunun Nucleic Acids Research yayınları ve DEEPred protein fonksiyon tahmin çerçevesiyle yüksek atıf birikimine ulaştı."
+        },
+        {
+          "period": "2025-2026",
+          "title": "SELFormerMM (Multimodal Molecular) & ProQuest LLM Sorgu Arayüzü",
+          "detail": "Biyomoleküler veri için çok kipli Transformer modelleri ve doğallıkla sorgulanan LLM ajan arayüzleri yayımladı."
+        }
+      ],
+      "recentWork": [
+        "ProQuest UniProtKB LLM Query Interface (2026): Yapısal ve metinsel biyoloji veri tabanlarını doğal dille sorgulayan LLM arayüzü.",
+        "SELFormerMM (2026): Moleküler grafik/SMILES + çok kipli temsilleri birleştiren Transformer mimarisi."
+      ],
+      "mailHook": "Madlen'de farklı LLM'leri teknik görevlere yönlendiren orkestratör yazmış olmanı ve çok kipli transformer modellerini (ViT + FinBERT) tek boru hattında birleştirmeni, Tunca Hoca'nın ProQuest LLM sorgu arayüzü ve SELFormerMM çok kipli modelleriyle doğrudan ilişkilendir.",
+      "supervisionNote": "HUBioDataLab'da bilgisayarcı/ML mühendisi profilli (ilave biyoloji ön bilgisi beklemeden çok kipli Transformer ve LLM ajanı yazabilen) adaylara değer veriyor.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.hacettepe.edu.tr/tuncadogan"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5003981652"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hacettepe AVESİS",
+          "url": "https://avesis.hacettepe.edu.tr/tuncadogan"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5003981652"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi HUBioDataLab YL öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "hacer-yalim-keles",
+      "name": "Hacer Yalım Keleş",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "hacerkeles@hacettepe.edu.tr",
+      "fields": [
+        "ai",
+        "sec"
+      ],
+      "topics": [
+        "vision",
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "AUTSL İşaret Dili CVPR",
+        "Mustafa Parlar Tez Ödülü",
+        "uzun bağlamlı LLaMA ince ayarı",
+        "hasım saldırısı savunması"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "yapay-zeka",
+        "bilgisayar-animasyonu-ve-oyun-teknolojileri"
+      ],
+      "summary": "ODTÜ Prof. Dr. Mustafa Parlar Tez Ödüllü; geniş ölçekli Türk İşaret Dili veri seti AUTSL (CVPRW) ile tanınmış, 2025-2026 döneminde WACV işaret dili modelleri, hasımsal savunma ve uzun bağlamlı LLaMA ince ayarı üzerine çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2010 & 2020",
+          "title": "ODTÜ Mustafa Parlar Ödülü & AUTSL CVPR İşaret Dili Kıyaslaması",
+          "detail": "Ankara Üniversitesi ve sonrasında Hacettepe kadrosunda 1.600+ atıf alan AUTSL çok kipli Türk İşaret Dili video veri setini bilimsel literatüre kazandırdı."
+        },
+        {
+          "period": "2025-2026",
+          "title": "WACV 2025/2026 İşaret Dili & Uzun Bağlamlı LLaMA İnce Ayarı",
+          "detail": "Görsel derin öğrenmedeki uzmanlığını hasım saldırılarına dayanıklı ağlar ve uzun bağlam penceresinde verimli LLM uyarlamalarıyla genişletti."
+        }
+      ],
+      "recentWork": [
+        "WACV 2025-2026: İşaret dili video tanıma ve görsel-zamansal derin modeller.",
+        "Uzun bağlamlı LLaMA-2 ince ayar (long-context fine-tuning) ve hasımsal sağlamlık çalışmaları (2025-2026)."
+      ],
+      "mailHook": "Görsel yama mimarileri (ViT, ConvMixer) ile LLM ince ayar/orkestrasyon deneyimlerinin ikisine birden hitap eden nadir hocalardan; WACV video-görsel hattı ve uzun bağlamlı LLM uyarlaması çalışmalarını özel olarak an.",
+      "supervisionNote": "Aktif olarak işaret dili, sağlam yapay zekâ ve LLM mühendisliği öğrencileri alıyor.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.hacettepe.edu.tr/hacerkeles"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hacettepe AVESİS",
+          "url": "https://avesis.hacettepe.edu.tr/hacerkeles"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex yazar kaydı ID'si ve 2026-2027 dönemi YL kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ahmet-selman-bozkir",
+      "name": "Ahmet Selman Bozkır",
+      "title": "Doç. Dr.",
+      "department": "Yapay Zekâ ve Veri Mühendisliği",
+      "email": "aselman@hacettepe.edu.tr",
+      "fields": [
+        "sec",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "data-ir"
+      ],
+      "keywords": [
+        "LogoSENSE",
+        "zararlı yazılım görselleştirme",
+        "Expert Systems with Applications 2026",
+        "siber güvenlik AI",
+        "bilgisayarlı görü"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgi-guvenligi",
+        "bilgisayar-muhendisligi"
+      ],
+      "summary": "Siber güvenlik ile bilgisayarla görüyü birleştiren özgün yaklaşımıyla tanınır; oltalama/logo tanıma (LogoSENSE) ve çalıştırılabilir ikili dosyaları RGB görüntüye dönüştürüp öz-denetimli görsel modellerle zararlı yazılım tespiti çalışan araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2020-2023",
+          "title": "LogoSENSE & İkili Dosyadan Görsel Zararlı Yazılım Sınıflandırma (1.500+ atıf)",
+          "detail": "Marka taklitçiliği/oltalama tespiti için LogoSENSE ve bellek dökümü imgeleriyle zararlı yazılım sınıflandırma yöntemleri geliştirdi."
+        },
+        {
+          "period": "2026",
+          "title": "Expert Systems with Applications (ESWA) öz-denetimli görsel güvenlik",
+          "detail": "2026 ESWA yayınında kendini denetlemeli öğrenmeyi (self-supervised vision) siber güvenlik kötü amaçlı yazılım tespitine uyarladı."
+        }
+      ],
+      "recentWork": [
+        "Expert Systems with Applications (ESWA, 2026): Öz-denetimli bilgisayarlı görü tabanlı zararlı yazılım (malware) tespiti."
+      ],
+      "mailHook": "Sayısal finansal zaman serisini görüntü formatına çevirip ViT/ConvMixer/MLP-Mixer ile sınıflandırmış olman, teknik fikriyat açısından Selman Hoca'nın binary/byte verilerini görsel tensöre çevirip SOTA vision modelleriyle çözmesiyle birebir kardeş yaklaşım; bunu mutlaka vurgula.",
+      "supervisionNote": "Sayısal/yapısal veriyi görüntüye dönüştürüp görsel Transformer çözümü üreten bitirme projen tam ilgi odağına denk düşüyor.",
+      "links": [
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.hacettepe.edu.tr/aselman"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hacettepe AVESİS",
+          "url": "https://avesis.hacettepe.edu.tr/aselman"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "OpenAlex yazar kaydı ID'si ve 2026-2027 dönemi YL kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ilyas-cicekli",
+      "name": "İlyas Çiçekli",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "ilyascicekli@hacettepe.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "Türkçe NLP",
+        "makine çevirisi",
+        "metin madenciliği",
+        "Bilgi erişimi"
+      ],
+      "programs": [
+        "bilgisayar-muhendisligi",
+        "veri-ve-bilgi-muhendisligi"
+      ],
+      "summary": "Bilkent doktorası sonrasında Türkiye'de Türkçe doğal dil işleme, örnek tabanlı makine çevirisi ve metin madenciliği alanlarında uzun yıllardır temel araştırmalar ve yüksek lisans/doktora öğrencileri yetiştiren kıdemli öğretim üyesidir.",
+      "highlights": [
+        {
+          "period": "1998-günümüz",
+          "title": "Türkçe Makine Çevirisi ve Metin Sınıflandırma Literatürü (1.870+ atıf)",
+          "detail": "Örnek tabanlı makine çevirisi, Türkçe bilgi çıkarımı ve duygu/konu analizi üzerine 25 yılı aşkın akademik yayın ve danışmanlık birikimine sahiptir."
+        }
+      ],
+      "recentWork": [
+        "Türkçe doğal dil işleme, metin sınıflandırma ve büyük dil modelleri tabanlı bilgi çıkarımı tezleri ve makaleleri (2023-2025)."
+      ],
+      "mailHook": "FinBERT/RoBERTa ile Türkçe/İngilizce finansal metin madenciliği yapmanı ve Madlen çoklu LLM orkestrasyonunu aktararak metin madenciliği ve LLM değerlendirme ekseninde YL danışmanlık imkanını sorabilirsin.",
+      "supervisionNote": "Kıdemli öğretim üyesi; yüksek lisans danışmanlık kotasının aktif olup olmadığını önceden teyit etmek yararlı olur.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "http://web.cs.hacettepe.edu.tr/~ilyas/"
+        },
+        {
+          "label": "AVESİS Profili",
+          "url": "https://avesis.hacettepe.edu.tr/ilyas"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5081470277"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hacettepe AVESİS",
+          "url": "https://avesis.hacettepe.edu.tr/ilyas"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5081470277"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026 yılı itibarıyla yeni yayınları ve YL kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

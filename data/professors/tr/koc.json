@@ -1,0 +1,519 @@
+{
+  "uni": "koc",
+  "verifiedAt": "2026-11-14",
+  "note": "Koç Üniversitesi Bilgisayar Mühendisliği ve KUIS AI Center çekirdek kadrosundan LLM, bilgisayarlı görü, çok kipli öğrenme, gizlilik/güvenlik ve insan-yapay zekâ etkileşimi alanlarında aktif 7 öğretim üyesi doğrulanmıştır.",
+  "professors": [
+    {
+      "id": "deniz-yuret",
+      "name": "Deniz Yüret",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "KUIS AI Center (Kurucu Direktör) / AI Lab",
+      "email": "dyuret@ku.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "KUIS AI kurucu direktörü",
+        "MIT CSAIL PhD",
+        "Knet derin öğrenme çatısı",
+        "BIG-bench",
+        "bileşimsel genelleme"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-bilimi-ve-muhendisligi"
+      ],
+      "summary": "MIT CSAIL doktoralı ve İş Bankası Yapay Zekâ Merkezi (KUIS AI) kurucu direktörüdür; düşük kaynaklı/morfolojik NLP, bileşimsel genelleme ve büyük dil modellerinin muhakeme sınırları üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "1998",
+          "title": "MIT AI Lab / CSAIL doktora tezi — Lexical Attraction",
+          "detail": "MIT Yapay Zekâ Laboratuvarı'nda tamamladığı doktora teziyle istatistiksel sözdizimi ve doğal dil anlamanın erken dönem referans modellerinden birini sundu."
+        },
+        {
+          "period": "2016",
+          "title": "Knet (Julia derin öğrenme çatısı) ve 6.000+ akademik atıf",
+          "detail": "Julia dilinde dinamik hesaplama çizgeli derin öğrenme çerçevesi Knet'i geliştirdi; Google BIG-bench (2.000+ atıf) ortak yazarları arasında yer aldı."
+        },
+        {
+          "period": "2020-günümüz",
+          "title": "KUIS AI Center Kurucu Direktörlüğü",
+          "detail": "Türkiye'nin en büyük üniversite yapay zekâ merkezlerinden KUIS AI'ı kurarak burs, GPU kümesi ve uluslararası ziyaretçi ekosistemini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "NAACL 2024: Çok kipli (multimodal) ve çizge tabanlı bileşimsel genelleme (compositional generalization) çalışmaları.",
+        "ComicBERT (ICDAR Workshops 2024, Metin Sezgin ile): Çizgi roman/çok kipli hikâye bağlamı için Transformer ön-eğitim stratejisi."
+      ],
+      "mailHook": "Madlen stajındaki çoklu LLM yönlendirme deneyimin ile bitirme projendeki çok kipli temsil öğrenme merakını birleştirip, özellikle bileşimsel genelleme ve çok kipli muhakeme konularında KUIS AI Yapay Zekâ YL/Doktora programına niyetini anlat.",
+      "supervisionNote": "KUIS AI bünyesinde burs imkânları yüksek ancak kabul oldukça seçici; teknik derinlik ve sistem/matematik temeli beklenir.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://home.ku.edu.tr/~dyuret/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5013522667"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Koç Üniversitesi Sayfası",
+          "url": "https://home.ku.edu.tr/~dyuret/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5013522667"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemi doğrudan bireysel öğrenci alım kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "aykut-erdem",
+      "name": "Aykut Erdem",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "KUIS AI / Koç Vision Lab",
+      "email": "aerdem@ku.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "görsel-dil modelleri",
+        "çok kipli üretim",
+        "BAGEP 2021",
+        "TÜBİTAK 2247-A",
+        "BIG-bench"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-bilimi-ve-muhendisligi"
+      ],
+      "summary": "7.300+ atıflı bilgisayarlı görü ve çok kipli yapay zekâ liderlerindendir; metin-görüntü üretimi, görsel hikâyeleştirme, sahne düzenleme ve 3B/tıbbi MLLM mimarileri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2021-2022",
+          "title": "BAGEP 2021 Genç Bilim İnsanı & TÜBİTAK 2247-A Ulusal Lider Araştırmacılar Ödülü",
+          "detail": "Görsel-dil (vision-language) arayüzlerindeki uluslararası çıktılarıyla hem BAGEP hem de TÜBİTAK 2247-A Ulusal Lider Araştırmacı desteğini kazandı."
+        },
+        {
+          "period": "2022",
+          "title": "Google BIG-bench ortak yazarlığı",
+          "detail": "Büyük dil modellerinin muhakeme ve görsel-dilsel sınırlarını sınayan Google BIG-bench konsorsiyumunda yer aldı."
+        }
+      ],
+      "recentWork": [
+        "Inst-Inpaint (IJCV 2026, Ayşegül Dündar & Erkut Erdem ile): Yönerge tabanlı semantik nesne silme ve görüntü tamamlama.",
+        "3B BT (CT) tıbbi görüntülemede çok kipli büyük dil modelleri (MLLM 3D CT, 2026)."
+      ],
+      "mailHook": "ViT/ConvMixer/MLP-Mixer görsel omurgaları üzerine inşa ettiğin bitirme çalışmanla metin ve görüntüyü aynı pipeline'da işleme pratiğini öne çıkarıp 2026 MLLM ve yönerge temelli görsel anlama hattında çalışmak istediğini söyle.",
+      "supervisionNote": "Hacettepe HUCVL (Erkut Erdem) ile sık ortak projeler yürüten, çok aktif bir çok kipli yapay zekâ grubu.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://aykuterdem.github.io/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5000080119"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://aykuterdem.github.io/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5000080119"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 dönemi doğrudan YL/PhD burs kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "fatma-guney",
+      "name": "Fatma Güney",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "AVG (Autonomous Vision Group)",
+      "email": "fguney@ku.edu.tr",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "rl-agents"
+      ],
+      "keywords": [
+        "ERC Starting Grant ENSURE",
+        "3B sahne ve nokta takibi",
+        "otonom sürüş görüşü",
+        "TPAMI Track-On2",
+        "Max Planck / Oxford"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-bilimi-ve-muhendisligi"
+      ],
+      "summary": "Max Planck Enstitüsü ve Oxford Üniversitesi geçmişli; video içi uzun menzilli nokta takibi, 3B dinamik sahne algılama ve otonom sürüşte güvenilir görüş üzerine çalışan ERC Starting Grant sahibi araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2018-2021",
+          "title": "Max Planck & Oxford sonrası Marie Curie desteğiyle Koç'ta AVG grubunun kuruluşu",
+          "detail": "Tübingen Max Planck ve Oxford'daki otonom görüş/derin optik akış araştırmalarını Marie Curie bursuyla Koç Üniversitesi'ne taşıdı."
+        },
+        {
+          "period": "2023",
+          "title": "ERC Starting Grant — ENSURE",
+          "detail": "Dinamik dünyalarda güvenli ve belirsizlik farkındalıklı görsel algı geliştiren ENSURE projesiyle Avrupa Araştırma Konseyi (ERC) Starting Grant kazandı."
+        }
+      ],
+      "recentWork": [
+        "Track-On2 (IEEE TPAMI 2026): Çevrim içi Transformer tabanlı uzun vadeli nokta takibi (online point tracking).",
+        "FlowIt (2026): Dinamik sahnelerde hareket ve sahne akışı tahmini."
+      ],
+      "mailHook": "Farklı görsel yamaları işleyen Transformer/Mixer mimarileri üzerindeki pratik karşılaştırma geçmişini, zamansal video/nokta takibi (Track-On2) ve belirsizlik farkındalıklı algı (ENSURE) bağlamında genişletmek istediğini anlat.",
+      "supervisionNote": "ERC ENSURE bütçesi sayesinde Koç'ta doktora ve güçlü tezli YL adayları için tam fonlu pozisyonlar açıyor.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://mysite.ku.edu.tr/fguney/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5083242590"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Koç Kişisel Sayfa",
+          "url": "https://mysite.ku.edu.tr/fguney/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5083242590"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 güz için açık ERC burslu YL pozisyon sayısı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "gozde-gul-sahin",
+      "name": "Gözde Gül Şahin",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "KUIS AI / GGLab",
+      "email": "gosahin@ku.edu.tr",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "TÜBİTAK 2232",
+        "çok dilli LLM muhakemesi",
+        "yönerge takibi ve ajanlar",
+        "Edinburgh/TU Darmstadt"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-bilimi-ve-muhendisligi"
+      ],
+      "summary": "TU Darmstadt (UKP Lab) ve Edinburgh/Google destekli araştırmalar sonrasında TÜBİTAK 2232 ile Koç'a katılan; çok dilli LLM muhakemesi, prosedürel/yönergesel metin anlama ve dil ajanı planlaması çalışan NLP araştırmacısıdır.",
+      "highlights": [
+        {
+          "period": "2019-2021",
+          "title": "TU Darmstadt UKP Lab & Google/Edinburgh çok dilli anlamsal temsiller",
+          "detail": "İTÜ doktorası sonrası Avrupa'nın önde gelen NLP gruplarında çok dilli yapısal anlambilim ve sözdizimsel aktarım çalıştı."
+        },
+        {
+          "period": "2022-günümüz",
+          "title": "TÜBİTAK 2232 Uluslararası Lider Araştırmacılar Desteği",
+          "detail": "TÜBİTAK 2232 ile Koç'ta GGLab'i kurarak Türkçe ve çok dilli muhakeme, araç kullanan dil ajanları üzerine yayınlar üretmeye başladı."
+        }
+      ],
+      "recentWork": [
+        "Prosedürel ve yönergesel metin anlama ile yapay zekâ ajanları üzerine 2026 Computational Linguistics tarama ve model çalışması.",
+        "Çok dilli muhakeme ve düşük kaynaklı diller için yapılandırılmış LLM veri kümeleri (2024-2026)."
+      ],
+      "mailHook": "Madlen'de farklı büyük dil modellerini görev türü ve maliyet/gecikmeye göre dinamik yönlendiren gerçek dünya orkestrasyon sistemini, Gözde Hoca'nın çok dilli ajan ve yönerge-planlama araştırmalarıyla ilişkilendir.",
+      "supervisionNote": "TÜBİTAK 2232 ve KUIS AI kapsamında doğrudan LLM/ajan tezleri yürütüyor; uygulamalı LLM sistem mühendisliği geçmişi mailde çok değer görür.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://gozdesahin.github.io/"
+        },
+        {
+          "label": "KUIS AI Profili",
+          "url": "https://ai.ku.edu.tr/people/gozde-gul-sahin/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://gozdesahin.github.io/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5078696090"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi GGLab burslu öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "mehmet-emre-gursoy",
+      "name": "Mehmet Emre Gürsoy",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "SPADE Lab",
+      "email": "emregursoy@ku.edu.tr",
+      "fields": [
+        "sec",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl",
+        "systems-ai"
+      ],
+      "keywords": [
+        "TÜBİTAK 2247-D",
+        "veri zehirleme ve FL",
+        "diferansiyel mahremiyet",
+        "RAG güvenliği",
+        "Georgia Tech PhD"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-bilimi-ve-muhendisligi"
+      ],
+      "summary": "Georgia Tech doktoralı, TÜBİTAK 2247-D ödüllü ve 3.300+ atıflı; federe öğrenmede veri zehirleme saldırıları, diferansiyel mahremiyet ve güncel olarak RAG/LLM sistemlerinin güvenilirliği çalışan SPADE Lab kurucusudur.",
+      "highlights": [
+        {
+          "period": "2020",
+          "title": "Georgia Tech doktora & 990+ atıflı Federe Öğrenme Veri Zehirleme çalışması",
+          "detail": "Federe öğrenme mimarilerinde etiket çevirme ve model zehirleme saldırılarını analiz eden temel çalışmalardan birine imza attı."
+        },
+        {
+          "period": "2022-günümüz",
+          "title": "TÜBİTAK 2247-D Ulusal Genç Liderler Desteği & SPADE Lab",
+          "detail": "Koç Üniversitesi'nde mahremiyet, dayanıklı ML ve LLM güvenliği odaklı SPADE Lab'i kurdu."
+        }
+      ],
+      "recentWork": [
+        "SNAPRAG (2026, Bilkent'ten Sinem Sav ekibiyle ortak): Erişim destekli üretim (RAG) boru hatlarına yönelik yeni saldırı ve savunma incelemeleri.",
+        "Diferansiyel mahremiyetli yapay veri üretimi ve federe öğrenme savunma mekanizmaları (2024-2026)."
+      ],
+      "mailHook": "Kurumsal çoklu LLM yönlendirme ve Kubernetes/backend altyapısı kurduğun Madlen ve Eurtifact tecrübeni öne çıkararak üretimdeki RAG/LLM sistemlerinin güvenliği (SNAPRAG hattı) üzerine çalışmak istediğini anlat.",
+      "supervisionNote": "Sistem/güvenlik + ML kesişiminde aktif proje fonları yöneten dinamik bir araştırma grubu.",
+      "links": [
+        {
+          "label": "SPADE Lab",
+          "url": "https://spade.ku.edu.tr/"
+        },
+        {
+          "label": "DBLP Kaydı",
+          "url": "https://dblp.org/pid/g/MehmetEmreGursoy.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SPADE Lab",
+          "url": "https://spade.ku.edu.tr/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5052765649"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 burs kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "yucel-yemez",
+      "name": "Yücel Yemez",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "email": "yyemez@ku.edu.tr",
+      "fields": [
+        "ai",
+        "core"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "nesne-merkezli öğrenme",
+        "ICLR 2025 / CVPR 2025 / ICML 2025",
+        "difüzyon modelleri",
+        "RNN bellek dinamikleri",
+        "3B geometri"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-bilimi-ve-muhendisligi",
+        "hesaplamali-bilimler-ve-muhendislik"
+      ],
+      "summary": "Boğaziçi doktorası sonrasında Koç Üniversitesi'nde 3B görsel geometri, çok kipli etkileşim ve son yıllarda nesne-merkezli üretici difüzyon modelleri ile derin dizisel bellek mekanizmalarında ICLR/CVPR/ICML çıktıları üreten deneyimli araştırmacıdır.",
+      "highlights": [
+        {
+          "period": "2000-2023",
+          "title": "3B şekil analizi, afet/duygulanım etkileşimi (AffectON) ve çok kipli veri tabanları",
+          "detail": "İnsan-robot ve insan-diyalog etkileşiminde çok kipli sinyaller ile 3B görsel geometri üzerine uzun soluklu literatür oluşturdu."
+        },
+        {
+          "period": "2025",
+          "title": "ICLR 2025, CVPR 2025 ve ICML 2025 nesne-merkezli öğrenme & RNN mekanizmaları",
+          "detail": "Slot-Guided difüzyon uyarlaması (ICLR 2025), COCA gözetimsiz nesne-merkezli öğrenme (CVPR 2025) ve ölçekli RNN öğrenme oranı çöküşü (ICML/NeurReps 2025) ile dikkat çekti."
+        }
+      ],
+      "recentWork": [
+        "Slot-Guided Adaptation of Pre-trained Diffusion Models for Object-Centric Learning (ICLR 2025).",
+        "Hierarchical Compact Clustering Attention (COCA) for Unsupervised Object-Centric Learning (CVPR 2025).",
+        "Türkçe hukuki büyük dil modelleri ve mekanistik RNN bellek analizleri (2025-2026)."
+      ],
+      "mailHook": "Görsel yama temsilleri (ViT/ConvMixer/MLP-Mixer) ve dizi modellerini karşılaştırmalı olarak incelediğin çalışma alışkanlığını, Yücel Hoca'nın ICLR/CVPR 2025 nesne-merkezli dikkat/difüzyon ve dizi belleği mekanizmaları hattıyla bağla.",
+      "supervisionNote": "Son dönemde üretici modeller ve temel temsil öğrenme mekanizmalarında çok güçlü konferans yayını ivmesine sahip.",
+      "links": [
+        {
+          "label": "Kişisel Sayfa",
+          "url": "https://mysite.ku.edu.tr/yyemez/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5074744284"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Koç Kişisel Sayfa",
+          "url": "https://mysite.ku.edu.tr/yyemez/"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5074744284"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Güncel 2026-2027 öğrenci kotası"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tevfik-metin-sezgin",
+      "name": "Tevfik Metin Sezgin",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "IUI Lab (Intelligent User Interfaces)",
+      "email": "mtsezgin@ku.edu.tr",
+      "fields": [
+        "ai",
+        "cogsci",
+        "is"
+      ],
+      "topics": [
+        "multimodal",
+        "llm-nlp",
+        "vision"
+      ],
+      "keywords": [
+        "MIT CSAIL PhD",
+        "çok kipli arayüzler",
+        "çizim ve görsel-metin anlama",
+        "ComicBERT",
+        "duygusal bilişim"
+      ],
+      "programs": [
+        "yapay-zeka",
+        "bilgisayar-bilimi-ve-muhendisligi"
+      ],
+      "summary": "MIT CSAIL doktorası ve Cambridge araştırmacılığı sonrasında IUI Lab'i kuran; eskiz/çizgi roman gibi görsel-metinsel karma ortamları, çok kipli insan-yapay zekâ etkileşimini ve duygusal konuşma/diyalog sinyallerini modeller.",
+      "highlights": [
+        {
+          "period": "2006-2016",
+          "title": "MIT CSAIL & Cambridge kökenli akıllı çizim ve etkileşimli tanıma altyapıları",
+          "detail": "El çizimi arayüzler, çok kipli girdi yorumlama ve eğitim/sağlık etkileşiminde yaygın kullanılan yöntemler geliştirdi."
+        },
+        {
+          "period": "2023-2026",
+          "title": "ComicBERT (ICDAR 2024) ve hibrit görsel-dil mizah/hikâyeleme (AI Magazine 2026)",
+          "detail": "Çizim, karikatür ve görsel hikâye panellerini büyük dil modelleri ve dönüştürücü mimarilerle bağlamlaştıran araştırmalar yayımladı."
+        }
+      ],
+      "recentWork": [
+        "Hybrid humor: Investigating AI's potential in cartoon caption writing (AI Magazine, 2026 — Sanem Sarıel ile).",
+        "A critical review of sketch collection methods (Computers & Graphics, 2026).",
+        "ComicBERT: A Transformer Model and Pre-training Strategy for Contextual Understanding in Comics (ICDAR Workshops, 2024 — Deniz Yüret ile)."
+      ],
+      "mailHook": "Görsel (ViT/Mixer) ve metinsel (FinBERT/RoBERTa) iki farklı bilgi kanalını tek tahmin akışında birleştirmiş olman ile Madlen'deki çoklu LLM ürünleştirme deneyimin, Metin Hoca'nın çok kipli görsel-metin etkileşimi ve IUI arayüzleriyle çok iyi örtüşür.",
+      "supervisionNote": "KUIS AI ve İTÜ/Koç ortaklı disiplinlerarası projelere açık bir araştırma grubu.",
+      "links": [
+        {
+          "label": "IUI Lab",
+          "url": "https://iui.ku.edu.tr/"
+        },
+        {
+          "label": "DBLP Kaydı",
+          "url": "https://dblp.org/pid/s/TevfikMetinSezgin.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DBLP Kaydı",
+          "url": "https://dblp.org/pid/s/TevfikMetinSezgin.html"
+        },
+        {
+          "label": "OpenAlex Yazar Kaydı",
+          "url": "https://openalex.org/A5005565161"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "2026-2027 dönemi IUI Lab öğrenci kontenjanı"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}
