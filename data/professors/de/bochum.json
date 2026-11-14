@@ -1,0 +1,376 @@
+{
+  "uni": "bochum",
+  "verifiedAt": "2026-11-14",
+  "note": "Ruhr-Universität Bochum (RUB); RC Trust (Trustworthy Data Science and Security), CASA Mükemmeliyet Kümesi ve Institut für Neuroinformatik (INI) etrafında şekillenen güçlü bir ML, gizlilik odaklı NLP, açıklanabilir görü ve pekiştirmeli öğrenme kadrosuna sahiptir.",
+  "professors": [
+    {
+      "id": "asja-fischer",
+      "name": "Asja Fischer",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science",
+      "lab": "Chair for Machine Learning · RC Trust & CASA",
+      "email": "asja.fischer@rub.de",
+      "fields": [
+        "ai",
+        "sec"
+      ],
+      "topics": [
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "Üretken Modeller",
+        "AI Watermarking",
+        "ControlNet Cross-Attention",
+        "Adversarial Robustness"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Derin öğrenme temelleri, üretken modellerin güvenilirliği ve filigran/tespit yöntemleri (AI watermarking), belirsizlik kestirimi ve çekişmeli sağlamlık üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ECML PKDD · Üretken Kontrol",
+          "title": "ControlNet cross-attention yerelleştirme",
+          "detail": "Metin koşullu difüzyon modellerinde bölgesel talimat takibini sağlayan 'Enabling ControlNet to follow Localized Descriptions Using Cross-Attention Control' çalışmasını yayımladı."
+        },
+        {
+          "period": "RC Trust & CASA",
+          "title": "Üretken AI güvenliği ve filigran tespiti",
+          "detail": "Derin üretken modellerin teorik sınırları, sentetik medya filigranları ve çekişmeli sağlamlık alanlarında Research Center Trustworthy Data Science grubunda projeler yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "ControlNet ve difüzyon modellerinde cross-attention kontrolü (ECML PKDD)",
+        "Üretken AI filigranlama, tespit ve model sağlamlığı araştırmaları"
+      ],
+      "mailHook": "Çok kipli görsel-metin modellerinde dikkat mekanizmalarını kontrol etme ve model sağlamlığı ilgini hocanın RC Trust / Machine Learning kürsüsü çalışmalarıyla bağlayabilirsin.",
+      "links": [
+        {
+          "label": "RUB Faculty of Computer Science",
+          "url": "https://informatik.rub.de/"
+        },
+        {
+          "label": "RC Trust",
+          "url": "https://rc-trust.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RUB Computer Science",
+          "url": "https://informatik.rub.de/"
+        },
+        {
+          "label": "RC Trust",
+          "url": "https://rc-trust.ai/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ivan-habernal",
+      "name": "Ivan Habernal",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science",
+      "lab": "Trustworthy Human Language Technologies (TrustHLT) · RC Trust",
+      "email": "ivan.habernal@rub.de",
+      "fields": [
+        "ai",
+        "sec"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "Trustworthy NLP",
+        "Privacy-Preserving NLP",
+        "Legal NLP",
+        "Argüman Madenciliği"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "TrustHLT grubu başkanıdır; mahremiyet koruyucu doğal dil işleme, hukuki argüman madenciliği, dil modellerinde şeffaflık ve çıkarım hızlandırmanın yanlılık etkileri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "NAACL 2025 · Çıkarım Hızlandırma",
+          "title": "LLM hızlandırma tekniklerinin yanlılığa etkisi",
+          "detail": "Bilal Zafar ile ortak NAACL 2025 bildirisi 'The Impact of Inference Acceleration on Bias of LLMs'de nicemleme/budama hızlandırmalarının model adaletine etkisini gösterdi."
+        },
+        {
+          "period": "AI & Law / CompLing 2026",
+          "title": "Hukuki argüman madenciliği ve belge ayrıştırma",
+          "detail": "2026'da Artificial Intelligence and Law / Computational Linguistics'te 'Mining Legal Arguments to Study Judicial Formalism' ve HiPS hiyerarşik PDF segmentasyonu çalışmalarını yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Mining Legal Arguments to Study Judicial Formalism' (AI & Law / CL) ve 'HiPS'",
+        "2025: 'The Impact of Inference Acceleration on Bias of LLMs' (NAACL)"
+      ],
+      "mailHook": "FinBERT/RoBERTa finansal NLP, belge ayrıştırma ve RAG sistemlerinde güvenilirlik/mahremiyet üzerine ilgini 2025 NAACL ve 2026 HiPS yayınlarıyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "RC Trust",
+          "url": "https://rc-trust.ai/"
+        },
+        {
+          "label": "RUB Faculty of Computer Science",
+          "url": "https://informatik.rub.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RC Trust",
+          "url": "https://rc-trust.ai/"
+        },
+        {
+          "label": "RUB Computer Science",
+          "url": "https://informatik.rub.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "muhammad-bilal-zafar",
+      "name": "Muhammad Bilal Zafar",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science",
+      "lab": "Artificial Intelligence and Society (AISOC) · RC Trust",
+      "email": "bilal.zafar@rub.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Güvenilir AI",
+        "Algoritmik Adalet",
+        "LLM Akıl Yürütme",
+        "RC Trust"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "AISOC grubu başkanıdır; güvenilir AI sistemleri, büyük dil modellerinde gerçek akıl yürütme ile ezberleme ayrımı, algoritmik adalet ve hızlandırma güvenliği çalışır.",
+      "highlights": [
+        {
+          "period": "NAACL 2025 · Adalet ve Hızlandırma",
+          "title": "LLM sıkıştırma ve çıkarım hızlandırmada yanlılık analizi",
+          "detail": "Ivan Habernal ile birlikte NAACL 2025'te model hızlandırma yöntemlerinin LLM yanlılığını nasıl büyüttüğünü ortaya koyan çalışmayı yayımladı."
+        },
+        {
+          "period": "AISOC & Trustworthy ML",
+          "title": "Adalet kısıtlı öğrenme ve muhakeme ölçütleri",
+          "detail": "Makine öğrenmesinde adalet (fairness-aware classification) alanında yüksek atıflı çalışmalar üretmiş ve AISOC bünyesinde LLM muhakeme sınırlarını incelemektedir."
+        }
+      ],
+      "recentWork": [
+        "2025: 'The Impact of Inference Acceleration on Bias of LLMs' (NAACL)",
+        "LLM'lerde akıl yürütme kapasitesini nicelleştirme ve algoritmik güvenlik"
+      ],
+      "mailHook": "LLM sistemlerinde değerlendirme sağlamlığı ve sıkıştırma/hızlandırma sonrası davranış tutarlılığı konularında AISOC grubuyla tez projeleri görüşebilirsin.",
+      "links": [
+        {
+          "label": "RUB Faculty of Computer Science",
+          "url": "https://informatik.rub.de/"
+        },
+        {
+          "label": "RC Trust",
+          "url": "https://rc-trust.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RUB Computer Science",
+          "url": "https://informatik.rub.de/"
+        },
+        {
+          "label": "RC Trust",
+          "url": "https://rc-trust.ai/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "laurenz-wiskott",
+      "name": "Laurenz Wiskott",
+      "title": "Prof. Dr.",
+      "department": "Institut für Neuroinformatik (INI)",
+      "lab": "Theory of Neural Systems",
+      "email": "laurenz.wiskott@rub.de",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "ml-dl",
+        "vision"
+      ],
+      "keywords": [
+        "Slow Feature Analysis",
+        "ProtoP-OD",
+        "Explainable Vision",
+        "Sinirsel Temsiller"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Institut für Neuroinformatik (INI) bünyesinde Slow Feature Analysis, öz-denetimli zamansal temsiller ve açıklanabilir nesne tespiti (ProtoP-OD) çalışır.",
+      "highlights": [
+        {
+          "period": "Slow Feature Analysis",
+          "title": "Gözetimsiz zamansal özellik çıkarımı ekolü",
+          "detail": "Zamanla yavaş değişen bileşenleri zaman serilerinden ve görsel akışlardan öğrenen Slow Feature Analysis (SFA) kuramının baş geliştiricisidir."
+        },
+        {
+          "period": "ProtoP-OD · Açıklanabilir Görü",
+          "title": "Prototip tabanlı yorumlanabilir nesne tespiti",
+          "detail": "Görüntü modellerinin kararlarını insanın anlayabileceği görsel prototiplere dayandıran ProtoP-OD açıklanabilir tespit mimarisini geliştirdi."
+        }
+      ],
+      "recentWork": [
+        "ProtoP-OD ile açıklanabilir görsel nesne tespiti ve prototip öğrenmesi",
+        "Yüksek boyutlu zaman serilerinde öz-denetimli zamansal temsil öğrenmesi"
+      ],
+      "mailHook": "Zaman serisi temsilleri ve yorumlanabilir bilgisayarlı görü ilgini INI grubunun SFA ve ProtoP-OD çalışmalarına referans vererek yazabilirsin.",
+      "links": [
+        {
+          "label": "INI RUB",
+          "url": "https://www.ini.rub.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "INI RUB",
+          "url": "https://www.ini.rub.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tobias-glasmachers",
+      "name": "Tobias Glasmachers",
+      "title": "Prof. Dr.",
+      "department": "Institut für Neuroinformatik (INI)",
+      "lab": "Theory of Machine Learning & Optimization",
+      "email": "tobias.glasmachers@rub.de",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Deep RL Macro Actions",
+        "Evolution Strategies",
+        "Çekirdek Yöntemleri",
+        "Hiperparametre Optimizasyonu"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "INI bünyesinde derin pekiştirmeli öğrenme, evrimsel optimizasyon stratejileri (NES/CMA-ES) ve makine öğrenmesi optimizasyon kuramı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "LOD 2025–2026 · Deep RL",
+          "title": "Makro eylemlerle derin pekiştirmeli navigasyon",
+          "detail": "LOD 2025/2026 kapsamında 'Deep RL Based Navigation with Macro Actions' çalışmasını ve GECCO 2025 optimizasyon bildirilerini yayımladı."
+        },
+        {
+          "period": "Shark ML · Natural Evolution Strategies",
+          "title": "Doğal Evrim Stratejileri ve çekirdek kütüphaneleri",
+          "detail": "Natural Evolution Strategies (NES) literatürünün kilit yazarlarından olup açık kaynaklı Shark ML kütüphanesinin geliştiricileri arasındadır."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: 'Deep RL Based Navigation with Macro Actions' (LOD)",
+        "2025: Evrimsel optimizasyon ve siyah-kutu hiperparametre arama (GECCO)"
+      ],
+      "mailHook": "Pekiştirmeli öğrenmede eylem soyutlamaları (macro actions) ve gradient-free / hibrid optimizasyon ilgini doğrudan sorabilirsin.",
+      "links": [
+        {
+          "label": "INI RUB",
+          "url": "https://www.ini.rub.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "INI RUB",
+          "url": "https://www.ini.rub.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "joerg-schwenk",
+      "name": "Jörg Schwenk",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science",
+      "lab": "Chair for Network and Data Security · HGI & CASA",
+      "email": "joerg.schwenk@rub.de",
+      "fields": [
+        "sec",
+        "core"
+      ],
+      "topics": [
+        "systems-ai"
+      ],
+      "keywords": [
+        "TLS & Ağ Güvenliği",
+        "Web Security",
+        "Kriptografik Protokoller",
+        "CASA Cluster"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Horst Görtz Enstitüsü (HGI) ve CASA Mükemmeliyet Kümesinde ağ güvenliği, TLS/HTTPS protokol analizi ve web/sistem güvenliği alanlarının en yetkin isimlerindendir.",
+      "highlights": [
+        {
+          "period": "ROBOT / DROWN · TLS Protokol Güvenliği",
+          "title": "Küresel internet protokollerindeki kritik açıkların keşfi",
+          "detail": "TLS ve web protokollerinde küresel etki yaratan güvenlik açıklarının keşfi ve standartlaştırılmasında ekibiyle dünya çapında liderlik yürüttü."
+        },
+        {
+          "period": "CASA Excellence Cluster",
+          "title": "Sistem ve veri güvenliği altyapısı",
+          "detail": "Büyük ölçekli sistemlerin güvenli mimarisi ve protokol doğrulaması alanında CASA Kümesinin kurucu araştırmacılarındandır."
+        }
+      ],
+      "recentWork": [
+        "TLS, WebAssembly ve modern web protokollerinin sistematik güvenlik analizi",
+        "Kurumsal ağlarda kriptografik protokol sağlamlaştırma"
+      ],
+      "mailHook": "Sistem güvenliği yönüne kayan veya ajan/servis iletişimini güvenli kılmayı hedefleyen CS seçmeli ve tez projelerinde HGI grubunu değerlendirebilirsin.",
+      "links": [
+        {
+          "label": "Horst Görtz Institute (HGI)",
+          "url": "https://hgi.rub.de/"
+        },
+        {
+          "label": "CASA Cluster",
+          "url": "https://casa.rub.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HGI RUB",
+          "url": "https://hgi.rub.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

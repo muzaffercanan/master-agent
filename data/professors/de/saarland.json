@@ -1,0 +1,366 @@
+{
+  "uni": "saarland",
+  "verifiedAt": "2026-11-14",
+  "note": "Saarland Informatics Campus (Saarland University + MPI-INF + DFKI + CISPA), bilgisayarlı görü, çok kipli AI, hesaplamalı dilbilim ve nedensel/adil ML alanlarında Avrupa'nın en yoğun araştırma kümesidir. Sara Magliacane 2026'da Tam Profesör olarak katılmıştır.",
+  "professors": [
+    {
+      "id": "bernt-schiele",
+      "name": "Bernt Schiele",
+      "title": "Prof. Dr.",
+      "department": "Saarland Informatics Campus · MPI-INF",
+      "lab": "Computer Vision and Machine Learning Department (Director)",
+      "email": "schiele@mpi-inf.mpg.de",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl",
+        "multimodal"
+      ],
+      "keywords": [
+        "MPI-INF Direktörü",
+        "Cityscapes",
+        "Görü Sağlamlığı",
+        "Semantik Segmentasyon"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Max Planck Institute for Informatics (MPI-INF) direktörüdür; bilgisayarlı görü, Cityscapes sahne anlama, açık dünya algısı ve görsel modellerin genellemesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Cityscapes · IEEE PAMI / Leibniz Ekolü",
+          "title": "Otonom görsel sahne anlamanın kurucu kıstasları",
+          "detail": "Kentsel sahne anlama için alan standardı haline gelen Cityscapes veri setinin mimarlarından ve bilgisayarlı görünün en yüksek atıflı araştırmacılarındandır."
+        },
+        {
+          "period": "MPI-INF Computer Vision",
+          "title": "Çok kipli temsil, alan adaptasyonu ve görsel güvenilirlik",
+          "detail": "Saarland CS yüksek lisans öğrencilerine MPI-INF direktörlüğü bünyesinde düzenli HiWi ve yüksek lisans tez danışmanlığı açmaktadır."
+        }
+      ],
+      "recentWork": [
+        "Açık sözlüklü sahne anlama, sıfır-örnek algı ve görme-dil genellemesi",
+        "Çok kipli görsel modellerde sağlamlık ve dağılım kayması uyarlaması"
+      ],
+      "mailHook": "Bitirme projendeki ViT + metin çok kipli temsil deneyiminle MPI-INF Computer Vision departmanında HiWi ve yüksek lisans tezi olanaklarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Bernt Schiele MPI-INF",
+          "url": "https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/people/bernt-schiele/"
+        },
+        {
+          "label": "Saarland Informatics Campus",
+          "url": "https://saarland-informatics-campus.de/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MPI-INF CVML",
+          "url": "https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/people/bernt-schiele/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "christian-theobalt",
+      "name": "Christian Theobalt",
+      "title": "Prof. Dr.",
+      "department": "Saarland Informatics Campus · MPI-INF",
+      "lab": "Visual Computing and Artificial Intelligence (Director)",
+      "email": "theobalt@mpi-inf.mpg.de",
+      "fields": [
+        "ai",
+        "comp"
+      ],
+      "topics": [
+        "vision",
+        "multimodal",
+        "ml-dl"
+      ],
+      "keywords": [
+        "MPI-INF Direktörü",
+        "Neural Radiance / 4D",
+        "Üretken Görsel AI",
+        "VIA Center"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "MPI-INF Visual Computing and AI departmanı direktörüdür; sinirsel 3D/4D sahne sentezi, üretken görsel modeller ve insan-dünya rekonstrüksiyonu üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "MPI-INF VCAI · ERC Grants",
+          "title": "Sinirsel görüntüleme ve dinamik 4D dünya modelleri",
+          "detail": "Sinirsel sahne temsilleri, DragGAN ve dinamik 3D/4D insan-sahne yakalama alanında SIGGRAPH ve CVPR'da çığır açıcı çalışmalar üretti."
+        },
+        {
+          "period": "VIA Research Center",
+          "title": "Saarland-Google/Sanayi Görsel Zekâ Merkezi",
+          "detail": "Saarland Informatics Campus'ta üretken görsel yapay zekâ ve bilgisayar grafiği-görü birleşimini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Dinamik 4D Gaussian Splatting ve üretken video/3D dünya modelleri",
+        "Çok kipli koşullu görüntü/sahne düzenleme ve avatar sentezi"
+      ],
+      "mailHook": "Üretken görsel modeller ve çok kipli sahne temsillerine ilgin varsa MPI-INF VCAI laboratuvarındaki yüksek lisans tezi/asistanlık yollarını sorabilirsin.",
+      "links": [
+        {
+          "label": "VCAI Group MPI-INF",
+          "url": "https://vcai.mpi-inf.mpg.de/"
+        },
+        {
+          "label": "MPI-INF VCAI Dept",
+          "url": "https://www.mpi-inf.mpg.de/departments/visual-computing-and-artificial-intelligence"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MPI-INF VCAI",
+          "url": "https://vcai.mpi-inf.mpg.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "isabel-valera",
+      "name": "Isabel Valera",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Probabilistic & Fair Machine Learning Group",
+      "email": "ivalera@cs.uni-saarland.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Algorithmic Recourse",
+        "Nedensel Adalet",
+        "Olasılıksal Üretken Modeller",
+        "Fair ML"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Saarland Üniversitesi CS ve MPI-SWS bağlantılı olarak olasılıksal makine öğrenmesi, nedensel adalet ve eyleme dönük algoritmik telafi (algorithmic recourse) çalışır.",
+      "highlights": [
+        {
+          "period": "MPI-SWS → Saarland CS Kürsüsü",
+          "title": "Algoritmik adalet ve nedensel eylem önerisi (recourse)",
+          "detail": "Kredi ve yüksek riskli karar sistemlerinde adalet, karşı-olgusal açıklamalar (counterfactual explanations) ve nedensel recourse alanında öncü çalışmalar yayımladı."
+        },
+        {
+          "period": "ELLIS Fellow",
+          "title": "Olasılıksal üretken modeller ve güvenilir karar mekanizmaları",
+          "detail": "Karmaşık tablo ve heterojen zaman serilerinde olasılıksal modelleme üzerine araştırmalarını sürdürmektedir."
+        }
+      ],
+      "recentWork": [
+        "Karşı-olgusal açıklanabilirlik, dağıtım kaymasında algoritmik recourse ve adil ML",
+        "Heterojen ve tablo verileri için olasılıksal derin üretken modeller"
+      ],
+      "mailHook": "Finansal risk/karar modellerinde açıklanabilirlik ve adalet boyutuna ilgini belirterek tablo verileri ve olasılıksal ML üzerine çalışmak istediğini yaz.",
+      "links": [
+        {
+          "label": "Machine Learning Saarland",
+          "url": "https://machinelearning.uni-saarland.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ML Saarland",
+          "url": "https://machinelearning.uni-saarland.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "vera-demberg",
+      "name": "Vera Demberg",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science · Language Science and Technology",
+      "lab": "Chair of Cognitive Modeling and Computational Linguistics",
+      "email": "vera@coli.uni-saarland.de",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "ERC Söylem & Pragmatik",
+        "Bilişsel NLP",
+        "Diyalog & Çıkarım",
+        "Saarland CoLi"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Saarland CoLi ve Bilgisayar Bilimleri bünyesinde hesaplamalı dilbilim, söylem bağdaşıklığı, diyalog pragmatiği ve büyük dil modellerinin insan benzeri akıl yürütmesi çalışır.",
+      "highlights": [
+        {
+          "period": "ACL/EMNLP · Söylem ve Pragmatik",
+          "title": "Örtük anlam, söylem ilişkileri ve bilişsel dil modelleme",
+          "detail": "Uzun metin ve diyaloglarda örtük pragmatik çıkarımlar ile söylem bağlantılarını inceleyen yüksek etkili ACL/TACL araştırmalarına liderlik etti."
+        },
+        {
+          "period": "Saarland CS + CoLi Ortak Kürsüsü",
+          "title": "İnsan-AI dil anlayışı ve LLM değerlendirmesi",
+          "detail": "Hem Bilgisayar Bilimleri hem Dil Bilimi ve Teknolojisi bölümlerinde köprü rolüyle LLM yorumlama ve bilişsel hizalama tezleri yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Büyük dil modellerinde pragmatik çıkarım, söylem tutarlılığı ve belirsizlik",
+        "Çoklu konuşmalı diyalog ajanları ve bilişsel okuma zorluğu kestirimi"
+      ],
+      "mailHook": "Dil modellerinde bağlam tutarlılığı ve metin-içi çıkarım (ör. karmaşık finansal metinlerde örtük sinyaller) ilgini grubun LLM+pragmatik hatlarıyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "Vera Demberg Chair",
+          "url": "https://www.uni-saarland.de/lehrstuhl/demberg.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Vera Demberg Saarland",
+          "url": "https://www.uni-saarland.de/lehrstuhl/demberg.html"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "dietrich-klakow",
+      "name": "Dietrich Klakow",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Spoken Language Systems (LSV)",
+      "email": "dietrich.klakow@lsv.uni-saarland.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Spoken Language Systems",
+        "LLM Mahremiyet & Verimlilik",
+        "Speech NLP",
+        "Klasik Bilgi Kuramı"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Spoken Language Systems (LSV) grubu başkanıdır; konuşma ve dil işleme, bilgi kuramsal temsil öğrenmesi ve mahremiyet/verimlilik odaklı LLM mimarileri çalışır.",
+      "highlights": [
+        {
+          "period": "Philips Speech → Saarland LSV",
+          "title": "Konuşma tanıma, dil modelleme ve mahremiyet",
+          "detail": "Endüstriyel AR-GE geçmişinin ardından Saarland LSV grubunda konuşma-dil modelleri, federated learning ve LLM bilgi sızıntısı üzerine çalışmaktadır."
+        },
+        {
+          "period": "ACL/Interspeech · Verimli Dil Modelleri",
+          "title": "Düşük kaynaklı konuşma ve metin verisinde sağlam öğrenme",
+          "detail": "Veri verimliliği, çoklu konuşmacı uyarlaması ve güvenli dil teknolojileri konularında çok sayıda doktora tezi yönetmiştir."
+        }
+      ],
+      "recentWork": [
+        "Büyük dil ve konuşma modellerinde mahremiyet, bilgi sızıntısı ve federated uyarlama",
+        "Bilgi kuramsal dil temsilleri ve gürültü dayanıklı konuşma anlama"
+      ],
+      "mailHook": "Dil ve konuşma teknolojilerinde verimlilik ve güvenli model eğitimi konularına ilgin varsa LSV laboratuvarındaki aktif LLM/Speech araştırma gruplarıyla görüşebilirsin.",
+      "links": [
+        {
+          "label": "Spoken Language Systems (LSV)",
+          "url": "https://www.lsv.uni-saarland.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LSV Saarland",
+          "url": "https://www.lsv.uni-saarland.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sara-magliacane",
+      "name": "Sara Magliacane",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science · Saarland Informatics Campus",
+      "lab": "Causal & Multimodal Machine Learning Group",
+      "emailNote": "2026 yılında Amsterdam/MIT-IBM Watson AI Lab hattından Saarland CS tam profesörlüğüne geçti; kurumsal e-posta adresi kişisel web sayfası ve Saarland dizini üzerinden doğrulanmalıdır.",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats",
+        "multimodal"
+      ],
+      "keywords": [
+        "Causal Representation Learning",
+        "Domain Generalization",
+        "2026 Yeni Kürsü",
+        "MIT-IBM / ELLIS"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "2026'da Saarland Bilgisayar Bilimlerine Tam Profesör olarak katılmıştır; nedensel temsil öğrenmesi, dağılım dışı genelleme (OOD) ve çok kipli nedensel keşif üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2026 Saarland Full Prof. Ataması",
+          "title": "Amsterdam/MIT-IBM'den Saarland yeni nedensel ML kürsüsü",
+          "detail": "UvA ve MIT-IBM Watson AI Lab araştırmacılığının ardından 2026 yılında Saarland Informatics Campus bünyesinde tam profesör kürsüsünü kurdu."
+        },
+        {
+          "period": "NeurIPS / ICML · Causal ML",
+          "title": "Müdahalesel temsiller ve dağılım kaymasına dayanıklılık",
+          "detail": "Görsel/zamansal ve çok kipli verilerden müdahalesel nedensel yapıları öğrenen yöntemleriyle uluslararası ML konferanslarında öne çıkmaktadır."
+        }
+      ],
+      "recentWork": [
+        "Dağılım kayması ve çoklu ortam verilerinden nedensel temsil öğrenmesi",
+        "Çok kipli ve sıralı verilerde nedensel keşif"
+      ],
+      "mailHook": "Yeni kurulan bir kürsü olması nedeniyle ilk doktora/yüksek lisans tezi ve HiWi öğrencilerine açık olma ihtimali çok yüksektir; kişisel web sitesinden güncel mail ve açık pozisyon duyurusunu kontrol edip yaz.",
+      "links": [
+        {
+          "label": "Sara Magliacane",
+          "url": "https://saramagliacane.github.io/"
+        },
+        {
+          "label": "Saarland Informatics Campus",
+          "url": "https://saarland-informatics-campus.de/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "saramagliacane.github.io",
+          "url": "https://saramagliacane.github.io/"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "email (2026 yeni atama nedeniyle Saarland @cs.uni-saarland.de adresi henüz doğrudan dizinden çekilmedi)"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "uni": "kiel",
+  "verifiedAt": "2026-11-14",
+  "note": "Christian-Albrechts-Universität zu Kiel (CAU) Quantitative Finance programı etrafında QBER davranışsal finans (Alexander Klos), İstatistik/Ekonometri (Kai Carstensen) ve Matematiksel Stokastik/Finans-Difüzyon ekibi (Jan Kallsen, Sören Christensen, Mathias Vetter) öne çıkmaktadır. Roman Liesenfeld Köln'e, Matei Demetrescu TU Dortmund'a ve Claudia Strauch Heidelberg'e geçmiştir.",
+  "professors": [
+    {
+      "id": "alexander-klos",
+      "name": "Alexander Klos",
+      "title": "Prof. Dr.",
+      "department": "Institute for Quantitative Business and Economics Research (QBER)",
+      "lab": "Behavioral Finance & Empirical Asset Pricing",
+      "email": "alexander.klos@qber.uni-kiel.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Davranışsal Finans",
+        "Varlık Fiyatlama",
+        "Kısa Satış / Piyasa Verimsizliği",
+        "QBER"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "QBER bünyesinde davranışsal finans, beklenti oluşumu, yatırımcı iyimserliği/karamsarlığı ve hisse senedi ödünç verme piyasalarındaki verimsizlikler üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Annual Review of Financial Economics 2024/2025",
+          "title": "İyimserler, karamsarlar ve hisse senedi fiyatları derlemesi",
+          "detail": "2024/2025 Annual Review of Financial Economics'te inanç ayrışmasının fiyatlama etkilerini sentezleyen 'Optimists, Pessimists, and Stock Prices' makalesini yayımladı."
+        },
+        {
+          "period": "Ocak 2025 · Piyasa Verimsizlikleri",
+          "title": "Menkul kıymet ödünç piyasasındaki sürtünmeler",
+          "detail": "Ocak 2025 tarihli 'Inefficiencies in the Securities Lending Market' çalışmasıyla kısa satış kısıtlarının fiyatlama anomalilerine etkisini gösterdi."
+        }
+      ],
+      "recentWork": [
+        "2025: 'Inefficiencies in the Securities Lending Market' (Ocak 2025)",
+        "2024–2025: 'Optimists, Pessimists, and Stock Prices' (Annual Review of Financial Economics)"
+      ],
+      "mailHook": "Yatırımcı hissiyatı ve piyasa verimsizlikleri konusunda NLP/RoBERTa ile haber/sosyal veri sinyallerini ampirik varlık fiyatlamaya bağlama isteğinle harika bir tez eşleşmesidir.",
+      "links": [
+        {
+          "label": "QBER Kiel University",
+          "url": "https://www.uni-kiel.de/en/wiso/institutes-chairs/qber"
+        }
+      ],
+      "sources": [
+        {
+          "label": "QBER Kiel",
+          "url": "https://www.uni-kiel.de/en/wiso/institutes-chairs/qber"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "kai-carstensen",
+      "name": "Kai Carstensen",
+      "title": "Prof. Dr.",
+      "department": "Institute for Statistics and Econometrics",
+      "lab": "Chair of Econometrics · Kiel Institute Connection",
+      "email": "carstensen@stat-econ.uni-kiel.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "AER 2026",
+        "Ekonometrik Zaman Serisi",
+        "Firma Beklenti Anketleri",
+        "Makro-Finans Tahmini"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Ekonometri kürsüsü başkanıdır; makroekonomik/finansal zaman serileri, yapısal belirsizlik ve firma beklenti verilerinin ekonometrik analizi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "American Economic Review (AER) 2026",
+          "title": "Belirsizlik ve firma beklentileri üzerine AER 2026 makalesi",
+          "detail": "İktisadın en üst dergilerinden American Economic Review 2026 sayısında 'Uncertainty and change: Survey evidence of firms' subjective beliefs' çalışmasını yayımladı."
+        },
+        {
+          "period": "ifo · Yüksek Boyutlu Zaman Serisi Ekonometrisi",
+          "title": "Makroekonomik öngörü ve dinamik faktör modelleri",
+          "detail": "ifo Enstitüsü ve Kiel Üniversitesi arasında faktör modelleri ve yapısal kırılmalar altında ekonomik/finansal tahmin literatürüne liderlik etmiştir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Uncertainty and change: Survey evidence of firms' subjective beliefs' (American Economic Review)",
+        "Yüksek boyutlu zaman serilerinde belirsizlik ölçümü ve finansal tahmin"
+      ],
+      "mailHook": "Makroekonomik belirsizliği firma metinlerinden/anketlerinden ölçüp zaman serisi ekonometrisiyle birleştirme fikrini AER 2026 çalışmasına atıfla paylaşabilirsin.",
+      "links": [
+        {
+          "label": "Inst. for Statistics & Econometrics",
+          "url": "https://www.uni-kiel.de/de/wiso/institute-professuren/isoe"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ISOE Kiel",
+          "url": "https://www.uni-kiel.de/de/wiso/institute-professuren/isoe"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "jan-kallsen",
+      "name": "Jan Kallsen",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics",
+      "lab": "Financial Mathematics & Stochastics Group",
+      "email": "kallsen@math.uni-kiel.de",
+      "fields": [
+        "fin",
+        "ai"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Adaptive Denoising Diffusions",
+        "Afin Süreçler",
+        "Hedging & Optimal İcra",
+        "QBER / FinMath"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Finansal matematik profesörüdür; yarı-martingal risk/hedging kuramı yanında son dönemde üretken difüzyon modelleri ve Brownian kontrol öğrenimi üzerine çalışmaktadır.",
+      "highlights": [
+        {
+          "period": "2026 Adaptive Diffusion Models & SIAM",
+          "title": "Uyarlanabilir gürültü giderici difüzyonlar (Ocak 2026)",
+          "detail": "Ocak 2026'da Doob h-dönüşümüyle 'Beyond Fixed Horizons: A Theoretical Framework for Adaptive Denoising Diffusions' ve Electronic J. Statistics tahmin makalesini yayımladı."
+        },
+        {
+          "period": "2026+ SIAM J. Control & Optim.",
+          "title": "Brownian gürültüsü ile yönlendirmeyi öğrenme",
+          "detail": "Sören Christensen ile ortak 'Learning to steer with Brownian noise' çalışması SIAM Journal on Control and Optimization'da yayına kabul edildi."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Beyond Fixed Horizons: A Theoretical Framework for Adaptive Denoising Diffusions' & Electron. J. Stat. (Ocak 2026)",
+        "2026+: 'Learning to steer with Brownian noise' (SIAM J. Control Optim.)"
+      ],
+      "mailHook": "Difüzyon modelleri ve stokastik finans kesişiminde çalışmak istiyorsan, Ocak 2026 uyarlanabilir difüzyon çalışması Quant Finance + ML profilinle olağanüstü örtüşür.",
+      "links": [
+        {
+          "label": "Financial Mathematics Kiel",
+          "url": "https://www.math.uni-kiel.de/finmath/de"
+        },
+        {
+          "label": "Department of Mathematics Kiel",
+          "url": "https://www.math.uni-kiel.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FinMath Kiel",
+          "url": "https://www.math.uni-kiel.de/finmath/de"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "soeren-christensen",
+      "name": "Sören Christensen",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics",
+      "lab": "Stochastics & Optimal Stopping / Control Group",
+      "email": "christensen@math.uni-kiel.de",
+      "fields": [
+        "fin",
+        "ai"
+      ],
+      "topics": [
+        "theory-stats",
+        "fin-ml",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Optimal Stopping & Control",
+        "Veri Güdümlü Stokastik Kontrol",
+        "Deep Generative Models",
+        "Annals of Appl. Probab. 2026"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Optimal durdurma, Dynkin oyunları, veri güdümlü stokastik kontrol ve derin üretken/difüzyon modellerin istatistiksel kuramı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Annals of Applied Probability 2026",
+          "title": "Difüzyonlar için sıfır-toplamlı Dynkin oyunları ve Brownian kontrol",
+          "detail": "2026'da Annals of Applied Probability'de zero-sum Dynkin oyunları makalesini ve SIAM'a kabul edilen 'Learning to steer with Brownian noise' çalışmasını üretti."
+        },
+        {
+          "period": "Oberwolfach 2025 · Deep Generative & Data-Driven Control",
+          "title": "Derin üretken modeller ve veri güdümlü stokastik stratejiler",
+          "detail": "2025 Oberwolfach 'Statistical Challenges for Deep Generative Models' raporunun ve Bernoulli 'Learning to reflect' veri-güdümlü kontrol makalesinin ortak yazarıdır."
+        }
+      ],
+      "recentWork": [
+        "2026: 'General Markovian randomized equilibrium... in zero-sum Dynkin games for diffusions' (Ann. Appl. Probab.)",
+        "2025–2026: Veri güdümlü stokastik kontrol ve derin üretken modeller (Oberwolfach Reports / SIAM)"
+      ],
+      "mailHook": "Optimal işlem icrası, RL tabanlı optimal stopping veya difüzyon tabanlı sentetik piyasa üretimi ilgini hocanın 2025–2026 çalışmalarıyla doğrudan bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Department of Mathematics Kiel",
+          "url": "https://www.math.uni-kiel.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Math Kiel",
+          "url": "https://www.math.uni-kiel.de/en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "mathias-vetter",
+      "name": "Mathias Vetter",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics",
+      "lab": "Probability Theory and Mathematical Statistics",
+      "email": "vetter@math.uni-kiel.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "theory-stats",
+        "fin-ml"
+      ],
+      "keywords": [
+        "Yüksek Frekanslı Finans",
+        "Volatilite & Kovaryasyon Kestirimi",
+        "Jump Regression 2026",
+        "Itô Süreçleri"
+      ],
+      "programs": [
+        "quantitative-finance"
+      ],
+      "summary": "Yüksek frekanslı finansal ekonometri, gürültülü ve eşzamansız gözlem rejimlerinde Itô yarı-martingal kovaryasyon kestirimi ve sıçrama regresyonu çalışır.",
+      "highlights": [
+        {
+          "period": "2026 Yüksek Frekanslı Ekonometri",
+          "title": "Kovaryasyon kestirimi ve Jump Regression (2026)",
+          "detail": "Şubat 2026'da eşzamansız ve gürültülü çok değişkenli Itô yarı-martingaller için Hayashi-Yoshida tipi kestiriciyi ve Eylül 2026'da 'Jump regression revisited'i yayımladı."
+        },
+        {
+          "period": "Annals of Statistics / Bernoulli Ekolü",
+          "title": "Mikroyapı gürültüsü altında volatilite teorisi",
+          "detail": "Yüksek frekanslı piyasa verilerinden sıçrama/volatilite ayrıştırmada asimptotik istatistiksel kuram geliştirmiştir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Jump regression revisited' (Eylül 2026) & çok değişkenli eşzamansız kovaryasyon kestirimi (Şubat 2026)",
+        "Yüksek frekanslı varlık verilerinde sıçrama ve mikroyapı gürültüsü filtreleme"
+      ],
+      "mailHook": "Yüksek frekanslı zaman serisi gürültüsü ve gerçekçi özellik çıkarımı konusunda çalışmak istiyorsan 2026 kovaryasyon ve sıçrama makalelerine referansla yaz.",
+      "links": [
+        {
+          "label": "Mathias Vetter Kiel",
+          "url": "https://www.math.uni-kiel.de/stochastik/de/vetter"
+        },
+        {
+          "label": "Department of Mathematics Kiel",
+          "url": "https://www.math.uni-kiel.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mathias Vetter Kiel",
+          "url": "https://www.math.uni-kiel.de/stochastik/de/vetter"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

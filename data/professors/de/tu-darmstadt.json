@@ -1,0 +1,302 @@
+{
+  "uni": "tu-darmstadt",
+  "verifiedAt": "2026-11-14",
+  "note": "TU Darmstadt hessian.AI merkezi, ERC ileri düzey hibeleri, Alexander von Humboldt Profesörlüğü ve Ocak 2026'da başlayan EXC 3057 'Reasonable Artificial Intelligence (RAI)' Mükemmeliyet Kümesiyle Avrupa'nın en güçlü AI merkezlerinden biridir.",
+  "professors": [
+    {
+      "id": "iryna-gurevych",
+      "name": "Iryna Gurevych",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Ubiquitous Knowledge Processing (UKP) Lab",
+      "email": "iryna.gurevych@tu-darmstadt.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal",
+        "data-ir"
+      ],
+      "keywords": [
+        "UKP Lab",
+        "ERC InterText",
+        "Çok Belgeli NLP",
+        "LLM & Argüman Madenciliği"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-machine-learning"
+      ],
+      "summary": "Avrupa'nın en büyük NLP araştırma gruplarından UKP Lab kurucusu ve başkanıdır; bilimsel/çok belgeli anlama, argüman madenciliği ve büyük dil modelleri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Advanced Grant · InterText",
+          "title": "AB çapında en prestijli NLP araştırma hibesi",
+          "detail": "Metinler arası (intertextual) derin semantik bağlantıları ve çok belgeli akıl yürütmeyi modelleyen ERC Advanced Grant 'InterText' projesini yönetmektedir."
+        },
+        {
+          "period": "ACL Fellow · Rekor Yayın Çıktısı",
+          "title": "ACL & EMNLP konferanslarında yüksek hacimli liderlik",
+          "detail": "Computational Linguistics 2025 yayınlarının yanı sıra tek döngüde 10 ACL ve 16 EMNLP kabulüyle Avrupa'nın en üretken NLP gruplarından birini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Çok belgeli akıl yürütme, bilimsel LLM yardımcıları ve InterText temsilleri (Computational Linguistics 2025)",
+        "RAG, olgu doğrulama ve düşük kaynaklı NLP genellemesi (ACL/EMNLP)"
+      ],
+      "mailHook": "FinBERT/RoBERTa ve RAG tabanlı finansal metin çıkarma projelerini, UKP Lab'in çok belgeli akıl yürütme ve InterText LLM araştırmalarıyla doğrudan bağlayabilirsin.",
+      "supervisionNote": "UKP Lab genellikle büyük doktora/postdoc ekipleriyle çalışır; tez ve asistanlık başvurularında ilgili alt grup yöneticisini de CC yapmak faydalı olur.",
+      "links": [
+        {
+          "label": "UKP Lab",
+          "url": "https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UKP Lab TU Darmstadt",
+          "url": "https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "kristian-kersting",
+      "name": "Kristian Kersting",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Artificial Intelligence and Machine Learning (AIML) Lab · hessian.AI Co-Director",
+      "email": "kristian.kersting@tu-darmstadt.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "multimodal",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Nöro-Sembolik AI",
+        "Olasılıksal Devreler",
+        "Reasonable AI",
+        "Nesne Merkezli RL"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-machine-learning"
+      ],
+      "summary": "AIML Lab başkanı ve hessian.AI eş direktörüdür; nöro-sembolik akıl yürütme, olasılıksal derin modeller, sağlam pekiştirmeli öğrenme ve soyut görsel muhakeme çalışır.",
+      "highlights": [
+        {
+          "period": "Leibniz / ELLIS / ICLR·ICML·ACL",
+          "title": "Çok yönlü AI: Nöro-sembolik ve soyut akıl yürütme",
+          "detail": "ICLR (ActivationReasoning), ACL (SLR) ve ICML (Bongard in Wonderland) yayınlarıyla derin ağlarda mekanistik yorumlanabilirlik ve mantıksal akıl yürütmeyi birleştirdi."
+        },
+        {
+          "period": "TMLR 2026 & RAI Kümesi",
+          "title": "Sağlam derin RL ve EXC 3057 Reasonable AI liderliği",
+          "detail": "TMLR 2026 'Do Object Channels Improve Robustness in Deep RL?' çalışması ve 2026'da başlayan EXC 3057 Mükemmeliyet Kümesinin kilit araştırmacılarındandır."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Do Object Channels Improve Robustness in Deep RL?' (TMLR)",
+        "ICLR 'ActivationReasoning' ve ICML 'Bongard in Wonderland' çok kipli akıl yürütme çalışmaları"
+      ],
+      "mailHook": "Çok kipli temsil öğrenmesi ve RL sağlamlığına ilgini, AIML grubunun TMLR 2026 nesne-merkezli RL veya ActivationReasoning çalışmalarıyla birleştirebilirsin.",
+      "links": [
+        {
+          "label": "AIML Lab TU Darmstadt",
+          "url": "https://www.aiml.informatik.tu-darmstadt.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AIML Lab TU Darmstadt",
+          "url": "https://www.aiml.informatik.tu-darmstadt.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "marcus-rohrbach",
+      "name": "Marcus Rohrbach",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Multimodal AI Lab (MAI) · RAI Cluster Speaker",
+      "email": "office@mai.tu-darmstadt.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "Humboldt Profesörü",
+        "Multimodal Foundation Models",
+        "VQA",
+        "Reasonable AI EXC 3057"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-machine-learning"
+      ],
+      "summary": "FAIR (Meta AI) ve UC Berkeley geçmişli Alexander von Humboldt Profesörüdür; görüntü-dil modelleri, görsel soru yanıtlama (VQA) ve Reasonable AI kümesinin yürütücülerindendir.",
+      "highlights": [
+        {
+          "period": "Alexander von Humboldt Profesörü · EXC 3057",
+          "title": "Almanya'nın en yüksek akademi ödülü ve 2026 RAI Mükemmeliyet Kümesi",
+          "detail": "2026 başında yürürlüğe giren Mükemmeliyet Kümesi 'Reasonable Artificial Intelligence (RAI · EXC 3057)' kapsamında çok kipli temel modeller çalışmalarını yönetmektedir."
+        },
+        {
+          "period": "UC Berkeley / Meta FAIR Mirası",
+          "title": "Görüntü-dil hizalama, VQA ve multimodal AI öncülüğü",
+          "detail": "Bilgisayarlı görü ve doğal dil işlemenin kesişiminde alan kurucu VQA ve vision-language veri setleri ve mimarilerinin baş mimarlarındandır."
+        }
+      ],
+      "recentWork": [
+        "Reasonable AI (EXC 3057) altında güvenilir çok kipli temel modeller ve muhakeme",
+        "Çok kipli dil-görü ajanları ve görsel kaynak doğrulama"
+      ],
+      "mailHook": "Bitirme projendeki Vision Transformer + RoBERTa çok kipli bileşimi ve multimodal RAG hedefin, Marcus Rohrbach'ın MAI laboratuvarıyla profilin açısından en yüksek örtüşmelerden biridir.",
+      "supervisionNote": "İlk temas için resmi sekreterya/lab adresi (office@mai.tu-darmstadt.de) üzerinden proje özetiyle başvurmak önerilir.",
+      "links": [
+        {
+          "label": "Multimodal AI Lab",
+          "url": "https://www.informatik.tu-darmstadt.de/mai/multimodal_ai/index.en.jsp"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MAI Lab TU Darmstadt",
+          "url": "https://www.informatik.tu-darmstadt.de/mai/multimodal_ai/index.en.jsp"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefan-roth",
+      "name": "Stefan Roth",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Visual Inference Lab (VISINF)",
+      "email": "stefan.roth@visinf.tu-darmstadt.de",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilgisayarlı Görü",
+        "ERC Consolidator",
+        "Model Robustness",
+        "Quantization & Sparse Nets"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-machine-learning"
+      ],
+      "summary": "Çift ERC hibeli görsel çıkarım araştırmacısıdır; semantik segmentasyon, optik akış, derin ağ verimliliği ve görsel modellerin güvenilirliği/sağlamlığı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting & Consolidator (RED 2026)",
+          "title": "2026'ya uzanan ERC Consolidator 'RED' projesi",
+          "detail": "2013 ERC Starting Grant ardından derin görü ağlarında sağlamlık ve verimlilik odaklı ERC Consolidator 'RED' projesini 2026 boyunca sürdürmektedir."
+        },
+        {
+          "period": "ELLIS Fellow · CVPR/ICCV/TPAMI",
+          "title": "Görsel algıda yapısal derin öğrenme",
+          "detail": "Otonom algı, kuantizasyon, alan adaptasyonu ve görsel belirsizlik kestirimi alanlarında en üst düzey konferanslarda düzenli yayınlar üretmektedir."
+        }
+      ],
+      "recentWork": [
+        "ERC RED: Verimli, sıkıştırılabilir ve dağılım kaymasına dayanıklı görsel derin ağlar",
+        "Çoklu görev görsel algı ve öz-denetimli sahne yorumlama"
+      ],
+      "mailHook": "ViT tabanlı görsel temsillerin dağılım kayması ve verimlilik altında incelenmesi konusunu, hocanın 2026'da süren ERC RED vizyonuyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "VISINF Lab TU Darmstadt",
+          "url": "https://www.visinf.tu-darmstadt.de/visual_inference/index.en.jsp"
+        }
+      ],
+      "sources": [
+        {
+          "label": "VISINF TU Darmstadt",
+          "url": "https://www.visinf.tu-darmstadt.de/visual_inference/index.en.jsp"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "jan-peters",
+      "name": "Jan Peters",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Intelligent Autonomous Systems (IAS) · DFKI",
+      "email": "inbox@jan-peters.net",
+      "emailNote": "İlk iletişimde laboratuvar web sitesindeki kesin konu başlığı (tagging) ve ek/format kurallarına dikkat edilmelidir.",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Pekiştirmeli Öğrenme",
+        "Güvenli RL",
+        "Robot Öğrenmesi",
+        "ERC AssemblySkills"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence-and-machine-learning"
+      ],
+      "summary": "Robot öğrenmesi ve sürekli pekiştirmeli öğrenmenin dünyadaki önde gelen isimlerindendir; güvenli RL keşfi, policy search ve beceri aktarımı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting & PoC AssemblySkills",
+          "title": "Avrupa robot öğrenmesi ve ERC araştırma liderliği",
+          "detail": "ERC Starting ve takip eden ERC Proof of Concept 'AssemblySkills' hibeleriyle beceri tabanlı pekiştirmeli öğrenmeyi gerçek robotlara aktardı."
+        },
+        {
+          "period": "2026 Safe RL & Embodiment Çalışmaları",
+          "title": "Güvenli keşif ve aktif kimliklendirme (2026)",
+          "detail": "Temmuz 2026'da 'Directional Constraints for Efficient Exploration in Safe RL' ve 'Active Embodiment Identification for Legged Robots' çalışmalarını yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Directional Constraints for Efficient Exploration in Safe RL'",
+        "2026: 'Active Embodiment Identification for Legged Robots'"
+      ],
+      "mailHook": "Pekiştirmeli öğrenmede güvenli keşif ve yüksek boyutlu kontrol ilgin varsa, 2026 Safe RL makalelerine atıf yapıp IAS sitesindeki etiketleme kuralına mutlaka uy.",
+      "links": [
+        {
+          "label": "IAS Lab TU Darmstadt",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/Main/LandingPage?from=Main.HomePage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IAS TU Darmstadt",
+          "url": "https://www.ias.informatik.tu-darmstadt.de/Main/LandingPage?from=Main.HomePage"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

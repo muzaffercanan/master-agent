@@ -1,0 +1,247 @@
+{
+  "uni": "tu-braunschweig",
+  "verifiedAt": "2026-11-14",
+  "note": "TU Braunschweig Data Science programıyla bağlantılı olarak Computer Graphics Lab (Marcus Magnor), IfIS (Wolf-Tilo Balke), IFN ML (Tim Fingscheidt) ve Institute of AI (Michel Besserve) öne çıkmaktadır. Konrad Rieck TU Berlin'e geçmiştir.",
+  "professors": [
+    {
+      "id": "michel-besserve",
+      "name": "Michel Besserve",
+      "title": "Prof. Dr.",
+      "department": "Institute of Artificial Intelligence",
+      "lab": "Causal & Statistical Machine Learning · MPI-IS Bağlantısı",
+      "email": "michel.besserve@tu-braunschweig.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Nedensel ML",
+        "Causal Representation",
+        "Optimal Transport",
+        "UAI 2026"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Max Planck Institute for Intelligent Systems (Tübingen) kökenli AI enstitüsü profesörüdür; nedensel temsil öğrenmesi, bağımsız bileşen analizi ve optimal transport üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "MPI-IS Ekolü → TU Braunschweig IAI",
+          "title": "Nedensel makine öğrenmesi ve gizli yapı keşfi",
+          "detail": "Bernhard Schölkopf ekibiyle nedensel mekanizma ayrıştırma (causal disentanglement) ve üretken modellerin nedensel yapısı alanında yüksek atıflı çalışmalar verdi."
+        },
+        {
+          "period": "UAI 2026 TPM · Optimal Transport",
+          "title": "Optimal transport yoluyla doğrusal ICA (2026)",
+          "detail": "UAI 2026 TPM kapsamında 'Linear ICA via Optimal Transport' çalışmasıyla istatistiksel bağımsızlık ve taşıma geometrisini birleştirdi."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Linear ICA via Optimal Transport' (UAI TPM)",
+        "Karmaşık zaman serileri ve üretken ağlarda nedensel temsil öğrenmesi"
+      ],
+      "mailHook": "Çok faktörlü finansal veya çok kipli sinyallerde yalnızca korelasyon yerine nedensel temsiller öğrenmeye ilgini UAI 2026 çalışmasıyla doğrudan bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Michel Besserve",
+          "url": "https://michelbesserve.com/"
+        },
+        {
+          "label": "TU Braunschweig IAI",
+          "url": "https://www.tu-braunschweig.de/en/iai/team"
+        }
+      ],
+      "sources": [
+        {
+          "label": "michelbesserve.com",
+          "url": "https://michelbesserve.com/"
+        },
+        {
+          "label": "TU Braunschweig IAI",
+          "url": "https://www.tu-braunschweig.de/en/iai/team"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "marcus-magnor",
+      "name": "Marcus Magnor",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Computer Graphics Lab",
+      "lab": "Computer Graphics & Neural Rendering",
+      "email": "magnor@cg.cs.tu-bs.de",
+      "fields": [
+        "ai",
+        "comp"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "3D Gaussian Splatting",
+        "CVPR 2026 Faster-GS / NVGS",
+        "Neural Appearance",
+        "Visual Computing"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Computer Graphics Lab başkanıdır; 3D Gaussian Splatting hızlandırma, sinirsel görünüm modelleri (Neural Appearance Models) ve bilimsel görsel hesaplama üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "CVPR 2026 Çift Yayın",
+          "title": "Faster-GS ve NVGS ile gerçek zamanlı 3D Gaussian Splatting",
+          "detail": "CVPR 2026'da 'Faster-GS' ve 'NVGS' bildirilerini ve 2025–2026 'Compact Neural Appearance Models' araştırmasını yayımladı."
+        },
+        {
+          "period": "L3S / Eurographics",
+          "title": "Sinirsel sahne sentezi ve fiziksel görüntüleme",
+          "detail": "L3S ortak üyeliğiyle beraber fotogerçekçi 3D yeniden kurulum, astronomi ve tıbbi görselleştirme alanlarında görsel öğrenme yöntemleri geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Faster-GS' & 'NVGS' (CVPR 2026) — yüksek verimli 3D Gaussian Splatting",
+        "2025–2026: 'Compact Neural Appearance Models' sıkıştırılmış sinirsel görünüm temsilleri"
+      ],
+      "mailHook": "Bilgisayarlı görü ve sinirsel temsiller ilgini, grubunun CVPR 2026 Faster-GS ve NVGS çalışmalarındaki hesaplama verimliliği odağıyla birleştirebilirsin.",
+      "links": [
+        {
+          "label": "TU Braunschweig",
+          "url": "https://www.tu-braunschweig.de/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Braunschweig",
+          "url": "https://www.tu-braunschweig.de/en/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14",
+      "unverified": [
+        "Doğrudan laboratuvar alt alan adı graphics.tu-bs.de kurumsal SSL sertifika zinciri uyarısı verdiği için üniversite ana portalı listelendi"
+      ]
+    },
+    {
+      "id": "wolf-tilo-balke",
+      "name": "Wolf-Tilo Balke",
+      "title": "Prof. Dr.",
+      "department": "Institute for Information Systems (IfIS)",
+      "lab": "Information Systems, Digital Libraries & Semantic Search · L3S",
+      "email": "balke@ifis.cs.tu-bs.de",
+      "fields": [
+        "data",
+        "is",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "Information Retrieval",
+        "WebSci'26 Chair",
+        "Bilimsel Bilgi Çıkarımı",
+        "Gauß Fakültesi Dekanı"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "IfIS başkanı ve 2025–2027 Gauß Fakültesi Dekanıdır; semantik bilgi erişimi, bilimsel literatür madenciliği, sorgu kişiselleştirme ve açıklanabilir arama çalışır.",
+      "highlights": [
+        {
+          "period": "2025–2027 Dekan & WebSci'26 Genel Başkanı",
+          "title": "Gauß Fakültesi Dekanlığı ve WebSci'26 / TPDL'25 liderliği",
+          "detail": "2025–2027 döneminde Carl-Friedrich-Gauß Fakültesi Dekanı, WebSci 2026 Genel Başkanı ve TPDL 2025 Program Eş Başkanı görevlerini yürütmektedir."
+        },
+        {
+          "period": "L3S · Semantik Arama & Kullanıcı Tercihi",
+          "title": "Yapılandırılmış bilgi erişimi ve bilimsel veri yönetimi",
+          "detail": "Dijital kütüphanelerden ve çok belgeli korpuslardan kullanıcı tercihine uyarlı, açıklanabilir bilgi çıkarımı modelleri geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "Bilimsel dijital kütüphaneler ve karmaşık sorgular için semantik erişim sistemleri",
+        "Çoklu kriterli bilgi sıralama ve kullanıcı niyeti modellemesi"
+      ],
+      "mailHook": "RAG ve yapılandırılmış bilgi erişimi projelerini hocanın WebSci'26 ve dijital bilgi erişimi araştırmalarıyla bağlayarak Data Science tez imkanlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "IfIS TU Braunschweig",
+          "url": "https://www.tu-braunschweig.de/en/ifis"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IfIS TU Braunschweig",
+          "url": "https://www.tu-braunschweig.de/en/ifis"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tim-fingscheidt",
+      "name": "Tim Fingscheidt",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Institute for Communications Technology (IfN)",
+      "lab": "Signal Processing and Machine Learning Group",
+      "email": "t.fingscheidt@tu-bs.de",
+      "fields": [
+        "ai",
+        "comm"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Corner Case Detection",
+        "Otonom Algı",
+        "Sinyal İşleme + ML",
+        "Güvenilirlik"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "IfN bünyesinde sinyal işleme ve makine öğrenmesi grubunu yönetir; otonom sürüş algısı, köşe durum (corner case) ve anomali tespiti ile konuşma/ses geliştirme çalışır.",
+      "highlights": [
+        {
+          "period": "ECCV & IEEE ITS · Corner Cases",
+          "title": "Otonom görsel algıda anomali ve sınır durum tespiti",
+          "detail": "ECCV ve IEEE yayınlarıyla kameralar ve çoklu sensörlerde beklenmedik nesne/köşe durumlarını (corner cases) ölçen ve tespit eden çerçeveler kurdu."
+        },
+        {
+          "period": "Gerçek Dünya Sinyal/Veri Sağlamlığı",
+          "title": "Sensör bozulması ve sıkıştırma altında model direnci",
+          "detail": "Gürültülü sinyal ve sıkıştırılmış girdi koşullarında derin sinir ağlarının başarımını koruyan eğitim yöntemleri geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "Görsel algı ağlarında uç durum (corner case) ve dağılım dışı tespiti",
+        "Zaman-frekans sinyalleri ve çok kipli algıda sağlamlık artırımı"
+      ],
+      "mailHook": "Sensör/görüntü verisinde anomali ve uç durum (out-of-distribution) tespiti ilginle IfN grubundaki ML ağırlıklı Data Science projelerine başvurabilirsin.",
+      "links": [
+        {
+          "label": "IfN TU Braunschweig",
+          "url": "https://www.tu-braunschweig.de/en/ifn"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IfN TU Braunschweig",
+          "url": "https://www.tu-braunschweig.de/en/ifn"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

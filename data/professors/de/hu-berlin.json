@@ -1,0 +1,305 @@
+{
+  "uni": "hu-berlin",
+  "verifiedAt": "2026-11-14",
+  "note": "Humboldt-Universität zu Berlin listesi sadece Statistics programı üzerinden değil, Bilgisayar Bilimleri NLP/ML (Alan Akbik), İşletme/Finansal AI (Stefan Lessmann), İstatistik (Sonja Greven), Finansal Matematik (Ulrich Horst) ve SCIoI bağlantılı Uyarlanabilir Sistemler (Verena Hafner) hocalarını bir araya getirir. Nadja Klein KIT'e geçtiği için listeden çıkarılmıştır.",
+  "professors": [
+    {
+      "id": "alan-akbik",
+      "name": "Alan Akbik",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Machine Learning and Natural Language Processing Group",
+      "email": "alan.akbik@hu-berlin.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Flair NLP",
+        "LLM Ön Eğitimi",
+        "Multi-Token Prediction",
+        "Bilgi Çıkarımı"
+      ],
+      "programs": [
+        "statistics"
+      ],
+      "summary": "Flair NLP çerçevesinin geliştiricisidir; açık kaynaklı LLM ön eğitimi, çoklu token tahmini, Almanca/çok dilli dil modelleri ve DFG/KIK destekli bilgi çıkarımı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "ACL 2025 & 2026 LLM Çalışmaları",
+          "title": "Ön eğitim müfredatı ve yineleme verimliliği",
+          "detail": "ACL 2025'te yayımlanan 'Pre-Training Curriculum for Multi-Token Prediction' ve 2026 'Repetition over Diversity' (Boldt) Almanca LLM ön eğitim çalışmalarına liderlik etti."
+        },
+        {
+          "period": "Flair NLP · KIK 2025–2027",
+          "title": "Flair kütüphanesi ve Stefan Lessmann ile KIK projesi",
+          "detail": "Araştırmada yaygın kullanılan Flair NLP'yi geliştirdi; 2025–2027 arasında finans/kredi ve bilgi çıkarımı kesişiminde Stefan Lessmann ile DFG/KIK projesini yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Repetition over Diversity' — verimli LLM ön eğitimi ve Almanca modeller",
+        "2025: 'Pre-Training Curriculum for Multi-Token Prediction' (ACL)"
+      ],
+      "mailHook": "FinBERT/RoBERTa ile finansal metin çıkarma ve RAG geliştirme deneyimini, hocanın ACL 2025–2026 LLM eğitim çalışmaları ve KIK projesiyle doğrudan örtüştürebilirsin.",
+      "supervisionNote": "HU Berlin Statistics öğrencileri de Bilgisayar Bilimleri NLP/ML grubuyla ortak araştırma ve tez projeleri geliştirebilmektedir.",
+      "links": [
+        {
+          "label": "HU Berlin ML & NLP Group",
+          "url": "https://www.informatik.hu-berlin.de/en/research-groups/ml-en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HU Berlin ML Group",
+          "url": "https://www.informatik.hu-berlin.de/en/research-groups/ml-en"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefan-lessmann",
+      "name": "Stefan Lessmann",
+      "title": "Prof. Dr.",
+      "department": "School of Business and Economics (WiWi)",
+      "lab": "Chair of Information Systems · KIK Joint Research",
+      "email": "stefan.lessmann@hu-berlin.de",
+      "fields": [
+        "fin",
+        "is",
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "fin-ml",
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Kredi Riski Foundation Models",
+        "Finansal NLP",
+        "Tablo ML",
+        "Causal ML"
+      ],
+      "programs": [
+        "statistics"
+      ],
+      "summary": "Finansal veri bilimi, kredi riski modellemesi, banka verilerinde NLP ve temel modellerin (foundation models) risk analizine uygulanması alanlarında çalışır.",
+      "highlights": [
+        {
+          "period": "2026 Foundation Models · EJOR 2025",
+          "title": "Kredi riskinde temel modeller ve örneklem yanlılığı",
+          "detail": "2026 tarihli 'Foundation Models for Credit Risk Prediction' ve European Journal of Operational Research (EJOR 2025) 'Fighting sampling bias' çalışmalarına imza attı."
+        },
+        {
+          "period": "KIK Projesi · Alan Akbik ile Ortaklık",
+          "title": "Finansal ve kurumsal metinler için NLP sistemleri",
+          "detail": "Alan Akbik ile ortak 2025–2027 KIK projesinde finansal/kurumsal bilgi çıkarımı ve banka belgeleri NLP analizleri yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Foundation Models for Credit Risk Prediction' ve banka NLP derlemeleri",
+        "2025: Finansal tahmin modellerinde örneklem yanlılığını giderme (EJOR)"
+      ],
+      "mailHook": "Profilindeki kantitatif finans + RoBERTa/FinBERT finansal duygu/belge analizi + yüksek lisans tez planınla HU Berlin'deki en doğrudan eşleşen hocalardandır.",
+      "links": [
+        {
+          "label": "Chair of Information Systems",
+          "url": "https://www.wiwi.hu-berlin.de/en/Professorships/bwl/is"
+        },
+        {
+          "label": "WiWi HU Berlin",
+          "url": "https://www.wiwi.hu-berlin.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HU Berlin WiWi IS",
+          "url": "https://www.wiwi.hu-berlin.de/en/Professorships/bwl/is"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sonja-greven",
+      "name": "Sonja Greven",
+      "title": "Prof. Dr.",
+      "department": "School of Business and Economics (WiWi)",
+      "lab": "Chair of Statistics",
+      "email": "sonja.greven@hu-berlin.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Fonksiyonel Veri Analizi",
+        "Yapısal Regresyon",
+        "Zaman Serisi",
+        "Biyomedikal İstatistik"
+      ],
+      "programs": [
+        "statistics"
+      ],
+      "summary": "HU Berlin İstatistik kürsüsü başkanıdır; fonksiyonel veri analizi, yapılandırılmış yüksek boyutlu regresyon ve zaman serisi/davranışsal sinyallerin istatistiksel modellemesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "WiWi Chair of Statistics · DFG",
+          "title": "Fonksiyonel ve yüksek boyutlu regresyonda metodolojik liderlik",
+          "detail": "Eğriler, nesneler ve yüksek boyutlu sinyaller üzerinde çalışan genelleştirilmiş toplamsal ve karma modeller geliştirmiştir."
+        },
+        {
+          "period": "2026 Disiplinlerarası Uygulamalar",
+          "title": "Fizyolojik ve davranışsal bilişsel yük modellemesi",
+          "detail": "2026'da International Journal of Human-Computer Studies'de fizyolojik/davranışsal sinyallerden bilişsel yük kestirimi çalışmasını yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: Fizyolojik ve davranışsal verilerden bilişsel yük istatistiksel modellemesi (IJHCS)",
+        "Karmaşık ve fonksiyonel veri yapıları için istatistiksel öğrenme yöntemleri"
+      ],
+      "mailHook": "Statistics programına başvurunu güçlendirmek için yüksek boyutlu zaman serisi ve karmaşık özellik temsillerinde fonksiyonel istatistiksel yöntemlere ilginle başvurabilirsin.",
+      "links": [
+        {
+          "label": "Chair of Statistics",
+          "url": "https://www.wiwi.hu-berlin.de/en/Professorships/vwl/statistik"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HU Berlin Chair of Statistics",
+          "url": "https://www.wiwi.hu-berlin.de/en/Professorships/vwl/statistik"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ulrich-horst",
+      "name": "Ulrich Horst",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics",
+      "lab": "Applied Financial Mathematics",
+      "email": "horst@mathematik.hu-berlin.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Mikroyapı & Limit Order Book",
+        "Pürüzlü Stokastik Denklemler",
+        "Optimal İcra",
+        "Mean-Field Games"
+      ],
+      "programs": [
+        "statistics"
+      ],
+      "summary": "Uygulamalı Finansal Matematik kürsüsünde emir defteri (limit order book) mikroyapısı, optimal işlem icrası, mean-field oyunları ve stokastik kontrol üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2026 Rough SDEs",
+          "title": "Pürüzlü stokastik diferansiyel denklemlerde Pontryagin Maksimum İlkesi",
+          "detail": "2026 tarihli 'Pontryagin Maximum Principle for Rough Stochastic Differential Equations' çalışmasıyla bellekli/pürüzlü piyasa dinamiklerinde kontrol teorisini genişletti."
+        },
+        {
+          "period": "Piyasa Mikroyapısı & Algoritmik İcra",
+          "title": "Limit emir defteri dinamikleri ve yüksek frekanslı finans",
+          "detail": "Yüksek frekanslı işlem akışı, optimal execution ve sistemik likidite kırılganlığı alanında önde gelen referans yayınlara sahiptir."
+        }
+      ],
+      "recentWork": [
+        "2026: Pürüzlü stokastik diferansiyel denklemler için stokastik kontrol ve Pontryagin ilkesi",
+        "Çok ajanlı emir defteri dengeleri ve algoritmik icra modelleri"
+      ],
+      "mailHook": "Kantitatif finans ilginle birlikte yüksek frekanslı zaman serisi ve stokastik kontrol problemlerine nasıl yöneldiğini anlatarak hocanın Applied Financial Mathematics ekibiyle iletişim kurabilirsin.",
+      "links": [
+        {
+          "label": "Applied Financial Mathematics",
+          "url": "https://www.applied-financial-mathematics.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Applied Financial Math HU Berlin",
+          "url": "https://www.applied-financial-mathematics.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "verena-hafner",
+      "name": "Verena Hafner",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Adaptive Systems · Science of Intelligence (SCIoI) & Bernstein Center",
+      "email": "hafner@informatik.hu-berlin.de",
+      "fields": [
+        "ai",
+        "robo",
+        "cogsci"
+      ],
+      "topics": [
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "Gelişimsel Robotik",
+        "Görsel-Motor Öngörü",
+        "Somutlaşmış Ajanlar",
+        "SCIoI"
+      ],
+      "programs": [
+        "statistics"
+      ],
+      "summary": "HU Berlin Uyarlanabilir Sistemler grubu lideridir; Science of Intelligence (SCIoI) kümesi bünyesinde otonom ajanlar, görsel-motor öngörü ve etkileşimli öğrenme çalışır.",
+      "highlights": [
+        {
+          "period": "SCIoI & Bernstein Center",
+          "title": "Çok kipli görsel-motor öngörü ve bilişsel ajanlar",
+          "detail": "Ajanların çevreyle etkileşim yoluyla nedensellik ve eylem-sonuç modelleri öğrenmesini inceleyen SCIoI araştırma projelerini yürütmektedir."
+        },
+        {
+          "period": "HU Berlin CS Adaptive Systems",
+          "title": "Gelişimsel ve uyarlanabilir yapay zekâ sistemleri",
+          "detail": "Robotik ve simüle ajanlarda uzun vadeli etkileşimli adaptasyon ve çoklu sensör füzyonu konusunda çok sayıda doktora tezi yönetmiştir."
+        }
+      ],
+      "recentWork": [
+        "Görsel-motor öngörü modelleri ve otonom ajanların etkileşimli çevre öğrenimi",
+        "İnsan-robot işbirliğinde öngörülebilir davranış ve dikkat modellemesi"
+      ],
+      "mailHook": "Ajan tabanlı sistemler ve çok kipli algı ilgini, Adaptive Systems ve SCIoI ekosistemindeki araştırma projeleriyle ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "Adaptive Systems HU Berlin",
+          "url": "https://www.informatik.hu-berlin.de/en/research-groups/adaptive-systems"
+        },
+        {
+          "label": "Science of Intelligence",
+          "url": "https://www.scienceofintelligence.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Adaptive Systems HU",
+          "url": "https://www.informatik.hu-berlin.de/en/research-groups/adaptive-systems"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

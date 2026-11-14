@@ -1,0 +1,352 @@
+{
+  "uni": "fu-berlin",
+  "verifiedAt": "2026-11-14",
+  "note": "Freie Universität Berlin Data Science programı çevresinde AI4S (Frank Noé), Kurumsal Semantik Web/RAG (Adrian Paschke), Açıklanabilir Kolektif Zekâ (Tim Landgraf), Matematiksel ML (Pavel Gurevich) ve Veri Entegrasyonu (Katharina Jahn, Katharina Baum) ekipleri öne çıkmaktadır.",
+  "professors": [
+    {
+      "id": "adrian-paschke",
+      "name": "Adrian Paschke",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics and Computer Science",
+      "lab": "Corporate Semantic Web (AG CSW) & Fraunhofer FOKUS",
+      "email": "paschke@inf.fu-berlin.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "RAG",
+        "Bilgi Çizgeleri",
+        "Semantik Web",
+        "Toksik Dil / NLP"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "FU Berlin CSW grubu başkanı ve Fraunhofer FOKUS bağlantılı araştırmacıdır; bilgi çizgeleri, Retrieval-Augmented Generation (RAG) ve hukuki/teknik metin madenciliği üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "Semantic Web 2025 & 2026 ToxiGAN",
+          "title": "RAG tabanlı ilişki çıkarımı ve çekişmeli metin analizi",
+          "detail": "2025'te Semantic Web dergisinde RAG destekli ilişki çıkarımı, 2026'da ToxiGAN çalışmasını ve ACL WOAH 2024 bildirisini yayımladı."
+        },
+        {
+          "period": "Fraunhofer FOKUS · DANA",
+          "title": "Kurumsal bilgi grafikleri ve nöro-sembolik kural sistemleri",
+          "detail": "Endüstriyel veri ağları için semantik arama, kural tabanlı akıl yürütme ve LLM-KG entegrasyonunda köklü araştırmalara liderlik etmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'ToxiGAN' metin üretimi ve içerik analizi; RAG-KG melez sistemleri",
+        "2025: Büyük dil modelleri ve RAG ile yapılandırılmış ilişki çıkarımı (Semantic Web)"
+      ],
+      "mailHook": "LLM + Bilgi Çizgesi + RAG boru hatları üzerine çalışma isteğini doğrudan grubunun Semantic Web 2025 RAG ilişki çıkarımı çalışmalarına referans vererek yaz.",
+      "links": [
+        {
+          "label": "Corporate Semantic Web",
+          "url": "https://www.mi.fu-berlin.de/inf/groups/ag-csw/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FU Berlin AG CSW",
+          "url": "https://www.mi.fu-berlin.de/inf/groups/ag-csw/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "tim-landgraf",
+      "name": "Tim Landgraf",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics and Computer Science",
+      "lab": "Collective & Explainable AI (DCMLR)",
+      "email": "tim.landgraf@fu-berlin.de",
+      "fields": [
+        "ai",
+        "cogsci"
+      ],
+      "topics": [
+        "ml-dl",
+        "vision",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Açıklanabilir Yapay Zekâ",
+        "Kolektif Zekâ",
+        "Bilgisayarlı Görü",
+        "Derin Temsiller"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Kolektif zekâ, açıklanabilir yapay zekâ ve karmaşık davranışsal/görsel veri akışlarında örüntü keşfi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "DCMLR & Biorobotics",
+          "title": "Görsel takip, davranış analizi ve etkileşimli ajanlar",
+          "detail": "Büyük ölçekli kolektif davranış video verilerinden çok ajanlı takip ve görsel öznitelik çıkarımı yöntemleri geliştirdi."
+        },
+        {
+          "period": "Explainable AI & Biyo-ilhamlı ML",
+          "title": "Modellerin karar mantığını yorumlama",
+          "detail": "Karmaşık görsel ve zaman serisi verilerinde karar sınırlarını açıklayan yorumlanabilir modeller üzerine araştırmalar yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Açıklanabilir derin öğrenme ve çok ajanlı davranışsal analiz boru hatları",
+        "Görsel izleme ve öznitelik temelli örüntü analizi"
+      ],
+      "mailHook": "ViT tabanlı görsel temsil ve açıklanabilirlik ilginle, grubunun davranışsal/görsel ML projelerindeki öğrencilere açtığı araştırma hatlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "DCMLR FU Berlin",
+          "url": "https://dcmlr.inf.fu-berlin.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DCMLR FU Berlin",
+          "url": "https://dcmlr.inf.fu-berlin.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "frank-noe",
+      "name": "Frank Noé",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics and Computer Science",
+      "lab": "AI for Science (AI4S) & MATH+ (ve Microsoft Research AI4Science)",
+      "email": "frank.noe@fu-berlin.de",
+      "fields": [
+        "ai",
+        "bio"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Boltzmann Generators",
+        "Diffusion Models",
+        "AI for Science",
+        "Normalizing Flows"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Üretken derin öğrenme, normalleştirici akışlar (Boltzmann Generators) ve moleküler bilim için yapay zekâ alanlarının öncülerindendir.",
+      "highlights": [
+        {
+          "period": "Science · Boltzmann Generators",
+          "title": "Bilimsel veri üretimi ve PauliNet/Timewarp atılımları",
+          "detail": "Termodinamik denge örneklemesini derin üretken modellerle çözen Boltzmann Generators (Science) ve eşdeğerli ağların öncüsüdür."
+        },
+        {
+          "period": "2025 Scalable Boltzmann Generators",
+          "title": "Ölçeklenebilir akış eşleme (Flow Matching) ve difüzyon modelleri",
+          "detail": "2025'te yayımlanan 'Scalable Boltzmann Generators' ve büyük bilim temel modelleriyle yüksek boyutlu dağılım örneklemesini ölçekledi."
+        }
+      ],
+      "recentWork": [
+        "2025: 'Scalable Boltzmann Generators' — akış eşleme ve fiziksel kısıtlı üretken modeller",
+        "Çoklu ölçekli dinamik sistemler ve simülasyon hızlandırma için derin öğrenme"
+      ],
+      "mailHook": "Difüzyon/akış temelli üretken modellemenin matematiksel temellerine ilgini vurgulayarak AI4S grubundaki lisansüstü öğrenci veya asistan fırsatlarını sorabilirsin.",
+      "supervisionNote": "Microsoft Research AI4Science Berlin ile ortak araştırmalar yürütmektedir; tez kabullerinde grup kıdemli araştırmacılarıyla ortak danışmanlık uygulanabilir.",
+      "links": [
+        {
+          "label": "AI4S Group FU Berlin",
+          "url": "https://www.mi.fu-berlin.de/en/math/groups/ai4s/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FU Berlin AI4S",
+          "url": "https://www.mi.fu-berlin.de/en/math/groups/ai4s/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "pavel-gurevich",
+      "name": "Pavel Gurevich",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics and Computer Science",
+      "lab": "Mathematical Machine Learning Group",
+      "email": "gurevich@math.fu-berlin.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Representation Learning",
+        "Active Learning",
+        "Dinamik Sistemler",
+        "Matematiksel ML"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Matematiksel makine öğrenmesi, temsil öğrenmesi, aktif öğrenme ve kısmi türevli/dinamik sistemlerin sinir ağlarıyla kestirimi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "FU Berlin MathML",
+          "title": "Etkin öğrenme (Active Learning) ve temsil geometrisi",
+          "detail": "Az etiketli ve gürültülü veri rejimlerinde belirsizlik tabanlı aktif öğrenme ve özellik uzayı geometrisi üzerine çalışmaktadır."
+        },
+        {
+          "period": "Biyomedikal & Dinamik Veriler",
+          "title": "Karmaşık diferansiyel ve zaman serisi sistemlerinin öğrenimi",
+          "detail": "Zamanla evrilen sinyallerin kararlı öğrenimi için teorik ve uygulamalı yöntemler geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "Az etiketli rejimler için aktif öğrenme ve belirsizlik kalibrasyonu",
+        "Zamansal dinamiklerin sinirsel temsil öğrenmesi"
+      ],
+      "mailHook": "Özellik mühendisliği ve zaman serisi modelleme ilgini, Mathematical Machine Learning grubunun temsil ve aktif öğrenme çalışmalarıyla bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Math ML Group",
+          "url": "https://www.mi.fu-berlin.de/en/math/groups/ag-math_machine_learning/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FU Berlin Math ML",
+          "url": "https://www.mi.fu-berlin.de/en/math/groups/ag-math_machine_learning/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "katharina-jahn",
+      "name": "Katharina Jahn",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics and Computer Science",
+      "lab": "Biomedical Data Science (AG BDS)",
+      "email": "katharina.jahn@fu-berlin.de",
+      "fields": [
+        "bio",
+        "data"
+      ],
+      "topics": [
+        "data-ir",
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Biyomedikal Veri Bilimi",
+        "Olasılıksal Çizgeler",
+        "Gürültülü Veri",
+        "Bayesyen Çıkarım"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Biyomedikal veri bilimi grubunda gürültülü ve eksik gözlemlerden olasılıksal çizge ve ağaç yapıları öğrenen istatistiksel algoritmalar geliştirir.",
+      "highlights": [
+        {
+          "period": "SCITE · Olasılıksal Modeller",
+          "title": "Tek hücre dizilemede Bayesyen çizge/ağaç çıkarımı",
+          "detail": "Yüksek gürültülü tek hücre verilerinden evrimsel ağaçları yeniden kuran olasılıksal öğrenme algoritmalarıyla tanınmaktadır."
+        },
+        {
+          "period": "AG BDS FU Berlin",
+          "title": "Data Science Yüksek Lisansı aktif tez danışmanı",
+          "detail": "FU Berlin Data Science programında büyük ölçekli biyomedikal veri entegrasyonu ve istatistiksel modelleme dersleri/tezleri vermektedir."
+        }
+      ],
+      "recentWork": [
+        "Yüksek boyutlu gürültülü gözlemlerde olasılıksal yapı öğrenmesi",
+        "Çok kipli biyomedikal veri analizi ve hesaplamalı istatistik"
+      ],
+      "mailHook": "Gürültülü yüksek boyutlu verilerden istatistiksel modelleme yapma ilgini Data Science programındaki AG BDS tez imkanlarıyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "AG Biomedical Data Science",
+          "url": "https://www.mi.fu-berlin.de/inf/groups/ag-bds/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FU Berlin AG BDS",
+          "url": "https://www.mi.fu-berlin.de/inf/groups/ag-bds/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "katharina-baum",
+      "name": "Katharina Baum",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics and Computer Science",
+      "lab": "Data Integration in the Life Sciences (AG DILIS)",
+      "email": "katharina.baum@fu-berlin.de",
+      "fields": [
+        "data",
+        "bio"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Veri Entegrasyonu",
+        "Multi-Omics ML",
+        "Nedensel Modelleme",
+        "Açıklanabilir ML"
+      ],
+      "programs": [
+        "data-science"
+      ],
+      "summary": "Yaşam bilimlerinde heterojen ve çok katmanlı verilerin entegrasyonu, özellik seçimi ve açıklanabilir makine öğrenmesi yöntemleri geliştirir.",
+      "highlights": [
+        {
+          "period": "HPI → FU Berlin DILIS Kürsüsü",
+          "title": "Çok katmanlı veri entegrasyonu ve özellik yorumlama",
+          "detail": "Heterojen kaynaklı tablo ve ağ verilerini birleştiren veri entegrasyonu boru hatları ve mekanistik modelleme üzerine çalışmaktadır."
+        },
+        {
+          "period": "Data Science Eğitim Kadrosu",
+          "title": "Çok kipli/çok kaynaklı veri birleştirme",
+          "detail": "FU Berlin Data Science öğrencilerine veri kalitesi, temizleme ve çok katmanlı modelleme alanında tez konuları sunmaktadır."
+        }
+      ],
+      "recentWork": [
+        "Heterojen çok katmanlı verilerde makine öğrenmesi ile öznitelik entegrasyonu",
+        "Mekanistik ve veri güdümlü modellerin birleştirilmesi"
+      ],
+      "mailHook": "Çok kaynaklı veri birleştirme ve özellik seçimi konusundaki proje geçmişini DILIS grubunun veri entegrasyonu odağına bağlayabilirsin.",
+      "links": [
+        {
+          "label": "AG DILIS FU Berlin",
+          "url": "https://www.mi.fu-berlin.de/inf/groups/ag-dilis/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FU Berlin AG DILIS",
+          "url": "https://www.mi.fu-berlin.de/inf/groups/ag-dilis/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

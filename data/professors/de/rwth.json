@@ -1,0 +1,360 @@
+{
+  "uni": "rwth",
+  "verifiedAt": "2026-11-14",
+  "note": "RWTH Aachen Bilgisayar Bilimleri i6/i13/i14 ve PADS kürsülerinde Humboldt Profesörü Holger Hoos, Bastian Leibe, Hector Geffner, Michael Schaub, Wil van der Aalst ve Kıdemli Profesör Hermann Ney yer alır.",
+  "professors": [
+    {
+      "id": "holger-hoos",
+      "name": "Holger Hoos",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Chair for AI Methodology (i14) & RWTH AI Center",
+      "email": "hh@aim.rwth-aachen.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Alexander von Humboldt Prof.",
+        "AutoML",
+        "GraphBench",
+        "Sinir Ağı Doğrulama"
+      ],
+      "programs": [
+        "computer-science",
+        "data-science",
+        "human-centred-intelligent-systems"
+      ],
+      "summary": "Alexander von Humboldt Profesörü ve RWTH AI Center Yürütme Direktörüdür; AutoML, algoritmik optimizasyon, sağlamlık/biçimsel ağ doğrulama ve güvenilir AI çalışır.",
+      "highlights": [
+        {
+          "period": "Alexander von Humboldt Profesörü",
+          "title": "AIM kürsüsü ve RWTH AI Center liderliği",
+          "detail": "Leiden'dan RWTH Aachen'a Humboldt Profesörü olarak katılıp AI Methodology kürsüsünü ve RWTH AI Center yöneticiliğini kurdu."
+        },
+        {
+          "period": "AAAI 2025 · ICML 2026 · AutoML 2026",
+          "title": "GraphBench, ağ doğrulama ve sağlamlık transferi",
+          "detail": "ICML 2026 'GraphBench', AAAI 2025 Branch-and-Bound sinir ağı doğrulama ve AutoML 2026 'Transfer Learning of Robustness' çalışmalarını yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'GraphBench: Next-generation Graph Learning Benchmarking' (ICML) & AutoML 2026 çalışmaları",
+        "2025: Sinir ağı güvenliği doğrulamasında dinamik sonlandırma (AAAI)"
+      ],
+      "mailHook": "AutoML, model seçimi otomasyonu ve farklı veri modalitelerinde sağlamlık transferi ilgini AIM grubunun 2026 ICML/AutoML yayınlarıyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "Chair for AI Methodology",
+          "url": "https://www.aim.rwth-aachen.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RWTH AIM",
+          "url": "https://www.aim.rwth-aachen.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bastian-leibe",
+      "name": "Bastian Leibe",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Computer Vision Group (i13)",
+      "email": "leibe@vision.rwth-aachen.de",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "4D Sahne Anlama",
+        "Dynamic 3D Gaussians",
+        "LiDAR Segmentasyon",
+        "ECCV 2026 Oral"
+      ],
+      "programs": [
+        "computer-science",
+        "data-science",
+        "media-informatics"
+      ],
+      "summary": "Avrupa'nın önde gelen bilgisayarlı görü gruplarından i13 lideridir; 3D/4D sahne anlama, dinamik Gaussian Splatting ve otonom algı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "3DV 2024 · ICRA 2025 · ECCV 2026 Oral",
+          "title": "Volume Transformer ve 4D dinamik sahne rekonstrüksiyonu",
+          "detail": "ECCV 2026 Oral seçilen 'Volume Transformer: Revisiting Vanilla Transformers for 3D Scene Understanding' ve 2026 'ARROW' 4D takip modelini geliştirdi."
+        },
+        {
+          "period": "Dynamic 3D Gaussians & NeurIPS SurGe",
+          "title": "Dinamik görüş sentezi ve takip birleşimi",
+          "detail": "3DV 2024 Dynamic 3D Gaussians, ICRA 2025 Interactive4D ve NeurIPS SurGe çalışmalarıyla uzay-zamansal 3D/4D görsel algıyı birleştirdi."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Volume Transformer' (ECCV Oral) ve 'ARROW' 4D rekonstrüksiyon-takip",
+        "2025: 'Interactive4D' LiDAR segmentasyonu (ICRA)"
+      ],
+      "mailHook": "ViT/Transformatör tabanlı görsel temsiller konusundaki deneyimini, ECCV 2026 Oral Volume Transformer ve 4D dinamik algı çalışmalarına bağlayarak yaz.",
+      "links": [
+        {
+          "label": "RWTH Computer Vision Group",
+          "url": "https://www.vision.rwth-aachen.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RWTH Vision",
+          "url": "https://www.vision.rwth-aachen.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "hector-geffner",
+      "name": "Hector Geffner",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Machine Learning and Reasoning (MLR)",
+      "email": "geffner@cs.rwth-aachen.de",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Nöro-Sembolik Planlama",
+        "Goal-Conditioned RL",
+        "Genelleştirilmiş Planlama",
+        "AAAI 2026"
+      ],
+      "programs": [
+        "computer-science",
+        "data-science",
+        "human-centred-intelligent-systems"
+      ],
+      "summary": "Otomatik planlama, ilişkisel öğrenme, genelleştirilmiş temsiller ve sembolik mantıkla pekiştirmeli öğrenmenin birleştirilmesi alanında dünya çapında otoritedir.",
+      "highlights": [
+        {
+          "period": "AAAI 2026 Çift Bildiri",
+          "title": "Hedef koşullu RL için birinci derece temsil dilleri",
+          "detail": "AAAI 2026'da 'First-Order Representation Languages for Goal-Conditioned RL' ve 'Satisficing and Optimal Generalised Planning via Goal Regression' çalışmalarını sundu."
+        },
+        {
+          "period": "Sembolik Planlama · İlişkisel ML",
+          "title": "Öğrenilen yapılardan genellenebilir ajan planları",
+          "detail": "Derin temsillerden sembolik planlama alanları ve eylem modelleri damıtarak sıfır-örnek genelleme yeteneğini artırmaktadır."
+        }
+      ],
+      "recentWork": [
+        "2026: 'First-Order Representation Languages for Goal-Conditioned RL' (AAAI)",
+        "2026: 'Satisficing and Optimal Generalised Planning via Goal Regression' (AAAI)"
+      ],
+      "mailHook": "Ajanların yalnızca ezberlemek yerine genellenebilir planlama kurması ilgini, AAAI 2026 Goal-Conditioned RL çalışmasıyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "MLR Group RWTH",
+          "url": "https://ml.rwth-aachen.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MLR RWTH",
+          "url": "https://ml.rwth-aachen.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "michael-schaub",
+      "name": "Michael Schaub",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Computational Network Science (NetSci)",
+      "email": "schaub@netsci.rwth-aachen.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "theory-stats",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Graph Signal Processing",
+        "Topological ML",
+        "Optimal Transport",
+        "NeurIPS 2026"
+      ],
+      "programs": [
+        "computer-science",
+        "data-science"
+      ],
+      "summary": "Çizge ve topolojik makine öğrenmesi, ağ bilimi ve optimal transport yöntemleriyle yüksek mertebeli ilişkisel verilerin modellenmesi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "NeurIPS 2026",
+          "title": "Gauss karma modelleri için ölçeklenebilir denetimli Optimal Transport",
+          "detail": "NeurIPS 2026'da 'Scalable Supervised Optimal Transport of Gaussian Mixture Models' ve 2026 Journal of Physics Complexity çalışmalarını yayımladı."
+        },
+        {
+          "period": "Topolojik Derin Öğrenme",
+          "title": "Simplicial/hücresel kompleksler üzerinde ağ öğrenmesi",
+          "detail": "Yalnızca ikili düğüm ilişkilerini değil çoklu grup etkileşimlerini modelleyen topolojik sinir ağları ve çizge sinyal işleme yöntemleri geliştirmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Scalable Supervised Optimal Transport of Gaussian Mixture Models' (NeurIPS)",
+        "2026: Karmaşık ağlarda yüksek mertebeli yapı analizi (J. Phys. Complex.)"
+      ],
+      "mailHook": "Çizgeler, çok kaynaklı ilişki ağları ve olasılıksal dağılım hizalama konularına ilgini NeurIPS 2026 Optimal Transport yayını üzerinden ifade edebilirsin.",
+      "links": [
+        {
+          "label": "NetSci RWTH Aachen",
+          "url": "https://netsci.rwth-aachen.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NetSci RWTH",
+          "url": "https://netsci.rwth-aachen.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "wil-van-der-aalst",
+      "name": "Wil van der Aalst",
+      "title": "Prof. Dr. ir.",
+      "department": "Department of Computer Science",
+      "lab": "Process and Data Science (PADS)",
+      "email": "wvdaalst@pads.rwth-aachen.de",
+      "fields": [
+        "data",
+        "is",
+        "swe"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "Process Mining",
+        "Object-Centric Process Mining",
+        "Celonis",
+        "Process Intelligence"
+      ],
+      "programs": [
+        "computer-science",
+        "data-science",
+        "software-systems-engineering"
+      ],
+      "summary": "Süreç madenciliğinin (process mining) kurucularındandır; PADS grubu başkanı ve Celonis Baş Bilim İnsanısı olarak nesne merkezli süreç zekâsı ve LLM arayüzleri çalışır.",
+      "highlights": [
+        {
+          "period": "Celonis Baş Bilim İnsanı · Process Science",
+          "title": "Süreç madenciliği disiplini ve 2024 Process Science kuruluşu",
+          "detail": "Dünyanın en çok atıf alan bilgisayar bilimcilerinden olup 2024'te 'Process Science' disiplin çerçevesini ve Nesne Merkezli Süreç Madenciliğini (OCPM) tanımladı."
+        },
+        {
+          "period": "2025–2026 OCPM & LLM Entegrasyonu",
+          "title": "'No AI Without PI!' — Süreç zekâsıyla kurumsal AI",
+          "detail": "2025–2026 yayınlarında ve Information Systems 2026 retrospektifinde LLM destekli kurumsal ajanların nesne merkezli süreç verileriyle topraklanmasını ele aldı."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: Nesne Merkezli Süreç Madenciliği (OCPM) ve LLM tabanlı süreç zekâsı",
+        "2026: Süreç madenciliği çerçevesi 9. yıl değerlendirmesi (Information Systems)"
+      ],
+      "mailHook": "Kurumsal/finansal iş akışlarında ajan ve LLM kullanımını süreç verisiyle birleştirme fikrinle PADS grubundaki büyük endüstri-akademi projelerine başvurabilirsin.",
+      "links": [
+        {
+          "label": "PADS Chair RWTH",
+          "url": "https://www.pads.rwth-aachen.de/go/id/pnbx/?lidx=1"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RWTH PADS",
+          "url": "https://www.pads.rwth-aachen.de/go/id/pnbx/?lidx=1"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "hermann-ney",
+      "name": "Hermann Ney",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Department of Computer Science",
+      "lab": "Human Language Technology and Pattern Recognition (i6)",
+      "email": "ney@informatik.rwth-aachen.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "Speech Recognition (ASR)",
+        "Speech LLMs",
+        "Diffusion Language Models",
+        "Statistical MT"
+      ],
+      "programs": [
+        "computer-science",
+        "data-science"
+      ],
+      "summary": "Kıdemli (Senior) Profesör olarak RWTH i6 grubunda konuşma tanıma (ASR), konuşma büyük dil modelleri (Speech LLM) ve difüzyon dil modelleri üzerine aktif araştırmalarını sürdürmektedir.",
+      "highlights": [
+        {
+          "period": "IEEE/ISCA Öncüsü · i6 Kurucusu",
+          "title": "Konuşma tanıma ve istatistiksel makine çevirisi mimarı",
+          "detail": "Modern uçtan uca ve hibrit konuşma tanıma/çeviri sistemlerinin temelini oluşturan onlarca yıllık ekole ve onlarca doktora mezununa liderlik etti."
+        },
+        {
+          "period": "2026 Speech LLM & Diffusion LM",
+          "title": "CTC'den Speech LLM'lere ve difüzyon dil modellerine (2026)",
+          "detail": "2026'da 'Gradient-Based Speech-to-Text Alignment for Any ASR Model: From CTC to Speech LLMs' ve 'Diffusion Language Models for Speech Recognition' çalışmalarını yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Gradient-Based Speech-to-Text Alignment for Any ASR Model: From CTC to Speech LLMs'",
+        "2026: 'Diffusion Language Models for Speech Recognition' & BEST-RQ iyileştirmeleri"
+      ],
+      "mailHook": "Ses-metin hizalaması veya difüzyon dil modellerine ilgini belirterek yazabilir; Senior Professor statüsü nedeniyle i6 ekibindeki aktif grup sorumlularıyla ortak danışmanlık planlayabilirsin.",
+      "supervisionNote": "RWTH i6 bünyesinde Kıdemli Profesör (Senior Professor) statüsündedir; yüksek lisans tezleri grubun aktif postdoc/grup liderleriyle birlikte yürütülebilir.",
+      "links": [
+        {
+          "label": "RWTH i6 HLTPR",
+          "url": "https://www-i6.informatik.rwth-aachen.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RWTH i6",
+          "url": "https://www-i6.informatik.rwth-aachen.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

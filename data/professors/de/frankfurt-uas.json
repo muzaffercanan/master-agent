@@ -1,0 +1,257 @@
+{
+  "uni": "frankfurt-uas",
+  "verifiedAt": "2026-11-14",
+  "note": "Frankfurt UAS bünyesinde Mühendislik/Bilgisayar Bilimleri (FB2) ve hessian.AI bağlantılı İşletme Bilişimi (FB3) fakültelerinden aktif AI/ML hocaları seçilmiştir. Peter Zöller-Greer emekli statüsünde olduğu için listeden çıkarılıp yerine RL/çoklu-ajan alanında aktif Prof. Dr. Thomas Gabel eklenmiştir.",
+  "professors": [
+    {
+      "id": "thomas-gabel",
+      "name": "Thomas Gabel",
+      "title": "Prof. Dr.",
+      "department": "Faculty 2 · Computer Science and Engineering",
+      "lab": "Machine Learning, Reinforcement Learning & FRA-UNIted RoboCup",
+      "email": "tgabel@fra-uas.de",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "rl-agents",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Pekiştirmeli Öğrenme",
+        "Çoklu Ajan Sistemleri",
+        "Case-Based Reasoning",
+        "RoboCup"
+      ],
+      "programs": [
+        "general-informatics",
+        "information-technology"
+      ],
+      "summary": "Pekiştirmeli öğrenme (RL), çoklu ajan koordinasyonu ve durum tabanlı akıl yürütme (CBR) alanlarında çalışır; FRA-UNIted RoboCup otonom ajan takımına liderlik eder.",
+      "highlights": [
+        {
+          "period": "ICCBR 2026 Best Paper Award",
+          "title": "Durum tabanlı öğrenmede yanlılık ve adalet ödülü",
+          "detail": "ICCBR 2026 konferansında 'An Empirical Investigation of Bias and Unfairness in Case-Based Adaptation' bildirisiyle Best Paper Award kazandı."
+        },
+        {
+          "period": "FRA-UNIted · RoboCup 2024–2026",
+          "title": "Gerçek zamanlı çoklu ajan simülasyonu ve RL",
+          "detail": "Çoklu ajan koordinasyonu ve gerçek zamanlı pekiştirmeli öğrenme stratejileriyle uluslararası RoboCup 2024, 2025 ve 2026 turnuvalarında ekip yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'An Empirical Investigation of Bias and Unfairness in Case-Based Adaptation' (ICCBR Best Paper)",
+        "2025–2026: Yüksek boyutlu çoklu ajan simülasyonlarında gerçek zamanlı strateji öğrenimi (RoboCup)"
+      ],
+      "mailHook": "Ajan mimarileri ve çoklu ajan koordinasyonu/RL alanına ilgini, hocanın ICCBR 2026 ödüllü çalışması ve FRA-UNIted ajan projeleriyle somut biçimde birleştirebilirsin.",
+      "links": [
+        {
+          "label": "Thomas Gabel",
+          "url": "https://www.tgabel.de/index.php?id=home"
+        },
+        {
+          "label": "Frankfurt UAS",
+          "url": "https://www.frankfurt-university.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "tgabel.de",
+          "url": "https://www.tgabel.de/index.php?id=home"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "joerg-schaefer",
+      "name": "Jörg Schäfer",
+      "title": "Prof. Dr.",
+      "department": "Faculty 2 · Computer Science and Engineering",
+      "lab": "AI@FRA · Distributed Systems & Machine Learning",
+      "email": "jschaefer@fra-uas.de",
+      "fields": [
+        "ai",
+        "sec",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl",
+        "systems-ai"
+      ],
+      "keywords": [
+        "LLM Güvenlik Analizi",
+        "Signature Methods",
+        "Uydu ML",
+        "Dağıtık Sistemler"
+      ],
+      "programs": [
+        "general-informatics",
+        "information-technology"
+      ],
+      "summary": "AI@FRA oluşumunda makine öğrenmesi, LLM tabanlı ağ saldırısı tespiti, imza (signature) yöntemleriyle zaman serisi sınıflandırma ve dağıtık sistemler çalışır.",
+      "highlights": [
+        {
+          "period": "2025–2026 · Uygulamalı ML/LLM",
+          "title": "Ağ akışı için LLM saldırı tespiti ve imza yöntemleri",
+          "detail": "Applied Sciences 2025'te LLM tabanlı siber saldırı tespiti, 2026 Springer CCIS'te ECG zaman serileri için signature tabanlı otomatik öznitelik çıkarımı yayımladı."
+        },
+        {
+          "period": "2026 Uydu Verisi Vekil Modelleri",
+          "title": "Uydu gözlemleri için veri güdümlü düzeltme modelleri",
+          "detail": "2026 arXiv çalışmasında uydu gözlem verileri için öğrenilmiş vekil (surrogate) ve düzeltme modellerini ortaya koydu."
+        }
+      ],
+      "recentWork": [
+        "2026: Uydu gözlemleri için veri güdümlü vekil/düzeltme modelleri ve zaman serisi signature yöntemleri",
+        "2025: Ağ akış istatistiklerinden LLM tabanlı siber saldırı tespiti (Applied Sciences)"
+      ],
+      "mailHook": "Zaman serisi sinyallerinden otomatik özellik çıkarımı ve uygulamalı LLM güvenlik/sınıflandırma ilgini, hocanın 2025–2026 yayınlarına doğrudan referans vererek yazabilirsin.",
+      "links": [
+        {
+          "label": "Jörg Schäfer Homepage",
+          "url": "https://joerg-schaefer.biz/augenblicks/index.html"
+        },
+        {
+          "label": "Frankfurt UAS",
+          "url": "https://www.frankfurt-university.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "joerg-schaefer.biz",
+          "url": "https://joerg-schaefer.biz/augenblicks/index.html"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "michael-klesel",
+      "name": "Michael Klesel",
+      "title": "Prof. Dr.",
+      "department": "Faculty 3 · Business and Law",
+      "lab": "Information Systems, Artificial Intelligence and Entrepreneurship · hessian.AI",
+      "email": "michael.klesel@fb3.fra-uas.de",
+      "fields": [
+        "is",
+        "ai"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "hessian.AI",
+        "Üretken AI Sistemleri",
+        "İnsan-AI İşbirliği",
+        "Bilgi Sistemleri"
+      ],
+      "programs": [
+        "general-informatics"
+      ],
+      "summary": "Hessen eyaleti yapay zekâ merkezi hessian.AI üyesidir; üretken yapay zekânın kurumsal bilgi sistemlerine entegrasyonu ve insan-AI işbirliği üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "hessian.AI Üyeliği",
+          "title": "Hessen eyaleti yapay zekâ araştırma ağı",
+          "detail": "TU Darmstadt ve Frankfurt ekosistemini kapsayan hessian.AI çatısı altında Frankfurt UAS AI araştırma ve proje işbirliklerini yürütmektedir."
+        },
+        {
+          "period": "Üretken AI & Kurumsal Bilgi Sistemleri",
+          "title": "RAG/LLM iş akışlarının örgütsel benimsenmesi",
+          "detail": "Üretken dil modellerinin kurumsal karar alma ve veri analitiği süreçlerine entegrasyonunu ampirik olarak incelemektedir."
+        }
+      ],
+      "recentWork": [
+        "hessian.AI bünyesinde üretken AI ve bilgi sistemleri adaptasyonu araştırmaları",
+        "İnsan merkezli AI iş akışları ve girişimcilik tabanlı uygulama projeleri"
+      ],
+      "mailHook": "FB2 programında okumakla birlikte hessian.AI ekosistemine açılan AI/bilgi sistemleri ortak tez/staj olanaklarını Michael Klesel üzerinden sorgulayabilirsin.",
+      "supervisionNote": "FB3 kadrosunda yer alsa da hessian.AI üzerinden FB2 ve disiplinlerarası AI projelerinde ortak danışmanlık imkânları doğabilir.",
+      "links": [
+        {
+          "label": "hessian.AI",
+          "url": "https://www.hessian.ai/"
+        },
+        {
+          "label": "Frankfurt UAS",
+          "url": "https://www.frankfurt-university.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "hessian.AI",
+          "url": "https://www.hessian.ai/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "christian-baun",
+      "name": "Christian Baun",
+      "title": "Prof. Dr.",
+      "department": "Faculty 2 · Computer Science and Engineering",
+      "lab": "Distributed Systems, Cloud Computing & Autonomous Drone Systems",
+      "email": "christianbaun@fb2.fra-uas.de",
+      "fields": [
+        "core",
+        "sec",
+        "robo"
+      ],
+      "topics": [
+        "systems-ai"
+      ],
+      "keywords": [
+        "Bulut Bilişim",
+        "Sky Computing",
+        "Dağıtık Ağlar",
+        "Otonom Dron Sistemleri"
+      ],
+      "programs": [
+        "general-informatics",
+        "information-technology"
+      ],
+      "summary": "Bulut/dağıtık sistemler, Sky Computing, ağ güvenliği ve otonom drone/uç sistemleri altyapıları üzerine dersler ve uygulamalı araştırmalar yürütür.",
+      "highlights": [
+        {
+          "period": "2025–2026 Springer & ICICT",
+          "title": "Bilgisayar ağları ve Sky Computing araştırmaları",
+          "detail": "2025'te Springer Computer Networks kitabını ve 2026 ICICT'te Sky Computing ve canlı sanal makine göçü çalışmalarını yayımladı."
+        },
+        {
+          "period": "AI Altyapı & Bulut Mühendisliği",
+          "title": "Dağıtık hesaplama ve uç donanım entegrasyonu",
+          "detail": "Ölçeklenebilir bulut konteynerleri ve gerçek zamanlı otonom drone veri aktarımı alanında kapsamlı laboratuvar projeleri yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Sky Computing' ve canlı VM göçü üzerine sistem optimizasyonu (ICICT)",
+        "2025: Dağıtık bilgisayar ağları ve bulut mimarisi referans yayınları (Springer)"
+      ],
+      "mailHook": "Full-stack dağıtık sistem geliştirme ve AI servislerini bulutta/yerelde ölçeklendirme tarafına ağırlık veriyorsan sistem tabanlı projeler için güçlü bir adrestir.",
+      "links": [
+        {
+          "label": "Christian Baun Homepage",
+          "url": "https://www.christianbaun.de/"
+        },
+        {
+          "label": "Frankfurt UAS",
+          "url": "https://www.frankfurt-university.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "christianbaun.de",
+          "url": "https://www.christianbaun.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

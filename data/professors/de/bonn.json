@@ -1,0 +1,338 @@
+{
+  "uni": "bonn",
+  "verifiedAt": "2026-11-14",
+  "note": "Rheinische Friedrich-Wilhelms-Universität Bonn bünyesinde Lamarr AI Enstitüsü, b-it ve Informatik VI ekseninden aktif hocalar listelenmiştir. Jens Lehmann Amazon AGI ve TU Dresden onursal statüde olduğu için listeden çıkarılmıştır.",
+  "professors": [
+    {
+      "id": "lucie-flek",
+      "name": "Lucie Flek",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science · b-it",
+      "lab": "Conversational AI & Data Science · Lamarr Institute",
+      "email": "flek@bit.uni-bonn.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "ml-dl"
+      ],
+      "keywords": [
+        "ERC Starting Grant",
+        "Stanford AI100 2026",
+        "Kişiselleştirilmiş NLP",
+        "CHARISMA Multi-LLM"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "summary": "Bonn Üniversitesi ve Lamarr Enstitüsü bünyesinde kişiselleştirilmiş konuşma AI, sosyal/bilimsel metin madenciliği, çoklu-LLM güvenliği ve dil modellerinde yanlılık çalışır.",
+      "highlights": [
+        {
+          "period": "ERC Starting Grant 2025 · AI100 2026",
+          "title": "ERC Starting hibesi ve Stanford AI100 2026 Uzman Paneli",
+          "detail": "2025 sonlarında ERC Starting Grant kazandı ve Stanford liderliğindeki One Hundred Year Study on AI (AI100) 2026 rapor paneline seçildi."
+        },
+        {
+          "period": "CHARISMA & Bilimsel LLM",
+          "title": "Çoklu-LLM işbirliği ve literatürden çizge çıkarımı",
+          "detail": "Çoklu LLM sistemleri (CHARISMA) ve TRA Modelling destekli bilimsel literatürden otomatik düzenleyici ağ çıkarımı projelerini yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Bilimsel literatürden LLM ile otomatik bilgi ve gen düzenleyici ağ çıkarımı",
+        "Kişiselleştirilmiş diyalog modelleri, çoklu-LLM dayanıklılığı ve AI100 2026 değerlendirmeleri"
+      ],
+      "mailHook": "Finansal ve haber metinlerinden RoBERTa/FinBERT ile duygu ve olay çıkarımı deneyimini, hocanın 2025 ERC Starting vizyonu ve kişiselleştirilmiş LLM araştırmalarıyla örtüştürebilirsin.",
+      "links": [
+        {
+          "label": "b-it Center",
+          "url": "https://www.b-it-center.de/"
+        },
+        {
+          "label": "Lamarr Institute",
+          "url": "https://lamarr-institute.org/"
+        },
+        {
+          "label": "Bonn Computer Science",
+          "url": "https://www.informatik.uni-bonn.de/en"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Uni Bonn CS",
+          "url": "https://www.informatik.uni-bonn.de/en"
+        },
+        {
+          "label": "Lamarr Institute",
+          "url": "https://lamarr-institute.org/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "juergen-gall",
+      "name": "Jürgen Gall",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science",
+      "lab": "Computer Vision Group · Lamarr Director",
+      "email": "gall@iai.uni-bonn.de",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Video Anlama",
+        "Eylem Öngörüsü",
+        "RiverMamba",
+        "Lamarr Direktörü"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "summary": "Lamarr Enstitüsü direktörlerindendir; video aksiyon tanıma/öngörüsü, insan poz tahmini, durum uzayı (Mamba) video modelleri ve zaman serisi görü üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "NeurIPS 2025 · CVIU & ISWC 2026",
+          "title": "RiverMamba ve diziye uyarlanabilir video öngörüsü",
+          "detail": "NeurIPS Aralık 2025'te RiverMamba, CVIU 2026'da 'Sequence-Adaptive Video Prediction' ve 2026 'DeepConvContext' çalışmalarını yayımladı."
+        },
+        {
+          "period": "Lamarr AI Enstitüsü Liderliği",
+          "title": "İnsan hareketi, poz kestirimi ve uzun ufuklu öngörü",
+          "detail": "Alman ulusal AI merkezlerinden Lamarr Institute eş direktörü olup çok sayıda CVPR/ICCV/NeurIPS doktora çalışmasını yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Sequence-Adaptive Video Prediction' (CVIU) ve 'DeepConvContext'",
+        "2025: 'RiverMamba' uzun menzilli uzay-zamansal öngörü modeli (NeurIPS)"
+      ],
+      "mailHook": "Zamansal örüntü modelleme ve görsel öznitelik çıkarımı ilgini, grubunun CVIU 2026 video öngörü ve RiverMamba mimarileriyle bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Jürgen Gall Homepage",
+          "url": "https://pages.iai.uni-bonn.de/gall_juergen/index.html"
+        },
+        {
+          "label": "Lamarr Institute",
+          "url": "https://lamarr-institute.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Uni Bonn Jürgen Gall",
+          "url": "https://pages.iai.uni-bonn.de/gall_juergen/index.html"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "elena-demidova",
+      "name": "Elena Demidova",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science",
+      "lab": "Data Science & Intelligent Systems (DSIS) · Lamarr Institute",
+      "email": "demidova@cs.uni-bonn.de",
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp",
+        "rl-agents"
+      ],
+      "keywords": [
+        "WorldKG",
+        "Bilgi Çizgeleri",
+        "Uzay-Zamansal RL",
+        "Açık Veri Analitiği"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "summary": "DSIS grubu lideridir; bilgi çizgeleri (WorldKG), uzay-zamansal büyük veri madenciliği, çok dilli semantik erişim ve yönlendirme için derin RL üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "WorldKG · Bilgi Çizgeleri",
+          "title": "Coğrafi ve çok dilli bilgi çizgeleri altyapısı",
+          "detail": "OpenStreetMap ve açık kaynakları semantik ağla birleştiren büyük ölçekli coğrafi bilgi grafiği WorldKG'yi geliştirdi."
+        },
+        {
+          "period": "ACM TSAS 2026 DIRECT",
+          "title": "Rota üretimi ve kentsel veri için derin pekiştirmeli öğrenme",
+          "detail": "2026'da ACM Transactions on Spatial Algorithms and Systems dergisinde 'DIRECT: Deep Reinforcement Learning for Tourist Route Generation' makalesini yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'DIRECT: Deep Reinforcement Learning for Tourist Route Generation' (ACM TSAS)",
+        "Bilgi grafikleri, semantik arama ve güvenilir çok dilli veri analitiği"
+      ],
+      "mailHook": "Bilgi grafikleri + RAG veya uzay-zamansal veri üzerinde karar verici ajanlar geliştirmeye ilgini DSIS grubunun WorldKG ve 2026 DIRECT çalışmalarıyla bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Uni Bonn CS",
+          "url": "https://www.informatik.uni-bonn.de/en"
+        },
+        {
+          "label": "Lamarr Institute",
+          "url": "https://lamarr-institute.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Uni Bonn CS",
+          "url": "https://www.informatik.uni-bonn.de/en"
+        },
+        {
+          "label": "Lamarr Institute",
+          "url": "https://lamarr-institute.org/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sven-behnke",
+      "name": "Sven Behnke",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science VI",
+      "lab": "Autonomous Intelligent Systems (AIS) · NimbRo & Lamarr",
+      "email": "behnke@cs.uni-bonn.de",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "SemanticKITTI",
+        "Team NimbRo",
+        "Dream-MPC",
+        "SlotDiT / Gaussian Splatting"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "summary": "AIS ve Team NimbRo lideridir; otonom robotik algısı (SemanticKITTI), model tabanlı kontrol, difüzyon transformatörleri ve Gaussian Splatting SLAM çalışır.",
+      "highlights": [
+        {
+          "period": "SemanticKITTI · Team NimbRo",
+          "title": "3D LiDAR sahne segmentasyonu ve RoboCup/XPRIZE başarıları",
+          "detail": "Otonom sürüş ve robotik algı için standart ölçütlerden SemanticKITTI'yi geliştirdi ve Team NimbRo ile küresel robotik ödülleri kazandı."
+        },
+        {
+          "period": "2026 ICML · IEEE T-RO · IROS · BMVC",
+          "title": "Dream-MPC, LIO-MARS ve nesne-merkezli difüzyon",
+          "detail": "2026 yılında ICML'de 'Dream-MPC', IEEE T-RO'da 'LIO-MARS', IROS'ta 'MonoEM-GS' ve BMVC'de 'SlotDiT' çalışmalarını yayımladı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Dream-MPC: Gradient-Based Model Predictive Control with Latent Imagination' (ICML)",
+        "2026: 'SlotDiT: Object-Centric Representations for Diffusion Transformers' (BMVC) & 'LIO-MARS' (T-RO)"
+      ],
+      "mailHook": "Difüzyon transformatörleri veya latent dünyalarda planlama/kontrol ilgini 2026 ICML Dream-MPC ve BMVC SlotDiT çalışmaları üzerinden kurgulayabilirsin.",
+      "links": [
+        {
+          "label": "AIS Lab Uni Bonn",
+          "url": "https://ais.uni-bonn.de/"
+        },
+        {
+          "label": "Lamarr Institute",
+          "url": "https://lamarr-institute.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AIS Uni Bonn",
+          "url": "https://ais.uni-bonn.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "christian-bauckhage",
+      "name": "Christian Bauckhage",
+      "title": "Prof. Dr.",
+      "department": "Institute of Computer Science III",
+      "lab": "Lamarr Institute Co-Director & Fraunhofer IAIS",
+      "email": "bauckhage@iai.uni-bonn.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Informed ML",
+        "Physics-Informed ML",
+        "Quantum ML",
+        "Fraunhofer IAIS"
+      ],
+      "programs": [
+        "computer-science",
+        "artificial-intelligence"
+      ],
+      "summary": "Lamarr Enstitüsü eş direktörü ve Fraunhofer IAIS Baş Bilim İnsanıdır; alan bilgisi destekli (informed/hybrid) makine öğrenmesi, diferansiyel optimizasyon ve kuantum ML çalışır.",
+      "highlights": [
+        {
+          "period": "Lamarr & Fraunhofer IAIS",
+          "title": "Informed Machine Learning ve endüstriyel AI köprüsü",
+          "detail": "Fiziksel ve matematiksel ön bilgiyi veri güdümlü sinir ağlarına entegre eden 'Informed ML' akımının önde gelen mimarlarındandır."
+        },
+        {
+          "period": "2025 Fizik-Tabanlı ML & Kuantum ML",
+          "title": "Diferansiyel denklem tabanlı sınıflandırıcı eğitimi",
+          "detail": "2025'te yayımlanan 'Training Support Vector Machines by Solving Differential Equations' eseri ve kuantum öğrenme optimizasyonu üzerinde çalışmaktadır."
+        }
+      ],
+      "recentWork": [
+        "2025: Diferansiyel denklem çözümleriyle fizik-bilgili ML sınıflandırıcı eğitimi",
+        "Endüstriyel uygulamalar için hibrit/informed makine öğrenmesi ve kuantum öğrenme"
+      ],
+      "mailHook": "Hem matematiksel temelli Informed ML'e hem de Fraunhofer IAIS üzerinden uygulamalı proje/tez olanaklarına ilgin varsa çok isabetli bir profildir.",
+      "links": [
+        {
+          "label": "IAI Uni Bonn",
+          "url": "https://www.iai.uni-bonn.de/"
+        },
+        {
+          "label": "Fraunhofer IAIS",
+          "url": "https://www.iais.fraunhofer.de/"
+        },
+        {
+          "label": "Lamarr Institute",
+          "url": "https://lamarr-institute.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "IAI Uni Bonn",
+          "url": "https://www.iai.uni-bonn.de/"
+        },
+        {
+          "label": "Fraunhofer IAIS",
+          "url": "https://www.iais.fraunhofer.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

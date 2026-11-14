@@ -1,0 +1,528 @@
+{
+  "uni": "tu-berlin",
+  "verifiedAt": "2026-11-14",
+  "note": "TU Berlin, BIFOLD (Berlin Institute for the Foundations of Learning and Data) ve Science of Intelligence (SCIoI) ekseniyle AI, ML güvenliği, çok kipli robotik ve büyük ölçekli veri sistemlerinde çok güçlüdür. Manfred Opper emekli olduğu, Stefan Harmeling TU Dortmund'a ve Verena Hafner HU Berlin'e geçtiği için aktif TU Berlin kadrosu listelenmiştir.",
+  "professors": [
+    {
+      "id": "klaus-robert-mueller",
+      "name": "Klaus-Robert Müller",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Machine Learning Group & BIFOLD (Co-Director)",
+      "email": "klaus-robert.mueller@tu-berlin.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "theory-stats"
+      ],
+      "keywords": [
+        "XAI / LRP",
+        "AI for Science",
+        "Kuantum Kimya ML",
+        "Euclidean Transformers"
+      ],
+      "programs": [
+        "computer-science",
+        "information-systems-management"
+      ],
+      "summary": "BIFOLD eş direktörüdür; açıklanabilir derin öğrenme (Layer-wise Relevance Propagation), çekirdek yöntemleri ve bilimsel kuvvet alanları için geometrik derin öğrenme üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "BIFOLD Eş Direktörü · XAI öncüsü",
+          "title": "Berlin ML ekolü ve Layer-wise Relevance Propagation (LRP)",
+          "detail": "Derin ağ kararlarını girdi uzayında ayrıştıran LRP yönteminin geliştiricilerindendir ve BIFOLD ulusal AI merkezini eş yönetmektedir."
+        },
+        {
+          "period": "Nature Communications · Bilimsel ML",
+          "title": "Moleküler kuvvet alanları için Öklidyen transformatörler",
+          "detail": "Moleküler dinamik ve kimyasal özellik tahmini için uzun menzilli etkileşimleri modelleyen Euclidean transformer yaklaşımları Nature Communications'da yayımlandı."
+        }
+      ],
+      "recentWork": [
+        "Doğrusal olmayan derin ağlar ve büyük modeller için LRP tabanlı açıklanabilirlik",
+        "Uzun menzilli etkileşimli moleküler kuvvet alanları için Öklidyen transformatör mimarileri"
+      ],
+      "mailHook": "Çok kipli derin modellerde açıklanabilirlik ve dikkat ağırlığı yorumlama ilgini, LRP yaklaşımının finansal veya metin+görüntü verilerindeki karar mekanizmasına uygulanabilirliğiyle bağlayabilirsin.",
+      "supervisionNote": "BIFOLD şemsiyesi altında hem teorik ML hem uygulamalı XAI odaklı tezler yürütülmektedir.",
+      "links": [
+        {
+          "label": "TU Berlin ML Group",
+          "url": "https://www.ml.tu-berlin.de/"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ML Group TU Berlin",
+          "url": "https://www.ml.tu-berlin.de/"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "begum-demir",
+      "name": "Begüm Demir",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Remote Sensing Image Analysis (RSiM) & BIFOLD",
+      "email": "demir@tu-berlin.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "rl-agents"
+      ],
+      "keywords": [
+        "Çok Kipli Görüntü-Metin",
+        "Cross-Modal Retrieval",
+        "Earth Observation",
+        "AI Agents"
+      ],
+      "programs": [
+        "computer-science",
+        "information-systems-management"
+      ],
+      "summary": "Uzaktan algılama ve büyük ölçekli Dünya gözlem verileri için çok kipli görüntü-metin eşleme, öz-denetimli temsiller ve ajan tabanlı sorgulama sistemleri geliştirir.",
+      "highlights": [
+        {
+          "period": "ERC Starting (BigEarth) & PoC 2026",
+          "title": "Çift ERC hibesi: BigEarth ve 2026 Agent-BigEarth",
+          "detail": "Büyük uydu görüntüsü arşivleri için aldığı ERC Starting (BigEarth) projesinin ardından 2026'da doğal dil/görüntü ile etkileşen AI ajanları geliştiren ERC Proof of Concept 'Agent-BigEarth' hibesini aldı."
+        },
+        {
+          "period": "SD-RSIC & BigEarthNet",
+          "title": "Çok kipli görüntü altyazılama ve çapraz kipli erişim",
+          "detail": "SD-RSIC çok kipli imge altyazılama/erişim mimarileri ve BIFOLD bünyesindeki Big Data Analytics for Earth Observation grubunun kurucusudur."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Agent-BigEarth' ERC Proof of Concept — uydu veri arşivleri için çok kipli AI ajanları",
+        "Çok kipli Vision-Language ve fiziksel tutarlı uydu imge temsilleri (IEEE IGARSS)"
+      ],
+      "mailHook": "Bitirme projendeki ViT + dil modeli çok kipli yapısını ve ajan/RAG mimarisi hedeflerini, hocanın Agent-BigEarth ve SD-RSIC çok kipli erişim çalışmalarıyla doğrudan bağdaştırabilirsin.",
+      "links": [
+        {
+          "label": "RSiM Group",
+          "url": "https://rsim.berlin/"
+        },
+        {
+          "label": "Begüm Demir",
+          "url": "https://begumdemir.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RSiM Group",
+          "url": "https://rsim.berlin/"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "konrad-rieck",
+      "name": "Konrad Rieck",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Machine Learning and Security (MLSec) & BIFOLD Deputy Director",
+      "email": "rieck@tu-berlin.de",
+      "fields": [
+        "ai",
+        "sec"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "systems-ai"
+      ],
+      "keywords": [
+        "AI Güvenliği",
+        "Code Property Graphs",
+        "Adversarial ML",
+        "Yazılım Analizi"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "TU Braunschweig'dan TU Berlin'e geçerek BIFOLD Müdür Yardımcısı oldu; çekişmeli makine öğrenmesi, kod/sistem güvenliği için çizge ve dil modeli analizi çalışır.",
+      "highlights": [
+        {
+          "period": "TU Berlin MLSec Kürsüsü · BIFOLD Deputy",
+          "title": "TU Braunschweig'dan TU Berlin MLSec liderliğine geçiş",
+          "detail": "MLSec grubunu TU Berlin ve BIFOLD bünyesine taşıyarak yapay zekâ güvenliği ve sistem analizi alanında enstitü eş yöneticiliğini üstlendi."
+        },
+        {
+          "period": "Code Property Graphs",
+          "title": "Kod güvenlik analizinde çizge ve öğrenme yöntemleri",
+          "detail": "Büyük kod tabanlarında güvenlik açığı keşfi için Code Property Graphs ve istatistiksel program analizi literatüründe yüksek atıflı çalışmalar üretti."
+        }
+      ],
+      "recentWork": [
+        "Derin öğrenme ve LLM sistemlerinde güvenlik, veri zehirleme ve açıklık tespiti",
+        "Çizge tabanlı kaynak kod ve ikili dosya analizi yöntemleri"
+      ],
+      "mailHook": "Kod tabanları ve ajan sistemlerinde güvenlik/sağlamlık konularıyla ilgileniyorsan, MLSec grubunun LLM ve çizge tabanlı güvenlik araştırmalarına değinebilirsin.",
+      "links": [
+        {
+          "label": "MLSec Lab",
+          "url": "https://mlsec.org/"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MLSec Group",
+          "url": "https://mlsec.org/"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "ziawasch-abedjan",
+      "name": "Ziawasch Abedjan",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Databases and Information Management / D2IP Lab & BIFOLD",
+      "email": "abedjan@tu-berlin.de",
+      "fields": [
+        "data",
+        "ai",
+        "is"
+      ],
+      "topics": [
+        "data-ir",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Veri Temizleme",
+        "Data-Centric AI",
+        "Bilgi Çıkarımı",
+        "Veri Entegrasyonu"
+      ],
+      "programs": [
+        "computer-science",
+        "information-systems-management"
+      ],
+      "summary": "Büyük veri iş akışlarında otomatik veri temizleme, tablo keşfi, veri merkezli yapay zekâ ve heterojen veri entegrasyonu üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "SIGMOD Reproducibility Award",
+          "title": "'Raha' ve 'Baran' hata tespit/onarım sistemleri",
+          "detail": "Tablo verilerindeki hataları az sayıda etiketle tespit ve düzeltmeye yönelik Raha sistemiyle SIGMOD Reproducibility Award kazandı."
+        },
+        {
+          "period": "BIFOLD & Data-Centric AI",
+          "title": "ML boru hatları için veri profilleme ve hazırlama",
+          "detail": "Yapay zekâ modellerinin başarımını girdi veri kalitesi üzerinden artıran ölçeklenebilir veri hazırlama altyapıları kurmaktadır."
+        }
+      ],
+      "recentWork": [
+        "ML ve LLM destekli tablo verisi temizleme ve şema eşleme sistemleri",
+        "Veri boru hatlarında izlenebilirlik ve büyük ölçekli veri keşfi"
+      ],
+      "mailHook": "Finansal zaman serisi ve şirket metni verilerini temizleme/birleştirme pratiğini, Raha/D2IP grubunun Data-Centric AI yaklaşımıyla ilişkilendirebilirsin.",
+      "links": [
+        {
+          "label": "TU Berlin D2IP",
+          "url": "https://www.tu.berlin/en/d2ip"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Berlin D2IP",
+          "url": "https://www.tu.berlin/en/d2ip"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "volker-markl",
+      "name": "Volker Markl",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Database Systems and Information Management (DIMA) & BIFOLD Co-Director",
+      "email": "volker.markl@tu-berlin.de",
+      "fields": [
+        "data",
+        "core",
+        "is"
+      ],
+      "topics": [
+        "data-ir",
+        "systems-ai"
+      ],
+      "keywords": [
+        "Veri Akışı Sistemleri",
+        "NebulaStream",
+        "Dağıtık Veri Motorları",
+        "Apache Flink"
+      ],
+      "programs": [
+        "computer-science",
+        "information-systems-management"
+      ],
+      "summary": "BIFOLD eş direktörü ve DIMA lideridir; dağıtık veri akışı motorları (Apache Flink, NebulaStream) ve büyük ölçekli makine öğrenmesi veri altyapıları geliştirir.",
+      "highlights": [
+        {
+          "period": "Apache Flink · Stratosphere",
+          "title": "Açık kaynaklı akış veri işleme altyapılarının mimarisi",
+          "detail": "Endüstride yaygın kullanılan Apache Flink'in temelini oluşturan Stratosphere projesine öncülük etti ve yeni nesil IoT/uç motoru NebulaStream'i başlattı."
+        },
+        {
+          "period": "ACM Fellow · BIFOLD",
+          "title": "Büyük veri ve ML sistem entegrasyonu liderliği",
+          "detail": "Veritabanı motorlarının ML eğitim ve çıkarım iş yükleriyle birleşimini yöneten BIFOLD araştırmalarının eş direktörüdür."
+        }
+      ],
+      "recentWork": [
+        "NebulaStream ile uç-bulut sürekliliğinde düşük gecikmeli veri ve ML işleme",
+        "Büyük analitik sorgularda donanım uyumlu derleme ve akış optimizasyonu"
+      ],
+      "mailHook": "Gerçek zamanlı finansal akış verileri ve dağıtık AI boru hatları ilgini, DIMA ve NebulaStream ekibinin sistem mimarisi konularıyla bağlayabilirsin.",
+      "links": [
+        {
+          "label": "DIMA Group",
+          "url": "https://www.tu.berlin/dima"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DIMA Group",
+          "url": "https://www.tu.berlin/dima"
+        },
+        {
+          "label": "BIFOLD",
+          "url": "https://www.bifold.berlin/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sebastian-moeller",
+      "name": "Sebastian Möller",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Quality and Usability Lab & DFKI Berlin",
+      "email": "sebastian.moeller@tu-berlin.de",
+      "fields": [
+        "ai",
+        "comm"
+      ],
+      "topics": [
+        "llm-nlp",
+        "multimodal"
+      ],
+      "keywords": [
+        "Konuşma Teknolojileri",
+        "Diyalog Sistemleri",
+        "NISQA",
+        "Çok Kipli Kalite"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "DFKI Berlin Bilimsel Direktörü ve Quality and Usability Lab başkanıdır; konuşma kalitesi kestirimi (NISQA), diyalog sistemleri ve insan-yapay zekâ etkileşimi çalışır.",
+      "highlights": [
+        {
+          "period": "NISQA · ITU-T Standartları",
+          "title": "Sinirsel konuşma kalitesi değerlendirmesi ve standartlar",
+          "detail": "Doğal konuşma ve sentez kalitesini ölçen derin öğrenme modeli NISQA'yı geliştirdi; ITU-T telekomünikasyon kalite standartlarına katkı sundu."
+        },
+        {
+          "period": "DFKI Bilimsel Direktörü",
+          "title": "Konuşma ve metin tabanlı çok kipli asistanlar",
+          "detail": "DFKI Berlin'de büyük dil modelleri ve ses-görüntü etkileşimli diyalog ajanlarının kullanıcı deneyimi değerlendirmesini yönetmektedir."
+        }
+      ],
+      "recentWork": [
+        "Konuşma, ses ve sohbet tabanlı yapay zekâ ajanlarında algısal kalite modellemesi",
+        "Çok kipli insan-makine diyalog arayüzleri"
+      ],
+      "mailHook": "Kullanıcıyla etkileşen diyalog sistemleri ve konuşma/metin kalite metrikleri konusunda DFKI bağlantılı tez ve proje imkanlarını sorabilirsin.",
+      "links": [
+        {
+          "label": "Quality & Usability Lab",
+          "url": "https://www.tu.berlin/qu"
+        }
+      ],
+      "sources": [
+        {
+          "label": "QU Lab TU Berlin",
+          "url": "https://www.tu.berlin/qu"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "marc-toussaint",
+      "name": "Marc Toussaint",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Learning and Intelligent Systems (LIS) & Science of Intelligence (SCIoI)",
+      "email": "toussaint@tu-berlin.de",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "rl-agents",
+        "multimodal"
+      ],
+      "keywords": [
+        "PaLM-E",
+        "Logic-Geometric Programming",
+        "Embodied Agents",
+        "Görev ve Hareket Planlama"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "SCIoI Kümesi üyesidir; somutlaşmış AI ajanları, çok kipli dil-robotik modelleri (PaLM-E eş yazarı) ve Logic-Geometric Programming üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "PaLM-E · Google DeepMind Ortaklığı",
+          "title": "Somutlaşmış çok kipli dil modeli PaLM-E eş yazarlığı",
+          "detail": "Görsel algı, robot durumları ve büyük dil modellerini fiziksel planlamada birleştiren PaLM-E çalışmasının eş yazarlarındandır."
+        },
+        {
+          "period": "Logic-Geometric Programming",
+          "title": "Sembolik planlama ve sürekli kontrol birleşimi",
+          "detail": "Uzun ufuklu karar alma için mantıksal görev planlamasını geometrik yörünge optimizasyonuyla birleştiren çerçeveyi geliştirdi."
+        }
+      ],
+      "recentWork": [
+        "Temel modeller (VLM/LLM) ile desteklenen görev ve hareket planlama ajanları",
+        "Etkileşimli öğrenme ve fiziksel akıl yürütme mimarileri"
+      ],
+      "mailHook": "Ajan mimarileri ve çok kipli temsiller ilgini, LIS grubunun temel modellerle görev planlama çalışmalarıyla birleştirerek güçlü bir araştırma bağlantısı kurabilirsin.",
+      "links": [
+        {
+          "label": "TU Berlin Robotics / LIS",
+          "url": "https://www.tu.berlin/en/robotics"
+        },
+        {
+          "label": "Science of Intelligence",
+          "url": "https://www.scienceofintelligence.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Berlin Robotics",
+          "url": "https://www.tu.berlin/en/robotics"
+        },
+        {
+          "label": "SCIoI",
+          "url": "https://www.scienceofintelligence.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "guillermo-gallego",
+      "name": "Guillermo Gallego",
+      "title": "Prof. Dr.",
+      "department": "Faculty IV · Electrical Engineering and Computer Science",
+      "lab": "Robotic Interactive Perception (RIP) Lab & SCIoI",
+      "email": "guillermo.gallego@tu-berlin.de",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Event-Based Vision",
+        "Nöromorfik Algı",
+        "3D Rekonstrüksiyon",
+        "Görsel Odometri"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "Olay tabanlı (event-based / nöromorfik) kamera algısı, yüksek hızlı görsel kestirim ve robotik sahne rekonstrüksiyonunda öncüdür.",
+      "highlights": [
+        {
+          "period": "IJCV Event-Based Vision Survey",
+          "title": "Olay tabanlı görü alanının referans derlemesi",
+          "detail": "IEEE/IJCV'de olay tabanlı kameralar ve sinirsel/geometrik görü yöntemleri üzerine en yüksek atıflı referans çalışmalarına imza attı."
+        },
+        {
+          "period": "CVPR Highlight · ETAP",
+          "title": "Yüksek dinamik sahnelerde olay-görüntü öğrenmesi",
+          "detail": "CVPR'da Highlight seçilen ETAP ve nöromorfik görsel kestirim mimarileriyle yüksek hızlı sahne algısını geliştirdi."
+        }
+      ],
+      "recentWork": [
+        "Olay kameraları için öz-denetimli derin öğrenme ve nöral sahne temsilleri",
+        "Çok düşük gecikmeli görsel takip ve SLAM sistemleri"
+      ],
+      "mailHook": "Bilgisayarlı görü ilgini ve uzay-zamansal özellik çıkarma deneyimini, nöromorfik/olay tabanlı görsel temsillerle nasıl örtüştürebileceğini sorabilirsin.",
+      "links": [
+        {
+          "label": "RIP Lab TU Berlin",
+          "url": "https://www.tu.berlin/rip"
+        },
+        {
+          "label": "Science of Intelligence",
+          "url": "https://www.scienceofintelligence.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RIP Lab TU Berlin",
+          "url": "https://www.tu.berlin/rip"
+        },
+        {
+          "label": "SCIoI",
+          "url": "https://www.scienceofintelligence.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

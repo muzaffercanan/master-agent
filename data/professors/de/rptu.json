@@ -1,0 +1,247 @@
+{
+  "uni": "rptu",
+  "verifiedAt": "2026-11-14",
+  "note": "RPTU Kaiserslautern-Landau, Actuarial and Financial Mathematics programı için Ralf Korn ve Bilgisayar Bilimleri/DFKI AI hatlarında Marius Kloft, Sophie Fellenz ile Andreas Dengel ile hem finansal matematik hem derin ML/NLP köprüsü kurar.",
+  "professors": [
+    {
+      "id": "ralf-korn",
+      "name": "Ralf Korn",
+      "title": "Prof. Dr.",
+      "department": "Department of Mathematics",
+      "lab": "Financial and Actuarial Mathematics · Fraunhofer ITWM",
+      "email": "korn@mathematik.uni-kl.de",
+      "fields": [
+        "fin",
+        "data"
+      ],
+      "topics": [
+        "fin-ml",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Portföy Optimizasyonu",
+        "Aktüerya Matematiği",
+        "IMA J. Management Math 2026",
+        "Fraunhofer ITWM"
+      ],
+      "programs": [
+        "actuarial-and-financial-mathematics"
+      ],
+      "summary": "Finansal ve aktüeryal matematik kürsüsü başkanı ve Fraunhofer ITWM bağlantılı araştırmacıdır; dinamik portföy optimizasyonu, değer koruyucu stratejiler ve risk yönetimi çalışır.",
+      "highlights": [
+        {
+          "period": "IMA J. Management Math 2026",
+          "title": "Minimal piyasa modelinde değer koruyucu stratejiler",
+          "detail": "2026'da IMA Journal of Management Mathematics dergisinde 'Value preserving portfolio strategies in the minimal market model' çalışmasını yayımladı."
+        },
+        {
+          "period": "Fraunhofer ITWM Finans Matematiği",
+          "title": "Sürekli zamanlı portföy teorisi ve endüstri projeleri",
+          "detail": "Almanya'da finans matematiği ve Monte Carlo/stokastik kontrol uygulamalarının önde gelen kurucularından olup ITWM ile sanayi tezleri sunar."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Value preserving portfolio strategies in the minimal market model' (IMA J. Management Math)",
+        "Stokastik portföy optimizasyonu, enflasyon/emeklilik riski ve sayısal finans"
+      ],
+      "mailHook": "Kantitatif finans hedefini, klasik portföy optimizasyonunu ML/zaman serisi tahminleriyle birleştirme ve Fraunhofer ITWM bağlantılı tez imkanlarını sorma ekseninde yaz.",
+      "links": [
+        {
+          "label": "RPTU Mathematics",
+          "url": "https://math.rptu.de/en/"
+        },
+        {
+          "label": "RPTU Portal",
+          "url": "https://rptu.de/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RPTU Mathematics",
+          "url": "https://math.rptu.de/en/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "marius-kloft",
+      "name": "Marius Kloft",
+      "title": "Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Machine Learning Group (ML@RPTU)",
+      "email": "kloft@cs.uni-kl.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "llm-nlp",
+        "theory-stats"
+      ],
+      "keywords": [
+        "LLM Halüsinasyon Azaltma",
+        "Anomali Tespiti",
+        "İstatistiksel Öğrenme Kuramı",
+        "NLDL 2026"
+      ],
+      "programs": [
+        "actuarial-and-financial-mathematics"
+      ],
+      "summary": "ML@RPTU grubu lideridir; istatistiksel öğrenme teorisi, derin tek-sınıf anomali tespiti (Deep SVDD) ve büyük dil modellerinde eğitimsiz halüsinasyon azaltımı çalışır.",
+      "highlights": [
+        {
+          "period": "Deep SVDD · Anomali Tespiti",
+          "title": "Derin tek-sınıf sınıflandırma (Deep SVDD) öncüsü",
+          "detail": "Finansal dolandırıcılık ve endüstriyel anomali tespitinde referans haline gelen ICML 'Deep One-Class Classification (Deep SVDD)' çalışmasının eş yazarıdır."
+        },
+        {
+          "period": "2026 LLM Temsil Rehberliği",
+          "title": "Eğitimsiz gözetimsiz temsil rehberliğiyle halüsinasyon azaltma",
+          "detail": "2026 OpenReview / NLDL kapsamında 'Mitigating Hallucinations with Training-Free Unsupervised Representation Guidance' çalışmasını sundu."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Mitigating Hallucinations with Training-Free Unsupervised Representation Guidance'",
+        "Yüksek boyutlu verilerde derin anomali tespiti ve açıklanabilir ML teorisi"
+      ],
+      "mailHook": "Finansal anomali tespiti veya LLM'lerde halüsinasyon kontrolü ilgini Deep SVDD ve 2026 temsil rehberliği çalışmalarına atıfla CS-Math ortak tez imkanları için sor.",
+      "supervisionNote": "Bilgisayar Bilimleri kadrosundadır; Matematik/Finansal Matematik öğrencileriyle AI-finans veya zaman serisi anomalisi alanında ortak tez/HiWi imkânı sorulabilir.",
+      "links": [
+        {
+          "label": "Machine Learning Group (ML@RPTU)",
+          "url": "https://ml.cs.rptu.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ML@RPTU",
+          "url": "https://ml.cs.rptu.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "sophie-fellenz",
+      "name": "Sophie Fellenz",
+      "title": "Jun.-Prof. Dr.",
+      "department": "Department of Computer Science",
+      "lab": "Machine Learning Group (ML@RPTU)",
+      "email": "fellenz@cs.uni-kl.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "fin-ml"
+      ],
+      "keywords": [
+        "DiffStyleTS",
+        "Zaman Serisi Difüzyonu",
+        "TMLR 2026",
+        "Topic / Graph ML"
+      ],
+      "programs": [
+        "actuarial-and-financial-mathematics"
+      ],
+      "summary": "Zaman serileri için difüzyon modelleri (DiffStyleTS), üretken zaman serisi stil aktarımı ve konu/graf modelleme üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "TMLR 2026 DiffStyleTS",
+          "title": "Zaman serilerinde stil aktarımı için difüzyon modeli",
+          "detail": "TMLR 2026'da yayımlanan 'DiffStyleTS: Diffusion Model for Style Transfer in Time Series' makalesiyle zamansal dağılım/rejim aktarımını difüzyonla çözdü."
+        },
+        {
+          "period": "ML@RPTU & KI-Allianz RLP",
+          "title": "Üretken zaman serisi ve açıklanabilir temsil öğrenmesi",
+          "detail": "Sentetik zaman serisi üretimi ve metin/konu modelleme kesişiminde yüksek lisans tez ve araştırma projeleri yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026: 'DiffStyleTS: Diffusion Model for Style Transfer in Time Series' (TMLR)",
+        "Zaman serilerinde veri artırma ve çoklu rejim temsilleri"
+      ],
+      "mailHook": "Finansal zaman serisi verilerinde sentetik rejim üretimi veya dağılım uyarlamasını TMLR 2026 DiffStyleTS çalışmasıyla doğrudan birleştirerek harika bir köprü kurabilirsin.",
+      "links": [
+        {
+          "label": "Machine Learning Group (ML@RPTU)",
+          "url": "https://ml.cs.rptu.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ML@RPTU",
+          "url": "https://ml.cs.rptu.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "andreas-dengel",
+      "name": "Andreas Dengel",
+      "title": "Prof. Dr. Dr. h.c.",
+      "department": "Department of Computer Science",
+      "lab": "Artificial Intelligence Group (AGD) & DFKI Kaiserslautern Director",
+      "email": "Andreas.Dengel@dfki.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "multimodal",
+        "vision",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "DFKI Direktörü",
+        "CVPR 2026 YieldSAT",
+        "Belge Zekâsı",
+        "Multimodal AI"
+      ],
+      "programs": [
+        "actuarial-and-financial-mathematics"
+      ],
+      "summary": "DFKI Kaiserslautern Yürütme Direktörü ve AI grubu başkanıdır; çok kipli belge analizi, uzaktan algılama görüşü (YieldSAT) ve kurumsal bilgi yönetimi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "DFKI Kaiserslautern Direktörü",
+          "title": "Avrupa'nın en büyük uygulamalı AI merkezlerinden birinin liderliği",
+          "detail": "DFKI Kaiserslautern direktörü olarak belge anlama, bilgi yönetimi ve görsel yapay zekâ alanında yüzlerce araştırmacıya ve doktora öğrencisine rehberlik etmektedir."
+        },
+        {
+          "period": "CVPR 2026 YieldSAT",
+          "title": "Çok kipli uydu/çevresel görü modelleri (2026)",
+          "detail": "CVPR 2026 konferansında yayımlanan YieldSAT çalışmasıyla çoklu sensör ve görsel analiz modellerini sahaya aktardı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'YieldSAT' (CVPR 2026) ve çok kipli görsel-metinsel analiz",
+        "Belge anlama, tablo/finansal PDF çıkarımı ve kurumsal AI sistemleri (DFKI)"
+      ],
+      "mailHook": "Finansal rapor/belge analizi + çok kipli NLP/Görü deneyimini DFKI Kaiserslautern'de uygulamalı araştırma/HiWi fırsatlarına çevirmek için yazabilirsin.",
+      "supervisionNote": "DFKI Kaiserslautern üzerinden HiWi pozisyonları ve disiplinlerarası yüksek lisans tezleri için doğrudan grup koordinasyonu yapılmaktadır.",
+      "links": [
+        {
+          "label": "Artificial Intelligence Group (AGD)",
+          "url": "https://agd.informatik.uni-kl.de/"
+        },
+        {
+          "label": "RPTU Portal",
+          "url": "https://rptu.de/en/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "AGD RPTU",
+          "url": "https://agd.informatik.uni-kl.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

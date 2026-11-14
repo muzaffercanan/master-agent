@@ -1,0 +1,390 @@
+{
+  "uni": "tu-dresden",
+  "verifiedAt": "2026-11-14",
+  "note": "TU Dresden, ScaDS.AI Ulusal Yapay Zekâ Merkezi ve ICCL ekseninde Bjoern Andres, Michael Färber, Markus Krötzsch, Wolfgang Lehner, Stefan Gumhold ve Martin Keller-Ressel ile güçlü bir araştırma ağı sunar. Carsten Rother Heidelberg'e geçmiş, Steffen Hölldobler 2023'te vefat etmiştir.",
+  "professors": [
+    {
+      "id": "bjoern-andres",
+      "name": "Bjoern Andres",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science",
+      "lab": "Machine Learning for Computer Vision (MLCV) · ScaDS.AI",
+      "email": "bjoern.andres@tu-dresden.de",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "ml-dl",
+        "vision",
+        "theory-stats"
+      ],
+      "keywords": [
+        "Kombinatoryal ML",
+        "Graph Partitioning",
+        "TMLR 2026",
+        "ScaDS.AI"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-modeling-and-simulation"
+      ],
+      "summary": "MLCV grubu başkanı ve ScaDS.AI araştırmacısıdır; çizge bölümleme, kombinatoryal optimizasyon ile derin öğrenmenin birleştirilmesi ve yapılandırılmış görsel kestirim çalışır.",
+      "highlights": [
+        {
+          "period": "MPI-INF / Bosch AI → TU Dresden",
+          "title": "Endüstriyel AI (Bosch Center for AI) ve çizge optimizasyonu",
+          "detail": "Max Planck ve Bosch Center for Artificial Intelligence geçmişinin ardından ScaDS.AI bünyesinde kombinatoryal görüntü ve öğrenme grubunu yönetmektedir."
+        },
+        {
+          "period": "TMLR 2026",
+          "title": "Preordering problemi için kesin ve yaklaşık algoritmalar (2026)",
+          "detail": "TMLR 2026'da yayımlanan 'Algorithms for the preordering problem...' çalışmasıyla çizgeler üzerinde kesin karar/sıralama optimizasyonunu derin öğrenmeyle buluşturdu."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Algorithms for the preordering problem...' (TMLR)",
+        "Çizge ayrıştırma (multicut) ve derin öğrenme tabanlı nesne-ilişki modellemesi"
+      ],
+      "mailHook": "Görsel temsiller veya yapılandırılmış veri üzerinde kombinatoryal/çizge temelli karar verme ilgini TMLR 2026 çalışması üzerinden hocayla paylaşabilirsin.",
+      "links": [
+        {
+          "label": "MLCV TU Dresden",
+          "url": "https://mlcv.inf.tu-dresden.de/"
+        },
+        {
+          "label": "ScaDS.AI",
+          "url": "https://scads.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MLCV TU Dresden",
+          "url": "https://mlcv.inf.tu-dresden.de/"
+        },
+        {
+          "label": "ScaDS.AI",
+          "url": "https://scads.ai/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "michael-faerber",
+      "name": "Michael Färber",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science · ScaDS.AI",
+      "lab": "Cognitive AI / Scalable Software Systems for AI",
+      "email": "michael.faerber@tu-dresden.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "SemOpenAlex / SQuAI",
+        "Scientific AI",
+        "RAG & Knowledge Graphs",
+        "ScaDS.AI"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-modeling-and-simulation"
+      ],
+      "summary": "ScaDS.AI Cognitive AI birimi başkanıdır; bilimsel bilgi grafikleri (SemOpenAlex), bilimsel soru yanıtlama ajanları (SQuAI), RAG ve LLM destekli bilimsel keşif çalışır.",
+      "highlights": [
+        {
+          "period": "SemOpenAlex & SQuAI · EMNLP / CIKM",
+          "title": "Bilimsel bilgi grafiği ve açık ajan tabanlı soru yanıtlama",
+          "detail": "Milyonlarca bilimsel yayını bağlayan SemOpenAlex bilgi çizgesi ve bilimsel literatür için ajan destekli SQuAI sisteminin mimarıdır."
+        },
+        {
+          "period": "SEMANTiCS Keynote & ScaDS.AI",
+          "title": "Bilgi grafikleri + LLM füzyonu liderliği",
+          "detail": "KIT'ten TU Dresden ScaDS.AI kürsüsüne geçerek SEMANTiCS ana konuşmacısı olmuş ve EMNLP/CIKM mecralarında düzenli araştırmalar yayımlamaktadır."
+        }
+      ],
+      "recentWork": [
+        "Bilimsel ajanlar (SQuAI) ile doğrulanabilir LLM/RAG literatür sentezi",
+        "Çok büyük ölçekli SemOpenAlex bilgi grafiği ve atıf/konsept çıkarımı"
+      ],
+      "mailHook": "RAG + çoklu belge sentezi + ajan tabanlı araştırma iş akışı kurma hedefinle Michael Färber'in SQuAI/ScaDS.AI grubu en doğrudan uyumlardan birini sunar.",
+      "links": [
+        {
+          "label": "Färber Lab",
+          "url": "https://faerber-lab.github.io/"
+        },
+        {
+          "label": "ScaDS.AI",
+          "url": "https://scads.ai/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Färber Lab",
+          "url": "https://faerber-lab.github.io/"
+        },
+        {
+          "label": "ScaDS.AI",
+          "url": "https://scads.ai/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "markus-kroetzsch",
+      "name": "Markus Krötzsch",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science",
+      "lab": "Chair of Knowledge-Based Systems · ICCL & ScaDS.AI",
+      "email": "markus.kroetzsch@tu-dresden.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "Wikidata",
+        "Bilgi Çizgeleri",
+        "ISWC 2026",
+        "Ontolojik Akıl Yürütme"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-modeling-and-simulation"
+      ],
+      "summary": "Wikidata ve Semantic MediaWiki'nin kurucu mimarlarındandır; bilgi grafiği mantığı, ontolojik kural sistemleri ve nöro-sembolik bilgi çıkarımı çalışır.",
+      "highlights": [
+        {
+          "period": "Wikidata Kurucu Mimarisi · Semantic Web",
+          "title": "Küresel açık bilgi grafiği Wikidata tasarımı",
+          "detail": "Wikipedia kardeş projesi Wikidata'nın veri ve sorgu altyapısını tasarlayan ekipte kilit rol üstlenmiş, mantıksal kural dillerinde otorite olmuştur."
+        },
+        {
+          "period": "ISWC 2026 Çift Çalışma",
+          "title": "Kural tabanlı ontolojilerden açıklama kurtarma (2026)",
+          "detail": "ISWC 2026'da 'Recovering Explanations from Transformed Rule-Based Ontologies' ve 2026 'Stratified Negation in RDF Rules' araştırmalarını sundu."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Recovering Explanations from Transformed Rule-Based Ontologies' (ISWC)",
+        "2026: 'Stratified Negation in RDF Rules' — büyük çizge motorlarında mantıksal açıklanabilirlik"
+      ],
+      "mailHook": "LLM çıkarımlarını doğrulanabilir bilgi çizgeleriyle ve mantıksal açıklamalarla temellendirme ilgini ISWC 2026 açıklamalı ontoloji çalışmalarına bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Knowledge-Based Systems Group",
+          "url": "https://iccl.inf.tu-dresden.de/web/Knowledge-Based_Systems"
+        },
+        {
+          "label": "Markus Krötzsch (korrekt.org)",
+          "url": "https://www.korrekt.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ICCL TU Dresden",
+          "url": "https://iccl.inf.tu-dresden.de/web/Knowledge-Based_Systems"
+        },
+        {
+          "label": "korrekt.org",
+          "url": "https://www.korrekt.org/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "wolfgang-lehner",
+      "name": "Wolfgang Lehner",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Faculty of Computer Science",
+      "lab": "Database Technology Group · ScaDS.AI",
+      "email": "wolfgang.lehner@tu-dresden.de",
+      "fields": [
+        "data",
+        "core",
+        "is"
+      ],
+      "topics": [
+        "data-ir",
+        "systems-ai"
+      ],
+      "keywords": [
+        "In-Memory DB",
+        "VLDB Endowment VP",
+        "Zaman Serisi Veritabanları",
+        "AI Workloads"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-modeling-and-simulation"
+      ],
+      "summary": "VLDB Endowment Başkan Yardımcısı ve Veritabanı Grubu başkanıdır; bellek-içi veritabanları, zaman serisi veri yönetimi ve yapay zekâ iş yükleri için veri altyapıları çalışır.",
+      "highlights": [
+        {
+          "period": "VLDB Endowment Vice President",
+          "title": "Uluslararası veritabanı araştırma topluluğu liderliği",
+          "detail": "Veritabanı ve sistem yönetimi alanında VLDB yönetiminde aktif rol alarak ölçeklenebilir veri işleme mimarilerine yön vermektedir."
+        },
+        {
+          "period": "In-Memory DB · Time-Series & AI Systems",
+          "title": "Zaman serisi tahmini için veritabanı-içi ML",
+          "detail": "Yüksek hacimli zaman serisi verilerinde tahmin modellerini ve vektör/analitik sorguları doğrudan veritabanı motoru içinde çalıştıran sistemler geliştirdi."
+        }
+      ],
+      "recentWork": [
+        "Bellek-içi (in-memory) ve heterojen donanımda AI iş yükleri için veri motorları",
+        "Büyük zaman serisi verilerinin veritabanı düzeyinde öngörücü analitiği"
+      ],
+      "mailHook": "Finansal zaman serisi verilerini veya vektör indekslerini veritabanı içinde yüksek verimle işleyen sistemlere ilgini grubun AI+DB araştırmalarıyla birleştirebilirsin.",
+      "links": [
+        {
+          "label": "TU Dresden Database Group",
+          "url": "https://tu-dresden.de/ing/informatik/sya/db"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Dresden DB Group",
+          "url": "https://tu-dresden.de/ing/informatik/sya/db"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "martin-keller-ressel",
+      "name": "Martin Keller-Ressel",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Mathematics",
+      "lab": "Chair of Stochastic Analysis and Financial Mathematics",
+      "emailNote": "Enstitü sekreterliği i.stochastik@tu-dresden.de adresiyle erişilmektedir; hocanın bireysel e-posta adresi TU Dresden web sayfasındaki iletişim formu üzerinden doğrulanmalıdır.",
+      "fields": [
+        "fin",
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "theory-stats",
+        "fin-ml",
+        "ml-dl"
+      ],
+      "keywords": [
+        "NeurIPS 2025 SGD Heavy Tails",
+        "Afin Stokastik Modeller",
+        "Finansal Matematik",
+        "Rough Volatility"
+      ],
+      "programs": [
+        "computational-modeling-and-simulation",
+        "computer-science"
+      ],
+      "summary": "Stokastik analiz ve finansal matematik kürsüsü başkanıdır; afin/polinom süreçler, finansal risk modellemesi ve stokastik gradyan inişinin (SGD) ağır kuyruk teorisi üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "NeurIPS 2025 · Derin Öğrenme Teorisi",
+          "title": "Homojenleştirilmiş SGD'de ağır kuyrukların doğuşu",
+          "detail": "NeurIPS 2025'te yayımlanan 'Emergence of heavy tails in homogenized SGD' çalışmasıyla sinir ağı eğitim dinamiğini stokastik analizle açıkladı."
+        },
+        {
+          "period": "Finansal Matematik · Afin Süreçler",
+          "title": "Olasılıksal finans modelleri ve sistemik risk",
+          "detail": "Volatilite modellemesi, kredi/sistemik risk ağları ve finansal optimizasyon alanında Avrupa'nın tanınmış stokastikçilerindendir."
+        }
+      ],
+      "recentWork": [
+        "2025: 'Emergence of heavy tails in homogenized SGD' (NeurIPS)",
+        "Stokastik finansal süreçler, pürüzlü volatilite ve istatistiksel öğrenme teorisi"
+      ],
+      "mailHook": "Kantitatif finans ve derin öğrenme teorisini birleştirmek istiyorsan, NeurIPS 2025 SGD ağır kuyruk çalışmasına atıf yaparak ortak araştırma olanağı sorabilirsin.",
+      "supervisionNote": "Matematik Fakültesi bünyesindedir; Computational Modeling and Simulation ve CS öğrencileriyle ortak/yardımcı tez danışmanlığı seçeneğini sorabilirsin.",
+      "links": [
+        {
+          "label": "Stochastic Analysis & Financial Math",
+          "url": "https://tu-dresden.de/mn/math/stochastik/mkeller"
+        },
+        {
+          "label": "Institute of Mathematical Stochastics",
+          "url": "https://tu-dresden.de/mn/math/stochastik"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Dresden Stochastic Analysis",
+          "url": "https://tu-dresden.de/mn/math/stochastik/mkeller"
+        }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "email (yalnızca enstitü sekreterlik adresi i.stochastik@tu-dresden.de doğrulandı; kişisel adres web formundan teyit edilmelidir)"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "stefan-gumhold",
+      "name": "Stefan Gumhold",
+      "title": "Prof. Dr.",
+      "department": "Faculty of Computer Science",
+      "lab": "Chair of Computer Graphics and Visualization (CGV) · ScaDS.AI",
+      "email": "stefan.gumhold@tu-dresden.de",
+      "fields": [
+        "ai",
+        "comp"
+      ],
+      "topics": [
+        "vision",
+        "ml-dl"
+      ],
+      "keywords": [
+        "3D Geometri İşleme",
+        "AR/VR Görselleştirme",
+        "ACM SAP 2026",
+        "Visual Analytics"
+      ],
+      "programs": [
+        "computer-science",
+        "computational-modeling-and-simulation"
+      ],
+      "summary": "Bilgisayar grafikleri ve görselleştirme kürsüsü başkanıdır; 3D ağ sıkıştırma, görsel analitik, bilimsel simülasyon görselleştirmesi ve artırılmış gerçeklik (AR) çalışır.",
+      "highlights": [
+        {
+          "period": "ACM SAP 2026 · AR Görselleştirme",
+          "title": "Zemine sabitlenmiş AR görselleştirmelerinin algısal değerlendirmesi",
+          "detail": "ACM SAP 2026 konferansında 'Comparing Ground-Anchored AR Visualizations...' çalışmasını yayımladı."
+        },
+        {
+          "period": "Visual Analytics & CMS Programı",
+          "title": "Yüksek boyutlu simülasyon ve 3D geometri analizi",
+          "detail": "Computational Modeling and Simulation (CMS) programının kilit görsel hesaplama ve veri görselleştirme hocalarındandır."
+        }
+      ],
+      "recentWork": [
+        "2026: Zemine sabitlenmiş AR görselleştirmelerinin karşılaştırmalı analizi (ACM SAP)",
+        "Bilimsel veri ve 3D nokta bulutları için etkileşimli görsel analitik"
+      ],
+      "mailHook": "Computational Modeling and Simulation (CMS) hattından bilimsel veri görselleştirme veya 3D görsel işleme projelerine ilgin varsa CGV kürsüsüyle görüşebilirsin.",
+      "links": [
+        {
+          "label": "CGV Chair TU Dresden",
+          "url": "https://tu-dresden.de/ing/informatik/smt/cgv"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TU Dresden CGV",
+          "url": "https://tu-dresden.de/ing/informatik/smt/cgv"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "uni": "hannover",
+  "verifiedAt": "2026-11-14",
+  "note": "Leibniz Universität Hannover bünyesinde LUH|AI (AutoML ve NLP grupları), TNT ve L3S Araştırma Merkezi üzerinden Marius Lindauer, Henning Wachsmuth, Bodo Rosenhahn ve Wolfgang Nejdl öne çıkmaktadır.",
+  "professors": [
+    {
+      "id": "marius-lindauer",
+      "name": "Marius Lindauer",
+      "title": "Prof. Dr.",
+      "department": "Institute of Artificial Intelligence (LUH|AI)",
+      "lab": "Machine Learning · AutoML.org & L3S",
+      "email": "m.lindauer@ai.uni-hannover.de",
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "topics": [
+        "ml-dl",
+        "rl-agents"
+      ],
+      "keywords": [
+        "AutoML",
+        "DeepCAVE",
+        "Hyperparameter Optimization",
+        "Dynamic Algorithm Config"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "AutoML.org kurucu çekirdeğindendir; otomatik makine öğrenmesi (AutoML), dinamik algoritma yapılandırması (DAC), hiperparametre optimizasyonu ve RL destekli AutoML çalışır.",
+      "highlights": [
+        {
+          "period": "AutoML.org · SMAC & DAC",
+          "title": "AutoML araç ekosistemi ve dinamik RL yapılandırması",
+          "detail": "AutoML dünyasında referans araçlardan SMAC3 ve DACBench projelerinin ortak lideri olup Frank Hutter ile AutoML kitaplarına ve çalıştaylarına öncülük etti."
+        },
+        {
+          "period": "2025–2026 DeepCAVE & ERC",
+          "title": "Etkileşimli AutoML analiz aracı DeepCAVE",
+          "detail": "Aralık 2025–2026 döneminde Frank Hutter ekibiyle ortak geliştirdiği etkileşimli hiperparametre analiz aracı DeepCAVE'i güncel çalışmalarında genişletti."
+        }
+      ],
+      "recentWork": [
+        "2025–2026: 'DeepCAVE' — etkileşimli AutoML ve optimizasyon izleme çerçevesi",
+        "Dinamik algoritma yapılandırması (DAC) için pekiştirmeli öğrenme"
+      ],
+      "mailHook": "Birden çok model ailesini (ağaç modelleri, sinir ağları, zaman serisi) sistematik olarak kıyaslama ve otomatik optimize etme ilgini DeepCAVE/AutoML çalışmalarına bağlayabilirsin.",
+      "links": [
+        {
+          "label": "LUH|AI Institute",
+          "url": "https://www.ai.uni-hannover.de/en/"
+        },
+        {
+          "label": "AutoML.org",
+          "url": "https://www.automl.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LUH|AI Hannover",
+          "url": "https://www.ai.uni-hannover.de/en/"
+        },
+        {
+          "label": "AutoML.org",
+          "url": "https://www.automl.org/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "henning-wachsmuth",
+      "name": "Henning Wachsmuth",
+      "title": "Prof. Dr.",
+      "department": "Institute of Artificial Intelligence (LUH|AI)",
+      "lab": "Natural Language Processing Group · L3S",
+      "email": "h.wachsmuth@ai.uni-hannover.de",
+      "fields": [
+        "ai"
+      ],
+      "topics": [
+        "llm-nlp",
+        "data-ir"
+      ],
+      "keywords": [
+        "Hesaplamalı Argümantasyon",
+        "LLM Değerlendirme",
+        "Metin Kalitesi",
+        "L3S"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "LUH|AI Doğal Dil İşleme grubu başkanıdır; hesaplamalı argümantasyon, LLM akıl yürütme ve değerlendirme kıstasları (benchmarking) ile bilimsel metin analizi çalışır.",
+      "highlights": [
+        {
+          "period": "Computational Argumentation Öncüsü",
+          "title": "Argüman kalitesi ve ikna edicilik modellemesi",
+          "detail": "Paderborn'dan Hannover LUH|AI kürsüsüne geçerek hesaplamalı argümantasyon ve çok boyutlu argüman kalitesi değerlendirmesinde alan kurucu makaleler yazdı."
+        },
+        {
+          "period": "LLM Kıstasları & Çerçevelendirme",
+          "title": "Büyük dil modellerinde akıl yürütme değerlendirmesi",
+          "detail": "ACL/EMNLP topluluklarında LLM'lerin argüman tutarlılığı, olgusal dayanaklılık ve sağlam değerlendirme protokollerini incelemektedir."
+        }
+      ],
+      "recentWork": [
+        "Büyük dil modellerinin argüman üretimi ve mantıksal tutarlılık kıstasları",
+        "Çoklu belge özetleme ve tartışma analizinde bağlamsal çerçevelendirme"
+      ],
+      "mailHook": "FinBERT/RoBERTa ve RAG tabanlı finansal haber/yorum değerlendirme ilgini, grubun metin kalitesi ve argümantasyon benchmarking çalışmalarıyla birleştirebilirsin.",
+      "links": [
+        {
+          "label": "LUH|AI Institute",
+          "url": "https://www.ai.uni-hannover.de/en/"
+        },
+        {
+          "label": "L3S Research Center",
+          "url": "https://www.l3s.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LUH|AI Hannover",
+          "url": "https://www.ai.uni-hannover.de/en/"
+        },
+        {
+          "label": "L3S",
+          "url": "https://www.l3s.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "bodo-rosenhahn",
+      "name": "Bodo Rosenhahn",
+      "title": "Prof. Dr.-Ing.",
+      "department": "Institute for Information Processing (TNT)",
+      "lab": "TNT Group & L3S Executive Director",
+      "email": "rosenhahn@tnt.uni-hannover.de",
+      "emailNote": "Enstitü adresi rosenhahn@tnt.uni-hannover.de yanı sıra rosenhahn@l3s.de adresi de aktiftir.",
+      "fields": [
+        "ai",
+        "robo"
+      ],
+      "topics": [
+        "vision",
+        "rl-agents",
+        "ml-dl"
+      ],
+      "keywords": [
+        "Bilgisayarlı Görü",
+        "Explainable Vision",
+        "L3S Direktörü",
+        "Poz & Video Analizi"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "L3S Araştırma Merkezi İcra Direktörü ve TNT grup lideridir; bilgisayarlı görü, 3D poz kestirimi, açıklanabilir görme modelleri ve pekiştirmeli öğrenme üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "L3S Executive Director · PhoenixD",
+          "title": "L3S Araştırma Merkezi ve Mükemmeliyet Kümesi liderliği",
+          "detail": "Almanya'nın köklü yapay zekâ ve web bilimi merkezlerinden L3S'in yöneticiliğini yapmakta ve yüksek hacimli bilimsel/görü projelerini yönetmektedir."
+        },
+        {
+          "period": "CVPR/ICCV/ECCV · Görsel ve RL Modelleri",
+          "title": "İnsan hareketi, çoklu kamera takibi ve model yorumlanabilirliği",
+          "detail": "Derin görsel kestirim ağlarında anomali tespiti, belirsizlik ölçümü ve otonom ortamlar için RL algoritmaları geliştirmiştir."
+        }
+      ],
+      "recentWork": [
+        "Görsel sahne anlama, poz kestirimi ve sentetik veriyle öğrenme",
+        "Karmaşık karar ortamlarında açıklanabilir sinir ağları ve RL"
+      ],
+      "mailHook": "Bilgisayarlı görü + açıklanabilir ML + RL ilgini hem TNT kürsüsü hem L3S bünyesindeki yüksek lisans tez/HiWi fırsatlarına bağlayabilirsin.",
+      "links": [
+        {
+          "label": "Bodo Rosenhahn TNT",
+          "url": "https://www.tnt.uni-hannover.de/en/staff/rosenhahn/"
+        },
+        {
+          "label": "L3S Research Center",
+          "url": "https://www.l3s.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TNT Hannover",
+          "url": "https://www.tnt.uni-hannover.de/en/staff/rosenhahn/"
+        },
+        {
+          "label": "L3S",
+          "url": "https://www.l3s.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "wolfgang-nejdl",
+      "name": "Wolfgang Nejdl",
+      "title": "Prof. Dr.",
+      "department": "Institute of Data Science",
+      "lab": "Knowledge-Based Systems (KBS) & L3S Director",
+      "email": "nejdl@l3s.de",
+      "emailNote": "L3S adresi nejdl@l3s.de yanında nejdl@kbs.uni-hannover.de adresi de kullanılmaktadır.",
+      "fields": [
+        "data",
+        "ai",
+        "is"
+      ],
+      "topics": [
+        "data-ir",
+        "llm-nlp"
+      ],
+      "keywords": [
+        "L3S Direktörü",
+        "Information Retrieval",
+        "Knowledge Graphs",
+        "Güvenilir Web AI"
+      ],
+      "programs": [
+        "computer-science"
+      ],
+      "summary": "L3S Araştırma Merkezi Direktörü ve KBS lideridir; bilgi erişimi (IR), web madenciliği, bilgi çizgeleri ve insan merkezli güvenilir AI ekosistemleri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "L3S Kurucu Direktörü · ACM/IEEE",
+          "title": "Bilgi erişimi, semantik web ve büyük veri altyapıları",
+          "detail": "Hannover L3S merkezini kurup Avrupa çapında büyük ölçekli bilgi erişimi, arama motorları ve veri bilimi projelerine liderlik etti."
+        },
+        {
+          "period": "Güvenilir Bilgi Çıkarımı & AI",
+          "title": "Bilgi çizgeleri ve büyük web arşivlerinde ML",
+          "detail": "Yapılandırılmış bilgi grafikleri ile metin/web tabanlı arama ve öneri sistemlerinin güvenilirliğini birleştiren araştırmalar yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "Büyük ölçekli web ve bilimsel arşivler için bilgi erişimi (IR) ve çizge tabanlı arama",
+        "L3S çatısı altında insan merkezli ve güvenilir dil teknolojileri"
+      ],
+      "mailHook": "Arama/RAG sistemleri ve büyük metin/tablo depolarından güvenilir bilgi çıkarımı konusundaki ilginle L3S bünyesindeki araştırma hatlarını sorgulayabilirsin.",
+      "links": [
+        {
+          "label": "Wolfgang Nejdl KBS",
+          "url": "https://kbs.uni-hannover.de/~nejdl/"
+        },
+        {
+          "label": "L3S Research Center",
+          "url": "https://www.l3s.de/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KBS Hannover",
+          "url": "https://kbs.uni-hannover.de/~nejdl/"
+        },
+        {
+          "label": "L3S",
+          "url": "https://www.l3s.de/"
+        }
+      ],
+      "status": "kesin",
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}
