@@ -39,7 +39,7 @@ export const QA_2026_11_11: QaEntry[] = [
     q: "Bahar dönemi için Erasmus Mundus ve farklı üniversitelerden 20–30 programa başvurabilirim. Bazıları referans mektubu istiyor, bazıları istemiyor; ben istemeyenlere de garanti olsun diye göndermeyi düşünüyorum. Hocamın her başvuru için portala tek tek girip mektubu yüklemesi mi gerekecek? Bahar için yazılan mektupları, baharda kabul alamazsam bir sonraki güz döneminde kullanabilir miyim?",
     topic: "Başvuru belgeleri",
     asked: "2026-11-11",
-    checked: "2026-11-11",
+    checked: "2026-11-13",
     short:
       "Çoğu okulda evet: hocaya her başvuru için ayrı bir bağlantı gelir ve mektubu her seferinde kendisi yükler. Ama hoca tek bir genel mektup yazar, her bağlantıya aynı dosyayı koyar; bir yükleme birkaç dakika sürer. Erasmus Mundus programları bahar değil, Eylül 2027 (güz) için öğrenci alıyor. Mektubun metni güzde yeniden kullanılır, ama yeni başvuruda hoca yeni bağlantıdan yeniden yükler.",
     body: () => (
@@ -49,7 +49,7 @@ export const QA_2026_11_11: QaEntry[] = [
           Atlastaki Erasmus Mundus programlarının hepsi Eylül 2027'de başlıyor. Ocak–Şubat 2027'deki son günler <b>güz 2027-28</b> içindir. Bu yüzden bahar 2027'de başvurabileceğin yerler şunlar:
         </p>
         <ul>
-          <li><b>Türkiye:</b> <U id="ozu" /> 22 Kasım (ilanda referans yok), <U id="sabanci" /> 27 Kasım, <U id="koc" /> 5 Aralık, <U id="odtu" /> ~19 Aralık (tahmin), <U id="boun" /> 14–21 Aralık, <U id="itu" /> 30 Kasım – 21 Ocak, <U id="hacettepe" /> Ocak (tahmin), <U id="tobb" /> 2–26 Şubat. <U id="bilkent" /> 9 Kasım'da kapandı.</li>
+          <li><b>Türkiye:</b> <U id="ozu" /> 22 Kasım (ilanda referans yok), <U id="sabanci" /> 27 Kasım, <U id="koc" /> 5 Aralık, <U id="odtu" /> 23 Kasım – 18 Aralık (kesin), <U id="boun" /> 14–21 Aralık (kesin), <U id="itu" /> 30 Kasım – 21 Ocak (kesin), <U id="hacettepe" /> Ocak (tahmin). <U id="bilkent" /> 9 Kasım'da, <U id="tobb" /> 13 Kasım (16.00) itibarıyla kapandı/son gününe ulaştı.</li>
           <li><b>Almanya ve Avusturya (yaz dönemi, Nisan 2027 başlangıç):</b> son günlerin çoğu 15 Kasım ile 15 Ocak arasında. Bu programların çoğu referans istemiyor.</li>
         </ul>
         <p>Yani bahar listesi büyük olasılıkla 20–30 değil, Türkiye'de 6–7 okul ve birkaç Alman programı. Çok sayıda başvuru güz 2027-28'de birikecek.</p>
@@ -61,12 +61,13 @@ export const QA_2026_11_11: QaEntry[] = [
           <thead><tr><th>Okul / program</th><th>Mektubu kim gönderiyor</th><th>Kaynak</th></tr></thead>
           <tbody>
             <tr><td><U id="odtu" /></td><td>Hoca, sistemden gelen bağlantıyla. <b>Bağlantı 48 saat geçerli.</b> Süre dolarsa isteği son güne kadar yenileyebilir ya da başka hoca girebilirsin. Sistem dışından gelen mektup kabul edilmiyor. Mektup Türkçe veya İngilizce olabilir.</td><td><Src k="resmi" /></td></tr>
-            <tr><td><U id="itu" /></td><td>Hoca, bağlantıyla. Form doldurabilir ya da hazır mektubunu yükleyebilir. <b>Her tercih (program) için en az 2 referans</b> isteniyor ve referansı tercih seçerek giriyorsun. Senin yüklemen mümkün değil. Mülakattan önce mektubun yüklendiğini kontrol et; yüklenmemişse mektubu mülakat komisyonuna elden vermen gerekiyor. (Güz 2026-27 ilanı; bahar ilanı henüz yok.)</td><td><Src k="resmi" /></td></tr>
+            <tr><td><U id="itu" /></td><td>Hoca, bağlantıyla. Form doldurabilir ya da hazır mektubunu yükleyebilir. <b>Her tercih (program) için en az 2 referans</b> isteniyor ve referansı tercih seçerek giriyorsun. Senin yüklemen mümkün değil. Mülakattan önce mektubun yüklendiğini kontrol et; yüklenmemişse mektubu mülakat komisyonuna elden vermen gerekiyor. (Bahar 2026-27 başvurusu LEE duyurusuyla 30 Kasım 2026 – 21 Ocak 2027 kesin; belge akışı güz 2026-27 kılavuzundan.)</td><td><Src k="resmi" /></td></tr>
             <tr><td><U id="sabanci" /></td><td>Hoca, başvurunu tamamlayınca gelen bağlantıyla. Mektup son günden sonraki 3 gün içinde yüklenebiliyor. Senin yüklediğin mektup geçersiz.</td><td><Src k="resmi" /></td></tr>
             <tr><td><U id="tobb" /></td><td>Hoca, mektubu doğrudan basvuru@etu.edu.tr adresine e-postayla gönderiyor. Bağlantı yok.</td><td><Src k="resmi" /></td></tr>
-            <tr><td><U id="koc" /></td><td>İki mektup isteniyor. Yöntem GSSE sayfasında yazmıyor. Koç'un uluslararası başvuru SSS'sinin arama özetine göre hoca, sistemden gelen bağlantıyla yüklüyor; e-postayla mektup kabul edilmiyor.</td><td><Src k="ozet" /></td></tr>
+            <tr><td><U id="koc" /></td><td>MS'te 2, doktorada 3 mektup. Koç uluslararası başvuru SSS'sine göre aday başvuruda hakem adı ve e-postasını girer girmez sistemden hakeme yükleme bağlantısı gider; adayın yüklemesi veya e-postayla göndermesi geçersiz.</td><td><Src k="resmi" /></td></tr>
             <tr><td><U id="bilkent" /></td><td>İki mektup isteniyor; nasıl gönderildiği sayfada yok.</td><td><Src k="yok" /></td></tr>
-            <tr><td><U id="boun" />, <U id="hacettepe" /></td><td>Bahar ilanında okunacak; şu an bilinmiyor.</td><td><Src k="yok" /></td></tr>
+            <tr><td><U id="boun" /></td><td>En az 2 referans hakem bağlantısıyla alınır; gönderildikten sonra hakem e-postası değiştirilemez. Bilgisayar Müh. Boğaziçi BM öğrenci ve mezunlarından referans istemez.</td><td><Src k="resmi" /></td></tr>
+            <tr><td><U id="hacettepe" /></td><td>Online ön kayıt belgelerinden ayrı olarak 2 akademik referans mektubu kapalı zarf içinde mülakata giderken elden teslim edilir (2026-27 Güz Başvuru Koşulları PDF'i).</td><td><Src k="resmi" /></td></tr>
             <tr><td><Em id="emai">EMAI</Em>, <Em id="smaccs">SMACCS</Em>, <Em id="ifros">IFROS</Em>, <Em id="ipcv-ai">IPCV ai</Em></td><td>Hoca portala kendisi yüklüyor. IFROS'ta kişisel e-postadan gelen mektup geçersiz. IPCV ai'da mektup yalnız 2. aşamaya geçilirse istenir; eMundus hakeme tek seferlik kilitli link yollar.</td><td><Src k="resmi" /></td></tr>
             <tr><td><Em id="ediss">EDISS</Em></td><td><b>Mektubu sen yüklüyorsun</b>, hocanın iletişim bilgisini de veriyorsun. Yalnızca akademik mektup, imzalı olmalı.</td><td><Src k="resmi" /></td></tr>
             <tr><td><Em id="mir">MIR</Em></td><td>Profesörlerden antetli ve mavi mürekkepli imzalı 2 mektup: adayın kendisi eCandidat'a PDF olarak yükler YA DA hakem başvuru numarasını yazarak doğrudan mir-candidate@univ-tln.fr'ye gönderir (aday not ekler).</td><td><Src k="resmi" /></td></tr>
@@ -115,19 +116,24 @@ export const QA_2026_11_11: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Koç: mektubun hocanın bağlantısıyla yüklendiği yalnızca arama özetinden (uluslararası başvuru SSS'si); sayfa 404 verdi, GSSE sayfası yöntemi yazmıyor.",
-      "Bilkent, Boğaziçi ve Hacettepe'de mektubun nasıl gönderildiği bilinmiyor. Bilkent sayfası yalnızca sayıyı (2) veriyor; Boğaziçi ve Hacettepe bahar ilanı okunmadı.",
-      "İTÜ kuralı güz 2026-27 ilanından; bahar 2026-27 ilan sayfası henüz yok (202720 adresi 404). 'Her tercih için' ifadesinin hocaya tercih başına ayrı bağlantı mı gönderdiği yazmıyor.",
-      "EMECS'te iki elektronik referans mektubunu adayın mı hakemin mi yüklediği program sayfasında belirtilmiyor (MIR ve IMLEX resmi SSS sayfalarından netleşti).",
+      "Bilkent'in referans mektubunun hakeme nasıl gönderildiğine dair adımı MFBE sayfasında yer almıyor (yalnızca 2 referans yazıyor).",
+      "İTÜ'nün bahar 2026-27 penceresi LEE duyurusuyla 30 Kasım 2026 – 21 Ocak 2027 olarak kesinleşti; belge akışı güz 2026-27 kılavuzundan alındı ve 'her tercih için' kuralının hakeme tercih başına ayrı link gönderip göndermediği SİS bahar kılavuzu açılınca teyit edilecek.",
+      "Hacettepe'nin kapalı zarfla 2 referans kuralı güz 2026-27 başvuru koşulları PDF'inden; bahar 2026-27 ilanı henüz yayımlanmadı.",
+      "EMECS'te iki elektronik referans mektubunu adayın mı hakemin mi yüklediği program sayfasında belirtilmiyor (MIR, IMLEX, IPCV ai, Koç ve Boğaziçi resmi sayfalardan netleşti).",
       "Hiçbir sayfada mektubun geçerlilik süresi veya önceki başvurudan aktarılması hakkında kural bulunamadı. 'Güzde aynı metin kullanılabilir' ifadesi genel pratiktir.",
       "Almanya'da isteğe bağlı mektubun 'diğer belgeler' alanında puanlanıp puanlanmadığı programdan programa değişir; tek tek bakılmadı.",
     ],
     sources: [
       { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
-      { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu (Güz 2026-27)", url: "https://www.sis.itu.edu.tr/duyuru_ekler/lisansustu/202710/lu-basvurular/tc-vatandasi.php" },
+      { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/tc-vatandasi.php" },
+      { label: "İTÜ LEE – Bahar 2026-27 Başvuru Tarihleri Duyurusu", url: "https://lee.itu.edu.tr/haber-detay/2026/11/04/y%C3%BCksek-lisans-ve-doktora-ba%C5%9Fvuru-tarihleri" },
+      { label: "Boğaziçi – Lisansüstü Başvuru Belgeleri", url: "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/Basvuru/Lisansustu/BasvuruBelgeleri" },
+      { label: "Boğaziçi – Bilgisayar Mühendisliği Lisansüstü Başvurusu", url: "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/Basvuru/Lisansustu/Bilgisayar_Muhendisligi" },
+      { label: "Hacettepe FBE – 2026-27 Güz Başvuru Koşulları (PDF)", url: "https://fs.hacettepe.edu.tr/fenbilimleri/dosyalar/basvuru_kontenjan_kesinkayit/26-27guzbasvurukosullari25.pdf" },
       { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
       { label: "Bilkent MFBE – Application Requirements", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
       { label: "Koç GSSE – Application Requirements", url: "https://gsse.ku.edu.tr/en/application/application-requirements/" },
+      { label: "Koç International – Graduate Application FAQs", url: "https://international.ku.edu.tr/graduate-programs/application-faqs/" },
       { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027" },
       { label: "EDISS – FAQ", url: "https://www.master-ediss.eu/faq/" },
       { label: "IMLEX – How to apply", url: "https://www.imlex.org/how-to-apply/" },
@@ -287,7 +293,7 @@ export const QA_2026_11_11: QaEntry[] = [
     q: "Bir yakınım bana Amerika'daki hocalara mail atmamı söyledi: mezun olduktan sonra doğrudan girilen (tümleşik) doktora programları varmış. Orada asistan olarak çalışırsan bloke hesap gibi bir şey olmazmış, kalacak yer dahil her şeyini karşılıyorlar, üstüne harçlık da veriyorlarmış. Bunu da düşünüyorum. Master atlasında bununla ilgili hiçbir şey yapmadık herhalde?",
     topic: "Finansman",
     asked: "2026-11-11",
-    checked: "2026-11-11",
+    checked: "2026-11-13",
     short:
       "Yakının büyük ölçüde haklı. ABD'de bilgisayar bilimi doktorasına lisanstan sonra doğrudan giriliyor ve kabul edilen öğrenciye genelde harç muafiyeti, aylık maaş ve sağlık sigortası veriliyor (CMU böyle yazıyor; TCU'da 2026–27 için yıllık 30.000 $). Bloke hesap yok; vize belgesi (I-20) için istenen para kanıtını bölümün asistanlık veya burs mektubu karşılıyor. Kalacak yeri ayrıca vermiyorlar, kirayı maaştan ödüyorsun. Senin için üç engel var: birçok okul son iki yıl için en az 3,0/4 not ortalaması istiyor (UIUC), seninki benim hesabıma göre 2,3–2,6 arası; Güz 2027'nin son günleri çok yakın (CMU 9 Aralık 2026); ABD'de doktora kabulleri 2026 güzünde %15 düştü. Atlasta ABD ve doktora yok; yalnızca YLSY bursu ABD'yi kapsıyor. GNO'n TÜBİTAK 2213-A ve YLSY'ye yetiyor ama ikisi de ALES 75 istiyor.",
     body: () => (
@@ -297,7 +303,7 @@ export const QA_2026_11_11: QaEntry[] = [
           <li><b>Lisanstan doğrudan doktora:</b> ABD'de normal yol bu. CMU: "Doktora programına başvurmak için yüksek lisans gerekmez." <Src k="resmi" /> Yüksek lisans çoğu zaman doktoranın yolunda kendiliğinden alınıyor.</li>
           <li><b>Para:</b> CMU doktora öğrencilerine "harç, ücretler ve aylık maaş" veriyor; kaynak araştırma asistanlığı, dış burslar veya devlet projeleri <Src k="resmi" />. TCU 2026–27'de her doktora öğrencisine harç muafiyeti ve yıllık 30.000 $ veriyor <Src k="resmi" />. Tutar okula ve şehre göre değişir.</li>
           <li><b>"Kalacak yer dahil her şey":</b> tam doğru değil. Okullar yurt veya kira vermiyor; maaşın içinden ödüyorsun. Sağlık sigortası çoğu zaman pakete dahil.</li>
-          <li><b>Bloke hesap:</b> ABD'de yok. Vize için okul sana I-20 belgesi düzenliyor; bunun için ilk yılın masraflarını kanıtlaman gerekiyor. Bölümün asistanlık mektubu bu kanıt yerine geçiyor, ama maaş okulun hesapladığı yaşam maliyetinin altında kalırsa farkı banka dökümüyle göstermen istenebiliyor (Minnesota, Portland State) <Src k="ozet" />.</li>
+          <li><b>Bloke hesap:</b> ABD'de yok. Vize için okul sana I-20 belgesi düzenliyor; bunun için ilk yılın masraflarını kanıtlaman gerekiyor. Bölümün asistanlık mektubu bu kanıt yerine geçiyor, ama maaş okulun hesapladığı yaşam maliyetinin altında kalırsa farkı banka dökümüyle göstermen istenebiliyor (Minnesota, Portland State resmî sayfaları) <Src k="resmi" />.</li>
           <li><b>Asistanlık bir iş:</b> haftada belli saat ders asistanlığı (TA) veya bir hocanın projesinde araştırma (RA) yapıyorsun. Fon çoğu zaman bir hocanın projesinden geliyor; bu yüzden hoca seçimi önemli.</li>
         </ul>
 
@@ -326,7 +332,7 @@ export const QA_2026_11_11: QaEntry[] = [
             <thead><tr><th>Okul</th><th>Son gün</th><th>Başvuru ücreti</th><th>GRE</th><th>Kaynak</th></tr></thead>
             <tbody>
               <tr><td>Carnegie Mellon (SCS)</td><td className="num">Erken 18 Kasım 2026, son 9 Aralık 2026 (15:00 EST)</td><td className="num">100 $ (erken başvuruda 80 $); maddi zorluk muafiyeti var</td><td>Programa göre</td><td><Src k="resmi" /></td></tr>
-              <tr><td>Purdue CS</td><td className="num">1 Aralık (doktora ve YL)</td><td>—</td><td>—</td><td><Src k="ozet" /></td></tr>
+              <tr><td>Purdue CS</td><td className="num">Güz: 1 Aralık · Bahar: 1 Ekim</td><td>—</td><td>—</td><td><Src k="resmi" /></td></tr>
               <tr><td>UIUC Siebel CS</td><td>Okulun tarih sayfasında</td><td className="num">90 $; muafiyet var</td><td>İstenmiyor, önerilir</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
@@ -334,7 +340,7 @@ export const QA_2026_11_11: QaEntry[] = [
         <ul>
           <li><b>Dil:</b> CMU F-1 vizesiyle gelen ve anadili İngilizce olmayan herkesten TOEFL, IELTS veya Duolingo istiyor, muafiyet vermiyor; ABD dışı lisansta puan en fazla 2 yıllık olmalı. UIUC'de TOEFL konuşma puanı 22'nin altındaysa kabul şansı düşük.</li>
           <li><b>Bahar alımı:</b> ABD doktoralarında neredeyse yok; bir sonraki gerçek tur Güz 2028 (başvurular Aralık 2027).</li>
-          <li><b>Fulbright Türkiye:</b> 2027–28 yüksek lisans ve doktora bursunun son günü Nisan 2026'daydı <Src k="ozet" />. Sonraki tur Güz 2028 için.</li>
+          <li><b>Fulbright Türkiye:</b> 2027–28 yüksek lisans ve doktora bursunun son günü <b>10 Nisan 2026</b>'ydı (kapandı; yıllık 60.000 $'a kadar, YL GNO ≥ 3,00 / doktora ≥ 3,50, 3 İngilizce referans, TOEFL iBT ≥ 75 [Home Edition dahil] / IELTS ≥ 6,0 ve J-1 vizesiyle 2 yıl geri dönüş kuralı var) <Src k="resmi" />. Sonraki tur Güz 2028 için.</li>
         </ul>
 
         <h3>Hocalara mail atmak işe yarar mı?</h3>
@@ -347,9 +353,9 @@ export const QA_2026_11_11: QaEntry[] = [
 
         <h3>2026'daki ortam</h3>
         <ul>
-          <li><b>Kabuller düştü:</b> AAU verisine göre 55 büyük araştırma üniversitesinde Güz 2026 doktora kabulleri bir önceki yıla göre %15 azaldı; ikinci yıl üst üste. Bazı üniversiteler bölümlerin yalnızca fonu kesin olan öğrenciyi almasını istiyor, bazıları alımı durdurdu <Src k="ozet" />.</li>
+          <li><b>Kabuller düştü:</b> AAU'nun 55 üye kurumdan derlediği AAUDE verisine göre (7 Temmuz 2026) Güz 2026 doktora kabulleri bir önceki yıla göre genel olarak <b>%15</b> azaldı (ikinci yıl üst üste); yerli başvurular %3 artarken uluslararası doktora başvuruları <b>%21</b> düştü <Src k="resmi" />.</li>
           <li><b>Seyahat kısıtlamaları:</b> 1 Ocak 2026'da genişleyen giriş kısıtlamaları listesinde Türkiye yok (Washington Üniversitesi ISS, Aralık 2025) <Src k="ozet" />.</li>
-          <li><b>Vize randevusu:</b> Ankara ve İstanbul'daki F-1 randevu bekleme süreleri için güncel resmi veri bulamadım.</li>
+          <li><b>Vize randevusu:</b> Ankara ve İstanbul'daki F-1 randevu bekleme süreleri için <code>travel.state.gov</code> Cloudflare doğrulaması arkasında olduğundan güncel resmi veri okunamadı.</li>
         </ul>
 
         <h3>Türk devlet bursuyla yurt dışında doktora</h3>
@@ -375,7 +381,7 @@ export const QA_2026_11_11: QaEntry[] = [
         </div>
         <ul>
           <li>YLSY'nin 2026 çağrısı henüz çıkmadı; 2025 çağrısında başvurular 19–30 Aralık 2025'teydi.</li>
-          <li>ALES'in yoksa: 2026-ALES/3 29 Kasım 2026'da ve başvurusu Ekim'de kapandı (haber sitelerinden). Bir sonraki ALES 2027 takviminde.</li>
+          <li>ALES'in yoksa: ÖSYM 2026 Yılı Sınav Takvimi'ne göre 2026-ALES/3 <b>29 Kasım 2026</b>'da (sonuçlar <b>17 Aralık 2026</b>); başvurusu 7–15 Ekim (geç başvuru 21 Ekim) 2026'da kapandı <Src k="resmi" />. Bir sonraki ALES 2027 takviminde.</li>
           <li>2213-A ve YLSY birlikte kullanılamıyor; YLSY'li öğrenci 2213-A'ya başvuramaz.</li>
         </ul>
 
@@ -413,15 +419,12 @@ export const QA_2026_11_11: QaEntry[] = [
     ),
     unverified: [
       "Son iki yıl not ortalaması (2,30–2,59) benim hesabım; ABD okulları ve WES gibi kuruluşlar farklı hesaplayabilir.",
-      "Purdue CS'nin 1 Aralık son günü: resmi SSS sayfası tarihsiz, yalnızca arama özetinden.",
-      "I-20'de asistanlık mektubunun yeterliliği okul okul değişiyor; Minnesota, Buffalo ve Portland State'in sayfaları yalnızca arama özetinden okundu.",
-      "AAU'nun %15 düşüş verisi: AAU sayfası 403 verdi; Washington Post ve arama özeti üzerinden.",
-      "Seyahat kısıtlaması listesi Aralık 2025 tarihli bir üniversite sayfasından; Kasım 2026 itibarıyla değişmiş olabilir.",
-      "Fulbright Türkiye 2027–28 son günü (Nisan 2026) bir üniversite sunumundan; fulbright.org.tr okunmadı.",
+      "I-20'de asistanlık mektubunun yeterliliği Minnesota ve Portland State resmi sayfalarından doğrulandı; Buffalo sayfası yalnızca arama özetinden okundu.",
+      "Seyahat kısıtlaması listesi Aralık 2025 tarihli Washington Üniversitesi ISS sayfasından; güncel travel.state.gov Cloudflare doğrulaması nedeniyle canlı okunamadı.",
       "Saarbrücken Graduate School'un hazırlık bursu resmi doktora bursu olsa da konsoloslukta sunulacak bireysel hibe belgesinin vize formatı temsilciliğe/okula sorularak netleştirilebilir.",
-      "2026-ALES/3 tarihi (29 Kasım 2026) haber sitelerinden; ÖSYM takvimi okunmadı.",
+      "2026-ALES/3 (29 Kasım 2026, sonuç 17 Aralık 2026) ÖSYM 2026 takviminden doğrulandı; 2027 ALES takvimi henüz açıklanmadı.",
       "Hocalara mail ve 'orta sıradaki okullarda şans daha yüksek' yorumları genel değerlendirme; kaynak yok.",
-      "ABD vize randevusu bekleme süreleri (Ankara, İstanbul) için güncel resmi veri bulunamadı.",
+      "ABD F-1 vize randevusu bekleme süreleri (Ankara, İstanbul) için travel.state.gov sayfası Cloudflare Turnstile/challenge koruması nedeniyle açılamadı.",
     ],
     sources: [
       { label: "CMU School of Computer Science – Graduate Admissions (Güz 2027)", url: "https://www.cs.cmu.edu/education/graduate-admissions" },
@@ -429,9 +432,14 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "UIUC Siebel School – Application process and requirements", url: "https://siebelschool.illinois.edu/admissions/graduate/applications-process-requirements" },
       { label: "TCU – PhD in Computer Science (2026–27 fon)", url: "https://cse.tcu.edu/computer-science/graduate/phd-in-cs.php" },
       { label: "Purdue CS – Application FAQ", url: "https://www.cs.purdue.edu/graduate/admission/faq-application.html" },
-      { label: "University of Minnesota ISSS – Financial documentation policies", url: "https://isss.umn.edu/financial-documentation-policies" },
+      { label: "University of Minnesota ISSS – Financial documentation policies", url: "https://isss.umn.edu/new-students/request-your-i20-ds2019/financial-documentation-policies" },
+      { label: "Portland State University – Financial Document Policy for I-20 Issuance", url: "https://www.pdx.edu/admissions/acceptable-documents" },
+      { label: "AAU – New PhD Admissions Data (7 Temmuz 2026)", url: "https://www.aau.edu/newsroom/new-phd-admissions-data-show-threat-us-stem-workforce" },
       { label: "Washington Post – Top PhD programs' admissions down 15% (6 Temmuz 2026)", url: "https://www.washingtonpost.com/education/2026/07/06/admissions-top-phd-programs-down-15-amid-federal-funding-cuts-uncertainty/" },
       { label: "University of Washington ISS – Expanded U.S. entry restrictions", url: "https://iss.washington.edu/presidential-proclamation-expanding-u-s-entry-restrictions/" },
+      { label: "Fulbright Türkiye – Yüksek Lisans Bursu", url: "https://www.fulbright.org.tr/burs/3/Y%C3%BCksek-Lisans-Bursu" },
+      { label: "Fulbright Türkiye – Doktora Bursu", url: "https://www.fulbright.org.tr/tr/burslarimiz/doktora-bursu" },
+      { label: "ÖSYM – 2026 Yılı Sınav Takvimi (2026-ALES/3)", url: "https://www.osym.gov.tr/TR,33447/2026.html" },
       { label: "TÜBİTAK 2213-A Yurt Dışı Doktora Burs Programı 2026 çağrı duyurusu (PDF)", url: "https://tubitak.gov.tr/sites/default/files/2026-10/2213_A_Programi_cagri_duyurusu_2026.pdf" },
       { label: "ISTA – PhD application and admission", url: "https://phd.pages.ista.ac.at/phd-application-admission/" },
       { label: "ISTA – Funding & Awards (2026 doktora maaşı ve istihdam)", url: "https://phd.pages.ista.ac.at/funding-and-awards/" },
@@ -448,7 +456,7 @@ export const QA_2026_11_11: QaEntry[] = [
     q: "Ailemin bir anda 12.000 euro çıkarıp verebilecek durumu yok. Erasmus Mundus, İtalya bursları, DAAD bursları gibi bir sürü burs bulduk; bunlar çıkmazsa Avrupa'ya başka hangi yollarla gidebilirim?",
     topic: "Finansman",
     asked: "2026-11-11",
-    checked: "2026-11-11",
+    checked: "2026-11-13",
     short:
       "Parayı peşin bulmadan gitmenin yedi yolu var. En güçlüsü babanın Almanya'daki geliri: Almanya için taahhütname (Verpflichtungserklärung), Avusturya için AB'de ikamet eden babanın Avusturya'daki bir noter veya mahkemede imzalayıp onaylatacağı kefalet beyanı (Haftungserklärung; yabancı noter veya konsolosluk onayı § 2 Abs. 1 Z 15 NAG'a uymaz). Bunlar olmazsa: bloke hesabın yerini tutan burslar; İtalya ve Avusturya gibi bloke hesap istemeyen ülkeler (para kilitlenmiyor ama gösterilmesi gerekiyor); GNO'nun yettiği devlet bursları (YLSY, TÜBİTAK 2213-A; ALES 75 şart); Almanya'ya öğrenci değil yazılımcı olarak gitmek (Mavi Kart); Türkiye'de burslu tezli yüksek lisans yapıp maaşlı doktoraya geçmek; bir yıl çalışıp biriktirmek.",
     body: () => (
@@ -497,7 +505,7 @@ export const QA_2026_11_11: QaEntry[] = [
         <ul>
           <li><Link to="/burs/ylsy">YLSY</Link>: GNO 2,50 ve ALES 75. Yüksek lisans ve doktora; Almanya, İtalya, Avusturya ve ABD dahil. Mecburi hizmet okuduğun sürenin iki katı. 2026 çağrısı bekleniyor (2025'te başvurular 19–30 Aralık'taydı).</li>
           <li>TÜBİTAK 2213-A: yalnızca doktora, en fazla 2 yıl destek. Ayrıntılar <Link to="/soru-cevap?s=abd-dogrudan-doktora">ABD'de doğrudan doktora</Link> cevabında.</li>
-          <li>İkisi için de ALES en az 75 lazım. 2026'nın son ALES'i 29 Kasım'da ve başvurusu kapandı; puanın yoksa 2027'nin ilk ALES'ini hedefle.</li>
+          <li>İkisi için de ALES en az 75 lazım. ÖSYM 2026 takvimine göre 2026-ALES/3 29 Kasım'da (sonuçlar 17 Aralık 2026) ve başvurusu Ekim'de kapandı; puanın yoksa 2027'nin ilk ALES'ini hedefle.</li>
         </ul>
 
         <h3>6. Öğrenci olarak değil, yazılımcı olarak gitmek</h3>
@@ -528,7 +536,7 @@ export const QA_2026_11_11: QaEntry[] = [
     ),
     unverified: [
       "Stipendium Hungaricum'un bloke hesap benzeri bir para kanıtı isteyip istemediği atlas kaydında 'bilinmiyor'.",
-      "2026-ALES/3 tarihi haber sitelerinden; 2027 ALES takvimi henüz okunmadı.",
+      "2026-ALES/3 (29 Kasım 2026, sonuç 17 Aralık 2026) ÖSYM 2026 takviminden doğrulandı; 2027 ALES takvimi henüz açıklanmadı.",
     ],
     sources: [
       { label: "OeAD: oturum izni (öğrenci)", url: "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme" },
@@ -546,6 +554,7 @@ export const QA_2026_11_11: QaEntry[] = [
       { label: "Berlin: Verfahrenshinweise VAB 16b.5.1.1c & 18g (31.08.2026, PDF)", url: "https://www.berlin.de/einwanderung/_assets/20191129.pdf" },
       { label: "TUM: Teilzeitstudium (%50 / %66 / %100 modeli)", url: "https://www.tum.de/studium/studienangebot/studiengaenge/teilzeit" },
       { label: "TÜBİTAK 2213-A 2026 çağrı duyurusu (PDF)", url: "https://tubitak.gov.tr/sites/default/files/2026-10/2213_A_Programi_cagri_duyurusu_2026.pdf" },
+      { label: "ÖSYM – 2026 Yılı Sınav Takvimi (2026-ALES/3)", url: "https://www.osym.gov.tr/TR,33447/2026.html" },
     ],
   },
 ];

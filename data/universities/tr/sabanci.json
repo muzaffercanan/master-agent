@@ -53,7 +53,7 @@
       "note": "2026-27 güz: Tezli: erken 6 Nisan (mülakat 13–27 Nisan), normal 15 Haziran (22 Haziran – 6 Temmuz), son 10 Ağustos 2026 (17–24 Ağustos). Tezsiz: erken 22 Haziran, normal 10 Ağustos."
     }
   ],
-  "admissionsSummary": "Tezli: ALES SAY 65 veya GRE Q 153. İngilizce: TOEFL iBT 78, PTE 48, YDS/e-YDS/YÖKDİL 65, e-TEP 50, CAE B, CPE C. Niyet mektubu (1–2 sayfa), CV, 2 referans (tezli programlarda iki öğretim üyesi; bağlantı başvuru tamamlanınca hocaya gider, mektup son günden sonra 3 gün içinde yüklenir). Tezsiz programlarda giriş sınavı istenmez.",
+  "admissionsSummary": "FBE tezli: ALES SAY 65 veya GRE Q 153; TOEFL iBT 80, PTE 69, YDS/e-YDS/YÖKDİL 67, e-TEP 54, CAE B, CPE C (tezsiz: 78 / 48 / 65 / 50). Yazılı sınav ve mülakatlar İngilizce yapılır. Niyet mektubu, CV, 2 öğretim üyesi referansı ('Recommenders' bölümüne girilir; başvuru tamamlanınca giden bağlantıyla son günden sonraki 3 gün içinde hoca yükler, aday yüklemesi geçersiz; İngilizce örnek form var). Tezsizde giriş sınavı istenmez.",
   "fundingSummary": "Kabul komisyonunun kararıyla aylık burs ve/veya ücret muafiyeti. Tezsiz profesyonel programlar ücretli.",
   "scholarships": [
     {
@@ -81,7 +81,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-09-26",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-bilimi-ve-muhendisligi",

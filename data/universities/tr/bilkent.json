@@ -50,7 +50,7 @@
       "note": "2026-27 güz: Normal son başvuru 1 Haziran 2026, geç son başvuru 1 Temmuz 2026. Mülakatlar 1–3 Temmuz ve 20–21 Temmuz."
     }
   ],
-  "admissionsSummary": "YL: ALES SAY ≥55 (yurt dışında yaşayanlar ve yabancılar GRE Q ≥157). TOEFL iBT 87 (yeni ölçekte 4,5), IELTS 6.5 (her bölüm ≥5.5) veya Bilkent PAE C. Niyet mektubu, 2 referans; davet edilirse mülakat. YL için asgari GNO yok. Başvuru STARS üzerinden.",
+  "admissionsSummary": "YL ve YL sonrası doktora: ALES SAY ≥55 (lisanstan doktora ≥80; yurt dışı lisanslı TC vatandaşları ve yabancılar için GRE Q ≥157, ETS kodu 0620). TOEFL iBT 87 (yeni ölçekte 4,5; ETS kodu 0620), IELTS Academic 6.5 (her bölüm ≥5.5) veya Bilkent PAE C; doktorada IELTS/PAE yanında ÜAK ≥55 (YDS/e-YDS/YÖKDİL/e-YÖKDİL) gerekir. Niyet mektubu, 2 referans; davet edilirse mülakat. YL için asgari GNO yok. Başvuru STARS üzerinden.",
   "fundingSummary": "Kabul edilen herkese öğrenim bursu. Nitelikli adaylara araştırma asistanlığı, sağlık sigortası ve kampüs konutu. Aylık tutar sitede yayımlanmıyor.",
   "scholarships": [
     {
@@ -80,7 +80,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-09-26",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -113,7 +113,7 @@
           "min": 55
         },
         "english": {
-          "note": "MFBE başvuru şartları (30 Ekim 2026): TOEFL iBT 87 veya yeni ölçekte 4,5; IELTS Academic 6,5 (her bölüm ≥ 5,5); PAE en az C. TOEFL Home Edition ve 'MyBest' puanı kabul edilmiyor; IELTS One Skill Retake kabul edilmiyor. Geçerlilik 2 yıl. TOEFL kodu 0620; puansız başvurulabilir, resmi puanlar en geç kayıtta verilmeli. Devlet üniversitesi merkezi şartı yalnızca doktora adayları için yazılmış.",
+          "note": "MFBE başvuru şartları (30 Ekim / 13 Kasım 2026): TOEFL iBT 87 veya yeni ölçekte 4,5; IELTS Academic 6,5 (her bölüm ≥ 5,5); PAE en az C. TOEFL Home Edition ve 'MyBest' puanı kabul edilmiyor; IELTS One Skill Retake kabul edilmiyor. Geçerlilik 2 yıl. TOEFL ve GRE ETS kodu 0620 (GRE Home Edition kabul edilmiyor); puansız başvurulabilir, resmi puanlar en geç kayıtta verilmeli. Doktorada TOEFL alacak TC vatandaşları için devlet üniversitesi merkezi şartı (YÖK), IELTS/PAE verenlerde ayrıca ÜAK dil puanı ≥ 55 istenir.",
           "toefl": 87,
           "ielts": 6.5
         },
@@ -239,7 +239,7 @@
   "requirements": {
     "interview": "Bölüm/program davet ederse mülakat (bahar 2026-27 için 25–27 Kasım 2026). Yazılı giriş sınavı yok.",
     "english": {
-      "note": "MFBE başvuru şartları (30 Ekim 2026): TOEFL iBT 87 veya yeni ölçekte 4,5; IELTS Academic 6,5 (her bölüm ≥ 5,5); PAE en az C. TOEFL Home Edition ve 'MyBest' puanı kabul edilmiyor; IELTS One Skill Retake kabul edilmiyor. Geçerlilik 2 yıl. TOEFL kodu 0620; puansız başvurulabilir, resmi puanlar en geç kayıtta verilmeli. Devlet üniversitesi merkezi şartı yalnızca doktora adayları için yazılmış.",
+      "note": "MFBE başvuru şartları (30 Ekim / 13 Kasım 2026): TOEFL iBT 87 veya yeni ölçekte 4,5; IELTS Academic 6,5 (her bölüm ≥ 5,5); PAE en az C. TOEFL Home Edition ve 'MyBest' puanı kabul edilmiyor; IELTS One Skill Retake kabul edilmiyor. Geçerlilik 2 yıl. TOEFL ve GRE ETS kodu 0620 (GRE Home Edition kabul edilmiyor); puansız başvurulabilir, resmi puanlar en geç kayıtta verilmeli. Doktorada TOEFL alacak TC vatandaşları için devlet üniversitesi merkezi şartı (YÖK), IELTS/PAE verenlerde ayrıca ÜAK dil puanı ≥ 55 istenir.",
       "toefl": 87,
       "ielts": 6.5
     },

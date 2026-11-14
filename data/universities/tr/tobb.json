@@ -20,6 +20,20 @@
   },
   "intakes": [
     {
+      "term": "spring",
+      "cycle": "2026-27",
+      "offered": "yes",
+      "rounds": [
+        {
+          "name": "normal",
+          "open": "2026-11-02",
+          "deadline": "2026-11-13"
+        }
+      ],
+      "status": "kesin",
+      "note": "02–13 Kasım 2026 (saat 16.00 kapanış); TOBB ETÜ yabancı dil sınavı 17 Kasım 2026, mülakatlar 25–27 Kasım 2026."
+    },
+    {
       "term": "summer",
       "cycle": "2026-27",
       "offered": "yes",
@@ -48,7 +62,7 @@
       "note": "2026-27 güz: 1–26 Haziran 2026. TOBB ETÜ İngilizce sınavı 30 Haziran, mülakatlar 13–14 Temmuz 2026."
     }
   ],
-  "admissionsSummary": "ALES SAY 60–85 (burs türüne göre; Bilgisayar Müh. tam burs için 80). Dil 60–75 (YDS, e-YDS, YÖKDİL, e-YÖKDİL, TOEFL iBT veya TOBB ETÜ sınavı). Lisans GNO 2.00–2.50. Niyet mektubu, 2 referans (hoca basvuru@etu.edu.tr adresine e-postayla gönderir), 300 TL başvuru ücreti. CS dışı mezunlar bilimsel hazırlık alır.",
+  "admissionsSummary": "ALES SAY 60–85 (burs türüne ve bölüme göre; Bilgisayar Müh. YL tam burs için 80). Dil 60–75 (YDS, e-YDS, YÖKDİL, e-YÖKDİL, TOEFL iBT veya yalnızca YL'de TOBB ETÜ sınavı; PBT/ITP ve IELTS yok). Lisans GNO 2.00–2.50 (doktorada YL GNO 3.00–3.20). Tek PDF yükleme, niyet mektubu, 2 referans (TR/EN form sisteme yüklenebilir veya basvuru@etu.edu.tr adresine gönderilir), 300 TL başvuru ücreti. CS dışı mezunlar bilimsel hazırlık alır.",
   "fundingSummary": "Tam burs: ücret muafiyeti + aylık burs (veya kısmi burs + konut). Özel Başarı bursu (ALES 85, dil 75, GNO 3.00): tam bursun %150'si. Ücretli seçenek: 375.000 TL/yıl (2026-27).",
   "scholarships": [
     {
@@ -70,6 +84,10 @@
   ],
   "links": [
     {
+      "label": "2026-27 Bahar ilanı",
+      "url": "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/duyuru/2026-2027-bahar-donemi-basvuru-duyurusu"
+    },
+    {
       "label": "2026-27 Güz ilanı",
       "url": "https://www.etu.edu.tr/tr/ogrenci-isleri/duyuru/fen-bilimleri-enstitusu-2026-2027-guz-donemi-basvurulari"
     },
@@ -79,7 +97,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-09-26",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -91,13 +109,14 @@
         "phd"
       ],
       "fields": [
-        "core"
+        "core",
+        "sec"
       ],
       "languages": [
         "en",
         "tr"
       ],
-      "notes": "YZ, siber güvenlik, veri bilimi, yazılım, görü alanlarında 50'den fazla lisansüstü ders.",
+      "notes": "YZ, siber güvenlik, veri bilimi, yazılım, görü alanlarında 50'den fazla lisansüstü ders. Not: Bilgi Güvenliği FBE altında ayrı bir anabilim dalı/program değildir; ilgili çalışmalar Bilgisayar Müh. kapsamındadır.",
       "costs": {
         "tuition": {
           "kind": "paid",
@@ -133,47 +152,16 @@
             "ielts"
           ]
         },
-        "note": "Eşikler tam burslu yüksek lisans içindir; ücretli ve proje burslu kontenjanların tabanları notlarda."
+        "note": "Eşikler tam burslu yüksek lisans içindir; ücretli ve proje burslu kontenjanların tabanları notlarda. Doktora: ALES SAY tam/proje 80 (araştırma/%50 85, ücretli 75); dil 75 (ücretli 70); lisans 2,50 / YL GNO 3,20 (ücretli 2,30 / 3,00). Tezsiz için ücretli koşul aranır."
       }
-    },
-    {
-      "id": "bilgi-guvenligi",
-      "name": "Bilgi Güvenliği (Siber Güvenlik)",
-      "degree": "YL",
-      "levels": [
-        "master"
-      ],
-      "fields": [
-        "sec"
-      ],
-      "languages": [
-        "en",
-        "tr"
-      ],
-      "costs": {
-        "tuition": {
-          "kind": "paid",
-          "fee": {
-            "amount": 375000,
-            "currency": "TRY",
-            "per": "year"
-          },
-          "note": "Burslu kabulde ücret muafiyeti + aylık burs (burs türüne göre)."
-        },
-        "applicationFee": {
-          "amount": 300,
-          "currency": "TRY",
-          "per": "once"
-        }
-      },
-      "scholarships": [],
-      "links": []
     },
     {
       "id": "elektrik-elektronik-endustri-biyomedikal-matemat",
       "name": "Elektrik-Elektronik · Endüstri · Biyomedikal · Matematik",
       "degree": "YL · Doktora",
       "levels": [
+        "master-thesis",
+        "master-nonthesis",
         "phd"
       ],
       "fields": [
@@ -186,6 +174,7 @@
         "en",
         "tr"
       ],
+      "notes": "2026-27 Bahar duyurusundaki FBE anabilim dalları (Makine, Mikro ve Nanoteknoloji ve Mimarlık ile toplam 8 anabilim dalı; Tezsizde ücretli koşullar geçerli).",
       "costs": {
         "tuition": {
           "kind": "paid",
@@ -203,10 +192,28 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 60,
+          "note": "Sayısal. YL tabanları: EEE 65–80 (tam/%50 80, araş. 75, proje/ücretli 65); Endüstri 65–75 (burslular 75, ücretli 65); Biyomedikal 65–75 (tam 75, araş./proje/%50 70, ücretli 65); Matematik 60–75 (tam 75, proje/%50 70, ücretli 60). Dr tabanları 70–85."
+        },
+        "gpa": {
+          "min": 2.3,
+          "scale": 4,
+          "note": "Lisans GNO YL'de 2,30–2,50; doktorada lisans 2,30–2,50 ve YL GNO 3,00–3,20 (EEE proje/ücretli dr 2,30/3,00; Endüstri, Biyomedikal ve Matematik ücretli dr 2,30/3,00, burslu dr 2,50/3,20)."
+        },
+        "english": {
+          "yds": 60,
+          "note": "YDS, e-YDS, YÖKDİL, e-YÖKDİL, TOEFL iBT (PBT/ITP yok) veya YL'de TOBB ETÜ sınavı: EEE YL 60–75, Dr 70–75; Endüstri YL 60–75, Dr 65–75; Biyomedikal YL 60–70, Dr 70–75; Matematik YL 60–70, Dr 70.",
+          "notAccepted": [
+            "ielts"
+          ]
+        }
+      }
     }
   ],
   "requirements": {
-    "interview": "Mülakat (güz 2026-27: 13–14 Temmuz 2026). Dil belgesi olmayan YL adayları TOBB ETÜ yabancı dil sınavına girer."
+    "interview": "Mülakat (2026-27 bahar: 25–27 Kasım 2026; 2026-27 güz: 13–14 Temmuz 2026). TOBB ETÜ Dil Sınavı yalnızca YL başvurularında geçerli (doktora programları hariç); TOEFL'ın yalnızca iBT türü kabul edilir."
   }
 }

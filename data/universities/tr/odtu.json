@@ -25,12 +25,12 @@
       "rounds": [
         {
           "name": "normal",
-          "open": "2026-11-24",
-          "deadline": "2026-12-19"
+          "open": "2026-11-23",
+          "deadline": "2026-12-18"
         }
       ],
-      "status": "tahmin",
-      "note": "Son bilinen bahar: 2025-26: 24 Kasım – 19 Aralık 2025. 2026-27 için Kasım sonu–Aralık bekleniyor; bazı programlar (örn. Veri ve Karar Bilimi) baharda kapalı. 10 Kasım 2026'da enstitü sayfalarına bakıldı: 2026-27 bahar ilanı henüz yok. Enformatik Enstitüsü sayfası hâlâ güz 2026-27 afişini gösteriyor."
+      "status": "kesin",
+      "note": "ODTÜ ÖİDB 2026-27 Akademik Takvimi: Bahar lisansüstü başvurusu 23 Kasım – 18 Aralık 2026; sonuç ilanı 22 Ocak 2027, ön kayıt 27–29 Ocak 2027, etkileşimli kayıt 10–12 Şubat 2027, dersler 15 Şubat 2027. Enformatik Ens. ve IAM program duyuruları dönem başında ayrıca ilan edilir."
     },
     {
       "term": "fall",
@@ -52,7 +52,7 @@
       "note": "2026-27 güz: 23 Şubat – 27 Mart 2026. İkinci aşama 6–22 Temmuz 2026 (bazı programlar)."
     }
   ],
-  "admissionsSummary": "Bilgisayar Müh. tezli YL: ALES SAY 80, GNO 2.60, ODTÜ EPE (veya eşdeğeri), 2 referans (hoca sistemden gelen bağlantıyla yükler; bağlantı 48 saat açık, istek son güne kadar yenilenebilir), niyet mektubu. Mülakat yok. Enformatik Enstitüsü programlarının hepsi ALES veya GRE ister. Dil belgeleri 2 yıldan eski olamaz.",
+  "admissionsSummary": "Bilgisayar Müh. tezli YL: ALES SAY 80, GNO 2.60, ODTÜ EPE 65 (TOEFL 79 / PTE 62–70). FBE başvurularında sınav sonuçlarının internet çıktısı veya fotokopisi yüklenir (ETS 0692 başvuruda şart değil); 2 referans hakem bağlantısıyla alınır (bağlantı 48 saat aktif; aynı bölüme YL başvurusunda ref istenmez). BM'de mülakat yok; Enformatik Ens. tüm programlarında mülakat yapılır. IAM eşikleri: EPE ≥ 64,5, ALES 70/75/80. Dil belgeleri 2 yıl geçerli.",
   "fundingSummary": "Devlet üniversitesi: tezli programlarda normal sürede harç yok. Tezsiz programlar ücretli. Araştırma projesi bursiyerlikleri ve TÜBİTAK 2210.",
   "scholarships": [],
   "people": [
@@ -82,7 +82,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-09-26",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -546,7 +546,7 @@
       "languages": [
         "en"
       ],
-      "notes": "Program bazlı yazılı sınav (Bilimsel Hesaplama sınavı Mayıs 2026'da yapıldı).",
+      "notes": "Uygulamalı Matematik Enstitüsü: EPE ≥ 64,5 (TOEFL 79 / PTE 62); ALES SAY ≥ 70 / GRE Q ≥ 153 (YL), 75 / 155 (Dr), 80 / 156 ve GNO ≥ 3.00 (Büt. Dr); ≥ 2 referans; niyet mektubu. Bilimsel Hesaplama yazılı sınavı Mayıs 2026'da yapıldı.",
       "costs": {
         "tuition": {
           "kind": "varies",

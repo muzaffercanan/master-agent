@@ -39,7 +39,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-10-24",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "informatics",
@@ -369,11 +369,11 @@
           "ielts": 6.5,
           "toefl": 88,
           "moiAccepted": true,
-          "note": "FPSO § 36(1): TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 ECTS ya da notlandırılmış İngilizce bitirme tezi de yeterli."
+          "note": "FPSO § 36(1): TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 ECTS ya da notlandırılmış İngilizce bitirme tezi de yeterli. ETS doğrudan gönderse bile belge çevrimiçi forma yüklenmelidir (ETS kodu 7806)."
         },
         "gre": {
           "policy": "no",
-          "note": "GRE (Quant ≥ 157, AW ≥ 3,5; ETS 7806 / Bölüm 5199) yalnızca Bangladeş, Çin, Hindistan, İran ve Pakistan lisansları için zorunlu; Türkiye diplomasıyla gerekmiyor."
+          "note": "GRE (Quant ≥ 157, AW ≥ 3,5; ETS 7806 / Bölüm 5199; GRE at Home da kabul edilir) yalnızca Bangladeş, Çin, Hindistan, İran ve Pakistan lisansları için zorunlu; Türkiye diplomasıyla gerekmiyor. ETS doğrudan gönderse bile sonuç belgesi başvuru formuna yüklenir."
         },
         "interview": "İki aşamalı yetenek değerlendirmesi (Eignungsverfahren): 1. aşamada not, müfredat eşleşmesi ve yazılı belgeler (deneme, niyet mektubu) puanlanır; sınırdaki adaylar 2. aşamada mülakata çağrılır.",
         "documents": [
@@ -471,7 +471,7 @@
           "ielts": 6.5,
           "toefl": 88,
           "moiAccepted": true,
-          "note": "FPSO § 36 Nr. 2: TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 Credits ya da İngilizce yazılmış bitirme tezi de yeterli."
+          "note": "FPSO § 36 Nr. 2: TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 Credits ya da İngilizce yazılmış bitirme tezi de yeterli. ETS doğrudan gönderse bile belge çevrimiçi forma yüklenmelidir (ETS kodu 7806)."
         },
         "interview": "İki aşamalı yetenek değerlendirmesi (Eignungsverfahren): 1. aşamada not, müfredat eşleşmesi ve yazılı belgeler (deneme, niyet mektubu) puanlanır; sınırdaki adaylar 2. aşamada mülakata çağrılır.",
         "documents": [

@@ -53,7 +53,7 @@
       "note": "2026-27 güz: Fen Bilimleri Ens.: 22 Haziran – 3 Temmuz 2026, ikinci başvuru 1–3 Eylül 2026. Bilişim Ens. aynı dönemde."
     }
   ],
-  "admissionsSummary": "Bilgisayar Müh. (İngilizce): bölüm SSS'sine göre GNO ≥2.80 (YL), yazılı sınav (bütün lisans müfredatı) ve sözlü sınav, 2 referans, 500 kelimeyi aşmayan İngilizce niyet mektubu, çalışılacak hocadan kabul mektubu. ALES/GRE/GMAT ile YDS/e-YDS/YÖKDİL/TOEFL kabul edilir. SSS birkaç yıllık; güncel eşikler enstitünün Başvuru Koşulları belgesinde.",
+  "admissionsSummary": "Bilgisayar Müh. (İngilizce): online başvuru (bilsis.hacettepe.edu.tr) sonrası aday başvuru formunu, yüklenen belgeleri ve kapalı zarfta 2 referans mektubunu mülakat/bilim sınavında teslim eder. FBE 2026-27 Güz ölçütleri: Bilgisayar YL GNO ≥2.80, ALES SAY ≥60 (GRE 144 / GMAT 465), YDS/YÖKDİL ≥70 (TOEFL iBT ≥84); doktora GNO ≥3.00 (bütünleşik dr ALES 80 / GRE 161, dil 80 / TOEFL 96); ≤500 kelime İngilizce niyet mektubu, yazılı ve sözlü sınav, çalışılacak hocadan kabul mektubu (bölüm SSS'si). Yönetmelikte İngilizce lisans mezuniyetine dil muafiyeti yok.",
   "fundingSummary": "Tezli programlarda normal sürede harç yok. Tezsiz ve II. öğretim ücretli. ASELSAN Akademi kontenjanı (Bilgisayar Müh. 30) ASELSAN çalışanlarına yönelik.",
   "scholarships": [],
   "people": [
@@ -79,7 +79,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-09-26",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -119,7 +119,7 @@
         "english": {
           "yds": 70,
           "toefl": 84,
-          "note": "FBE 2026-27 güz yabancı dil ölçütleri: yüksek lisans için YDS/KPDS/ÜDS 70, YÖKDİL 70 veya TOEFL iBT 84 (bütünleşik doktora 80 / 96). IELTS tabloda yok. YDS sonuçları 5 yıl geçerli."
+          "note": "FBE 2026-27 güz yabancı dil ölçütleri: yüksek lisans ve doktora için YDS/KPDS/ÜDS 70, YÖKDİL 70 veya TOEFL iBT 84 (bütünleşik doktora 80 / 96). IELTS tabloda yok. İngilizce lisans mezuniyeti için yönetmelikte dil muafiyeti yok. YDS sonuçları 5 yıl geçerli."
         }
       }
     },
@@ -486,6 +486,7 @@
         "en",
         "tr"
       ],
+      "notes": "FBE 2026-27 Güz ölçütleri: Elektrik-Elektronik YL/Dr ALES SAY 70 (GRE 153 / GMAT 500), YL YDS 60 (TOEFL 72); Endüstri Müh. YL 60 (144/465), Dr 70 (153/500).",
       "costs": {
         "tuition": {
           "kind": "varies",

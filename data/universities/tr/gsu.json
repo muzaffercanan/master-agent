@@ -36,8 +36,8 @@
       "note": "İlk başvuru dönemi yaz başında. 2026-27 güz: 2026-27 güzü için ikinci başvuru dönemi 10–21 Ağustos 2026 (ilk dönem daha önce yapıldı)."
     }
   ],
-  "admissionsSummary": "ALES SAY 70 veya GRE Q 153. İngilizce veya Fransızca: YDS/YÖKDİL 70, TOEFL iBT 84 ya da DALF C1. Bilgisayar Müh. dışı mezunlara 2 dönem bilimsel hazırlık (en fazla 5 kişi). Dersler hafta içi 09.00–18.00.",
-  "fundingSummary": "Devlet: normal sürede katkı payı yok.",
+  "admissionsSummary": "ALES SAY 70 veya GRE Q 153. YDS/YÖKDİL (İng./Fr.) 70, TOEFL iBT 84 veya DALF C1 (IELTS yok; hazırlık yok; İngilizce lisans mezununa muafiyet yok; tezli YL ve doktorada başvuruda dil belgesi zorunlu). Türkiye'de TOEFL devlet üniversitesi binasında alınmalı ve belgede sınav yeri/tarihi yer almalı. Bilgisayar Müh. ve Endüstri Müh. YL'de GNO şartı aranmaz (Akıllı Sistemler 2.50); alan dışına 2 dönem bilimsel hazırlık.",
+  "fundingSummary": "Devlet üniversitesi: tezli programlarda normal öğrenim süresince katkı payı veya öğrenim ücreti alınmaz. Üniversiteye ait öğrenci yurdu yok.",
   "scholarships": [],
   "people": [],
   "links": [
@@ -47,7 +47,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-09-26",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -76,7 +76,7 @@
           "min": 70
         },
         "english": {
-          "note": "YDS 70 / TOEFL 84 / DALF C1",
+          "note": "YDS/YÖKDİL 70 / TOEFL iBT 84 / DALF C1 (IELTS yok, İngilizce lisans muafiyeti yok, hazırlık yok; TOEFL devlet üniv. binası + tarih/yer şartı)",
           "yds": 70,
           "toefl": 84
         },

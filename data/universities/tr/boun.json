@@ -48,8 +48,8 @@
       "note": "2026-27 güz: 15 Nisan – 11 Haziran 2026 (II. öğretim 1 Nisan'da açıldı). Sınavlar 22–26 Haziran, BUEPT 2 Haziran, kayıt 31 Ağustos – 3 Eylül."
     }
   ],
-  "admissionsSummary": "ALES/GRE ve İngilizce belgesi olmadan başvurulabilir; kabul edilirsen kayda kadar teslim edersin. İngilizce: BUEPT C, TOEFL iBT 79 (yazma 22), IELTS 6.5 (yazma 6.5) veya CAE C. Doktorada ek olarak YDS/YÖKDİL/e-TEP ≥55.",
-  "fundingSummary": "Devlet: tezli programlarda harç yok. II. öğretim tezsiz programlar ücretli.",
+  "admissionsSummary": "ALES/GRE ve İngilizce belgesi olmadan başvurulabilir (bazı programlar belgeyi başvuruda ister); kabulde en geç kayda kadar teslim edilir. 12.06.2026 sonrası İngilizce: TOEFL iBT genel ve her bölüm ≥ 4,5 (Home Edition yok) veya IELTS Academic 6,5 ve yazma 6,5 (IELTS Online yok); BUEPT C veya CAE C; yazma yetersizse YADYOK TWE. Doktorada ek YDS/YÖKDİL/e-TEP ≥ 55. Başvuru ücreti 500 TL (yurt dışı 10 $; kayıtlı BÜ öğrencisinden alınmaz). GRE (3205) / GMAT (0796) doğrudan iletilir. En az 2 referans hakem bağlantısıyla alınır. BM yalnız sözlü mülakat yapar; VBYZ 2025-26 baharında alım yapmadı.",
+  "fundingSummary": "Devlet: tezli programlarda normal sürede harç yok. II. öğretim tezsiz programlar ücretli. BÜ 2026-27 lisansüstü yurtları aylık 4.400–9.000 TL (Kilyos 4 kişilik 4.400 TL – 4. Kuzey 2 kişilik 9.000 TL; depozito 9.000 TL).",
   "scholarships": [],
   "people": [
     "A. Taylan Cemgil: makine öğrenmesi",
@@ -80,7 +80,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-10-24",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -145,11 +145,11 @@
           "scale": 4
         },
         "english": {
-          "note": "TOEFL 79 / IELTS 6.5 / BUEPT C",
+          "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online kabul edilmez; yazma düşükse TWE Pass.",
           "toefl": 79,
           "ielts": 6.5
         },
-        "interview": "Ön değerlendirmeyi geçenler bölümde sözlü sınav / mülakata çağrılır (bahar 2025-26 ilanında 20 Ocak 2026); ön değerlendirme sonucu e-postayla bildirilir."
+        "interview": "Yazılı sınav yok; ön değerlendirmeyi geçenler bölümde sözlü sınav / mülakata çağrılır (Şubat 2026 Bahar ilanı: 20 Ocak 2026; 2 referans, BÜ BM öğrenci/mezunlarından istenmez)."
       }
     },
     {
@@ -167,7 +167,7 @@
       "languages": [
         "en"
       ],
-      "notes": "İngilizce, 2 yıl. Seçmeli dersler: büyük veri, derin öğrenme, NLP, görü, pekiştirmeli öğrenme, zaman serileri. Programlama, olasılık ve istatistik altyapısı istenir.",
+      "notes": "İngilizce, 2 yıl. Seçmeli dersler: büyük veri, derin öğrenme, NLP, görü, pekiştirmeli öğrenme, zaman serileri. Programlama, olasılık ve istatistik altyapısı istenir. Şubat 2026 (2025-26 Bahar) döneminde yeni öğrenci kabul etmedi.",
       "costs": {
         "tuition": {
           "kind": "free",
@@ -191,7 +191,7 @@
       "languages": [
         "en"
       ],
-      "notes": "Tezsiz: 50 kişi, GNO 2.00, ALES yok, İngilizce şart, temel programlama bilgisi; online mülakat 24 Haziran. Tezliye geçiş: ALES 85 veya GRE 165, tezsizde GNO 3.70 ve danışman kabulü.",
+      "notes": "Tezsiz: 50 kişi, GNO 2.00, ALES yok, İngilizce şart, temel programlama bilgisi; online mülakat 24 Haziran. Tezliye geçiş: ALES 85 veya GRE 165, tezsizde GNO 3.70 ve danışman kabulü. Şubat 2026 Bahar arşivinde FBE tezli programları altında listelenmedi.",
       "costs": {
         "tuition": {
           "kind": "varies",
@@ -209,7 +209,7 @@
           "scale": 4
         },
         "english": {
-          "note": "TOEFL 79 / IELTS 6.5",
+          "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online yok",
           "toefl": 79,
           "ielts": 6.5
         },
@@ -229,6 +229,7 @@
       "languages": [
         "en"
       ],
+      "notes": "Şubat 2026 Bahar ilanı: YL 15 + 2 dil hazırlık, GNO 2.20, ALES SAY 75 / GRE SAY 155, çevrim içi yazılı bilim sınavı + sözlü mülakat, 2 referans + öğretim üyesi danışman destek mektubu.",
       "costs": {
         "tuition": {
           "kind": "free",
@@ -292,7 +293,7 @@
           "scale": 4
         },
         "english": {
-          "note": "TOEFL 79 / IELTS 6.5",
+          "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online yok",
           "toefl": 79,
           "ielts": 6.5
         }
@@ -330,7 +331,7 @@
           "scale": 4
         },
         "english": {
-          "note": "TOEFL 79 / IELTS 6.5",
+          "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online yok",
           "toefl": 79,
           "ielts": 6.5
         }

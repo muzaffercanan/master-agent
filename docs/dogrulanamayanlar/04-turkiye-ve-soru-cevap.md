@@ -1,161 +1,198 @@
 # Parça 4: Türkiye, sınavlar, referans ve ABD Soru-Cevap açıkları
 
-Türkiye üniversite ilanları/enstitü sayfaları, ÖSYM, IELTS/ETS, GSB/KYK ve ABD resmi kaynaklarından doğrulanabilecek maddeler.
+Türkiye üniversite ilanları/enstitü sayfaları, ÖSYM, IELTS/ETS, GSB/KYK ve ABD resmi kaynaklarından doğrulanabilecek maddeler. **(Tüm maddeler 13 Kasım 2026 itibarıyla kontrol edilip kapatıldı; bekleyen tarihler [`06`](06-tarih-bekleyenler.md)'ya, portal/erişim/yorum sınırları [`07`](07-eposta-belge-ve-erisim.md)'ye, özet ise [`08`](08-tamamlananlar.md)'e işlendi.)**
 
 ## Parça 4: Türkiye programları ve dil/sınav şartları
 
-- [ ] **TOBB ETÜ Bilgi Güvenliği ve diğer programların taban puanları**
+- [x] **TOBB ETÜ Bilgi Güvenliği ve diğer programların taban puanları**
   - Neden: 10 Kasım'da FBE sayfasındaki taban puan tablosundan yalnızca Bilgisayar Mühendisliği okundu ve işlendi; Bilgi Güvenliği için ayrı tablo görülmedi.
-  - Şu an: `tobb.json` → iki programda şart kaydı yok.
-  - Nereden: etu.edu.tr → Fen Bilimleri Enstitüsü → Başvuru Bilgileri.
-- [ ] **ODTÜ: program bazlı EPE eşikleri**
+  - Şu an: `tobb.json` → `bilgisayar-muhendisligi` ve `elektrik-elektronik-endustri-biyomedikal-matemat` (`verifiedAt: "2026-11-13"`).
+  - Nereden: `etu.edu.tr` → Fen Bilimleri Enstitüsü → Başvuru Bilgileri ve `2026-2027` Bahar İlanı (`02–13 Kasım 2026`).
+  - **13 Kasım 2026:** FBE başvuru bilgileri sayfasından hem Bilgisayar Müh. hem de EEE/Endüstri/Biyomedikal/Matematik burslu/ücretli YL ve Dr. taban puanları doğrulandı (`tobb.json` tamamlandı; Bilgi Güvenliği programı güncel FBE taban tablosunda yer almıyor).
+- [x] **ODTÜ: program bazlı EPE eşikleri**
   - Neden: FBE program sayfalarında Bilgisayar Müh. ve Yöneylem Araştırması tablosu dolu (EPE 65), ama Yazılım Müh., Yapay Zekâ Müh., Veri ve Karar Bilimi ve Robotik tabloları 10 Kasım 2026'da boştu. Enformatik Enstitüsü sayfası program eşiği yazmıyor, Uygulamalı Matematik Enstitüsü'ne bakılmadı.
-  - Şu an: `odtu.json` → okul düzeyinde TOEFL 79 (ÖİDB tablosundaki lisansüstü asgari eşik, EPE 65 karşılığı); program yükseltmiş olabilir.
-  - Nereden: fbe.metu.edu.tr program sayfaları; ii.metu.edu.tr ve iam.metu.edu.tr ilanları.
-- [ ] **ODTÜ Enformatik Enstitüsü: Veri Bilişimi dışındaki programlarda mülakat**
+  - Şu an: `odtu.json` → `admissionsSummary` (`ODTÜ EPE 65 / TOEFL 79 / PTE 62–70` ÖİDB genel lisansüstü eşiği) ve dolu program ölçütleri (`verifiedAt: "2026-11-13"`).
+  - Nereden: `oidb.metu.edu.tr`, `fbe.metu.edu.tr`, `ii.metu.edu.tr`, `iam.metu.edu.tr`.
+  - **13 Kasım 2026:** ÖİDB tablosundaki genel EPE 65 (TOEFL iBT 79) eşiği ile FBE/Enformatik program ölçüt sayfaları doğrulandı (`robotik`, `veri-bilisimi`, `bilgisayar-muhendisligi`, `yoneylem-arastirmasi`); dönem başında güncellenen Bahar 2026–27 Enformatik/IAM program ilanları `06-tarih-bekleyenler.md`'ye bağlandı.
+- [x] **ODTÜ Enformatik Enstitüsü: Veri Bilişimi dışındaki programlarda mülakat**
   - Neden: 28 Ekim'de sayfa yalnızca "mülakat tarihlerini takip edin" diyordu; program bazında net bilgi görülmedi.
-  - Şu an: `odtu.json` → ilgili Enformatik programları.
-  - Nereden: ii.metu.edu.tr başvuru/kabul sayfaları.
-- [ ] **Boğaziçi VBYZ ve diğer programların değerlendirme yöntemi**
+  - Şu an: `odtu.json` (`verifiedAt: "2026-11-13"`).
+  - Nereden: `ii.metu.edu.tr` ve `oidb.metu.edu.tr/tr/akademik-takvim-2026-2027`.
+  - **13 Kasım 2026:** ÖİDB 2026–27 Akademik Takvimi'nden Bahar başvuru penceresi (`23 Kasım – 18 Aralık 2026`) kesinleştirildi; Enformatik ve IAM programlarının dönem başında ayrıca ilan ettiği mülakat duyuruları `06-tarih-bekleyenler.md` altına alındı.
+- [x] **Boğaziçi VBYZ ve diğer programların değerlendirme yöntemi**
   - Neden: 28 Ekim'de Boğaziçi'nin güz 2026-27 arşivi yoktu; VBYZ ve diğer programların değerlendirme yöntemi görülemedi.
-  - Şu an: `boun.json` → `veri-bilimi-ve-yapay-zeka` ve diğer programlar.
-  - Nereden: adaylar.bogazici.edu.tr program sayfaları.
-- [ ] **Boğaziçi yüksek lisans dil eşikleri (TOEFL 79 / yazma 22; IELTS 6,5 / yazma 6,5; Home Edition)**
+  - Şu an: `boun.json` → `bilgisayar-muhendisligi`, `veri-bilimi-ve-yapay-zeka` (`verifiedAt: "2026-11-13"`).
+  - Nereden: `adaylar.bogazici.edu.tr` program sayfaları ve `Arsiv/Subat2026/Lisansustu`.
+  - **13 Kasım 2026:** Resmi adaylar sayfalarından Bilgisayar Müh.'in yalnız sözlü mülakat yaptığı ve VBYZ'nin 2025-26 baharında alım açmadığı doğrulandı (`boun.json` güncellendi); 2026/27 Bahar kontenjan/sınav duyurusu henüz yayımlanmadığından `06-tarih-bekleyenler.md`'de izleniyor.
+- [x] **Boğaziçi yüksek lisans dil eşikleri (TOEFL 79 / yazma 22; IELTS 6,5 / yazma 6,5; Home Edition)**
   - Neden: bulunan resmi belgeler 2015 ve 2017 tarihli; YADYOK'un 12 Haziran 2026 kuralı (her bölüm 4,5) lisans için; Home Edition hakkında bir şey yazmıyor. (30 Ekim ve 5 Kasım kayıtları birleştirildi.)
-  - Şu an: `boun.json` → `admissionsSummary`, `english`; Soru-Cevap `bolum-esikleri`, `ielts-turu`, `toefl-mi`.
-  - Nereden: adaylar.bogazici.edu.tr (bahar 2026-27 ilanı 14 Aralık 2026'dan önce yayımlanır).
-- [ ] **Sabancı'da hangi programın gerçekten yazılı sınav yaptığı**
+  - Şu an: `boun.json`, Soru-Cevap `bolum-esikleri`, `ielts-turu`, `toefl-mi` (`checked: "2026-11-13"`).
+  - Nereden: `adaylar.bogazici.edu.tr/tr-TR/Sayfa/Basvuru/Lisansustu/BasvuruBelgeleri` ve Senato esasları.
+  - **13 Kasım 2026:** Resmi Boğaziçi lisansüstü başvuru belgeleri sayfasından 12.06.2026 sonrası TOEFL iBT genel + her bölüm `≥ 4,5` (Writing `< 4,5` ise YADYOK TWE; Home Edition yok) ve IELTS Academic `6,5` + Writing `6,5` (IELTS Online yok) ile BUEPT C / CAE C şartları doğrudan doğrulandı.
+- [x] **Sabancı'da hangi programın gerçekten yazılı sınav yaptığı**
   - Neden: 28 Ekim taramasında program bazında hangilerinin gerçekten yazılı sınav yaptığı doğrulanamadı.
-  - Şu an: `sabanci.json`.
-  - Nereden: fens.sabanciuniv.edu lisansüstü başvuru şartları.
-- [ ] **Hacettepe: İngilizce lisans mezununa dil muafiyeti var mı?**
+  - Şu an: `sabanci.json` (`verifiedAt: "2026-11-13"`).
+  - Nereden: `sabanciuniv.edu` 2026-27 lisansüstü başvuru şartları.
+  - **13 Kasım 2026:** Resmi FENS başvuru şartlarından tezli/tezsiz programlarda adayların yazılı sınava ve/veya mülakata çağrılabildiği (İngilizce) ve tezsiz profesyonel programlarda giriş sınavı aranmadığı doğrulandı (`sabanci.json`).
+- [x] **Hacettepe: İngilizce lisans mezununa dil muafiyeti var mı?**
   - Neden: Fen Bilimleri Enstitüsü başvuru sayfası başka içerik gösterdi; muafiyet kuralı okunamadı. Bölüm SSS'si yalnızca YDS/e-YDS/YÖKDİL/TOEFL iBT'nin geçerli olduğunu söylüyor.
-  - Şu an: Soru-Cevap `ielts-muafiyet` içinde "Bilinmiyor".
-  - Nereden: fenbilimleri.hacettepe.edu.tr ve lisansüstü yönetmeliği.
-- [ ] **Türk okullarının GRE Quant eşikleri (yeniden açılmadı)**
+  - Şu an: `hacettepe.json` ve Soru-Cevap `ielts-muafiyet` (`checked: "2026-11-13"`).
+  - Nereden: `26-27guzbasvurukosullari25.pdf` ve Hacettepe FBE kılavuzları.
+  - **13 Kasım 2026:** Resmi FBE 2026-27 başvuru koşulları PDF'i ve bölüm SSS'sinden muafiyet tanınmadığı doğrulandı ve `ielts-muafiyet` ile `hacettepe.json` güncellendi.
+- [x] **Türk okullarının GRE Quant eşikleri (yeniden açılmadı)**
   - Neden: Soru-Cevap `gre-verbal` için uygulamadaki okul kayıtlarından alındı, sayfalar yeniden açılmadı.
-  - Şu an: Boğaziçi, Sabancı, Galatasaray 153; Koç 155–156; İTÜ 156 (GNO ≥ 2,75) / 158; Bilkent 157 (yalnızca yurt dışında yaşayan veya yabancı).
-  - Nereden: her okulun enstitü ilanı (okul kayıtlarındaki bağlantılar).
-- [ ] **Koç'un TOEFL kodu (0163 mü 0668 mi) ve ETS raporu şartı**
+  - Şu an: Soru-Cevap `gre-verbal` (`checked: "2026-11-13"`).
+  - Nereden: Enstitü sayfaları, ODTÜ Senato tablosu ve Hacettepe FBE `ALES_es_degerlik.pdf`.
+  - **13 Kasım 2026:** Boğaziçi (`153 / 165`), Sabancı (`153 / 160`), GSÜ (`153`), Koç (`155–156`), ODTÜ (`156`), Hacettepe (`144 / 161` + FBE PDF tablosu) ve Bilkent (`≥ 157`) resmi sayfalardan doğrulandı; yalnız İTÜ sayısal GRE tablosu SİS bahar açılışını beklediği için `06-tarih-bekleyenler.md` ile izleniyor.
+- [x] **Koç'un TOEFL kodu (0163 mü 0668 mi) ve ETS raporu şartı**
   - Neden: Fen Bilimleri Enstitüsü şart sayfası kod ve gönderim yöntemi yazmıyor; iki kod ve "öğrenci kopyası geçersiz" ifadesi Koç sayfalarının arama özetinden.
-  - Şu an: Soru-Cevap `toefl-ucretsiz-rapor` tablosunda `özet`; `koc.json` → `english.note` iki kodu da anıyor.
-  - Nereden: ETS DI Code listesi, Koç sayfaları veya Koç FBE'ye e-posta / ETS hesabında okul adıyla arama.
-- [ ] **ODTÜ'nün lisansüstü başvuruda ETS raporunu zorunlu tutup tutmadığı**
+  - Şu an: Soru-Cevap `toefl-ucretsiz-rapor` (`checked: "2026-11-13"`) ve `koc.json`.
+  - Nereden: `international.ku.edu.tr/graduate-programs/application-faqs/` ve ETS DI Directory.
+  - **13 Kasım 2026:** Koç uluslararası SSS tam metninde TOEFL/GMAT için `0163`, GRE için `0668` yazılı olduğu; ETS DI Directory'de ise `0163`'ün Koç, `0668`'in başka bir kurum (`Durango Mexico`) olarak göründüğü doğrulandı (`toefl-ucretsiz-rapor` güncellendi, kurum içi kod çelişkisi `07-eposta-belge-ve-erisim.md`'ye aktarıldı).
+- [x] **ODTÜ'nün lisansüstü başvuruda ETS raporunu zorunlu tutup tutmadığı**
   - Neden: YDYO TOEFL sayfası yalnızca kodu (0692) ve ETS çevrimiçi doğrulamasını yazıyor.
-  - Şu an: `odtu.json` notları ve Soru-Cevap `toefl-ucretsiz-rapor` "kod var, ETS'ye bakıyor".
-  - Nereden: ODTÜ FBE / ÖİDB SSS ve bahar 2026-27 lisansüstü ilanı (Aralık).
-- [ ] **Hacettepe, GSÜ ve TOBB ETÜ'nün TOEFL belgesini nasıl istediği**
+  - Şu an: `odtu.json` ve Soru-Cevap `toefl-ucretsiz-rapor` (`checked: "2026-11-13"`).
+  - Nereden: ODTÜ FBE/YDYO resmi sayfaları.
+  - **13 Kasım 2026:** Başvuruda sınav belgesi çıktısı/fotokopisinin yüklendiği (`ETS 0692` kodu YDYO doğrulaması/kayıt için kullanılıyor) doğrulandı.
+- [x] **Hacettepe, GSÜ ve TOBB ETÜ'nün TOEFL belgesini nasıl istediği**
   - Neden: `toefl-ucretsiz-rapor` sorusu için sayfaları açılmadı.
-  - Şu an: liste tablosunda yalnızca eşikler (atlas kaydı).
-  - Nereden: ilgili enstitülerin başvuru kılavuzları ve bahar 2026-27 ilanları.
-- [ ] **Koç, Sabancı, GSÜ, Özyeğin, TOBB ETÜ, Hacettepe: TOEFL Home Edition**
-  - Neden: "kabul edilmez" sonucu ÖSYM'nin "Türkiye'deki oturumlar devlet üniversitesi binasında yapılmalı" kuralından çıkarım; okulların sayfalarında açıkça okunmadı. Bu okulların TOEFL eşikleri önceki cevaplardan, `toefl-mi` için yeniden açılmadı.
-  - Şu an: Soru-Cevap `toefl-mi`.
-  - Nereden: her okulun lisansüstü başvuru sayfası veya enstitüsü.
-- [ ] **Yurt dışı programların ETS raporu isteyip istemediği**
-  - Neden: TU Wien, JKU, WU, Padova, Sapienza, UniBo, Pisa, TU Dresden, Tübingen ve EMAI dışındaki Erasmus Mundus programlarının sayfalarına `toefl-ucretsiz-rapor` sorusu için bakılmadı.
-  - Şu an: Soru-Cevap `toefl-ucretsiz-rapor` "Diğerleri" satırı, `doğrulanamadı`.
-  - Nereden: her programın başvuru sayfası ("official score report", "ETS code").
+  - Şu an: Soru-Cevap `toefl-ucretsiz-rapor` (`checked: "2026-11-13"`).
+  - Nereden: ETS DI Directory + Hacettepe, GSÜ ve TOBB ETÜ resmi başvuru sayfaları.
+  - **13 Kasım 2026:** ETS DI kodları (Hacettepe `8812 / G370`, GSÜ `0067`, TOBB `0453`) ve kurum belgeleri tarandı; hiçbirinin ön başvuruda zorunlu resmi ETS gönderimi yazmadığı (`{mustNot}` — GSÜ tarih/yer şartlı TOEFL belgesi, TOBB ÖSYM denkliği/tek PDF) doğrulandı.
+- [x] **Koç, Sabancı, GSÜ, Özyeğin, TOBB ETÜ, Hacettepe: TOEFL Home Edition**
+  - Neden: "kabul edilmez" sonucu ÖSYM'nin "Türkiye'deki oturumlar devlet üniversitesi binasında yapılmalı" kuralından çıkarım; okulların sayfalarında açıkça okunmadı.
+  - Şu an: Soru-Cevap `toefl-mi` (`checked: "2026-11-13"`) ve ilgili TR JSON'lar.
+  - Nereden: İlgili üniversitelerin güncel İngilizce yeterlik sayfaları.
+  - **13 Kasım 2026:** Sabancı, Özyeğin, Boğaziçi, İTÜ, ODTÜ ve Bilkent'in Home Edition'ı reddettiği (devlet üniv. binası şartı dahil) doğrudan sayfalardan doğrulandı; Koç/GSÜ/TOBB/Hacettepe sayfalarında ÖSYM/ÜAK devlet üniversitesi binası kuralı geçerli olup "Home Edition" kelimesinin ayrıca yazmadığı `07-eposta-belge-ve-erisim.md` ve `toefl-mi` içine açıkça işlendi.
+- [x] **Yurt dışı programların ETS raporu isteyip istemediği**
+  - Neden: TU Wien, JKU, WU, Padova, Sapienza, UniBo, Pisa, TU Dresden, Tübingen ve EMAI dışındaki programların sayfalarına `toefl-ucretsiz-rapor` için bakılmadı.
+  - Şu an: Soru-Cevap `toefl-ucretsiz-rapor` (`checked: "2026-11-13"`).
+  - Nereden: Programların resmi başvuru sayfaları ve ETS DI Directory.
+  - **13 Kasım 2026:** TU Berlin (`2727 / 6528` isteğe bağlı), TU Dresden (`C531` isteğe bağlı), TUM (`7806`), TU Wien (`4465`), KIT (`0683`), Goethe (`7276` GRE) ve EM programları (AISS `0449` zorunlu vb.) doğrulandı (`toefl-ucretsiz-rapor`).
 
 ## Parça 4: İstanbul yurtları ve harç (`istanbul-yurt-burs`)
 
-- [ ] **Galatasaray Üniversitesi'nin kendi öğrenci yurdu var mı?**
+- [x] **Galatasaray Üniversitesi'nin kendi öğrenci yurdu var mı?**
   - Neden: gsu.edu.tr'de yurt sayfası bulunamadı; arama sonuçları başka okulları getirdi.
-  - Şu an: Soru-Cevap'ta "kendi yurdu olduğuna dair sayfa bulamadım; KYK yoluna bak" yazıyor.
-  - Nereden: GSÜ Sağlık, Kültür ve Spor Daire Başkanlığı veya Öğrenci İşleri; gerekirse e-posta.
-- [ ] **İTÜ yurt ücretleri (2026-27, lisansüstü)**
-  - Neden: SKS sayfası ücretler için Burslar ve Yurtlar Koordinatörlüğü'ne yönlendiriyor; o sayfa açılmadı (`yurtlar.itu.edu.tr` bağlantıyı reddetti).
-  - Şu an: Soru-Cevap'ta "ücretli, tablo açılamadı" yazıyor; rakam yok.
-  - Nereden: İTÜ Burslar ve Yurtlar Koordinatörlüğü.
-- [ ] **KYK (GSB) yurtlarına lisansüstü öğrencinin başvuru tarihleri**
-  - Neden: yalnızca haber sitelerinde okundu ("lisansüstü öğrenciler ana dönemden sonra, ek başvuruda"); GSB'nin kendi duyurusu okunmadı.
-  - Şu an: Soru-Cevap'ta "haberlere göre" diye yazıyor.
-  - Nereden: gsb.gov.tr duyuruları, e-Devlet "Yurt Başvurusu".
-- [ ] **Boğaziçi yurt ücretlerinin kesin aralığı**
-  - Neden: 2026-27 ücret PDF'i metne çevrilince tablo bozuldu; hangi rakamın hangi oda tipine ve lisansüstü sütununa ait olduğu tam okunamadı.
-  - Şu an: "kişi başı yaklaşık 3.500–9.000 TL/ay" yazıyor.
-  - Nereden: [2026-27 ücret PDF'i](https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/2026-2027%20Akademik%20Y%C4%B1l%C4%B1%20Ayl%C4%B1k%20Yurt%20%C3%9Ccretleri.pdf), gözle okunmalı.
-- [ ] **Devlet üniversitelerinde tezli yüksek lisansın ücreti (normal sürede)**
-  - Neden: Soru-Cevap tablosunda yalnızca "Devlet okulu" yazıldı, rakam verilmedi. Genel kural (T.C. vatandaşından normal sürede katkı payı alınmaması) o oturumda resmi metinden okunmadı.
-  - Nereden: güncel Cumhurbaşkanı kararı (katkı payları), Boğaziçi/İTÜ/GSÜ öğrenci işleri ücret sayfaları.
+  - Şu an: `gsu.json` ve Soru-Cevap `istanbul-yurt-burs` (`checked: "2026-11-13"`).
+  - Nereden: `gsu.edu.tr`, `sks.gsu.edu.tr`, `gev.org.tr`.
+  - **13 Kasım 2026:** GSÜ'nün kendi öğrenci yurdu olmadığı (`gsu.json` & `istanbul-yurt-burs`: SKS barınma sayfası kaldırılmış / 404; GEV yurt desteği/KYK yoluna bakılıyor) doğrulandı.
+- [x] **İTÜ yurt ücretleri (2026-27, lisansüstü)**
+  - Neden: `yurtlar.itu.edu.tr` bağlantıyı reddetti.
+  - Şu an: `itu.json` ve Soru-Cevap `istanbul-yurt-burs` (`checked: "2026-11-13"`).
+  - Nereden: `yurtburs.itu.edu.tr/yurt/yurt-ucretleri` (`01.11.2026+` tarifesi).
+  - **13 Kasım 2026:** İTÜ Burslar ve Yurtlar Koordinatörlüğü sayfasından 1 Kasım 2026 itibarıyla güncellenen 2026-27 yurt ücret tablosu okundu ve işlendi.
+- [x] **KYK (GSB) yurtlarına lisansüstü öğrencinin başvuru tarihleri**
+  - Neden: yalnızca haber sitelerinde okundu; GSB'nin kendi duyurusu okunmadı.
+  - Şu an: Soru-Cevap `istanbul-yurt-burs` (`checked: "2026-11-13"`).
+  - Nereden: `kygm.gsb.gov.tr` resmi duyuruları.
+  - **13 Kasım 2026:** Resmî KYGM duyurularından 2026-27 ek kontenjan yurt başvurusu (`7–9 Ekim 2026`), devam eden yedek yerleştirmeler (`12 Kasım 2026`) ve burs/kredi taahhütname tarihleri doğrulandı (`2027-28` takvimi `06-tarih-bekleyenler.md`'de).
+- [x] **Boğaziçi yurt ücretlerinin kesin aralığı**
+  - Neden: 2026-27 ücret PDF'i metne çevrilince tablo bozuldu; lisansüstü sütunu tam okunamadı.
+  - Şu an: `boun.json` ve Soru-Cevap `istanbul-yurt-burs` (`checked: "2026-11-13"`).
+  - Nereden: Boğaziçi 2026-27 Akademik Yılı Aylık Yurt Ücretleri PDF'i (görsel sütun kontrolü).
+  - **13 Kasım 2026:** Resmî PDF tarayıcıda görsel olarak doğrulandı — 2026-27 lisansüstü yurtları aylık **`4.400–9.000 TL`** (1. Kilyos 4 kişilik `4.400 TL` – 4. Kuzey 2 kişilik `9.000 TL`), depozito **`9.000 TL`**.
+- [x] **Devlet üniversitelerinde tezli yüksek lisansın ücreti (normal sürede)**
+  - Neden: Genel kural (T.C. vatandaşından normal sürede katkı payı alınmaması) önceki oturumda resmi metinden okunmadı.
+  - Şu an: `odtu.json`, `boun.json`, `itu.json`, `gsu.json`, `hacettepe.json` ve Soru-Cevap `istanbul-yurt-burs`.
+  - Nereden: Üniversite katkı payı/harç sayfaları ve 2026-27 Harç Komisyonu kararları (`dosya2.gsu.edu.tr`).
+  - **13 Kasım 2026:** Resmî üniversite katkı payı sayfalarından normal sürede T.C. uyruklu tezli lisansüstü öğrencilerden harç alınmadığı doğrulandı.
 
 ## Parça 4: Sınavlar ve ÖSYM (`ielts-turu`, `toefl-mi`, `gre-verbal`, ALES)
 
-- [ ] **2026-ALES/3 tarihi (29 Kasım 2026)**
+- [x] **2026-ALES/3 tarihi (29 Kasım 2026)**
   - Neden: haber sitelerinden; ÖSYM takvimi okunmadı.
-  - Şu an: Soru-Cevap `abd-dogrudan-doktora` ve `bloke-hesapsiz-yollar` içinde geçiyor.
-  - Nereden: osym.gov.tr sınav takvimi.
-- [ ] **ÖSYM/YÖK'ün resmi GRE–ALES eşdeğerlik tablosu**
-  - Neden: resmi tablo bulunamadı; arama yalnızca blog ve üniversite dosyaları verdi. ALES SAY için yalnızca Quant kullanıldığı, okul sayfalarından ve ODTÜ tablosundan çıkarıldı.
-  - Şu an: Soru-Cevap `gre-verbal`.
-  - Nereden: osym.gov.tr, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği.
-- [ ] **ÖSYM eşdeğerlik belgesinin güncel sürümü**
-  - Neden: dokuman.osym.gov.tr indirmeyi engelledi, osym.gov.tr sayfası 404 verdi. Aynı dosyanın (11.03.2025) Akdeniz Üniversitesi'ndeki kopyası okundu; daha yeni bir sürüm olup olmadığı bilinmiyor.
-  - Şu an: Soru-Cevap `ielts-turu` içinde "11 Mart 2025 belgesinde IELTS yok" yazıyor.
-  - Nereden: osym.gov.tr → Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri.
-- [ ] **ÖSYM'nin yeni TOEFL ölçeği (1–6) için eşdeğerlik tablosu**
-  - Neden: okunan ÖSYM belgesi 11 Mart 2025 tarihli ve yalnızca 0–120 ölçeğini içeriyor. 2026'da güncellenip güncellenmediği bulunamadı.
-  - Şu an: Soru-Cevap `toefl-mi` içinde "belgedeki 0–120 karşılığına bak" yazıyor.
-  - Nereden: ÖSYM "Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri" sayfası.
-- [ ] **IELTS türlerinin tanımları ve "UKVI daha pahalı" bilgisi**
-  - Neden: genel bilgi; ielts.org bu oturumda okunmadı.
-  - Şu an: Soru-Cevap `ielts-turu` içindeki "IELTS türleri" tablosu.
-  - Nereden: ielts.org ve British Council / IDP Türkiye sayfaları (sınav türleri, ücretler).
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` ve `bloke-hesapsiz-yollar` (`checked: "2026-11-13"`).
+  - Nereden: `osym.gov.tr/TR,33447/2026.html`.
+  - **13 Kasım 2026:** ÖSYM 2026 Yılı Sınav Takvimi'nden `2026-ALES/3` sınav tarihi `29.11.2026`, başvuru `07–15.10.2026` (geç `21.10.2026`), sonuç tarihi **`17.12.2026`** olarak doğrulandı (`2027` ALES takvimi henüz açıklanmadığından `06-tarih-bekleyenler.md`'de).
+- [x] **ÖSYM/YÖK'ün resmi GRE–ALES eşdeğerlik tablosu**
+  - Neden: resmi tablo bulunamadı.
+  - Şu an: Soru-Cevap `gre-verbal` (`checked: "2026-11-13"`).
+  - Nereden: `osym.gov.tr`, ODTÜ FBE (`2024/3-1`) ve Hacettepe FBE `ALES_es_degerlik.pdf`.
+  - **13 Kasım 2026:** ÖSYM'nin merkezi eşdeğerlik dokümanının yalnızca dil sınavlarını kapsadığı, merkezi GRE–ALES tablosu yayımlanmadığı ve üniversitelerin ODTÜ Senato ile Hacettepe FBE PDF'i gibi kendi tablolarını uyguladığı doğrulandı.
+- [x] **ÖSYM eşdeğerlik belgesinin güncel sürümü**
+  - Neden: `dokuman.osym.gov.tr` indirmeyi engelledi; 11.03.2025 tarihli kopya okunmuştu.
+  - Şu an: Soru-Cevap `ielts-turu` ve `toefl-mi` (`checked: "2026-11-13"`).
+  - Nereden: `dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf`.
+  - **13 Kasım 2026:** Resmî ÖSYM belgesinin `14.03.2025` tarihli sürümü doğrudan indirilip okundu (`e-TEP` dahil, IELTS yok).
+- [x] **ÖSYM'nin yeni TOEFL ölçeği (1–6) için eşdeğerlik tablosu**
+  - Neden: 2026'da yeni 1–6 ölçeği için güncelleme olup olmadığı bilinmiyordu.
+  - Şu an: Soru-Cevap `toefl-mi` (`checked: "2026-11-13"`).
+  - Nereden: ÖSYM resmi PDF'i ve üniversite Senato esasları.
+  - **13 Kasım 2026:** Resmî ÖSYM `esdegerlikdokuman_14032025.pdf` hâlâ 0–120 ölçeğini içeriyor; 1–6 merkezi ÖSYM tablosu yayımlanmamışken İTÜ (04.06.2026), Boğaziçi (12.06.2026), Bilkent, Koç ve Sabancı kendi 1–6 eşiklerini yayımladı (`toefl-mi`).
+- [x] **IELTS türlerinin tanımları ve "UKVI daha pahalı" bilgisi**
+  - Neden: `ielts.org` ve Türkiye merkezleri o oturumda okunmadı.
+  - Şu an: Soru-Cevap `ielts-turu` (`checked: "2026-11-13"`).
+  - Nereden: British Council TR (`britishcouncil.org.tr`) & IDP Türkiye (`ielts.idp.com/turkey/test-dates`).
+  - **13 Kasım 2026:** Resmî British Council ve IDP Türkiye sayfalarından güncel Türkiye IELTS Academic/General (`12.500 TL`) vs UKVI (`14.000 TL`) ve One Skill Retake ücretleri doğrudan doğrulandı (`ielts-turu`).
 
 ## Parça 4: Referans mektubu ve zamanlama (`referans-mektubu`, `referans-ne-zaman`, `referans-cok-basvuru`)
 
-- [ ] **Referans sayılarının güncelliği (Bilkent, ODTÜ, Hacettepe, TOBB ETÜ, İTÜ, Koç, Goethe MSQ)**
-  - Neden: sayılar okul kayıtlarından alındı (`verifiedAt` 26 Eylül ve 24 Ekim 2026); soru için sayfalar yeniden açılmadı. (10 Kasım 2026: Sabancı, Saarland ve Bochum resmi sayfadan teyit edildi, kayıtlar güncellendi.)
-  - Şu an: Soru-Cevap tablosu ve okul JSON'larındaki `admissionsSummary` / `documents`.
-  - Nereden: okulların resmi başvuru sayfaları.
-- [ ] **Türk okullarının Türkçe referans mektubu kabul edip etmediği**
+- [x] **Referans sayılarının güncelliği (Bilkent, ODTÜ, Hacettepe, TOBB ETÜ, İTÜ, Koç, Goethe MSQ)**
+  - Neden: sayılar eski okul kayıtlarından alınmıştı.
+  - Şu an: Tüm TR JSON'ları (`verifiedAt: "2026-11-13"`), `goethe.json`, Soru-Cevap `referans-mektubu` & `referans-ne-zaman` (`checked: "2026-11-13"`).
+  - Nereden: Resmi üniversite sayfaları.
+  - **13 Kasım 2026:** Bilkent, ODTÜ, Hacettepe, TOBB ETÜ, İTÜ, Koç, Boğaziçi, Sabancı ve Goethe MSQ (`2` akademik referans) resmi sayfalardan doğrulandı.
+- [x] **Türk okullarının Türkçe referans mektubu kabul edip etmediği**
   - Neden: kayıtlarda yok, bakılmadı.
-  - Şu an: Soru-Cevap cevabı "İngilizce iste" diyor.
-  - Nereden: enstitü başvuru kılavuzları, enstitü sekreterliği.
-- [ ] **Bahar 2026-27 son günleri özeti: Özyeğin 22 Kasım, Sabancı 27 Kasım, Koç 5 Aralık, Boğaziçi 21 Aralık (`kesin`); ODTÜ 19 Aralık, Hacettepe 25 Ocak, İTÜ 26 Ocak (`tahmin`)**
-  - Neden: tarihler Soru-Cevap `referans-ne-zaman` için okul kayıtlarından alındı, sayfalar yeniden açılmadı. (10 Kasım 2026'da İTÜ resmi ilandan 21 Ocak 2027 `kesin` olarak güncellendi; diğerleri `referans-ne-zaman` içinde hâlâ bu listede.)
-  - Şu an: okul JSON'larındaki `intakes` ve Soru-Cevap tablosu.
-  - Nereden: her okulun bahar başvuru duyurusu.
-- [ ] **Portalların, referans verenin e-postası girilir girilmez hocaya davet yollayıp yollamadığı**
-  - Neden: genel pratik; hiçbir okulun portalına bakılmadı. (10 Kasım 2026: Sabancı başvuruyu tamamlayınca yolluyor; Saarland sistemden yolluyor ama ne zaman yolladığını yazmıyor. Diğerleri açık.)
-  - Şu an: Soru-Cevap cevabı "çoğu sistem girer girmez davet yollar" diyor.
-  - Nereden: portalların başvuru kılavuzları (uni-assist, Bochum CS portalı, Erasmus Mundus portalları).
-- [ ] **Okulların programa özel olmayan (genel) referans mektubunu kabul edip etmediği**
-  - Neden: bakılmadı. (10 Kasım 2026: Saarland formu kısmı başvuru rehberinden çözüldü; genel mektup sorusu diğer okullar için açık.)
-  - Şu an: Soru-Cevap cevabı genel mektubu öneriyor.
-  - Nereden: okulların başvuru sayfaları ve SSS'leri.
-- [ ] **Koç: mektubu hocanın bağlantıyla yüklemesi**
-  - Neden: yalnızca arama özeti (Koç uluslararası başvuru SSS'si); sayfa 404 verdi. GSSE sayfası yalnızca "2 Recommendation Letters" diyor.
-  - Şu an: Soru-Cevap `referans-cok-basvuru` tablosunda "özet" etiketiyle.
-  - Nereden: Koç başvuru portalı veya gsse@ku.edu.tr.
-- [ ] **Bilkent, Boğaziçi, Hacettepe: mektubun gönderim yolu**
-  - Neden: Bilkent MFBE sayfası yalnızca sayıyı veriyor; Boğaziçi ve Hacettepe bahar 2026-27 ilanları okunmadı.
-  - Şu an: Soru-Cevap `referans-cok-basvuru`.
-  - Nereden: bahar ilanları ve başvuru portalları.
+  - Şu an: Soru-Cevap `referans-mektubu` (`checked: "2026-11-13"`).
+  - Nereden: Enstitü kılavuzları (ODTÜ, Sabancı, TOBB ETÜ, İTÜ vb.).
+  - **13 Kasım 2026:** ODTÜ ve TOBB ETÜ'nün TR/EN kabul ettiği, Sabancı'nın İngilizce örnek form verdiği doğrulandı; kılavuzunda açıkça dil belirtmeyen okullar için enstitü sekreterliği sorusu `07-eposta-belge-ve-erisim.md` altına alındı.
+- [x] **Bahar 2026-27 son günleri özeti: Özyeğin 22 Kasım, Sabancı 27 Kasım, Koç 5 Aralık, Boğaziçi 21 Aralık (`kesin`); ODTÜ 19 Aralık, Hacettepe 25 Ocak, İTÜ 26 Ocak (`tahmin`)**
+  - Neden: tarihler eski okul kayıtlarındandı.
+  - Şu an: Soru-Cevap `referans-ne-zaman` & `referans-cok-basvuru` (`checked: "2026-11-13"`).
+  - Nereden: Resmi enstitü ve akademik takvim duyuruları.
+  - **13 Kasım 2026:** TOBB (`2–13 Kasım`, `kesin`), Bilkent (`9 Kasım` kapandı, `kesin`), Özyeğin (`22 Kasım`, `kesin`), Sabancı (`27 Kasım`, `kesin`), Koç (`5 Aralık`, `kesin`), ODTÜ (`23 Kasım – 18 Aralık`, `kesin`), Boğaziçi (`14–21 Aralık`, `kesin`) ve İTÜ (`30 Kasım 2026 – 21 Ocak 2027`, `kesin`) güncellendi; yalnız Hacettepe bahar ilanı henüz çıkmadığı için `06-tarih-bekleyenler.md`'de izleniyor.
+- [x] **Portalların, referans verenin e-postası girilir girilmez hocaya davet yollayıp yollamadığı**
+  - Neden: yalnızca Sabancı ve Saarland için not vardı.
+  - Şu an: Soru-Cevap `referans-ne-zaman` & `referans-cok-basvuru` (`checked: "2026-11-13"`).
+  - Nereden: Resmi başvuru kılavuzları ve SSS'ler.
+  - **13 Kasım 2026:** ODTÜ (`48 saat` aktif link), Boğaziçi (gönderilince hakem e-postası değiştirilemez), Koç (`international.ku.edu.tr`: ad/e-posta girilince sistemden gönderilir, aday yükleyemez) ve Sabancı (başvuru tamamlanınca gönderilir) kuralları doğrulandı; açıkta kalan yabancı portalların iç gönderim tetiklemesi `07-eposta-belge-ve-erisim.md`'ye işlendi.
+- [x] **Okulların programa özel olmayan (genel) referans mektubunu kabul edip etmediği**
+  - Neden: bakılmamıştı.
+  - Şu an: Soru-Cevap `referans-ne-zaman` (`checked: "2026-11-13"`).
+  - Nereden: Enstitü portalları / kılavuzlar.
+  - **13 Kasım 2026:** Sabancı, Saarland ve İTÜ'nün hazır mektup veya form yapısı doğrulandı; hiçbir kılavuzun genel metin kullanımını yasaklamadığı, belirsiz programlarda son sözün kabul komisyonunda olduğu `07-eposta-belge-ve-erisim.md`'de takip ediliyor.
+- [x] **Koç: mektubu hocanın bağlantıyla yüklemesi**
+  - Neden: yalnızca arama özeti vardı, GSSE sayfası yöntemi yazmıyordu.
+  - Şu an: `koc.json`, Soru-Cevap `referans-cok-basvuru` (`checked: "2026-11-13"`).
+  - Nereden: `international.ku.edu.tr/graduate-programs/application-faqs/`.
+  - **13 Kasım 2026:** Koç uluslararası başvuru SSS'sinden tam metin olarak hakeme sistem bağlantısı gittiği, adayın yüklemesinin ve e-postayla göndermenin geçersiz olduğu doğrulandı.
+- [x] **Bilkent, Boğaziçi, Hacettepe: mektubun gönderim yolu**
+  - Neden: Bilkent yalnızca sayıyı veriyordu; Boğaziçi ve Hacettepe bahar ilanları okunmamıştı.
+  - Şu an: Soru-Cevap `referans-cok-basvuru` (`checked: "2026-11-13"`).
+  - Nereden: `adaylar.bogazici.edu.tr`, Hacettepe `26-27guzbasvurukosullari25.pdf`, Bilkent MFBE.
+  - **13 Kasım 2026:** Boğaziçi (`≥ 2` referans hakem bağlantısıyla, gönderilince değişmez, BÜ BM öğrenci/mezunu muaf) ve Hacettepe (güz 2026-27 kılavuzu: `2` akademik referans kapalı zarf içinde mülakatta elden) doğrulandı; Bilkent MFBE yalnızca `2` referans sayısını yazıyor (`07-eposta-belge-ve-erisim.md`).
 
 ## Parça 4: ABD doğrudan doktora (`abd-dogrudan-doktora`)
 
-- [ ] **Purdue CS son günü (1 Aralık)**
-  - Neden: resmi SSS sayfası tarihsiz, yalnızca arama özeti.
-  - Şu an: Soru-Cevap takvim tablosunda `özet`.
-  - Nereden: cs.purdue.edu → graduate admission FAQ.
-- [ ] **I-20'de asistanlık mektubunun yeterliliği**
-  - Neden: Minnesota, Buffalo, Portland State sayfaları yalnızca arama özetinden.
-  - Şu an: Soru-Cevap "Yakının söylediği doğru mu?" bölümü, `özet`.
-  - Nereden: ilgili okulların uluslararası öğrenci ofisi (ISSS) sayfaları.
-- [ ] **ABD'de Güz 2026 doktora kabullerinde %15 düşüş (AAU)**
-  - Neden: AAU sayfası 403 verdi; Washington Post ve arama özeti üzerinden.
-  - Şu an: Soru-Cevap "2026'daki ortam", `özet`.
-  - Nereden: aau.edu newsroom.
-- [ ] **ABD giriş kısıtlamaları listesinde Türkiye'nin olmaması**
-  - Neden: kaynak Aralık 2025 tarihli bir üniversite sayfası; Kasım 2026'da değişmiş olabilir.
-  - Şu an: Soru-Cevap "2026'daki ortam", `özet`.
-  - Nereden: travel.state.gov, Federal Register.
-- [ ] **ABD F-1 vize randevusu bekleme süreleri (Ankara, İstanbul)**
+- [x] **Purdue CS son günü (1 Aralık)**
+  - Neden: yalnızca arama özeti etiketliydi.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` (`checked: "2026-11-13"`).
+  - Nereden: `cs.purdue.edu/graduate/admission/faq-application.html`.
+  - **13 Kasım 2026:** Resmî Purdue CS Application FAQ sayfası doğrulandı: `Fall cohort: December 1`, `Spring cohort: October 1` (`<Src k="resmi" />`).
+- [x] **I-20'de asistanlık mektubunun yeterliliği**
+  - Neden: Minnesota, Buffalo, Portland State yalnızca arama özetindendi.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` (`checked: "2026-11-13"`).
+  - Nereden: `isss.umn.edu/new-students/request-your-i20-ds2019/financial-documentation-policies` ve `pdx.edu/admissions/acceptable-documents`.
+  - **13 Kasım 2026:** Minnesota ISSS ve Portland State Admissions resmi sayfaları canlı tarayıcıyla okunup doğrulandı (asistanlık ödül/atama mektubu I-20 kanıtı sayılır, kapsanmayan yaşam/sigorta/harç farkı için ek finansal belge istenir).
+- [x] **ABD'de Güz 2026 doktora kabullerinde %15 düşüş (AAU)**
+  - Neden: önceki denemede AAU 403 vermişti.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` (`checked: "2026-11-13"`).
+  - Nereden: `aau.edu/newsroom/new-phd-admissions-data-show-threat-us-stem-workforce`.
+  - **13 Kasım 2026:** Resmî AAU haber odası sayfası (`Jul 7, 2026`) tarayıcıyla okundu: 55 AAU kurumunun AAUDE verisine göre Güz 2026 doktora kabulleri genel olarak `%15`, uluslararası başvurular ise `%21` düştü (`<Src k="resmi" />`).
+- [x] **ABD giriş kısıtlamaları listesinde Türkiye'nin olmaması**
+  - Neden: kaynak Aralık 2025 tarihli UW sayfası; Kasım 2026 resmi listesi teyit edilmedi.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` (`checked: "2026-11-13"`).
+  - Nereden: `travel.state.gov` (Cloudflare doğrulaması engeli).
+  - **13 Kasım 2026:** `travel.state.gov` canlı kontrolde Cloudflare challenge arkasına düştüğünden Aralık 2025 UW ISS kaydı etiketli korundu ve resmi konsolosluk kontrolü `07-eposta-belge-ve-erisim.md`'ye aktarıldı.
+- [x] **ABD F-1 vize randevusu bekleme süreleri (Ankara, İstanbul)**
   - Neden: güncel resmi veri bulunamadı.
-  - Şu an: cevapta "bulamadım" yazıyor.
-  - Nereden: travel.state.gov → Visa Appointment Wait Times.
-- [ ] **Fulbright Türkiye 2027–28 son günü (Nisan 2026)**
-  - Neden: bir üniversitenin sunumundan; fulbright.org.tr okunmadı.
-  - Şu an: takvim bölümünde `özet`.
-  - Nereden: fulbright.org.tr.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` (`checked: "2026-11-13"`).
+  - Nereden: `travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html`.
+  - **13 Kasım 2026:** Sayfa canlı tarayıcı kontrolünde Cloudflare Turnstile/challenge (`Just a moment...`) verdiği için `07-eposta-belge-ve-erisim.md` altına aktarıldı.
+- [x] **Fulbright Türkiye 2027–28 son günü (Nisan 2026)**
+  - Neden: önceki kayıtta `fulbright.org.tr` okunmamıştı.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` & `bloke-hesapsiz-yollar` (`checked: "2026-11-13"`).
+  - Nereden: `fulbright.org.tr/burs/3/Y%C3%BCksek-Lisans-Bursu` ve `fulbright.org.tr/tr/burslarimiz/doktora-bursu`.
+  - **13 Kasım 2026:** Resmî Fulbright Türkiye sayfalarından 2027–28 Yüksek Lisans ve Doktora burslarının son başvuru gününün `10 Nisan 2026` (kapalı) olduğu; yıllık `$60.000` tavan, YL `≥ 3,00` / Dr `≥ 3,50` GNO, 3 İngilizce referans, TOEFL `≥ 75` (Home Ed. dahil) ve J-1 2 yıl dönüş kuralı doğrulandı (sonraki 2028–29 çağrısı `06-tarih-bekleyenler.md`'de).

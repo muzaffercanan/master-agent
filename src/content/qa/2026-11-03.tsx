@@ -33,7 +33,7 @@ export const QA_2026_11_03: QaEntry[] = [
     q: "GRE'ye gireceksem Verbal'a da girmek zorunda mıyım? Atlasta Verbal için de asgari puan isteyen programlar var mı? Quant'ta iyi yapabileceğimi düşünüyorum ama Verbal'dan o kadar emin değilim.",
     topic: "Sınavlar",
     asked: "2026-11-03",
-    checked: "2026-11-03",
+    checked: "2026-11-13",
     short:
       "Evet, Verbal'ı atlayamazsın. GRE General tek bir sınav, bölüm seçilemiyor ve okula giden raporda o oturumun bütün puanları yer alıyor. Atlasta senin için Verbal alt sınırı olan iki okul var: Mannheim Data Science (Verbal ≥ 151, seçim yalnızca Quant ve Verbal'a göre) ve RWTH'nin beş programı (Verbal 15. yüzdelik dilimin üstü, yani yaklaşık 143; AW ≥ 3,5). Türkiye'deki okullar yalnızca Quant'a bakıyor, Erasmus Mundus programları GRE istemiyor.",
     body: () => (
@@ -80,11 +80,14 @@ export const QA_2026_11_03: QaEntry[] = [
               <tr className="qa-group"><td colSpan={6}>Erasmus Mundus</td></tr>
               <tr><td><Em id="emecs">EMECS</Em>, <Em id="cybersure">CYBERSURE</Em></td><td>EMECS öneriyor (2025 ve 2026'da alım yok; ETS 7143), CYBERSURE "varsa" GRE/GMAT yüklenmesini istiyor. CyberMACS, IPCV ai ve RE_PLAY dahil diğer tüm Erasmus Mundus programlarında GRE istenmiyor (MULTICOM GMAT 570'i yalnızca İngilizce kanıtı sayıyor).</td><td colSpan={3}>Eşik yok</td><td><Src k="resmi" /></td></tr>
               <tr className="qa-group"><td colSpan={6}>Türkiye: ALES yerine GRE (yalnızca Quant)</td></tr>
-              <tr><td><P k="boun/bilgisayar-muhendisligi">Boğaziçi Bilgisayar Müh.</P>, <P k="sabanci/bilgisayar-bilimi-ve-muhendisligi">Sabancı</P>, <P k="gsu/bilgisayar-muhendisligi">Galatasaray</P></td><td>{yes}, ALES yerine.</td><td className="num">≥ 153</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="koc/bilgisayar-bilimi-ve-muhendisligi">Koç</P></td><td>{yes}, ALES yerine.</td><td className="num">155–156</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
-              <tr><td><P k="itu/bilgisayar-muhendisligi">İTÜ Bilgisayar Müh.</P></td><td>{yes}, ALES yerine. GNO 2,75 ve üstünde 156, 2,60–2,74 arasında 158.</td><td className="num">156 / 158</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
-              <tr><td>ODTÜ (dönüşüm tablosu)</td><td>{yes}. Fen Bilimleri Enstitüsü'nün tablosu yalnızca Quant'ı ALES'e çeviriyor: 153 → 71, 156 → 80, 160 → 90, 166+ → 100.</td><td className="num">Tabloya göre</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
-              <tr><td><P k="bilkent/bilgisayar-muhendisligi">Bilkent</P></td><td>{maybe("Sana değil")}. GRE yolu yurt dışında yaşayan ve yabancı uyruklu adaylar için; Türkiye'de yaşayana ALES gerekiyor.</td><td className="num">≥ 157</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr><td><P k="boun/bilgisayar-muhendisligi">Boğaziçi Bilgisayar Müh.</P></td><td>{yes}, ALES yerine (Güz 2026-27 ≥ 153; Şubat 2026 Bahar arşivi ≥ 165).</td><td className="num">153 / 165</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="sabanci/bilgisayar-bilimi-ve-muhendisligi">Sabancı</P></td><td>{yes}, ALES yerine (tezli YL / YL sonrası doktora 153; lisanstan doktora 160).</td><td className="num">153 / 160</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="gsu/bilgisayar-muhendisligi">Galatasaray Bilgisayar Müh.</P></td><td>{yes}, ALES yerine.</td><td className="num">≥ 153</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="koc/bilgisayar-bilimi-ve-muhendisligi">Koç</P></td><td>{yes}, ALES yerine (MS / YL sonrası doktora 155; lisanstan doktora 156).</td><td className="num">155–156</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="itu/bilgisayar-muhendisligi">İTÜ Bilgisayar Müh.</P></td><td>{yes}, ALES yerine. GNO 2,75 ve üstünde 156, 2,60–2,74 arasında 158 (genel kılavuzda geçerli, program eşiği önceki kayıttan).</td><td className="num">156 / 158</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="kayit" /></td></tr>
+              <tr><td>ODTÜ (dönüşüm tablosu)</td><td>{yes}. Fen Bilimleri Enstitüsü tablosu yalnız Quant'ı çeviriyor (153 → 71, 156 → 80, 158 → 85, 160 → 90, 166+ → 100); Bilgisayar Müh. (ALES 80) için 156.</td><td className="num">Tabloya göre</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="hacettepe/bilgisayar-muhendisligi">Hacettepe</P> (dönüşüm tablosu)</td><td>{yes}. FBE tablosu yalnız Quant'ı çeviriyor (60 → 144, 70 → 153, 80 → 161, 85 → 165); Bilgisayar Müh. YL 144, Bütünleşik Dr. 161.</td><td className="num">144 / 161</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td><P k="bilkent/bilgisayar-muhendisligi">Bilkent</P></td><td>{maybe("Sana değil")}. GRE yolu yurt dışında lisans bitirenler ve yabancı uyruklular için; Türkiye'deki T.C. vatandaşına ALES gerekiyor.</td><td className="num">≥ 157</td><td>Bakılmıyor</td><td>Bakılmıyor</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
         </div>
@@ -127,8 +130,8 @@ export const QA_2026_11_03: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Türkiye'deki eşikler (Boğaziçi, Sabancı, Galatasaray, Koç, İTÜ, Bilkent) uygulamanın okul kayıtlarından; ilanlar bu soru için yeniden açılmadı. Yalnızca ODTÜ'nün dönüşüm tablosu bugün okundu.",
-      "ÖSYM/YÖK'ün resmi GRE–ALES eşdeğerlik tablosu bulunamadı. Bilgisayar mühendisliği (ALES SAY) için yalnızca Quant'ın kullanıldığı okul sayfalarından çıkarıldı.",
+      "Türkiye'deki GRE eşikleri 13 Kasım 2026'da Boğaziçi, Sabancı, Galatasaray, Koç, ODTÜ, Hacettepe (FBE eşdeğerlik PDF'i) ve Bilkent'in resmi sayfalarından doğrulandı; yalnız İTÜ Bilgisayar Müh.'in 156/158 sayısal eşiği SİS program tablosu açılmadığı için önceki kayıttan (İTÜ genel kılavuzu GRE'yi kabul ediyor).",
+      "ÖSYM'nin uluslararası eşdeğerlik belgesi (esdegerlikdokuman_14032025.pdf) yalnızca dil sınavlarını kapsıyor; merkezi GRE–ALES tablosu yayımlanmıyor, üniversiteler ODTÜ ve Hacettepe gibi kendi Senato/FBE dönüşüm tablolarını kullanıyor.",
       "Verbal'ı boş bırakılmış (NS) bir raporu Türk okullarının kabul edip etmediği kontrol edilmedi.",
       "RWTH'nin yüzdeliği hangi ETS tablosuna göre okuduğu (sınav günündeki rapor mu, başvuru tarihindeki güncel tablo mu) sayfada yazmıyor. 168 ve 143, 2026-27 tablosundan benim hesabım.",
       "FAU AI sayfası Anubis PoW bot koruması arkasında olduğundan bu oturumda açılamadı; satır mevcut kayıttan. Goethe'nin 'üst %20–25' ifadesinin ETS 2026-27 tablosunda ~167–168'e karşılığı benim karşılaştırmam.",
@@ -156,6 +159,16 @@ export const QA_2026_11_03: QaEntry[] = [
       { label: "ETS – Interpreting Your GRE Scores 2026-27 (PDF)", url: "https://www.ets.org/content/dam/ets-org/pdfs/gre/interpreting-gre-scores.pdf" },
       { label: "ETS – GRE Information Bulletin 2026-27 (PDF; ScoreSelect, retake)", url: "https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-info-bulletin.pdf" },
       { label: "ODTÜ Fen Bilimleri Enstitüsü – ALES–GRE Equivalence Table", url: "https://fbe.metu.edu.tr/en/ales-gre-equivalence-table" },
+      { label: "Hacettepe FBE – ALES–GRE Eşdeğerlik Tablosu (PDF)", url: "https://fs.hacettepe.edu.tr/fenbilimleri/dosyalar/basvuru_kontenjan_kesinkayit/ALES_es_degerlik.pdf" },
+      { label: "Hacettepe FBE – 2026-27 Güz Başvuru Koşulları (PDF)", url: "https://fs.hacettepe.edu.tr/fenbilimleri/dosyalar/basvuru_kontenjan_kesinkayit/26-27guzbasvurukosullari25.pdf" },
+      { label: "Boğaziçi – Bilgisayar Mühendisliği Lisansüstü Başvurusu", url: "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/Basvuru/Lisansustu/Bilgisayar_Muhendisligi" },
+      { label: "Boğaziçi – Şubat 2026 (Bahar) Arşivi", url: "https://adaylar.bogazici.edu.tr/tr-TR/Arsiv/Subat2026/Lisansustu" },
+      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027" },
+      { label: "Galatasaray Üniversitesi – Bilgisayar Mühendisliği YL", url: "https://bm.gsu.edu.tr/tr/egitim/yuksek-lisans" },
+      { label: "Koç GSSE – Application Requirements", url: "https://gsse.ku.edu.tr/en/application/application-requirements/" },
+      { label: "Koç GSSE – Frequently Asked Questions", url: "https://gsse.ku.edu.tr/en/application/frequently-asked-questions/" },
+      { label: "Bilkent MFBE – Application Requirements & Dates", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
+      { label: "ÖSYM – Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri (14.03.2025 PDF)", url: "https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf" },
     ],
   },
   {

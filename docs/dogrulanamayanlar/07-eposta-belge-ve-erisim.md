@@ -99,6 +99,18 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: hiçbir okulda yazılı olarak yayımlanmamış.
   - Şu an: Soru-Cevap `gre-verbal`.
   - Nereden: enstitü öğrenci işlerine e-posta.
+- [ ] **Koç Üniversitesi ETS kod çelişkisi (`0163` / `0668`) ve `GRE` resmî gönderimi**
+  - Neden: `international.ku.edu.tr/graduate-programs/application-faqs/` TOEFL/GMAT için `0163`, GRE için `0668` kodunu yazarken resmî ETS DI Directory'de `0163` `Koc University`, `0668` ise başka bir kurum (`University Auto De Durango Cculiacan, Mexico`) olarak görünüyor.
+  - Şu an: `koc.json` → `english.note` ve Soru-Cevap `toefl-ucretsiz-rapor`.
+  - Nereden: ETS skor gönderim ekranında kurum adı araması veya `gsse@ku.edu.tr`.
+- [ ] **Hacettepe, TOBB ETÜ, Koç ve GSÜ: TOEFL Home Edition açık ibaresi ve Türkçe/genel referans mektubu teyidi**
+  - Neden: İTÜ, ODTÜ, Boğaziçi, Bilkent, Sabancı ve Özyeğin'den farklı olarak Hacettepe, TOBB ETÜ, Koç ve GSÜ sayfalarında ayrıca `"Home Edition"` ibaresi yer almıyor (değerlendirme ÖSYM/ÜAK'ın Türkiye içi sınavlarda devlet üniversitesi binası şartına dayanıyor). ODTÜ ve TOBB ETÜ Türkçe/İngilizce mektubu, Sabancı İngilizce formu yazıyor; diğer okullarda Türkçe/genel mektup ve Bilkent'te (`2` mektup) hakemin portala nasıl yüklediği açık değil.
+  - Şu an: Soru-Cevap `toefl-mi`, `referans-mektubu`, `referans-ne-zaman`, `referans-cok-basvuru`.
+  - Nereden: ilgili enstitü öğrenci işleri veya başvuru portalları.
+- [ ] **ABD I-20 Buffalo politikası (Minnesota ve Portland State doğrulandı) ve yabancı portallarda referans davet zamanı**
+  - Neden: `isss.umn.edu` ve `pdx.edu` resmî I-20 sayfaları okunurken Buffalo SSS'si arama özetinde kaldı; ODTÜ (48 saat), Boğaziçi (gönderilince değiştirilemez), Koç (sistem bağlantısı) ve Sabancı (gönderim sonrası) dışındaki yabancı portalların hakem e-postasını tam olarak ne zaman tetiklediği rehberlerde yazmıyor.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora` ve `referans-ne-zaman`.
+  - Nereden: Buffalo ISSS sayfası ve başvuru sırasında ilgili portal ekranları.
 - [ ] **Referans mektubunun geçerlilik süresi ve sonraki döneme aktarılması**
   - Neden: okunan hiçbir sayfada (ODTÜ, İTÜ, TOBB ETÜ, Bilkent, EDISS, IMLEX) yazılı kural yok. "Metin güzde yeniden kullanılır, yükleme yeniden yapılır" genel pratik.
   - Şu an: Soru-Cevap `referans-cok-basvuru`.
@@ -224,3 +236,7 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: `https://migri.fi/en/seeking-work-after-graduation-or-completion-of-research` canlı kontrolde Cloudflare Turnstile (`HTTP 403 Just a moment`) ile korunduğu için doğrudan açılamadı; 2 yıl ve parçaya bölme ayrıntısı resmi özetten korundu.
   - Şu an: Soru-Cevap `erasmus-mundus-sonrasi-is`.
   - Nereden: `migri.fi` (kullanıcının kendi tarayıcısında elle).
+- [ ] **ABD Dışişleri (`travel.state.gov`): F-1 vize randevu bekleme süreleri (Ankara/İstanbul) ve güncel giriş kısıtlamaları listesi**
+  - Neden: `https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html` canlı tarayıcı kontrolünde Cloudflare Turnstile/challenge (`Just a moment...`) nedeniyle açılamadı; giriş kısıtlamaları için Aralık 2025 tarihli UW ISS sayfası korundu ve F-1 bekleme süreleri okunamadı.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora`.
+  - Nereden: `travel.state.gov` (kullanıcının kendi tarayıcısında elle).

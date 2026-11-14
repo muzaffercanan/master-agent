@@ -26,7 +26,7 @@
     },
     {
       "label": "İngilizce",
-      "value": "YDS/e-YDS/YÖKDİL 50–80, TOEFL iBT 78–87, IELTS 6.5; kurum sınavları (ODTÜ EPE, BUEPT, İTÜ YDY)",
+      "value": "YDS/e-YDS/YÖKDİL 50–80, TOEFL iBT 78–87 (devlet üniv. binası ve tarih/yer şartı), CAE/PTE; ÖSYM 11.03.2025 tablosunda IELTS yok (bazı okullar kendi senatosuyla alır); kurum sınavları (ODTÜ EPE, BUEPT, İTÜ YDY)",
       "status": "kesin"
     },
     {
@@ -115,6 +115,12 @@
       "s": "2026-11-29",
       "t": "ALES/3 sınavı",
       "d": "",
+      "k": "kesin"
+    },
+    {
+      "s": "2026-11-29",
+      "t": "2026-ALES/3 sınavı",
+      "d": "Saat 10:15 (başvuru 7–15 Ekim, geç başvuru 21 Ekim'de kapandı). Sonuçlar 17 Aralık 2026.",
       "k": "kesin"
     },
     {
@@ -211,8 +217,8 @@
       "url": "https://swe.bogazici.edu.tr/tr/tezli-program-basvuru-kosullari"
     },
     {
-      "label": "İTÜ kontenjanlar ve şartlar",
-      "url": "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/program-kontenjan-sartlar.php?level=LU"
+      "label": "İTÜ T.C. vatandaşı lisansüstü duyurusu",
+      "url": "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/tc-vatandasi.php"
     },
     {
       "label": "İTÜ 2025-26 bahar başvuruları",
@@ -263,5 +269,5 @@
       "url": "https://github.com/emeryberger/CSrankings"
     }
   ],
-  "verifiedAt": "2026-09-26"
+  "verifiedAt": "2026-11-13"
 }

@@ -22,9 +22,9 @@ export const QA_2026_10_30: QaEntry[] = [
     q: "İstanbul'da yüksek lisans yapacaksam hangi okullar yurt karşılıyor ve burs veriyor?",
     topic: "Türkiye",
     asked: "2026-10-30",
-    checked: "2026-10-30",
+    checked: "2026-11-13",
     short:
-      "Listedeki İstanbul okullarından yurt ile aylık bursu birlikte veren üç vakıf okulu var: Sabancı, Özyeğin ve Koç. Boğaziçi, İTÜ ve GSÜ devlet okulu; aylık burs vermiyorlar, yurtları ücretli ve sosyo-ekonomik puanla dağıtılıyor.",
+      "Listedeki İstanbul okullarından yurt ile aylık bursu birlikte veren üç vakıf okulu var: Sabancı, Özyeğin ve Koç. Boğaziçi ve İTÜ devlet okulu; aylık burs vermiyorlar, yurtları ücretli ve gelir puanıyla dağıtılıyor. Galatasaray Üniversitesi'nin ise kendi yurdu bulunmuyor; KYK/GSB yoluna bakılıyor.",
     body: () => (
       <>
         <p>
@@ -61,22 +61,22 @@ export const QA_2026_10_30: QaEntry[] = [
                 <td><U id="boun" /><span className="sub">Devlet · Bebek / Sarıyer</span></td>
                 <td>Devlet okulu</td>
                 <td>Okulun otomatik YL bursu yok<span className="sub">Burs Ofisi'nin ihtiyaç bursları, TÜBİTAK 2210, proje bursiyerliği, araştırma görevliliği</span></td>
-                <td>Lisansüstüne açık, ücretli. Başvuru YBS'den, aile geliri belgeleriyle puanlanıyor. 2026–27 için 19 Ekim'de 4. ek tur sonucu bile ilan edildi.<span className="sub">Aylık kişi başı yaklaşık 3.500–9.000 TL (oda tipine göre; lisansüstü ayrı sütunda).</span></td>
+                <td>Lisansüstüne açık, ücretli. Başvuru YBS'den, aile geliri belgeleriyle puanlanıyor. 2026–27 için 19 Ekim'de 4. ek tur sonucu bile ilan edildi.<span className="sub">2026–27 aylık lisansüstü 4.400–9.000 TL (1. Kilyos 4 kişilik 4.400 TL – 4. Kuzey 2 kişilik 9.000 TL); depozito 9.000 TL.</span></td>
                 <td><Src k="resmi" /></td>
               </tr>
               <tr>
                 <td><U id="itu" /><span className="sub">Devlet · Maslak</span></td>
                 <td>Devlet okulu</td>
                 <td>Okulun otomatik YL bursu yok<span className="sub">TÜBİTAK 2210, proje, araştırma görevliliği</span></td>
-                <td>Lisans ve lisansüstü öğrencilere açık, ücretli. Ayazağa, Gümüşsuyu ve Tuzla'da 13 yurt, yaklaşık 3.683 yatak.<span className="sub">Ücret tablosu Burslar ve Yurtlar Koordinatörlüğü'nde; açılamadı.</span></td>
+                <td>Lisans ve lisansüstü öğrencilere açık, ücretli. Ayazağa, Gümüşsuyu ve Tuzla'da 13 yurt, yaklaşık 3.683 yatak.<span className="sub">01.11.2026+ aylık 2.300–17.800 TL (teminat 3.600–17.800 TL); Yönerge mad. 12(2) %40 engelli hariç 35 yaşını dolduran alınmaz, MasterBee en fazla +2 dönem.</span></td>
                 <td><Src k="resmi" /></td>
               </tr>
               <tr>
                 <td><U id="gsu" /><span className="sub">Devlet · Ortaköy</span></td>
                 <td>Devlet okulu</td>
                 <td>Okulun otomatik YL bursu yok</td>
-                <td>Kendi yurdu olduğuna dair bir sayfa bulamadım; KYK yoluna bak.</td>
-                <td><Src k="yok" /></td>
+                <td>Üniversitenin kendi yurdu bulunmuyor (SKS barınma sayfası kaldırılmış, 404); KYK yoluna bak.</td>
+                <td><Src k="resmi" /></td>
               </tr>
             </tbody>
           </table>
@@ -84,7 +84,7 @@ export const QA_2026_10_30: QaEntry[] = [
         <h3>Devlet okulları için yurt yolu</h3>
         <ul>
           <li><b>Okulun kendi yurdu:</b> Boğaziçi ve İTÜ'de lisansüstü öğrenci başvurabiliyor. Yer az, aile geliri belgeleri isteniyor.</li>
-          <li><b>KYK (GSB) yurtları:</b> haberlere göre lisansüstü öğrenciler ana dönemde (25–29 Ağustos 2026) değil, kayıtlardan sonra açılan ek dönemde başvuruyor. GSB'nin kendi duyurusunu okumadım.</li>
+          <li><b>KYK (GSB) yurtları:</b> resmî KYGM duyurularına göre lisansüstü öğrenciler <b>7–9 Ekim 2026</b> ek kontenjan döneminde e-Devlet üzerinden başvurdu (12 Kasım 2026 tarihli yurt yedek yerleştirmeleri sürüyor). KYGM burs/kredi sonuçları <b>6 Kasım 2026</b>'da açıklandı: yurt içi taahhütname onayı son günü <b>11 Kasım</b>, yurt dışı taahhütname/kefaletname son günü <b>5 Aralık</b>, yurt dışı belge yükleme <b>30 Kasım</b>'a uzatıldı.</li>
           <li><b>Burs:</b> devlet okulunda aylık gelir için gerçekçi yollar <Link to="/burs/tubitak-2210">TÜBİTAK 2210-A</Link>, bir hocanın projesinde bursiyerlik veya araştırma görevliliği.</li>
         </ul>
         <h3>Senin için</h3>
@@ -96,18 +96,21 @@ export const QA_2026_10_30: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Galatasaray'ın kendi yurdu olup olmadığı.",
-      "İTÜ yurt ücretleri (Burslar ve Yurtlar Koordinatörlüğü sayfası açılamadı).",
-      "KYK'nın lisansüstü ek başvuru tarihleri; yalnızca haber sitelerinde gördüm.",
-      "Boğaziçi ücret tablosu PDF'ten metin olarak bozuk çıktı; 3.500–9.000 TL aralığı tablodaki sayılardan.",
+      "2027–28 akademik yılı KYGM yurt ve burs ek başvuru tarihleri henüz ilan edilmedi.",
+      "Koç ve Özyeğin yurtlarında bahar 2027 fiilî oda kontenjanları başvuru sırasında görülüyor.",
     ],
     sources: [
       { label: "Sabancı – Graduate Scholarships 2026-27", url: "https://www.sabanciuniv.edu/en/graduate-scholarships" },
       { label: "Özyeğin FBE – Scholarship Opportunities 2026-27", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/scholarship-opportunities" },
       { label: "Koç GSSE – Financial Aid Packages", url: "https://gsse.ku.edu.tr/en/application/financial-aid-packages/" },
       { label: "Boğaziçi Yurtlar – duyurular ve 2026-27 ücretleri", url: "https://yurtlar.bogazici.edu.tr/tr" },
+      { label: "Boğaziçi – 2026-27 Aylık Yurt Ücretleri (PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/2026-2027%20Akademik%20Y%C4%B1l%C4%B1%20Ayl%C4%B1k%20Yurt%20%C3%9Ccretleri.pdf" },
       { label: "Boğaziçi – Öğrenci Yurtları Başvuru Kılavuzu (PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/T122608-ogrenci_yurtlari_basvuru_kilavuzu.pdf" },
+      { label: "İTÜ Yurtlar ve Burslar – 2026-27 Yurt Ücretleri & Yönerge", url: "https://yurtburs.itu.edu.tr/yurt/yurt-ucretleri" },
       { label: "İTÜ SKS – Barınma Hizmetleri", url: "https://sks.itu.edu.tr/hizmetlerimiz/barinma-hizmetleri" },
+      { label: "GSÜ SKS – Sağlık, Kültür ve Spor Daire Başkanlığı", url: "https://sks.gsu.edu.tr/tr" },
+      { label: "KYGM (GSB) – 2026-27 Ek Kontenjan Yurt Başvuruları", url: "https://kygm.gsb.gov.tr/Duyuru/303533/2026-2027-ek-kontenjan-yurt-basvurulari-baslamistir.aspx" },
+      { label: "KYGM (GSB) – 2026-27 Burs/Kredi Sonuçları", url: "https://kygm.gsb.gov.tr/HaberDetaylari/1/305251/burs-kredi-sonuclari-aciklandi.aspx" },
     ],
   },
   {
@@ -239,9 +242,9 @@ export const QA_2026_10_30: QaEntry[] = [
     q: "Hangi okullar yüzde yüz İngilizce eğitim görmemden ötürü IELTS'e girmeden beni kabul eder, hangileri etmez?",
     topic: "Dil şartı",
     asked: "2026-10-30",
-    checked: "2026-10-30",
+    checked: "2026-11-13",
     short:
-      "Türkiye'de yalnızca Özyeğin, İngilizce lisansla (mezuniyetten sonraki 2 yıl) sınavsız kabul ediyor; diğerleri kendi mezunlarını muaf tutuyor ama çoğu IELTS yerine YDS veya kendi sınavını kabul ediyor. Almanya'da KIT, LMU, Passau, Würzburg, FAU, Mannheim, Heidelberg, TU Darmstadt, FU Berlin DS, Goethe MSQ, RPTU AFM ve TUM (MMDS/MathFinance) kabul ediyor; TU Berlin, Bonn, Freiburg, Tübingen, Saarland, Hannover, Stuttgart, TH Deggendorf, TU Dresden (CS/CMS) ve RWTH (SSE/MI/HCIS) kabul etmiyor. PoliMi kabul ediyor ama Türk adaydan GNO 3,00 istiyor.",
+      "Türkiye'de yalnızca Özyeğin, İngilizce yükseköğretim mezuniyetini (kayıttan önceki son 2 yıl, yalnızca YL için) sınavsız kabul ediyor; diğerleri yalnızca kendi mezunlarını muaf tutuyor ya da hiç muafiyet vermiyor ve çoğu IELTS yerine YDS veya kendi sınavını kabul ediyor. Almanya'da KIT, LMU, Passau, Würzburg, FAU, Mannheim, Heidelberg, TU Darmstadt, FU Berlin DS, Goethe MSQ, RPTU AFM ve TUM (MMDS/MathFinance) kabul ediyor; TU Berlin, Bonn, Freiburg, Tübingen, Saarland, Hannover, Stuttgart, TH Deggendorf, TU Dresden (CS/CMS) ve RWTH (SSE/MI/HCIS) kabul etmiyor. PoliMi kabul ediyor ama Türk adaydan GNO 3,00 istiyor.",
     body: () => (
       <>
         <p>
@@ -252,16 +255,16 @@ export const QA_2026_10_30: QaEntry[] = [
           <table className="qa-table">
             <thead><tr><th>Okul</th><th>MOI yeter mi?</th><th>IELTS'siz başka yol</th><th>Kaynak</th></tr></thead>
             <tbody>
-              <tr><td><U id="ozu" /></td><td>{yes}. Bir yükseköğretim kurumunun İngilizce programından, kayda göre son 2 yıl içinde mezun olan YL adayı muaf. Temmuz 2026 mezunusun, yani 2028 yazına kadar geçerli.</td><td>Gerekirse ÖzÜ'nün TRACE sınavı.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="sabanci" /></td><td>{no}. Yalnızca Sabancı mezunları (2 yıl içinde) muaf.</td><td>Tezli YL: YDS/e-YDS/YÖKDİL 67 veya TOEFL 80. Tezsiz YL: 65 veya 78. Belgesizse başvuru bitiminde yapılan Sabancı ELAE sınavı.<span className="sub">10 Kasım 2026'da düzeltildi: önceki 65 / 78 yalnızca tezsiz programların eşiğiydi.</span></td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="ozu" /></td><td>{yes}. Bir yükseköğretim kurumunun İngilizce programından, kayıt tarihinden önceki 2 yıl içinde mezun olan YL adayı muaf (doktora muaf değil). Temmuz 2026 mezunusun, yani 2028 yazına kadar geçerli.</td><td>Gerekirse ÖzÜ'nün TRACE sınavı (50), TOEFL iBT 66, YDS/e-YDS/YÖKDİL 55 (Finans Müh. 78/65/70).</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="sabanci" /></td><td>{no}. Yalnızca Sabancı mezunları (2 yıl içinde) muaf.</td><td>Tezli YL: YDS/e-YDS/YÖKDİL 67, TOEFL 80 / 4, PTE 69 veya e-TEP 54. Tezsiz YL: 65 / 78. Belgesizse başvuru bitiminde Sabancı ELAE.<span className="sub">10 Kasım 2026'da düzeltildi: önceki 65 / 78 yalnızca tezsiz programların eşiğiydi.</span></td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="koc" /></td><td>{no}</td><td>YDS/e-YDS/YÖKDİL 80 veya TOEFL iBT 80 (yeni ölçekte 4). Fen Bilimleri sayfasında IELTS hiç geçmiyor. Belgesiz başvurulabilir, kayıtta istenir.</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="bilkent" /></td><td>{no}</td><td>Bilkent'in kendi sınavı PAE (en az C) veya TOEFL 87 / 4,5. YDS listede yok.</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="odtu" /></td><td>{no}. Yalnızca son 4 dönemde ODTÜ'den mezun olanlar ve İngilizce resmi dil olan ülke vatandaşları muaf.</td><td>ODTÜ'nün kendi sınavı EPE (başvuru döneminde yapılır), TOEFL iBT veya PTE Academic. YDS, e-YDS ve IELTS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="boun" /></td><td>{no}. Yönetmelikte MOI muafiyeti yok.</td><td>Boğaziçi'nin kendi sınavı BUEPT (bahar için 24 Aralık 2026).</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="itu" /></td><td>{no}. Yalnızca İTÜ lisans mezunları, mezuniyetten sonraki 2 yarıyıl içinde başvurursa muaf.</td><td>YDS 65 / TOEFL 78 veya İTÜ İngilizce Yeterlik Sınavı (YL için).</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="tobb" /></td><td>{no}</td><td>Yalnızca YDS, e-YDS, YÖKDİL, TOEFL iBT ve TOBB ETÜ sınavı geçerli; IELTS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="gsu" /></td><td>{no}</td><td>YDS/YÖKDİL 70, TOEFL iBT 84 veya DALF C1. IELTS listede yok.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="hacettepe" /></td><td>{maybe("Bilinmiyor")}</td><td>Bilgisayar Müh. (İng.): YDS/e-YDS/YÖKDİL veya TOEFL iBT. Bilişim Enstitüsü'nün Türkçe programlarında dil şartı yok.</td><td><Src k="yok" /></td></tr>
+              <tr><td><U id="itu" /></td><td>{no}. Yalnızca İTÜ lisans mezunları, mezuniyetten sonraki 2 yarıyıl içinde başvurursa muaf.</td><td>YDS/e-YDS/YÖKDİL 65, TOEFL 78 (*4), PTE 67, OTE 111, e-TEP 50 veya İTÜ YDY 65 (YL için).</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="tobb" /></td><td>{no}</td><td>Yalnızca YDS, e-YDS, YÖKDİL, TOEFL iBT ve TOBB ETÜ sınavı (YL için; Dr hariç) geçerli; IELTS kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="gsu" /></td><td>{no}. Resmî SSS mad. 2 ve 9: hazırlık yok, İngilizce üniversite mezuniyet muafiyeti yok.</td><td>YDS/YÖKDİL 70, TOEFL iBT 84 (devlet üniv. binası + tarih/yer kuralı) veya DALF C1; başvuruda zorunlu. IELTS yok.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="hacettepe" /></td><td>{no}. FBE 2026–27 koşullarında İngilizce lisans muafiyeti yer almıyor.</td><td>Bilgisayar Müh.: YDS/e-YDS/YÖKDİL 70 (Dr/Büt.Dr 70/80) veya TOEFL iBT 84 (Dr/Büt.Dr 84/96); IELTS yok. Bilişim Enstitüsü'nün Türkçe programlarında dil şartı yok.</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
         </div>
@@ -306,7 +309,6 @@ export const QA_2026_10_30: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Hacettepe Fen Bilimleri Enstitüsü sayfası açılmadı; muafiyet kuralı bilinmiyor.",
       "Frankfurt UAS (General Informatics): eski İngilizce kanıt sayfası Aralık 2026'ya kadar site taşınması nedeniyle 404 veriyor.",
       "RWTH CS ve Data Science (Dipnot 3): İngilizce bitirme tezi/seminer çalışmasının sınav kurulunca kabulü takdir yetkisine bağlı; Türk diploması için uygulaması belirsiz.",
     ],
@@ -317,7 +319,8 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "Bilkent MFBE – Application Requirements & Dates", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
       { label: "ODTÜ Enformatik – Application Requirements", url: "https://ii.metu.edu.tr/application-requirements" },
       { label: "Boğaziçi – Lisansüstü Eğitim ve Öğretim Yönetmeliği (PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/upload/sayfalar/62-bogazici-universitesi-lisansustu-egitim-ve-og-20260105-113532.pdf" },
-      { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/duyuru_ekler/lisansustu/202710/lu-basvurular/tc-vatandasi.php" },
+      { label: "İTÜ – T.C. vatandaşı lisansüstü başvurusu", url: "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/tc-vatandasi.php" },
+      { label: "Hacettepe FBE – 2026-27 Güz Başvuru Koşulları (PDF)", url: "https://fs.hacettepe.edu.tr/fenbilimleri/dosyalar/basvuru_kontenjan_kesinkayit/26-27guzbasvurukosullari25.pdf" },
       { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
       { label: "GSÜ FBE – Bilgisayar Müh. YL", url: "https://fbe.gsu.edu.tr/tr/bm-ylisans" },
       { label: "TU Berlin – English proficiency FAC IV", url: "https://www.tu.berlin/en/eecs/academics-teaching/study-offer/masters-programs/english-proficiency-fac-iv-masters-programs" },
@@ -351,7 +354,7 @@ export const QA_2026_10_30: QaEntry[] = [
     q: "Erasmus Mundus programlarında okulumun İngilizce olmasından ötürü IELTS'e girmeme gerek var mı?",
     topic: "Erasmus Mundus",
     asked: "2026-10-30",
-    checked: "2026-10-30",
+    checked: "2026-11-13",
     short:
       "Çoğunda evet, sınav gerekiyor: 14 programın 8'i İngilizce lisansı yalnızca AB/AEA veya İngilizce konuşulan ülkelerden kabul ediyor, Türkiye bu listelerde yok. DEAI, MIR, IFROS, MATHS-DISC, SMACCs ve NeuroData Türkiye'deki İngilizce lisansı resmi yazıyla kabul ediyor.",
     body: () => (
@@ -372,11 +375,11 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr><td>EDISS</td><td>{no}. Yalnızca AB/AEA, İsviçre, BK, ABD, Kanada, Avustralya, YZ.</td><td className="num">IELTS 6,5 (bölüm ≥ 6) · TOEFL 93 / 4,5</td><td>Yok</td></tr>
               <tr><td>CYBERSURE</td><td>{no}. Yalnızca AB/AEA, İsviçre, BK, ABD, Kanada, Avustralya, YZ.</td><td className="num">IELTS 6,5 (yazma 6) · TOEFL 92 / 4,5</td><td>"Varsa" yükle</td></tr>
               <tr><td>EMAI</td><td>{no}. Lisans listedeki ülkelerden değilse sertifika şart.</td><td className="num">IELTS 6,5 (her bölüm 6,5)</td><td>Yok</td></tr>
-              <tr><td>AISS</td><td>{no}. Tallinn: yalnızca ABD, Kanada, Avustralya, YZ, BK, İsviçre, AB/AEA. Ayrıca İngilizce mülakat.</td><td className="num">IELTS 6,5 (bölüm ≥ 5,5) · TOEFL 92 / 4</td><td>Yok</td></tr>
+              <tr><td>AISS</td><td>{no}. Tallinn: yalnızca ABD, Kanada, Avustralya, YZ, BK, İsviçre, AB/AEA. Ayrıca İngilizce mülakat.</td><td className="num">IELTS 6,5 (bölüm ≥ 5,5) · TOEFL 92 / 4 (Tallinn 0449 zorunlu)</td><td>Yok</td></tr>
               <tr><td>CoDaS</td><td>{no}. AB/AEA ve sayılı ülkeler; o ülkede yaşayarak okunmuş olmalı.</td><td className="num">IELTS 6,5 (yazma 6) · TOEFL 92 / 4,5; sınav 1 Aralık 2024'ten sonra</td><td>Yok</td></tr>
               <tr><td>IMLEX</td><td>{no}. AB/AEA ve 35 ülkelik liste; Türkiye yok.</td><td className="num">IELTS 6,5 · TOEFL 92 / 4,5 · PTE 68</td><td>Yok</td></tr>
               <tr><td>Imaging</td><td>{no}. AB/AEA, İsviçre, ABD, Kanada, BK, İrlanda, Avustralya, YZ.</td><td className="num">IELTS 6 · TOEFL iBT 78</td><td>Yok</td></tr>
-              <tr><td>MULTICOM</td><td>{no}. Yalnızca ABD, BK, Kanada, İrlanda, Avustralya, YZ, Singapur. Yerine 5 yıl tamamen İngilizce iş deneyimi sayılabiliyor.</td><td className="num">IELTS 7,5 · TOEFL 105</td><td>GMAT 570 dil belgesi sayılıyor</td></tr>
+              <tr><td>MULTICOM</td><td>{no}. Yalnızca ABD, BK, Kanada, İrlanda, Avustralya, YZ, Singapur. Yerine 5 yıl tamamen İngilizce iş deneyimi sayılabiliyor.</td><td className="num">IELTS 7,5 · TOEFL 105 (Home Edition yok)</td><td>GMAT 570 dil belgesi sayılıyor</td></tr>
               <tr><td>CDE, CyberMACS, CYBERUS, EMECS</td><td>{maybe("Bilinmiyor")}</td><td colSpan={2}>Siteler açılmadı veya kural yazmıyor; CYBERUS 2027'de yeni adla açılacak.</td></tr>
             </tbody>
           </table>
@@ -456,7 +459,7 @@ export const QA_2026_10_30: QaEntry[] = [
     q: "IELTS isteyen okullar için hangi tür IELTS'e girmem lazım?",
     topic: "Dil şartı",
     asked: "2026-10-30",
-    checked: "2026-10-30",
+    checked: "2026-11-13",
     short:
       "IELTS Academic'e gir (General Training'e değil), bir sınav merkezinde; kâğıt ya da bilgisayar fark etmez. Evden yapılan IELTS Online'ı ve tek bölüm tekrarını (One Skill Retake) seçme, bazı okullar kabul etmiyor. Hedef puan genel 7,0 ve her bölüm en az 6,5. Türkiye'de IELTS'i yalnızca Bilkent ve Boğaziçi kabul ediyor; Türkiye'ye de başvuracaksan TOEFL iBT daha çok yerde geçiyor.",
     body: () => (
@@ -466,11 +469,11 @@ export const QA_2026_10_30: QaEntry[] = [
           <table className="qa-table">
             <thead><tr><th>Tür</th><th>Ne için</th><th>Senin için</th></tr></thead>
             <tbody>
-              <tr><td><b>IELTS Academic</b><span className="sub">Sınav merkezinde, kâğıtla veya bilgisayarla</span></td><td>Üniversite başvurusu</td><td>{yes}. IELTS kabul eden her okul bunu kabul ediyor. Bilkent bilgisayarlı ve kâğıt sınavı açıkça kabul ediyor.</td></tr>
+              <tr><td><b>IELTS Academic</b><span className="sub">Sınav merkezinde, kâğıtla veya bilgisayarla</span></td><td>Üniversite başvurusu</td><td>{yes}. IELTS kabul eden her okul bunu kabul ediyor. Bilkent bilgisayarlı ve kâğıt sınavı açıkça kabul ediyor. Türkiye'de Kasım 2026 ücreti British Council'da 12.000 TL, IDP'de 12.210 TL.</td></tr>
               <tr><td>IELTS General Training</td><td>Göç ve iş başvurusu</td><td>{no}. CoDaS ve RWTH açıkça reddediyor; listende yalnızca PoliMi ile TH Deggendorf (AI &amp; DS) kabul ediyor. Academic'e gir.</td></tr>
-              <tr><td>IELTS Academic Online</td><td>Evden, gözetmenli</td><td>{maybe("Riskli")}. TU Berlin, TU Wien, AISS, CoDaS ve IMLEX kabul ediyor; EDISS kabul etmiyor; çoğu okul yazmıyor.</td></tr>
-              <tr><td>One Skill Retake</td><td>Tek bölümü yeniden alma</td><td>{maybe("Riskli")}. IMLEX kabul ediyor, Bilkent kabul etmiyor; çoğu okul yazmıyor.</td></tr>
-              <tr><td>IELTS for UKVI (Academic)</td><td>İngiltere vizesi</td><td>{maybe("Gerek yok")}. Aynı sınav, daha pahalı. CoDaS ve IMLEX kabul ediyor; başka bir sebebin yoksa normal Academic'e gir.</td></tr>
+              <tr><td>IELTS Academic Online</td><td>Evden, gözetmenli</td><td>{maybe("Riskli")}. TU Berlin, TU Wien, AISS, CoDaS ve IMLEX kabul ediyor; EDISS ve Boğaziçi kabul etmiyor; çoğu okul yazmıyor.</td></tr>
+              <tr><td>One Skill Retake</td><td>Tek bölümü yeniden alma</td><td>{maybe("Riskli")}. IMLEX kabul ediyor, Bilkent kabul etmiyor; çoğu okul yazmıyor. IDP Türkiye merkezlerde OSR desteği sunuyor ancak çevrimiçi sabit fiyat yayımlamıyor.</td></tr>
+              <tr><td>IELTS for UKVI (Academic)</td><td>İngiltere vizesi</td><td>{maybe("Gerek yok")}. Aynı sınav, daha pahalı (Türkiye'de British Council 13.220 TL, IDP 13.500 TL; Life Skills 10.000 / 10.710 TL). CoDaS ve IMLEX kabul ediyor; başka bir sebebin yoksa normal Academic'e gir.</td></tr>
             </tbody>
           </table>
         </div>
@@ -482,7 +485,7 @@ export const QA_2026_10_30: QaEntry[] = [
             <tbody>
               <tr className="qa-group"><td colSpan={4}>Türkiye</td></tr>
               <tr><td><U id="bilkent" /></td><td>Academic, bilgisayarlı veya kâğıt. One Skill Retake kabul edilmiyor.</td><td className="num">6,5, her bölüm ≥ 5,5</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="boun" /></td><td>Academic</td><td className="num">6,5 ve Academic Writing 6,5</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="boun" /></td><td>Academic (Online yok)</td><td className="num">6,5 · Yazma 6,5 (veya TWE Pass)</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="odtu" /></td><td>{no}. Eşdeğerlik tablosunda yok; sayfa, 23 Aralık 2022'den sonra alınan IELTS'i geçersiz sayıyor.</td><td>—</td><td><Src k="resmi" /></td></tr>
               <tr><td><U id="itu" />, <U id="koc" />, <U id="sabanci" />, <U id="ozu" />, <U id="tobb" />, <U id="gsu" />, <U id="hacettepe" /></td><td>{no}. Kabul edilen sınav listelerinde IELTS yok.</td><td>—</td><td><Src k="resmi" /></td></tr>
               <tr className="qa-group"><td colSpan={4}>Almanya ve Avusturya</td></tr>
@@ -526,8 +529,8 @@ export const QA_2026_10_30: QaEntry[] = [
       </>
     ),
     unverified: [
-      "IELTS türlerinin tanımları (Academic, General Training, Online, One Skill Retake, UKVI) ve 'UKVI daha pahalı' bilgisi genel bilgi; ielts.org bu oturumda okunmadı.",
-      "Boğaziçi'nin IELTS şartı 2015 tarihli Senato belgesinden; 2026-27 bahar ilanı henüz yayımlanmadı.",
+      "Türkiye ücretleri (British Council / IDP) Kasım 2026'da resmi Türkiye sayfalarından doğrulandı; yalnızca IDP One Skill Retake ücreti çevrimiçi yayımlanmadığından yerel merkez teyidine bağlı. Küresel sınav tanımları için ielts.org ayrıca açılmadı.",
+      "Boğaziçi'nin IELTS şartı 12.06.2026 tarihinden itibaren geçerli Senato esaslarından ve Başvuru Belgeleri sayfasından doğrulandı (IELTS Online kabul edilmiyor); 2026-27 Bahar program kontenjanları ise 14–21 Aralık döneminde açılacak.",
       "RWTH: B2 6,0 eşiği ÜPO § 3 Abs. 9 PDF'inden, Academic IELTS zorunluluğu (General reddi) ise SSE/MI/HCIS resmi başvuru sayfalarından doğrulandı; yalnızca RO ID 171729 kurum numarası arama özetinden.",
       "Freiburg (IELTS Academic Online kabul; One Skill Retake yazmıyor), Hannover (Academic Online kabul; One Skill Retake yazmıyor) ve Stuttgart INFOTECH (yalnızca IELTS Academic yazıyor) için One Skill Retake kuralı resmi belgelerde anılmıyor.",
       "ÖSYM eşdeğerlik belgesi ÖSYM sunucusundan indirilemedi; aynı dosyanın Akdeniz Üniversitesi'ndeki kopyası okundu. 11 Mart 2025'ten yeni bir sürüm olup olmadığı bilinmiyor.",
@@ -559,6 +562,9 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "TH Deggendorf – Language requirements (04.11.2026, PDF)", url: "https://www.th-deg.de/Studieninteressierte/Bewerbung/language_requirements_German-English_DEG.pdf" },
       { label: "RWTH – Language requirements overview (ÜPO PDF)", url: "https://www.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaabpixuo&download=1" },
       { label: "RWTH – Software Systems Engineering, Application for Admission", url: "https://sc.informatik.rwth-aachen.de/en/studium/master/sse/application-for-admission/" },
+      { label: "Boğaziçi – Lisansüstü Programlara Başvuru Belgeleri", url: "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/BasvuruBelge/Lisansustu" },
+      { label: "British Council Türkiye – IELTS Tarihleri ve Ücretleri", url: "https://www.britishcouncil.org.tr/exam/ielts/dates-fees-locations" },
+      { label: "IDP IELTS Türkiye – Sınav Tarihleri ve Ücretleri", url: "https://ielts.idp.com/turkey/test-dates" },
     ],
   },
   {
@@ -567,9 +573,9 @@ export const QA_2026_10_30: QaEntry[] = [
     q: "IELTS yerine TOEFL'a girmem mantıklı mı? TOEFL'ı kabul etmeyecek okullar var mı?",
     topic: "Dil şartı",
     asked: "2026-10-30",
-    checked: "2026-10-30",
+    checked: "2026-11-13",
     short:
-      "Evet, mantıklı. Baktığım okulların hiçbiri TOEFL iBT'yi reddetmiyor, Türkiye'de ise IELTS'ten çok daha fazla yerde geçiyor. Dikkat edeceğin iki şey var: evden yapılan Home Edition'ı Türk okulları ve EMAI kabul etmiyor; birkaç sınavın en iyi bölümlerini birleştiren MyBest puanını TU Berlin ve Bilkent saymıyor. Sınava Türkiye'de devlet üniversitesindeki bir merkezde gir. Hedef: yeni ölçekte genel 5,0 ve her bölüm en az 4,5.",
+      "Evet, mantıklı. Baktığım okulların hiçbiri TOEFL iBT'yi reddetmiyor, Türkiye'de ise IELTS'ten çok daha fazla yerde geçiyor. Dikkat edeceğin iki şey var: evden yapılan Home Edition'ı Türk okulları, EMAI ve MULTICOM kabul etmiyor; birkaç sınavın en iyi bölümlerini birleştiren MyBest puanını TU Berlin, Bilkent ve Sabancı saymıyor. Sınava Türkiye'de devlet üniversitesindeki bir merkezde gir. Hedef: yeni ölçekte genel 5,0 ve her bölüm en az 4,5.",
     body: () => (
       <>
         <h3>Neden TOEFL?</h3>
@@ -587,11 +593,12 @@ export const QA_2026_10_30: QaEntry[] = [
             <tbody>
               <tr className="qa-group"><td colSpan={4}>Türkiye</td></tr>
               <tr><td><U id="odtu" /></td><td className="num">79 (EPE 65 karşılığı)</td><td>{no}. Türkiye'de devlet üniversitesi binasında yapılmış olmalı. 2026 sonrası belgelerde 120'lik puana bakılıyor.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="itu" /></td><td className="num">78 / 4</td><td>{no}. Senato kararıyla 2022-23 baharından beri kabul edilmiyor; sınav devlet üniversitesindeki merkezde alınmış olmalı.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="bilkent" /></td><td className="num">87 / 4,5</td><td>{no}. MyBest puanı da kabul edilmiyor. TOEFL kodu 0620.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="boun" /></td><td className="num">79, yazma ≥ 22</td><td>{maybe("Yazmıyor")}</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="koc" /> · <U id="sabanci" /> · <U id="gsu" /></td><td className="num">80 / 4 · 78 · 84</td><td rowSpan={2}>{maybe("Büyük ihtimalle hayır")}. ÖSYM kuralına göre Türkiye'de alınan sınav devlet üniversitesi binasında yapılmış olmalı; evden sınav bu şartı karşılamaz. Okulların sayfasında ayrıca yazdığını görmedim.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><U id="ozu" /> · <U id="tobb" /> · <U id="hacettepe" /></td><td className="num">66 · YDS karşılığı · YDS karşılığı</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="itu" /></td><td className="num">78 / *4 (OTE 111 · e-TEP 50)</td><td>{no}. Senato 808/838/903 gereği Home Ed. ve çevrimiçi sınavlar kabul edilmiyor; sınav devlet üniversitesindeki merkezde alınmalı, başvuruda çıktı + ETS "View Order Confirmation" yükleniyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="bilkent" /></td><td className="num">87 / 4,5</td><td>{no}. MyBest puanı da kabul edilmiyor; doktorada Türkiye'de devlet üniversitesi binası şartı var. TOEFL kodu 0620.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="boun" /></td><td className="num">Genel 4,5 · her bölüm 4,5 (veya TWE Pass)</td><td>{no}. 12.06.2026 Senato esasları ve Başvuru Belgeleri sayfasına göre Home Edition kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="sabanci" /> · <U id="ozu" /></td><td className="num">80 / 4 · 66 (Finans 78)</td><td>{no}. Her iki üniversitenin resmi sayfası TOEFL Home Edition'ı açıkça reddediyor; Türkiye'de devlet üniversitesi binası şartı geçerli (Sabancı MyBest/Best Score da kabul etmiyor).</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="koc" /> · <U id="gsu" /></td><td className="num">80 / 4 · 84</td><td rowSpan={2}>{maybe("Büyük ihtimalle hayır")}. ÖSYM/ÜAK kuralına göre Türkiye'de alınan sınav devlet üniversitesi binasında yapılmış olmalı; evden sınav bu şartı karşılamaz. Koç, GSÜ, TOBB ETÜ ve Hacettepe sayfalarında ayrıca "Home Edition" kelimesi geçmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td><U id="tobb" /> · <U id="hacettepe" /></td><td className="num">YDS karşılığı (iBT) · Bilgisayar Müh. 84 (Dr. 96)</td><td><Src k="resmi" /></td></tr>
               <tr className="qa-group"><td colSpan={4}>Almanya ve Avusturya</td></tr>
               <tr><td><P k="tu-berlin/computer-science">TU Berlin</P></td><td className="num">86 / 4,5</td><td>{yes}. MyBest kabul edilmiyor, tek oturumdaki puan sayılıyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tuwien/data-science">TU Wien</P></td><td className="num">87 / 4,5</td><td>{yes}</td><td><Src k="resmi" /></td></tr>
@@ -616,7 +623,8 @@ export const QA_2026_10_30: QaEntry[] = [
               <tr><td>EMAI</td><td className="num">90, her bölüm ≥ 22</td><td>{no}. Açıkça kabul edilmiyor.</td><td><Src k="resmi" /></td></tr>
               <tr><td>EDISS · CYBERSURE · CoDaS · IMLEX</td><td className="num">93 / 4,5 · 92 / 4,5 · 92 / 4,5 · 92 / 4,5</td><td>{maybe("Bu oturumda bakılmadı")}</td><td><Src k="resmi" /></td></tr>
               <tr><td>AISS · MIR · SMACCs · NeuroData</td><td className="num">92 / 4 · 90 · 90 · 85</td><td>{maybe("Bu oturumda bakılmadı")}</td><td><Src k="resmi" /></td></tr>
-              <tr><td>MATHS-DISC · Imaging · DEAI · MULTICOM</td><td className="num">80 · 78 · 72 · 105</td><td>{maybe("Bu oturumda bakılmadı")}</td><td><Src k="resmi" /></td></tr>
+              <tr><td>MULTICOM</td><td className="num">105</td><td>{no}. Başvuru sayfası TOEFL Home Edition'ı açıkça reddediyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>MATHS-DISC · Imaging · DEAI</td><td className="num">80 · 78 · 72</td><td>{maybe("Bu oturumda bakılmadı")}</td><td><Src k="resmi" /></td></tr>
             </tbody>
           </table>
         </div>
@@ -637,9 +645,8 @@ export const QA_2026_10_30: QaEntry[] = [
       </>
     ),
     unverified: [
-      "ÖSYM'nin yeni 1–6 ölçeği için tablo yayımlayıp yayımlamadığı bilinmiyor; okunan 11 Mart 2025 belgesi yalnızca 0–120 ölçeğini içeriyor.",
-      "Koç, Sabancı, GSÜ, Özyeğin, TOBB ETÜ ve Hacettepe'nin Home Edition'ı kabul etmediği ÖSYM'nin 'devlet üniversitesi binası' kuralından çıkarım; okulların sayfalarında açıkça okunmadı. Bu okulların eşikleri önceki cevaplardan, bugün yeniden açılmadı.",
-      "Boğaziçi'nin TOEFL eşiği 2015 tarihli Senato belgesinden; Home Edition kuralı yazmıyor.",
+      "ÖSYM'nin yeni 1–6 ölçeği için eşdeğerlik tablosu yayımlayıp yayımlamadığı bilinmiyor; okunan 14.03.2025 tarihli ÖSYM ve Hacettepe belgeleri yalnızca 0–120 ölçeğini içeriyor (İTÜ 04.06.2026 ve Boğaziçi 12.06.2026 Senato esasları ile Bilkent/Koç/Sabancı kendi 1–6 karşılıklarını yayımladı).",
+      "Koç, GSÜ, TOBB ETÜ ve Hacettepe sayfalarında açıkça 'Home Edition' ibaresi geçmiyor; reddetme değerlendirmesi ÖSYM/ÜAK'ın 'Türkiye'de devlet üniversitesi binası' şartına dayanıyor. Boğaziçi, İTÜ, Bilkent, Sabancı ve Özyeğin ise Home Edition'ı açıkça reddediyor.",
       "RWTH için 8504 kodu GRE PDF'inde doğrulandı; TOEFL için RWTHonline doğrulaması esas, eski rehberdeki 8504 notu teyit bekliyor.",
       "KIT, Bonn, TU Dresden, RWTH, FU Berlin, Goethe, RPTU, TUM, Mannheim, UniBo ve EMAI dışındaki Erasmus Mundus programları Home Edition hakkında bir şey yazmıyor ya da bu oturumda bakılmadı.",
       "Würzburg CS sayfasında TOEFL eşiği yok. Heidelberg, Stuttgart CS, LMU, FAU (Anubis koruması), Frankfurt UAS (site yenileniyor) ile CDE, CyberMACS, CYBERUS ve EMECS'in TOEFL kurallarına bu soru için bakılmadı.",
@@ -673,6 +680,13 @@ export const QA_2026_10_30: QaEntry[] = [
       { label: "PoliMi – List of documents required (TOEFL Home Edition)", url: "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application/list-of-documents-required-by-the-admissions-office" },
       { label: "UniBo AI – How to enrol", url: "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol" },
       { label: "UPF – Master's admission requirements (EMAI bölümü)", url: "https://www.upf.edu/web/masters/1_requisits" },
+      { label: "Boğaziçi – Lisansüstü Programlara Başvuru Belgeleri", url: "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/BasvuruBelge/Lisansustu" },
+      { label: "Sabancı – Graduate Applications Requirements 2026-27", url: "https://www.sabanciuniv.edu/en/academic/admissions/graduate-applications-requirements" },
+      { label: "Özyeğin FBE – Application and Admission", url: "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission" },
+      { label: "Hacettepe FBE – 2026-27 Güz Başvuru Koşulları (PDF)", url: "https://fs.hacettepe.edu.tr/fenbilimleri/dosyalar/basvuru_kontenjan_kesinkayit/26-27guzbasvurukosullari25.pdf" },
+      { label: "GSÜ FBE – Yüksek Lisans Programları", url: "https://fbe.gsu.edu.tr/tr/basvuru/yuksek-lisans-programlari" },
+      { label: "TOBB ETÜ FBE – Başvuru Bilgileri", url: "https://www.etu.edu.tr/tr/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri" },
+      { label: "MULTICOM – How to apply", url: "https://multicom-em.eu/how-to-apply/" },
     ],
   },
 ];

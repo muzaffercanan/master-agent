@@ -451,7 +451,7 @@
       "selfFundedFee": { "amount": 2000, "currency": "EUR", "per": "semester" },
       "requirements": "Tanınmış lisans; mühendislik, bilgisayar, doğa, sosyal bilimler, tasarım, istatistik veya işletme. IELTS 6,5 (her bölüm ≥ 5,5), motivasyon videosu, portfolyo, kendi finansman planı ve mülakat.",
       "admission": {
-        "english": { "ielts": 6.5, "toefl": 92, "cambridge": "B2 First 169 / C1 Advanced 169", "moiAccepted": false, "note": "IELTS Academic veya IELTS Online, her bölüm ≥ 5,5. TOEFL iBT 21 Ocak 2026'dan önce 92 (bölüm ≥ 20), sonra 4 (her bölüm ≥ 4). PTE Academic 62. Sonuç derslerin başladığı gün geçerli olmalı (iki yıldan eski olmamalı)." },
+        "english": { "ielts": 6.5, "toefl": 92, "cambridge": "B2 First 169 / C1 Advanced 169", "moiAccepted": false, "note": "IELTS Academic veya IELTS Online, her bölüm ≥ 5,5. TOEFL iBT 21 Ocak 2026'dan önce 92 (bölüm ≥ 20), sonra 4 (her bölüm ≥ 4; Tallinn Üniv. ETS kodu 0449). PTE Academic 62. Sonuç derslerin başladığı gün geçerli olmalı (iki yıldan eski olmamalı)." },
         "gre": { "policy": "no" },
         "interview": "Belge turunu geçenlerin bir kısmı İngilizce mülakata çağrılır: 15 dk (10 dk sunum, 5 dk soru). Okunan veya ezber cevap puan kaybettirir.",
         "documents": [

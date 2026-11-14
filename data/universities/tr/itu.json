@@ -48,8 +48,8 @@
       "note": "2026-27 güz: 24 Nisan – 26 Haziran 2026. Bilgisayar Müh. mülakatları 1–3 Temmuz, sonuçlar 8 Temmuz 2026."
     }
   ],
-  "admissionsSummary": "ALES veya GRE zorunlu. Başvuruda İngilizce belgesi şart değil; belge verene kadar ders alınamaz. Eşikler: İTÜ YDY 65, YDS/YÖKDİL 65, TOEFL iBT 78 (yeni ölçekte 4), PTE 67, e-TEP 50. Transkript, CV, niyet mektubu, her tercih için en az 2 referans (biri akademik; hoca sistemden gelen bağlantıyla form doldurur veya mektup yükler, aday yükleyemez).",
-  "fundingSummary": "Devlet: tezli programlarda harç yok. II. öğretim tezsizler ücretli.",
+  "admissionsSummary": "ALES veya GRE zorunlu. Başvuruda İngilizce belgesi şart değil; belge verene kadar ders alınamaz. Tezli YL/Dr eşikleri: İTÜ YDY 65, YDS/e-YDS/YÖKDİL 65, TOEFL iBT 78 (26.01.2026+ *4), PTE 67, OTE 111/140, e-TEP 50; IELTS tabloda yok (Home Ed./çevrimiçi yok; TOEFL/PTE/OTE yalnızca devlet üniv. binaları, Senato 808/838/903). View Order Confirmation + puan çıktısı yüklenir (7117 ilanda geçmez). Transkript, CV, niyet mektubu, her tercih için en az 2 referans (biri akademik; hoca bağlantıyla form/mektup verir, aday yükleyemez).",
+  "fundingSummary": "Devlet: tezli programlarda normal sürede harç yok. II. öğretim tezsizler 3 dönemde 90.000–585.000 TL (Büyük Veri 540.000 TL [15.000 TL/kredi], Exec MBA 585.000 TL). Yurtlar 01.11.2026+ 2.300–17.800 TL/ay (%40 engelli hariç 35 yaşını dolduran alınmaz; MasterBee en fazla +2 dönem).",
   "scholarships": [],
   "people": [
     "Sanem Sarıel: robotik, yapay zekâ",
@@ -61,8 +61,12 @@
   ],
   "links": [
     {
-      "label": "Kontenjan ve şartlar",
-      "url": "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/program-kontenjan-sartlar.php?level=LU"
+      "label": "T.C. vatandaşı lisansüstü duyurusu",
+      "url": "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/tc-vatandasi.php"
+    },
+    {
+      "label": "Geçerli İngilizce sınavlar (Senato)",
+      "url": "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/ingilizce-gecerli-sinavlar.php"
     },
     {
       "label": "Bilgisayar Müh. şartları",
@@ -78,7 +82,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-09-26",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -125,7 +129,7 @@
           "scale": 4
         },
         "english": {
-          "note": "YDS 65 / TOEFL iBT 78 (yeni ölçekte 4). İTÜ Senato kararları: TOEFL iBT Home Edition 2022-23 baharından beri kabul edilmiyor; TOEFL sınavı devlet üniversitesindeki bir test merkezinde alınmış olmalı. TOEFL 2 yıl, YDS 5 yıl geçerli. 2026-27 güz ilanı (12 Kasım 2026): başvuruda dil belgesi zorunlu değil; belgesiz kabul alan YL öğrencisi kayıt yaptırabilir ama İngilizce istenen programda belge vermeden ders alamaz. TOEFL internet çıktısı yükleyen aday ETS hesabındaki 'view order' onay e-postasının görüntüsünü de yükler.",
+          "note": "YDS/e-YDS/YÖKDİL 65, TOEFL iBT 78 (26.01.2026 sonrası *4), PTE 67, OTE 111/140, e-TEP 50 veya İTÜ YDY 65; IELTS tabloda yok. Senato kararları: TOEFL Home Edition kabul edilmez; TOEFL/PTE/OTE devlet üniversitesi binasında alınmalıdır. TOEFL 2 yıl, YDS 5 yıl geçerli. Başvuruda dil belgesi zorunlu değil (belgesiz kayıtlı YL öğrencisi belge vermeden ders alamaz). İlanda ETS kodu (7117) yer almaz; çıktı yükleyen aday ETS 'View Order Confirmation' ekran görüntüsünü ekler.",
           "yds": 65,
           "toefl": 78
         },
@@ -178,7 +182,7 @@
           "scale": 4
         },
         "english": {
-          "note": "YDS 65 / TOEFL iBT 78 (yeni ölçekte 4). İTÜ Senato kararları: TOEFL iBT Home Edition 2022-23 baharından beri kabul edilmiyor; TOEFL sınavı devlet üniversitesindeki bir test merkezinde alınmış olmalı. TOEFL 2 yıl, YDS 5 yıl geçerli. 2026-27 güz ilanı (12 Kasım 2026): başvuruda dil belgesi zorunlu değil; belgesiz kabul alan YL öğrencisi kayıt yaptırabilir ama İngilizce istenen programda belge vermeden ders alamaz. TOEFL internet çıktısı yükleyen aday ETS hesabındaki 'view order' onay e-postasının görüntüsünü de yükler.",
+          "note": "YDS/e-YDS/YÖKDİL 65, TOEFL iBT 78 (26.01.2026 sonrası *4), PTE 67, OTE 111/140, e-TEP 50 veya İTÜ YDY 65; IELTS tabloda yok. Senato kararları: TOEFL Home Edition kabul edilmez; TOEFL/PTE/OTE devlet üniversitesi binasında alınmalıdır. TOEFL 2 yıl, YDS 5 yıl geçerli. Başvuruda dil belgesi zorunlu değil (belgesiz kayıtlı YL öğrencisi belge vermeden ders alamaz). İlanda ETS kodu (7117) yer almaz; çıktı yükleyen aday ETS 'View Order Confirmation' ekran görüntüsünü ekler.",
           "yds": 65,
           "toefl": 78
         },
@@ -231,7 +235,7 @@
           "scale": 4
         },
         "english": {
-          "note": "YDS 65 / TOEFL iBT 78 (yeni ölçekte 4). İTÜ Senato kararları: TOEFL iBT Home Edition 2022-23 baharından beri kabul edilmiyor; TOEFL sınavı devlet üniversitesindeki bir test merkezinde alınmış olmalı. TOEFL 2 yıl, YDS 5 yıl geçerli. 2026-27 güz ilanı (12 Kasım 2026): başvuruda dil belgesi zorunlu değil; belgesiz kabul alan YL öğrencisi kayıt yaptırabilir ama İngilizce istenen programda belge vermeden ders alamaz. TOEFL internet çıktısı yükleyen aday ETS hesabındaki 'view order' onay e-postasının görüntüsünü de yükler.",
+          "note": "YDS/e-YDS/YÖKDİL 65, TOEFL iBT 78 (26.01.2026 sonrası *4), PTE 67, OTE 111/140, e-TEP 50 veya İTÜ YDY 65; IELTS tabloda yok. Senato kararları: TOEFL Home Edition kabul edilmez; TOEFL/PTE/OTE devlet üniversitesi binasında alınmalıdır. TOEFL 2 yıl, YDS 5 yıl geçerli. Başvuruda dil belgesi zorunlu değil (belgesiz kayıtlı YL öğrencisi belge vermeden ders alamaz). İlanda ETS kodu (7117) yer almaz; çıktı yükleyen aday ETS 'View Order Confirmation' ekran görüntüsünü ekler.",
           "yds": 65,
           "toefl": 78
         },

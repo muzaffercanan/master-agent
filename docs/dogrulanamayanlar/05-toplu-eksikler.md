@@ -23,8 +23,8 @@ Tek satırda onlarca okul veya programı kapsayan, veri tamlığı (`npm run aud
 
 ## Parça 5: Tüm atlası kapsayan Soru-Cevap çapraz kontrolleri
 
-- [ ] **Özyeğin, Boğaziçi, Galatasaray, diğer Alman okulları, İtalya ve Avusturya programlarının referans şartı**
-  - Neden: okul kayıtlarında referans bilgisi yok; sayfalar açılmadı. (10 Kasım 2026: Özyeğin bahar 2026-27 ilan sayfası okundu; referanstan söz etmiyor ama başvuru sistemi açılmadığı için açık kaldı. RPTU, Konstanz, PoliTo, Sapienza ve WU'nun kayıtlardaki referans şartları Soru-Cevap tablosuna eklendi.)
+- [ ] **Özyeğin, Galatasaray, diğer Alman okulları, İtalya ve Avusturya programlarının referans şartı**
+  - Neden: okul kayıtlarında referans bilgisi yok; sayfalar açılmadı. (10 Kasım 2026: Özyeğin bahar 2026-27 ilan sayfası okundu; referanstan söz etmiyor ama başvuru sistemi açılmadığı için açık kaldı. RPTU, Konstanz, PoliTo, Sapienza ve WU'nun kayıtlardaki referans şartları Soru-Cevap tablosuna eklendi. 13 Kasım 2026: Boğaziçi resmi sayfadan doğrulanarak kapatıldı.)
   - Şu an: Soru-Cevap `referans-mektubu` tablosunda "kayıtta referans şartı yok; bakılmadı".
   - Nereden: her programın resmi başvuru sayfası.
 - [ ] **TOEFL/IELTS bölüm alt sınırı olmadığı yalnızca kayıtların sessizliğinden çıkarılan okullar**

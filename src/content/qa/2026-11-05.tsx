@@ -29,9 +29,9 @@ export const QA_2026_11_05: QaEntry[] = [
     q: "Elimizdeki programlarda \"TOEFL'dan şu puanın üstünde almalısın, bir de her bölümden (reading, listening, writing, speaking) en az şu kadar almalısın\" tarzı kural koyan programlar veya okullar var mı? Varsa hangileri?",
     topic: "Sınavlar",
     asked: "2026-11-05",
-    checked: "2026-11-05",
+    checked: "2026-11-13",
     short:
-      "Var, ama azınlıkta. Almanya'da TU Dresden CS (TOEFL her bölüm ≥ 20, yeni ölçekte ≥ 4; IELTS her bölüm ≥ 6), KIT (IELTS hiçbir bölüm 5,5'in altında değil) ve TH Deggendorf AI & DS (IELTS her bölüm 5,5–6,5; TOEFL'da bölüm şartı yok) alt sınır koyuyor; JKU'da da var ama özetten okundu. TU Braunschweig DS'nin Ağustos 2024 yönetmeliğinde bölüm şartı yok (24/22/25/24 yalnızca DAAD kaydındaydı). Türkiye'de Bilkent (IELTS her bölüm ≥ 5,5) ve Boğaziçi (yazma bölümü), Erasmus Mundus'ta yedi program bölüm şartı koyuyor. RWTH, TU Berlin, Bonn, Saarland, Tübingen, TU Wien ve Heidelberg yalnızca toplam puana bakıyor.",
+      "Var, ama azınlıkta. Almanya'da TU Dresden CS (TOEFL her bölüm ≥ 20, yeni ölçekte ≥ 4; IELTS her bölüm ≥ 6), KIT (IELTS hiçbir bölüm 5,5'in altında değil) ve TH Deggendorf AI & DS (IELTS her bölüm 5,5–6,5; TOEFL'da bölüm şartı yok) alt sınır koyuyor; JKU'da da var ama özetten okundu. TU Braunschweig DS'nin Ağustos 2024 yönetmeliğinde bölüm şartı yok (24/22/25/24 yalnızca DAAD kaydındaydı). Türkiye'de Bilkent (IELTS her bölüm ≥ 5,5) ve Boğaziçi (TOEFL 12.06.2026+: her bölüm ≥ 4,5; IELTS yazma ≥ 6,5), Erasmus Mundus'ta yedi program bölüm şartı koyuyor. RWTH, TU Berlin, Bonn, Saarland, Tübingen, TU Wien ve Heidelberg yalnızca toplam puana bakıyor.",
     body: () => (
       <>
         <h3>Bölüm başına alt sınır koyanlar</h3>
@@ -69,15 +69,15 @@ export const QA_2026_11_05: QaEntry[] = [
               <tr className="qa-group"><td colSpan={4}>Türkiye</td></tr>
               <tr>
                 <td><U id="bilkent" /></td>
-                <td className="num">87 (yeni ölçekte 4,5), bölüm şartı yok</td>
-                <td className="num">6,5, her bölüm ≥ 5,5</td>
-                <td><Src k="kayit" /></td>
+                <td className="num">87 (yeni ölçekte 4,5), bölüm şartı yok (Home Ed. ve MyBest yok)</td>
+                <td className="num">6,5, her bölüm ≥ 5,5 (OSR yok)</td>
+                <td><Src k="resmi" /></td>
               </tr>
               <tr>
                 <td><U id="boun" /></td>
-                <td className="num">79, yazma ≥ 22</td>
-                <td className="num">6,5, yazma ≥ 6,5</td>
-                <td><Src k="kayit" /></td>
+                <td className="num">12.06.2026+: 4,5 ve her bölüm ≥ 4,5 (yazma &lt; 4,5 ise TWE Pass; Home Ed. yok)</td>
+                <td className="num">6,5, yazma ≥ 6,5 (veya TWE Pass; Online yok)</td>
+                <td><Src k="resmi" /></td>
               </tr>
               <tr className="qa-group"><td colSpan={4}>Erasmus Mundus</td></tr>
               <tr><td><Em id="emai">EMAI</Em></td><td className="num">her bölüm ≥ 22 (eski ölçek); Home Edition yok</td><td className="num">6,5, her bölüm ≥ 6,5</td><td><Src k="kayit" /></td></tr>
@@ -119,20 +119,20 @@ export const QA_2026_11_05: QaEntry[] = [
         <h3>Dikkat edilecek iki şey</h3>
         <ul>
           <li><b>MyBest:</b> TOEFL'ın birkaç sınavın en iyi bölümlerini birleştiren "MyBest" puanını RWTH, TH Deggendorf, TU Berlin ve Bilkent kabul etmiyor. CYBERSURE de farklı tarihlerin puanlarının birleştirilemeyeceğini yazıyor. Bölüm şartını tek bir sınavda tutturman gerekiyor.</li>
-          <li><b>Boğaziçi değişiyor olabilir:</b> Yabancı Diller Yüksekokulu'nun eşdeğerlik sayfası 12 Haziran 2026'dan itibaren lisans öğrencileri için TOEFL'da genel 4,5 ve her bölüm ≥ 4,5 istiyor (yazma eksikse ayrı yazma sınavıyla tamamlanabiliyor) ve Home Edition'ı kabul etmiyor. Bu sayfa lisans için; yüksek lisans ilanının yeni ölçekte ne isteyeceğini bir sonraki ilanda kontrol et.</li>
+          <li><b>Boğaziçi değişiyor olabilir → artık yürürlükte:</b> 12 Haziran 2026 tarihinden itibaren geçerli Senato esasları ve Lisansüstü Başvuru Belgeleri sayfasına göre Boğaziçi yüksek lisansta TOEFL iBT'de genel 4,5 ve <b>dört bölümün her birinden en az 4,5</b> istiyor (yalnız yazma 4,5 altındaysa YADYOK TWE Pass tamamlıyor; Home Edition ve IELTS Online kabul edilmiyor; IELTS Academic 6,5 ve yazma 6,5 veya TWE Pass).</li>
         </ul>
 
         <h3>Senin için hedef</h3>
         <ul>
-          <li><b>TOEFL:</b> yeni ölçekte genel 5,0 ve her bölüm en az 4,5. Bu, yeni ölçekte yazılmış bütün bölüm şartlarını (TU Dresden ≥ 4, JKU ≥ 4,5, CYBERSURE ≥ 4,5, EDISS ve AISS ≥ 4) ve toplamda Tübingen ile Bonn'un 5,0'ını karşılar. EMAI yalnızca eski ölçekte yazıyor; yeni ölçek karşılığını programa sor.</li>
+          <li><b>TOEFL:</b> yeni ölçekte genel 5,0 ve her bölüm en az 4,5. Bu, yeni ölçekte yazılmış bütün bölüm şartlarını (TU Dresden ≥ 4, JKU ≥ 4,5, CYBERSURE ≥ 4,5, Boğaziçi ≥ 4,5, EDISS ve AISS ≥ 4) ve toplamda Tübingen ile Bonn'un 5,0'ını karşılar. EMAI yalnızca eski ölçekte yazıyor; yeni ölçek karşılığını programa sor.</li>
           <li><b>IELTS:</b> genel 7,0 ve her bölüm en az 6,5. EMAI ve JKU'nun "her bölüm 6,5" şartı en yükseği; TU Dresden 6,0, KIT, TH Deggendorf ve Bilkent 5,5 istiyor.</li>
           <li>Zayıf bölümün yazma veya konuşma olacaksa, onlara ayrıca çalış: Boğaziçi, CoDaS ve CYBERSURE özellikle yazmaya bakıyor.</li>
         </ul>
       </>
     ),
     unverified: [
-      "Boğaziçi yüksek lisans: 'TOEFL 79, yazma 22; IELTS 6,5, yazma 6,5' uygulamadaki kayıttan; bulunan resmi belge 2017 tarihli. Yeni TOEFL ölçeğinde yüksek lisans için ne istendiği bilinmiyor.",
-      "KIT, Bilkent ve Erasmus Mundus satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı.",
+      "Boğaziçi yüksek lisans: 12.06.2026 Senato esasları ve Başvuru Belgeleri sayfası doğrulandı; 2026-27 Bahar ilanındaki program kontenjan ve özel şartları ise 14–21 Aralık döneminde açıklanacak.",
+      "KIT ve Erasmus Mundus satırları uygulamanın kayıtlarından; bu soru için yeniden açılmadı.",
       "Mannheim, Freiburg, TU Darmstadt, Stuttgart INFOTECH, FAU IIS, Bochum, Hannover, Heidelberg DCS/MMLDS, diğer İtalyan ve Türk okullarının bölüm şartı olmadığı yalnızca kayıtların sessizliğinden çıkarıldı.",
       "EMAI'nin eski ölçekteki bölüm şartının yeni ölçek karşılığı yazmıyor.",
     ],
@@ -151,7 +151,9 @@ export const QA_2026_11_05: QaEntry[] = [
       { label: "JKU – Language Proficiency in English", url: "https://www.jku.at/en/degree-programs/students/start-your-studies/proof-of-language-proficiency/language-proficiency-in-english/" },
       { label: "Heidelberg – Scientific Computing, How to apply", url: "https://mastersc.iwr.uni-heidelberg.de/application-admission/how-to-apply" },
       { label: "Boğaziçi YADYOK – Exams Equivalent to BÜYES/BUEPT", url: "https://yadyok.bogazici.edu.tr/en/pages/exams-equivalent-to-buyesbuept-and-other-exem/2446" },
-      { label: "Boğaziçi – Başvuru Belgeleri (2017, PDF)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/Assets/Documents/Dosyalar/Basvuru_Belgeleri.pdf" },
+      { label: "Boğaziçi – Lisansüstü Programlara Başvuru Belgeleri", url: "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/BasvuruBelge/Lisansustu" },
+      { label: "Boğaziçi – Senato tarafından kabul edilen dil yeterlik sınavları (DOCX)", url: "https://mediastore.cc.bogazici.edu.tr/web/userfiles/files/Assets/Documents/Dosyalar/senato_tarafindan_kabul_edilen_dil_yeterlik_sinavlari.docx" },
+      { label: "Bilkent MFBE – Application Requirements", url: "https://mfbe.bilkent.edu.tr/?page_id=17" },
       { label: "Pisa Computer Science – Degrees offered in English", url: "https://didattica.di.unipi.it/en/internazionale/degrees-offered-in-english/" },
       { label: "Pisa MSc Computer Science – English B2 certification", url: "https://didattica.di.unipi.it/en/master-programme-in-computer-science/english-b2-certification/" },
       { label: "Università di Pisa CLI – Certificazioni Internazionali (Equipollenze)", url: "https://www.cli.unipi.it/certificazioni-internazionali" },

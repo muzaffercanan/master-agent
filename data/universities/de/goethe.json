@@ -38,7 +38,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-10-24",
+  "verifiedAt": "2026-11-13",
   "programs": [
     {
       "scholarships": [
@@ -133,7 +133,7 @@
           "ielts": 7,
           "toefl": 93,
           "moiAccepted": true,
-          "note": "En az bir yıl tamamen İngilizce üniversite eğitimi resmi yazıyla belgelenirse ya da lise en az iki yıl İngilizceyse sınav gerekmez (GSEFM)."
+          "note": "En az bir yıl tamamen İngilizce üniversite eğitimi resmi yazıyla belgelenirse ya da lise en az iki yıl İngilizceyse sınav gerekmez (GSEFM; TOEFL DI kodu 7276)."
         }
       },
       "costs": {

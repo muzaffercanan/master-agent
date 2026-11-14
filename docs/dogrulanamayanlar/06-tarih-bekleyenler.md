@@ -2,20 +2,24 @@
 
 Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı için şu an web'den doğrulanamayan maddeler. Duyuru/tarih geldikçe kontrol edilir.
 
-## Tarih bekleyenler: Türkiye (Bahar 2026–27)
+## Tarih bekleyenler: Türkiye (Bahar 2026–27 ve 2027 takvimleri)
 
-- [ ] **ODTÜ, Hacettepe ve Galatasaray bahar 2026-27 başvuru tarihleri; Boğaziçi Bilgisayar Müh. bahar kontenjanı**
-  - Neden: 10 Kasım 2026'da ODTÜ FBE/Enformatik, Hacettepe FBE/Bilişim ve GSÜ FBE duyurularında bahar ilanı henüz yoktu; Boğaziçi bahar penceresi (`14–21 Aralık`) kesin ama bölüm kontenjanları henüz ilan edilmedi. (10 Kasım ve Genel kayıtları birleştirildi.)
-  - Şu an: ODTÜ 24 Kasım – 19 Aralık 2026 ve Hacettepe 4–25 Ocak 2027 `tahmin` (geçen yılın takvimi); GSÜ'de tur yok (`unknown`); `boun.json` → `bilgisayar-muhendisligi` bahar `unknown`.
-  - Nereden: enstitü duyuruları (Kasım sonu – Aralık 2026).
-- [ ] **İTÜ: SİS kontenjan sayfaları, Bilgisayar dışı dil eşikleri ve bahar 2026-27 referans kuralı**
-  - Neden: `sis.itu.edu.tr/onkayitlar` 28 Ekim ve 10 Kasım'da bağlantı kurmadı; bahar 2026-27 ilan sayfası (202720) 404 veriyor ve 30 Kasım'da açılıyor. (28 Ekim, 10 Kasım ve 11 Kasım kayıtları birleştirildi.)
-  - Şu an: `itu.json` → sekiz programda sayısal İngilizce şartı yok, üç bilgisayar programında YDS 65 / TOEFL 78; `admissionsSummary` ve Soru-Cevap `referans-cok-basvuru` güz ilanını yazıyor.
+- [ ] **ODTÜ, Boğaziçi ve İTÜ bahar 2026-27 bölüm kontenjanları/koşulları; Hacettepe ve GSÜ bahar tarihleri**
+  - Neden: 13 Kasım 2026 itibarıyla ODTÜ (`23 Kasım – 18 Aralık 2026` kesin), Boğaziçi (`14–21 Aralık 2026` kesin) ve İTÜ (`30 Kasım 2026 – 21 Ocak 2027` kesin) ana başvuru tarihleri resmen kesinleşti; ancak Boğaziçi program kontenjanları (VBYZ dahil), İTÜ SİS program tabloları (`202720`) ve ODTÜ Enformatik/IAM dönem başı program duyuruları henüz yayımlanmadı. Hacettepe ve GSÜ bahar 2026-27 tarihleri/duyuruları ise henüz açılmadı.
+  - Şu an: `odtu.json` ve `boun.json` → kesin pencere girildi (`bilgisayar-muhendisligi` ve Enformatik/VBYZ bahar kontenjanı/ek EPE şartı açık); `hacettepe.json` → `4–25 Ocak 2027` (`tahmin`); `gsu.json` → bahar `unknown`.
+  - Nereden: Enformatik/FBE/IAM (`metu.edu.tr`), `adaylar.bogazici.edu.tr`, İTÜ ÖİDB bahar ilanı (30 Kasım 2026), `fenbilimleri.hacettepe.edu.tr`, `fbe.gsu.edu.tr`.
+- [ ] **İTÜ: SİS kontenjan/GRE dönüştürme sayfaları, Bilgisayar dışı dil eşikleri ve bahar 2026-27 referans kuralı**
+  - Neden: İTÜ LEE duyurusuyla bahar 2026-27 penceresi (`30 Kasım 2026 – 21 Ocak 2027`) kesinleştiyse de `202720` bahar başvuru kılavuzu ve SİS program tabloları başvuru açılışına kadar yayında değil.
+  - Şu an: `itu.json` → Bilgisayar dışı sekiz programda sayısal dil eşiği yok; `admissionsSummary`, `gre-verbal` (`156/158`) ve `referans-cok-basvuru` belge akışı güz kılavuzuna dayanıyor.
   - Nereden: 30 Kasım 2026'da başvuru açılınca İTÜ ÖİDB bahar ilanı ve SİS tabloları.
 - [ ] **Hacettepe Bilgisayar Mühendisliği: bahar 2026-27 ölçütleri**
-  - Neden: işlenen eşikler (GNO 2,8; ALES 60; YDS 70 / TOEFL 84) 2026-27 güz koşullar belgesinden; bahar belgesi henüz yok.
+  - Neden: işlenen eşikler (GNO 2,8 / doktora 3,0; ALES 60 / GRE 144; YDS 70 / TOEFL 84; kapalı zarf 2 referans) 2026-27 güz koşullar belgesinden; bahar belgesi henüz yayımlanmadı.
   - Şu an: `hacettepe.json` → `bilgisayar-muhendisligi.requirements`.
   - Nereden: Hacettepe FBE başvuru işlemleri sayfası, bahar ilanı.
+- [ ] **2027 ÖSYM ALES takvimi, KYGM 2027–28 yurt/burs takvimi ve Fulbright Türkiye 2028–29 çağrısı**
+  - Neden: 13 Kasım 2026 kontrolünde `2026-ALES/3` (`29.11.2026`, sonuç `17.12.2026`), KYGM 2026-27 ek yerleştirme/burs sonuçları ve Fulbright Türkiye `2027–28` (`10 Nisan 2026` kapandı) kesinleşti; 2027–28 / 2028–29 döneminin yeni takvim ve çağrıları henüz yayımlanmadı.
+  - Şu an: Soru-Cevap `abd-dogrudan-doktora`, `bloke-hesapsiz-yollar` ve `istanbul-yurt-burs`.
+  - Nereden: `osym.gov.tr`, `kygm.gsb.gov.tr`, `fulbright.org.tr`.
 
 ## Tarih bekleyenler: Almanya (2027/28 ilanları, portallar ve yasa)
 
