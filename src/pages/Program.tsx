@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { data, viewByKey } from "../state/data";
+import { data, profsByUni, viewByKey } from "../state/data";
 import { MAX_COMPARE, useStore } from "../state/store";
 import { checkRequirements, isProfileEmpty } from "../lib/eligibility";
 import { yearlyCost } from "../lib/cost";
@@ -110,6 +110,23 @@ export function ProgramPage() {
             )}
             <Link className="small" to={`/burslar?host=${v.country.code}&tr=1`}>{locative(v.country.name)} geçerli bütün burslar →</Link>
           </div>
+          {(() => {
+            const profs = (profsByUni.get(v.uni.id) ?? []).filter(pv => pv.linkedPrograms.some(p => p.id === v.program.id));
+            return profs.length > 0 && (
+              <div className="panel">
+                <h3>İlgili hocalar</h3>
+                <ul className="people">
+                  {profs.map(pv => (
+                    <li key={pv.key}>
+                      <Link to={`/hoca/${pv.key}`}>{pv.prof.title} {pv.prof.name}</Link>
+                      {pv.prof.lab && <span className="muted"> · {pv.prof.lab}</span>}
+                    </li>
+                  ))}
+                </ul>
+                <p className="small"><Link to={`/hocalar?uni=${v.uni.id}&prog=${encodeURIComponent(v.key)}`}>Hocalarda aç ({profs.length}) →</Link></p>
+              </div>
+            );
+          })()}
           <LinkedNotes link={v.key} />
           <div className="panel">
             <h3>Bağlantılar</h3>

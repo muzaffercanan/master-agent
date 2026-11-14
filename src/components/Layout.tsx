@@ -2,13 +2,13 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigate } from "react-router-dom";
 import { dataErrors } from "../data";
 import { useStore } from "../state/store";
-import { countryByCode, fundingById, liveKeys, uniById, viewByKey, views } from "../state/data";
+import { countryByCode, fundingById, liveKeys, profByKey, uniById, viewByKey, views } from "../state/data";
 import { isProfileEmpty } from "../lib/eligibility";
 
 const SUN = "M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.4 5.4l1.4 1.4M17.2 17.2l1.4 1.4M18.6 5.4l-1.4 1.4M6.8 17.2l-1.4 1.4";
 
 const TITLES: Record<string, string> = {
-  "/": "Bugün", "/programlar": "Programlar", "/okullar": "Okullar", "/ulkeler": "Ülkeler", "/burslar": "Burslar", "/burslar/bloke-hesap": "Bloke hesap",
+  "/": "Bugün", "/programlar": "Programlar", "/hocalar": "Hocalar", "/okullar": "Okullar", "/ulkeler": "Ülkeler", "/burslar": "Burslar", "/burslar/bloke-hesap": "Bloke hesap",
   "/takvim": "Takvim", "/rankingler": "Rankingler", "/karsilastir": "Karşılaştır", "/takip": "Takip", "/yapilacaklar": "Yapılacaklar", "/notlar": "Notlar",
   "/soru-cevap": "Soru-Cevap", "/profil": "Profil", "/ara": "Arama", "/dogrulanacaklar": "Doğrulanacaklar",
 };
@@ -17,6 +17,10 @@ const TITLES: Record<string, string> = {
 function pageTitle(path: string): string {
   if (TITLES[path]) return TITLES[path];
   const [, kind, a, b] = path.split("/");
+  if (kind === "hoca") {
+    const p = profByKey.get(`${a}/${b}`);
+    return p ? `${p.prof.name} · ${p.uni.short}` : "";
+  }
   if (kind === "okul") return uniById.get(a)?.short ?? "";
   if (kind === "program") {
     const v = viewByKey.get(`${a}/${b}`);
@@ -101,6 +105,7 @@ export function Layout() {
               <span className="nav-lbl">Keşfet</span>
               {/* detail pages keep their list's tab lit */}
               <NavLink to="/programlar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/program/") ? "active" : "")}>Programlar</NavLink>
+              <NavLink to="/hocalar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/hoca/") ? "active" : "")}>Hocalar</NavLink>
               <NavLink to="/okullar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/okul/") ? "active" : "")}>Okullar</NavLink>
               <NavLink to="/ulkeler" className={({ isActive }) => (isActive || loc.pathname.startsWith("/ulke/") ? "active" : "")}>Ülkeler</NavLink>
               {/* a scholarship's own page (/burs/:id) keeps this tab lit */}
@@ -126,7 +131,7 @@ export function Layout() {
           </nav>
           <form className="searchbox" onSubmit={submit} role="search">
             <span className="ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg></span>
-            <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Program, okul, burs, soru ara…" aria-label="Atlasta ara" />
+            <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Program, hoca, okul, burs, soru ara…" aria-label="Atlasta ara" />
           </form>
           <Link className="iconbtn" to="/programlar?sl=1" title="Kısa listem" aria-label={`Kısa listem (${liveKeys(shortlist).length})`}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.9.85-4.25 4.15 1 5.9L12 17l-5.25 2.8 1-5.9L3.5 9.75l5.9-.85z" /></svg>

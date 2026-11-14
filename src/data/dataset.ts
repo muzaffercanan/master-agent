@@ -2,8 +2,8 @@
 // browser, in scripts/check.ts and in tests.
 import { z } from "zod";
 import { sourceMismatches } from "../lib/rank";
-import { Checklist, Country, CsrRow, Fields, Funding, Fx, RankingTable, University } from "../schema";
-import type { Checklist as TChecklist, Country as TCountry, CsrRow as TCsrRow, Field, Funding as TFunding, FundingCall, Fx as TFx, Money, RankingTable as TRankingTable, University as TUniversity } from "../schema";
+import { Checklist, Country, CsrRow, Fields, Funding, Fx, ProfessorRoster, RankingTable, University } from "../schema";
+import type { Checklist as TChecklist, Country as TCountry, CsrRow as TCsrRow, Field, Funding as TFunding, FundingCall, Fx as TFx, Money, ProfessorRoster as TProfessorRoster, RankingTable as TRankingTable, University as TUniversity } from "../schema";
 
 export interface RawDataset {
   countries: { file: string; json: unknown }[];
@@ -12,6 +12,8 @@ export interface RawDataset {
   fundings?: { file: string; json: unknown }[];
   /** data/rankings/*.json; optional so older callers keep working */
   rankings?: { file: string; json: unknown }[];
+  /** data/professors/<country>/*.json; optional so older callers keep working */
+  professors?: { file: string; json: unknown }[];
   /** data/checklist.json; optional so older callers keep working */
   checklist?: unknown;
   fields: unknown;
@@ -24,6 +26,7 @@ export interface Dataset {
   universities: TUniversity[];
   fundings: TFunding[];
   rankings: TRankingTable[];
+  professors: TProfessorRoster[];
   checklist: TChecklist | null;
   fields: Record<string, Field>;
   fx: TFx;
@@ -53,6 +56,8 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
   const fundings = fundingFiles.map(f => take(f.file, Funding, f.json));
   const rankingFiles = raw.rankings ?? [];
   const rankings = rankingFiles.map(f => take(f.file, RankingTable, f.json));
+  const professorFiles = raw.professors ?? [];
+  const professors = professorFiles.map(f => take(f.file, ProfessorRoster, f.json));
   const fields = take("fields.json", Fields, raw.fields) ?? {};
   const fx = take("fx.json", Fx, raw.fx) ?? { date: "1970-01-01", source: "", perEUR: { EUR: 1 } };
   const csr = take("tr/csrankings.json", z.array(CsrRow), raw.csr) ?? [];
@@ -173,12 +178,38 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
     }
   }
 
+  // ---- professors ----
+  const uniById = new Map(universities.map(u => [u.id, u]));
+  const profUnis = new Set<string>();
+  professors.forEach((r, i) => {
+    if (!r) return;
+    const where = professorFiles[i].file;
+    const u = uniById.get(r.uni);
+    if (!u) {
+      errors.push(`${where}: bilinmeyen üniversite "${r.uni}"`);
+      return;
+    }
+    const expected = `professors/${u.country}/${r.uni}.json`;
+    if (where !== expected) errors.push(`${where}: dosya yolu ${expected} olmalı`);
+    if (profUnis.has(r.uni)) errors.push(`${where}: üniversite "${r.uni}" için birden fazla hoca dosyası var`);
+    profUnis.add(r.uni);
+    const uniProgs = new Set(u.programs.map(p => p.id));
+    const profIds = new Set<string>();
+    for (const p of r.professors) {
+      if (profIds.has(p.id)) errors.push(`${where}: hoca id "${p.id}" tekrar ediyor`);
+      profIds.add(p.id);
+      for (const f of p.fields) if (!(f in fields)) errors.push(`${where} → ${p.id}: bilinmeyen alan "${f}"`);
+      for (const pid of p.programs) if (!uniProgs.has(pid)) errors.push(`${where} → ${p.id}: bilinmeyen program "${pid}"`);
+    }
+  });
+
   universities.sort((a, b) => a.country.localeCompare(b.country) || a.city.localeCompare(b.city, "tr") || a.short.localeCompare(b.short, "tr"));
   const okFundings = fundings.filter((x): x is TFunding => !!x).sort((a, b) => a.name.localeCompare(b.name, "tr"));
   const okRankings = rankings.filter((x): x is TRankingTable => !!x);
+  const okProfessors = professors.filter((x): x is TProfessorRoster => !!x);
   // the "all countries" view lines the tables up column by column
   for (const m of sourceMismatches(okRankings)) errors.push(`rankings/${m}: sıralama listesi ${okRankings[0].country}.json ile aynı olmalı (id, sıra, ad, baskı, tür, bağlantı)`);
-  return { dataset: { countries, universities, fundings: okFundings, rankings: okRankings, checklist, fields, fx, csr }, errors, warnings };
+  return { dataset: { countries, universities, fundings: okFundings, rankings: okRankings, professors: okProfessors, checklist, fields, fx, csr }, errors, warnings };
 }
 
 /** A program's own `costs` or requirement object replaces the school's whole; say which school values fall away. */

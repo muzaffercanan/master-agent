@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { Link, useParams } from "react-router-dom";
-import { countryByCode, data, uniById, views } from "../state/data";
+import { countryByCode, data, profsByUni, uniById, views } from "../state/data";
+import { PROF_TOPIC_LABEL } from "../lib/text";
 import { useStore } from "../state/store";
 import { derive } from "../lib/filters";
 import { today, fmt } from "../lib/dates";
@@ -70,6 +71,20 @@ export function UniversityPage() {
             {uni.fundingSummary && <p className="small">{uni.fundingSummary}</p>}
             <ScholarshipList items={uni.scholarships} />
           </div>
+          {(profsByUni.get(uni.id)?.length ?? 0) > 0 && (
+            <div className="panel">
+              <h3>Çalışılabilecek hocalar</h3>
+              <ul className="people">
+                {profsByUni.get(uni.id)!.map(pv => (
+                  <li key={pv.key}>
+                    <Link to={`/hoca/${pv.key}`}>{pv.prof.title} {pv.prof.name}</Link>
+                    <span className="muted"> · {pv.prof.topics.slice(0, 2).map(t => PROF_TOPIC_LABEL[t] ?? t).join(", ")}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="small"><Link to={`/hocalar?uni=${uni.id}`}>Hocalar sekmesinde aç ({profsByUni.get(uni.id)!.length}) →</Link></p>
+            </div>
+          )}
           {uni.people.length > 0 && (
             <div className="panel">
               <h3>Öne çıkan araştırmacılar</h3>

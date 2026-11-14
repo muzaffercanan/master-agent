@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { data, uniById, viewByKey } from "../state/data";
+import { data, profByKey, profsByUni, uniById, viewByKey } from "../state/data";
 import { useStore, type NotesSync } from "../state/store";
 import { noteTitle, visibleNotes, type Note } from "../lib/notes";
 import { fmt } from "../lib/dates";
@@ -8,6 +8,10 @@ import { norm } from "../lib/text";
 
 /** "uni/prog" or "okul:<id>" as a readable label and a page link. */
 export function noteLink(link: string): { label: string; to: string } | null {
+  if (link.startsWith("hoca:")) {
+    const p = profByKey.get(link.slice(5));
+    return p ? { label: `${p.prof.title} ${p.prof.name} · ${p.uni.short}`, to: `/hoca/${p.key}` } : null;
+  }
   if (link.startsWith("okul:")) {
     const u = uniById.get(link.slice(5));
     return u ? { label: u.short, to: `/okul/${u.id}` } : null;
@@ -75,6 +79,7 @@ function Editor({ n, onDone }: { n: Note; onDone: () => void }) {
             <optgroup key={u.id} label={u.short}>
               <option value={`okul:${u.id}`}>{u.short} (okulun geneli)</option>
               {u.programs.map(p => <option key={p.id} value={`${u.id}/${p.id}`}>{p.name}</option>)}
+              {(profsByUni.get(u.id) ?? []).map(pv => <option key={pv.key} value={`hoca:${pv.key}`}>{pv.prof.title} {pv.prof.name} (hoca)</option>)}
             </optgroup>
           ))}
         </select>

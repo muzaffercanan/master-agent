@@ -18,6 +18,17 @@ export const LEVEL_LABEL: Record<string, string> = {
 };
 export const GRE_LABEL: Record<string, string> = { required: "Zorunlu", recommended: "Önerilir", optional: "İsteğe bağlı", no: "İstenmiyor" };
 export const TYPE_LABEL: Record<string, string> = { state: "Devlet", foundation: "Vakıf", private: "Özel" };
+export const PROF_TOPIC_LABEL: Record<string, string> = {
+  "ml-dl": "Makine Öğrenmesi / DL",
+  "llm-nlp": "LLM / NLP",
+  multimodal: "Çok Kipli YZ",
+  "fin-ml": "Finansal ML / Nicel Finans",
+  "data-ir": "Veri Bilimi / Bilgi Erişimi",
+  vision: "Bilgisayarlı Görü",
+  "systems-ai": "YZ Sistemleri / Yazılım",
+  "theory-stats": "İstatistiksel Öğrenme / Teori",
+  "rl-agents": "Pekiştirmeli Öğr. / Etmenler",
+};
 
 /** Turkish names for study countries that appear in scholarship records. */
 export const COUNTRY_NAME: Record<string, string> = {

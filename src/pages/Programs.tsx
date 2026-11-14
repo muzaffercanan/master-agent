@@ -1,21 +1,15 @@
-import { useId, useMemo, useState, type ReactNode } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { applyFilters, DEFAULT_FILTERS, derive, isHidden, matchesSchoolTier, parseFilters, serializeFilters, type Filters } from "../lib/filters";
 import { today } from "../lib/dates";
 import { LANG_LABEL, LEVEL_LABEL, TERM_LABEL } from "../lib/text";
 import { countries, data, liveKeys, views } from "../state/data";
 import { useStore } from "../state/store";
+import { countBy, FilterGroup, loadPresets, savePresetsToStorage, type FilterPreset } from "../components/Explorer";
 import { ProgramRow } from "../components/ProgramRow";
 import { Flag } from "../components/bits";
 
 type ListKey = "country" | "city" | "uni" | "field" | "level" | "lang" | "term";
-
-interface FilterPreset {
-  id: string;
-  name: string;
-  query: string;
-  builtin?: boolean;
-}
 
 const PRESET_KEY = "mla_filter_presets";
 const BUILTIN_PRESETS: FilterPreset[] = [
@@ -24,51 +18,17 @@ const BUILTIN_PRESETS: FilterPreset[] = [
   { id: "b-de-noreg", name: "Almanya (bölgesel ücretsiz)", query: "country=de&regional=no", builtin: true },
 ];
 
-function loadPresets(): FilterPreset[] {
-  try {
-    const raw = localStorage.getItem(PRESET_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw) as unknown;
-    return Array.isArray(parsed) ? parsed.filter((x): x is FilterPreset => !!x && typeof x.id === "string" && typeof x.name === "string" && typeof x.query === "string") : [];
-  } catch {
-    return [];
-  }
-}
-
-/** Collapsible filter section. Starts open when asked to, or when it holds an active filter. */
-function FilterGroup({ title, count = 0, clear, defaultOpen = true, children }: { title: string; count?: number; clear?: () => void; defaultOpen?: boolean; children: ReactNode }) {
-  const [open, setOpen] = useState(defaultOpen || count > 0);
-  const id = useId();
-  return (
-    <div className="fgroup">
-      <div className="fgroup-head">
-        <button type="button" className="fgroup-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen(o => !o)}>
-          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 4.5l3 3 3-3" /></svg>
-          {title}
-          {count > 0 && <span className="fcount" aria-label={`${count} seçili`}>{count}</span>}
-        </button>
-        {clear && <button type="button" className="fclear" onClick={clear}>temizle</button>}
-      </div>
-      <div className="fgroup-body" id={id} hidden={!open}>{children}</div>
-    </div>
-  );
-}
-
 export function ProgramsPage() {
   const [sp, setSp] = useSearchParams();
   const f = useMemo(() => parseFilters(sp), [sp]);
   const { profile, shortlist, hidden } = useStore();
   const [panelOpen, setPanelOpen] = useState(false);
-  const [presets, setPresets] = useState<FilterPreset[]>(loadPresets);
+  const [presets, setPresets] = useState<FilterPreset[]>(() => loadPresets(PRESET_KEY));
   const T = useMemo(today, []);
 
   const savePresets = (next: FilterPreset[]) => {
     setPresets(next);
-    try {
-      localStorage.setItem(PRESET_KEY, JSON.stringify(next));
-    } catch {
-      /* ignore */
-    }
+    savePresetsToStorage(PRESET_KEY, next);
   };
   const addPreset = () => {
     const qStr = serializeFilters(f).toString();
@@ -90,15 +50,10 @@ export function ProgramsPage() {
   const scoped = views.filter(v => (f.scope === "tr" ? v.uni.country === "tr" : f.scope === "abroad" ? v.uni.country !== "tr" : true));
   const inCountry = scoped.filter(v => !f.country.length || f.country.includes(v.uni.country));
   const inCity = inCountry.filter(v => !f.city.length || f.city.includes(v.uni.city));
-  const count = (list: typeof views, pick: (v: (typeof views)[number]) => string[]) => {
-    const m = new Map<string, number>();
-    for (const v of list) for (const k of new Set(pick(v))) m.set(k, (m.get(k) ?? 0) + 1);
-    return m;
-  };
-  const countryCounts = count(scoped, v => [v.uni.country]);
-  const cityCounts = count(inCountry, v => [v.uni.city]);
-  const uniCounts = count(inCity, v => [v.uni.id]);
-  const fieldCounts = count(scoped, v => v.program.fields);
+  const countryCounts = countBy(scoped, v => [v.uni.country]);
+  const cityCounts = countBy(inCountry, v => [v.uni.city]);
+  const uniCounts = countBy(inCity, v => [v.uni.id]);
+  const fieldCounts = countBy(scoped, v => v.program.fields);
   const unis = [...new Map(inCity.map(v => [v.uni.id, v.uni])).values()].sort((a, b) => a.short.localeCompare(b.short, "tr"));
   const hasForeign = views.some(v => v.uni.country !== "tr");
   const topCount = scoped.filter(v => v.uni.topTier).length;

@@ -1,0 +1,313 @@
+{
+  "uni": "ozu",
+  "verifiedAt": "2026-11-14",
+  "note": "Bilgisayar Bilimi, Yapay Zekâ ve Veri Mühendisliği ile ilgili Elektrik-Elektronik öğretim üyeleri. E. Sefer, R. Aydoğan, E. Öztop, O. T. Yıldız, M. F. Kıraç, C. Demiroğlu ve Ç. E. Erdem OpenAlex ve Özyeğin profilleriyle doğrulandı; S. Özer Ağustos 2024'te Cal Poly Pomona'ya geçtiği için hariç tutuldu.",
+  "professors": [
+    {
+      "id": "emre-sefer",
+      "name": "Emre Sefer",
+      "title": "Doç. Dr.",
+      "department": "Yapay Zekâ ve Veri Mühendisliği · Bilgisayar Mühendisliği",
+      "lab": "Machine Learning in Finance & Bioinformatics Group",
+      "email": "emre.sefer@ozyegin.edu.tr",
+      "fields": ["ai", "data", "fin", "bio"],
+      "topics": ["fin-ml", "ml-dl", "llm-nlp"],
+      "keywords": ["Finansal Zaman Serileri", "Transformer", "FinBERT", "Graf Sinir Ağları", "Biyoinformatik"],
+      "programs": ["yapay-zeka", "veri-bilimi", "bilgisayar-bilimi"],
+      "summary": "Finansal varlık fiyat/yön tahmini için derin öğrenme (Transformer, GNN, zaman serisi), metin/haber tabanlı finansal duygu analizi ve 3B/4B genomik ile protein etkileşimleri üzerine hesaplamalı biyoloji çalışır.",
+      "highlights": [
+        {
+          "period": "2016",
+          "title": "RECOMB En İyi Makale Ödülü (Best Research Paper)",
+          "detail": "Carnegie Mellon / Maryland doktora-postdoc hattından gelen 3B/4B kromatin ve biyoinformatik graf algoritmaları çalışmasıyla RECOMB konferansında en iyi araştırma makalesi ödülünü aldı."
+        },
+        {
+          "period": "2024 · TÜBİTAK 1711",
+          "title": "BullSense projesi yürütücülüğü ve finansal Transformer etkisi",
+          "detail": "TÜBİTAK 1711 Yapay Zekâ Ekosistem Çağrısı kapsamında yüksek/orta frekanslı işlem sinyali üreten hibrit Transformer projesi 'BullSense'i yönetti; IEEE Access (2024) finansal fiyat/yön tahmini makalesi 77+ atıf aldı."
+        },
+        {
+          "period": "NIH LungMAP & 1150+ atıf",
+          "title": "ABD NIH LungMAP ve yüksek etkili biyolojik dil modelleri",
+          "detail": "LungMAP projesi katkıları yanında BERT2OME ve DeepPTM (protein dil modelleri + Vision Transformer bileşimi) makaleleriyle güçlü atıf ivmesi yakaladı."
+        }
+      ],
+      "recentWork": [
+        "SIGIR 2026: 'Diagnosing LLM Reranker Behavior Under Fixed Evidence Pools'",
+        "2026: KAN-GRU tabanlı hafif zaman serisi tahmini ve T-hücresi antijen temsilleri",
+        "2024–2026: ViT, MLP-Mixer ve FinBERT/RoBERTa birleştiren çok kipli ETF fiyat/yön tahmini çalışmaları"
+      ],
+      "mailHook": "Senin bitirme projeni doğrudan yöneten hocan olduğu için yeni tez/referans veya yurt dışı öneri mektubu koordinasyonunda ViT+FinBERT ETF mimarisinin devamını ya da SIGIR 2026 LLM reranker hattıyla birleşen finansal RAG deneylerini masaya koyabilirsin.",
+      "supervisionNote": "Yapay Zekâ Tezli MS ve Veri Bilimi öğrencilerine doğrudan danışmanlık veriyor.",
+      "links": [
+        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/emre-sefer" },
+        { "label": "Bölüm sayfası", "url": "https://ai.ozyegin.edu.tr/en/akademik-kadro/emre-sefer" }
+      ],
+      "sources": [
+        { "label": "OpenAlex (A5005523015)", "url": "https://openalex.org/A5005523015" },
+        { "label": "DBLP", "url": "https://dblp.org/pid/206/6668.html" }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "olcay-taner-yildiz",
+      "name": "Olcay Taner Yıldız",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği · Yapay Zekâ ve Veri Mühendisliği",
+      "lab": "Doğal Dil İşleme Laboratuvarı · Starlang Software",
+      "email": "olcay.yildiz@ozyegin.edu.tr",
+      "fields": ["ai", "core", "data"],
+      "topics": ["llm-nlp", "ml-dl", "data-ir"],
+      "keywords": ["Türkçe NLP", "LLM Özetleme", "RAG", "Biçimbilimsel Çözümleme", "Karar Ağaçları"],
+      "programs": ["bilgisayar-bilimi", "yapay-zeka", "veri-bilimi"],
+      "summary": "Türkçe doğal dil işleme kaynakları (morfolojik analiz, bağımlılık ve CCG ayrıştırma, KeNet WordNet), istatistiksel/kural tabanlı dil modelleri, karar ağaçları ve güncel olarak LLM tabanlı tıbbi özetleme ile dayanıklılık üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2010'lar–günümüz",
+          "title": "Starlang açık kaynak Türkçe NLP ekosistemi",
+          "detail": "Python, Java ve C++ için açık kaynak NlpToolkit, TurkishWordNet (KeNet) ve morfolojik/sözdizimsel çözümleyici paketlerini geliştirip endüstri ve akademiye açtı."
+        },
+        {
+          "period": "2001–2012",
+          "title": "Temel ML literatürüne yüksek atıflı katkılar",
+          "detail": "'Omnivariate decision trees' (IEEE Trans. Neural Networks, 2001, 95+ atıf) ve Bayesian ağlarla yazılım hata tahmini (Empirical Software Engineering, 2012, 330+ atıf) çalışmalarıyla tanınır."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Evaluating Robustness and Generalization in LLMs under Adversarial and Real-World Conditions' (IEEE BigComp)",
+        "2026: Radyoloji ve biyomedikal raporlarda BioNER + RAG ile sadeleştirilmiş LLM özetleme verimliliği",
+        "Türkçe için Dependency -> CCG -> Incremental CCG ayrıştırma kıstasları"
+      ],
+      "mailHook": "Madlen stajındaki LLM özetleme/RAG ve Türkçe çoklu ajan değerlendirme pratiklerini, hocanın 2026 LLM genelleme-dayanıklılık (adversarial robustness) ve BioNER+RAG özetleme makalelerine bağlayarak yaz.",
+      "supervisionNote": "Bilgisayar Bilimi MS/Doktora ve Yapay Zekâ MS öğrencileriyle aktif çalışıyor.",
+      "links": [
+        { "label": "Bölüm sayfası", "url": "https://ai.ozyegin.edu.tr/en/akademik-kadro/olcay-taner-yildiz" },
+        { "label": "Starlang GitHub", "url": "https://github.com/StarlangSoftware" }
+      ],
+      "sources": [
+        { "label": "OpenAlex (A5040262351)", "url": "https://openalex.org/A5040262351" }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "reyhan-aydogan",
+      "name": "Reyhan Aydoğan",
+      "title": "Doç. Dr.",
+      "department": "Yapay Zekâ ve Veri Mühendisliği (Bölüm Başkanı)",
+      "lab": "Interactive Intelligent Systems Lab · TU Delft Guest Researcher",
+      "email": "reyhan.aydogan@ozyegin.edu.tr",
+      "fields": ["ai", "cogsci"],
+      "topics": ["rl-agents", "llm-nlp", "ml-dl"],
+      "keywords": ["Çok Ajanlı Sistemler", "Otomatik Müzakere", "İnsan-Ajan Etkileşimi", "Tercih Öğrenimi", "LLM Ajanları"],
+      "programs": ["yapay-zeka", "bilgisayar-bilimi"],
+      "summary": "Otomatik müzakere eden çok ajanlı sistemler (MAS), karşı tarafın tercihlerini ve argümanlarını öğrenen etkileşimli yapay zekâ, açıklanabilir ajanlar ve insan-ajan müzakeresinde LLM kullanımı üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2015–2025",
+          "title": "ANAC (Automated Negotiating Agents Competition) ana organizatörü",
+          "detail": "IJCAI ve AAMAS ile eşzamanlı düzenlenen uluslararası otomatik müzakere ajanları yarışması ANAC'ın başlıca düzenleyicilerinden ve standart belirleyici yayınların ortak yazarıdır."
+        },
+        {
+          "period": "TÜBİTAK 3501/1001 & CHIST-ERA",
+          "title": "Avrupa CHIST-ERA EXPECTATION ve çoklu TÜBİTAK projeleri",
+          "detail": "Kişiselleştirilmiş açıklanabilir dağıtık yapay zekâ (CHIST-ERA EXPECTATION) ve insan-robot/ajan müzakeresi üzerine TÜBİTAK 3501 (118E197) ile 1001 projelerini yürüttü."
+        },
+        {
+          "period": "TU Delft",
+          "title": "TU Delft Interactive Intelligence araştırma bağı",
+          "detail": "Hollanda TU Delft Intelligent Systems grubunda misafir araştırmacı olarak Avrupa çok ajanlı sistemler topluluğuyla ortak yayın ve proje sürdürüyor."
+        }
+      ],
+      "recentWork": [
+        "2026: 'Personalized Affective Perception via Continual Learning in Human-Agent Negotiation'",
+        "2025–2026 (ACM TiiS / IJCAI): İnsan-ajan müzakerelerinde karşı taraf argümanlarını dikkate alan LLM ve argümantasyon ajanları",
+        "2024 (JAAMAS): Otomatik müzakereye dayalı merkeziyetsiz çok ajanlı yol bulma çerçevesi"
+      ],
+      "mailHook": "Madlen stajında kurduğun çok ajanlı LLM orkestrasyonunu ve durum makinelerini, hocanın insan-ajan müzakerelerinde LLM argümantasyonu ile TU Delft / ANAC çok ajanlı sistemler hattına bağlamak güçlü bir giriş sağlar.",
+      "supervisionNote": "Yapay Zekâ ve Veri Mühendisliği bölüm başkanı; aktif tezli MS/PhD öğrencisi alıyor.",
+      "links": [
+        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/reyhan-aydogan" },
+        { "label": "Kişisel sayfa", "url": "https://faculty.ozyegin.edu.tr/reyhanaydogan/" }
+      ],
+      "sources": [
+        { "label": "OpenAlex (A5011208990)", "url": "https://openalex.org/A5011208990" }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "erhan-oztop",
+      "name": "Erhan Öztop",
+      "title": "Prof. Dr.",
+      "department": "Bilgisayar Mühendisliği · Yapay Zekâ ve Veri Mühendisliği",
+      "lab": "Robotics & Cognitive Systems Lab · ATR (Japonya) Ziyaretçi Araştırmacı",
+      "email": "erhan.oztop@ozyegin.edu.tr",
+      "fields": ["robo", "ai", "cogsci"],
+      "topics": ["rl-agents", "multimodal", "ml-dl"],
+      "keywords": ["Bilişsel Robotik", "Pekiştirmeli Öğrenme", "LLM Planlama", "Hesaplamalı Nörobilim", "Ayna Nöronlar"],
+      "programs": ["bilgisayar-bilimi", "yapay-zeka"],
+      "summary": "Hesaplamalı ve bilişsel nörobilim, bilişsel robotik, taklit/pekiştirmeli motor beceri öğrenimi ve güncel olarak robot manipülasyonu için ontoloji-temelli LLM planlaması üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2002–2011 · Japonya",
+          "title": "ATR Computational Neuroscience Labs grup lideri & bölüm başkan yardımcısı",
+          "detail": "USC doktorası sonrası Japonya'daki ATR laboratuvarlarında iletişim ve bilişsel sibernetik (CCC) bölümü başkan yardımcılığı ve grup liderliği yaptı; Osaka Üniversitesi ile köklü işbirlikleri kurdu."
+        },
+        {
+          "period": "2000–2006",
+          "title": "Ayna nöron hesaplamalı modellerinde öncü atıflar (3700+ toplam atıf)",
+          "detail": "Biological Cybernetics (2002, 310+ atıf) ve Neural Networks (2006, 265+ atıf) makaleleri hesaplamalı motor-biliş literatürünün temel referansları arasındadır."
+        }
+      ],
+      "recentWork": [
+        "2026 (IEEE RO-MAN): 'Ontology-Grounded LLM Planning for Robust Table-Clearing Robot Manipulation'",
+        "2026 (Neurocomputing): Uyarlanabilir kontrol için pekiştirme güdümlü sabit rezervuar dinamiği modülasyonu",
+        "2025 (IEEE RA-L): Keşfedilen nesne ve ilişkisel yüklemlerle sembolik manipülasyon planlama"
+      ],
+      "mailHook": "Çoklu LLM orkestrasyonu ve durum makinesi (orchestration) deneyimini, hocanın 2025–2026 IEEE RA-L/RO-MAN sembolik & ontoloji-temelli LLM planlama çalışmalarına uyarlamak için mükemmel bir zemin sunuyor.",
+      "links": [
+        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/erhan-oztop" }
+      ],
+      "sources": [
+        { "label": "OpenAlex (A5018729334)", "url": "https://openalex.org/A5018729334" }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "furkan-kirac",
+      "name": "M. Furkan Kıraç",
+      "title": "Doç. Dr.",
+      "department": "Bilgisayar Mühendisliği",
+      "lab": "Vision & Graphics Lab",
+      "email": "furkan.kirac@ozyegin.edu.tr",
+      "fields": ["ai", "core"],
+      "topics": ["vision", "ml-dl", "multimodal"],
+      "keywords": ["Bilgisayarla Görü", "3B Nesne Algılama", "El Pozu Tahmini", "Derin Öğrenme", "Görsel Yeniden Üretim"],
+      "programs": ["bilgisayar-bilimi", "yapay-zeka"],
+      "summary": "Bilgisayarla görü, derin öğrenme ile 3B algılama ve yeniden yapılandırma, görüntü iyileştirme (white balance / renk dağılımı eşleme) ve görsel yazılım sistemleri üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2011–2012",
+          "title": "ICCV & ECCV el pozu kestiriminde 780+ atıflı öncü çalışmalar",
+          "detail": "Derinlik sensörleriyle gerçek zamanlı el pozu tahmini ve çok katmanlı karar ormanları üzerine ICCV Workshops (2011) ile ECCV (2012) yayınları yüksek uluslararası atıf aldı."
+        },
+        {
+          "period": "NeurIPS / Kaggle ML Reproducibility",
+          "title": "ML Reproducibility Challenge Ödülü",
+          "detail": "Derin öğrenme araştırmalarının yeniden üretilebilirliği üzerine ortak çalışmasıyla ML Reproducibility Challenge ödülü kazandı."
+        }
+      ],
+      "recentWork": [
+        "2026: 'MonoMIP: Multi-Height Inverse Perspective Mapping for Monocular 3D Object Detection'",
+        "2026: Copilot destekli yazılım geliştirme ve mikroservis göçü üzerine uygulamalı çalışma",
+        "Derin öznitelik istatistikleri eşlemesiyle beyaz dengesi düzeltme"
+      ],
+      "mailHook": "Hem ViT/ConvMixer tabanlı görüntü-sinyal mimarileri deneyimin hem de Eurtifact'teki Kubernetes mikroservis üretim geçmişin, hocanın 2026 3B görü ve LLM destekli yazılım mühendisliği hatlarıyla çift taraflı örtüşüyor.",
+      "links": [
+        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/m-furkan-kirac" }
+      ],
+      "sources": [
+        { "label": "OpenAlex (A5082001362)", "url": "https://openalex.org/A5082001362" },
+        { "label": "DBLP", "url": "https://dblp.org/pid/26/1056.html" }
+      ],
+      "status": "kesin",
+      "unverified": [],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "cenk-demiroglu",
+      "name": "Cenk Demiroğlu",
+      "title": "Prof. Dr.",
+      "department": "Elektrik-Elektronik Mühendisliği (AI@ÖzÜ Üyesi)",
+      "lab": "Speech & Natural Language Processing Lab",
+      "email": "cenk.demiroglu@ozyegin.edu.tr",
+      "fields": ["ai", "comm"],
+      "topics": ["multimodal", "llm-nlp", "ml-dl"],
+      "keywords": ["Konuşma Sentezi", "Ses-Metin", "Paralingüistik YZ", "Türkçe Duygu Analizi", "Çok Kipli Ses"],
+      "programs": ["yapay-zeka", "elektrik-elektronik-endustri-matematik"],
+      "summary": "İfade gücü yüksek derin konuşma sentezi, ses sahtekârlığına (spoofing) karşı savunma, konuşma-metin duygu analizi ve ses prosodisinden medikal/bilişsel durum tespiti üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2015–2018",
+          "title": "Sesle nörodejeneratif tanı ve anti-spoofing yüksek atıflı yayınlar",
+          "detail": "Ses verisiyle Parkinson ve Türkçe konuşmadan Alzheimer tespiti (268+ ve 87+ atıf) ile konuşmacı doğrulamada anti-spoofing (IEEE/ACM TASLP, 100+ atıf) alanında öne çıktı."
+        },
+        {
+          "period": "2024",
+          "title": "İfadeli konuşma sentezi sistematik derlemesi ve Türkçe diyalog analizi",
+          "detail": "EURASIP Journal on Audio, Speech, and Music Processing ve IEEE Access'te derin öğrenme tabanlı konuşma sentezi ile bağlamsal Türkçe duygu analizi yayınları yaptı."
+        }
+      ],
+      "recentWork": [
+        "2024 (EURASIP): 'Deep learning-based expressive speech synthesis: a systematic review of approaches, challenges, and resources'",
+        "2024 (IEEE Access): Türkçe diyaloglarda bağlamsal vs bağlamsal olmayan duygu analizi modelleri",
+        "Konuşma teknolojilerinde büyük dil modeli ve sağlık paralingüistik entegrasyonları"
+      ],
+      "mailHook": "FinBERT/RoBERTa ve çok kipli zaman serisi deneyimini ses+metin (paralingüistik/duygu analizi veya finansal kazanç çağrısı sesi+transkript) gibi çok kipli projelere uyarlayarak yazabilirsin.",
+      "supervisionNote": "Ana bölümü Elektrik-Elektronik olsa da AI@ÖzÜ ve Yapay Zekâ yüksek lisans tezlerinde ortak danışmanlık imkânı teyit edilmeli.",
+      "links": [
+        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/tr/cenk-demiroglu" }
+      ],
+      "sources": [
+        { "label": "OpenAlex (A5016845689)", "url": "https://openalex.org/A5016845689" },
+        { "label": "DBLP", "url": "https://dblp.org/pid/146/4754.html" }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Yapay Zekâ MS programında tek başına birincil tez danışmanı olabilme kuralı (EEEE ana bölümü nedeniyle eş-danışman gerekebilir)"
+      ],
+      "verifiedAt": "2026-11-14"
+    },
+    {
+      "id": "cigdem-eroglu-erdem",
+      "name": "Çiğdem Eroğlu Erdem",
+      "title": "Prof. Dr.",
+      "department": "Elektrik-Elektronik Mühendisliği (AI@ÖzÜ · Etkileşimli Sistemler)",
+      "emailNote": "Resmi profil (ozyegin.edu.tr/tr/cigdem-eroglu-erdem) veya bölüm kadro sayfasından teyit edilmeli.",
+      "fields": ["ai", "comm"],
+      "topics": ["vision", "multimodal", "ml-dl"],
+      "keywords": ["Çok Kipli Duygu Tanıma", "Yüz Biyometrisi", "Federe Öğrenme", "LoRA Difüzyon", "Video İşleme"],
+      "programs": ["yapay-zeka", "elektrik-elektronik-endustri-matematik"],
+      "summary": "Sayısal görüntü/video işleme, görsel-işitsel (multimodal) duygu ve zihinsel durum tanıma, yüz biyometrisi, sunum saldırısı tespiti (rPPG) ve yarı-denetimli federe öğrenme üzerine çalışır.",
+      "highlights": [
+        {
+          "period": "2016 · BAUM-1",
+          "title": "BAUM-1 görsel-işitsel duygu veri seti ve 1650+ atıf",
+          "detail": "Spontan yüz ifadeleri ve duygusal/zihinsel durumlar için kurduğu BAUM-1 veri seti (IEEE Trans. Affective Computing, 229+ atıf) ile yüz tanıma taraması (241+ atıf) alanında standart referanslar üretti."
+        },
+        {
+          "period": "TÜBİTAK & Siemens geçmişi",
+          "title": "Siemens Münih Ar-Ge geçmişi ve güncel TÜBİTAK federe öğrenme projeleri",
+          "detail": "Siemens Almanya deneyimi yanında TÜBİTAK destekli yarı-denetimli federe öğrenme ve rPPG tabanlı sahte yüz saldırısı tespiti projelerini yürütmektedir."
+        }
+      ],
+      "recentWork": [
+        "2026 (IEEE SDS): LoRA uyarlamalı latent difüzyon modelleriyle sentetik tıbbi görüntü üretimi",
+        "2026 (FRUCT): Uç cihazlarda yarı-denetimli ayrık federe öğrenme ve rPPG tabanlı federe biyometri güvenliği",
+        "2025 (Machine Vision & Applications): Duygusal yüz dinamikleri için MYFED veri seti"
+      ],
+      "mailHook": "Çok kipli temsil öğrenimi (multimodal representation learning) ve Alman sanayi/akademi (Siemens Münih) geçmişi, hem görsel+sinyal projeleri hem de Almanya hedeflerin için değerli bir perspektif sunar.",
+      "supervisionNote": "2024'te Özyeğin'e katıldı; Yapay Zekâ tezlerinde EEEE/AI danışmanlık kuralları bölüm sekreterliğinden teyit edilmeli.",
+      "links": [
+        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/tr/cigdem-eroglu-erdem" }
+      ],
+      "sources": [
+        { "label": "OpenAlex (A5041929046)", "url": "https://openalex.org/A5041929046" },
+        { "label": "DBLP", "url": "https://dblp.org/pid/56/5982.html" }
+      ],
+      "status": "kesin",
+      "unverified": [
+        "Resmi güncel @ozyegin.edu.tr e-posta formatı (cigdem.erdem@ozyegin.edu.tr doğrulanmalı)",
+        "Yapay Zekâ MS programında birincil vs eş-danışmanlık statüsü"
+      ],
+      "verifiedAt": "2026-11-14"
+    }
+  ]
+}

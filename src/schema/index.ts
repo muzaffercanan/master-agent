@@ -477,6 +477,58 @@ export const RankingTable = z.object({
   uniAssistSource: z.object({ url: z.string().url(), retrievedAt: DateStr }).optional(),
 });
 
+/** Focused research areas for filtering professors alongside data/fields.json. */
+export const ProfessorTopic = z.enum([
+  "ml-dl",
+  "llm-nlp",
+  "multimodal",
+  "fin-ml",
+  "data-ir",
+  "vision",
+  "systems-ai",
+  "theory-stats",
+  "rl-agents",
+]);
+
+export const ProfessorHighlight = z.object({
+  period: z.string().optional(),
+  title: z.string().min(1),
+  detail: z.string().min(1),
+});
+
+/** Researched faculty profile for cold outreach and advisor matching. */
+export const Professor = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string().min(1),
+  title: z.string().min(1),
+  department: z.string().min(1),
+  lab: z.string().optional(),
+  email: z.string().email().optional(),
+  emailNote: z.string().optional(),
+  fields: z.array(z.string()).min(1),
+  topics: z.array(ProfessorTopic).min(1),
+  keywords: z.array(z.string()).default([]),
+  programs: z.array(z.string()).default([]),
+  summary: z.string().min(1),
+  highlights: z.array(ProfessorHighlight).min(1),
+  recentWork: z.array(z.string()).min(1),
+  mailHook: z.string().min(1),
+  supervisionNote: z.string().optional(),
+  links: z.array(Link).min(1),
+  sources: z.array(Link).min(1),
+  status: Status,
+  unverified: z.array(z.string()).default([]),
+  verifiedAt: DateStr,
+});
+
+/** data/professors/<country>/<uni>.json */
+export const ProfessorRoster = z.object({
+  uni: z.string().regex(/^[a-z0-9-]+$/),
+  verifiedAt: DateStr,
+  note: z.string().optional(),
+  professors: z.array(Professor).default([]),
+});
+
 export type Status = z.infer<typeof Status>;
 export type Term = z.infer<typeof Term>;
 export type Currency = z.infer<typeof Currency>;
@@ -511,3 +563,7 @@ export type HintKind = z.infer<typeof HintKind>;
 export type RankingSource = z.infer<typeof RankingSource>;
 export type RankingEntry = z.infer<typeof RankingEntry>;
 export type RankingTable = z.infer<typeof RankingTable>;
+export type ProfessorTopic = z.infer<typeof ProfessorTopic>;
+export type ProfessorHighlight = z.infer<typeof ProfessorHighlight>;
+export type Professor = z.infer<typeof Professor>;
+export type ProfessorRoster = z.infer<typeof ProfessorRoster>;

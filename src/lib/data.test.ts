@@ -98,6 +98,21 @@ describe("schema guards", () => {
     expect(r.errors.some(e => e.includes("fx.json'da USD kuru yok"))).toBe(true);
     expect(r.errors.some(e => e.includes("fx.json'da CHF kuru yok"))).toBe(true);
   });
+  it("links every researched professor to valid fields, programs, and non-redirect URLs", () => {
+    for (const roster of dataset.professors) {
+      const uni = dataset.universities.find(u => u.id === roster.uni);
+      expect(uni).toBeDefined();
+      const progIds = new Set(uni!.programs.map(p => p.id));
+      for (const prof of roster.professors) {
+        for (const f of prof.fields) expect(dataset.fields).toHaveProperty(f);
+        for (const pid of prof.programs) expect(progIds.has(pid)).toBe(true);
+        for (const l of [...prof.links, ...prof.sources]) {
+          expect(l.url).not.toContain("grounding-api-redirect");
+        }
+      }
+    }
+  });
+
   it("runs non-failing data completeness audit cleanly", () => {
     const groups = auditDataset(dataset, new Date(2026, 10, 10));
     expect(groups.find(g => g.id === "no-portal")).toBeUndefined();

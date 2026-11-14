@@ -1,9 +1,10 @@
 import { useMemo, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { data, views } from "../state/data";
+import { data, professorViews, views } from "../state/data";
 import { useStore } from "../state/store";
 import { QA } from "../content/qa";
 import { matchesQuery } from "../lib/filters";
+import { matchesProfQuery } from "../lib/professors";
 import { qaFilter, qaTitle } from "../lib/qa";
 import { noteTitle, visibleNotes } from "../lib/notes";
 import { fold, norm } from "../lib/text";
@@ -36,6 +37,7 @@ export function SearchPage() {
     if (!words.length) return null;
     return {
       programs: views.filter(v => matchesQuery(v, q)),
+      professors: professorViews.filter(v => matchesProfQuery(v, q)),
       unis: data.universities.filter(u => has(`${u.name} ${u.short} ${u.city} ${u.region ?? ""}`)),
       fundings: data.fundings.flatMap(f => [
         ...(has(`${f.name} ${f.provider} ${f.summary}`) ? [{ key: f.id, to: `/burs/${f.id}`, name: f.name, sub: f.provider }] : []),
@@ -46,7 +48,7 @@ export function SearchPage() {
       unverified: filterUnverified(UNVERIFIED, q, false, fold),
     };
   }, [q, notes, qa]);
-  const total = r ? r.programs.length + r.unis.length + r.fundings.length + r.qa.length + r.notes.length + r.unverified.length : 0;
+  const total = r ? r.programs.length + r.professors.length + r.unis.length + r.fundings.length + r.qa.length + r.notes.length + r.unverified.length : 0;
 
   return (
     <>
@@ -67,6 +69,14 @@ export function SearchPage() {
               <li key={v.key}>
                 <span className="rk"><Flag c={v.country} /> {v.uni.short}</span>
                 <span><Link to={`/program/${v.key}`}>{v.program.name}</Link><span className="small muted"> · {v.program.degree} · {v.uni.city}</span></span>
+              </li>
+            ))}
+          </Group>
+          <Group title="Hocalar" count={r.professors.length} more={r.professors.length > MAX ? <Link className="small" to={`/hocalar?q=${encodeURIComponent(q)}`}>Hepsini Hocalar listesinde aç ({r.professors.length}) →</Link> : undefined}>
+            {r.professors.slice(0, MAX).map(v => (
+              <li key={v.key}>
+                <span className="rk"><Flag c={v.country} /> {v.uni.short}</span>
+                <span><Link to={`/hoca/${v.key}`}>{v.prof.title} {v.prof.name}</Link><span className="small muted"> · {v.prof.department}{v.prof.lab ? ` · ${v.prof.lab}` : ""}</span></span>
               </li>
             ))}
           </Group>

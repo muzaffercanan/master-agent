@@ -5,6 +5,8 @@ import { StoreProvider } from "./state/store";
 import { Layout } from "./components/Layout";
 import { OverviewPage } from "./pages/Overview";
 import { ProgramsPage } from "./pages/Programs";
+import { ProfessorsPage } from "./pages/Professors";
+import { ProfessorPage } from "./pages/Professor";
 import { UniversitiesPage } from "./pages/Universities";
 import { UniversityPage } from "./pages/University";
 import { ProgramPage } from "./pages/Program";
@@ -47,9 +49,11 @@ const router = createHashRouter([
     children: [
       { path: "/", element: <OverviewPage /> },
       { path: "/programlar", element: <ProgramsPage /> },
+      { path: "/hocalar", element: <ProfessorsPage /> },
       { path: "/okullar", element: <UniversitiesPage /> },
       { path: "/okul/:id", element: <UniversityPage /> },
       { path: "/program/:uni/:prog", element: <ProgramPage /> },
+      { path: "/hoca/:uni/:id", element: <ProfessorPage /> },
       { path: "/ulkeler", lazy: () => country().then(m => ({ Component: m.CountriesPage })) },
       { path: "/ulke/:code", lazy: () => country().then(m => ({ Component: m.CountryPage })) },
       { path: "/burslar", lazy: () => scholarships().then(m => ({ Component: m.ScholarshipsPage })) },

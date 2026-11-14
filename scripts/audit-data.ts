@@ -104,7 +104,13 @@ export function auditDataset(dataset: Dataset, T: Date = today()): AuditGroup[] 
   for (const c of dataset.countries) checkAge(`countries/${c.code}.json`, c.verifiedAt);
   for (const u of dataset.universities) checkAge(`universities/${u.country}/${u.id}.json`, u.verifiedAt);
   for (const f of dataset.fundings) checkAge(`scholarships/${f.id}.json`, f.verifiedAt);
+  for (const r of dataset.professors) checkAge(`professors/${r.uni}.json`, r.verifiedAt);
   push("stale-records", "Doğrulama tarihi 40 günü aşmış kayıtlar (90 günde eskir)", staleItems);
+
+  // 12. Universities without researched professors yet
+  const profUnis = new Set(dataset.professors.filter(r => r.professors.length > 0).map(r => r.uni));
+  const noProfs = dataset.universities.filter(u => !profUnis.has(u.id)).map(u => `${u.country}/${u.id} (${u.short})`);
+  push("no-professors", "Hoca araştırması henüz eklenmemiş okullar", noProfs);
 
   return groups;
 }

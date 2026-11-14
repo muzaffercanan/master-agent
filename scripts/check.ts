@@ -22,5 +22,6 @@ if (warnings.length) {
   for (const w of warnings) console.warn("  - " + w);
 }
 const progs = dataset.universities.reduce((a, u) => a + u.programs.length, 0);
+const profs = dataset.professors.reduce((a, r) => a + r.professors.length, 0);
 const byCountry = dataset.countries.map(c => `${c.code}: ${dataset.universities.filter(u => u.country === c.code).length} okul`).join(", ");
-console.log(`✓ Veri geçerli — ${dataset.universities.length} üniversite, ${progs} program (${byCountry}), ${dataset.fundings.length} burs, ${dataset.rankings.map(t => `${t.country} sıralaması: ${t.entries.length} kurum × ${t.sources.length} liste`).join(", ")}, yapılacaklar: ${dataset.checklist?.items.length ?? 0} madde`);
+console.log(`✓ Veri geçerli — ${dataset.universities.length} üniversite, ${progs} program (${byCountry}), ${profs} hoca (${dataset.professors.length} okul), ${dataset.fundings.length} burs, ${dataset.rankings.map(t => `${t.country} sıralaması: ${t.entries.length} kurum × ${t.sources.length} liste`).join(", ")}, yapılacaklar: ${dataset.checklist?.items.length ?? 0} madde`);
