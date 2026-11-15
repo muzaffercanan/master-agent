@@ -25,6 +25,7 @@ import { fold, locative, norm } from "./text";
 import { matchesQuery } from "./filters";
 import { parseDataset } from "../data/dataset";
 import { fmtMoney } from "./money";
+import { toeflBand, toeflBandRange, toeflMeets } from "./toefl";
 import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
 
@@ -807,6 +808,25 @@ describe("hidden list, sort orders, reminders", () => {
     // maxGpa = 2.75 converts to 2.25 in Bavarian -> strict (deMax 2.0) is filtered out, lenient (deMax 2.5) stays
     expect(applyFilters(deItems, { ...DEFAULT_FILTERS, maxGpa: 2.75 }, { shortlist: [], T }).map(x => x.view.uni.id)).toEqual(["lenient"]);
   });
+  it("filters TOEFL on both scales and GRE required", () => {
+    const mk = (id: string, requirements: object) =>
+      ({ view: { key: `${id}/p`, uni: { id, short: id, country: "de", city: "X", rankings: {}, people: [], name: id }, program: { name: id, degree: "", fields: [], levels: [], languages: [] }, country: { name: "Almanya" }, intakes: [], requirements, scholarships: [] }, next: null, cost: { eurPerYear: 0, free: true, tuitionFree: true, lines: [], hasRegionalFee: false }, check: { overall: "ok", items: [], unchecked: [] } }) as unknown as Parameters<typeof applyFilters>[0][number];
+    const xs = [
+      mk("t80", { english: { toefl: 80 }, gre: { policy: "required" } }),
+      mk("t95", { english: { toefl: 95 } }),
+      mk("none", { english: { notAccepted: ["toefl"] } }),
+      mk("blank", {}),
+    ];
+    const ids = (f: Partial<typeof DEFAULT_FILTERS>) => applyFilters(xs, { ...DEFAULT_FILTERS, sort: "uni", ...f }, { shortlist: [], T }).map(x => x.view.uni.id);
+    expect(ids({ maxToefl: 90 })).toEqual(["blank", "t80"]);
+    // band 4 covers 72–85: 80 fits, 95 (band 5) does not
+    expect(ids({ maxToeflBand: 4 })).toEqual(["blank", "t80"]);
+    expect(ids({ maxToeflBand: 5 })).toEqual(["blank", "t80", "t95"]);
+    expect(ids({ greReq: true })).toEqual(["t80"]);
+    expect(ids({ noGre: true })).toEqual(["blank", "none", "t95"]);
+    const f = { ...DEFAULT_FILTERS, greReq: true, maxToefl: 88, maxToeflBand: 4.5 };
+    expect(parseFilters(serializeFilters(f))).toEqual(f);
+  });
 });
 
 describe("unverified list", () => {
@@ -1035,5 +1055,28 @@ describe("Soru-Cevap edits", () => {
   it("reads sources back from 'label | url' lines", () => {
     const text = sourceLines([{ label: "ETS | rapor", url: "https://ets.org" }, { label: "Y", url: "https://y.org" }]);
     expect(parseSourceLines(text + "\n\nhttps://z.org\n")).toEqual([{ label: "ETS | rapor", url: "https://ets.org" }, { label: "Y", url: "https://y.org" }, { label: "https://z.org", url: "https://z.org" }]);
+  });
+});
+
+describe("toefl scales", () => {
+  it("maps 0–120 totals to ETS bands", () => {
+    expect(toeflBand(120)).toBe(6);
+    expect(toeflBand(114)).toBe(6);
+    expect(toeflBand(113)).toBe(5.5);
+    expect(toeflBand(90)).toBe(4.5);
+    expect(toeflBand(79)).toBe(4);
+    expect(toeflBand(71)).toBe(3.5);
+    expect(toeflBand(0)).toBe(1);
+  });
+  it("gives the range of a band", () => {
+    expect(toeflBandRange(6)).toEqual([114, 120]);
+    expect(toeflBandRange(4)).toEqual([72, 85]);
+    expect(toeflBandRange(1)).toEqual([0, 11]);
+  });
+  it("checks a requirement on either scale", () => {
+    expect(toeflMeets(80, 80, "old")).toBe(true);
+    expect(toeflMeets(81, 80, "old")).toBe(false);
+    expect(toeflMeets(85, 4, "new")).toBe(true);
+    expect(toeflMeets(86, 4, "new")).toBe(false);
   });
 });
