@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <title>Master Atlası</title>
-  <rect width="64" height="64" rx="13" fill="#1B1F3B"/>
-  <g fill="none" stroke="#FAF7F2" stroke-width="4.6" stroke-linecap="round">
-    <circle cx="29" cy="36" r="20"/>
-    <ellipse cx="29" cy="36" rx="8.5" ry="20"/>
-    <path d="M9.5 36h39"/>
-  </g>
-  <path d="M52 2.5 54.9 9.6 62 12.5 54.9 15.4 52 22.5 49.1 15.4 42 12.5 49.1 9.6Z" fill="#A3ADFF" stroke="#1B1F3B" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F5BD5"/><stop offset="1" stop-color="#1B1F3B"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <path d="M32 13 59 25 32 37 5 25Z" fill="#FAF7F2"/>
+  <path d="M16 31v11c0 4 7.5 8 16 8s16-4 16-8V31l-16 7z" fill="#FAF7F2" opacity=".92"/>
+  <path d="M54 27v15" stroke="#F5B942" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="54" cy="45" r="4" fill="#F5B942"/>
 </svg>
