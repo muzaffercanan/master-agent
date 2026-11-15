@@ -13,7 +13,8 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: katalog bugünkü tanımı gösteriyor; dersin alındığı yıldaki (2021–2026) tanım farklı olabilir.
   - Şu an: `profil/ders-tanimlari.md`.
   - Nereden: başvuru için Özyeğin Öğrenci İşleri'nden onaylı ders içerikleri (syllabus).
-  - **13 Kasım 2026 (kısmen çözüldü):** 45 dersin, geçildiği dönem ve şubedeki syllabusu SIS → Courses Offered'dan indirildi (`profil/syllabus/`, dizin `README.md`). Açık kalanlar aşağıdaki maddede. `ders-tanimlari.md` ve `ders-uyumu.md` hâlâ bugünkü katalog tanımına dayanıyor; syllabuslarla karşılaştırılmadı.
+  - **13 Kasım 2026 (kısmen çözüldü):** 45 dersin, geçildiği dönem ve şubedeki syllabusu SIS → Courses Offered'dan indirildi (`profil/syllabus/`, dizin `README.md`). Açık kalanlar aşağıdaki maddede.
+  - **15 Kasım 2026:** Syllabuslar katalogla ve `ders-uyumu.md` ile karşılaştırıldı (`ders-tanimlari.md` → "Syllabusla karşılaştırma"). Katalogdan ayrılanlar: CS 321'de anlambilim yok (modern C++ dersi), CS 350'de dağıtık hesaplama yok ve güvenlik yarım hafta, CS 201'in 16 haftasından yalnızca 1'i algoritma analizi, CS 440'ta graf sinir ağı yok ama derin öğrenme var, MATH 217'de hipotez testi haftalık listede yok. Sonuç: KIT CS "Uyuyor"dan "Sınırda"ya indi; TU Darmstadt'ın eksik alan listesi uzadı. Syllabusu olmayan 6 ders aşağıdaki maddede, bu yüzden madde açık kalıyor.
 - [ ] **Syllabusu indirilemeyen 6 ders**
   - Ne: ENG B1 (2020-21 Güz, M3), ENG B2 (2020-21 Bahar, M29), SEC 101 (2020-21 Bahar, A), CS 300 (2023-24 Yaz), CS 394 (2023-24 Güz, A), CS 400 (2025-26 Bahar).
   - Neden: SIS → Courses Offered'da bu şubelere dosya yüklenmemiş. CS 394 ise Courses Offered'da hiçbir dönemde çıkmıyor. FE 301 "TD" (tek ders sınavı) şubesinde geçildi; o şubenin dosyası yok, aynı dönemin A şubesi syllabusu alındı.
@@ -36,9 +37,13 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
 ## Okul / koordinatör / enstitüye e-posta veya takdir yetkisi
 
 - [ ] **Takım bitirme projesinin "bitirme tezi" sayılması**
-  - Neden: CS 401/402 katalogda takım projesi; Bonn (12 AKTS, bilimsel tez), Würzburg (10 AKTS), Heidelberg DCS ve KIT CDS tez istiyor. Programların bunu nasıl değerlendirdiği yazılı değil.
+  - Neden: CS 401/402 katalogda ve syllabusta (15 Kasım) takım projesi; Bonn (12 AKTS, bilimsel tez), Würzburg (10 AKTS), Heidelberg DCS ve KIT CDS tez istiyor. Programların bunu nasıl değerlendirdiği yazılı değil.
   - Şu an: `profil/ders-uyumu.md`.
   - Nereden: programların kabul yönetmeliği veya program koordinatörüne e-posta.
+- [ ] **KIT CS ve Bonn: CS 201 veya CS 112 teori / algoritma kuramına sayılır mı?**
+  - Neden: KIT CS teori için en az 15, Bonn algoritma kuramı ve karmaşıklık için en az 14 AKTS istiyor. CS 410 + CS 333 = 12 kesin. CS 201'in syllabusu ağırlıkla veri yapıları (algoritma analizi 16 haftanın 1'i). CS 112 ayrık matematik (sayma, graf, 2 hafta mantık). Kurulların bu dersleri sayıp saymadığı yazılı değil; programların modül tanımları bu taramada yeniden açılmadı.
+  - Şu an: `profil/ders-uyumu.md` → KIT CS "Sınırda", Bonn satırı "sınırda".
+  - Nereden: KIT ve Bonn'un kabul yönetmeliği ve modül el kitabı; gerekirse program koordinatörüne e-posta (CS 201 ve CS 112 syllabusları ekli).
 - [ ] **KIT e-Devlet barkodlu belgeyi ve ÖSYM çıktısını asıl belge sayar mı?**
   - Neden: KIT'in hiçbir sayfasında e-Devlet barkodu, ÖSYM kontrol kodu veya elektronik belge geçmiyor. Başvuruda "sade kopya yeterli" kuralından çıkarım yapıldı.
   - Şu an: Soru-Cevap `karlsruhe-belge-gecerlilik` "sorun beklemiyorum, bu benim yorumum" diyor.
