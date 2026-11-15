@@ -23,10 +23,11 @@
 /* one row on desktop: the search box gives way before anything wraps. Thirteen tabs only fit
    in the 1240px wrap if the brand shows just its mark and wide-enough desktop viewport (>=1260px). */
 @media (min-width:1260px){
-  .topbar .wrap{flex-wrap:nowrap}
-  .searchbox{flex:1 1 140px;min-width:84px}
+  .topbar .wrap{flex-wrap:nowrap;gap:0 8px}
+  .topbar .wrap > .searchbox{flex:1 1 140px;min-width:100px}
   .mainnav{flex-shrink:0}
-  .mainnav a{padding:6px 6px;font-size:.83rem}
+  .mainnav a{padding:6px 5px;font-size:.83rem}
+  .mainnav{gap:0}
   .brand{margin-right:0}
   .brand .full{display:none}
 }
@@ -689,9 +690,8 @@ main.page:focus{outline:none}
 .nav-grp{display:inline-flex;align-items:center;gap:2px}
 .nav-grp + .nav-grp{padding-left:6px;margin-left:4px;border-left:1px solid var(--line)}
 .nav-lbl{font-family:var(--mono);font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 4px 0 2px;user-select:none}
-@media (max-width:1360px){
-  .nav-lbl{display:none}
-}
+/* the top bar is capped at 1240px (.wrap), so the group labels never fit next to the search box */
+.nav-lbl{display:none}
 
 /* calendar month grid */
 .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-s);overflow:hidden}
