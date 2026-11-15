@@ -6,7 +6,7 @@ import { nextDeadline, offeredTerms, singleTermOnly, type NextDate, type Program
 import { daysBetween, parseD } from "./dates";
 import { fold } from "./text";
 import { rankPos } from "./rank";
-import { toeflMeets } from "./toefl";
+import { toeflAtLeast } from "./toefl";
 
 export interface Filters {
   scope: "" | "tr" | "abroad";
@@ -29,10 +29,10 @@ export interface Filters {
   /** only programs where the GRE is required */
   greReq: boolean;
   maxIelts: number | null;
-  /** the applicant's TOEFL iBT total on the original 0–120 scale */
-  maxToefl: number | null;
+  /** programs whose TOEFL iBT requirement is at least this total (original 0–120 scale) */
+  minToefl: number | null;
   /** the same on the 2026 banded 1–6 scale */
-  maxToeflBand: number | null;
+  minToeflBand: number | null;
   maxGpa: number | null;
   /** Turkey's hand-picked strongest schools (University.topTier) */
   top: boolean;
@@ -47,12 +47,12 @@ export interface Filters {
 
 export const DEFAULT_FILTERS: Filters = {
   scope: "", country: [], city: [], uni: [], field: [], level: [], lang: [], term: [], single: false, due: null, elig: "",
-  free: false, maxEur: null, regional: "", schol: false, noAles: false, noGre: false, greReq: false, maxIelts: null, maxToefl: null, maxToeflBand: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
+  free: false, maxEur: null, regional: "", schol: false, noAles: false, noGre: false, greReq: false, maxIelts: null, minToefl: null, minToeflBand: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
 };
 
 const LISTS = ["country", "city", "uni", "field", "level", "lang", "term"] as const;
 const BOOLS = ["single", "free", "schol", "noAles", "noGre", "greReq", "top", "sl", "hid"] as const;
-const NUMS = ["due", "maxEur", "maxIelts", "maxToefl", "maxToeflBand", "maxGpa", "rank"] as const;
+const NUMS = ["due", "maxEur", "maxIelts", "minToefl", "minToeflBand", "maxGpa", "rank"] as const;
 
 export function parseFilters(sp: URLSearchParams): Filters {
   const f: Filters = { ...DEFAULT_FILTERS };
@@ -160,10 +160,11 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     if (f.noGre && r.gre?.policy === "required") return false;
     if (f.greReq && r.gre?.policy !== "required") return false;
     if (f.maxIelts != null && ((r.english?.ielts != null && r.english.ielts > f.maxIelts) || r.english?.notAccepted?.includes("ielts"))) return false;
-    for (const [score, scale] of [[f.maxToefl, "old"], [f.maxToeflBand, "new"]] as const) {
+    for (const [score, scale] of [[f.minToefl, "old"], [f.minToeflBand, "new"]] as const) {
       if (score == null) continue;
-      if (r.english?.notAccepted?.includes("toefl")) return false;
-      if (r.english?.toefl != null && !toeflMeets(r.english.toefl, score, scale)) return false;
+      // only programs with a recorded TOEFL threshold can be compared
+      if (r.english?.toefl == null || r.english.notAccepted?.includes("toefl")) return false;
+      if (!toeflAtLeast(r.english.toefl, score, scale)) return false;
     }
     if (f.maxGpa != null) {
       if (r.gpa?.min != null && (r.gpa.scale ?? 4) === 4 && r.gpa.min > f.maxGpa) return false;

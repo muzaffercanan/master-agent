@@ -30,10 +30,10 @@ export function toeflBandRange(band: number): [number, number] {
 }
 
 /**
- * Does a school's 0–120 requirement fit a score given on either scale?
- * A band score meets a requirement when the requirement falls in that band or a lower one
- * (the way ETS suggests translating an old cut score: find the band that contains it).
+ * Is a school's 0–120 requirement at least the given score (on either scale)?
+ * On the band scale the requirement is first placed in the band that contains it
+ * (the way ETS suggests translating an old cut score).
  */
-export function toeflMeets(required: number, score: number, scale: "old" | "new"): boolean {
-  return scale === "old" ? required <= score : toeflBand(required) <= score;
+export function toeflAtLeast(required: number, score: number, scale: "old" | "new"): boolean {
+  return scale === "old" ? required >= score : toeflBand(required) >= score;
 }

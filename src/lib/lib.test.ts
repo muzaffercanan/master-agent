@@ -25,7 +25,7 @@ import { fold, locative, norm } from "./text";
 import { matchesQuery } from "./filters";
 import { parseDataset } from "../data/dataset";
 import { fmtMoney } from "./money";
-import { toeflBand, toeflBandRange, toeflMeets } from "./toefl";
+import { toeflAtLeast, toeflBand, toeflBandRange } from "./toefl";
 import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
 
@@ -818,13 +818,15 @@ describe("hidden list, sort orders, reminders", () => {
       mk("blank", {}),
     ];
     const ids = (f: Partial<typeof DEFAULT_FILTERS>) => applyFilters(xs, { ...DEFAULT_FILTERS, sort: "uni", ...f }, { shortlist: [], T }).map(x => x.view.uni.id);
-    expect(ids({ maxToefl: 90 })).toEqual(["blank", "t80"]);
-    // band 4 covers 72–85: 80 fits, 95 (band 5) does not
-    expect(ids({ maxToeflBand: 4 })).toEqual(["blank", "t80"]);
-    expect(ids({ maxToeflBand: 5 })).toEqual(["blank", "t80", "t95"]);
+    // requirement at least the score; programs without a TOEFL threshold drop out
+    expect(ids({ minToefl: 90 })).toEqual(["t95"]);
+    expect(ids({ minToefl: 80 })).toEqual(["t80", "t95"]);
+    // 80 sits in band 4, 95 in band 5
+    expect(ids({ minToeflBand: 4 })).toEqual(["t80", "t95"]);
+    expect(ids({ minToeflBand: 4.5 })).toEqual(["t95"]);
     expect(ids({ greReq: true })).toEqual(["t80"]);
     expect(ids({ noGre: true })).toEqual(["blank", "none", "t95"]);
-    const f = { ...DEFAULT_FILTERS, greReq: true, maxToefl: 88, maxToeflBand: 4.5 };
+    const f = { ...DEFAULT_FILTERS, greReq: true, minToefl: 88, minToeflBand: 4.5 };
     expect(parseFilters(serializeFilters(f))).toEqual(f);
   });
 });
@@ -1074,9 +1076,9 @@ describe("toefl scales", () => {
     expect(toeflBandRange(1)).toEqual([0, 11]);
   });
   it("checks a requirement on either scale", () => {
-    expect(toeflMeets(80, 80, "old")).toBe(true);
-    expect(toeflMeets(81, 80, "old")).toBe(false);
-    expect(toeflMeets(85, 4, "new")).toBe(true);
-    expect(toeflMeets(86, 4, "new")).toBe(false);
+    expect(toeflAtLeast(90, 90, "old")).toBe(true);
+    expect(toeflAtLeast(89, 90, "old")).toBe(false);
+    expect(toeflAtLeast(72, 4, "new")).toBe(true);
+    expect(toeflAtLeast(71, 4, "new")).toBe(false);
   });
 });

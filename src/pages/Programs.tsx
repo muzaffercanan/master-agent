@@ -28,7 +28,7 @@ export function ProgramsPage() {
   const T = useMemo(today, []);
   // the scale follows the URL when a score is set; the toggle only matters while the box is empty
   const [toeflPick, setToeflScale] = useState<"old" | "new">("old");
-  const toeflScale = f.maxToeflBand != null ? "new" : f.maxToefl != null ? "old" : toeflPick;
+  const toeflScale = f.minToeflBand != null ? "new" : f.minToefl != null ? "old" : toeflPick;
 
   const savePresets = (next: FilterPreset[]) => {
     setPresets(next);
@@ -88,8 +88,8 @@ export function ProgramsPage() {
   const switchToefl = (k: "old" | "new") => {
     if (k === toeflScale) return;
     setToeflScale(k);
-    if (k === "new" && f.maxToefl != null) set({ maxToeflBand: toeflBand(f.maxToefl), maxToefl: null });
-    if (k === "old" && f.maxToeflBand != null) set({ maxToefl: toeflBandRange(f.maxToeflBand)[0], maxToeflBand: null });
+    if (k === "new" && f.minToefl != null) set({ minToeflBand: toeflBand(f.minToefl), minToefl: null });
+    if (k === "old" && f.minToeflBand != null) set({ minToefl: toeflBandRange(f.minToeflBand)[0], minToeflBand: null });
   };
 
   // human-readable list of active filters
@@ -112,8 +112,8 @@ export function ProgramsPage() {
   if (f.noGre) active.push(["GRE zorunlu olmayan", () => set({ noGre: false })]);
   if (f.greReq) active.push(["GRE zorunlu olan", () => set({ greReq: false })]);
   if (f.maxIelts != null) active.push([`IELTS şartı ≤ ${f.maxIelts}`, () => set({ maxIelts: null })]);
-  if (f.maxToefl != null) active.push([`TOEFL şartı ≤ ${f.maxToefl} (0–120)`, () => set({ maxToefl: null })]);
-  if (f.maxToeflBand != null) active.push([`TOEFL şartı ≤ ${f.maxToeflBand} (1–6)`, () => set({ maxToeflBand: null })]);
+  if (f.minToefl != null) active.push([`TOEFL şartı ≥ ${f.minToefl} (0–120)`, () => set({ minToefl: null })]);
+  if (f.minToeflBand != null) active.push([`TOEFL şartı ≥ ${f.minToeflBand} (1–6)`, () => set({ minToeflBand: null })]);
   if (f.maxGpa != null) active.push([`GNO şartı ≤ ${f.maxGpa}`, () => set({ maxGpa: null })]);
   if (f.top) active.push(["Seçkin Türk okulları", () => set({ top: false })]);
   if (f.rank != null) active.push([`THE ilk ${f.rank}`, () => set({ rank: null })]);
@@ -207,25 +207,25 @@ export function ProgramsPage() {
               <label className="check"><input type="checkbox" checked={f.greReq} onChange={e => set({ greReq: e.target.checked, noGre: e.target.checked ? false : f.noGre })} /> GRE zorunlu olan</label>
               <label className="subfield"><span className="hint">IELTS şartı en fazla</span>{num("maxIelts", "örn. 6.5", 0.5)}</label>
               <div className="subfield">
-                <span className="hint" id="toefl-l">TOEFL iBT şartı en fazla</span>
+                <span className="hint" id="toefl-l">TOEFL iBT şartı en az</span>
                 <div className="chips" role="group" aria-label="TOEFL ölçeği">
                   {([["old", "Eski · 0–120"], ["new", "Yeni · 1–6"]] as const).map(([k, l]) => (
                     <button key={k} type="button" className="chipbtn" aria-pressed={toeflScale === k} onClick={() => switchToefl(k)}>{l}</button>
                   ))}
                 </div>
                 {toeflScale === "old"
-                  ? <input type="number" aria-labelledby="toefl-l" step={1} min={0} max={120} placeholder="örn. 90" value={f.maxToefl ?? ""} onChange={e => set({ maxToefl: e.target.value === "" ? null : parseFloat(e.target.value), maxToeflBand: null })} />
-                  : <input type="number" aria-labelledby="toefl-l" step={0.5} min={1} max={6} placeholder="örn. 4.5" value={f.maxToeflBand ?? ""} onChange={e => set({ maxToeflBand: e.target.value === "" ? null : parseFloat(e.target.value), maxToefl: null })} />}
+                  ? <input type="number" aria-labelledby="toefl-l" step={1} min={0} max={120} placeholder="örn. 90" value={f.minToefl ?? ""} onChange={e => set({ minToefl: e.target.value === "" ? null : parseFloat(e.target.value), minToeflBand: null })} />
+                  : <input type="number" aria-labelledby="toefl-l" step={0.5} min={1} max={6} placeholder="örn. 4.5" value={f.minToeflBand ?? ""} onChange={e => set({ minToeflBand: e.target.value === "" ? null : parseFloat(e.target.value), minToefl: null })} />}
                 <span className="hint">
-                  {toeflScale === "new" && f.maxToeflBand != null
-                    ? `${f.maxToeflBand} bandı ≈ eski ${toeflBandRange(f.maxToeflBand).join("–")}. Şartı bu aralıkta veya altında olanlar listelenir.`
-                    : "Ocak 2026'dan beri ETS 1–6 bant puanı verir; okulların çoğu hâlâ 0–120 şart yazar. Çeviri ETS tablosuyla yapılır."}
+                  {toeflScale === "new" && f.minToeflBand != null
+                    ? `${f.minToeflBand} bandı ≈ eski ${toeflBandRange(f.minToeflBand).join("–")}. Şartı bu bantta veya üstünde olanlar listelenir.`
+                    : "Şartı bu puan veya üstü olan programlar listelenir; TOEFL şartı kayıtlı olmayanlar çıkar. Ocak 2026'dan beri ETS 1–6 bant puanı da verir; çeviri ETS tablosuyla yapılır."}
                 </span>
               </div>
               <label className="subfield"><span className="hint">GNO şartı en fazla (4'lük)</span>{num("maxGpa", "örn. 2.75", 0.05)}</label>
             </>,
             undefined,
-            (f.elig ? 1 : 0) + (f.noAles ? 1 : 0) + (f.noGre ? 1 : 0) + (f.greReq ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.maxToefl != null || f.maxToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0),
+            (f.elig ? 1 : 0) + (f.noAles ? 1 : 0) + (f.noGre ? 1 : 0) + (f.greReq ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0),
           )}
           {group(
             "Ücret ve burs",
