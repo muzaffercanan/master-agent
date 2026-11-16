@@ -193,4 +193,78 @@ export const QA_2026_11_16: QaEntry[] = [
       { label: "CSRankings data (GitHub)", url: "https://github.com/emeryberger/CSrankings" },
     ],
   },
+  {
+    id: "ikinci-referans-hoca",
+    title: "Emre Sefer dışında kimden referans?",
+    q: "Okulumdan başka hocalardan da referans isteyeceğim. Bilgisayar Mühendisliği akademik kadrosuna ve transkriptimdeki derslere bakarak başka hangi hocalarımdan referans istemeliyim?",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-16",
+    checked: "2026-11-16",
+    short:
+      "İkinci akademik referans için en güçlü iki aday: Doç. Dr. Furkan Kıraç (CS 401/402 bitirme dersinin hocası; projeni değerlendirdi, alanı yapay zekâ) ve Prof. Dr. Hasan Sözer (CS 320'den B; bölüm başkanı ve FBE müdürü). Hangisi seni daha yakından tanıyorsa onu seç. Diğer bölüm hocalarından aldığın notlar C ve altında; onlardan mektup isteme. Üçüncü referans olarak işverenin kalsın.",
+    body: () => (
+      <>
+        <h3>Nasıl seçtim</h3>
+        <p>
+          Güçlü bir mektup için en önemli şey, hocanın seni kişisel olarak tanıması. Notun yüksek olması ikinci sırada gelir. Kadro sayfasındaki 19 öğretim üyesini, SIS syllabuslarındaki ders hocalarıyla ve transkriptindeki notlarla eşleştirdim. Kadroda olup senin dersine girmemiş hocalar listede yok; seni tanımadıkları için mektup yazamazlar.
+        </p>
+
+        <h3>Ders aldığın hocalar ve notların</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Hoca (kadrodaki unvan, alan)</th><th>Ders ve not</th><th>Değerlendirme</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>Emre Sefer (Doçent; yapay zekâ, finansal ağlar)</td><td>Bitirme danışmanı · CS 333 B- · CS 440 B</td><td><b>Ana referans.</b></td><td><Src k="resmi" /></td></tr>
+              <tr><td>Furkan Kıraç (Doçent; yapay zekâ, bilgisayarla görü)</td><td>CS 401 B · CS 402 B+ · CS 321 D+</td><td><b>İkinci referans için birinci aday.</b> Bitirme dersinin hocası: öneri, ara rapor, sunum ve demo onun dersinde notlandı. Alanı başvurduğun alanla örtüşüyor. CS 321'deki D+ zayıf bir nokta.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Hasan Sözer (Profesör; bölüm başkanı, FBE müdürü, yazılım müh.)</td><td>CS 320 B</td><td><b>İkinci aday.</b> Bölüm derslerindeki en iyi notlarından biri ve backend işinle bağlantılı. Profesör ve bölüm başkanı imzası ağırlık taşır. Ama tek dersin var; sınıf kalabalıksa seni hatırlamayabilir.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Reha Civanlar (Profesör; bilgisayar ağları)</td><td>CS 112 C+ · CS 447 C</td><td>İki ders aldın ama notlar düşük.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Yaşar Safkan (Dr. Öğr. Üyesi)</td><td>CS 102 C+</td><td>Birinci sınıf dersi, not düşük.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>İsmail Aktürk (Dr. Öğr. Üyesi)</td><td>CS 240 C+</td><td>Not düşük.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>İsmail Arı (Dr. Öğr. Üyesi; bulut, veri müh.)</td><td>CS 350 C</td><td>Not düşük.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Reyhan Aydoğan (Doçent; yapay zekâ müh. bölüm başkanı)</td><td>CS 202 F, sonra C</td><td>Önerilmez.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Olcay Taner Yıldız (Profesör; doğal dil işleme)</td><td>CS 201 beşinci denemede C- · CS 410 C</td><td>Alanı duygu analizine yakın, ama notlar ve tekrarlar mektuba yansır. Önerilmez.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Kübra Kalkan Çakmakçı (Doçent; ağ güvenliği)</td><td>CS 101 C-</td><td>Önerilmez.</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="small">
+          Bölüm dışından iyi notların var: MATH 103 A (Naci Saldı), ECON 210 B+, MATH 217 B. Ama bunlar ilk yıllardaki kalabalık dersler ve bilgisayar bilimi programları için ağırlıkları düşük. CS 395 (Zafer Gürel, B-) ve CS 434 (Emre Kaplan, B-) hocaları bugünkü bölüm kadrosunda görünmüyor.
+        </p>
+
+        <h3>Öneri</h3>
+        <ol>
+          <li><b>Emre Sefer:</b> ana referans.</li>
+          <li><b>Furkan Kıraç veya Hasan Sözer:</b> hangisiyle daha çok yüz yüze konuştuysan onu seç. Örneğin ofis saatine gittiysen, sunumda soru sorduysa ya da projede geri bildirim verdiyse. İkisi de seni hatırlamıyorsa, o mektup zayıf olur.
+            <ul>
+              <li>Kıraç projeni değerlendirdi; mektupta projeyi Sefer'den farklı bir açıdan anlatabilir: sunum, demo, ekip içindeki rolün.</li>
+              <li>Sözer'in mektubu yazılım mühendisliği yönünü öne çıkarır. Bu, Özyeğin'deki yüksek lisans başvurusunda da işe yarar, çünkü kendisi enstitü müdürü.</li>
+            </ul>
+          </li>
+          <li><b>Eurtifact'teki yöneticin:</b> yedek ve üçüncü referans. İşverenden mektup kabul eden programlarda (ör. EMECS) kullanırsın.</li>
+        </ol>
+        <p>
+          Bazı programlar iki <b>akademik</b> referans şart koşuyor: Sabancı tezli programlarda iki öğretim üyesi, EDISS'te yalnızca akademik mektup, MIR'de profesör mektubu. Bu yüzden ikinci hoca, işverenle değiştirilebilecek bir seçenek değil; mutlaka gerekli.
+        </p>
+
+        <h3>Hocaya nasıl yaklaşmalı</h3>
+        <ul>
+          <li>Sefer'e attığın maili ikinci hocaya kopyalama. Önce kısa bir mail at ya da 10 dakikalık bir görüşme iste. O görüşmede seni nereden tanıdığını hatırlat: hangi ders, hangi dönem, hangi proje ya da sunum.</li>
+          <li>Kıraç'a yazarsan bitirme projesi katkı özetini ekle. O belge yalnızca Sefer için hazırlanmıştı; başlığındaki "Prepared for" satırını değiştirmen yeterli.</li>
+          <li>Sözer'e yazarsan CS 320'de ne yaptığını (proje, ödev, ekip rolü) iki cümleyle anlat. Eurtifact'teki backend işini de ekle.</li>
+        </ul>
+        <p>
+          E-posta taslakları için <Link to="/soru-cevap?s=referans-mektubu">"Referans mektubu nasıl istenir?"</Link> sayfasına bak. İkinci hoca için ayrı bir taslak orada var.
+        </p>
+      </>
+    ),
+    unverified: [
+      "Furkan Kıraç'ın senin ekibinin sunumunu ve demosunu kendisinin izleyip izlemediği: CS 401/402 syllabusları yalnızca dersin hocası olduğunu ve notlandırmanın sunum ve demoyla yapıldığını yazıyor.",
+      "Zafer Gürel (CS 395) ve Emre Kaplan (CS 434) bölüm kadrosunda görünmüyor; başka bir bölümde ya da yarı zamanlı olabilirler.",
+      "Hocaların seni ne kadar tanıdığı ve CS 320 sınıfının büyüklüğü belgelerden çıkmıyor; bunu sen bilirsin.",
+      "Naci Saldı'nın bugünkü bölümüne ve unvanına bakılmadı.",
+    ],
+    sources: [
+      { label: "Özyeğin Bilgisayar Mühendisliği – Akademik Kadro", url: "https://cs.ozyegin.edu.tr/tr/akademik-kadro" },
+    ],
+  },
 ];

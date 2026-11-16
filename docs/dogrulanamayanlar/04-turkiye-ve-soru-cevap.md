@@ -275,3 +275,15 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: genel değerlendirme; kaynağa dayanmıyor.
   - Şu an: Soru-Cevap `abd-hoca-maili` → "İşe yarar mı?" ve "Otomasyon" bölümleri.
   - Nereden: doğrulanabilir bir kaynak yok; pilotun gerçek cevap oranıyla güncellenebilir.
+
+### İkinci referans hoca (`/soru-cevap?s=ikinci-referans-hoca`, 16 Kasım 2026)
+
+- [ ] **Furkan Kıraç'ın ekibin sunumunu ve demosunu kendisinin değerlendirip değerlendirmediği**
+  - Neden: CS 401/402 syllabusları yalnızca dersin hocası olduğunu ve notun sunum ile demoya dayandığını yazıyor; jüriyi yazmıyor.
+  - Şu an: Soru-Cevap tablosunda "bitirme dersinin hocası, projeni değerlendirdi".
+  - Nereden: kullanıcının kendi hatırladığı; gerekirse Kıraç'a sormak.
+- [ ] **Zafer Gürel (CS 395) ve Emre Kaplan (CS 434) hâlâ Özyeğin'de mi**
+  - Neden: Bilgisayar Mühendisliği kadro sayfasında yoklar; başka bölüm veya yarı zamanlı olabilirler.
+  - Nereden: ozyegin.edu.tr personel araması.
+- [ ] **Naci Saldı'nın bugünkü bölümü ve unvanı**
+  - Neden: bakılmadı; MATH 103 hocası olarak yalnızca SIS syllabusunda geçiyor.
