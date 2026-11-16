@@ -1,6 +1,6 @@
 import { useMemo, useState, type MouseEvent, type ReactNode } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
-import { countries, countryByCode, data, fundingById } from "../state/data";
+import { countries, countryByCode, data, fundingById, viewByKey } from "../state/data";
 import { useStore } from "../state/store";
 import type { Fact, FundedProgram, Funding, FundingCall, Money } from "../schema";
 import {
@@ -13,6 +13,8 @@ import { fmtAmount, fmtMoney, perYear, convert } from "../lib/money";
 import { countryName } from "../lib/text";
 import { Countdown, EligBadge, ExtLinks, Flag, StaleBadge, StatusPill } from "../components/bits";
 import { RequirementList } from "../components/details";
+import { ProgramActions } from "../components/ProgramActions";
+import { EM_COUNTRY } from "../lib/programs";
 import { NotFound } from "./NotFound";
 
 /** Study countries as names, with the SVG flag for the four researched countries. */
@@ -406,6 +408,8 @@ export function FundedProgramPage() {
   const { profile } = useStore();
   if (!f || !p) return <NotFound what="Program" />;
   const d = p.detail;
+  // joint masters of the degree schemes are also programs: shortlist, compare and track work on this key
+  const key = `${f.id}/${p.id}`;
   const check = programCheck(p, profile);
   // documents get their own list; the rest of the requirements stay in the profile check
   const { documents = [], ...req } = p.admission ?? {};
@@ -433,6 +437,12 @@ export function FundedProgramPage() {
           {d && <StaleBadge verifiedAt={d.verifiedAt} />}
           <a className="btn sm" href={p.link} target="_blank" rel="noopener noreferrer">Resmi site ↗</a>
         </div>
+        {viewByKey.has(key) && (
+          <div className="btnrow" style={{ marginTop: 6 }}>
+            <ProgramActions k={key} />
+            <Link className="btn" to={`/programlar?country=${EM_COUNTRY.code}`}>Programlar listesinde gör</Link>
+          </div>
+        )}
       </div>
 
       {p.note && <p className={`callout${p.scholarships === "yes" ? "" : " warn"}`}>{p.note}</p>}

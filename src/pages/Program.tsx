@@ -1,7 +1,6 @@
-import { useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { data, profsByUni, viewByKey } from "../state/data";
-import { MAX_COMPARE, useStore } from "../state/store";
+import { useStore } from "../state/store";
 import { checkRequirements, isProfileEmpty } from "../lib/eligibility";
 import { yearlyCost } from "../lib/cost";
 import { LANG_LABEL, LEVEL_LABEL, locative } from "../lib/text";
@@ -9,7 +8,8 @@ import { fmt } from "../lib/dates";
 import { buildCalendar } from "../lib/calendar";
 import { buildIcs, downloadText } from "../lib/ics";
 import { CostBox, IntakeList, RequirementList, ScholarshipList } from "../components/details";
-import { EligBadge, ExtLinks, Flag, StaleBadge, StarButton } from "../components/bits";
+import { EligBadge, ExtLinks, Flag, StaleBadge } from "../components/bits";
+import { ProgramActions } from "../components/ProgramActions";
 import { NotFound } from "./NotFound";
 import { programHref } from "../lib/programs";
 import { LinkedNotes } from "./Notes";
@@ -17,8 +17,7 @@ import { LinkedNotes } from "./Notes";
 export function ProgramPage() {
   const { uni, prog } = useParams();
   const v = viewByKey.get(`${uni}/${prog}`);
-  const { profile, shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack, hidden, toggleHidden } = useStore();
-  const [trackMsg, setTrackMsg] = useState(false);
+  const { profile, hidden, toggleHidden } = useStore();
   if (!v) return <NotFound what="Program" />;
   // joint masters live on the scholarship pages
   if (v.funded) return <Navigate to={programHref(v)} replace />;
@@ -56,15 +55,7 @@ export function ProgramPage() {
           <StaleBadge verifiedAt={p.verifiedAt ?? v.uni.verifiedAt} />
         </div>
         <div className="btnrow" style={{ marginTop: 6 }}>
-          <StarButton on={shortlist.includes(v.key)} onClick={() => toggleShortlist(v.key)} />
-          <button type="button" className={`btn${compare.includes(v.key) ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!compare.includes(v.key) && compare.length >= MAX_COMPARE}>
-            {compare.includes(v.key) ? "Karşılaştırmadan çıkar" : "Karşılaştırmaya ekle"}
-          </button>
-          {tracker[v.key] ? (
-            <Link className="btn on" to="/takip" role="status">{trackMsg ? "✓ Takibe alındı · " : "Takipte: "}{tracker[v.key].status}</Link>
-          ) : (
-            <button type="button" className="btn" onClick={() => { setTrack(v.key, { status: "araştırılıyor" }); setTrackMsg(true); setTimeout(() => setTrackMsg(false), 2400); }}>Takibe al</button>
-          )}
+          <ProgramActions k={v.key} />
           <button type="button" className="btn" onClick={exportIcs} disabled={!dated} title="Bu programın başvuru tarihlerini takvim dosyası olarak indir">Tarihleri takvime aktar</button>
           <button type="button" className={`btn${hidden.includes(v.key) ? " on" : ""}`} onClick={() => toggleHidden(v.key)} title="Gizlenen program listelerde ve Bugün sayfasında çıkmaz">{hidden.includes(v.key) ? "Gizlendi · geri al" : "Listelerden gizle"}</button>
         </div>
