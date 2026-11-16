@@ -1,6 +1,6 @@
 # Parça 4: Türkiye, sınavlar, referans ve ABD Soru-Cevap açıkları
 
-Türkiye üniversite ilanları/enstitü sayfaları, ÖSYM, IELTS/ETS, GSB/KYK ve ABD resmi kaynaklarından doğrulanabilecek maddeler. **(Tüm maddeler 13 Kasım 2026 itibarıyla kontrol edilip kapatıldı; bekleyen tarihler [`06`](06-tarih-bekleyenler.md)'ya, portal/erişim/yorum sınırları [`07`](07-eposta-belge-ve-erisim.md)'ye, özet ise [`08`](08-tamamlananlar.md)'e işlendi.)**
+Türkiye üniversite ilanları/enstitü sayfaları, ÖSYM, IELTS/ETS, GSB/KYK ve ABD resmi kaynaklarından doğrulanabilecek maddeler. **(Tüm maddeler 13 Kasım 2026 itibarıyla kontrol edilip kapatıldı; bekleyen tarihler [`06`](06-tarih-bekleyenler.md)'ya, portal/erişim/yorum sınırları [`07`](07-eposta-belge-ve-erisim.md)'ye, özet ise [`08`](08-tamamlananlar.md)'e işlendi.)** 16 Kasım 2026'da eklenen "ABD hoca maili" bölümündeki maddeler açık.
 
 ## Parça 4: Türkiye programları ve dil/sınav şartları
 
@@ -234,3 +234,44 @@ Türkiye üniversite ilanları/enstitü sayfaları, ÖSYM, IELTS/ETS, GSB/KYK ve
   - Şu an: Soru-Cevap `abd-dogrudan-doktora` & `bloke-hesapsiz-yollar` (`checked: "2026-11-13"`).
   - Nereden: `fulbright.org.tr/burs/3/Y%C3%BCksek-Lisans-Bursu` ve `fulbright.org.tr/tr/burslarimiz/doktora-bursu`.
   - **13 Kasım 2026:** Resmî Fulbright Türkiye sayfalarından 2027–28 Yüksek Lisans ve Doktora burslarının son başvuru gününün `10 Nisan 2026` (kapalı) olduğu; yıllık `$60.000` tavan, YL `≥ 3,00` / Dr `≥ 3,50` GNO, 3 İngilizce referans, TOEFL `≥ 75` (Home Ed. dahil) ve J-1 2 yıl dönüş kuralı doğrulandı (sonraki 2028–29 çağrısı `06-tarih-bekleyenler.md`'de).
+
+## Parça 4: ABD hoca maili ve 10 hocalık pilot (`abd-hoca-maili`, 16 Kasım 2026)
+
+Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağıdakiler Soru-Cevap'ta `unverified` olarak da duruyor.
+
+- [ ] **H-1B 100.000 $ ödemesinin hukuki durumu (Kasım 2026)**
+  - Neden: yalnızca arama özetleri; kaynaklar çelişiyor (Haziran 2026'da iptal ve durdurma, Temmuz 2026'da itiraz reddi, Eylül 2027'ye uzatma haberleri).
+  - Şu an: Soru-Cevap `abd-hoca-maili` → "Hocanın yanında çalışarak gitmek" bölümü, `özet` etiketiyle.
+  - Nereden: USCIS H-1B sayfası, Federal Register, ilgili dava kayıtları.
+- [ ] **Başvuru öncesi mentorluk programlarının 2026 tarihleri ve uluslararası adaylara açıklığı (UW PAMS, Columbia PAR, Stanford SASP)**
+  - Neden: yalnızca arama özetleri; çoğu sayfa 2025 turuna ait.
+  - Şu an: Soru-Cevap `abd-hoca-maili` → "Hocalar ilanı nerede veriyor?" tablosu.
+  - Nereden: `cs.washington.edu/academics/phd/pams`, `cs.columbia.edu/cscu-phd-par-program/`, Stanford CS admissions student resources.
+- [ ] **Stevens Güz 2027 doktora son günü ve İngilizce alt sınırları**
+  - Neden: resmi sayfada Güz 2027 tarihi henüz yok (Güz 2026 öncelikli son günü 15 Ocak 2026'ydı). TOEFL 74 / IELTS 6 / Duolingo 110 yalnızca arama özetinden.
+  - Şu an: Soru-Cevap `abd-hoca-maili` → takvim tablosu, "yayımlanmadı".
+  - Nereden: `stevens.edu/academics/graduate-study/phd-application-process` ve Stevens English Language Proficiency Policy.
+- [ ] **UConn İngilizce alt sınırı ve başvuru ücreti**
+  - Neden: bölüm sayfasında yok; Graduate School sayfası okunmadı.
+  - Şu an: Soru-Cevap `abd-hoca-maili` → takvim tablosu, "bölüm sayfasında yok".
+  - Nereden: `grad.uconn.edu/admissions/requirements/`.
+- [ ] **George Mason CS doktorası: son gün, not, GRE, İngilizce**
+  - Neden: `catalog.gmu.edu` 503 verdi; uygulama içi tarayıcıda açılamadı. Üçüncü taraf: öncelikli 1 Aralık 2026, normal 15 Mart 2027.
+  - Şu an: yalnızca `profil/abd-pilot/rapor.md`'de "doğrulanamadı".
+  - Nereden: `catalog.gmu.edu/colleges-schools/engineering-computing/school-computing/computer-science/computer-science-phd/`, `itsapps.gmu.edu/graduate-deadlines-and-requirements`.
+- [ ] **UTRGV Güz 2027 son günü, İngilizce şartı ve başvuru ücreti**
+  - Neden: katalogda tarih yok; 100 $ ücreti 2024-25 kataloğunun arama özetinden.
+  - Şu an: yalnızca `profil/abd-pilot/rapor.md`'de.
+  - Nereden: `utrgv.edu/gradapply`.
+- [ ] **ETS TOEFL iBT skor süresi (yaklaşık 3 gün)**
+  - Neden: ETS sayfasının arama özetinden; sayfa açılıp okunmadı.
+  - Şu an: Soru-Cevap `abd-hoca-maili` → "Dil sınavı" maddesi, `özet`.
+  - Nereden: `ets.org/toefl/test-takers/ibt/scores/get-scores.html`.
+- [ ] **Ziyu Yao'nun "PhD students with funding support" ifadesi**
+  - Neden: fonu hocanın mı sağladığı, öğrenciden mi beklendiği sayfadan anlaşılmıyor.
+  - Şu an: Soru-Cevap pilot tablosu ve `profil/abd-pilot/rapor.md`.
+  - Nereden: hocaya sormak (`ziyuyao.org/prospective_students/`).
+- [ ] **"Cevap oranı düşük", "yeni hocalar daha çok cevap verir", "40–80 hoca yeterli"**
+  - Neden: genel değerlendirme; kaynağa dayanmıyor.
+  - Şu an: Soru-Cevap `abd-hoca-maili` → "İşe yarar mı?" ve "Otomasyon" bölümleri.
+  - Nereden: doğrulanabilir bir kaynak yok; pilotun gerçek cevap oranıyla güncellenebilir.
