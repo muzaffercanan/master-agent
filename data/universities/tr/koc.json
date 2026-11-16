@@ -89,8 +89,13 @@
       "url": "https://gsse.ku.edu.tr/en/application/application-requirements/"
     }
   ],
-  "sources": [],
-  "verifiedAt": "2026-11-13",
+  "sources": [
+    {
+      "label": "GSSE Application Requirements (16 Kasım 2026)",
+      "url": "https://gsse.ku.edu.tr/en/application/application-requirements/"
+    }
+  ],
+  "verifiedAt": "2026-11-16",
   "programs": [
     {
       "id": "yapay-zeka",
@@ -235,8 +240,9 @@
   ],
   "requirements": {
     "ales": {
-      "min": 80,
-      "note": "Enstitünün genel şart sayfası (Ekim 2026) tezli YL için ALES 75 / GRE 155 ve TOEFL iBT yeni ölçekte 4 (21 Ocak 2026 öncesi sınavlarda 80) yazıyor; program şartı ayrıca kontrol edilmeli. Güvenli değer olarak 80 tutuldu."
+      "min": 75,
+      "minGreQ": 155,
+      "note": "GSSE başvuru şartları (16 Kasım 2026): tezli YL ve YL ile doktora ALES 75 veya GRE 155; lisansla doktora 80 / 156. Tezsiz YL'de giriş sınavı yok. Program sayfalarında ayrı eşik görülmedi. Puansız başvurulabilir, puan kayıtta verilir. Önceki kayıtta güvenli değer olarak 80 yazıyordu; resmi sayfa 75 diyor."
     },
     "english": {
       "note": "Fen Bilimleri Enstitüsü şart sayfası ve SSS (12–13 Kasım 2026): tezli YL için TOEFL iBT yeni ölçekte 4 (21 Ocak 2026 öncesi sınavlarda 80) veya YDS/e-YDS/YÖKDİL 80; İngilizce lisans mezuniyetine muafiyet yok. Türkiye'de alınan TOEFL devlet üniversitesindeki merkezde yapılmış olmalı; Home Edition kabul edilmiyor. Başvuruda fotokopi/PDF yüklenir, orijinaller kayıtta istenir; puansız başvurulabilir. Resmi SSS TOEFL/GMAT için 0163, GRE için 0668 kodunu yazsa da ETS dizininde 0163 Koç Üniversitesi, 0668 başka bir kurum görünmektedir; resmi GRE gönderimi öncesi enstitüye teyit önerilir.",

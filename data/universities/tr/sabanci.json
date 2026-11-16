@@ -80,8 +80,13 @@
       "url": "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027"
     }
   ],
-  "sources": [],
-  "verifiedAt": "2026-11-13",
+  "sources": [
+    {
+      "label": "Graduate Applications Requirements 2026-2027",
+      "url": "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027"
+    }
+  ],
+  "verifiedAt": "2026-11-16",
   "programs": [
     {
       "id": "bilgisayar-bilimi-ve-muhendisligi",
@@ -108,7 +113,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 65
+          "min": 65,
+          "minGreQ": 153,
+          "note": "FENS 2026-27 başvuru şartları (16 Kasım 2026): tezli YL ALES/e-ALES SAY 65 veya GRE Q 153 (5 yıl geçerli); lisansla doktora 80 / 160."
         },
         "english": {
           "toefl": 80,
@@ -144,7 +151,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 65
+          "min": 65,
+          "minGreQ": 153,
+          "note": "FENS 2026-27 başvuru şartları (16 Kasım 2026): tezli YL ALES/e-ALES SAY 65 veya GRE Q 153 (5 yıl geçerli); lisansla doktora 80 / 160."
         },
         "english": {
           "toefl": 80,
@@ -181,7 +190,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 65
+          "min": 65,
+          "minGreQ": 153,
+          "note": "FENS 2026-27 başvuru şartları (16 Kasım 2026): tezli YL ALES/e-ALES SAY 65 veya GRE Q 153 (5 yıl geçerli); lisansla doktora 80 / 160."
         },
         "english": {
           "toefl": 80,
@@ -248,6 +259,10 @@
           "notAccepted": [
             "ielts"
           ]
+        },
+        "ales": {
+          "notRequired": true,
+          "note": "FENS tezsiz YL şartlarında giriş sınavı yok (16 Kasım 2026)."
         }
       }
     },
@@ -306,6 +321,10 @@
           "notAccepted": [
             "ielts"
           ]
+        },
+        "ales": {
+          "notRequired": true,
+          "note": "FENS tezsiz YL şartlarında giriş sınavı yok (16 Kasım 2026)."
         }
       }
     },
@@ -337,7 +356,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 65
+          "min": 65,
+          "minGreQ": 153,
+          "note": "FENS 2026-27 başvuru şartları (16 Kasım 2026): tezli YL ALES/e-ALES SAY 65 veya GRE Q 153 (5 yıl geçerli); lisansla doktora 80 / 160."
         },
         "english": {
           "toefl": 80,

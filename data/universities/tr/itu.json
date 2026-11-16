@@ -122,7 +122,9 @@
                 "ales": 85
               }
             ]
-          }
+          },
+          "minGreQ": 156,
+          "note": "Güz 2026-27 ilanı (13 Kasım 2026 kaydı): GNO 2.60–2.74 → ALES 85 / GRE 158; GNO ≥ 2.75 → ALES 80 / GRE 156. GRE eşiği GNO ≥ 2.75 kademesi için yazıldı. Bahar 2026-27 şart sayfası 16 Kasım'da henüz açılmamıştı."
         },
         "gpa": {
           "min": 2.6,
@@ -175,7 +177,9 @@
                 "ales": 85
               }
             ]
-          }
+          },
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES yerine GRE de kabul ediliyor (13 Kasım 2026 kaydı); bu programın GRE eşiği kayıtlı değil."
         },
         "gpa": {
           "min": 2.5,
@@ -228,7 +232,9 @@
                 "ales": 85
               }
             ]
-          }
+          },
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES yerine GRE de kabul ediliyor (13 Kasım 2026 kaydı); bu programın GRE eşiği kayıtlı değil."
         },
         "gpa": {
           "min": 2.5,
@@ -265,7 +271,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     },
     {
       "id": "hesaplamali-bilim-ve-muhendislik",
@@ -290,7 +303,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     },
     {
       "id": "oyun-ve-etkilesim-teknolojileri",
@@ -314,7 +334,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     },
     {
       "id": "bilgi-ve-haberlesme-muh-telekomunikasyon-uydu-ha",
@@ -339,7 +366,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     },
     {
       "id": "kontrol-ve-otomasyon-mekatronik",
@@ -364,7 +398,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     },
     {
       "id": "matematik-muhendisligi",
@@ -389,7 +430,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     },
     {
       "id": "savunma-teknolojileri-cografi-bilgi-teknolojiler",
@@ -413,7 +461,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     },
     {
       "id": "endustri-isletme-muh-muhendislik-yonetimi-biyome",
@@ -438,7 +493,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
+        }
+      }
     }
   ],
   "requirements": {

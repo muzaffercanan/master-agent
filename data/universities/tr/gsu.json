@@ -47,7 +47,7 @@
     }
   ],
   "sources": [],
-  "verifiedAt": "2026-11-13",
+  "verifiedAt": "2026-11-16",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -73,7 +73,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 70
+          "min": 70,
+          "minGreQ": 153,
+          "note": "FBE program sayfası (16 Kasım 2026): ALES sayısal en az 70 veya GRE sayısal en az 153."
         },
         "english": {
           "note": "YDS/YÖKDİL 70 / TOEFL iBT 84 / DALF C1 (IELTS yok, İngilizce lisans muafiyeti yok, hazırlık yok; TOEFL devlet üniv. binası + tarih/yer şartı)",

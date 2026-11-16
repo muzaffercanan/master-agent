@@ -81,8 +81,17 @@
       "url": "https://oibs2.metu.edu.tr/Ms_Phd_Applications/"
     }
   ],
-  "sources": [],
-  "verifiedAt": "2026-11-13",
+  "sources": [
+    {
+      "label": "FBE ALES–GRE dönüşüm tablosu",
+      "url": "https://fbe.metu.edu.tr/en/ales-gre-equivalence-table"
+    },
+    {
+      "label": "Enformatik Enstitüsü başvuru şartları",
+      "url": "https://ii.metu.edu.tr/application-requirements"
+    }
+  ],
+  "verifiedAt": "2026-11-16",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -109,7 +118,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 80
+          "min": 80,
+          "minGreQ": 156,
+          "note": "ALES SAY 80 (doktora 85). GRE, FBE'nin ALES–GRE dönüşüm tablosuyla kabul edilir (80 = Q 156)."
         },
         "gpa": {
           "min": 2.6,
@@ -221,7 +232,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 80
+          "min": 80,
+          "minGreQ": 156,
+          "note": "ALES SAY 80. GRE, FBE'nin ALES–GRE dönüşüm tablosuyla kabul edilir (80 = Q 156)."
         },
         "gpa": {
           "min": 2.3,
@@ -287,7 +300,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 80
+          "min": 80,
+          "minGreQ": 156,
+          "note": "ALES SAY 80. GRE, FBE'nin ALES–GRE dönüşüm tablosuyla kabul edilir (80 = Q 156)."
         },
         "english": {
           "toefl": 79,
@@ -323,7 +338,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 75
+          "min": 75,
+          "minGreQ": 155,
+          "note": "Enformatik Enstitüsü: ALES 75 veya GRE Q 155."
         },
         "gpa": {
           "min": 2.5,
@@ -363,7 +380,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "siber-guvenlik",
@@ -387,7 +411,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "coklu-ortam-bilisimi",
@@ -411,7 +442,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "biyoenformatik",
@@ -434,7 +472,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "bilissel-bilim",
@@ -458,7 +503,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "tip-bilisimi",
@@ -481,7 +533,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "yazilim-yonetimi",
@@ -504,7 +563,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "modelleme-ve-simulasyon-enformatik-online",
@@ -528,7 +594,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "required": true,
+          "greAccepted": true,
+          "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
+        }
+      }
     },
     {
       "id": "bilimsel-hesaplama-kriptografi-finansal-matemati",
@@ -554,7 +627,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 70,
+          "minGreQ": 153,
+          "note": "Uygulamalı Matematik Enstitüsü YL: ALES SAY 70 veya GRE Q 153 (doktora 75 / 155; 13 Kasım 2026 kaydı)."
+        }
+      }
     },
     {
       "id": "elektrik-elektronik-endustri-muhendislik-yonetim",
@@ -580,7 +660,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 80,
+          "minGreQ": 156,
+          "note": "Elektrik-Elektronik ve Endüstri tezli YL: ALES SAY 80; EE'de ayrıca (ALES + GNO)/2 ≥ 75. GRE, FBE'nin ALES–GRE dönüşüm tablosuyla kabul edilir (80 = Q 156)."
+        }
+      }
     }
   ],
   "requirements": {

@@ -79,8 +79,17 @@
       "url": "https://adaylar.bogazici.edu.tr/tr-TR/Sayfa/Basvuru/Lisansustu/Tum"
     }
   ],
-  "sources": [],
-  "verifiedAt": "2026-11-13",
+  "sources": [
+    {
+      "label": "Güz 2026-27 lisansüstü başvuru koşulları (arşiv)",
+      "url": "https://adaylar.bogazici.edu.tr/tr-TR/Arsiv/Agustos2026/Lisansustu"
+    },
+    {
+      "label": "Güz 2026-27 II. öğretim başvuru koşulları (arşiv)",
+      "url": "https://adaylar.bogazici.edu.tr/tr-TR/Arsiv/Agustos2026/II_Ogretim"
+    }
+  ],
+  "verifiedAt": "2026-11-16",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -138,7 +147,8 @@
       "requirements": {
         "ales": {
           "min": 70,
-          "note": "Güz 2026-27 ilanı: SAY 70 veya GRE Q 153. Bahar 2025-26 ilanında daha yüksekti: SAY 85 veya GRE Q 165 ve ALES × GNO en az 225. Bahar 2026-27 ilanında yeniden kontrol et."
+          "minGreQ": 153,
+          "note": "Güz 2026-27 ilanı: ALES SAY 70 veya GRE Q 153. Bahar 2025-26 ilanında daha yüksekti: SAY 85 veya GRE Q 165 ve ALES × GNO en az 225. Bahar 2026-27 koşulları 16 Kasım 2026'da henüz ilan edilmemişti."
         },
         "gpa": {
           "min": 2.5,
@@ -175,7 +185,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 70,
+          "minGreQ": 153,
+          "note": "ALES SAY veya EA 70, GRE Q 153 ya da GMAT 500. Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
+        }
+      }
     },
     {
       "id": "yazilim-muhendisligi",
@@ -221,6 +238,7 @@
       "name": "Hesaplamalı Bilim ve Mühendislik",
       "degree": "YL · Doktora",
       "levels": [
+        "master-thesis",
         "phd"
       ],
       "fields": [
@@ -237,13 +255,21 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 70,
+          "minGreQ": 153,
+          "note": "Tezli YL: ALES SAY 70 veya GRE Q 153 (Bahar 2025-26'da 75 / 155). Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
+        }
+      }
     },
     {
       "id": "sistem-ve-kontrol-muhendisligi",
       "name": "Sistem ve Kontrol Mühendisliği",
       "degree": "YL · Doktora",
       "levels": [
+        "master-thesis",
         "phd"
       ],
       "fields": [
@@ -259,7 +285,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 70,
+          "minGreQ": 153,
+          "note": "Tezli YL: ALES SAY 70 veya GRE Q 153. Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
+        }
+      }
     },
     {
       "id": "elektrik-elektronik-muhendisligi",
@@ -286,7 +319,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 70
+          "min": 70,
+          "minGreQ": 153,
+          "note": "ALES SAY 70 veya GRE Q 153. Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
         },
         "gpa": {
           "min": 2.5,
@@ -324,7 +359,9 @@
       "links": [],
       "requirements": {
         "ales": {
-          "min": 70
+          "min": 70,
+          "minGreQ": 153,
+          "note": "ALES SAY 70 veya GRE Q 153. Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
         },
         "gpa": {
           "min": 2.5,
@@ -342,6 +379,8 @@
       "name": "Yönetim Bilişim Sistemleri · İşletme Bilişim Sistemleri (tezsiz)",
       "degree": "YL · Doktora",
       "levels": [
+        "master-thesis",
+        "master-nonthesis",
         "phd"
       ],
       "fields": [
@@ -357,7 +396,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 70,
+          "minGreQ": 153,
+          "note": "Yönetim Bilişim Sistemleri tezli YL ve doktora: ALES EA 70, GRE Q 153 ya da GMAT 500. İşletme Bilişim Sistemleri (II. öğretim tezsiz) için şarta bakılmadı. Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
+        }
+      }
     },
     {
       "id": "bilissel-bilim",
@@ -380,7 +426,14 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "min": 70,
+          "minGreQ": 153,
+          "note": "ALES EA 70 veya GRE Q 153. Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
+        }
+      }
     },
     {
       "id": "finans-muhendisligi-tibbi-sistemler-ve-bilisim-m",
@@ -406,7 +459,13 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "requirements": {
+        "ales": {
+          "notRequired": true,
+          "note": "II. öğretim tezsiz: Finans Mühendisliği'nde ALES istenmiyor (Güz 2026-27). Tıbbi Sistemler ve Bilişim güz 2026-27'de öğrenci almadı."
+        }
+      }
     }
   ],
   "requirements": {

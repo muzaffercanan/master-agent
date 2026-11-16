@@ -79,6 +79,35 @@ Türkiye üniversite ilanları/enstitü sayfaları, ÖSYM, IELTS/ETS, GSB/KYK ve
   - Şu an: `ozu.json` → bahar `intakes[0].note` ve `elektrik-elektronik-endustri-matematik` `notes`.
   - Nereden: `fbe@ozyegin.edu.tr` veya başvuru paneli (`apply.ozyegin.edu.tr`) program listesi.
 
+- [ ] **İTÜ: ALES/GRE eşikleri (16 Kasım 2026)**
+  - Neden: `sis.itu.edu.tr` "Kontenjanlar ve Şartlar" sayfaları bahar 2026-27 ilanına kadar kapalı ("önceki dönem" bağlantısı TYYÇ'ye gidiyor). Güz 2026-27 değerleri yalnızca 13 Kasım kaydından geliyor.
+  - Şu an: `itu.json` → `bilgisayar-muhendisligi` ALES 80 / GRE Q 156 (GNO ≥ 2.75 kademesi); `bilgisayar-bilimleri` ve `buyuk-veri-ve-is-analitigi` için GRE kabul ama eşik yok; diğer 8 program `required: true, greAccepted: true` (eşik ?). Filtrede "ALES veya GRE".
+  - Nereden: bahar 2026-27 ilanı çıkınca `sis.itu.edu.tr/onkayitlar/lisansustu/basvuru/program-kontenjan-sartlar.php?level=LU`.
+- [ ] **ODTÜ Enformatik Enstitüsü: program bazında ALES/GRE eşikleri (16 Kasım 2026)**
+  - Neden: `ii.metu.edu.tr/application-requirements` tezsizler dahil bütün programların ALES veya GRE istediğini söylüyor ama eşik yazmıyor; program sayfalarında da yok.
+  - Şu an: `odtu.json` → `bilisim-sistemleri`, `siber-guvenlik`, `coklu-ortam-bilisimi`, `biyoenformatik`, `bilissel-bilim`, `tip-bilisimi`, `yazilim-yonetimi`, `modelleme-ve-simulasyon-enformatik-online`: `required: true, greAccepted: true`. `veri-bilisimi` 75 / 155 (13 Kasım kaydı).
+  - Nereden: başvuru sistemi `oibs2.metu.edu.tr/Ms_Phd_Applications/` (program kriterleri) veya enstitüye e-posta.
+- [ ] **ODTÜ: sınav kaydı olmayan 4 program (16 Kasım 2026)**
+  - Neden: Bilgisayar Müh. ücretli tezsiz programının sınav şartı FBE sayfasında yok; Yapay Zekâ Müh., Yazılım Müh. ve Veri ve Karar Bilimi bu dönem başvuruya kapalı, FBE sayfalarında tablo boş.
+  - Şu an: `odtu.json` → `bilgisayar-muhendisligi-2`, `yapay-zeka-muhendisligi`, `yazilim-muhendisligi`, `veri-ve-karar-bilimi`: ALES kaydı yok, filtrede "Bilinmiyor".
+  - Nereden: bölümün tezsiz SSS sayfası; programlar açılınca `fbe.metu.edu.tr/en/application-criteria`.
+- [ ] **ODTÜ ve Hacettepe birleşik kayıtlarında yalnızca EE ve Endüstri eşiği okundu (16 Kasım 2026)**
+  - Neden: Birleşik kayıtlar birden çok anabilim dalını kapsıyor; ODTÜ'de İstatistik, Jeodezi ve Biyomedikal, Hacettepe'de Mühendislik Yönetimi (tezsiz) için ayrı sayfaya bakılmadı. Hacettepe PDF'inde Aktüerya ve Geomatik 60 / 144 görünüyor.
+  - Şu an: `odtu.json` → `elektrik-elektronik-endustri-muhendislik-yonetim` ALES 80 / GRE Q 156; `hacettepe.json` → `elektrik-elektronik-endustri-muhendislik-yonetim` 60 / 144 (EE 70 / 153 notta).
+  - Nereden: `fbe.metu.edu.tr/en/application-criteria` ilgili bölüm sayfaları; Hacettepe FBE 2026-27 güz koşulları PDF'i.
+- [ ] **Hacettepe Bilişim Enstitüsü: GRE kabul ediliyor mu (16 Kasım 2026)**
+  - Neden: Enstitünün YL bilgilendirme tablosunda yalnızca ALES yazıyor; GRE hiç geçmiyor. FBE tablosu GRE'yi kabul ediyor ama Bilişim Enstitüsü ayrı.
+  - Şu an: `hacettepe.json` → `yapay-zeka`, `sistem-muhendisligi`, `bilgisayar-animasyonu-ve-oyun-teknolojileri`, `saglik-bilisimi`: `greAccepted` boş, filtrede "Yalnızca ALES".
+  - Nereden: `bilisim.hacettepe.edu.tr` duyuruları veya enstitüye e-posta.
+- [ ] **Boğaziçi: ALES/GRE eşikleri güz 2026-27 ilanından (16 Kasım 2026)**
+  - Neden: Bahar 2026-27 koşulları 16 Kasım'da henüz yayımlanmamıştı ("bu sitede ilan edilecektir"). Bahar 2025-26'da Bilgisayar Müh. eşiği çok daha yüksekti (SAY 85 / GRE 165). İşletme Bilişim Sistemleri (II. öğretim tezsiz) sayfasına bakılmadı.
+  - Şu an: `boun.json` tezli programlar ALES 70 / GRE Q 153; II. öğretim Finans Müh. ALES aranmıyor.
+  - Nereden: `adaylar.bogazici.edu.tr/tr-TR/Sayfa/Basvuru/Lisansustu/Tum` (bahar ilanı, başvuru 14–21 Aralık 2026).
+- [ ] **Koç: program bazında ALES/GRE eşiği (16 Kasım 2026)**
+  - Neden: GSSE genel şartı 75 / 155; program sayfaları (`gsse.ku.edu.tr/en/programs/...`) ve KUIS AI başvuru sayfası ayrı eşik yazmıyor. Önceki kayıttaki 80'in kaynağı bulunamadı.
+  - Şu an: `koc.json` okul düzeyi ALES 75 / GRE Q 155.
+  - Nereden: Koç başvuru sistemi veya `gsse@ku.edu.tr`.
+
 ## Parça 4: İstanbul yurtları ve harç (`istanbul-yurt-burs`)
 
 - [x] **Galatasaray Üniversitesi'nin kendi öğrenci yurdu var mı?**

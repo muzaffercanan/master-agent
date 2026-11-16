@@ -79,8 +79,13 @@
       "url": "https://w3.cs.bilkent.edu.tr/graduate-programs/"
     }
   ],
-  "sources": [],
-  "verifiedAt": "2026-11-13",
+  "sources": [
+    {
+      "label": "MFBE Application Requirements & Dates (ALES/GRE, 16 Kasım 2026)",
+      "url": "https://mfbe.bilkent.edu.tr/?page_id=17"
+    }
+  ],
+  "verifiedAt": "2026-11-16",
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",
@@ -109,9 +114,6 @@
       "scholarships": [],
       "links": [],
       "requirements": {
-        "ales": {
-          "min": 55
-        },
         "english": {
           "note": "MFBE başvuru şartları (30 Ekim / 13 Kasım 2026): TOEFL iBT 87 veya yeni ölçekte 4,5; IELTS Academic 6,5 (her bölüm ≥ 5,5); PAE en az C. TOEFL Home Edition ve 'MyBest' puanı kabul edilmiyor; IELTS One Skill Retake kabul edilmiyor. Geçerlilik 2 yıl. TOEFL ve GRE ETS kodu 0620 (GRE Home Edition kabul edilmiyor); puansız başvurulabilir, resmi puanlar en geç kayıtta verilmeli. Doktorada TOEFL alacak TC vatandaşları için devlet üniversitesi merkezi şartı (YÖK), IELTS/PAE verenlerde ayrıca ÜAK dil puanı ≥ 55 istenir.",
           "toefl": 87,
@@ -247,6 +249,11 @@
       "none": true,
       "scale": 4,
       "note": "MFBE: yüksek lisans başvurularında enstitü genelinde asgari GNO yok; program kendi ölçütünü koyabilir. Lisanstan doktoraya 3,00/4,00."
+    },
+    "ales": {
+      "min": 55,
+      "greAccepted": false,
+      "note": "MFBE başvuru şartları (16 Kasım 2026): Türkiye'de yerleşik T.C. vatandaşlarından ALES istenir; YL ve YL ile doktora SAY ≥ 55, lisansla doktora SAY ≥ 80. GRE (Quantitative ≥ 157) yalnızca yabancılar ile lisansını Türk üniversitesine kayıt olmadan yurt dışında bitiren T.C. vatandaşları için ALES yerine geçer. ALES ve GRE 5 yıl geçerli, Home Edition kabul edilmiyor. Puansız başvurulabilir, resmi puan en geç kayıtta verilir. Kural tezsiz Telekomünikasyon ve Ağlar dahil bütün MFBE programlarına uygulanıyor."
     }
   }
 }

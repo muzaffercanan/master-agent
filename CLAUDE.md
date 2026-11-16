@@ -100,6 +100,7 @@ docs/research-notes.md                araştırma yöntemi ve açık işler
 ### 5.4 Şartlar ve ücretler
 
 - ALES eşiği GNO'ya bağlıysa kademe olarak yaz: `{default, tiers:[{gpa, ales}]}`, **büyük GNO'dan küçüğe sıralı** (`check` denetler). `notRequired: true` = ALES aranmıyor.
+- GRE ALES yerine geçiyorsa `ales.minGreQ` yaz; eşik bilinmiyorsa `greAccepted: true`. Türkiye'den mezun T.C. vatandaşına GRE kabul edilmiyorsa (Bilkent, TOBB ETÜ) `greAccepted: false`. Sınav isteniyor ama eşik yayımlanmamışsa `required: true`. Bunlar `/programlar` → "Giriş sınavı" filtresini besler (`src/lib/exam.ts`: Sınav yok / ALES veya GRE / Yalnızca ALES / GRE zorunlu / Bilinmiyor). Türkiye'de ALES kaydı olmayan program "Bilinmiyor" çıkar; yurt dışında GRE kaydı yoksa "Sınav yok" sayılır.
 - Almanya not tavanı `gpa.deMax` (Alman notu, düşük iyi). Dönüşüm ülke dosyasındaki `gpaConversion` ile yapılır: Bavyera formülü `1 + 3·(Nmax − GNO)/(Nmax − Nmin)`. Özyeğin için DHBW tablosu (Haziran 2026) "System 3": Nmax=4, Nmin=1, yani 2.75 → 2.25. Başka Türk üniversiteleri farklı sistemde olabilir (System 1'de en düşük geçer not 0.70); bağlayıcı değer uni-assist VPD'sinde çıkar.
 - Para: `{amount, currency, per}`; `per` = `semester | year | month | total | once`. Kullandığın para birimi `fx.json`'da olmalı. Yıllık maliyet EUR'a çevrilip gösterilir; kuru tarihli güncelle.
 - Öğrenim ücreti `kind`: `free | paid | covered | varies | unknown`. AB dışı ücret farklıysa `feeNonEU`. **Dönem katkı payı (`semesterFee`) öğrenim ücretinden ayrıdır**, ikisini karıştırma.
