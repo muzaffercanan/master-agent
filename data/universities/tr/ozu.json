@@ -31,7 +31,7 @@
         }
       ],
       "status": "kesin",
-      "note": "2026-27 Bahar (Fen Bilimleri programları): 14 Ekim – 22 Kasım 2026."
+      "note": "2026-27 Bahar (Fen Bilimleri programları): 14 Ekim – 22 Kasım 2026. Bahar listesinde Bilgisayar Müh. tezli YL ve doktora, Yapay Zeka tezli YL, Veri Bilimi tezli ve tezsiz YL, Elektrik-Elektronik ve Endüstri tezli YL var. Matematik tezli YL İngilizce sayfada var, Türkçe sayfada yok."
     },
     {
       "term": "fall",
@@ -52,14 +52,15 @@
       "note": "2026-27 güz: 2 Mart – 29 Nisan 2026 (normal), geç başvuru 5 Temmuz 2026'ya kadar."
     }
   ],
-  "admissionsSummary": "ALES veya GRE. İngilizce: TOEFL iBT 66, YDS/e-YDS/YÖKDİL 55 veya ÖzÜ İngilizce sınavı 50 (IELTS listede yok); İngilizce programdan son iki yıl içinde mezun olanlar YL'de muaf. Sözlü mülakat zorunlu.",
-  "fundingSummary": "Tam zamanlı tezli YL ve doktora öğrencilerine genelde %100 ücret muafiyeti. Çoğuna ek olarak OzU veya proje kaynaklı burs.",
+  "admissionsSummary": "Tezli YL: ALES sayısal ≥ 65 veya GRE Quantitative ≥ 149 (5 yıl geçerli); tezsiz YL'de sınav aranmaz. GNO alt sınırı yok. İngilizce: TOEFL iBT 66, YDS/e-YDS/YÖKDİL 55 veya ÖzÜ İngilizce sınavı 50 (IELTS listede yok); İngilizce programdan son iki yıl içinde mezun olanlar YL'de muaf. Sözlü görüşme zorunlu.",
+  "fundingSummary": "Tam zamanlı tezli YL ve doktorada %100 öğrenim ücreti muafiyeti. 2026-27 tezli YL burs paketi: A/B/C kademesinde 45.000 / 36.000 / 27.000 TL nakit burs (12 ay), tek ya da iki kişilik yurt odası veya 12.000 TL ulaşım desteği, özel sağlık sigortası, bilgisayar, bir konferans desteği. Doktora: 70.000 / 58.000 / 45.000 TL.",
   "scholarships": [
     {
       "name": "Özyeğin lisansüstü bursu",
       "provider": "Özyeğin",
-      "coverage": "Tam zamanlı tezli YL/doktora: genelde %100 ücret muafiyeti, çoğuna ek burs",
-      "status": "kesin"
+      "coverage": "Tam zamanlı tezli YL: %100 ücret muafiyeti + A/B/C nakit burs 45.000 / 36.000 / 27.000 TL (12 ay; sayfa ödeme sıklığını yazmıyor) + yurt veya 12.000 TL ulaşım + özel sağlık sigortası + bilgisayar + konferans desteği. Doktora: 70.000 / 58.000 / 45.000 TL. Finans Mühendisliği hariç.",
+      "status": "kesin",
+      "link": "https://fbe.ozyegin.edu.tr/tr/maddi-destek"
     }
   ],
   "people": [
@@ -71,20 +72,33 @@
   "links": [
     {
       "label": "Başvuru ve kabul",
+      "url": "https://fbe.ozyegin.edu.tr/tr/basvuru-ve-kabul"
+    },
+    {
+      "label": "Application and admission (EN)",
       "url": "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/application-and-admission"
     },
     {
       "label": "Burslar",
-      "url": "https://www.ozyegin.edu.tr/en/graduate-school-engineering-and-science/scholarship-opportunities"
+      "url": "https://fbe.ozyegin.edu.tr/tr/maddi-destek"
     }
   ],
-  "sources": [],
-  "verifiedAt": "2026-11-13",
+  "sources": [
+    {
+      "label": "FBE Başvuru ve Kabul (şart tabloları, 16 Kasım 2026)",
+      "url": "https://fbe.ozyegin.edu.tr/tr/basvuru-ve-kabul"
+    },
+    {
+      "label": "FBE Burs Olanakları 2026-27",
+      "url": "https://fbe.ozyegin.edu.tr/tr/maddi-destek"
+    }
+  ],
+  "verifiedAt": "2026-11-16",
   "programs": [
     {
       "id": "bilgisayar-bilimi",
-      "name": "Bilgisayar Bilimi",
-      "degree": "Tezli MS · Doktora",
+      "name": "Bilgisayar Mühendisliği",
+      "degree": "Tezli YL · Doktora",
       "levels": [
         "master-thesis",
         "phd"
@@ -102,12 +116,13 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "notes": "İngilizce adı Computer Science. 2026-27 bahar listesinde tezli YL ve doktora var."
     },
     {
       "id": "yapay-zeka",
       "name": "Yapay Zekâ",
-      "degree": "Tezli MS",
+      "degree": "Tezli YL",
       "levels": [
         "master-thesis"
       ],
@@ -117,7 +132,7 @@
       "languages": [
         "en"
       ],
-      "notes": "Tezsiz sürümü de var.",
+      "notes": "Yalnızca tezli (FBE listesinde tezsiz Yapay Zeka yok). Mezuniyet: 120 AKTS (2 kısıtlı seçmeli, 5 seçmeli, GSE 680, üç tez dersi; 2025-26 güz ve sonrasında kayıt olanlara AP 591 Akademik Pratik de) ve tez konusunda İngilizce bir yayın: WoS Q1–Q2 dergide yayımlanmış/kabul/revizyon, onaylı WoS/Scopus dergi veya konferans bildirisi ya da anabilim dalı onaylı uluslararası konferans bildirisi.",
       "costs": {
         "tuition": {
           "kind": "varies",
@@ -125,12 +140,24 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.ozyegin.edu.tr/tr/enstituler/yapay-zeka/lisansustu-programlar/yapay-zeka-tezli-yuksek-lisans"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Yapay Zeka Tezli YL, mezuniyet koşulları (16 Kasım 2026)",
+          "url": "https://www.ozyegin.edu.tr/tr/enstituler/yapay-zeka/lisansustu-programlar/yapay-zeka-tezli-yuksek-lisans"
+        }
+      ],
+      "verifiedAt": "2026-11-16"
     },
     {
       "id": "veri-bilimi",
       "name": "Veri Bilimi",
-      "degree": "Tezli MS · Tezsiz MS",
+      "degree": "Tezli YL · Tezsiz YL",
       "levels": [
         "master-thesis",
         "master-nonthesis"
@@ -148,12 +175,13 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "notes": "Tezsiz YL'de ALES/GRE aranmaz. Ücret muafiyeti ve burs paketi tam zamanlı tezli YL içindir."
     },
     {
       "id": "elektrik-elektronik-endustri-matematik",
       "name": "Elektrik-Elektronik · Endüstri · Matematik",
-      "degree": "MS · Doktora",
+      "degree": "Tezli YL · Doktora",
       "levels": [
         "master-thesis",
         "phd"
@@ -173,7 +201,8 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "notes": "Elektrik-Elektronik ve Endüstri: tezli YL ve doktora. Matematik: yalnızca tezli YL; 2026-27 bahar listesinde İngilizce sayfada var, Türkçe sayfada yok."
     }
   ],
   "requirements": {
@@ -181,8 +210,18 @@
       "toefl": 66,
       "yds": 55,
       "moiAccepted": true,
-      "note": "Fen Bilimleri Enstitüsü başvuru sayfası (30 Ekim 2026): bir yükseköğretim kurumunun İngilizce programından, kayıt tarihinden önceki iki yıl içinde mezun olanlar İngilizce şartından muaf. Yalnızca yüksek lisans için; doktora adayları sınav sonucu verir. Gerekirse ÖzÜ İngilizce sınavına (TRACE) alınabilirsin."
+      "note": "Fen Bilimleri Enstitüsü başvuru sayfası (16 Kasım 2026): bir yükseköğretim kurumunun İngilizce programından, kayıt tarihinden önceki iki yıl içinde mezun olanlar İngilizce şartından muaf. Yalnızca yüksek lisans için; doktora adayları sınav sonucu verir. TOEFL Türkiye'de devlet üniversitesi binasında alınmış olmalı, Home Edition kabul edilmiyor; TOEFL ve ÖzÜ sınavı 2 yıl, YDS/YÖKDİL 5 yıl geçerli. Gerekirse ÖzÜ İngilizce sınavına (TRACE) alınabilirsin."
     },
-    "interview": "Sözlü mülakat zorunlu. Gerekirse ÖzÜ İngilizce sınavına (TRACE) da alınabilirsin."
+    "interview": "Sözlü görüşmede başarılı olmak gerekiyor. Gerekirse ÖzÜ İngilizce sınavına (TRACE) da alınabilirsin.",
+    "ales": {
+      "min": 65,
+      "minGreQ": 149,
+      "note": "Tezli YL: ALES sayısal ≥ 65 veya GRE Quantitative ≥ 149, sonuç kayıttan itibaren 5 yıl geçerli. Tezsiz YL'de (Veri Bilimi tezsiz) sınav aranmaz. Doktora: YL ile ALES 70 / GRE Q 153, lisans ile ALES 80 / GRE Q 159. Yabancı uyruklular muaf."
+    },
+    "gpa": {
+      "none": true,
+      "scale": 4,
+      "note": "FBE ek koşullar tablosunda bu programlar için mezuniyet notu alt sınırı yok (Mimarlık 2,3 istiyor)."
+    }
   }
 }

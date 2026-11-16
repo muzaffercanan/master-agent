@@ -70,6 +70,15 @@ Türkiye üniversite ilanları/enstitü sayfaları, ÖSYM, IELTS/ETS, GSB/KYK ve
   - Nereden: Programların resmi başvuru sayfaları ve ETS DI Directory.
   - **13 Kasım 2026:** TU Berlin (`2727 / 6528` isteğe bağlı), TU Dresden (`C531` isteğe bağlı), TUM (`7806`), TU Wien (`4465`), KIT (`0683`), Goethe (`7276` GRE) ve EM programları (AISS `0449` zorunlu vb.) doğrulandı (`toefl-ucretsiz-rapor`).
 
+- [ ] **Özyeğin tezli YL nakit bursunun ödeme sıklığı (16 Kasım 2026)**
+  - Neden: FBE Burs Olanakları sayfası A/B/C paketlerinde 45.000 / 36.000 / 27.000 TL (doktora 70.000 / 58.000 / 45.000 TL) yazıyor ve dipnotta "12 ay boyunca" diyor; tutarın aylık mı yıllık mı olduğu açıkça yazmıyor. Hangi kademenin kime verildiği de yazmıyor.
+  - Şu an: `ozu.json` → `fundingSummary` ve `scholarships[0].coverage` ("12 ay; sayfa ödeme sıklığını yazmıyor").
+  - Nereden: `fbe.ozyegin.edu.tr/tr/maddi-destek` → burs yönergesi bağlantısı veya `fbe@ozyegin.edu.tr`.
+- [ ] **Özyeğin Matematik tezli YL: 2026-27 baharda açık mı (16 Kasım 2026)**
+  - Neden: İngilizce başvuru sayfasının bahar listesinde "Mathematics (Masters with Thesis)" var, Türkçe sayfanın listesinde yok.
+  - Şu an: `ozu.json` → bahar `intakes[0].note` ve `elektrik-elektronik-endustri-matematik` `notes`.
+  - Nereden: `fbe@ozyegin.edu.tr` veya başvuru paneli (`apply.ozyegin.edu.tr`) program listesi.
+
 ## Parça 4: İstanbul yurtları ve harç (`istanbul-yurt-burs`)
 
 - [x] **Galatasaray Üniversitesi'nin kendi öğrenci yurdu var mı?**
