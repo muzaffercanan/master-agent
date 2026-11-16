@@ -14,29 +14,24 @@ function Src({ k }: { k: "resmi" | "yok" }) {
 
 const MAIL_NOT_FINAL = `Başvuracağım programların listesini henüz kesinleştirmedim: [Türkiye'de bahar 2027 ve güz 2027-28'e, ] Almanya, İtalya ve Avusturya'da bilgisayar bilimleri, yapay zekâ ve veri alanındaki yüksek lisans programlarına bakıyorum. Liste netleşince programları ve son tarihlerini tek bir e-postada göndereceğim. Şimdilik mektubu yazıp yazamayacağınızı öğrenmek ve ekteki belgeleri size ulaştırmak istedim. [Bahar 2027'ye de başvurursam ilk son tarihler Aralık başında olacak.]`;
 
-const MAIL_SEFER = `Konu: Referans mektubu ricası – [Ad Soyad] (CS 2026, bitirme projesi)
+const MAIL_SEFER = `Konu: Yüksek lisans için fikrinizi almak ve referans mektubu ricası
 
 Merhaba Emre Hocam,
 
-Nasılsınız, umarım iyisinizdir. CS 401/402'de (Bahar 2025 – Güz 2025) "Commodity Price Prediction Using Technical Analysis and Deep Learning" bitirme projemizin danışmanlığını yapmıştınız; CS 333 ve CS 440 derslerinizi de almıştım.
+Umarım iyisinizdir. Mezuniyette sizi görmek çok güzeldi.
 
-Temmuz 2026'da mezun oldum. Bilgisayar bilimleri alanında, özellikle makine öğrenmesi ve veri bilimi üzerine yüksek lisans başvurularına hazırlanıyorum. Almanya, İtalya ve Avusturya'daki programlara ve Erasmus Mundus ortak yüksek lisanslarına başvuracağım; Özyeğin'deki yüksek lisans da seçeneklerim arasında. [ABD'de birkaç tümleşik doktora programına da başvurmayı düşünüyorum.]
+Bu aralar yüksek lisans başvurularına hazırlanıyorum ve bu konuda sizin fikrinizi almayı çok isterim. Özellikle yüksek lisansı Özyeğin'de mi, yoksa yurt dışında mı (Almanya, İtalya, Avusturya ve Erasmus Mundus programları) yapmamın daha doğru olacağını size danışmak istiyorum. [ABD'deki tümleşik doktora programları hakkında da birkaç sorum var.] Uygun olduğunuz bir zamanda kısa bir görüşme ya da online toplantı yapabilirsek çok sevinirim.
 
-Bitirme projemde sizin danışmanlığınızda çalışmak bana çok şey kattı. Bu yüzden başvurularım için sizden bir referans mektubu rica etmek istiyorum. Sizden gelecek bir mektubun bana önemli kapılar aralayacağına inanıyorum.
+Bir de başvurularım için sizden referans mektubu rica etmek istiyorum. Bitirme projemizde sizinle çalışmak bana çok şey kattı; sizden gelecek bir mektubun bana önemli kapılar aralayacağına inanıyorum.
 
-Projede ekip olarak mevcut çalışmanın üzerine yeni eklemeler yaptık; ardından ben haber başlıklarından duygu analizi kısmında çalıştım (raporda Çözüm Yaklaşımı 2.7–2.9 ve Sonuçlar'daki duygu analizi bölümü).
+Sizden aldığım dersleri, birlikte çalıştığımız dönemleri ve projedeki katkılarımı ekteki bir sayfalık notta ayrıntılı olarak yazdım. CV'm, transkriptim ve bitirme raporumuz da ekte. İşinizi kolaylaştıracaksa mektup için bir taslak da hazırlayabilirim.
 
-Ekte CV'm, transkriptim, bitirme raporumuz ve projedeki katkılarımı özetleyen kısa bir not var. İşinizi kolaylaştıracaksa mektup için bir taslak da hazırlayabilirim.
+Başvuracağım programları ve son tarihleri, listem netleşince tek bir tabloda göndereceğim; ilk son tarihler [Ocak başında].
 
-Başvuru listemi kesinleştirince programları ve son tarihleri tek bir tabloda göndereceğim. Mektup İngilizce olacak; çoğu okul yükleme bağlantısını size doğrudan e-postayla gönderiyor, bağlantılar gelmeden önce haber vereceğim. İlk son tarih [tarih]; mektubun [15 Aralık] civarında hazır olması benim için çok iyi olur.
+Vakit ayırdığınız için şimdiden çok teşekkür ederim.
 
-Uygun bir zamanınızda kısa bir görüşmeye ya da online toplantıya seve seve gelirim.
-
-Vakit ayırdığınız için çok teşekkür ederim.
-
-Saygılarımla,
+Sevgi ve saygılarımla,
 [Ad Soyad]
-Özyeğin Üniversitesi Bilgisayar Mühendisliği, 2026
 [Telefon]`;
 
 const MAIL_OTHER = `Konu: Yüksek lisans başvurusu için referans mektubu ricası
@@ -319,7 +314,7 @@ export const QA_2026_11_02: QaEntry[] = [
         <h3>Kimden almalısın?</h3>
         <ul>
           <li>
-            <b>1. Emre Sefer (ana referans).</b> Bitirme danışmanın olduğu için seni çalışırken görmüş. Mektup projeyi, senin payını, ne kadar bağımsız çalıştığını ve ne zorluk aştığını yazabilir. Bu, en güçlü mektup olacak. Bitirme projesi (CS 401 Bahar 2025, CS 402 Güz 2025; "Commodity Price Prediction Using Technical Analysis and Deep Learning", üç kişilik ekip) CV'ndeki Şubat 2025 – Ocak 2026 arası çalışmanın kendisi; ekip var olan çalışmaya eklemeler yaptı, sen haber başlıklarından duygu analizi kısmında çalıştın. Ayrıca ondan CS 333 (Algoritma Analizi) ve CS 440 (Finansta Makine Öğrenmesi) derslerini aldın; e-postada bunları da an.
+            <b>1. Emre Sefer (ana referans).</b> Bitirme danışmanın olduğu için seni çalışırken görmüş. Mektup projeyi, senin payını, ne kadar bağımsız çalıştığını ve ne zorluk aştığını yazabilir. Bu, en güçlü mektup olacak. Bitirme projesi (CS 401 Bahar 2025, CS 402 Güz 2025; "Commodity Price Prediction Using Technical Analysis and Deep Learning", üç kişilik ekip) CV'ndeki Şubat 2025 – Ocak 2026 arası çalışmanın kendisi; ekip var olan çalışmaya eklemeler yaptı, sen haber başlıklarından duygu analizi kısmında çalıştın. Ayrıca ondan CS 333 (Algoritma Analizi) ve CS 440 (Finansta Makine Öğrenmesi) derslerini aldın. Dersleri, dönemleri ve katkılarını e-postada değil, ekteki bir sayfalık katkı özetinde ver; hoca seni tanıyor, e-posta kısa kalsın.
           </li>
           <li>
             <b>2. İkinci hoca.</b> Sırayla şunlara bak:
@@ -361,7 +356,7 @@ export const QA_2026_11_02: QaEntry[] = [
         <p>
           Üç kural: (1) <b>"Güçlü bir mektup yazabilir misiniz?"</b> diye sor; hocaya nazik bir çıkış verir. Zayıf bir mektup, mektup olmamasından daha kötüdür. (2) Konu satırı açık olsun ve hocanın <b>kurumsal adresine</b> yaz. (3) Ekte tüm belgeleri ver ki hoca sana tek bir soru sormak zorunda kalmasın.
         </p>
-        <p><b>Emre Sefer için</b> (tanışıklığınız iyi olduğundan daha kısa ve sıcak; "Merhaba Emre Hocam" yerine "Sayın Hocam" da yazabilirsin):</p>
+        <p><b>Emre Sefer için</b> (hoca seni tanıdığı için kısa ve sıcak; önce danışmak istediğin konuyu, sonra mektup ricasını söyler, ayrıntıları ekteki nota bırakır):</p>
         <pre className="qa-mail">{MAIL_SEFER}</pre>
         <p><b>İkinci hoca için</b> (seni nereden tanıdığını hatırlatan kısım önemli):</p>
         <pre className="qa-mail">{MAIL_OTHER}</pre>
