@@ -60,8 +60,9 @@ export function RequirementList({ req, check, unverified = [] }: { req: Requirem
   }
   if (req.ales) {
     const m = req.ales.min;
-    const t = req.ales.notRequired ? "Aranmıyor" : m == null ? "" : typeof m === "number" ? `en az ${m}` : `GNO'ya göre: ${m.tiers.map(x => `GNO ≥ ${x.gpa} → ${x.ales}`).join(", ")}`;
-    rows.push(["ALES", [t, req.ales.minGreQ != null ? `GRE Quant ≥ ${req.ales.minGreQ}` : null, req.ales.note].filter(Boolean).join(" · "), "ales"]);
+    const t = req.ales.notRequired ? "Aranmıyor" : m == null ? (req.ales.required ? "gerekli, eşik bilinmiyor" : "") : typeof m === "number" ? `en az ${m}` : `GNO'ya göre: ${m.tiers.map(x => `GNO ≥ ${x.gpa} → ${x.ales}`).join(", ")}`;
+    const gre = req.ales.minGreQ != null ? `yerine GRE Quant ≥ ${req.ales.minGreQ}` : req.ales.greAccepted === true ? "yerine GRE de kabul (eşik bilinmiyor)" : req.ales.greAccepted === false ? "GRE yerine geçmez" : null;
+    rows.push(["ALES", [t, gre, req.ales.note].filter(Boolean).join(" · "), "ales"]);
   }
   if (req.english) {
     const e = req.english;

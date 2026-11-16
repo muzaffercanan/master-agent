@@ -99,7 +99,24 @@ export const Requirements = z.object({
     })
     .optional(),
   otherLanguage: z.string().optional(),
-  ales: z.object({ min: AlesMin.optional(), minGreQ: z.number().min(130).max(170).optional(), notRequired: z.boolean().optional(), note: z.string().optional() }).optional(),
+  ales: z
+    .object({
+      min: AlesMin.optional(),
+      /** GRE Quantitative accepted in place of ALES at this score */
+      minGreQ: z.number().min(130).max(170).optional(),
+      notRequired: z.boolean().optional(),
+      /** ALES (or an accepted substitute) is required but the threshold is not known yet */
+      required: z.boolean().optional(),
+      /**
+       * Whether a Turkish-degree applicant may send GRE instead of ALES. false = ALES only (some schools take GRE
+       * only from foreign graduates); true without minGreQ = accepted, threshold unknown; unset = not recorded.
+       */
+      greAccepted: z.boolean().optional(),
+      note: z.string().optional(),
+    })
+    .refine(a => !a.notRequired || (a.min == null && !a.required && a.minGreQ == null), "ALES aranmıyorsa eşik yazılmaz")
+    .refine(a => a.greAccepted !== false || a.minGreQ == null, "GRE kabul edilmiyorsa GRE eşiği yazılmaz")
+    .optional(),
   gre: z
     .object({
       policy: z.enum(["required", "recommended", "optional", "no"]),

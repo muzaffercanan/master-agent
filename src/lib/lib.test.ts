@@ -26,6 +26,7 @@ import { matchesQuery } from "./filters";
 import { parseDataset } from "../data/dataset";
 import { fmtMoney } from "./money";
 import { toeflAtLeast, toeflBand, toeflBandRange } from "./toefl";
+import { examKind, examLabel } from "./exam";
 import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
 
@@ -824,9 +825,9 @@ describe("hidden list, sort orders, reminders", () => {
     // 80 sits in band 4, 95 in band 5
     expect(ids({ minToeflBand: 4 })).toEqual(["t80", "t95"]);
     expect(ids({ minToeflBand: 4.5 })).toEqual(["t95"]);
-    expect(ids({ greReq: true })).toEqual(["t80"]);
-    expect(ids({ noGre: true })).toEqual(["blank", "none", "t95"]);
-    const f = { ...DEFAULT_FILTERS, greReq: true, minToefl: 88, minToeflBand: 4.5 };
+    expect(ids({ exam: ["gre"] })).toEqual(["t80"]);
+    expect(ids({ exam: ["none"] })).toEqual(["blank", "none", "t95"]);
+    const f = { ...DEFAULT_FILTERS, exam: ["gre"], minToefl: 88, minToeflBand: 4.5 };
     expect(parseFilters(serializeFilters(f))).toEqual(f);
   });
 });
@@ -1080,5 +1081,60 @@ describe("toefl scales", () => {
     expect(toeflAtLeast(89, 90, "old")).toBe(false);
     expect(toeflAtLeast(72, 4, "new")).toBe(true);
     expect(toeflAtLeast(71, 4, "new")).toBe(false);
+  });
+});
+
+describe("entrance exam rule", () => {
+  it("sorts a program into one exam category", () => {
+    expect(examKind({ ales: { min: 65, minGreQ: 149 } }, "tr")).toBe("alesOrGre");
+    expect(examKind({ ales: { required: true, greAccepted: true } }, "tr")).toBe("alesOrGre");
+    expect(examKind({ ales: { min: 55, greAccepted: false } }, "tr")).toBe("ales");
+    // GRE not recorded: still listed as ALES only, the label says nothing about GRE
+    expect(examKind({ ales: { min: 60 } }, "tr")).toBe("ales");
+    expect(examKind({ ales: { notRequired: true } }, "tr")).toBe("none");
+    expect(examKind({}, "tr")).toBe("unknown");
+    // abroad a missing GRE record means "not required"
+    expect(examKind({}, "de")).toBe("none");
+    expect(examKind({ gre: { policy: "recommended" } }, "it")).toBe("none");
+    expect(examKind({ gre: { policy: "required", minQuant: 162 } }, "de")).toBe("gre");
+  });
+  it("labels the rule for program rows", () => {
+    expect(examLabel({ ales: { min: 65, minGreQ: 149 } }, "tr", 2.75)).toBe("ALES 65 / GRE Q 149");
+    expect(examLabel({ ales: { min: 55, greAccepted: false } }, "tr", 2.75)).toBe("ALES 55 · GRE geçmez");
+    expect(examLabel({ ales: { required: true, greAccepted: true } }, "tr", 2.75)).toBe("ALES (eşik ?) / GRE");
+    expect(examLabel({ ales: { min: 60 } }, "tr", 2.75)).toBe("ALES 60");
+    expect(examLabel({ ales: { min: { default: 80, tiers: [{ gpa: 2.75, ales: 80 }, { gpa: 2.6, ales: 85 }] } } }, "tr", 2.5)).toBe("ALES: GNO yetmiyor");
+    expect(examLabel({ ales: { notRequired: true } }, "tr", 2.75)).toBe("ALES yok");
+    expect(examLabel({}, "tr", 2.75)).toBe("Sınav: kayıt yok");
+    expect(examLabel({}, "de", 2.75)).toBeNull();
+  });
+  it("filters by exam category and reads old links", () => {
+    const T = new Date("2026-11-16T00:00:00Z");
+    const mk = (id: string, country: string, requirements: object) =>
+      ({ view: { key: `${id}/p`, uni: { id, short: id, country, city: "X", rankings: {}, people: [], name: id }, program: { name: id, degree: "", fields: [], levels: [], languages: [] }, country: { name: id }, intakes: [], requirements, scholarships: [] }, next: null, cost: { eurPerYear: 0, free: true, tuitionFree: true, lines: [], hasRegionalFee: false }, check: { overall: "ok", items: [], unchecked: [] } }) as unknown as Parameters<typeof applyFilters>[0][number];
+    const xs = [
+      mk("either", "tr", { ales: { min: 65, minGreQ: 149 } }),
+      mk("alesonly", "tr", { ales: { min: 55, greAccepted: false } }),
+      mk("free", "tr", { ales: { notRequired: true } }),
+      mk("blank", "tr", {}),
+      mk("de", "de", {}),
+      mk("rwth", "de", { gre: { policy: "required" } }),
+    ];
+    const ids = (f: Partial<typeof DEFAULT_FILTERS>) => applyFilters(xs, { ...DEFAULT_FILTERS, sort: "uni", ...f }, { shortlist: [], T }).map(x => x.view.uni.id);
+    expect(ids({ exam: ["alesOrGre"] })).toEqual(["either"]);
+    expect(ids({ exam: ["none"] })).toEqual(["de", "free"]);
+    expect(ids({ exam: ["unknown"] })).toEqual(["blank"]);
+    expect(ids({ exam: ["alesOrGre", "ales"] })).toEqual(["alesonly", "either"]);
+    // old URL flags still work
+    expect(parseFilters(new URLSearchParams("noAles=1")).exam).toEqual(["none"]);
+    expect(parseFilters(new URLSearchParams("greReq=1")).exam).toEqual(["gre"]);
+    expect(parseFilters(new URLSearchParams("noGre=1")).exam).toEqual(["none", "alesOrGre", "ales", "unknown"]);
+    expect(serializeFilters(parseFilters(new URLSearchParams("noAles=1"))).toString()).toBe("exam=none");
+  });
+  it("checks an ALES rule without a known threshold", () => {
+    const c = checkRequirements({ ales: { required: true, greAccepted: true } }, { ...EMPTY_PROFILE, ales: 80 });
+    const item = c.items.find(i => i.key === "ales");
+    expect(item?.status).toBe("unknown");
+    expect(item?.need).toBe("ALES veya GRE (eşik bilinmiyor)");
   });
 });

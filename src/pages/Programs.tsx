@@ -9,13 +9,14 @@ import { countBy, FilterGroup, loadPresets, savePresetsToStorage, type FilterPre
 import { ProgramRow } from "../components/ProgramRow";
 import { Flag } from "../components/bits";
 import { toeflBand, toeflBandRange } from "../lib/toefl";
+import { EXAM_KINDS, EXAM_LABEL, examKind, type ExamKind } from "../lib/exam";
 
-type ListKey = "country" | "city" | "uni" | "field" | "level" | "lang" | "term";
+type ListKey = "country" | "city" | "uni" | "field" | "level" | "lang" | "term" | "exam";
 
 const PRESET_KEY = "mla_filter_presets";
 const BUILTIN_PRESETS: FilterPreset[] = [
   { id: "b-free-en", name: "Ücretsiz + İngilizce", query: "lang=en&free=1", builtin: true },
-  { id: "b-tr-noales", name: "ALES'siz Türkiye", query: "scope=tr&noAles=1", builtin: true },
+  { id: "b-tr-noales", name: "Sınavsız Türkiye", query: "scope=tr&exam=none", builtin: true },
   { id: "b-de-noreg", name: "Almanya (bölgesel ücretsiz)", query: "country=de&regional=no", builtin: true },
 ];
 
@@ -58,6 +59,7 @@ export function ProgramsPage() {
   const cityCounts = countBy(inCountry, v => [v.uni.city]);
   const uniCounts = countBy(inCity, v => [v.uni.id]);
   const fieldCounts = countBy(scoped, v => v.program.fields);
+  const examCounts = countBy(inCountry, v => [examKind(v.requirements, v.uni.country)]);
   const unis = [...new Map(inCity.map(v => [v.uni.id, v.uni])).values()].sort((a, b) => a.short.localeCompare(b.short, "tr"));
   const hasForeign = views.some(v => v.uni.country !== "tr");
   const topCount = scoped.filter(v => v.uni.topTier).length;
@@ -98,8 +100,9 @@ export function ProgramsPage() {
     k === "country" ? countries.find(c => c.code === v)?.name ?? v
     : k === "uni" ? unis.find(u => u.id === v)?.short ?? data.universities.find(u => u.id === v)?.short ?? v
     : k === "field" ? data.fields[v]?.n.split(" / ")[0] ?? v
-    : k === "level" ? LEVEL_LABEL[v] : k === "lang" ? LANG_LABEL[v] : k === "term" ? TERM_LABEL[v] : v;
-  for (const k of ["country", "city", "uni", "field", "level", "lang", "term"] as ListKey[]) for (const v of f[k]) active.push([label(k, v), () => toggle(k, v)]);
+    : k === "level" ? LEVEL_LABEL[v] : k === "lang" ? LANG_LABEL[v] : k === "term" ? TERM_LABEL[v]
+    : k === "exam" ? `Sınav: ${EXAM_LABEL[v as ExamKind] ?? v}` : v;
+  for (const k of ["country", "city", "uni", "field", "level", "lang", "term", "exam"] as ListKey[]) for (const v of f[k]) active.push([label(k, v), () => toggle(k, v)]);
   if (f.scope) active.push([f.scope === "tr" ? "Türkiye" : "Yurt dışı", () => set({ scope: "" })]);
   if (f.single) active.push(["Tek dönem alanlar", () => set({ single: false })]);
   if (f.due != null) active.push([`${f.due} gün içinde son başvuru`, () => set({ due: null })]);
@@ -108,9 +111,6 @@ export function ProgramsPage() {
   if (f.maxEur != null) active.push([`≤ €${f.maxEur}/yıl`, () => set({ maxEur: null })]);
   if (f.regional) active.push([f.regional === "yes" ? "Bölgesel ücret var" : "Bölgesel ücret yok", () => set({ regional: "" })]);
   if (f.schol) active.push(["Burs var", () => set({ schol: false })]);
-  if (f.noAles) active.push(["ALES istemeyen", () => set({ noAles: false })]);
-  if (f.noGre) active.push(["GRE zorunlu olmayan", () => set({ noGre: false })]);
-  if (f.greReq) active.push(["GRE zorunlu olan", () => set({ greReq: false })]);
   if (f.maxIelts != null) active.push([`IELTS şartı ≤ ${f.maxIelts}`, () => set({ maxIelts: null })]);
   if (f.minToefl != null) active.push([`TOEFL şartı ≥ ${f.minToefl} (0–120)`, () => set({ minToefl: null })]);
   if (f.minToeflBand != null) active.push([`TOEFL şartı ≥ ${f.minToeflBand} (1–6)`, () => set({ minToeflBand: null })]);
@@ -196,15 +196,23 @@ export function ProgramsPage() {
             f.term.length + (f.single ? 1 : 0) + (f.due != null ? 1 : 0),
           )}
           {group(
+            "Giriş sınavı",
+            <>
+              {chips("exam", EXAM_KINDS.filter(k => examCounts.has(k) || f.exam.includes(k)).map(k => [k, EXAM_LABEL[k], examCounts.get(k) ?? 0]))}
+              <span className="hint">
+                ALES veya GRE: ikisinden biri yeter. Yalnızca ALES: Türkiye'den mezun T.C. vatandaşından GRE kabul edilmiyor ya da kaydı yok. Bilinmiyor: Türkiye'de sınav kaydı olmayan programlar. Yurt dışında GRE kaydı yoksa sınav yok sayılır.
+              </span>
+            </>,
+            f.exam.length ? () => set({ exam: [] }) : undefined,
+            f.exam.length,
+          )}
+          {group(
             "Şartlar",
             <>
               <div className="chips">
                 <button type="button" className="chipbtn" aria-pressed={f.elig === "ok"} onClick={() => set({ elig: f.elig === "ok" ? "" : "ok" })}>Profilime uyanlar</button>
                 <button type="button" className="chipbtn" aria-pressed={f.elig === "okNear"} onClick={() => set({ elig: f.elig === "okNear" ? "" : "okNear" })}>+ sınırda</button>
               </div>
-              <label className="check"><input type="checkbox" checked={f.noAles} onChange={e => set({ noAles: e.target.checked })} /> ALES istemeyen</label>
-              <label className="check"><input type="checkbox" checked={f.noGre} onChange={e => set({ noGre: e.target.checked, greReq: e.target.checked ? false : f.greReq })} /> GRE zorunlu olmayan</label>
-              <label className="check"><input type="checkbox" checked={f.greReq} onChange={e => set({ greReq: e.target.checked, noGre: e.target.checked ? false : f.noGre })} /> GRE zorunlu olan</label>
               <label className="subfield"><span className="hint">IELTS şartı en fazla</span>{num("maxIelts", "örn. 6.5", 0.5)}</label>
               <div className="subfield">
                 <span className="hint" id="toefl-l">TOEFL iBT şartı en az</span>
@@ -225,7 +233,7 @@ export function ProgramsPage() {
               <label className="subfield"><span className="hint">GNO şartı en fazla (4'lük)</span>{num("maxGpa", "örn. 2.75", 0.05)}</label>
             </>,
             undefined,
-            (f.elig ? 1 : 0) + (f.noAles ? 1 : 0) + (f.noGre ? 1 : 0) + (f.greReq ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0),
+            (f.elig ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0),
           )}
           {group(
             "Ücret ve burs",

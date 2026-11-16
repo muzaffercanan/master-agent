@@ -89,7 +89,9 @@ export function ComparePage() {
               const a = c.v.requirements.ales;
               if (!a) return null;
               if (a.notRequired) return "Aranmıyor";
-              return a.min != null ? `≥ ${minAles(a.min, profile.gpaScale === 4 ? profile.gpa : undefined) ?? "GNO yetmiyor"}` : null;
+              const gre = a.minGreQ != null ? ` (GRE Q ${a.minGreQ})` : a.greAccepted === true ? " (GRE de olur)" : a.greAccepted === false ? " (GRE geçmez)" : "";
+              if (a.min == null) return a.required ? `Gerekli, eşik ?${gre}` : null;
+              return `≥ ${minAles(a.min, profile.gpaScale === 4 ? profile.gpa : undefined) ?? "GNO yetmiyor"}${gre}`;
             })}
             {row("İngilizce", c => {
               const e = c.v.requirements.english;

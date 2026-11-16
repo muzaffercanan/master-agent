@@ -162,6 +162,17 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
       const baseDetail = p.ales >= m ? `Senin: ${p.ales}` : `${round1(m - p.ales)} puan eksik`;
       items.push({ key: "ales", label: "ALES", status, need: `ALES ≥ ${m}`, detail: alesExp ? `${baseDetail} — sınav süresi dolmuş (5 yıl)` : baseDetail });
     }
+  } else if (req.ales?.required) {
+    // the exam is required but its threshold is not known: nothing to compare against
+    const orGre = req.ales.greAccepted === true;
+    const has = p.ales != null || (orGre && p.greQ != null);
+    items.push({
+      key: "ales",
+      label: "ALES",
+      status: "unknown",
+      need: orGre ? "ALES veya GRE (eşik bilinmiyor)" : "ALES (eşik bilinmiyor)",
+      detail: has ? "Puanın var; eşik yayımlanınca karşılaştırılır" : orGre ? "Profilde ALES veya GRE yok" : "Profilde ALES yok",
+    });
   }
 
   const e = req.english;

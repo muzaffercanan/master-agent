@@ -1,12 +1,13 @@
 // Program explorer filters. State lives in the URL (shareable links); this module is pure.
 import type { Fx, University } from "../schema";
-import { bavarian, checkRequirements, minAles, type CheckResult, type Profile } from "./eligibility";
+import { bavarian, checkRequirements, type CheckResult, type Profile } from "./eligibility";
 import { yearlyCost, type CostSummary } from "./cost";
 import { nextDeadline, offeredTerms, singleTermOnly, type NextDate, type ProgramView } from "./programs";
 import { daysBetween, parseD } from "./dates";
 import { fold } from "./text";
 import { rankPos } from "./rank";
 import { toeflAtLeast } from "./toefl";
+import { EXAM_KINDS, examKind, examLabel } from "./exam";
 
 export interface Filters {
   scope: "" | "tr" | "abroad";
@@ -24,10 +25,8 @@ export interface Filters {
   maxEur: number | null;
   regional: "" | "yes" | "no";
   schol: boolean;
-  noAles: boolean;
-  noGre: boolean;
-  /** only programs where the GRE is required */
-  greReq: boolean;
+  /** entrance exam categories to keep (ExamKind values); empty = all */
+  exam: string[];
   maxIelts: number | null;
   /** programs whose TOEFL iBT requirement is at least this total (original 0–120 scale) */
   minToefl: number | null;
@@ -47,17 +46,25 @@ export interface Filters {
 
 export const DEFAULT_FILTERS: Filters = {
   scope: "", country: [], city: [], uni: [], field: [], level: [], lang: [], term: [], single: false, due: null, elig: "",
-  free: false, maxEur: null, regional: "", schol: false, noAles: false, noGre: false, greReq: false, maxIelts: null, minToefl: null, minToeflBand: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
+  free: false, maxEur: null, regional: "", schol: false, exam: [], maxIelts: null, minToefl: null, minToeflBand: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
 };
 
-const LISTS = ["country", "city", "uni", "field", "level", "lang", "term"] as const;
-const BOOLS = ["single", "free", "schol", "noAles", "noGre", "greReq", "top", "sl", "hid"] as const;
+const LISTS = ["country", "city", "uni", "field", "level", "lang", "term", "exam"] as const;
+const BOOLS = ["single", "free", "schol", "top", "sl", "hid"] as const;
 const NUMS = ["due", "maxEur", "maxIelts", "minToefl", "minToeflBand", "maxGpa", "rank"] as const;
 
 export function parseFilters(sp: URLSearchParams): Filters {
   const f: Filters = { ...DEFAULT_FILTERS };
   for (const k of LISTS) f[k] = (sp.get(k) ?? "").split(",").filter(Boolean);
   for (const k of BOOLS) f[k] = sp.get(k) === "1";
+  // links and saved views from before the exam filter used three flags; read them into categories
+  if (!f.exam.length) {
+    const old = new Set<string>();
+    if (sp.get("noAles") === "1") old.add("none");
+    if (sp.get("noGre") === "1") for (const k of EXAM_KINDS) if (k !== "gre") old.add(k);
+    if (sp.get("greReq") === "1") old.add("gre");
+    f.exam = EXAM_KINDS.filter(k => old.has(k));
+  }
   for (const k of NUMS) {
     const v = parseFloat(sp.get(k) ?? "");
     f[k] = isNaN(v) ? null : v;
@@ -156,9 +163,7 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     if (f.regional === "no" && cost.hasRegionalFee) return false;
     if (f.schol && !v.scholarships.length) return false;
     const r = v.requirements;
-    if (f.noAles && r.ales?.min != null && !r.ales.notRequired) return false;
-    if (f.noGre && r.gre?.policy === "required") return false;
-    if (f.greReq && r.gre?.policy !== "required") return false;
+    if (f.exam.length && !f.exam.includes(examKind(r, v.uni.country))) return false;
     if (f.maxIelts != null && ((r.english?.ielts != null && r.english.ielts > f.maxIelts) || r.english?.notAccepted?.includes("ielts"))) return false;
     for (const [score, scale] of [[f.minToefl, "old"], [f.minToeflBand, "new"]] as const) {
       if (score == null) continue;
@@ -189,12 +194,7 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
   return out.sort(sorters[f.sort]);
 }
 
-/** ALES threshold shown in lists (uses the applicant's GPA for tiered rules). */
+/** ALES / GRE rule shown in lists (uses the applicant's GPA for tiered rules). */
 export function alesLabel(v: ProgramView, gpa: number | undefined): string | null {
-  const a = v.requirements.ales;
-  if (!a) return null;
-  if (a.notRequired) return "ALES yok";
-  if (a.min == null) return null;
-  const m = minAles(a.min, gpa);
-  return m == null ? "ALES: GNO yetmiyor" : `ALES ${m}`;
+  return examLabel(v.requirements, v.uni.country, gpa);
 }
