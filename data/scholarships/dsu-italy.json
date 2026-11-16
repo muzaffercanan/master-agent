@@ -13,12 +13,13 @@
   "stipendNote": "2026/27 şehir dışından gelen (fuori sede) öğrenci tutarları: Lombardia PoliMi 5.857–8.248 € (yurtta 4.620 € nakit + yurt + yemek); Emilia-Romagna ER.GO 7.171,11 € (ISEE ≤ 16.666,67 €), ≤ 12.500 €'da 8.246,78 €, kadın STEM +%20 ile 8.605,33 € (pendolare 4.190,71–5.028,85 €, in sede 2.890,16 €) + yemek hakkı; Lazio DiSCo 6.571,11–7.556,78 € nakit + 2 günlük öğün (600 € karşılığı, toplam 7.171,11–8.156,78 €; kadın STEM +%20; pendolare 3.590,71–4.129,32 €, in sede 2.290,16–2.633,68 € + yemek); DSU Toscana Bant 1 (ISEE ≤ 13.500 €) 3.338 € nakit (Bant 2 2.262 €, Bant 3 1.060 €; kadın STEM Bant 1 ≤ 18.000 € 3.696 €) + ücretsiz yurt (yer yoksa 3.150 € ikame kira yardımı) + günde 2 ücretsiz öğün (1.760 € değer; toplam ~8.248–8.606 €); Piemonte EDISU 7.021,11 € (≤ 17.537,50 €), ≤ 13.153,12 €'da 8.096,78 € net nakit + 150 € yemek (yurtta 2.700 € düşülür; kadın STEM 8.455,33 € net nakit; ≤ 26.306,25 €'da 3.800 €; pendolare 4.669,32 €, in sede 3.173,68 €); Veneto UniPd/ESU Padova 7.171,11 € (≤ 17.537,50 €), ≤ 13.153,11 €'da 8.246,00 €, kadın STEM 8.605,33 € (17.537,51–26.306,25 € kademeli 3.585,50 €'ya iner; yemek 760 € + yurt 1.600 € dahil toplamdan düşülür).",
   "extras": ["Harç muafiyeti", "Günlük 1–2 ücretsiz yemek", "Yurt veya kira desteği"],
   "blockedAccount": "replaces",
-  "blockedAccountNote": "İtalya'da bloke hesap yok. Sonuçlar yaz sonu–sonbaharda çıktığı için vize başvurusunda 10.179,85 €'yu büyük ihtimalle kendi kaynağınla göstermen gerekir.",
+  "blockedAccountNote": "İtalya'da bloke hesap yok. Sıralamalar vize başvurusundan sonra (Ekim–Aralık) kesinleşiyor ve İstanbul Başkonsolosluğu bir bursa yalnızca başvurmuş ya da uygun bulunmuş olmayı geçim kanıtı saymıyor; bu yüzden vizede 10.179,85 €'yu kendi ya da ailenin kaynağıyla göstermen gerekir. Oturum izni başvurusunda (Questura) burs mektubu geçim kanıtı olarak kabul ediliyor.",
   "turkish": "yes",
   "cs": "yes",
   "requirements": {
     "note": "2026/27 bölge tavanları — PoliMi (Lombardia): ISEE ≤ 26.887,93 €, ISPE ≤ 58.452,06 €; ER.GO: ISEE ≤ 25.000 €, ISPE ≤ 50.000 €; Lazio DiSCo: ISEE ≤ 28.339,88 €, ISPE ≤ 61.608,48 €; DSU Toscana: ISEE ≤ 27.000 €, ISPE ≤ 60.000 €; EDISU Piemonte: ISEE ≤ 26.306,25 €, ISPE ≤ 57.187,53 €; Veneto UniPd/ESU: ISEE ≤ 26.306,25 €, ISPE ≤ 43.125,94 €. ISEEU parificato yalnızca anlaşmalı CAF'lardan alınır; sonraki yıllarda kredi (CFU) şartı var."
   },
+  "obligation": "İlk yılda not ortalamasına bakılmaz, ama kredi şartı var (2026/27 ilanları, ilk yıl yüksek lisans): 10 Ağustos'a kadar PoliMi mühendislikte 35, ER.GO'da 30 (ayrıca 28 Şubat'a kadar 9), DSU Toscana'da 15, Lazio DiSCo, EDISU ve Padova'da 20 kredi. Sağlanmazsa ikinci yarı ödenmez; 30 Kasım'a kadar da sağlanmazsa burs iptal edilir, alınan para ile kullanılan yurt ve yemeğin bedeli geri ödenir.",
   "calls": [
     { "cycle": "2027-28", "deadline": "2027-08-05", "status": "tahmin", "note": "2026/27 başvuru pencereleri kurumuna göre değişti: Lazio DiSCo 10 Haziran – 22 Temmuz 2026 (ISEEUP 10 Aralık, kira sözleşmesi 27 Aralık); PoliMi 5 Ağustos 2026; ER.GO 23 Haziran – 24 Ağustos 2026 (yurt 6 Ağustos, yabancı belgeler 20 Kasım); EDISU Piemonte 22 Temmuz – 4 Eylül 2026; DSU Toscana 20 Temmuz – 7 Eylül 2026; Veneto UniPd 30 Eylül 2026. 2027/28 tarihleri her yıl yazın yeni bando ile çıkar." }
   ],
@@ -27,7 +28,16 @@
     "Anlaşmalı bir CAF'tan ISEEU parificato al.",
     "Üniversitenin veya bölge kurumunun DSU bando'suna yazın son gününden önce başvur; şehir dışı statüsü için kira sözleşmesi gerekir."
   ],
-  "notes": ["Burs sayısı sınırlı: PoliMi 2026–27'de birinci sınıf yüksek lisans için 290 burs; EDISU Piemonte'de ilk yıl AB dışı kontenjanı %15, Padova'da ilk yıl AB dışı fon sınırı %7."],
+  "notes": [
+    "Burs sayısı sınırlı: PoliMi 2026–27'de birinci sınıf yüksek lisans için 290 burs; EDISU Piemonte'de ilk yıl AB dışı kontenjanı %15, Padova'da ilk yıl AB dışı fon sınırı %7. 2025/26'da bölgelerin çoğu uygun bulunan herkese burs verdi, ama Lazio'da 6.415 öğrenci ancak 28 Nisan 2026'daki son sıralama kaydırmasıyla kazanan oldu.",
+    "Ödeme takvimi (2026/27 ilanları, ilk yıl yüksek lisans): ilk %50 Aralık sonunda. ER.GO 31 Aralık'a kadar (17 Kasım'da kaydı tamam olana), Lazio DiSCo 27 Aralık'a kadar, DSU Toscana ve Padova Aralık içinde, EDISU Aralık sonundan itibaren (IBAN 14 Aralık'a kadar girilmeli), PoliMi Aralık'a kadar işleme alır (vizenin çıkmış ve yüklenmiş olması şart). Kalanı kredi şartına bağlı: ER.GO %10 Mart'tan, %40 Haziran'dan itibaren; DSU Toscana 30 Haziran ya da 31 Ekim; EDISU Haziran sonundan itibaren; Padova 20 kredi tamamlanınca; PoliMi ve Lazio Ekim'e kadar. Eylül–Aralık giderlerini kendi paranla karşılarsın.",
+    "Burs yalnızca öğrencinin adına açılmış İtalyan ya da SEPA IBAN'lı bir hesaba yatar; Türk banka hesabına yatmaz. Padova ve EDISU ayrıca İtalya'da bir adres istiyor.",
+    "Yurtta kalanlar: ER.GO'da yer verilince 250 € depozito ve ilk ay ödenir, Kasım'a kadar kira her ay ayrıca ödenir, Aralık–Eylül kirası ilk taksitten peşin düşülür. PoliMi'de kabulden sonra 48 saat içinde 500 € depozito, DSU Toscana'da 262,50 € depozito (yurt ücretsiz). Padova (1.600 € yurt + 760 € yemek, iki taksite bölünür) ve Lazio (ilk taksitten 700 €) bedeli burstan düşer.",
+    "Şehir dışı (fuori sede) tutarı için en az 10 aylık, adına kayıtlı kira sözleşmesi gerekir (ER.GO, Trento). Lazio DiSCo'da sözleşme 27 Aralık'a kadar sisteme girilmezse öğrenci pendolare sayılır ve tutar düşer.",
+    "PoliMi'de ilk yıl burs adayı harcın birinci ve ikinci taksitini kendisi öder; burs kesinleşirse idari ücret dışında iade edilir. ISEEU parificato verilmezse ikinci taksit en yüksek dilimden hesaplanır.",
+    "Yurt dışındaki binalar metrekare başına 500 € sayılır (ER.GO, DSU Toscana); ailenin yıl sonundaki banka bakiyeleri de varlığa girer.",
+    "Trento: Opera Universitaria'nın 2026/27 ilanı, kabul anında İtalya'da oturmayan AB dışı vatandaşları burs, yurt ve harç muafiyetinden açıkça hariç tutuyor. Türkiye'den başvuran için Trento'da bu yol yok; UniTrento'nun kendi AB dışı bursu var."
+  ],
   "links": [
     { "label": "PoliMi diritto allo studio", "url": "https://www.polimi.it/studenti/tasse-borse-e-agevolazioni/diritto-allo-studio" },
     { "label": "ER.GO (Emilia-Romagna)", "url": "https://www.er-go.it/" },
@@ -44,7 +54,11 @@
     { "label": "Lazio DiSCo: 2026–27 İngilizce Bando (PDF)", "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf" },
     { "label": "DSU Toscana: 2026–27 İngilizce Bando (PDF)", "url": "https://www.dsu.toscana.it/documents/4390857/32478257/EN_bando+borsa+alloggio+2026-2027.pdf/eeffc852-e4e4-5539-dab2-9aebbd3c7a46?t=1786108838438" },
     { "label": "EDISU Piemonte: 2026–27 Bando (PDF)", "url": "https://www.edisu.piemonte.it/sites/default/files/documentazione/bandi-di-concorso/Bando_borsa_di_studio_servizio_abitativo_premio_di_laurea_contributo_studenti_con_disabilit%C3%A0_dal_46_p.c._iscritti_al_collocamento_mirato_a.a._2026-27_0.pdf" },
-    { "label": "Veneto UniPd/ESU: 2026–27 İngilizce Bando (PDF)", "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20Borse%20Studio%202026-27_ENG_0.pdf" }
+    { "label": "Veneto UniPd/ESU: 2026–27 İngilizce Bando (PDF)", "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20Borse%20Studio%202026-27_ENG_0.pdf" },
+    { "label": "Opera Universitaria Trento: 2026–27 İngilizce Call for Application (PDF)", "url": "https://www.operauni.tn.it/wp-content/uploads/allegati/amministrazioneTrasparente/2026/bandi/Call-for-application-2026-2027-Opera-Universitaria_.pdf" },
+    { "label": "Regione Lazio: 2025/26'da tüm uygun öğrenciler kazanan (28 Nisan 2026)", "url": "https://regione.lazio.it/notizie/Borse-studio-2025-2026-scorre-graduatoria-dichiarati-vincitori-tutti-studenti-idonei" },
+    { "label": "İtalya İstanbul Başkonsolosluğu: öğrenci vizesi belge listesi (Temmuz 2026, PDF)", "url": "https://consistanbul.esteri.it/wp-content/uploads/2026/07/01_STUDIO-Immatricolazione_ENG_CG-ISTANBUL-1.pdf" },
+    { "label": "Padova: oturum izni (permesso di soggiorno) masrafları ve belgeler", "url": "https://www.unipd.it/rinnovare-permesso-soggiorno-studenti" }
   ],
   "verifiedAt": "2026-11-13"
 }

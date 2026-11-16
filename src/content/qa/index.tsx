@@ -9,6 +9,7 @@ import { QA_2026_11_05 } from "./2026-11-05";
 import { QA_2026_11_11 } from "./2026-11-11";
 import { QA_2026_11_12 } from "./2026-11-12";
 import { QA_2026_11_16 } from "./2026-11-16";
+import { QA_2026_11_17 } from "./2026-11-17";
 
 export interface QaSource {
   label: string;
@@ -36,4 +37,4 @@ export interface QaEntry {
   sources: QaSource[];
 }
 
-export const QA: QaEntry[] = [...QA_2026_11_16, ...QA_2026_11_12, ...QA_2026_11_11, ...QA_2026_11_05, ...QA_2026_11_04, ...QA_2026_11_03, ...QA_2026_11_02, ...QA_2026_10_30];
+export const QA: QaEntry[] = [...QA_2026_11_17, ...QA_2026_11_16, ...QA_2026_11_12, ...QA_2026_11_11, ...QA_2026_11_05, ...QA_2026_11_04, ...QA_2026_11_03, ...QA_2026_11_02, ...QA_2026_10_30];

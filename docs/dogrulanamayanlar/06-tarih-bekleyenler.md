@@ -58,6 +58,11 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
 
 ## Tarih bekleyenler: İtalya, Erasmus Mundus ve genel tahminler
 
+- [ ] **İtalya DSU 2027/28: ödeme takvimi, kredi şartları ve kapsam** (Soru-Cevap 17 Kasım 2026)
+  - Neden: ödeme tarihleri (ilk %50 Aralık sonu, kalanı Mart–Ekim), kredi şartları (PoliMi 35, ER.GO 30, DSU Toscana 15, diğerleri 20) ve yurt kuralları 2026/27 ilanlarından; 2027/28 ilanları 2027 yazında çıkacak. 2025/26'da bölgelerin uygun bulunan herkese burs vermesi kısmen PNRR fonuna dayanıyordu (haber özetleri); 2027/28 kapsamı bilinmiyor. Ailenin hangi yılın gelir ve varlığıyla değerlendirileceği (tahmin: 2026 geliri, 31.12.2026 varlıkları) de yeni ilanda kesinleşecek.
+  - Şu an: `dsu-italy.json` → `notes` ve `obligation`; `src/content/qa/2026-11-17.tsx` → `italya-nakit-akisi`.
+  - Nereden: ER.GO, Lazio DiSCo, DSU Toscana, EDISU, UniPd/ESU, PoliMi 2027/28 ilanları (Haziran–Temmuz 2027).
+
 - [ ] **2027/28 başvuru tarihleri (UniBo AI, UniBo QF, PoliTo, Sapienza)**
   - Neden: 2027/28 çağrıları 10 Kasım 2026 itibarıyla henüz yayımlanmadı (Sapienza 403); 2026/27 takvimi bir yıl kaydırıldı. (4, 5 ve 10 Kasım kayıtları birleştirildi. Pisa Computer Science 2027/28 AB dışı çağrısı `Bando2026_corsi_internazionali.pdf` ile **1 Şubat 2027** olarak yayımlanıp kesinleştiği için buradan çıkarıldı.)
   - Şu an: ilgili okul JSON'larında `tahmin` (UniBo AI: 27 Kasım – 14 Ocak / 25 Şubat / 9 Nisan; PoliTo: 19 Aralık – 29 Ocak ve 2 Nisan 2027; Sapienza: 22 Aralık 2026 – 15 Mayıs 2027).

@@ -25,13 +25,13 @@
       { "label": "Geçim kanıtı, 2026/27 ve 2027/28", "money": { "amount": 10179.85, "currency": "EUR", "per": "year" } }
     ],
     "accepted": [
-      "Kendi ya da ailenin yasal ve izlenebilir kaynağı (banka dökümü)",
-      "İtalyan bankaları, üniversiteler, yerel yönetimler veya temsilciliğin güvenilir saydığı yabancı kurumların verdiği garanti",
-      "Verilmiş bir burs (IYT, MAECI, üniversite bursu)"
+      "Öğrencinin, anne-babasının ve istenirse yalnızca bir akrabanın (4. dereceye kadar) yasal ve izlenebilir parası: bankanın kaşeleyip imzaladığı son 6 aylık döküm, son 3 ayın bordrosu, vergi beyanı, tapu, kira sözleşmesi; aile karşılıyorsa imzalı taahhüt mektubu ve kimlik fotokopisi",
+      "İtalya'da yasal oturan yabancıların, İtalyan vatandaşlarının ya da güvenilir kurumların (üniversite, yerel yönetim, temsilciliğin güvenilir saydığı yabancı kurum) garantisi",
+      "Verilmiş bir burs (IYT, MAECI, üniversite bursu); İtalyan hükümeti bursunda yalnızca başvuru ya da uygunluk belgesi yetmez"
     ],
-    "note": "Bloke hesap yok; para hesapta serbest durur ama kaynağın yasal ve izlenebilir olduğunu belgelemen gerekir. Tutar 2026/27'den itibaren geçerli yeni MUR kuralıyla belirlendi. Ayrıca uygun konut ve sağlık sigortası istenir. UniBo'nun kayıt sayfası hâlâ 2025 tutarını (7.000,97 €) gösteriyor; konsolosluk sayfası esas alındı.",
+    "note": "Bloke hesap yok; para hesapta serbest durur. İstanbul Başkonsolosluğu başvuru günündeki bakiyeye değil ailenin genel mali durumuna bakar. Dönüş için gereken para bu tutara ek olarak istenir. Ayrıca: ilk dönem için otel rezervasyonu, kayıtlı kira sözleşmesi, konaklama beyanı ya da yurt yeri; AB'de geçerli, en az 30.000 € teminatlı sağlık sigortası (oturum izninde de istenir); gidiş bileti rezervasyonu. Yasal işlem süresi 90 gün. Tutar 2026/27'den itibaren geçerli yeni MUR kuralıyla belirlendi. UniBo'nun kayıt sayfası hâlâ 2025 tutarını (7.000,97 €) gösteriyor; konsolosluk belgesi esas alındı.",
     "status": "kesin",
-    "source": { "label": "İtalya Buenos Aires Başkonsolosluğu: 2026/27 ve 2027/28 MUR kuralları", "url": "https://consbuenosaires.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/studenti-internazionali-nuove-indicazioni-su-visto-e-immatricolazione-per-gli-anni-accademici-2026-2027-e-2027-2028/" }
+    "source": { "label": "İtalya İstanbul Başkonsolosluğu: öğrenci vizesi (kayıt) belge listesi, Temmuz 2026 (PDF)", "url": "https://consistanbul.esteri.it/wp-content/uploads/2026/07/01_STUDIO-Immatricolazione_ENG_CG-ISTANBUL-1.pdf" }
   },
   "regionalFees": [
     { "region": "Lombardia", "fee": { "amount": 190, "currency": "EUR", "per": "year" }, "appliesTo": "all", "status": "kesin", "note": "2026/27: ISEE ≤ 26.887,93 € → 130 €, ≤ 53.775,88 € → 160 €, üstü veya belge yoksa 190 €." },
@@ -85,7 +85,9 @@
     { "label": "Lazio DiSCo: bölgesel vergi 2026/27", "url": "https://laziodisco.it/tasse-regionali/la-tassa-per-il-diritto-allo-studio/" },
     { "label": "Emilia-Romagna: bölgesel vergi", "url": "https://finanze.regione.emilia-romagna.it/tributi-regionali/tasse/diritto-allo-studio/come-si-paga" },
     { "label": "Lombardia: DSU bursları 2026/27", "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/universita-e-formazione-accademica/borse-di-studio-universitarie-2026-2027" },
-    { "label": "İtalya Buenos Aires Başkonsolosluğu: vize ve geçim kanıtı 2026/27–2027/28", "url": "https://consbuenosaires.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/studenti-internazionali-nuove-indicazioni-su-visto-e-immatricolazione-per-gli-anni-accademici-2026-2027-e-2027-2028/" }
+    { "label": "İtalya Buenos Aires Başkonsolosluğu: vize ve geçim kanıtı 2026/27–2027/28", "url": "https://consbuenosaires.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/studenti-internazionali-nuove-indicazioni-su-visto-e-immatricolazione-per-gli-anni-accademici-2026-2027-e-2027-2028/" },
+    { "label": "İtalya İstanbul Başkonsolosluğu: öğrenci vizesi (kayıt) belge listesi, Temmuz 2026 (PDF)", "url": "https://consistanbul.esteri.it/wp-content/uploads/2026/07/01_STUDIO-Immatricolazione_ENG_CG-ISTANBUL-1.pdf" },
+    { "label": "İtalya Dışişleri: konsolosluk harç tablosu (öğrenci D vizesi 50 €, PDF)", "url": "https://www.esteri.it/wp-content/uploads/2026/09/tariffa_consolare.pdf" }
   ],
   "verifiedAt": "2026-11-13"
 }
