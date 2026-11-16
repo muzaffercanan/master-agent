@@ -20,7 +20,7 @@ import { median, mergeTables, rankingRows, rankTier, rankValue, sortRankingRows,
 import { applyFilters, DEFAULT_FILTERS, isHidden, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
 import { filterUnverified, parseUnverified } from "./unverified";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
-import { buildCalendar, scholarshipEvents } from "./calendar";
+import { buildCalendar, datedEntries, entryCountdown, scholarshipEvents } from "./calendar";
 import { fold, locative, norm } from "./text";
 import { matchesQuery } from "./filters";
 import { parseDataset } from "../data/dataset";
@@ -179,6 +179,49 @@ describe("countdown & ics", () => {
     expect(s).toContain("DTSTART;VALUE=DATE:20261127");
     expect(s).toContain("DTEND;VALUE=DATE:20261128");
     expect(s).toContain("SUMMARY:Sabancı\\, bahar");
+  });
+});
+
+describe("calendar rows", () => {
+  const T = parseD("2026-11-17");
+  const evs = [
+    { s: "2026-11-16", e: "2027-01-12", t: "EDISS" },
+    { s: "2026-10-14", e: "2026-11-22", t: "Özyeğin" },
+    { s: "2026-11-01", e: "2026-12-15", t: "Bochum" },
+    { s: "2026-11-29", t: "ALES" },
+    { s: "2026-11-20", t: "Burs" },
+    { s: "2026-11-22", t: "Açılan" , e: "2026-12-01" },
+  ];
+  it("splits windows into an opening and a closing row and sorts strictly by date", () => {
+    const rows = datedEntries(evs).map(x => `${x.date} ${x.role} ${x.ev.t}`);
+    expect(rows).toEqual([
+      "2026-10-14 start Özyeğin",
+      "2026-11-01 start Bochum",
+      "2026-11-16 start EDISS",
+      "2026-11-20 single Burs",
+      "2026-11-22 end Özyeğin",
+      "2026-11-22 start Açılan",
+      "2026-11-29 single ALES",
+      "2026-12-01 end Açılan",
+      "2026-12-15 end Bochum",
+      "2027-01-12 end EDISS",
+    ]);
+  });
+  it("hides rows before today, so an open window keeps only its last day", () => {
+    const rows = datedEntries(evs, { T, hidePast: true }).map(x => `${x.date} ${x.role} ${x.ev.t}`);
+    expect(rows[0]).toBe("2026-11-20 single Burs");
+    expect(rows.filter(r => r.includes("Bochum"))).toEqual(["2026-12-15 end Bochum"]);
+    expect(rows).toHaveLength(7);
+  });
+  it("counts down to the date each row stands for", () => {
+    const rows = datedEntries(evs);
+    const text = (t: string, role: string) => entryCountdown(rows.find(x => x.ev.t === t && x.role === role)!, T).text;
+    expect(text("Bochum", "end")).toBe("28 gün kaldı");
+    expect(text("Bochum", "start")).toBe("açıldı");
+    expect(text("Açılan", "start")).toBe("5 gün sonra açılıyor");
+    expect(text("Açılan", "end")).toBe("14 gün sonra");
+    expect(text("Burs", "single")).toBe("3 gün sonra");
+    expect(entryCountdown(rows.find(x => x.ev.t === "Özyeğin" && x.role === "end")!, T)).toMatchObject({ days: 5, soon: true, past: false });
   });
 });
 

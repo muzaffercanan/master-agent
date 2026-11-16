@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import type { Country, TimelineEvent } from "../schema";
-import { AYLAR, countdown, fmtShort, iso, parseD, today } from "../lib/dates";
+import { datedEntries, entryCountdown, type DatedEntry } from "../lib/calendar";
+import { AYLAR, fmt, fmtShort, today } from "../lib/dates";
 import { Flag, StatusPill } from "./bits";
 
 export interface TlItem extends TimelineEvent {
@@ -10,17 +11,15 @@ export interface TlItem extends TimelineEvent {
   href?: string;
 }
 
-/** Events grouped by month with live countdowns. */
+const ROLE_PREFIX: Record<DatedEntry<TlItem>["role"], string> = { start: "Açılış: ", end: "Son gün: ", single: "" };
+
+/** Events grouped by month with live countdowns; a window shows on its opening day and again on its last day. */
 export function Timeline({ events, compact, hidePast }: { events: TlItem[]; compact?: boolean; hidePast?: boolean }) {
   const T = today();
-  const curMonth = iso(T).slice(0, 7);
-  const effDate = (ev: TlItem) => (hidePast && ev.e && ev.s.slice(0, 7) < curMonth && ev.e.slice(0, 7) >= curMonth ? ev.e : ev.s);
-  const sorted = [...events].sort((a, b) => effDate(a).localeCompare(effDate(b)));
-  const groups = new Map<string, TlItem[]>();
-  for (const ev of sorted) {
-    if (hidePast && countdown(ev.s, ev.e, T).past) continue;
-    const k = effDate(ev).slice(0, 7);
-    groups.set(k, [...(groups.get(k) ?? []), ev]);
+  const groups = new Map<string, DatedEntry<TlItem>[]>();
+  for (const x of datedEntries(events, { T, hidePast })) {
+    const k = x.date.slice(0, 7);
+    groups.set(k, [...(groups.get(k) ?? []), x]);
   }
   if (!groups.size) return <p className="muted small">Gösterilecek tarih yok.</p>;
   return (
@@ -31,18 +30,21 @@ export function Timeline({ events, compact, hidePast }: { events: TlItem[]; comp
           <div className="tl-month" key={k} style={compact ? { gridTemplateColumns: "1fr", gap: 6 } : undefined}>
             <div className="m" style={compact ? { position: "static", paddingTop: 0 } : undefined}>{AYLAR[m - 1]} {y}</div>
             <div className="tl-items">
-              {items.map((ev, i) => {
-                const c = countdown(ev.s, ev.e, T);
-                const s = parseD(ev.s);
-                const when = ev.e ? `${fmtShort(s)} – ${fmtShort(ev.e)}${parseD(ev.e).getFullYear() !== s.getFullYear() ? " " + parseD(ev.e).getFullYear() : ""}` : fmtShort(s);
+              {items.map((x, i) => {
+                const { ev, role } = x;
+                const c = entryCountdown(x, T);
+                const other = role === "start" ? `Son gün ${fmt(ev.e!)}.` : role === "end" ? `Açılış ${fmt(ev.s)}.` : "";
+                const note = [other, ev.d].filter(Boolean).join(" ");
                 return (
                   <div key={i} className={`tl-item${c.past ? " past" : ""}${c.soon && !c.past ? " soon" : ""}`}>
-                    <div className="d">{when}</div>
+                    <div className="d">{fmtShort(x.date)}</div>
                     <div className="t">
-                      {ev.country && <><Flag c={ev.country} /> </>}{ev.href ? <Link to={ev.href}>{ev.t}</Link> : ev.t}
+                      {ev.country && <><Flag c={ev.country} /> </>}
+                      {ROLE_PREFIX[role] && <span className={`tl-role ${role}`}>{ROLE_PREFIX[role]}</span>}
+                      {ev.href ? <Link to={ev.href}>{ev.t}</Link> : ev.t}
                     </div>
                     <div className="s"><StatusPill k={ev.k} /><span className="left-pill">{c.text}</span></div>
-                    {ev.d && <div className="x">{ev.d}</div>}
+                    {note && <div className="x">{note}</div>}
                   </div>
                 );
               })}

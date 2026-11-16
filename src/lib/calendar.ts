@@ -5,6 +5,7 @@ import { hintCountries, itemTargetDate, type HintCtx } from "./checklist";
 import { audienceApplies, type ProgramView } from "./programs";
 import { allCalls, hostsOf } from "./scholarships";
 import { TERM_LABEL } from "./text";
+import { countdown, daysBetween, iso, parseD, type Countdown } from "./dates";
 
 export interface CalEvent {
   uid: string;
@@ -90,6 +91,48 @@ export function buildCalendar(views: ProgramView[], countries: Country[], fundin
   }
   out.push(...scholarshipEvents(fundings, countries));
   return out.sort((a, b) => a.s.localeCompare(b.s));
+}
+
+/** One dated row of a calendar list: a window [s, e] gives an opening and a closing row. */
+export interface DatedEntry<E> {
+  ev: E;
+  /** the date this row stands for */
+  date: string;
+  role: "single" | "start" | "end";
+}
+
+// on the same day a closing window comes before a single date, an opening after both
+const ROLE_ORDER: Record<DatedEntry<unknown>["role"], number> = { end: 0, single: 1, start: 2 };
+
+/**
+ * Calendar rows sorted strictly by their own date. A window is split into its opening and its last day, so every row
+ * sits in the month and on the day it shows; with `hidePast`, rows before `T` are left out (an open window keeps its
+ * closing row only).
+ */
+export function datedEntries<E extends { s: string; e?: string; t: string }>(events: E[], opts: { T?: Date; hidePast?: boolean } = {}): DatedEntry<E>[] {
+  const out: DatedEntry<E>[] = [];
+  for (const ev of events) {
+    if (ev.e && ev.e !== ev.s) out.push({ ev, date: ev.s, role: "start" }, { ev, date: ev.e, role: "end" });
+    else out.push({ ev, date: ev.s, role: "single" });
+  }
+  const from = opts.hidePast && opts.T ? iso(opts.T) : null;
+  return out
+    .filter(x => !from || x.date >= from)
+    .sort((a, b) => a.date.localeCompare(b.date) || ROLE_ORDER[a.role] - ROLE_ORDER[b.role] || a.ev.t.localeCompare(b.ev.t, "tr"));
+}
+
+/** Countdown of one row: days to the opening, to the last day, or to the single date. */
+export function entryCountdown(x: DatedEntry<{ s: string; e?: string }>, T: Date, soonDays = 21): Countdown {
+  const days = daysBetween(T, parseD(x.date));
+  const past = days < 0;
+  if (x.role === "single") return countdown(x.ev.s, undefined, T, soonDays);
+  if (x.role === "start") {
+    const text = past ? "açıldı" : days === 0 ? "bugün açılıyor" : `${days} gün sonra açılıyor`;
+    return { text, past, soon: !past && days <= soonDays, days };
+  }
+  const open = daysBetween(T, parseD(x.ev.s)) <= 0;
+  const text = past ? "geçti" : days === 0 ? "bugün bitiyor" : open ? `${days} gün kaldı` : `${days} gün sonra`;
+  return { text, past, soon: !past && days <= soonDays, days };
 }
 
 /** Turns uncompleted checklist tasks with a relative `when` offset into concrete calendar events based on the user's shortlist. */

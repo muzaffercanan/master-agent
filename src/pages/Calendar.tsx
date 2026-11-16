@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { countries, data, viewByKey, views } from "../state/data";
 import { useStore } from "../state/store";
-import { buildCalendar, checklistEvents, type CalEvent } from "../lib/calendar";
+import { buildCalendar, checklistEvents, datedEntries, type CalEvent, type DatedEntry } from "../lib/calendar";
 import type { ProgramView } from "../lib/programs";
 import { buildIcs, downloadText } from "../lib/ics";
 import { AYLAR, countdown, iso, today } from "../lib/dates";
@@ -36,20 +36,13 @@ function MonthGrid({ events, hidePast }: { events: CalEvent[]; hidePast: boolean
   const daysInMonth = new Date(y, m, 0).getDate();
   const cells: (number | null)[] = [...Array(firstDow).fill(null), ...Array.from({ length: daysInMonth }, (_, i) => i + 1)];
 
+  // same order as the list view: by day, closing windows first, then by title
   const byDay = useMemo(() => {
-    const map = new Map<number, { ev: CalEvent; role: "start" | "end" | "single" }[]>();
-    const add = (dStr: string, ev: CalEvent, role: "start" | "end" | "single") => {
-      if (dStr.slice(0, 7) !== activeMonth) return;
-      const day = Number(dStr.slice(8, 10));
-      map.set(day, [...(map.get(day) ?? []), { ev, role }]);
-    };
-    for (const ev of visible) {
-      if (ev.e && ev.e !== ev.s) {
-        add(ev.s, ev, "start");
-        add(ev.e, ev, "end");
-      } else {
-        add(ev.s, ev, "single");
-      }
+    const map = new Map<number, DatedEntry<CalEvent>[]>();
+    for (const x of datedEntries(visible)) {
+      if (x.date.slice(0, 7) !== activeMonth) continue;
+      const day = Number(x.date.slice(8, 10));
+      map.set(day, [...(map.get(day) ?? []), x]);
     }
     return map;
   }, [visible, activeMonth]);
