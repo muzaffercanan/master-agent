@@ -92,7 +92,14 @@ const TR_STAR = Array.from({ length: 10 }, (_, k) => {
   return `${(16.9 + r * Math.cos(a)).toFixed(2)},${(10 + r * Math.sin(a)).toFixed(2)}`;
 }).join(" ");
 
+// Twelve stars in a ring for the EU flag (drawn as dots: stars are unreadable at this size).
+const EU_STARS = Array.from({ length: 12 }, (_, k) => {
+  const a = (k * Math.PI) / 6;
+  return <circle key={k} cx={(15 + 6 * Math.sin(a)).toFixed(2)} cy={(10 - 6 * Math.cos(a)).toFixed(2)} r="1" fill="#FFCC00" />;
+});
+
 const FLAGS: Record<string, JSX.Element> = {
+  eu: <><rect width="30" height="20" fill="#003399" />{EU_STARS}</>,
   tr: <><rect width="30" height="20" fill="#E30A17" /><circle cx="10" cy="10" r="5" fill="#fff" /><circle cx="11.25" cy="10" r="4" fill="#E30A17" /><polygon points={TR_STAR} fill="#fff" /></>,
   de: <><rect width="30" height="20" fill="#FFCE00" /><rect width="30" height="13.33" fill="#DD0000" /><rect width="30" height="6.67" fill="#000" /></>,
   at: <><rect width="30" height="20" fill="#C8102E" /><rect y="6.67" width="30" height="6.67" fill="#fff" /></>,

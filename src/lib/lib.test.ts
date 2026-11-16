@@ -11,13 +11,13 @@ import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
-import { audienceApplies, nextDeadline, singleTermOnly } from "./programs";
+import { audienceApplies, buildFundedViews, nextDeadline, programHref, schoolHref, singleTermOnly } from "./programs";
 import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
 import { checklistHint, firstOpenPhase, itemTargetDate, progress, sectionOf, whenOffsetDays } from "./checklist";
 import { median, mergeTables, rankingRows, rankTier, rankValue, sortRankingRows, sourceMismatches } from "./rank";
-import { applyFilters, DEFAULT_FILTERS, isHidden, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
+import { applyFilters, DEFAULT_FILTERS, derive, isHidden, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
 import { filterUnverified, parseUnverified } from "./unverified";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
 import { buildCalendar, datedEntries, entryCountdown, scholarshipEvents } from "./calendar";
@@ -410,6 +410,52 @@ describe("scholarships", () => {
     expect(evs[0]).toMatchObject({ s: "2026-10-12", e: "2027-02-08", country: de, href: "/burs/tev", kind: "scholarship" });
     expect(evs[2]).toMatchObject({ t: "Erasmus Mundus (A): 2027-28", country: undefined, hosts: ["fi", "se"] });
     expect(evs[3].d).toBe("Açılış tarihi; son gün henüz bilinmiyor.");
+  });
+  it("lists the Erasmus Mundus joint masters as programs with one intake per call", () => {
+    const fx: Fx = { date: "2026-10-23", source: "", perEUR: { EUR: 1 } };
+    const scheme: Funding = {
+      ...em,
+      id: "erasmus-mundus",
+      stipend: { amount: 1400, currency: "EUR", per: "month" },
+      programs: [
+        { ...em.programs[0], selfFundedFee: { amount: 9000, currency: "EUR", per: "year" }, admission: { english: { ielts: 6.5 } }, calls: [...em.programs[0].calls, { cycle: "2027-28", name: "Kendi finansmanı", open: "2027-04-06", deadline: "2027-04-14", status: "tahmin" }] },
+        em.programs[1],
+        { ...em.programs[2], selfFundedFee: { amount: 15000, currency: "EUR", per: "total" }, detail: { about: "", duration: "2 yıl, 4 dönem, 120 ECTS.", degree: "", path: [{ when: "", where: "", what: "" }], tracks: [], eligibility: [], selection: [], funding: [], living: [], forTurkey: [], unverified: [], sources: [{ label: "s", url: "https://a.b" }], verifiedAt: "2026-11-01" } },
+      ],
+    };
+    // only the degree schemes count; Konrad Zuse schools fund places in other masters
+    expect(buildFundedViews([em, { ...scheme, id: "konrad-zuse-ai" }])).toEqual([]);
+    const vs = buildFundedViews([scheme]);
+    expect(vs.map(v => v.key)).toEqual(["erasmus-mundus/a", "erasmus-mundus/b", "erasmus-mundus/c"]);
+    const [a, b, c] = vs;
+    expect(a.country.code).toBe("eu");
+    expect(a.uni.city).toBe("Finlandiya, İsveç");
+    expect(a.intakes.map(i => [i.term, i.status, i.rounds[0].name, i.rounds[0].deadline])).toEqual([["fall", "kesin", "normal", "2027-01-12"], ["fall", "tahmin", "Kendi finansmanı", "2027-04-14"]]);
+    expect(nextDeadline(a.intakes, T)?.date).toBe("2027-01-12");
+    expect(a.requirements.english?.ielts).toBe(6.5);
+    expect(checkRequirements(a.requirements, { ...EMPTY_PROFILE, ielts: 7 }, a.country).overall).toBe("ok");
+    // the scholarship is listed only where the next intake awards it
+    expect(a.scholarships).toHaveLength(1);
+    expect(a.scholarships[0].amount).toEqual({ amount: 1400, currency: "EUR", per: "month" });
+    expect(b.scholarships).toHaveLength(0);
+    expect(c.scholarships).toHaveLength(0);
+    // the cost is the self-funded fee; a fee for the whole programme is spread over its years
+    expect(yearlyCost(a, fx, true).eurPerYear).toBe(9000);
+    expect(yearlyCost(c, fx, true).eurPerYear).toBe(7500);
+    expect(yearlyCost(b, fx, true).eurPerYear).toBeNull();
+    expect(programHref(a)).toBe("/burs/erasmus-mundus/a");
+    expect(schoolHref(a)).toBe("/burs/erasmus-mundus");
+    // the calls already show as scholarship events, so the calendar skips these views
+    expect(buildCalendar(vs, [], [], true)).toEqual([]);
+    // the program filters work on them like on school programs
+    const derived = derive(vs, { profile: EMPTY_PROFILE, fx, T });
+    const ids = (p: Partial<typeof DEFAULT_FILTERS>) => applyFilters(derived, { ...DEFAULT_FILTERS, ...p }, { shortlist: [], T }).map(d => d.view.program.id);
+    // sorted by the next date: c opens 1 Nov, b closes 1 Dec, a closes 12 Jan
+    expect(ids({ country: ["eu"] })).toEqual(["c", "b", "a"]);
+    expect(ids({ scope: "tr" })).toEqual([]);
+    expect(ids({ q: "åbo" })).toEqual(["a"]);
+    expect(ids({ schol: true })).toEqual(["a"]);
+    expect(ids({ field: ["sec"], maxEur: 8000 })).toEqual(["c"]);
   });
 });
 

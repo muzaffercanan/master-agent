@@ -56,9 +56,11 @@ export function buildCalendar(views: ProgramView[], countries: Country[], fundin
       out.push({ uid: `tl-${c.code}-${i}`, s: ev.s, e: ev.e, t: ev.t, d: ev.d, k: ev.k, country: c, kind: "general", keys: ev.uni ? views.filter(v => v.uni.id === ev.uni).map(v => v.key) : [], href: ev.uni ? `/okul/${ev.uni}` : undefined }),
     );
 
-  // university-wide rounds become one event per school; program overrides one event per program
+  // university-wide rounds become one event per school; program overrides one event per program.
+  // Joint masters from scholarship records already appear through their scheme's calls.
   const seen = new Set<string>();
   for (const v of views) {
+    if (v.funded) continue;
     const own = !!v.program.intakes;
     for (const intake of v.intakes) {
       if (intake.offered === "no") continue;

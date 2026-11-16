@@ -1,10 +1,11 @@
 // Derived, memoised views over the static dataset (computed once per session).
 import { data } from "../data";
-import { buildViews, type ProgramView } from "../lib/programs";
+import { buildFundedViews, buildViews, type ProgramView } from "../lib/programs";
 import { buildProfessorViews, type ProfessorView } from "../lib/professors";
 
 export { data };
-export const views: ProgramView[] = buildViews(data);
+/** school programs, then the Erasmus Mundus joint masters taken from the scholarship records */
+export const views: ProgramView[] = [...buildViews(data), ...buildFundedViews(data.fundings)];
 export const viewByKey = new Map(views.map(v => [v.key, v]));
 /** Program keys that still exist; saved lists may hold keys of programs removed from the atlas. */
 export const liveKeys = (keys: string[]) => keys.filter(k => viewByKey.has(k));

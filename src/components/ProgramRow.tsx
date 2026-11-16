@@ -2,8 +2,10 @@ import { Link } from "react-router-dom";
 import type { Derived } from "../lib/filters";
 import { alesLabel } from "../lib/filters";
 import { fmt } from "../lib/dates";
-import { fmtAmount } from "../lib/money";
+import { fmtAmount, fmtMoney } from "../lib/money";
 import { LANG_LABEL, LEVEL_LABEL } from "../lib/text";
+import { programHref, schoolHref } from "../lib/programs";
+import { PROGRAM_SCHOL_LABEL } from "../lib/scholarships";
 import { MAX_COMPARE, useStore } from "../state/store";
 import { Countdown, DeadlineBar, EligBadge, Flag, StarButton, TermTags, WorldRank } from "./bits";
 
@@ -12,6 +14,14 @@ export function costText(d: Derived): string {
   if (d.cost.eurPerYear != null) return `${fmtAmount(Math.round(d.cost.eurPerYear), "EUR")}/yıl`;
   const k = d.view.costs?.tuition.kind;
   return k === "varies" ? "Değişken / burslu" : k === "covered" ? "Burslu" : "Bilinmiyor";
+}
+
+/** Under the self-funded fee of a joint master: what the scholarship pays, or that the next intake has none. */
+function emFundingNote(d: Derived): string {
+  const s = d.view.funded?.program.scholarships;
+  const st = d.view.scholarships[0]?.amount;
+  if (s === "yes") return `bursuz ücret · bursla ücretsiz${st ? ` + ${fmtMoney(st)}` : ""}`;
+  return s === "no" ? "bursuz ücret · 2027'de burs yok" : "bursuz ücret · 2027 bursu belirsiz";
 }
 
 export function ProgramRow({ d }: { d: Derived }) {
@@ -36,13 +46,14 @@ export function ProgramRow({ d }: { d: Derived }) {
     <article className={`prow${sl ? " sl" : ""}`}>
       <div className="prow-head">
         <div className="title">
-          <Link className="pname" to={`/program/${v.uni.id}/${v.program.id}`}>{v.program.name}</Link>
+          <Link className="pname" to={programHref(v)}>{v.program.name}</Link>
           <span className="school">
-            <Flag c={v.country} /> <Link to={`/okul/${v.uni.id}`}>{v.uni.short}</Link> <WorldRank r={v.uni.rankings.theWorld} /> · {v.uni.city}
+            <Flag c={v.country} /> <Link to={schoolHref(v)}>{v.uni.short}</Link> <WorldRank r={v.uni.rankings.theWorld} /> · {v.uni.city}
             {v.uni.region ? `, ${v.uni.region}` : ""}
           </span>
           <span className="meta">
             <span>{v.program.degree}</span>
+            {v.funded && <span>{PROGRAM_SCHOL_LABEL[v.funded.program.scholarships]}</span>}
             {v.program.languages.map(l => <span key={l}>{LANG_LABEL[l]}</span>)}
             {v.program.levels.length === 1 && v.program.levels[0] !== "master" && <span>{LEVEL_LABEL[v.program.levels[0]]}</span>}
           </span>
@@ -87,7 +98,9 @@ export function ProgramRow({ d }: { d: Derived }) {
         <div className="fact">
           <span className="k">Yıllık ücret</span>
           <span className="cost">{costText(d)}</span>
-          {(d.cost.hasRegionalFee || v.scholarships.length > 0) && (
+          {v.funded ? (
+            <span className="muted small">{emFundingNote(d)}</span>
+          ) : (d.cost.hasRegionalFee || v.scholarships.length > 0) && (
             <span className="muted small">
               {d.cost.hasRegionalFee && "bölgesel ücret dahil"}
               {d.cost.hasRegionalFee && v.scholarships.length > 0 && " · "}

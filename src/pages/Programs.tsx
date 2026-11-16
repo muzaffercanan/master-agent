@@ -4,6 +4,7 @@ import { applyFilters, DEFAULT_FILTERS, derive, isHidden, matchesSchoolTier, par
 import { today } from "../lib/dates";
 import { LANG_LABEL, LEVEL_LABEL, TERM_LABEL } from "../lib/text";
 import { countries, data, liveKeys, views } from "../state/data";
+import { EM_COUNTRY } from "../lib/programs";
 import { useStore } from "../state/store";
 import { countBy, FilterGroup, loadPresets, savePresetsToStorage, type FilterPreset } from "../components/Explorer";
 import { ProgramRow } from "../components/ProgramRow";
@@ -56,12 +57,15 @@ export function ProgramsPage() {
   const inCountry = scoped.filter(v => !f.country.length || f.country.includes(v.uni.country));
   const inCity = inCountry.filter(v => !f.city.length || f.city.includes(v.uni.city));
   const countryCounts = countBy(scoped, v => [v.uni.country]);
-  const cityCounts = countBy(inCountry, v => [v.uni.city]);
+  // joint masters run in several countries, so they have no city of their own
+  const cityCounts = countBy(inCountry.filter(v => !v.funded), v => [v.uni.city]);
   const uniCounts = countBy(inCity, v => [v.uni.id]);
   const fieldCounts = countBy(scoped, v => v.program.fields);
   const examCounts = countBy(inCountry, v => [examKind(v.requirements, v.uni.country)]);
   const unis = [...new Map(inCity.map(v => [v.uni.id, v.uni])).values()].sort((a, b) => a.short.localeCompare(b.short, "tr"));
   const hasForeign = views.some(v => v.uni.country !== "tr");
+  const countryOpts = [...countries, EM_COUNTRY];
+  const emCount = views.filter(v => v.funded).length;
   const topCount = scoped.filter(v => v.uni.topTier).length;
   const topNames = [...new Set(views.filter(v => v.uni.topTier).map(v => v.uni.short))].sort((a, b) => a.localeCompare(b, "tr")).join(", ");
   const RANKS = [100, 250, 500];
@@ -97,7 +101,7 @@ export function ProgramsPage() {
   // human-readable list of active filters
   const active: [string, () => void][] = [];
   const label = (k: ListKey, v: string) =>
-    k === "country" ? countries.find(c => c.code === v)?.name ?? v
+    k === "country" ? countryOpts.find(c => c.code === v)?.name ?? v
     : k === "uni" ? unis.find(u => u.id === v)?.short ?? data.universities.find(u => u.id === v)?.short ?? v
     : k === "field" ? data.fields[v]?.n.split(" / ")[0] ?? v
     : k === "level" ? LEVEL_LABEL[v] : k === "lang" ? LANG_LABEL[v] : k === "term" ? TERM_LABEL[v]
@@ -126,7 +130,7 @@ export function ProgramsPage() {
       <div className="page-head">
         <div className="eyebrow">Program gezgini</div>
         <h1>Programlar</h1>
-        <p className="lede">Bütün ülkelerdeki programlar tek listede. Filtreler adres çubuğunda saklanır; linki kopyalarsan aynı görünüm açılır. Uygunluk etiketleri <Link to="/profil">profilindeki</Link> puanlara göre hesaplanır.</p>
+        <p className="lede">Bütün ülkelerdeki programlar ve Erasmus Mundus ortak yüksek lisansları tek listede. Filtreler adres çubuğunda saklanır; linki kopyalarsan aynı görünüm açılır. Uygunluk etiketleri <Link to="/profil">profilindeki</Link> puanlara göre hesaplanır.</p>
       </div>
 
       <div className="explorer">
@@ -144,7 +148,15 @@ export function ProgramsPage() {
             undefined,
             f.scope ? 1 : 0,
           )}
-          {group("Ülke", chips("country", countries.filter(c => countryCounts.has(c.code)).map(c => [c.code, <><Flag c={c} /> {c.name}</>, countryCounts.get(c.code)])), f.country.length ? () => set({ country: [], city: [], uni: [] }) : undefined, f.country.length)}
+          {group(
+            "Ülke",
+            <>
+              {chips("country", countryOpts.filter(c => countryCounts.has(c.code)).map(c => [c.code, <><Flag c={c} /> {c.name}</>, countryCounts.get(c.code)]))}
+              {countryCounts.has(EM_COUNTRY.code) && <span className="hint">Erasmus Mundus: birkaç ülkede okunan ortak yüksek lisanslar ({emCount}). Ücret sütunu bursuz (kendi finansmanı) ücreti gösterir; burs bilgisi satırın altında.</span>}
+            </>,
+            f.country.length ? () => set({ country: [], city: [], uni: [] }) : undefined,
+            f.country.length,
+          )}
           {group("Şehir / bölge", chips("city", [...cityCounts.entries()].sort((a, b) => a[0].localeCompare(b[0], "tr")).map(([c, n]) => [c, c, n])), f.city.length ? () => set({ city: [], uni: [] }) : undefined, f.city.length, false)}
           {group(
             "Okul",

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { data, profsByUni, viewByKey } from "../state/data";
 import { MAX_COMPARE, useStore } from "../state/store";
 import { checkRequirements, isProfileEmpty } from "../lib/eligibility";
@@ -11,6 +11,7 @@ import { buildIcs, downloadText } from "../lib/ics";
 import { CostBox, IntakeList, RequirementList, ScholarshipList } from "../components/details";
 import { EligBadge, ExtLinks, Flag, StaleBadge, StarButton } from "../components/bits";
 import { NotFound } from "./NotFound";
+import { programHref } from "../lib/programs";
 import { LinkedNotes } from "./Notes";
 
 export function ProgramPage() {
@@ -19,6 +20,8 @@ export function ProgramPage() {
   const { profile, shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack, hidden, toggleHidden } = useStore();
   const [trackMsg, setTrackMsg] = useState(false);
   if (!v) return <NotFound what="Program" />;
+  // joint masters live on the scholarship pages
+  if (v.funded) return <Navigate to={programHref(v)} replace />;
   const check = checkRequirements(v.requirements, profile, v.country);
   const cost = yearlyCost(v, data.fx, profile.nonEU);
   const p = v.program;

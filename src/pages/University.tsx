@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { countryByCode, data, profsByUni, uniById, views } from "../state/data";
 import { PROF_TOPIC_LABEL } from "../lib/text";
 import { useStore } from "../state/store";
@@ -10,6 +10,7 @@ import { IntakeList, RequirementList, ScholarshipList } from "../components/deta
 import { ExtLinks, Flag, StaleBadge, WorldRank } from "../components/bits";
 import { ProgramRow } from "../components/ProgramRow";
 import { NotFound } from "./NotFound";
+import { schoolHref } from "../lib/programs";
 import { LinkedNotes } from "./Notes";
 
 export function UniversityPage() {
@@ -18,7 +19,11 @@ export function UniversityPage() {
   const { profile, hidden, toggleHidden } = useStore();
   const T = useMemo(today, []);
   const rows = useMemo(() => derive(views.filter(v => v.uni.id === id), { profile, fx: data.fx, T }), [id, profile, T]);
-  if (!uni) return <NotFound what="Okul" />;
+  if (!uni) {
+    // the stand-in school of the joint masters is the scheme's page
+    const em = views.find(v => v.funded && v.uni.id === id);
+    return em ? <Navigate to={schoolHref(em)} replace /> : <NotFound what="Okul" />;
+  }
   const country = countryByCode.get(uni.country)!;
 
   return (
