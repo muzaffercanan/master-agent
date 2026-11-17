@@ -333,3 +333,29 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: Almanya'da 140 gün sınırına sayılıp sayılmadığı ve vergi/sigorta durumu resmi bir kaynakta bulunamadı; İtalya ve Avusturya için de bakılmadı.
   - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Çalışarak" bölümü, `doğrulanamadı`.
   - Nereden: okul şehrinin yabancılar dairesi; Make it in Germany; Avusturya'da AMS ve Arbeiterkammer.
+
+## Parça 4: Özyeğin'e sınav belgesi olmadan bahar başvurusu (`ozu-sinavsiz-bahar`, 17 Kasım 2026)
+
+- [ ] **Özyeğin FBE ALES/GRE belgesini son günden (22 Kasım 2026) sonra kabul ediyor mu**
+  - Neden: FBE başvuru sayfası yalnızca "sınav sonuç belgelerinden herhangi birini sağlamak zorunludur" diyor; geç belge veya şartlı kabul için yazılı kural yok. Kullanıcı e-postayla soracak.
+  - Şu an: Soru-Cevap `ozu-sinavsiz-bahar` → "Hangi yollar var?" tablosu, 1. satır (`doğrulanamadı`).
+  - Nereden: `fbe@ozyegin.edu.tr` cevabı.
+- [ ] **Mezun biri Özyeğin'de lisansüstü derslere özel öğrenci olabilir mi**
+  - Neden: Lisansüstü yönetmeliği md. 47/1 (31 Ağustos 2022 güncel metni) "yükseköğretim kurumu mezunu veya öğrencisi" diyor; Öğrenci Hizmetleri'nin Özel Öğrenci Kabulü sayfası "bir yükseköğretim kurumunda kayıtlı öğrenci olmak gerekir" diyor ve kayıtlı olunan üniversitenin izin yazısını istiyor. Çelişki.
+  - Şu an: Soru-Cevap `ozu-sinavsiz-bahar` → tablo, 2. satır.
+  - Nereden: `fbe@ozyegin.edu.tr` veya `student.services@ozu.edu.tr`.
+- [ ] **Özel öğrenciyken normal kayda geçilirse (md. 47/4) ödenen ücret ve burs paketi**
+  - Neden: Yönetmelik, derslerin başlamasından sonraki ilk 4 hafta içinde şartı sağlayan özel öğrencinin normal kaydının "yapılabileceğini" yazıyor; ödenen AKTS ücretinin (33.000 TL/AKTS, KDV dahil) iade edilip edilmediği ve burs paketinin uygulanıp uygulanmadığı yazmıyor. Özyeğin lisansüstü derslerinin AKTS değerine bakılmadı (cevaptaki 7,5 AKTS örnek varsayım).
+  - Şu an: Soru-Cevap `ozu-sinavsiz-bahar` → tablo, 2. satır (`resmi` + `hesap`).
+  - Nereden: FBE e-posta cevabı; ders AKTS'leri için ders kataloğu.
+- [ ] **Özyeğin lisansüstü yönetmeliğinin 28 Ocak 2025 güncel metni**
+  - Neden: `cs.ozyegin.edu.tr/.../v5_2025.01.28_lisansustu-yonetmeligi_guncelleme_web_tr_0.pdf` ve diğer alan adlarındaki aynı yol 404 verdi. Md. 18/4 ve 47, 31 Ağustos 2022 güncel metninden ve RG 8.11.2017 (sayı 30234) metninden okundu.
+  - Şu an: Soru-Cevap `ozu-sinavsiz-bahar` (kaynak listesi).
+  - Nereden: `studentservices.ozyegin.edu.tr/tr/mevzuatlar` güncel bağlantısı veya mevzuat.gov.tr.
+- [ ] **Özyeğin lisansüstü bahar 2026-27 derslerinin başlangıcı (20 Ocak 2027)**
+  - Neden: 2026-27 akademik takvim PDF'i (v5) çok sütunlu; pypdf ile metne çevrilip satır ve sütun sırasından okundu (lisansüstü: yeni kayıtlar 11–15 Ocak, ders kayıtları 18–19 Ocak, derslerin başlaması 20 Ocak, ekleme-bırakma 22–28 Ocak). Sayfa görsel olarak açılmadı (tarayıcı PDF'i indirmeye yönlendiriyor).
+  - Şu an: Soru-Cevap `ozu-sinavsiz-bahar` → tablo, 2. satır ("4 hafta 17 Şubat civarında doluyor").
+  - Nereden: Takvim PDF'ini bir PDF görüntüleyicide açıp "LİSANSÜSTÜ PROGRAMLAR (Fen Bilimleri Enstitüsü…)" sütununa bakmak.
+- [ ] **Özyeğin bahar 2026-27 sözlü görüşme tarihleri**
+  - Neden: FBE sayfasında yayımlanmamış.
+  - Nereden: FBE duyuruları veya e-posta cevabı.

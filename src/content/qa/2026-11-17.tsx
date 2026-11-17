@@ -10,9 +10,32 @@
 // BDDK decision 11152, Finansopia's 26 Oct 2026 rate table (installments recomputed with 30% tax on
 // interest), the GSB credit regulation via Lexpera, the OeAD work leaflet (Apr 2025) and § 21 AufenthG.
 // KYK amounts, KfW, CHANCEN and Fintiba rules are from news or search excerpts only.
+// The Özyeğin no-exam answer read in full: the FBE admissions page and its exam table image, the
+// 31 Aug 2022 consolidated graduate regulation (arts. 18/4 and 47) and the 2017 Official Gazette text,
+// the special-student page, the 2026-27 graduate fee page, the 2026-27 calendar PDF (multi-column,
+// read via text extraction) and ETS's fee and score-timing pages. The 28 Jan 2025 regulation PDF 404'd.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
-import { U } from "./links";
+import { P, U } from "./links";
+
+const MAIL_OZU_FBE = `Konu: 2026-27 Bahar tezli yüksek lisans başvurusu: GRE sonucunun sonradan sunulması
+
+Sayın Fen Bilimleri Enstitüsü Yetkilileri,
+
+Temmuz 2026'da Özyeğin Üniversitesi Bilgisayar Mühendisliği bölümünden mezun oldum (öğrenci no: [numara]). 2026-27 Bahar döneminde [Bilgisayar Mühendisliği / Yapay Zekâ] tezli yüksek lisans programına başvurmak istiyorum. Ancak henüz geçerli bir ALES veya GRE sonucum yok. [Aralık ayının ilk haftasında] GRE General sınavına gireceğim; ETS'ye göre resmi sonucum sınavdan 8–10 gün sonra açıklanıyor.
+
+Bu konuda şunları öğrenmek istiyorum:
+
+1. 22 Kasım'a kadar başvurumu sınav belgesi olmadan tamamlayıp GRE sonucumu sonradan sunmam mümkün mü? Mümkünse belgeyi en geç hangi tarihe kadar iletmem gerekir?
+
+2. Bu mümkün değilse, Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin 47. maddesine göre Bahar döneminde lisansüstü derslere özel öğrenci olarak kaydolabilir miyim? Başka bir üniversitede kayıtlı öğrenci değilim, mezunum. Derslerin başlamasından sonraki ilk dört hafta içinde GRE sonucumu sunarsam programa normal öğrenci olarak kaydım yapılabilir mi? Bu durumda öğrenim ücreti muafiyeti ve burs nasıl değerlendirilir?
+
+3. Bahar dönemi sözlü görüşmeleri hangi tarihlerde yapılacak?
+
+Son başvuru tarihi yaklaştığı için kısa bir dönüş yapabilirseniz çok sevinirim. Gerekirse telefonla da ulaşabilirim: [telefon].
+
+Saygılarımla,
+[Ad Soyad]`;
 
 /**
  * How a row was checked: official page read in full, search excerpt or page summarizer, computed by me,
@@ -389,6 +412,89 @@ export const QA_2026_11_17: QaEntry[] = [
       { label: "§ 16b AufenthG (öğrenci izni ve çalışma)", url: "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html" },
       { label: "İtalya İstanbul Başkonsolosluğu: öğrenci vizesi belge listesi, Temmuz 2026 (PDF)", url: "https://consistanbul.esteri.it/wp-content/uploads/2026/07/01_STUDIO-Immatricolazione_ENG_CG-ISTANBUL-1.pdf" },
       { label: "Almanya'nın Türkiye temsilcilikleri: eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
+    ],
+  },
+  {
+    id: "ozu-sinavsiz-bahar",
+    title: "ALES/GRE yokken Özyeğin bahar başvurusu",
+    q: "Şimdi Özyeğin'de yüksek lisansa başlamak istiyorum ama GRE veya ALES almadım ben daha. Başvurular için son 6 gün. Fen Bilimleri Enstitüsü'ne bir mail atmak istiyorum: başvurabilir miyim, böyle bir ihtimal var mı gibisinden. Ne önerirsin?",
+    topic: "Türkiye",
+    asked: "2026-11-17",
+    checked: "2026-11-17",
+    short:
+      "Yazılı kurala göre olmuyor: Bilgisayar Mühendisliği, Yapay Zekâ ve Veri Bilimi tezli YL için ALES sayısal ≥ 65 veya GRE Quant ≥ 149 \"zorunlu\", son gün 22 Kasım (Pazar). Bu baharın ALES'ine yetişemezsin; tek seçenek GRE. Yine de bugün enstitüye yaz: belgeyi sonradan getirmene izin verirlerse Aralık başında GRE'ye girip yetişebilirsin. Yönetmelikte bir yol daha var: özel öğrenci olarak başlayıp derslerin ilk 4 haftasında şartı sağlarsan normal öğrenciliğe geçebiliyorsun. Ama Öğrenci Hizmetleri sayfası özel öğrenciliği başka bir üniversitede kayıtlı olanlara açıyor ve AKTS başına 33.000 TL istiyor. Tezsiz Veri Bilimi sınav istemiyor, ama 820.000 TL ve burssuz.",
+    body: () => (
+      <>
+        <h3>Kural ne diyor?</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Konu</th><th>2026-27 bahar</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>Son gün</td><td><b>22 Kasım 2026, Pazar.</b> Enstitüye iş günü olarak yalnızca Salı–Cuma kalıyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Sınav şartı</td><td><P k="ozu/bilgisayar-bilimi">Bilgisayar Mühendisliği</P>, <P k="ozu/yapay-zeka">Yapay Zekâ</P> ve <P k="ozu/veri-bilimi">Veri Bilimi</P> tezli YL: ALES sayısal ≥ 65 veya GRE Quant ≥ 149. Belge 5 yıl geçerli. Sayfa "herhangi birini sağlamak zorunludur" diyor. Sonradan teslim ya da şartlı kabul için yazılı bir kural yok.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Tezsiz YL</td><td>Sınav istenmiyor. Bu baharın listesinde tezsiz olarak yalnızca Veri Bilimi var.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>GNO</td><td>Bu programlarda alt sınır yok.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>İngilizce</td><td>İngilizce bir programdan kayıttan önceki 2 yıl içinde mezun olan YL adayı muaf. Temmuz 2026 mezunu olduğun için muafsın.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Sözlü görüşme</td><td>Zorunlu. Bahar görüşme tarihleri sayfada yazmıyor.</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Sınava yetişebilir misin?</h3>
+        <ul>
+          <li><b>ALES: bu bahar için yok.</b> ALES/3'ün geç başvurusu 21 Ekim'de kapandı. Sınav 29 Kasım'da, sonuçlar 17 Aralık'ta. Bir sonraki ALES 2027'nin ilk oturumu; 2026'da bu oturum 10 Mayıs'taydı <Src k="resmi" />.</li>
+          <li><b>GRE: tek seçenek.</b> Ücret 249 $; Türkiye'de üstüne KDV ekleniyor. Tarih değiştirmek 55 $ <Src k="resmi" />. Evden ya da sınav merkezinde girilebiliyor. Verbal ve Quant puanlarını sınav biter bitmez ekranda görürsün, ama resmi sonuç ETS hesabına <b>8–10 gün</b> sonra düşer <Src k="resmi" />. Yani resmi bir GRE belgesi 22 Kasım'a yetişmez. Aralık'ın ilk haftasında girersen resmi sonuç Aralık ortasında elinde olur. GRE'nin yapısı ve Verbal'ın neden atlanamadığı için <Link to="/soru-cevap?s=gre-verbal">GRE Verbal'a girmek zorunlu mu?</Link> cevabına bak.</li>
+        </ul>
+
+        <h3>Hangi yollar var?</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Yol</th><th>Nasıl işler</th><th>Sorun</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>1. Belgeyi sonradan getirmek</td><td>22 Kasım'a kadar başvurursun, GRE sonucunu sonra eklersin.</td><td>Yazılı bir kural yok, karar enstitünün. Bunu ancak e-postayla öğrenebilirsin.</td><td><Src k="yok" /></td></tr>
+              <tr><td>2. Özel öğrenci, sonra normal kayıt</td><td>Yönetmeliğin 47. maddesine göre özel öğrenci olarak kaydolursun. Derslerin başlamasından sonraki <b>ilk 4 hafta</b> içinde programın başvuru şartlarını sağlayıp belgelerini sunarsan programa normal öğrenci olarak kaydın "yapılabilir". Lisansüstü dersleri 20 Ocak 2027'de başlıyor; 4 hafta 17 Şubat civarında doluyor.</td><td>Yönetmelik özel öğrenciliği yükseköğretim "mezunu veya öğrencisi" olanlara açıyor. Öğrenci Hizmetleri sayfası ise başka bir üniversitede kayıtlı öğrenci olmayı ve o üniversitenin izin yazısını istiyor; mezun olarak buna uymuyorsun. Ücret 2026-27'de <b>AKTS başına 33.000 TL</b> (KDV dahil). 7,5 AKTS'lik bir ders 247.500 TL tutar. Normal kayda geçince bu paranın iade edilip edilmediği ve burs paketinin verilip verilmediği yazmıyor.</td><td><Src k="resmi" /> <Src k="hesap" /></td></tr>
+              <tr><td>3. Tezsiz Veri Bilimi, sonra tezliye geçiş</td><td>Tezsize sınavsız başvurursun. Yönetmeliğin 18/4. maddesine göre tezli programın şartlarını sağlayınca tezliye geçebilirsin; tezsizde aldığın dersleri enstitü yönetim kurulu sayabilir.</td><td>Tezsiz Veri Bilimi program ücreti <b>820.000 TL</b> (3 taksit). Ücret muafiyeti ve burs paketi tezli programlar için. Bedava eğitim ve burs hedefinle çelişiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>4. GRE ile başka okulların baharı</td><td>Son günü daha geç olan okullar: <U id="odtu" /> 18 Aralık (Bilgisayar Müh. için GRE Q 156), <U id="boun" /> 21 Aralık (güz eşiği Q 153; bahar şartları henüz ilan edilmedi), <U id="itu" /> 21 Ocak (GNO ≥ 2,75 ise Q 156).</td><td>Eşikler Özyeğin'den yüksek. Aralık başındaki bir GRE ancak ODTÜ ve Boğaziçi'ye kıl payı yetişir.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>5. Güz 2027</td><td>Özyeğin güz başvurusu geçen yıl 2 Mart – 29 Nisan arasındaydı, geç başvuru 5 Temmuz'a kadar sürdü. GRE'ye ya da 2027'nin ilk ALES'ine rahat yetişirsin.</td><td>Bir dönem kaybedersin. 2027 tarihleri henüz tahmin.</td><td><Src k="ozet" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Ne öneririm?</h3>
+        <ol>
+          <li><b>E-postayı bugün gönder.</b> fbe@ozyegin.edu.tr adresine yaz. Sayfa, başvuru sorularının e-postayla sorulmasını istiyor. Cevap Perşembe'ye kadar gelmezse enstitüyü telefonla ara (santral +90 216 564 90 00). Taslak aşağıda.</li>
+          <li><b>GRE randevusunu cevabı beklemeden araştır.</b> ETS hesabında Aralık'ın ilk haftası için boş yer var mı bak. Hangi yolu seçersen seç (1, 2, 4 ya da 5), GRE gerekiyor. Quant için 149 düşük bir eşik, ama Verbal'a da girmek zorundasın.</li>
+          <li><b>Başvuru panelini 22 Kasım'dan önce doldurmaya başla.</b> Panel sınav belgesi olmadan göndermene izin verirse gönder. Enstitü "sonradan getir" derse başvurun zaten içeride olur.</li>
+          <li><b>Bir hocadan destek iste.</b> Tezli programda karar sözlü görüşmede ve danışman olabilecek hocada. Bitirme projesi danışmanın Emre Sefer'e ya da çalışmak istediğin bir hocaya durumunu kısaca yazarsan, enstitünün esneklik gösterme ihtimali artabilir. Bu bir tahmin, yazılı bir kural değil.</li>
+          <li><b>Tezsiz Veri Bilimi'ni yalnızca son çare olarak düşün.</b> 820.000 TL ödeyip sonra tezliye geçmek, Güz 2027'yi beklemekten çok daha pahalı.</li>
+        </ol>
+
+        <h3>E-posta taslağı</h3>
+        <p>Köşeli parantezleri doldur. Programı tek seçersen e-posta daha net olur.</p>
+        <pre className="qa-mail">{MAIL_OZU_FBE}</pre>
+      </>
+    ),
+    unverified: [
+      "Enstitünün ALES/GRE belgesini son günden sonra kabul edip etmediği: FBE sayfası yalnızca \"sağlamak zorunludur\" diyor. Geç belge ya da şartlı kabul için yazılı bir kural bulunamadı; e-postayla sorulacak.",
+      "Mezunun özel öğrenci olabilmesi: Lisansüstü yönetmeliği 47/1 \"yükseköğretim kurumu mezunu veya öğrencisi\" diyor; Öğrenci Hizmetleri'nin Özel Öğrenci Kabulü sayfası kayıtlı öğrenci olmayı ve izin yazısını istiyor. Hangisinin uygulandığı bilinmiyor.",
+      "Yönetmeliğin 28 Ocak 2025 tarihli güncel metni (v5 PDF) 404 verdi. 18/4 ve 47. madde, Özyeğin'in 31 Ağustos 2022 güncel metninden ve 8.11.2017 tarihli Resmî Gazete'den okundu; 2025'te değişmiş olabilir.",
+      "Lisansüstü bahar derslerinin 20 Ocak 2027'de başlaması: 2026-27 akademik takvim PDF'i çok sütunlu; metne çevrilip sütun sırasından okundu. \"İlk 4 hafta\" (17 Şubat civarı) benim hesabım.",
+      "Özel öğrenciyken ödenen ücretin normal kayda geçince iade edilip edilmediği ve burs paketinin uygulanıp uygulanmadığı yazılı değil. 7,5 AKTS'lik ders örneği varsayım; Özyeğin lisansüstü derslerinin AKTS değerine bakılmadı.",
+      "Bahar sözlü görüşme tarihleri yayımlanmamış.",
+      "Boğaziçi'nin bahar 2026-27 GRE eşiği henüz ilan edilmedi; tablodaki 153 güz 2026-27 eşiği.",
+      "Özyeğin güz 2027-28 tarihleri, 2026 takviminden kaydırılmış tahmin.",
+    ],
+    sources: [
+      { label: "Özyeğin FBE: Başvuru ve Kabul, 2026-27 bahar (17 Kasım 2026)", url: "https://fbe.ozyegin.edu.tr/tr/basvuru-ve-kabul" },
+      { label: "Özyeğin FBE: sınav şartı tablosu (görsel)", url: "https://fbe.ozyegin.edu.tr/sites/default/files/upload/FenBilimleriEnstitusu/tr_bilim_0.jpg" },
+      { label: "Özyeğin Lisansüstü Eğitim ve Öğretim Yönetmeliği, 31 Ağustos 2022 güncel metni (md. 18/4 ve 47)", url: "https://www.ozyegin.edu.tr/sites/default/files/upload/OgrenciHizmetleri/2022.08.31_lisansustu-yonetmeligi_guncelleme_tr.pdf" },
+      { label: "Resmî Gazete, 8 Kasım 2017, sayı 30234 (yönetmeliğin ilk metni)", url: "https://www.resmigazete.gov.tr/eskiler/2017/11/20171108-4.htm" },
+      { label: "Özyeğin Öğrenci Hizmetleri: Özel Öğrenci Kabulü (AKTS başına 33.000 TL)", url: "https://www.ozyegin.edu.tr/tr/ogrenci-hizmetleri/basvuru-kabul/ozel-ogrenci-kabulu" },
+      { label: "Özyeğin: 2026-27 lisansüstü öğrenim ücretleri", url: "https://studentservices.ozyegin.edu.tr/tr/ucretler-ve-odemeler/2026-2027-akademik-yili-ucretleri/lisansustu-ogrenim" },
+      { label: "Özyeğin: 2026-27 akademik takvim (PDF, v5)", url: "https://studentservices.ozyegin.edu.tr/sites/default/files/upload/OgrenciHizmetleri/2026-2027_akademik_takvim_tr_v5.pdf" },
+      { label: "ÖSYM: 2026 Yılı Sınav Takvimi (2026-ALES/3)", url: "https://www.osym.gov.tr/TR,33447/2026.html" },
+      { label: "ETS: GRE General Test ücretleri (1 Ağustos 2026'dan itibaren)", url: "https://www.ets.org/gre/test-takers/general-test/register/fees.html" },
+      { label: "ETS: GRE sonuçları ne zaman açıklanır", url: "https://www.ets.org/gre/test-takers/general-test/scores/get-scores.html" },
     ],
   },
 ];
