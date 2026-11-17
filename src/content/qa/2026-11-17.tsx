@@ -5,6 +5,11 @@
 // page; the Agenzia delle Entrate rental guide; the Regione Lazio press release of 28 Apr 2026.
 // Rent averages, agency fees, iDATA delays, housing scams and Reddit comments are from search
 // excerpts only (Reddit is blocked in the in-app browser).
+// The no-family-money answer read in full: Prodigy's region page (via its help-centre API, updated
+// 16 Nov 2026), Prodigy's 2026 Germany blog, the İş Bankası education-loan page, the AA report on
+// BDDK decision 11152, Finansopia's 26 Oct 2026 rate table (installments recomputed with 30% tax on
+// interest), the GSB credit regulation via Lexpera, the OeAD work leaflet (Apr 2025) and § 21 AufenthG.
+// KYK amounts, KfW, CHANCEN and Fintiba rules are from news or search excerpts only.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
 import { U } from "./links";
@@ -211,6 +216,179 @@ export const QA_2026_11_17: QaEntry[] = [
       { label: "Il Sole 24 Ore: öğrenci kiralarında kapora dolandırıcılıkları", url: "https://en.ilsole24ore.com/art/student-rents-advance-deposit-phantom-landlord-scams-and-irregular-contracts-increase-tips-to-defend-yourself-AHskbt2C" },
       { label: "Hürriyet Daily News: Türk öğrencilerin İtalya vize sorunu (2024)", url: "https://hurriyetdailynews.com/turkish-students-struggle-to-secure-visas-for-italian-universities-202859" },
       { label: "European Correspondent: 1.000 Türk öğrenci vize bekliyor", url: "https://www.europeancorrespondent.com/r/a-thousand-turkish-students-left-in-limbo-by-italian-bureaucracy" },
+    ],
+  },
+  {
+    id: "aile-desteksiz-finansman",
+    title: "Aile desteği yoksa para nereden bulunur?",
+    q: "Farz et ki bloke hesap için param yetmiyor ve ailemden alacak param da yok. Yurt dışında master yapabilmem için bana çıkış yolları öner: nasıl para bulabilirim? Banka yollarını düşün, başka yolları da düşün; bir şekilde para bulmam lazım.",
+    topic: "Finansman",
+    asked: "2026-11-17",
+    checked: "2026-11-17",
+    short:
+      "Bloke hesabın tamamını bankadan borçlanmak gerçekçi değil: 250.000 TL'yi aşan ihtiyaç kredisi en fazla 12 ay vadeyle veriliyor; 11.904 €'luk (≈ 663.000 TL) bir kredinin taksiti benim hesabımla ayda 70.000–75.000 TL. Yabancı kapılar da şu an kapalı: Prodigy yeni başvuru almıyor, KfW ve CHANCEN AB dışından yeni gelen öğrenciye kredi vermiyor. İşe yarayanlar: maaşından birikim; eksik 2.000 € civarındaysa 125.000 TL'ye kadar 36 ay vadeli küçük bir kredi (taksit ≈ 6.500–7.600 TL); KYK'nın yurt dışında okuyana da verdiği faizsiz öğrenim kredisi (yüksek lisansta ayda 8.000 TL, ama vizeden sonra gelir); ailenin parasını değil yalnızca birinin gelirini ya da imzasını isteyen yollar; parasız gidilen tam burslar. Aile desteği olmadan Güz 2027'de en zor ülke Almanya; daha az para isteyen İtalya ve Avusturya daha gerçekçi.",
+    body: () => (
+      <>
+        <h3>Önce hedef: ne kadar para göstermen gerekiyor?</h3>
+        <p>
+          TL karşılıkları atlastaki kurla (1 € = 55,70 TL, 23 Ekim 2026) <Src k="hesap" />. Kur değiştikçe TL karşılığı da değişir; hedefini euro
+          olarak takip et.
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Ülke</th><th>Gösterilecek para</th><th>TL karşılığı</th><th>Para kilitli mi?</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>Almanya</td><td className="num">11.904 €/yıl</td><td className="num">≈ 663.000 TL</td><td>Evet. Almanya'ya gidince ayda 992 € olarak sana geri ödenir.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>İtalya</td><td className="num">10.179,85 € + dönüş parası</td><td className="num">≈ 567.000 TL</td><td>Hayır. Senin hesabında durur; ilk ayların parası da budur, ama oturum izninde geçim kanıtı yeniden istenir.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Avusturya, 24 yaş altı</td><td className="num">722,58 € × 12 = 8.670,96 €</td><td className="num">≈ 483.000 TL</td><td>Hayır. Kaynaklar birleştirilebilir.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Avusturya, 24 yaş ve üstü</td><td className="num">1.308,39 € × 12 = 15.700,68 €</td><td className="num">≈ 874.500 TL</td><td>Hayır.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Türkiye, tezli yüksek lisans</td><td className="num">yok</td><td className="num">–</td><td>Vakıf okullarında ücret muafiyeti ve burs var.</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li>Almanya'daki tutar BAföG reformuyla 2027'de yaklaşık 12.960 €'ya çıkabilir; ayrıntı <Link to="/soru-cevap?s=master-asistanlik">asistanlık cevabında</Link>.</li>
+          <li>İtalya'da varıştan Aralık'taki ilk bursa kadar şehre ve kalacağın yere göre 3.000–12.200 € harcıyorsun; döküm <Link to="/soru-cevap?s=italya-nakit-akisi">İtalya nakit akışı</Link> cevabında.</li>
+        </ul>
+
+        <h3>Banka kredisi: kurallar</h3>
+        <ul>
+          <li><b>"Eğitim kredisi" ayrı bir ürün değil</b>, ihtiyaç kredisinin bir türü. İş Bankası'nın sayfası 18 yaş, düzenli gelir belgesi (bordro ya da vergi levhası) ve okulun ücret belgesi ya da proforma faturasını istiyor; yurt dışından söz etmiyor <Src k="resmi" />. Yani krediyi <b>gelirin varken, işten ayrılmadan önce</b> çekmen gerekir; işsiz bir öğrenciye banka kredi vermez.</li>
+          <li><b>Vade sınırı (BDDK, 13 Şubat 2025, 11152 sayılı karar; 2026'da değişmedi):</b> 125.000 TL'ye kadar en fazla 36 ay, 125.000–250.000 TL arası 24 ay, 250.000 TL üstü 12 ay. Eğitim için bir istisna bulamadım <Src k="ozet" />.</li>
+          <li><b>Faiz:</b> 26 Ekim 2026'da 12 ay vadeli 500.000 TL için aylık %2,99 ile %4,54 arasında <Src k="ozet" />. Haberdeki taksitler KKDF ve BSMV dahil: faize %30 ekleyince birebir aynı taksiti buluyorum <Src k="hesap" />. Bu, vergilerle birlikte yıllık yaklaşık %58 (aylık %2,99) ile %80 (aylık %3,88) maliyet demek <Src k="hesap" />.</li>
+        </ul>
+        <p>Aylık %2,99 (listedeki en düşük) ve %3,88 (İş Bankası) ile hesap; 24 ve 36 ay vadede bankalar farklı faiz isteyebilir <Src k="hesap" />:</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Kredi</th><th>En uzun vade</th><th>Aylık taksit</th><th>Toplam geri ödeme</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>125.000 TL (≈ 2.244 €)</td><td className="num">36 ay</td><td className="num">6.508–7.597 TL<br /><span className="sub">≈ 117–136 €</span></td><td className="num">234.280–273.494 TL</td><td><Src k="hesap" /></td></tr>
+              <tr><td>250.000 TL (≈ 4.488 €)</td><td className="num">24 ay</td><td className="num">16.208–18.195 TL<br /><span className="sub">≈ 291–327 €</span></td><td className="num">388.981–436.688 TL</td><td><Src k="hesap" /></td></tr>
+              <tr><td>500.000 TL (≈ 8.977 €)</td><td className="num">12 ay</td><td className="num">52.927–56.553 TL<br /><span className="sub">≈ 950–1.015 €</span></td><td className="num">635.128–678.633 TL</td><td><Src k="hesap" /></td></tr>
+              <tr><td>İtalya tutarı, ≈ 567.000 TL</td><td className="num">12 ay</td><td className="num">60.022–64.133 TL<br /><span className="sub">≈ 1.078–1.151 €</span></td><td className="num">720.258–769.595 TL</td><td><Src k="hesap" /></td></tr>
+              <tr><td>Bloke hesap, ≈ 663.000 TL</td><td className="num">12 ay</td><td className="num">70.187–74.995 TL<br /><span className="sub">≈ 1.260–1.346 €</span></td><td className="num">842.248–899.940 TL</td><td><Src k="hesap" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><b>Bloke hesabın tamamını krediyle doldurmayı önermem.</b> Taksit ayda 70.000 TL'yi aşıyor ve kredi çektiğin ay başlıyor, yani Almanya'ya gitmeden önceki aylarda da ödüyorsun. Bloke hesabın sana geri ödediği 992 € bile taksite (1.260–1.346 €) yetmiyor; yaşamak için ayrıca çalışman gerekir. İş hemen çıkmazsa hem kira hem taksit kalır.</li>
+          <li><b>Küçük kredi mantıklı olabilir.</b> 125.000 TL / 36 ay taksiti 6.500–7.600 TL; aşağıdaki KYK kredisi (ayda 8.000 TL) ya da ayda birkaç saatlik öğrenci işi bunu karşılar. Birikimin hedefe 2.000 € kadar yaklaştıysa açığı böyle kapatabilirsin.</li>
+          <li><b>Zamanlama ve belge.</b> İtalya konsolosluğu son 6 ayın dökümüne ve paranın kaynağına bakıyor; son anda hesaba giren büyük para soru doğurabilir <Src k="resmi" />. Kredi yasal ve izlenebilir bir kaynak, ama konsolosluğun krediyle gösterilen parayı nasıl değerlendirdiği yazmıyor <Src k="yok" />. Kredi sözleşmesini ve dekontu dosyaya koy. Almanya'da bloke hesap sağlayıcısı Fintiba, "yüksek riskli" ülkelerden gelen ve profiline göre bazı başka başvuranlardan paranın kaynağını belgelemesini istiyor <Src k="ozet" />; kredi sözleşmesi bu belge olur.</li>
+          <li><b>Yapma:</b> kredi kartından nakit avans ve kayıt dışı borç; birden çok krediyi üst üste yığmak; borç parayı birikim gibi göstermek.</li>
+        </ul>
+
+        <h3>Faizsiz devlet kredisi: KYK yurt dışında da veriyor</h3>
+        <ul>
+          <li><b>Kural:</b> Gençlik ve Spor Bakanlığı Kredi Yönetmeliği (Resmî Gazete 3 Kasım 2023, 32358) lisansüstü öğrencileri de kapsıyor. Yurt dışında okuyanların öğrencilik durumu her yıl teyit ediliyor (md. 7/4). Türkiye'de oturan bir kefilin noterden kefaletname vermesi gerekiyor; vermezsen ödeme yapılmıyor (md. 10). Yüksek lisans için yaş sınırı 35 <Src k="ozet" />.</li>
+          <li><b>Faiz yok:</b> borç, aldığın tutar kadar (md. 18). Geri ödeme okulla ilişiğin kesildikten iki yıl sonra başlıyor ve kredi aldığın ay sayısı kadar sürüyor (md. 19). Ertelersen yılda %10 (ya da daha düşükse TÜFE) ekleniyor (md. 22) <Src k="ozet" />.</li>
+          <li><b>Tutar:</b> Ocak 2026'dan beri yüksek lisansta ayda 8.000 TL (≈ 144 €; 12 ayda 96.000 TL ≈ 1.724 €) <Src k="ozet" />.</li>
+          <li><b>Takvim:</b> başvuru her yıl Ekim'de e-Devlet'ten. 2026/27'de yurt dışındakiler taahhütnameyi ve kefaletnameyi 5 Aralık 2026'ya kadar tamamlıyor <Src k="ozet" />.</li>
+          <li><b>Sınırı:</b> kaç kişiye ve ne kadar verileceğini Bakanlık her yıl belirliyor (md. 5); başvuran herkese verileceği yazmıyor. Para ancak okula kaydolduktan sonra, yani vizeden sonra geliyor. Bloke hesap ya da İtalya'daki para kanıtı için işe yaramaz; oradaki aylık bütçeye ya da küçük bir banka kredisinin taksitine yarar.</li>
+          <li>Kefil para vermiyor, imza atıyor; ama sen ödemezsen borç ona kalır.</li>
+        </ul>
+
+        <h3>Yabancı ve Alman krediler: şu an kapalı</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Kaynak</th><th>Durum</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>Prodigy Finance (kefilsiz, uluslararası master kredisi)</td><td>16 Kasım 2026'da güncellenen sayfası: Güz 2026'da yalnızca seçili bölgelerden mevcut öğrencilere açık; Bahar 2027 başvuruları durduruldu ve hiçbir bölgede açık değil. Açık olsa da pahalı: örnek değişken faiz %11,61, %4,2 işlem ücreti; para okula ödeniyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>KfW Studienkredit</td><td>Almanlar, en az 3 yıldır Almanya'da yaşayan AB vatandaşları ve aile üyeleri; Almanya'da kayıtlı adres şart. Öğrenci vizesiyle yeni gelen Türk vatandaşına uygun değil.</td><td><Src k="ozet" /></td></tr>
+              <tr><td>BAföG</td><td>Öğrenim amaçlı oturum izniyle gelen yabancıya genelde verilmiyor.</td><td><Src k="ozet" /></td></tr>
+              <tr><td>CHANCEN eG (gelire bağlı geri ödeme)</td><td>Ortak okullardaki öğrenim ücretini finanse ediyor, geçimi değil; arama özetine göre şu an AB dışı vatandaşlara finansman yok.</td><td><Src k="ozet" /></td></tr>
+              <tr><td>Alman bankaları</td><td>Genelde Almanya'da oturum izni, SCHUFA kaydı ve Alman kefil istiyor; vize öncesinde işe yaramaz.</td><td><Src k="ozet" /></td></tr>
+              <tr><td>Erasmus+ Master Loan</td><td>2016'da QNB Finansbank bu krediyi veriyordu. AB'nin bankalara başvuru penceresi 2020'de kapandı; bugün Türkiye'de veren bir banka bulamadım.</td><td><Src k="yok" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Ailenin parası değil, birinin geliri ya da imzası</h3>
+        <p>"Aileden para alamamak" ile "kimsenin desteği olmamak" aynı şey değil. Bu yollarda kimse sana para vermiyor; biri gelirini gösteriyor ya da imza atıyor:</p>
+        <ul>
+          <li><b>Almanya:</b> Almanya'da yaşayan ve yeterli geliri olan herhangi biri (akraba olması gerekmiyor) yabancılar dairesinde taahhütname verebilir; o zaman bloke hesap gerekmez. Kimseye bakmakla yükümlü değilse en az 3.010 € net maaş gerekiyor ve 5 yıl boyunca senin kamu masraflarından sorumlu oluyor. Ayrıntı <Link to="/soru-cevap?s=garantor-baba">garantör cevabında</Link> <Src k="resmi" />.</li>
+          <li><b>Avusturya:</b> AB'de yaşayan biri Avusturyalı bir noterde kefalet beyanı (Haftungserklärung) verebilir; kaynaklar birleştirilebiliyor: biraz senin paran, biraz kefalet <Src k="resmi" />.</li>
+          <li><b>İtalya:</b> İtalya'da yasal oturan yabancılar, İtalyan vatandaşları ya da güvenilir kurumlar (üniversite, yerel yönetim) garanti verebiliyor <Src k="resmi" />.</li>
+          <li><b>KYK:</b> Türkiye'de oturan bir kefil, noterde.</li>
+        </ul>
+        <p>Bunlar imzalayan kişi için gerçek bir yük. Birinden istemeden önce neyi imzalayacağını açıkça göster.</p>
+
+        <h3>Parasız gidilen burslar</h3>
+        <ul>
+          <li><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link>: ücret ve geçim; bloke hesabın yerini tutuyor. Atlastaki programların ilk son günleri 4–5 Ocak 2027.</li>
+          <li><Link to="/burs/ylsy">YLSY</Link>: GNO 2,50 ve ALES 75; mecburi hizmet var. Çağrı Aralık'ta bekleniyor.</li>
+          <li><Link to="/burs/stipendium-hungaricum">Stipendium Hungaricum</Link> (Macaristan): son gün büyük ihtimalle 15 Ocak 2027.</li>
+          <li><Link to="/burs/invest-your-talent">Invest Your Talent in Italy</Link> (Nisan–Mayıs 2027 bekleniyor) ve <Link to="/burs/maeci">MAECI</Link> (Mart 2027 bekleniyor): verilmiş burs İtalya vizesinde para kanıtı yerine geçiyor.</li>
+          <li><Link to="/burs/dsu-italy">İtalya DSU</Link>: senin senaryonda avantajlı. Ailenin gelir ve varlığı düşükse burs en yüksek kademeden çıkar (Bologna'da şehir dışı öğrenciye 7.171,11 €, ISEE ≤ 16.666,67 €) <Src k="resmi" />. Ama sonuç vizeden sonra kesinleşiyor; vizede 10.179,85 €'yu yine göstermen gerekiyor. Trento'da AB dışı yeni gelenlere kapalı.</li>
+        </ul>
+        <p>Hepsinin ayrıntısı <Link to="/soru-cevap?s=bloke-hesapsiz-yollar">12.000 € olmadan Avrupa'ya nasıl gidilir?</Link> cevabında ve <Link to="/burslar">Burslar</Link> sayfasında.</p>
+
+        <h3>Çalışarak: şimdi Türkiye'de, sonra orada</h3>
+        <p>
+          Şu an çalışıyorsun; en temiz para kanıtı kendi maaş hesabındaki birikim. İtalya konsolosluğu zaten maaş girişleri görünen 6 aylık dökümü
+          tercih ediyor <Src k="resmi" />. Ayda ne kadar biriktirmen gerektiği <Src k="hesap" />:
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Hedef</th><th>Güz 2027 (Aralık–Ağustos, 9 ay)</th><th>Güz 2028 (21 ay)</th></tr></thead>
+            <tbody>
+              <tr><td>Almanya, 11.904 €</td><td className="num">1.323 €/ay ≈ 73.700 TL</td><td className="num">567 €/ay ≈ 31.600 TL</td></tr>
+              <tr><td>İtalya, 10.179,85 €</td><td className="num">1.131 €/ay ≈ 63.000 TL</td><td className="num">485 €/ay ≈ 27.000 TL</td></tr>
+              <tr><td>Avusturya (24 yaş altı), 8.670,96 €</td><td className="num">963 €/ay ≈ 53.700 TL</td><td className="num">413 €/ay ≈ 23.000 TL</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="small">Başvuru ücretleri, çeviri, apostil, vize ve uçak bileti bunlara dahil değil. 125.000 TL'lik küçük bir kredi hedefi yaklaşık 2.244 € azaltır.</p>
+        <ul>
+          <li><b>Almanya'da:</b> yılda 140 tam ya da 280 yarım gün; üniversite içindeki öğrenci işleri bu sınıra sayılmıyor. HiWi olarak lisans mezununa en fazla 15,81 €/saat. Kendi hesabına (serbest) çalışmak yabancılar dairesinin ayrıca izin vermesine bağlı (§ 21 Abs. 6 AufenthG) <Src k="resmi" />.</li>
+          <li><b>Avusturya'da:</b> hizmet sözleşmesiyle çalışmak için işveren AMS'den izin alır; haftada 20 saate kadar iş piyasası testi yok. <b>Eser sözleşmesiyle (Werkvertrag) serbest çalışma çalışma izni istemiyor</b>; bir yazılım işini sonuç olarak teslim etmek bu türe girebilir, vergi ve sigorta senin sorumluluğunda (OeAD, Nisan 2025) <Src k="resmi" />. İş geliri ilk başvuruda ve oturum uzatmada geçim kanıtı sayılıyor.</li>
+          <li><b>İtalya'da:</b> haftada en fazla 20 saat, yılda 1.040 saat <Src k="resmi" />.</li>
+          <li><b>Türkiye'deki işine uzaktan devam etmek:</b> bunun Almanya'da 140 gün sınırına sayılıp sayılmadığını ve vergi ile sigorta durumunu resmi bir kaynakta bulamadım <Src k="yok" />. İşverenle ve okul şehrinin yabancılar dairesiyle konuşmadan buna güvenme.</li>
+        </ul>
+
+        <h3>Önerdiğim sıra</h3>
+        <ul>
+          <li><b>Kasım 2026 – Şubat 2027:</b> parasız yolları dene: Erasmus Mundus (ilk son günler 4–5 Ocak), Stipendium Hungaricum, ALES puanın varsa YLSY. Bunlar para değil zaman istiyor.</li>
+          <li><b>Aralık 2026'dan itibaren:</b> her ay maaştan biriktir; ilerlemeyi euro olarak izle.</li>
+          <li><b>Mart–Mayıs 2027:</b> kabullere ve birikimine göre ülkeyi seç. Birikim (gerekirse küçük krediyle) Avusturya'ya ya da İtalya'ya yetiyorsa oraya git; Almanya'ya yetmiyorsa Almanya'yı Güz 2028'e bırak.</li>
+          <li><b>Kredi gerekirse:</b> işten ayrılmadan önce, en fazla 125.000 TL ve 36 ay. İtalya için vize başvurusundan aylar önce çek; sözleşmeyi ve dekontu sakla.</li>
+          <li><b>Haziran–Ağustos 2027:</b> İtalya'ya gideceksen DSU ve yurt başvurusu (ailenin gelir ve tapu belgeleri çevrilip apostillenir).</li>
+          <li><b>Ekim 2027:</b> KYK öğrenim kredisi başvurusu; varınca öğrenci işi.</li>
+          <li><b>Hiçbiri olmazsa:</b> kabulünü ertele (<Link to="/soru-cevap?s=kabul-erteleme">kabul erteleme</Link>) ya da Türkiye'de burslu tezli yüksek lisans yap.</li>
+        </ul>
+      </>
+    ),
+    unverified: [
+      "BDDK vade sınırları AA'nın 14 Şubat 2025 haberinden ve 2026 tarihli rehberlerden; BDDK'nın 11152 sayılı karar metni açılmadı. Eğitim kredileri için bir vade istisnası bulunamadı.",
+      "Kredi faizleri Finansopia'nın 26 Ekim 2026 haberinden (12 ay, 500.000 TL); bankaların kendi faiz sayfaları açılmadı. 24 ve 36 ay vadede aynı faiz varsayıldı.",
+      "KYK Kredi Yönetmeliği maddeleri Lexpera'daki kopyadan okundu; mevzuat.gov.tr'deki metin açılmadı. Yüksek lisans kredisinin 8.000 TL olduğu ve yurt dışındakiler için 5 Aralık 2026 son günü haberlerden; GSB'nin kendi duyurusu okunmadı. Yurt dışındaki programın tanınmış olması gerekip gerekmediği ve ilk ödemenin ne zaman yapıldığı bulunamadı.",
+      "KfW Studienkredit şartları KfW bilgi notunun arama özetinden; PDF indirilemedi, KfW sayfası tarayıcıda içerik vermedi.",
+      "BAföG'ün öğrenim amaçlı oturum izniyle gelene verilmediği üçüncü taraf kaynaklardan; BAföG § 8 okunmadı.",
+      "CHANCEN eG'nin AB dışı vatandaşlara finansman vermediği arama özetinden; ilgili sayfa 404 verdi.",
+      "Alman bankalarının şartları Prodigy'nin blog yazısından (üçüncü taraf).",
+      "Erasmus+ Master Loan: EIF bankalar için başvuru penceresinin 2020'de kapandığını yazıyor; Türkiye'de bugün bu krediyi veren bir banka olup olmadığı doğrulanamadı.",
+      "Fintiba'nın paranın kaynağını isteme kuralı arama özetinden; sayfa açılmadı. Türkiye'nin bu 'yüksek riskli' listede olup olmadığı ve kredi sözleşmesinin kabul edilip edilmediği bilinmiyor.",
+      "İtalya konsolosluğunun krediyle gösterilen parayı nasıl değerlendirdiği yazılı değil.",
+      "Türk işverene Almanya, İtalya veya Avusturya'dan uzaktan çalışmanın öğrenci izni, vergi ve sigorta açısından durumu bulunamadı.",
+    ],
+    sources: [
+      { label: "Prodigy Finance: hangi bölgeler kredi alamaz (16 Kasım 2026 güncellemesi)", url: "https://support.prodigyfinance.com/hc/en-us/articles/360000134385-Which-regions-aren-t-eligible-for-a-loan" },
+      { label: "Prodigy Finance: Almanya'da uluslararası öğrenciye kredi, 2026 (KfW, Alman bankaları, örnek faiz)", url: "https://prodigyfinance.com/resources/blog/can-international-students-get-a-student-loan-to-study-in-germany-the-2026-reality/" },
+      { label: "AA: BDDK ihtiyaç kredisi limitlerini güncelledi (14 Şubat 2025)", url: "https://www.aa.com.tr/tr/ekonomi/bddk-ihtiyac-kredisi-limitlerinde-guncelleme-yapti/3482257" },
+      { label: "Finansopia: 500 bin TL kredinin geri ödemesi (26 Ekim 2026)", url: "https://www.finansopia.com/ekonomi/500-bin-tl-kredinin-geri-odemesi-ne-kadar-oldu/" },
+      { label: "İş Bankası: Eğitim Kredisi", url: "https://www.isbank.com.tr/TR/bireysel/krediler/ihtiyac-kredileri/egitim-kredisi/Sayfalar/egitim-kredisi.aspx" },
+      { label: "Lexpera: Gençlik ve Spor Bakanlığı Kredi Yönetmeliği (RG 03.11.2023, 32358)", url: "https://www.lexpera.com.tr/mevzuat/yonetmelikler/genclik-ve-spor-bakanligi-kredi-yonetmeligi-1" },
+      { label: "Alomaliye: GSB burs sonuçları, yurt dışındakiler için 5 Aralık (6 Kasım 2026)", url: "https://www.alomaliye.com/2026/11/06/gsb-burs-sonuclari-aciklandi-onay-icin-son-gun-11-kasim/" },
+      { label: "Ekonomist: 2026 KYK burs ve kredi tutarları", url: "https://www.ekonomist.com.tr/egitim/2026-kyk-burs-ve-kredileri-ne-kadar-oldu-zamli-kyk-bursu-ne-zaman-yatacak--69651" },
+      { label: "GSB KYGM: yurt dışı öğrencileri için başarı belgesi formu (PDF)", url: "https://kygm.gsb.gov.tr/Public/Edit/images/KYK/EHizmetler/Yurt_Disi_Ogrencileri_İcin_Basari_Belgesi.pdf" },
+      { label: "KfW: Studienkredit (174) bilgi notu (PDF)", url: "https://kfw.de/PDF/Download-Center/Förderprogramme-(Inlandsförderung)/PDF-Dokumente/6000002590_M_174_Studienkredit.PDF" },
+      { label: "CHANCEN eG: öğrenim ücreti finansmanı", url: "https://chancen-eg.de/en/tuition-fees" },
+      { label: "EIF: Erasmus+ Master Loan Guarantee Facility", url: "https://eif.org/what_we_do/guarantees/erasmus+master-loan-guarantee-facility/index.htm" },
+      { label: "Fintiba: paranın kaynağı belgesi gerekir mi?", url: "https://help.fintiba.com/hc/en-gb/articles/115001710505-Is-it-required-to-provide-a-confirmation-of-the-source-of-funds" },
+      { label: "OeAD: Avusturya'da kimler çalışabilir (Nisan 2025, PDF)", url: "https://oead.at/fileadmin/Dokumente/oead.at/OeAD_Stamm/Nach_Oesterreich/Einreise_und_Aufenthalt/Datenbank_Einreise_Aufenthalt/Infoblaetter/Englisch/Allgemeine_Info_-_Arbeiten_en.pdf" },
+      { label: "§ 21 AufenthG (Abs. 6: serbest çalışma izni)", url: "https://www.gesetze-im-internet.de/aufenthg_2004/__21.html" },
+      { label: "§ 16b AufenthG (öğrenci izni ve çalışma)", url: "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html" },
+      { label: "İtalya İstanbul Başkonsolosluğu: öğrenci vizesi belge listesi, Temmuz 2026 (PDF)", url: "https://consistanbul.esteri.it/wp-content/uploads/2026/07/01_STUDIO-Immatricolazione_ENG_CG-ISTANBUL-1.pdf" },
+      { label: "Almanya'nın Türkiye temsilcilikleri: eğitim amaçlı ikametler", url: "https://tuerkei.diplo.de/tr-tr/service/05-visaeinreise/2728636-2728636" },
     ],
   },
 ];

@@ -287,3 +287,49 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Nereden: ozyegin.edu.tr personel araması.
 - [ ] **Naci Saldı'nın bugünkü bölümü ve unvanı**
   - Neden: bakılmadı; MATH 103 hocası olarak yalnızca SIS syllabusunda geçiyor.
+
+## Parça 4: Aile desteği olmadan finansman (`aile-desteksiz-finansman`, 17 Kasım 2026)
+
+- [ ] **BDDK ihtiyaç kredisi vade sınırları ve eğitim istisnası**
+  - Ne: 125.000 TL'ye kadar 36 ay, 125.000–250.000 TL 24 ay, 250.000 TL üstü 12 ay (13 Şubat 2025, 11152 sayılı karar); eğitim kredileri için istisna olup olmadığı.
+  - Neden: yalnızca AA haberi (14 Şubat 2025) ve 2026 tarihli kredi rehberleri okundu; BDDK karar metni açılmadı. İstisna bulunamadı.
+  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Banka kredisi: kurallar", `özet`.
+  - Nereden: bddk.org.tr → Kurul Kararları (11152); Bankaların Kredi İşlemlerine İlişkin Yönetmelik.
+- [ ] **İhtiyaç kredisi faizleri (Kasım 2026)**
+  - Ne: 12 ay, 500.000 TL için aylık %2,99–4,54; tablodaki 24 ve 36 aylık taksitler aynı faizle hesaplandı.
+  - Neden: Finansopia'nın 26 Ekim 2026 haberinden; bankaların faiz sayfaları açılmadı. Taksitlerin KKDF + BSMV (%30) dahil olduğu, haberdeki taksitler yeniden hesaplanarak bulundu.
+  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → kredi tablosu, `hesap`.
+  - Nereden: bankaların ihtiyaç kredisi hesaplama sayfaları; TCMB EVDS ağırlıklı ortalama tüketici kredisi faizi.
+- [ ] **KYK öğrenim kredisi: yurt dışında yüksek lisans**
+  - Ne: yönetmelik maddeleri (md. 5, 7/4, 8, 10, 18, 19, 22), yüksek lisans tutarı 8.000 TL/ay, yurt dışındakiler için 5 Aralık 2026 son günü; yurt dışındaki programın tanınmış olması gerekip gerekmediği; ilk ödemenin ne zaman yapıldığı.
+  - Neden: yönetmelik Lexpera kopyasından okundu (mevzuat.gov.tr açılmadı); tutar ve son gün haberlerden; GSB duyurusu okunmadı; tanınma şartı ve ödeme zamanı bulunamadı.
+  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Faizsiz devlet kredisi", `özet`.
+  - Nereden: mevzuat.gov.tr (GSB Kredi Yönetmeliği, RG 03.11.2023/32358); kygm.gsb.gov.tr duyuruları; GSB çağrı merkezi.
+- [ ] **KfW Studienkredit ve BAföG: Türk öğrenciye kapalı mı**
+  - Ne: KfW'nin Almanlara, 3 yıldır Almanya'da oturan AB vatandaşlarına ve aile üyelerine verildiği; BAföG'ün öğrenim amaçlı oturum izniyle gelene verilmediği.
+  - Neden: KfW bilgi notunun arama özeti (PDF curl'de sertifika hatası verdi, KfW sayfası tarayıcıda içerik göstermedi); BAföG için üçüncü taraf kaynaklar.
+  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Yabancı ve Alman krediler" tablosu, `özet`.
+  - Nereden: KfW Merkblatt 600 000 2590; BAföG § 8 (gesetze-im-internet.de).
+- [ ] **CHANCEN eG ve Alman bankaları**
+  - Ne: CHANCEN'in şu an AB dışı vatandaşlara finansman vermediği; Alman bankalarının oturum izni, SCHUFA ve Alman kefil istediği.
+  - Neden: CHANCEN için arama özeti (uygunluk sayfası 404); bankalar için Prodigy'nin blog yazısı (üçüncü taraf).
+  - Şu an: aynı tablo, `özet`.
+  - Nereden: chancen-eg.de (Almanca uygunluk sayfası); Sparkasse ve Deutsche Bank öğrenci kredisi sayfaları.
+- [ ] **Erasmus+ Master Loan Türkiye'de hâlâ var mı**
+  - Ne: QNB Finansbank 2016'da bu krediyi veriyordu; EIF bankalar için başvuru penceresinin 2020'de kapandığını yazıyor.
+  - Neden: bugün krediyi veren bir banka sayfası bulunamadı.
+  - Şu an: aynı tablo, `doğrulanamadı`.
+  - Nereden: QNB Finansbank; Türkiye Ulusal Ajansı (ua.gov.tr).
+- [ ] **Fintiba: paranın kaynağı belgesi ve kredi sözleşmesi**
+  - Ne: Fintiba'nın "yüksek riskli" ülkelerden ve profile göre bazı başvuranlardan paranın kaynağını istediği; Türkiye'nin listede olup olmadığı; kredi sözleşmesinin kabul edilip edilmediği.
+  - Neden: Fintiba yardım sayfası 403 verdi; yalnızca arama özeti.
+  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Zamanlama ve belge", `özet`.
+  - Nereden: help.fintiba.com (tarayıcıyla), Fintiba destek.
+- [ ] **İtalya konsolosluğu krediyle gösterilen parayı kabul ediyor mu**
+  - Neden: Temmuz 2026 belge listesi paranın "yasal ve izlenebilir" olmasını ve 6 aylık dökümü istiyor; kredi hakkında bir şey yazmıyor.
+  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Zamanlama ve belge", `doğrulanamadı`.
+  - Nereden: İtalya İstanbul Başkonsolosluğu (e-posta) veya iDATA.
+- [ ] **Türk işverene yurt dışından uzaktan çalışma (öğrenci izni, vergi, sigorta)**
+  - Neden: Almanya'da 140 gün sınırına sayılıp sayılmadığı ve vergi/sigorta durumu resmi bir kaynakta bulunamadı; İtalya ve Avusturya için de bakılmadı.
+  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Çalışarak" bölümü, `doğrulanamadı`.
+  - Nereden: okul şehrinin yabancılar dairesi; Make it in Germany; Avusturya'da AMS ve Arbeiterkammer.
