@@ -378,3 +378,26 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: Vacancies sayfası genel bir talimat veriyor.
   - Şu an: Soru-Cevap `sefer-danismanlik-maili` → taslağın son paragrafı.
   - Nereden: hocanın cevabı.
+
+## Parça 5: Sefer'e burs ve referans birlikte (`sefer-burs-ve-referans`, 17 Kasım 2026)
+
+- [ ] **Özyeğin 2026-27 Bahar lisansüstü kabul ve burs sonuçları ne zaman açıklanıyor**
+  - Neden: FBE ilan sayfası görüşme ve sonuç tarihi vermiyor; akademik takvim PDF'inde lisansüstü sonuç tarihi olup olmadığına bu soru için yeniden bakılmadı.
+  - Şu an: Soru-Cevap `sefer-burs-ve-referans` → "Neden referansı 'yer yoksa'ya bırakmamalısın" tablosu, son satır ("?").
+  - Nereden: FBE duyuruları, akademik takvim PDF'i veya `fbe@ozyegin.edu.tr`.
+- [ ] **Emre Sefer'in projeye bağlı (ör. TÜBİTAK) bursiyer yeri var mı**
+  - Neden: MLFinBio sitesinin ana sayfası ve Vacancies sayfasında ücretli pozisyon ilanı yok, `projects.html` 404 veriyor; Özyeğin proje veritabanına ve TÜBİTAK kayıtlarına bakılmadı.
+  - Şu an: Soru-Cevap `sefer-burs-ve-referans` → "Burslu yer hocanın elinde mi?", 3. madde.
+  - Nereden: hocanın cevabı.
+- [ ] **Danışman desteği burslu kabul kararını pratikte ne kadar etkiliyor**
+  - Neden: Lisansüstü Burs Yönergesi kararı programa, Enstitü Müdürü'ne, Rektör Yardımcısı'na ve Enstitü Yönetim Kurulu'na veriyor; danışmanın rolünü yazmıyor.
+  - Şu an: Soru-Cevap `sefer-burs-ve-referans` → "Burslu yer hocanın elinde mi?", 2. madde.
+  - Nereden: hocanın kendisi veya FBE.
+- [ ] **Bir dönem burs alıp programdan ayrılan öğrencinin geri ödeme yükümlülüğü var mı**
+  - Neden: Burs yönergesinde böyle bir madde yok; kayıtta ayrı bir burs taahhütnamesi veya sözleşme imzalatılıp imzalatılmadığı bilinmiyor.
+  - Şu an: Soru-Cevap `sefer-burs-ve-referans` → "Hangi cümleyi kuracaksın?" altındaki 2. madde.
+  - Nereden: `fbe@ozyegin.edu.tr` (kesin kayıt belgeleri).
+- [ ] **UConn CSE ve UVA Veri Bilimi doktora başvurularında kaç referans mektubu isteniyor**
+  - Neden: 16 Kasım'daki ABD pilot raporunda (`profil/abd-pilot/rapor.md`) son gün ve not kuralları okundu, mektup sayısı ayrıca yazılmadı.
+  - Şu an: Soru-Cevap `sefer-burs-ve-referans` → tarih tablosu, "1 Oca · 8 Oca" satırı.
+  - Nereden: iki okulun başvuru sayfaları (kaynak listesinde).

@@ -17,6 +17,9 @@
 // The Sefer email answer read in full: his department profile, the MLFinBio lab's home, people and
 // vacancies pages, the arXiv abstract of 2602.18572 (Dubai sub-city price index), the FBE scholarship
 // page and the graduate scholarship regulation (.docx); his recent papers listed via OpenAlex.
+// The Sefer funding-vs-reference answer re-read the regulation's full text and the lab's home and
+// vacancies pages (no funded positions listed; /projects.html 404s). US PhD dates come from the
+// 16 Nov pilot report (profil/abd-pilot/rapor.md); Erasmus Mundus dates from the atlas call records.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
 import { P, U } from "./links";
@@ -46,15 +49,17 @@ Merhaba Emre Hocam,
 
 Umarım iyisinizdir. 2026-27 Bahar döneminde Özyeğin'de tezli yüksek lisansa başlamak ve tezimi sizin danışmanlığınızda yapmak istiyorum. [Yapay Zekâ / Bilgisayar Mühendisliği] programını düşünüyorum; hangisinin daha uygun olacağını size danışmak isterim.
 
-CS 440 ve bitirme projesi, finansta makine öğrenmesini en çok çalışmak istediğim alan yaptı. Projede haber başlıklarından duygu sinyali üreten kısım bendeydi. Dubai'de bölge bazlı konut fiyat endeksi üzerine yazdığınız makalede (arXiv, Şubat 2026) kısa ufuklarda fiyat geçmişinin tek başına yettiğini, haber duygusunun ise 14 haftadan uzun ufuklarda belirleyici olduğunu okudum. Biz projede duyguyu yalnızca dört modelin etiketlerinden çıkan günlük bir skor olarak kullanmıştık. Tezde haberleri sizin makalenizdeki gibi semantik gömmelerle de temsil edip bunun emtia ve hisse tahmininde hangi ufuklarda işe yaradığını, projedeki gibi sızıntısız testlerle (walk-forward, purged k-fold) ölçmek isterim. Konuyu sizin projelerinize göre değiştirmeye de açığım.
+CS 440 ve bitirme projesi, finansta makine öğrenmesini en çok çalışmak istediğim alan yaptı. Projede haber başlıklarından duygu sinyali üreten kısım bendeydi. Dubai'de bölge bazlı konut fiyat endeksi üzerine yazdığınız makalede (arXiv, Şubat 2026) kısa ufuklarda fiyat geçmişinin tek başına yettiğini, haber duygusunun ise 14 haftadan uzun ufuklarda belirleyici olduğunu okudum. Biz projede duyguyu yalnızca dört modelin etiketlerinden çıkan günlük bir skor olarak kullanmıştık. Tezde haberleri sizin makalenizdeki gibi semantik gömmelerle de temsil edip bunun emtia ve hisse tahmininde hangi ufuklarda işe yaradığını, projedeki gibi sızıntısız testlerle (walk-forward, purged k-fold) ölçmek isterim. Konuyu sizin projelerinize göre değiştirmeye de açığım; kabul ederseniz dönem başlamadan önerdiğiniz makalelerle hazırlanmaya başlayabilirim.
 
 Temmuz'da mezun oldum; Mart'tan beri yazılım mühendisi olarak çalışıyorum (Python, FastAPI, Kubernetes). [A: Tam zamanlı tezli öğrenci olmak için işimden ayrılmaya hazırım. / B: Şu an tam zamanlı çalışıyorum; tam zamanlı öğrencilik ve burs koşullarının işimle nasıl bağdaşacağını sizinle konuşmak isterim.]
+
+[Plan cümlesi, birini seç ya da sil: 2: Uzun vadede doktorayı yurt dışında yapmak istiyorum; yüksek lisansı sizinle yapmak bunun için de en doğru yol. / 3: Güz 2027 için yurt dışındaki birkaç programa da başvuruyorum; hangi yolun doğru olduğuna sizinle konuşarak karar vermek isterim.]
 
 Başvuruda tek eksiğim sınav belgesi: ALES veya GRE sonucum henüz yok. Aralık'ın ilk haftasında GRE'ye gireceğim; resmi sonuç sınavdan 8–10 gün sonra çıkıyor. Son başvuru günü 22 Kasım. Belgeyi sonradan sunup sunamayacağımı enstitüye sordum[; aldığım cevap: ...].
 
 Sizden üç ricam var:
 
-1. Bu bahar yeni bir yüksek lisans öğrencisi almayı düşünüyor musunuz, beni öğrenciniz olarak kabul eder misiniz?
+1. Bu bahar danışmanlığınızda burslu bir yüksek lisans öğrencisine yer var mı? Varsa beni öğrenciniz olarak düşünür müsünüz?
 2. Uygunsanız bu hafta 15–20 dakikalık kısa bir görüşme (kampüste ya da online).
 3. Sınav belgesi konusunda bildiğiniz bir yol varsa beni yönlendirmeniz.
 
@@ -65,6 +70,23 @@ Vakit ayırdığınız için teşekkür ederim.
 Saygılarımla,
 [Ad Soyad]
 [Telefon]`;
+
+const MAIL_SEFER_REF = `Konu: Yurt dışı başvurularım için referans mektubu ricası
+
+Merhaba Emre Hocam,
+
+[Görüşmemiz / Cevabınız] için çok teşekkür ederim. [Bu bahar yer olmadığını anladım. / Konuştuğumuz gibi] Güz 2027 için yurt dışındaki yüksek lisans [ve doktora] programlarına başvuruyorum ve bu başvurular için sizden bir referans mektubu rica etmek istiyorum.
+
+Programları ve son tarihleri ekteki tabloda yazdım. İlk son tarih [tarih, okul]; mektubu [bundan bir hafta önceki tarih] tarihine kadar yükleyebilirseniz çok rahat ederim. Portallar yükleme bağlantısını size e-postayla gönderecek; her başvuruyu açtığımda ayrıca haber vereceğim.
+
+Projedeki katkılarımı özetleyen notu yeniden ekliyorum. Mektup için işinize yarayacak başka bir bilgi olursa hemen hazırlarım.
+
+[İleride burada sizinle çalışma imkânı olursa bunu yine çok isterim.]
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+[Ad Soyad]`;
 
 /**
  * How a row was checked: official page read in full, search excerpt or page summarizer, computed by me,
@@ -572,7 +594,7 @@ export const QA_2026_11_17: QaEntry[] = [
         <ul>
           <li>Enstitüye yazacağın maille (<Link to="/soru-cevap?s=ozu-sinavsiz-bahar">ALES/GRE yokken Özyeğin bahar başvurusu</Link>) aynı gün gönder. Enstitüden cevap geldiyse taslaktaki köşeli paranteze yaz.</li>
           <li>Son gün 22 Kasım Pazar. Perşembe'ye kadar cevap gelmezse ofis saatinde kapısını çal ya da ofisini ara.</li>
-          <li>Referans mektubu ricası henüz gitmediyse (<Link to="/soru-cevap?s=referans-mektubu">Referans mektubu nasıl istenir?</Link>) iki ricayı aynı maile koyma. Önce bu mail; yurt dışı referansını görüşmede konuş.</li>
+          <li>Referans mektubu ricası henüz gitmediyse (<Link to="/soru-cevap?s=referans-mektubu">Referans mektubu nasıl istenir?</Link>) iki ricayı aynı maile koyma. Önce bu mail; yurt dışı referansını görüşmede konuş. Ne zaman ve nasıl isteneceği: <Link to="/soru-cevap?s=sefer-burs-ve-referans">Sefer'e hem burs hem referans sorulur mu?</Link></li>
         </ul>
 
         <h3>E-posta taslağı</h3>
@@ -595,6 +617,121 @@ export const QA_2026_11_17: QaEntry[] = [
       { label: "OpenAlex: Emre Sefer'in yayınları (A5005523015)", url: "https://openalex.org/A5005523015" },
       { label: "Özyeğin FBE: Burs Olanakları 2026-27", url: "https://fbe.ozyegin.edu.tr/tr/maddi-destek" },
       { label: "Özyeğin Lisansüstü Burs Yönergesi (.docx)", url: "https://fbe.ozyegin.edu.tr/sites/default/files/upload/FenBilimleriEnstitusu/ek-2-lisansustu_burs_yonergesi.docx" },
+    ],
+  },
+  {
+    id: "sefer-burs-ve-referans",
+    title: "Sefer'e hem burs hem referans sorulur mu?",
+    q: "Yurt dışında da (Almanya, İtalya vb.) yüksek lisans yapmak istiyorum. Emre Hoca'ya mail atarken onunla çalışmak istediğimi, alanına ilgimi ve bitirme projesini birlikte yaptığımızı yazıp, onunla çalışabileceğim şekilde burslu kabul edilme ihtimalim olup olmadığını, şu an böyle bir kontenjanı olup olmadığını sormak istiyorum. Yoksa en azından başka üniversitelere başvurmak için referans istemek istiyorum. Ama bunu aynı mailde yazarsam hocaya isteğimi yeterince göstermemiş olur muyum?",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-17",
+    checked: "2026-11-17",
+    short:
+      "Korkun kısmen haklı, ama sorun referans istemek değil, ikisini \"yer yoksa\" diye tek maile bağlamak. Öyle yazarsan hoca kolay seçeneği seçebilir (\"yer yok, mektup yazarım\"). İlk mail tek bir şey sorsun: burslu bir yerle onun danışmanlığında çalışmak. Referansı bu hafta yapacağınız görüşmede, cevabı ne olursa olsun iste. Bahar kabulün GRE'ye, mülakata ve enstitünün burs kararına bağlı; sonuç büyük ihtimalle yurt dışı mektuplarının son günlerinden (15 Aralık – 13 Ocak) önce kesinleşmez. Gerekçesi açık bir yedek başvuru isteğini zayıflatmaz. Zayıflatan şey, planını saklamak ya da gerçek olmayan bir öncelik söylemek olur.",
+    body: () => (
+      <>
+        <h3>Korkun neden kısmen haklı</h3>
+        <ul>
+          <li><b>"Yer yoksa referans" cümlesi hocaya bir çıkış kapısı verir.</b> "Yer yok, mektup yazarım" demek, "sana yer açalım" demekten kolaydır. İki seçenekli bir mail kolay olanın seçilmesine yol açar.</li>
+          <li><b>Mail iki ayrı karar ister.</b> Danışmanlık kararı acil (son gün 22 Kasım), referans kararı acil değil. Aynı mailde ikisi birden olunca acil olanın cevabı gecikebilir.</li>
+          <li><b>Ama referans istemek tek başına olumsuz bir işaret değil.</b> Mezun öğrencisine yurt dışı için mektup yazmak bir hocanın olağan işi. Burada asıl önemli olan, istediğin şeyin gerekçesinin açık olması: bahar kabulün sınav belgesine bağlı, yedek başvuru yapman bu yüzden mantıklı. Hoca sınav sorununu senin mailinden zaten öğrenecek.</li>
+          <li><b>İsteği gösteren şeyler somut olanlardır:</b> onun makalesine bağlanan bir tez fikri, makaleyi gerçekten okumuş olmak, gerekirse işi bırakmaya hazır olmak (taslakta A seçeneği), bu hafta görüşme istemek ve dönem başlamadan hazırlanmayı önermek (bu cümle taslağa eklendi). "Hayalim" gibi büyük sözler bunların yerini tutmaz.</li>
+        </ul>
+
+        <h3>Neden referansı "yer yoksa"ya bırakmamalısın</h3>
+        <p>Sefer "yer var" dese bile bahar kabulün kesinleşmiş olmaz. Kabul için enstitünün GRE'yi sonradan almayı kabul etmesi, mülakat ve enstitü yönetim kurulunun burs kararı da gerekiyor. Yurt dışı mektuplarının ilk son günleri o kesinleşmeden geliyor:</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Tarih</th><th>Ne</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td className="num">22 Kas (Pazar)</td><td>Özyeğin 2026-27 Bahar lisansüstü başvurusu son gün</td><td><Src k="resmi" /></td></tr>
+              <tr><td className="num">Aralık başı</td><td>GRE; resmi sonuç sınavdan 8–10 gün sonra</td><td><Src k="resmi" /></td></tr>
+              <tr><td className="num">15 Ara</td><td>CU Boulder CS doktora: mektuplar dahil tüm belgeler, uzatma yok (oraya başvuracaksan)</td><td><Src k="resmi" /></td></tr>
+              <tr><td className="num">1 Oca · 8 Oca</td><td>UConn CSE doktora · UVA Veri Bilimi doktora (kaç mektup istedikleri pilot raporda ayrıca yazılmadı)</td><td><Src k="resmi" /></td></tr>
+              <tr><td className="num">4–13 Oca</td><td><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link>: CYBERSURE 4 Ocak (iki akademik mektup öneriliyor), CoDaS 5 ve DEAI 11 Ocak (mektup isteğe bağlı), EDISS 12 Ocak (iki akademik mektup), Imaging 12 Ocak (bir mektup), IMLEX 13 Ocak (iki mektup).</td><td><Src k="resmi" /></td></tr>
+              <tr><td className="num">20 Oca</td><td>Özyeğin'de lisansüstü dersleri başlıyor</td><td><Src k="resmi" /></td></tr>
+              <tr><td className="num">?</td><td>Özyeğin bahar kabul ve burs sonucu: ilan sayfası tarih vermiyor; görüşme tarihleri de yazmıyor</td><td><Src k="yok" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="hint">ABD satırları 16 Kasım'da okunan resmi sayfalardan (<Link to="/soru-cevap?s=abd-hoca-maili">ABD'de doktora için hoca maili</Link>), Erasmus Mundus satırı atlastaki çağrı kayıtlarından (hepsi <i>kesin</i>). Kısa listendeki Avrupa programlarından Bochum başvuruda yalnızca iki hocanın kurumsal e-posta adresini istiyor; mektubu gerekirse en erken Ocak'ta istiyor. PoliMi kayıtlarında referans şartı yok.</p>
+        <p>Yani "önce danışmanlık cevabını bekleyip sonra referans isterim" planı, cevap "evet" olsa bile çalışmaz. Yurt dışına Güz 2027 için hiç başvurmayacaksan referansa şimdi gerek yok. Başvuracaksan referansı şimdi istemen gerekiyor.</p>
+
+        <h3>Burslu yer hocanın elinde mi?</h3>
+        <ul>
+          <li><b>Tam olarak değil.</b> Burs yönergesine göre burslu kabulün koşulu akademik başarı. Burslu öğrencileri her program kendisi belirliyor. Son liste Enstitü Müdürü'nün önerisi, Rektör Yardımcısı'nın görüşü ve Enstitü Yönetim Kurulu kararıyla kesinleşiyor. Ayrıca her dönem tezli programa kayıt yaptıranların program bazında en az %15'ine YÖK bursu veriliyor <Src k="resmi" />.</li>
+          <li><b>Bu yüzden "kontenjanınız var mı" yerine "danışmanlığınızda burslu bir öğrenciye yer var mı" diye sor.</b> Hoca bursu tek başına veremez. Ama danışmanlığı kabul etmesi ve programda seni desteklemesi işe yarar. Bunun ne kadar etkili olduğu yazılı bir kural değil.</li>
+          <li><b>Projeye bağlı bir yer var mı?</b> Laboratuvarın ana sayfasında ve "Vacancies" sayfasında projeye bağlı ücretli bir pozisyon ilanı yok; ayrı bir proje sayfası da yok <Src k="resmi" />. TÜBİTAK gibi bir proje bursiyerliği varsa bu ayrı bir yol. Görüşmede sorabilirsin.</li>
+        </ul>
+
+        <h3>Hangi cümleyi kuracaksın? Önce şuna karar ver</h3>
+        <p><b>Sefer sana burslu bir yer verirse yurt dışı planın ne olur?</b> Mailde ve görüşmede söyleyeceğin şey buna bağlı. Danışmanlık maili taslağına bunun için bir "plan cümlesi" eklendi.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Planın</th><th>İlk mailde</th><th>Görüşmede referans</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>1. Burada başlarsam yurt dışından vazgeçerim</td>
+                <td>Plan cümlesini sil.</td>
+                <td>"Bahar kabulüm GRE'ye bağlı olduğu için yedek olarak yurt dışına da başvuracağım" de ve referansı iste. Özyeğin kesinleşirse yurt dışı başvurularını bırakırsın.</td>
+              </tr>
+              <tr>
+                <td>2. YL'yi burada bitirip doktorayı yurt dışında yaparım</td>
+                <td>Cümle 2.</td>
+                <td>1'deki gibi yedek olarak iste. Doktora başvurusunda yine ondan mektup isteyeceğini de söyle. Dikkat: bu plan Güz 2027 ABD doktora başvurusuyla çelişir, çünkü Şubat'ta başlayıp Eylül'de ayrılmış olursun.</td>
+              </tr>
+              <tr>
+                <td>3. Güz 2027'de yurt dışına gitmek de gerçek bir seçenek</td>
+                <td>Cümle 3.</td>
+                <td>Açıkça iste. Hoca bunu bilerek karar versin. Tezli YL bursu 4 dönem için verilir <Src k="resmi" />; Eylül'de ayrılırsan yalnızca bir dönem okumuş olursun. O sırada hoca sana bir konu ve AP görevi vermiş olur.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><b>Söylediğin öncelik gerçek önceliğin olsun.</b> Mektubu o yazacağı için hangi okullara başvurduğunu zaten görecek. Almanya ana hedefinse "önceliğim burası" deme.</li>
+          <li><b>Bir dönem okuyup ayrılmanın maddi sonucu:</b> burs yönergesinde, programdan ayrılan öğrencinin aldığı bursu geri ödemesine dair bir madde yok. Kayıt dondurursan nakit burs kesiliyor, ücret muafiyeti kalıyor <Src k="resmi" />. Kayıtta ayrı bir burs taahhütnamesi imzalatılıp imzalatılmadığına bakılmadı <Src k="yok" />.</li>
+          <li><b>Referansı 2 Kasım taslağıyla zaten istediysen</b> (<Link to="/soru-cevap?s=referans-mektubu">Referans mektubu nasıl istenir?</Link>) ve kabul ettiyse danışmanlık mailinde referanstan söz etme. Görüşmede program listesini ver, yeter.</li>
+        </ul>
+
+        <h3>Sıra</h3>
+        <ol>
+          <li><b>Bugün veya yarın:</b> danışmanlık maili (aşağıda, güncellendi) ve enstitü maili, aynı gün. Danışmanlık mailinde referanstan söz etme.</li>
+          <li><b>Görüşmede:</b> önce danışmanlık ve burslu yer. Sonra planını anlat, sonra referansı iste. Referansı "yer yoksa" diye değil, "her durumda" ya da "yedek için" diye iste.</li>
+          <li><b>Görüşmeden sonraki gün:</b> referans maili, program ve son tarih tablosuyla birlikte (aşağıda). Hocaya en az üç hafta süre bırakmaya çalış.</li>
+          <li><b>Görüşme olmazsa:</b> Perşembe'ye kadar cevap gelmezse ofisine git ya da ara. Yine de görüşemezsen referans mailini en geç 25 Kasım'da gönder. CU Boulder'a başvuracaksan 15 Aralık'a üç hafta kalır.</li>
+        </ol>
+        <p className="callout">
+          <b>Görüşmede söyleyebileceğin cümle (plan 1 ve 2 için):</b> "Hocam, burada sizinle çalışmayı gerçekten istiyorum. Ama bahar kabulüm GRE'ye bağlı ve sonuç Ocak'tan önce kesinleşmeyebilir. Bu yüzden Güz 2027 için yurt dışına da yedek olarak başvuracağım. Bunlar için sizden referans rica edebilir miyim?"<br />
+          <b>Plan 3 için:</b> "Güz 2027 için yurt dışında da başvurular yapıyorum, burada sizinle başlamayı da çok istiyorum. Bu ikisini nasıl bağdaştırabileceğimi size danışmak istedim. Hangisi olursa olsun, başvurularım için sizden referans rica edebilir miyim?"
+        </p>
+
+        <h3>Taslak 1: danışmanlık maili (güncellendi)</h3>
+        <p>Üç değişiklik var: 1. rica artık burslu yeri soruyor, bir plan cümlesi eklendi (1'de sil, 2 veya 3'te seç), ve "dönem başlamadan hazırlanırım" cümlesi eklendi. Ayrıntılar: <Link to="/soru-cevap?s=sefer-danismanlik-maili">Emre Sefer'e danışmanlık maili</Link>.</p>
+        <pre className="qa-mail">{MAIL_SEFER_YL}</pre>
+
+        <h3>Taslak 2: referans maili (görüşmeden ya da cevabından sonra)</h3>
+        <p>Ek: program ve son tarih tablosu, katkı özeti (<code>profil/referans/Muzaffer_Canan_capstone_katki_ozeti.pdf</code>). Mektubun zorunlu olduğu ilk son tarih, başvuracağın yerlere göre 15 Aralık (CU Boulder) ya da 12 Ocak (EDISS, Imaging) olacak. UConn (1 Ocak) ve UVA (8 Ocak) da listendeyse onların mektup şartına bak.</p>
+        <pre className="qa-mail">{MAIL_SEFER_REF}</pre>
+      </>
+    ),
+    unverified: [
+      "Özyeğin 2026-27 Bahar lisansüstü kabul ve burs sonuçlarının açıklanma tarihi: FBE ilan sayfası görüşme ve sonuç tarihi vermiyor; akademik takvimde lisansüstü sonuç tarihi olup olmadığına bu soru için yeniden bakılmadı.",
+      "Emre Sefer'in projeye bağlı (ör. TÜBİTAK) bursiyer yeri olup olmadığı: laboratuvar sitesinde ilan yok; Özyeğin'in proje veritabanına ve TÜBİTAK kayıtlarına bakılmadı.",
+      "Danışman desteğinin burslu kabul kararına pratikte ne kadar etki ettiği: yönerge kararı programa ve enstitüye veriyor, hocanın rolünü yazmıyor.",
+      "Bir dönem burs alıp ayrılan öğrencinin geri ödeme yükümlülüğü: burs yönergesinde madde yok; kayıtta ayrı bir taahhütname veya sözleşme imzalatılıp imzalatılmadığı bilinmiyor.",
+      "UConn CSE ve UVA Veri Bilimi doktora başvurularında kaç referans mektubu istendiği: 16 Kasım'daki pilot raporda son gün ve not kuralları okundu, mektup sayısı ayrıca yazılmadı.",
+      "Hocanın yedek başvuruyu nasıl karşılayacağı, \"en az üç hafta süre\" ve mailin nasıl kurulacağına dair öneriler genel başvuru pratiğidir, resmi bir kaynağa dayanmaz.",
+    ],
+    sources: [
+      { label: "Özyeğin Lisansüstü Burs Yönergesi (.docx): burslu kabul, YÖK bursu, burs süreleri, kesilme tablosu", url: "https://fbe.ozyegin.edu.tr/sites/default/files/upload/FenBilimleriEnstitusu/ek-2-lisansustu_burs_yonergesi.docx" },
+      { label: "Özyeğin FBE: Burs Olanakları 2026-27", url: "https://fbe.ozyegin.edu.tr/tr/maddi-destek" },
+      { label: "Özyeğin: 2026-27 akademik takvim (PDF, v5)", url: "https://studentservices.ozyegin.edu.tr/sites/default/files/upload/OgrenciHizmetleri/2026-2027_akademik_takvim_tr_v5.pdf" },
+      { label: "MLFinBio Lab: ana sayfa", url: "https://ozu-mlfinbio-lab.github.io/" },
+      { label: "MLFinBio Lab: Vacancies", url: "https://ozu-mlfinbio-lab.github.io/vacancies.html" },
+      { label: "CU Boulder CS: How to apply (PhD)", url: "https://www.colorado.edu/cs/admissions/graduate-admissions/how-apply/how-applyphd" },
+      { label: "UConn CSE: PhD admissions", url: "https://computing.engineering.uconn.edu/graduate-studies/ph-d-program/ph-d-admissions/" },
+      { label: "UVA School of Data Science: PhD deadlines", url: "https://datascience.virginia.edu/degrees/phd/deadlines" },
     ],
   },
 ];

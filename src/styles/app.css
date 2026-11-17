@@ -613,9 +613,10 @@ details[open] > summary .todo-chev{transform:rotate(45deg)}
 }
 .qa-label{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .qa-body{display:grid;gap:12px;min-width:0}
-.qa-body > p,.qa-body > ul{margin:0;max-width:84ch;line-height:1.6;color:var(--ink-2);font-size:.94rem}
-.qa-body > ul{padding-left:20px;display:grid;gap:7px}
-.qa-body > ul li::marker{color:var(--muted)}
+.qa-body > p,.qa-body > ul,.qa-body > ol{margin:0;max-width:84ch;line-height:1.6;color:var(--ink-2);font-size:.94rem}
+.qa-body > ul,.qa-body > ol{padding-left:20px;display:grid;gap:7px}
+.qa-body > ul li::marker,.qa-body > ol li::marker{color:var(--muted)}
+.qa-body code{overflow-wrap:anywhere}
 .qa-body h3{margin-top:8px}
 .qa-body .callout{margin:0;line-height:1.55}
 .qa-mail{margin:0;padding:12px 14px;max-width:84ch;background:var(--sunk);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:.88rem;line-height:1.6;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
