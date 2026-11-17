@@ -14,6 +14,9 @@
 // 31 Aug 2022 consolidated graduate regulation (arts. 18/4 and 47) and the 2017 Official Gazette text,
 // the special-student page, the 2026-27 graduate fee page, the 2026-27 calendar PDF (multi-column,
 // read via text extraction) and ETS's fee and score-timing pages. The 28 Jan 2025 regulation PDF 404'd.
+// The Sefer email answer read in full: his department profile, the MLFinBio lab's home, people and
+// vacancies pages, the arXiv abstract of 2602.18572 (Dubai sub-city price index), the FBE scholarship
+// page and the graduate scholarship regulation (.docx); his recent papers listed via OpenAlex.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
 import { P, U } from "./links";
@@ -36,6 +39,32 @@ Son başvuru tarihi yaklaştığı için kısa bir dönüş yapabilirseniz çok 
 
 Saygılarımla,
 [Ad Soyad]`;
+
+const MAIL_SEFER_YL = `Konu: Bahar 2027'de danışmanlığınızda tezli yüksek lisans
+
+Merhaba Emre Hocam,
+
+Umarım iyisinizdir. 2026-27 Bahar döneminde Özyeğin'de tezli yüksek lisansa başlamak ve tezimi sizin danışmanlığınızda yapmak istiyorum. [Yapay Zekâ / Bilgisayar Mühendisliği] programını düşünüyorum; hangisinin daha uygun olacağını size danışmak isterim.
+
+CS 440 ve bitirme projesi, finansta makine öğrenmesini en çok çalışmak istediğim alan yaptı. Projede haber başlıklarından duygu sinyali üreten kısım bendeydi. Dubai'de bölge bazlı konut fiyat endeksi üzerine yazdığınız makalede (arXiv, Şubat 2026) kısa ufuklarda fiyat geçmişinin tek başına yettiğini, haber duygusunun ise 14 haftadan uzun ufuklarda belirleyici olduğunu okudum. Biz projede duyguyu yalnızca dört modelin etiketlerinden çıkan günlük bir skor olarak kullanmıştık. Tezde haberleri sizin makalenizdeki gibi semantik gömmelerle de temsil edip bunun emtia ve hisse tahmininde hangi ufuklarda işe yaradığını, projedeki gibi sızıntısız testlerle (walk-forward, purged k-fold) ölçmek isterim. Konuyu sizin projelerinize göre değiştirmeye de açığım.
+
+Temmuz'da mezun oldum; Mart'tan beri yazılım mühendisi olarak çalışıyorum (Python, FastAPI, Kubernetes). [A: Tam zamanlı tezli öğrenci olmak için işimden ayrılmaya hazırım. / B: Şu an tam zamanlı çalışıyorum; tam zamanlı öğrencilik ve burs koşullarının işimle nasıl bağdaşacağını sizinle konuşmak isterim.]
+
+Başvuruda tek eksiğim sınav belgesi: ALES veya GRE sonucum henüz yok. Aralık'ın ilk haftasında GRE'ye gireceğim; resmi sonuç sınavdan 8–10 gün sonra çıkıyor. Son başvuru günü 22 Kasım. Belgeyi sonradan sunup sunamayacağımı enstitüye sordum[; aldığım cevap: ...].
+
+Sizden üç ricam var:
+
+1. Bu bahar yeni bir yüksek lisans öğrencisi almayı düşünüyor musunuz, beni öğrenciniz olarak kabul eder misiniz?
+2. Uygunsanız bu hafta 15–20 dakikalık kısa bir görüşme (kampüste ya da online).
+3. Sınav belgesi konusunda bildiğiniz bir yol varsa beni yönlendirmeniz.
+
+Ekte CV'm ve projedeki katkılarımı özetleyen bir sayfalık not var. Laboratuvar sayfanızda iki referans mektubu istendiğini gördüm; gerekirse [hoca adı] ve [hoca adı] hocalarımdan rica edebilirim.
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+[Ad Soyad]
+[Telefon]`;
 
 /**
  * How a row was checked: official page read in full, search excerpt or page summarizer, computed by me,
@@ -495,6 +524,77 @@ export const QA_2026_11_17: QaEntry[] = [
       { label: "ÖSYM: 2026 Yılı Sınav Takvimi (2026-ALES/3)", url: "https://www.osym.gov.tr/TR,33447/2026.html" },
       { label: "ETS: GRE General Test ücretleri (1 Ağustos 2026'dan itibaren)", url: "https://www.ets.org/gre/test-takers/general-test/register/fees.html" },
       { label: "ETS: GRE sonuçları ne zaman açıklanır", url: "https://www.ets.org/gre/test-takers/general-test/scores/get-scores.html" },
+    ],
+  },
+  {
+    id: "sefer-danismanlik-maili",
+    title: "Emre Sefer'e danışmanlık maili",
+    q: "Emre Sefer ile yüksek lisansta çalışmak istediğimi gösteren bir mail nasıl hazırlayabilirim?",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-17",
+    checked: "2026-11-17",
+    short:
+      "Kısa ve somut yaz: ne istediğin (Bahar 2027'de onun danışmanlığında tezli YL), neden o (CS 440, bitirme projesi ve onun bir makalesine bağlanan bir tez fikri), durumun (işin ve eksik GRE; son gün 22 Kasım) ve net bir rica (öğrenci alıyor mu, bu hafta 15 dakikalık görüşme). Laboratuvarının sitesi YL başvurularını CV ile doğrudan ona e-postayla ve iki referans mektubuyla kabul ettiğini yazıyor. Göndermeden önce iki şeye karar ver: tam zamanlı öğrenci olmak için işi bırakacak mısın, ve ABD doktora planını ona nasıl anlatacaksın.",
+    body: () => (
+      <>
+        <h3>Hoca ve laboratuvar hakkında bilinenler</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Konu</th><th>Ne yazıyor</th><th>Kaynak</th></tr></thead>
+            <tbody>
+              <tr><td>Unvan, bölüm</td><td>Doçent, Yapay Zekâ ve Veri Mühendisliği. Profilde "AI, Financial Networks, Data Eng." yazıyor. E-posta emre.sefer@ozyegin.edu.tr, ofis telefonu 0216 564 90 21.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Öğrenci kabulü</td><td>Laboratuvar (MLFinBio) sitesi: iyi programlama becerisi ve sağlam matematik altyapısı olan adaylardan YL ve doktora başvurusu kabul ediliyor; ML, derin öğrenme veya finans dersi almış olmak "çok faydalı". Başvuru: CV'yi ona e-postayla gönder, iki referansın mektuplarını doğrudan ona e-postalasın.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Grup</td><td>Sayfada 3 doktora ve 13 YL öğrencisi listeleniyor; çoğu finansta makine öğrenmesi, zaman serisi ve graf modelleri üzerine. Site "yapım aşamasında" diyor, liste güncel olmayabilir. Son YL tez savunması 19 Aralık 2025.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Sana yakın eski tezler</td><td>"Finsentiment" (2022, transfer öğrenmeyle finansal duygu ve risk tahmini) ve Vision Transformer ile varlık fiyatı/yön tahmini (2023). Tez fikrin bunları tekrar etmemeli; senin farkın ufuk, emtia ve sızıntısız değerlendirme.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Son yayınlar (seçme)</td><td>Dubai'de bölge bazlı haftalık konut fiyat endeksi tahmini: uydu radarı ve haber duygusu (arXiv 2602.18572, Şubat 2026). Derin zaman serisi modelleriyle pairs trading (2025). Şirket kârı tahmini (2026). LLM ile finansal tablo hilesi tespiti (2025). SIGIR 2026'da LLM reranker makalesi.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>Bağlantılı makalenin bulgusu</td><td>Özete göre 10 haftaya kadar fiyat geçmişi tek başına çok kipli modeller kadar iyi; 14 haftadan sonra haber duygusu ve uydu verisi belirleyici oluyor; 26–34 haftada ortalama mutlak hata 4,48'den 2,93'e iniyor. Haber duygusu sözcük tonu ve semantik gömmelerle birlikte ölçülmüş.</td><td><Src k="resmi" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Göndermeden önce karar ver</h3>
+        <ul>
+          <li><b>İş mi, tam zamanlı öğrencilik mi?</b> Ücret muafiyeti ve burs paketi (tezli YL'de A/B/C kademesinde 45.000 / 36.000 / 27.000 TL nakit burs, 12 ay boyunca; sayfa ödeme sıklığını açıkça yazmıyor) "tam-zamanlı kabul edilen" öğrenciler için. Burs yönergesi başka bir işte çalışmayı açıkça yasaklamıyor, ama burs Akademik Pratik (AP) dersine, yani asistanlık işine bağlı. AP'den iki kez kalan hem ücret muafiyetini hem burs paketini kaybediyor. Not ortalaması iki dönem üst üste 2,8'in altında kalırsa nakit burs ve yan haklar kesiliyor, ücret muafiyeti kalıyor <Src k="resmi" />. Tam zamanlı bir işle bunlar zor. Hoca bunu ilk görüşmede soracaktır; taslakta iki seçenek var (A / B), birini sil.</li>
+          <li><b>ABD doktora planı.</b> Şubat'ta YL'ye başlayıp Fall 2027'de ABD'ye gitmeyi düşünüyorsan bunu ona görüşmede açıkça söyle. ABD başvurularında referans mektubunu da büyük ihtimalle o yazacak; bunu sonradan öğrenmesi güveni zedeler. Bu mailde anmak zorunda değilsin.</li>
+          <li><b>Program.</b> <P k="ozu/yapay-zeka">Yapay Zekâ</P> tezli YL'de mezuniyet için tez konusunda İngilizce bir yayın gerekiyor (atlastaki program kaydına göre). <P k="ozu/bilgisayar-bilimi">Bilgisayar Mühendisliği</P> da bahar listesinde. Hangisinde danışmanlık yapacağını ona sor.</li>
+        </ul>
+
+        <h3>Mailde ne olsun, ne olmasın</h3>
+        <ul>
+          <li><b>Kısa olsun.</b> Seni ve projeyi biliyor; projeyi uzun uzun anlatma. Ayrıntıyı ekteki bir sayfalık katkı özetine bırak (<code>profil/referans/Muzaffer_Canan_capstone_katki_ozeti.pdf</code>).</li>
+          <li><b>Onun işine bir bağ kur.</b> Taslakta Dubai makalesi seçildi, çünkü senin haber duygusu işinin bir sonraki adımına doğrudan bağlanıyor. Makalenin en azından özetini oku; okumadığın makaleyi anma.</li>
+          <li><b>Tez fikrini öneri olarak yaz, karar olarak değil.</b> Hocalar çoğu zaman öğrenciyi kendi projelerine koyar. "Değiştirmeye açığım" cümlesi bunun için.</li>
+          <li><b>Eksiğini kendin söyle.</b> ALES/GRE eksiğini, tarihleriyle birlikte. Not ortalamasını ilk mailde anma; derslerindeki notunu zaten biliyor (CS 333 B-, CS 440 B, CS 401 B, CS 402 B+).</li>
+          <li><b>Tek bir net rica.</b> "Öğrenci alıyor musunuz" ve "bu hafta kısa bir görüşme". Hocadan enstitüye baskı yapmasını isteme; "bildiğiniz bir yol varsa" yeterli.</li>
+        </ul>
+
+        <h3>Zamanlama</h3>
+        <ul>
+          <li>Enstitüye yazacağın maille (<Link to="/soru-cevap?s=ozu-sinavsiz-bahar">ALES/GRE yokken Özyeğin bahar başvurusu</Link>) aynı gün gönder. Enstitüden cevap geldiyse taslaktaki köşeli paranteze yaz.</li>
+          <li>Son gün 22 Kasım Pazar. Perşembe'ye kadar cevap gelmezse ofis saatinde kapısını çal ya da ofisini ara.</li>
+          <li>Referans mektubu ricası henüz gitmediyse (<Link to="/soru-cevap?s=referans-mektubu">Referans mektubu nasıl istenir?</Link>) iki ricayı aynı maile koyma. Önce bu mail; yurt dışı referansını görüşmede konuş.</li>
+        </ul>
+
+        <h3>E-posta taslağı</h3>
+        <p>Köşeli parantezleri doldur. Ek: CV ve katkı özeti (PDF). Laboratuvar sayfası iki referans istediği için son paragrafta iki hoca adı yaz; <Link to="/soru-cevap?s=ikinci-referans-hoca">Emre Sefer dışında kimden referans?</Link> cevabındaki adaylardan seçebilirsin.</p>
+        <pre className="qa-mail">{MAIL_SEFER_YL}</pre>
+      </>
+    ),
+    unverified: [
+      "Emre Sefer'in Bahar 2027 için yeni YL öğrencisi alıp almadığı: laboratuvar sitesi genel olarak başvuru kabul ettiğini yazıyor ama site \"yapım aşamasında\"; dönemlik kontenjan veya öğrenci sınırı yayımlanmıyor.",
+      "\"Tam zamanlı\" öğrenciliğin başka bir işte tam zamanlı çalışmayla bağdaşıp bağdaşmadığı: burs sayfası ve burs yönergesi tanım vermiyor, çalışmayı açıkça yasaklamıyor.",
+      "Emre Sefer'in Bilgisayar Mühendisliği tezli YL'de de danışman olup olamayacağı: profili Yapay Zekâ ve Veri Mühendisliği bölümünde; bu bölümün dışındaki programlara bakılmadı.",
+      "Laboratuvarın \"iki referans mektubu\" şartının eski öğrencisi için de geçerli olup olmadığı: sayfa genel bir talimat veriyor.",
+    ],
+    sources: [
+      { label: "Özyeğin Yapay Zekâ ve Veri Mühendisliği: Emre Sefer profili", url: "https://ai.ozyegin.edu.tr/en/emresefer-0" },
+      { label: "MLFinBio Lab: Vacancies (başvuru talimatı)", url: "https://ozu-mlfinbio-lab.github.io/vacancies.html" },
+      { label: "MLFinBio Lab: People (öğrenciler ve eski tezler)", url: "https://ozu-mlfinbio-lab.github.io/people.html" },
+      { label: "MLFinBio Lab: ana sayfa (tez savunması haberleri)", url: "https://ozu-mlfinbio-lab.github.io/" },
+      { label: "arXiv 2602.18572: Sub-City Real Estate Price Index Forecasting at Weekly Horizons Using Satellite Radar and News Sentiment", url: "https://arxiv.org/abs/2602.18572" },
+      { label: "OpenAlex: Emre Sefer'in yayınları (A5005523015)", url: "https://openalex.org/A5005523015" },
+      { label: "Özyeğin FBE: Burs Olanakları 2026-27", url: "https://fbe.ozyegin.edu.tr/tr/maddi-destek" },
+      { label: "Özyeğin Lisansüstü Burs Yönergesi (.docx)", url: "https://fbe.ozyegin.edu.tr/sites/default/files/upload/FenBilimleriEnstitusu/ek-2-lisansustu_burs_yonergesi.docx" },
     ],
   },
 ];

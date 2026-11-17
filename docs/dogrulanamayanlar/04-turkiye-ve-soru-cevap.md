@@ -359,3 +359,22 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
 - [ ] **Özyeğin bahar 2026-27 sözlü görüşme tarihleri**
   - Neden: FBE sayfasında yayımlanmamış.
   - Nereden: FBE duyuruları veya e-posta cevabı.
+
+## Parça 4: Emre Sefer'e danışmanlık maili (`sefer-danismanlik-maili`, 17 Kasım 2026)
+
+- [ ] **Emre Sefer Bahar 2027 için yeni YL öğrencisi alıyor mu**
+  - Neden: MLFinBio laboratuvar sitesi (Vacancies) yalnızca genel olarak YL/doktora başvurusu kabul ettiğini yazıyor; site "still under development" diyor, dönemlik kontenjan yayımlanmıyor.
+  - Şu an: Soru-Cevap `sefer-danismanlik-maili` → "Hoca ve laboratuvar hakkında bilinenler" tablosu.
+  - Nereden: hocanın e-posta cevabı.
+- [ ] **Özyeğin'de "tam zamanlı" tezli YL öğrencisi başka bir işte tam zamanlı çalışabilir mi**
+  - Neden: FBE Burs Olanakları sayfası burs paketini "tam-zamanlı kabul edilen" öğrencilere veriyor; Lisansüstü Burs Yönergesi (.docx) tam zamanlılığı tanımlamıyor, çalışmayı açıkça yasaklamıyor. Burs, Akademik Pratik (AP) dersine bağlı.
+  - Şu an: Soru-Cevap `sefer-danismanlik-maili` → "Göndermeden önce karar ver", 1. madde.
+  - Nereden: `fbe@ozyegin.edu.tr` veya hocanın kendisi.
+- [ ] **Emre Sefer Bilgisayar Mühendisliği tezli YL'de de danışman olabilir mi**
+  - Neden: Profili Yapay Zekâ ve Veri Mühendisliği bölümünde (`ai.ozyegin.edu.tr/en/emresefer-0`); Bilgisayar Mühendisliği akademik kadro listesine bakılmadı. `data/professors/tr/ozu.json` bölümünü "Yapay Zekâ ve Veri Mühendisliği · Bilgisayar Mühendisliği" diye yazıyor.
+  - Şu an: Soru-Cevap `sefer-danismanlik-maili` → "Göndermeden önce karar ver", 3. madde.
+  - Nereden: `cs.ozyegin.edu.tr` akademik kadro sayfası veya hocanın cevabı.
+- [ ] **Laboratuvarın "iki referans mektubu" şartı eski öğrencisi için de geçerli mi**
+  - Neden: Vacancies sayfası genel bir talimat veriyor.
+  - Şu an: Soru-Cevap `sefer-danismanlik-maili` → taslağın son paragrafı.
+  - Nereden: hocanın cevabı.

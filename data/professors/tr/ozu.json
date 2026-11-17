@@ -40,8 +40,8 @@
       "mailHook": "Senin bitirme projeni doğrudan yöneten hocan olduğu için yeni tez/referans veya yurt dışı öneri mektubu koordinasyonunda ViT+FinBERT ETF mimarisinin devamını ya da SIGIR 2026 LLM reranker hattıyla birleşen finansal RAG deneylerini masaya koyabilirsin.",
       "supervisionNote": "Yapay Zekâ Tezli MS ve Veri Bilimi öğrencilerine doğrudan danışmanlık veriyor.",
       "links": [
-        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/emre-sefer" },
-        { "label": "Bölüm sayfası", "url": "https://ai.ozyegin.edu.tr/en/akademik-kadro/emre-sefer" }
+        { "label": "Özyeğin profili", "url": "https://ai.ozyegin.edu.tr/en/emresefer-0" },
+        { "label": "Laboratuvar sitesi (MLFinBio)", "url": "https://ozu-mlfinbio-lab.github.io/" }
       ],
       "sources": [
         { "label": "OpenAlex (A5005523015)", "url": "https://openalex.org/A5005523015" },
@@ -49,7 +49,7 @@
       ],
       "status": "kesin",
       "unverified": [],
-      "verifiedAt": "2026-11-14"
+      "verifiedAt": "2026-11-17"
     },
     {
       "id": "olcay-taner-yildiz",
@@ -130,7 +130,7 @@
       "mailHook": "Madlen stajında kurduğun çok ajanlı LLM orkestrasyonunu ve durum makinelerini, hocanın insan-ajan müzakerelerinde LLM argümantasyonu ile TU Delft / ANAC çok ajanlı sistemler hattına bağlamak güçlü bir giriş sağlar.",
       "supervisionNote": "Yapay Zekâ ve Veri Mühendisliği bölüm başkanı; aktif tezli MS/PhD öğrencisi alıyor.",
       "links": [
-        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/reyhan-aydogan" },
+        { "label": "Özyeğin profili", "url": "https://ai.ozyegin.edu.tr/en/reyhanaydogan" },
         { "label": "Kişisel sayfa", "url": "https://faculty.ozyegin.edu.tr/reyhanaydogan/" }
       ],
       "sources": [
@@ -171,7 +171,7 @@
       ],
       "mailHook": "Çoklu LLM orkestrasyonu ve durum makinesi (orchestration) deneyimini, hocanın 2025–2026 IEEE RA-L/RO-MAN sembolik & ontoloji-temelli LLM planlama çalışmalarına uyarlamak için mükemmel bir zemin sunuyor.",
       "links": [
-        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/erhan-oztop" }
+        { "label": "Özyeğin profili", "url": "https://ai.ozyegin.edu.tr/en/erhanoztop-0" }
       ],
       "sources": [
         { "label": "OpenAlex (A5018729334)", "url": "https://openalex.org/A5018729334" }
@@ -211,7 +211,7 @@
       ],
       "mailHook": "Hem ViT/ConvMixer tabanlı görüntü-sinyal mimarileri deneyimin hem de Eurtifact'teki Kubernetes mikroservis üretim geçmişin, hocanın 2026 3B görü ve LLM destekli yazılım mühendisliği hatlarıyla çift taraflı örtüşüyor.",
       "links": [
-        { "label": "Özyeğin profili", "url": "https://www.ozyegin.edu.tr/en/m-furkan-kirac" }
+        { "label": "Özyeğin profili", "url": "https://ai.ozyegin.edu.tr/en/furkankirac-1" }
       ],
       "sources": [
         { "label": "OpenAlex (A5082001362)", "url": "https://openalex.org/A5082001362" },
