@@ -401,3 +401,26 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: 16 Kasım'daki ABD pilot raporunda (`profil/abd-pilot/rapor.md`) son gün ve not kuralları okundu, mektup sayısı ayrıca yazılmadı.
   - Şu an: Soru-Cevap `sefer-burs-ve-referans` → tarih tablosu, "1 Oca · 8 Oca" satırı.
   - Nereden: iki okulun başvuru sayfaları (kaynak listesinde).
+
+## Parça 6: Referans kimden alınır (`referans-kimden`, 18 Kasım 2026)
+
+- [ ] **Oxford'un kişisel referans (aile, arkadaş, komşu) yasağı**
+  - Neden: `ox.ac.uk` referee sayfası 403 verdi; kural yalnızca arama özetinden.
+  - Şu an: Soru-Cevap `referans-kimden` → "Beş seçenek" tablosu, 3. satır (özet etiketiyle).
+  - Nereden: uygulama içi tarayıcıda `https://www.ox.ac.uk/admissions/graduate/application-guide/references/registering-referees`.
+- [ ] **Türk okullarında iki referansın kimden olacağı (ODTÜ, Boğaziçi, Bilkent, Koç, TOBB ETÜ, Hacettepe)**
+  - Neden: Atlas kayıtları yalnızca sayıyı yazıyor (2 referans); referansın akademik mi olması gerektiği bu soru için ilan sayfalarından yeniden okunmadı.
+  - Şu an: Soru-Cevap `referans-kimden` → "Atlastaki programlar kimden istiyor?", "Tür belirtilmemiş" satırı.
+  - Nereden: her enstitünün başvuru belgeleri sayfası (kaynaklar `referans-mektubu` cevabında).
+- [ ] **Program satırlarının (Sabancı, İTÜ, Saarland, Bochum, Konstanz, EDISS, MIR, SMACCs, EMECS, NeuroData, DEAI, Avicenna, Heinrich Böll) bugünkü geçerliliği**
+  - Neden: Kayıtlardan alındı; resmi sayfalar 18 Kasım'da yeniden açılmadı.
+  - Şu an: aynı tablo, "kayıt" etiketli satırlar.
+  - Nereden: kayıtlardaki kaynak bağlantıları.
+- [ ] **Heinrich Böll "toplumsal katılım referansı"nı kimin yazabileceği**
+  - Neden: Kayıtta yalnızca "akademik referans ve toplumsal katılım referansı" yazıyor; kimin yazabileceği okunmadı.
+  - Şu an: Soru-Cevap `referans-kimden` → "Beş seçenek" 3. satır ve program tablosu.
+  - Nereden: Heinrich Böll Info A1-1a Studienstipendium PDF'i.
+- [ ] **"Yazılı olmayan kurallar" bölümü**
+  - Neden: Genel başvuru pratiği; komisyonların mektubu nasıl tarttığına dair resmi kaynak yok.
+  - Şu an: Soru-Cevap `referans-kimden` → "Yazılı olmayan kurallar".
+  - Nereden: doğrulanamaz; bilerek böyle işaretlendi.

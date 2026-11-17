@@ -340,7 +340,7 @@ export const QA_2026_11_02: QaEntry[] = [
           <li><b>Hocanın bildiği şeyleri yazsın:</b> analitik düşünme, bağımsız çalışma, iletişim, yüksek lisans ve araştırma potansiyeli. Hocanın göremediği bir şeyi (örneğin işteki performansını) yazmasını bekleme.</li>
           <li><b>GNO'yu hoca açıklamak zorunda değil.</b> Ama notların göstermediği güçlü yönün mektupta varsa ve gerçekse (ör. sonraki yarıyıllarda yükselişin, projedeki üstün çalışman), hocaya bunu hatırlat.</li>
           <li><b>Dil:</b> programların çoğu İngilizce; mektubu İngilizce iste. Türk okullarının Türkçe mektubu kabul edip etmediği kayıtlarda yok.</li>
-          <li><b>Hoca "taslağı sen hazırla" derse</b> gerçeğe bağlı kal ve hocanın düzeltmesine açık yaz; hoca kendi cümleleriyle düzeltip imzalamalı. Kendin istemeden taslak yazma.</li>
+          <li><b>Hoca "taslağı sen hazırla" derse</b> gerçeğe bağlı kal ve hocanın düzeltmesine açık yaz; hoca kendi cümleleriyle düzeltip imzalamalı. Kendin istemeden taslak yazma. ABD'de bazı okullar (ör. Stanford) adayın taslak yazmasını hoca istese bile ihlal sayıyor; oraya gidecek mektuplar için taslak değil, madde madde not ver (<Link to="/soru-cevap?s=referans-kimden">Referans kimden alınır?</Link>).</li>
           <li><b>Portalda "mektubu görmek istiyor musun?" sorusu çıkarsa</b> görmeyeceğini seç. Bu, hocanın çekinmeden yazmasını sağlar ve okul mektubu daha güvenilir sayar.</li>
         </ul>
 
