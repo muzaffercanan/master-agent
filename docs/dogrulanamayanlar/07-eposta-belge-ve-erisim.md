@@ -33,6 +33,19 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: PDF'in metni ve gömülü görselleri okundu; sayfalar görüntüye çevrilemedi. "Kredi" sütunu ECTS demiyor (toplam 240). Yalnızca okul logosu görseli var; vektör imza/mühür olup olmadığı bilinmiyor.
   - Şu an: Soru-Cevap `karlsruhe-belge-gecerlilik` kullanıcıya dosyaya bakmasını ve Özyeğin'den İngilizce/ECTS'li/imzalı sürüm istemesini öneriyor.
   - Nereden: Özyeğin Öğrenci İşleri; İngilizce transkript ve Diploma Supplement.
+  - **18 Kasım 2026 (imza/mühür kısmı çözüldü):** İki transkriptin (Türkçe 14.09.2026, İngilizce 02.11.2026) bütün sayfaları görüntüye çevrilip bakıldı: hiçbir sayfada ıslak imza, mühür veya dijital imza alanı yok; tek görsel okul logosu. Alt bilgide "imza ve mühür ile geçerlidir" yazıyor, yani bu PDF'ler onaysız kopya. ECTS kısmı açık: "Credits" sütunu yine ECTS demiyor.
+- [ ] **Bir okulun imzasız/mühürsüz transkript PDF'ini başvuruda kabul edip etmediği**
+  - Neden: KIT, Padova gibi okullar başvuruda sade kopya istiyor ama "sade kopya" ile imzasız elektronik çıktının aynı şey sayılıp sayılmadığını yazmıyor. uni-assist Türkiye sayfası transkriptin "tercihen e-Devlet'ten" olmasını istiyor; Özyeğin transkriptinin e-Devlet'te barkodlu verilip verilmediğine bakılmadı.
+  - Şu an: Soru-Cevap yok; 18 Kasım belge incelemesi sohbette.
+  - Nereden: Özyeğin Öğrenci İşleri (imzalı-mühürlü asıl veya e-Devlet barkodlu transkript), e-Devlet "Mezun Belgesi / Transkript" hizmetleri.
+- [ ] **MEB e-Devlet "mezuniyet belgesi" uni-assist'in istediği "Lise Diploması" yerine geçer mi?**
+  - Neden: uni-assist Türkiye sayfası "Lise Diploması" yazıyor; elimizdeki belge diplomanın kendisi değil, MEB'in barkodlu mezuniyet belgesi (diploma puanı 97,56). uni-assist yalnızca bir okul türü için "E-Okul PDF yeterli" diyor.
+  - Şu an: `checklist.json` → `de-lise`.
+  - Nereden: uni-assist iletişim formu veya My assist yükleme sonrası eksik belge bildirimi.
+- [ ] **Almanya öğrenci vizesi için pasaportun kalan geçerlilik süresi (Türkiye temsilcilikleri)**
+  - Neden: Türkiye temsilciliğinin eski Merkblatt'ı "en az 1 yıl" diyordu; yeni Merkblatt'ta ve `tuerkei.diplo.de` öğrenci sayfasında kural yazmıyor (başvuru `digital.diplo.de/studium` üzerinden). Kullanıcının pasaportu 01.08.2027'de bitiyor, yani hangi kural olursa olsun 2027 kışı için yenilenmeli.
+  - Şu an: `checklist.json` → `c-passport` genel uyarı.
+  - Nereden: `digital.diplo.de/studium` başvuru ekranı veya Ankara/İstanbul temsilciliği.
 
 ## Okul / koordinatör / enstitüye e-posta veya takdir yetkisi
 
