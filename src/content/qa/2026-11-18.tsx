@@ -28,7 +28,114 @@ function V({ k }: { k: "ok" | "moi" | "no" | "?" }) {
   return <span className="pill na">Belirsiz</span>;
 }
 
+/** Mail link for an instructor address. */
+function M({ e }: { e: string }) {
+  return <a className="mono" href={`mailto:${e}`}>{e}</a>;
+}
+
 export const QA_2026_11_18: QaEntry[] = [
+  {
+    id: "ders-notlari-hocalar",
+    title: "Derslerim: not, dönem, hoca ve e-posta",
+    q: "Aldığım dersleri en yüksek notumdan en düşüğüne doğru sırala; her dersin hangi notla geçtiğimi, hangi dönem aldığımı, hocanın adını ve e-posta adresini yaz.",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-18",
+    checked: "2026-11-18",
+    short:
+      "Transkriptteki 51 dersin tamamı aşağıda. 42'si harf notlu: 5 A, 2 A-, 6 B+, 9 B, 7 B-, 3 C+, 5 C, 3 C-, 1 D+, 1 D. Sekizi S (geçti), biri U (PE 121, geçilmedi). Aynı nottaki dersler dönem sırasıyla dizildi. Hoca adı SIS'teki şube hocasından, e-posta o dönemin syllabusundan. Altı dersin syllabusu yok, onların hocası bilinmiyor.",
+    body: () => (
+      <>
+        <h3>Nasıl okunur</h3>
+        <ul>
+          <li><b>Not ve dönem:</b> resmi mezuniyet transkriptinden (14.09.2026). Birden fazla denemesi olan derslerde son deneme yazılı; öncekiler dersin altında.</li>
+          <li><b>Şube ve hoca:</b> SIS → Dersler, Notlar ve Transkript ekranındaki şube ve o şubenin SIS'teki hocası (13 Kasım 2026'da indirilen syllabus dizininden).</li>
+          <li><b>E-posta:</b> dersi aldığın dönemin syllabusunda yazan adres. Hocanın hâlâ Özyeğin'de olup olmadığı ve adresin bugün çalışıp çalışmadığı kontrol edilmedi. Birkaç ders yıllar önce; mektup ya da soru için yazmadan önce Özyeğin'in kadro sayfasına bak.</li>
+          <li><b>Ortalama:</b> 2,75 / 4,00. S/U notlu dersler ortalamaya girmiyor.</li>
+        </ul>
+
+        <h3>Bütün dersler, nottan nota</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table wide">
+            <thead><tr><th>Not</th><th>Ders</th><th>AKTS</th><th>Dönem · şube</th><th>Hoca ve e-posta</th></tr></thead>
+            <tbody>
+              <tr><td className="num">A</td><td><b>MATH 103</b> Mühendislik için Yüksek Matematik I<div className="small muted">Ortak syllabusta iki ders hocası var: Handan Borluk ve Naci Saldı. D şubesi SIS'te Naci Saldı.</div></td><td className="num">8</td><td>2021-22 Güz · D</td><td>Naci Saldı<div><M e="naci.saldi@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">A</td><td><b>TLL 101</b> Türk Dili ve Edebiyatı I</td><td className="num">4</td><td>2021-22 Güz · B</td><td>Egem Atik Çetin<div><M e="egem.atik@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">A</td><td><b>HIST 201</b> Atatürk İlkeleri ve İnkılap Tarihi I</td><td className="num">4</td><td>2021-22 Yaz · A</td><td>Önder Uçar<div><M e="onder.ucar@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">A</td><td><b>TLL 102</b> Türk Dili ve Edebiyatı II</td><td className="num">4</td><td>2021-22 Yaz · A</td><td>Murat Narcı<div><M e="murat.narci@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">A</td><td><b>HIST 202</b> Atatürk İlkeleri ve İnkılap Tarihi II</td><td className="num">4</td><td>2022-23 Bahar · D</td><td>Ali Sipahi<div><M e="ali.sipahi@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">A-</td><td><b>ENG 102</b> İngilizce II</td><td className="num">3</td><td>2021-22 Bahar · AC</td><td>Ayla Yalçın Duman<div><M e="ayla.duman@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">A-</td><td><b>PSY 100</b> Genel Psikoloji</td><td className="num">6</td><td>2022-23 Yaz · A</td><td>Pınar Kurdoğlu Ersoy<div><M e="pinar.ersoy@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B+</td><td><b>MATH 104</b> Mühendislik için Yüksek Matematik II<div className="small muted">Ortak syllabusta Handan Borluk da var. C şubesi SIS'te Mehmet Öz.</div></td><td className="num">8</td><td>2021-22 Bahar · C</td><td>Mehmet Öz<div><M e="mehmet.oz@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B+</td><td><b>ECON 210</b> İktisada Giriş</td><td className="num">6</td><td>2022-23 Bahar · C</td><td>Mehmet Reşat Kayalı<div><M e="resat.kayali@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B+</td><td><b>ENG 303</b> Teknik İletişim</td><td className="num">2</td><td>2023-24 Güz · G</td><td>Selen Yıldız<div><M e="selen.yildiz@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B+</td><td><b>HIST 104</b> Dünya Tarihi II</td><td className="num">6</td><td>2023-24 Bahar · B</td><td>Oya İklil Selçuk<div><M e="iklil.selcuk@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B+</td><td><b>HIST 103</b> Dünya Tarihi I</td><td className="num">6</td><td>2023-24 Bahar · A</td><td>Feray Coşkun<div><M e="feray.coskun@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B+</td><td><b>CS 402</b> Bilgisayar Mühendisliği Bitirme Projesi II</td><td className="num">4</td><td>2025-26 Güz · A</td><td>Mustafa Furkan Kıraç<div><M e="furkan.kirac@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>PHYS 101</b> Fizik I</td><td className="num">8</td><td>2021-22 Güz · A</td><td>Koray Düztaş<div><M e="koray.duztas@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>BUS 101</b> İşletmeye Giriş I (Karar Verme)</td><td className="num">4</td><td>2021-22 Bahar · B</td><td>Jason Nick Shing Lau<div><M e="jason.lau@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>MATH 212</b> Diferansiyel Denklemler</td><td className="num">6</td><td>2022-23 Güz · B</td><td>Saadet Erbay<div><M e="saadet.erbay@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>MATH 217</b> Olasılık ve İstatistik<div className="small muted">2. denemede geçti. Öncekiler: F (2022-23 Bahar).</div></td><td className="num">6</td><td>2022-23 Yaz · A</td><td>Çağatay Edemen<div><M e="cagatay.edemen@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>CS 320</b> Yazılım Mühendisliği</td><td className="num">6</td><td>2023-24 Bahar · A</td><td>Hasan Sözer<div><M e="hasan.sozer@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>SEC 210</b> Herkes için Veri Bilimi<div className="small muted">Syllabusta adres "ozyegin.edu,tr" diye yazım hatalı; burada düzeltildi.</div></td><td className="num">6</td><td>2023-24 Bahar · A</td><td>Pelin Atahan Demirciler<div><M e="pelin.atahan@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>CS 401</b> Bilgisayar Mühendisliği Bitirme Projesi I</td><td className="num">4</td><td>2024-25 Bahar · A</td><td>Mustafa Furkan Kıraç<div><M e="furkan.kirac@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>CS 440</b> Finansta Makine Öğrenmesi</td><td className="num">6</td><td>2025-26 Güz · A</td><td>Emre Sefer<div><M e="emre.sefer@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B</td><td><b>FE 301</b> Mühendis Olmak<div className="small muted">3. denemede geçti. Öncekiler: F (2024-25 Bahar, FE 101 olarak), F (2025-26 Bahar).</div><div className="small muted">Ders "TD" şubesinde (tek ders sınavı) geçildi; o şubenin hocası bilinmiyor. Hoca ve e-posta aynı dönemin A şubesinden.</div></td><td className="num">2</td><td>2025-26 Bahar · TD</td><td>Derya Deniz<div><M e="derya.deniz@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B-</td><td><b>PHYS 102</b> Fizik II</td><td className="num">8</td><td>2021-22 Bahar · C</td><td>Veli Ongun Özçelik<div><M e="ongun.ozcelik@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B-</td><td><b>EE 203</b> Sayısal Sistemler</td><td className="num">6</td><td>2022-23 Güz · A</td><td>Turgut Feyiz<div><M e="turgut.feyiz@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B-</td><td><b>SEC 250</b> Öğrenmeyi Öğrenmek</td><td className="num">6</td><td>2023-24 Bahar · A</td><td>Ebru Kılıç Bebek<div><M e="ebru.kilicbebek@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B-</td><td><b>CS 395</b> Bilgisayar Mühendisliğinin Mutfağı<div className="small muted">Syllabusta ozu.edu.tr uzantısıyla yazılmış.</div></td><td className="num">4</td><td>2024-25 Güz · A</td><td>Zafer Gürel<div><M e="zafer.gurel@ozu.edu.tr" /></div></td></tr>
+              <tr><td className="num">B-</td><td><b>CS 434</b> Yazılım Tasarım Örüntüleri</td><td className="num">6</td><td>2024-25 Güz · A</td><td>Emre Kaplan<div><M e="emre.kaplan@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B-</td><td><b>CS 333</b> Algoritma Analizi</td><td className="num">6</td><td>2024-25 Bahar · A</td><td>Emre Sefer<div><M e="emre.sefer@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">B-</td><td><b>BUS 102</b> İşletmeye Giriş II (Girişimcilik)</td><td className="num">4</td><td>2025-26 Güz · A</td><td>Bochra Idris<div><M e="bochra.idris@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C+</td><td><b>CS 102</b> Nesneye Dayalı Programlama</td><td className="num">6</td><td>2021-22 Bahar · A</td><td>Yaşar Safkan<div><M e="yasar.safkan@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C+</td><td><b>CS 112</b> Bilgisayar Bilimi için Ayrık Matematik</td><td className="num">6</td><td>2022-23 Güz · A</td><td>Mehmet Reha Civanlar<div><M e="reha.civanlar@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C+</td><td><b>CS 240</b> Bilgisayar Mimarisi<div className="small muted">2. denemede geçti. Öncekiler: W (2022-23 Bahar).</div></td><td className="num">6</td><td>2023-24 Güz · A</td><td>İsmail Aktürk<div><M e="ismail.akturk@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C</td><td><b>CS 202</b> Veritabanı Yönetim Sistemleri<div className="small muted">2. denemede geçti. Öncekiler: F (2022-23 Bahar).</div></td><td className="num">6</td><td>2023-24 Güz · A</td><td>Reyhan Aydoğan<div><M e="reyhan.aydogan@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C</td><td><b>CS 394</b> Android OS ve Mobil Uygulamalar (Sertifika Seçmeli)<div className="small muted">Courses Offered'da çıkmıyor; syllabus yok; hoca bilinmiyor.</div></td><td className="num">4</td><td>2023-24 Güz · A</td><td>—</td></tr>
+              <tr><td className="num">C</td><td><b>CS 410</b> Otomat Kuramı ve Biçimsel Diller</td><td className="num">6</td><td>2024-25 Güz · A</td><td>Olcay Taner Yıldız<div><M e="olcay.yildiz@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C</td><td><b>CS 350</b> İşletim Sistemleri</td><td className="num">6</td><td>2024-25 Bahar · A</td><td>İsmail Arı<div><M e="ismail.ari@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C</td><td><b>CS 447</b> Bilgisayar Ağları</td><td className="num">6</td><td>2024-25 Bahar · A</td><td>Mehmet Reha Civanlar<div><M e="reha.civanlar@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C-</td><td><b>CS 101</b> Bilgisayar Programlama</td><td className="num">6</td><td>2021-22 Güz · B</td><td>Kübra Kalkan Çakmakçı<div><M e="kubra.kalkan@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C-</td><td><b>ENG 101</b> İngilizce I<div className="small muted">SIS'te hoca Azra Nihal Yılmaz, syllabusta Sedef Erdoğan Gioanelli.</div></td><td className="num">4</td><td>2021-22 Güz · K</td><td>Azra Nihal Yılmaz (SIS) · Sedef Erdoğan Gioanelli (syllabus)<div><M e="sedef.erdogan@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">C-</td><td><b>CS 201</b> Veri Yapıları ve Algoritmalar<div className="small muted">5. denemede geçti. Öncekiler: F (2022-23 Güz), W (2022-23 Bahar), F (2022-23 Yaz), F (2023-24 Güz).</div></td><td className="num">6</td><td>2023-24 Bahar · A</td><td>Olcay Taner Yıldız<div><M e="olcay.yildiz@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">D+</td><td><b>CS 321</b> Programlama Paradigmaları</td><td className="num">6</td><td>2024-25 Güz · A</td><td>Mustafa Furkan Kıraç<div><M e="furkan.kirac@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">D</td><td><b>MATH 211</b> Doğrusal Cebir<div className="small muted">2. denemede geçti. Öncekiler: W (2021-22 Bahar).</div></td><td className="num">6</td><td>2023-24 Güz · A</td><td>Can Deha Karıksız<div><M e="deha.kariksiz@ozyegin.edu.tr" /></div></td></tr>
+              <tr className="qa-group"><td colSpan={5}>Ortalamaya girmeyen dersler (S = geçti, U = kaldı)</td></tr>
+              <tr><td className="num">S</td><td><b>ENG B1</b> B1 Düzey (hazırlık)<div className="small muted">Hazırlık; syllabus yok; hoca bilinmiyor.</div></td><td className="num">0</td><td>2020-21 Güz · M3</td><td>—</td></tr>
+              <tr><td className="num">S</td><td><b>ENG B2</b> B2 Düzey (hazırlık)<div className="small muted">Hazırlık; syllabus yok; hoca bilinmiyor.</div></td><td className="num">0</td><td>2020-21 Bahar · M29</td><td>—</td></tr>
+              <tr><td className="num">S</td><td><b>SEC 101</b> Üniversite Yaşamına Giriş<div className="small muted">Syllabus yok; hoca bilinmiyor.</div></td><td className="num">1</td><td>2020-21 Bahar · A</td><td>—</td></tr>
+              <tr><td className="num">S</td><td><b>SEC 201</b> Sektörlere Giriş<div className="small muted">2. denemede geçti. Öncekiler: U (2021-22 Yaz).</div></td><td className="num">2</td><td>2022-23 Güz · A</td><td>Dudu Yeşim İnce<div><M e="yesim.ince@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">S</td><td><b>SEC 202</b> Yetkinlik Yönetimi<div className="small muted">2. denemede geçti. Öncekiler: U (2021-22 Yaz).</div></td><td className="num">2</td><td>2022-23 Güz · A</td><td>Ebru Kılıç Bebek<div><M e="ebru.kilicbebek@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">S</td><td><b>CS 300</b> Staj I<div className="small muted">2. denemede geçti. Öncekiler: U (2023-24 Güz).</div><div className="small muted">Staj; syllabus yok; hoca bilinmiyor.</div></td><td className="num">2</td><td>2023-24 Yaz · A</td><td>—</td></tr>
+              <tr><td className="num">S</td><td><b>PE 123</b> Temel Afet Eğitimi ve İlkyardım</td><td className="num">2</td><td>2025-26 Güz · A</td><td>Ali Tümay<div><M e="ali.tumay@ozyegin.edu.tr" /></div></td></tr>
+              <tr><td className="num">S</td><td><b>CS 400</b> Staj II<div className="small muted">2. denemede geçti. Öncekiler: U (2025-26 Güz).</div><div className="small muted">Staj; syllabus yok; hoca bilinmiyor.</div></td><td className="num">4</td><td>2025-26 Bahar · A</td><td>—</td></tr>
+              <tr><td className="num">U</td><td><b>PE 121</b> Suda Hayat Kurtarma ve İlk Yardım<div className="small muted">Geçilmedi, tekrarlanmadı; mezuniyete sayılmadı.</div></td><td className="num">2</td><td>2024-25 Bahar · A</td><td>Şahin Özen<div><M e="sahin.ozen@ozyegin.edu.tr" /></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Referans için öne çıkanlar</h3>
+        <ul>
+          <li><b>Emre Sefer:</b> CS 440 (B, 2025-26 Güz) ve CS 333 (B-, 2024-25 Bahar). Bitirme projenin danışmanı.</li>
+          <li><b>Mustafa Furkan Kıraç:</b> CS 402 (B+), CS 401 (B), CS 321 (D+). İki bitirme dersinin SIS hocası; CS 321 notu düşük.</li>
+          <li><b>Hasan Sözer:</b> CS 320 (B, 2023-24 Bahar).</li>
+          <li>En yüksek notların (A, A-) genel eğitim derslerinde; alan derslerindeki en yüksek not CS 402'deki B+.</li>
+        </ul>
+        <p className="small">
+          Kimden mektup isteneceği: <Link to="/soru-cevap?s=referans-kimden">Referans mektubunu kimler yazmalı?</Link> · <Link to="/soru-cevap?s=ikinci-referans-hoca">Emre Sefer dışında kimden referans?</Link>
+        </p>
+      </>
+    ),
+    unverified: [
+      "E-posta adreslerinin bugün geçerli olup olmadığı: hepsi dersin alındığı dönemin syllabusundan; Özyeğin kadro sayfalarında tek tek kontrol edilmedi.",
+      "ENG 101: SIS şube hocası Azra Nihal Yılmaz, syllabusu Sedef Erdoğan Gioanelli hazırlamış. Yazılan e-posta syllabustaki hocanın; Azra Nihal Yılmaz'ın adresi dosyalarda yok.",
+      "FE 301: ders TD (tek ders sınavı) şubesinde geçildi; o şubenin hocası bilinmiyor. Tabloda aynı dönemin A şubesi hocası var.",
+      "ENG B1, ENG B2, SEC 101, CS 300, CS 394, CS 400: syllabus yok, hoca bilinmiyor. SIS'te şube ayrıntısından bakılabilir.",
+    ],
+    sources: [
+      { label: "Özyeğin SIS: mezuniyet transkripti, 14.09.2026 (profil/transkript.json) ve Courses Offered syllabusları, 13 Kasım 2026'da indirildi (profil/syllabus/)", url: "https://sis.ozyegin.edu.tr" },
+    ],
+  },
   {
     id: "toefl-80-nereye",
     title: "TOEFL 4,0 (80) ile nereye başvurabilirim?",

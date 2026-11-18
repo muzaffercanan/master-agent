@@ -443,3 +443,22 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: Kayıtlarda bölüm şartı yok; okulların yazma puanına ayrıca bakıp bakmadığı bilinmiyor.
   - Şu an: Soru-Cevap `toefl-80-nereye` → "puanın yetiyor" tablosu.
   - Nereden: ilgili programların SSS'leri veya başvuru ofisleri.
+
+## Parça 7: Dersler, notlar, hocalar ve e-postalar (`ders-notlari-hocalar`, 18 Kasım 2026)
+
+- [ ] **Hoca e-postalarının bugün geçerli olup olmadığı**
+  - Neden: Adresler dersin alındığı dönemin syllabusundan (`profil/syllabus/metin/`); Özyeğin kadro sayfalarında tek tek bakılmadı. Bazı hocalar ayrılmış olabilir.
+  - Şu an: Soru-Cevap `ders-notlari-hocalar` → "Bütün dersler" tablosu, hoca sütunu.
+  - Nereden: ozyegin.edu.tr akademik kadro sayfaları (uygulama içi tarayıcı).
+- [ ] **ENG 101 (2021-22 Güz, K şubesi) hocası**
+  - Neden: SIS'te Azra Nihal Yılmaz, syllabus dosyasında Sedef Erdoğan Gioanelli yazıyor; Azra Nihal Yılmaz'ın e-postası dosyalarda yok.
+  - Şu an: tabloda iki ad birlikte, e-posta sedef.erdogan@ozyegin.edu.tr.
+  - Nereden: SIS şube ayrıntısı veya Özyeğin Dil Okulu kadrosu.
+- [ ] **FE 301 TD şubesinin hocası**
+  - Neden: Ders 2025-26 Bahar'da TD (tek ders sınavı) şubesinde geçildi; o şubenin dosyası ve hoca bilgisi yok.
+  - Şu an: tabloda aynı dönemin A şubesi hocası (Derya Deniz).
+  - Nereden: SIS → Dersler, Notlar ve Transkript → FE 301 şube ayrıntısı.
+- [ ] **Syllabusu olmayan altı dersin hocası** (ENG B1, ENG B2, SEC 101, CS 300, CS 394, CS 400)
+  - Neden: SIS'te dosya yüklenmemiş; hoca adı kaydedilmedi.
+  - Şu an: tabloda "—".
+  - Nereden: SIS şube ayrıntısı (kullanıcı giriş yapar).

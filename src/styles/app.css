@@ -623,6 +623,8 @@ details[open] > summary .todo-chev{transform:rotate(45deg)}
 .qa-body .callout{margin:0;line-height:1.55}
 .qa-mail{margin:0;padding:12px 14px;max-width:84ch;background:var(--sunk);border:1px solid var(--line);border-radius:6px;font:inherit;font-size:.88rem;line-height:1.6;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
 .qa-table{min-width:640px}
+.qa-table.wide{min-width:880px}
+.qa-table.wide th:first-child,.qa-table.wide th:nth-child(3){width:56px}
 .qa-table td{line-height:1.45}
 .qa-table td.num{font-family:var(--mono);font-size:.8rem;font-variant-numeric:tabular-nums}
 .qa-table td.num .sub{font-family:var(--sans)}
