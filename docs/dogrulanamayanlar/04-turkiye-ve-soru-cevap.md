@@ -424,3 +424,22 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: Genel başvuru pratiği; komisyonların mektubu nasıl tarttığına dair resmi kaynak yok.
   - Şu an: Soru-Cevap `referans-kimden` → "Yazılı olmayan kurallar".
   - Nereden: doğrulanamaz; bilerek böyle işaretlendi.
+
+## Parça 6: TOEFL 4,0 (80) ile nereye başvurulur (`toefl-80-nereye`, 18 Kasım 2026)
+
+- [ ] **Program satırlarının bugünkü geçerliliği**
+  - Neden: Dil eşikleri atlas kayıtlarından alındı (çoğu 30 Ekim – 16 Kasım 2026'da okundu); resmi sayfalar 18 Kasım'da yeniden açılmadı. Bugün yalnızca ETS'nin 1–6 / 0–120 tablosu ve ÖSYM eşdeğerlik PDF'i okundu.
+  - Şu an: Soru-Cevap `toefl-80-nereye` → bütün tablolar.
+  - Nereden: kayıtlardaki kaynak bağlantıları.
+- [ ] **TOBB ETÜ, Hacettepe ve GSÜ yeni ölçekteki TOEFL'ı nasıl çeviriyor**
+  - Neden: ÖSYM'nin 11.03.2025 tablosu yalnızca 0–120 ölçeğini içeriyor (TOEFL 78 = YDS 65, 84 = 70); belgedeki 80 karşılığının kullanılacağı varsayıldı.
+  - Şu an: Soru-Cevap `toefl-80-nereye` → "Türkiye" tablosu, Hacettepe ve TOBB ETÜ satırları ("Belirsiz").
+  - Nereden: enstitülerin öğrenci işleri veya ÖSYM'nin yeni bir eşdeğerlik belgesi.
+- [ ] **PoliTo'da TOEFL için B2 eşiği**
+  - Neden: PoliTo dil merkezinin eşdeğerlik tablosu atlasa girilmedi; kayıtta yalnızca IELTS 5,5 var.
+  - Şu an: Soru-Cevap `toefl-80-nereye` → "puanın yetiyor" tablosu, PoliTo satırı ("Belirsiz").
+  - Nereden: PoliTo "English language requirements" sayfası / dil merkezi tablosu (uygulama içi tarayıcı).
+- [ ] **Bölüm alt sınırı yazmayan programlarda yazma 2,0 sorun olur mu**
+  - Neden: Kayıtlarda bölüm şartı yok; okulların yazma puanına ayrıca bakıp bakmadığı bilinmiyor.
+  - Şu an: Soru-Cevap `toefl-80-nereye` → "puanın yetiyor" tablosu.
+  - Nereden: ilgili programların SSS'leri veya başvuru ofisleri.

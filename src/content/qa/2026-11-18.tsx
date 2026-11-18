@@ -5,7 +5,7 @@
 // atlas records (school files and data/scholarships/*.json), read on the dates in their verifiedAt.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
-import { U } from "./links";
+import { P, U } from "./links";
 
 /** How a row was checked: official page read in full, search excerpt, or the atlas record. */
 function Src({ k }: { k: "resmi" | "ozet" | "kayit" | "yok" }) {
@@ -20,7 +20,172 @@ function Em({ id, children }: { id: string; children: string }) {
   return <Link to={`/burs/erasmus-mundus/${id}`}>{children}</Link>;
 }
 
+/** Verdict cell for the TOEFL table. */
+function V({ k }: { k: "ok" | "moi" | "no" | "?" }) {
+  if (k === "ok") return <span className="pill kesin">Yeter</span>;
+  if (k === "moi") return <span className="pill tahmin">MOI ile</span>;
+  if (k === "no") return <span className="pill na">Yetmez</span>;
+  return <span className="pill na">Belirsiz</span>;
+}
+
 export const QA_2026_11_18: QaEntry[] = [
+  {
+    id: "toefl-80-nereye",
+    title: "TOEFL 4,0 (80) ile nereye başvurabilirim?",
+    q: "TOEFL iBT sonucum geldi (14 Kasım 2026): genel 4,0 / 6 (120'lik ölçekte 80), Okuma 4,0, Dinleme 4,5, Konuşma 5,0, Yazma 2,0, CEFR B2. Hangi programlara başvurabilirim, hangilerine başvuramam?",
+    topic: "Dil şartı",
+    asked: "2026-11-18",
+    checked: "2026-11-18",
+    short:
+      "Türkiye'de ODTÜ, Koç, Sabancı, İTÜ ve Özyeğin'e bu puanla başvurabilirsin; Bilkent ve Boğaziçi'ne başvuramazsın. Yurt dışında puanın tek başına B2 isteyen programlara (Heidelberg, Mannheim, Kiel, Passau, RPTU, Ulm, Deggendorf, Pisa, Sapienza, UniBo AI) yetiyor. C1 isteyen ya da yeni ölçekte 4,5 isteyen programların çoğunda yetmiyor. Bir kısmında Özyeğin'in İngilizce eğitim yazısı (MOI) sınavın yerine geçiyor. En büyük sorun Yazma 2,0: yalnızca yazmayı 3,5'e çıkarırsan genel puanın 4,5 olur ve Bilkent, TU Wien, TU Berlin, RWTH, Padova açılır.",
+    body: () => (
+      <>
+        <h3>Puanını okumak</h3>
+        <ul>
+          <li><b>Genel puan, dört bölümün ortalamasının en yakın yarım puana yuvarlanmışıdır.</b> Senin ortalaman (4,0 + 4,5 + 5,0 + 2,0) / 4 = 3,875, bu da 4,0'a yuvarlanıyor. <Src k="resmi" /></li>
+          <li><b>Belgedeki "80 / 120" bir karşılık,</b> gerçek bir sınav puanı değil. ETS'nin tablosunda genel 4,0 eski ölçekte 72–85 aralığına denk geliyor. Eşiğini yalnızca eski ölçekte yazan okullar çoğunlukla belgedeki bu 80'e bakıyor (ODTÜ bunu açıkça yazıyor). <Src k="resmi" /></li>
+          <li><b>Yazma 2,0, eski ölçekte 7–10'a denk geliyor.</b> Eski sistemde bölüm başına 17–22 isteyen programlar vardı; bu puan onların hepsinin altında. Diğer bölümlerin: Okuma 4,0 ≈ 18–21, Dinleme 4,5 ≈ 20–21, Konuşma 5,0 ≈ 25–26. <Src k="resmi" /></li>
+          <li><b>CEFR B2.</b> B2 isteyen programlar için yeterli; C1 isteyenler için yetmiyor.</li>
+          <li>MyBest puanın tek sınavla aynı olduğu için "MyBest kabul edilmez" kuralı seni etkilemiyor. Puan iki yıl geçerli (Kasım 2028'e kadar).</li>
+        </ul>
+        <p className="callout">
+          <b>Türk okulları için iki şart:</b> ODTÜ, Koç, İTÜ, Sabancı, Özyeğin ve GSÜ, Türkiye'de girilen TOEFL'ın devlet üniversitesi binasındaki bir merkezde yapılmış olmasını istiyor. Home Edition'ı ise ODTÜ, Koç, İTÜ, Sabancı, Özyeğin, Boğaziçi ve Bilkent kabul etmiyor. Sınava evden ya da özel bir merkezde girdiysen aşağıdaki Türkiye satırları senin için geçersiz olabilir.
+        </p>
+
+        <h3>Türkiye</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Okul / program</th><th>Eşik</th><th>Senin puanınla</th><th>Not</th></tr></thead>
+            <tbody>
+              <tr><td><U id="odtu" /> (bütün programlar)</td><td className="num">79</td><td><V k="ok" /></td><td>Belgedeki 120'lik puana bakıyor; 80 ≥ 79. IELTS ve YDS kabul edilmiyor. Program eşiği yükseltebilir.</td></tr>
+              <tr><td><U id="koc" /> (bütün programlar)</td><td className="num">4 (eski 80)</td><td><V k="ok" /></td><td>Tam sınırda. İngilizce lisans muafiyeti yok.</td></tr>
+              <tr><td><U id="sabanci" /></td><td className="num">Tezli 80 · tezsiz 78</td><td><V k="ok" /></td><td>Tezli programlarda tam sınırda.</td></tr>
+              <tr><td><U id="itu" /> (Bilgisayar Müh., Bilgisayar Bilimleri, Büyük Veri)</td><td className="num">78 (yeni ölçekte 4)</td><td><V k="ok" /></td><td>Diğer İTÜ programlarının kaydında dil eşiği yok; enstitü kuralı aynıysa onlar da geçer.</td></tr>
+              <tr><td><U id="ozu" /></td><td className="num">66</td><td><V k="ok" /></td><td>Zaten iki yıl içindeki İngilizce lisansınla muafsın.</td></tr>
+              <tr><td><P k="hacettepe/yapay-zeka">Hacettepe Yapay Zekâ</P>, <P k="hacettepe/sistem-muhendisligi">Sistem Müh.</P>, <P k="hacettepe/bilgisayar-animasyonu-ve-oyun-teknolojileri">Animasyon ve Oyun</P></td><td className="num">YDS 55 / 55 / 60</td><td><V k="ok" /></td><td>ÖSYM tablosunda TOEFL 78–83 = YDS 65. Yeni ölçeğin nasıl çevrileceği belirsiz (aşağıya bak).</td></tr>
+              <tr><td>Hacettepe'de dil şartı aranmayan programlar (Yazılım, Veri ve Bilgi, Bilgi Güvenliği…)</td><td className="num">—</td><td><V k="ok" /></td><td>Kayıtta "aranmıyor".</td></tr>
+              <tr><td><U id="tobb" /></td><td className="num">YDS 60 / 65 / 75</td><td><V k="?" /></td><td>YDS 65 karşılığıyla ücretli (60) ve proje burslu (65) olur; tam, araştırma ve %50 burs (75) olmaz.</td></tr>
+              <tr><td><U id="bilkent" /></td><td className="num">87 / 4,5</td><td><V k="no" /></td><td>MOI muafiyeti yok.</td></tr>
+              <tr><td><U id="boun" /></td><td className="num">4,5 ve her bölüm ≥ 4,5</td><td><V k="no" /></td><td>Yazma ve okuma da yetmiyor. Yazma için TWE yolu var, ama genel puan yine düşük.</td></tr>
+              <tr><td><P k="hacettepe/bilgisayar-muhendisligi">Hacettepe Bilgisayar Müh.</P>, <P k="hacettepe/saglik-bilisimi">Sağlık Bilişimi</P></td><td className="num">84 · YDS 70</td><td><V k="no" /></td><td></td></tr>
+              <tr><td><U id="gsu" /></td><td className="num">84</td><td><V k="no" /></td><td>YDS 70 ile de girilebilir.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Yurt dışı: puanın yetiyor</h3>
+        <p>Atlas kaydında bölüm alt sınırı olmayan, B2 düzeyinde eşik koyan programlar. Çoğu MOI'yi de kabul ediyor, yani TOEFL'ı hiç vermesen de olurdu.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program</th><th>Eşik</th><th>Durum</th><th>Dikkat</th></tr></thead>
+            <tbody>
+              <tr><td><P k="heidelberg/data-and-computer-science">Heidelberg Data and Computer Science</P>, <P k="heidelberg/mmlds">MMLDS</P></td><td className="num">72</td><td><V k="ok" /></td><td></td></tr>
+              <tr><td><P k="mannheim/data-science">Mannheim Data Science</P>, <P k="mannheim/business-informatics">Business Informatics</P></td><td className="num">72</td><td><V k="ok" /></td><td>Data Science'ta AB dışı adaylara GRE zorunlu (Q 162, V 151).</td></tr>
+              <tr><td><P k="kiel/quantitative-finance">Kiel Quantitative Finance</P></td><td className="num">79</td><td><V k="ok" /></td><td></td></tr>
+              <tr><td><P k="passau/computer-science">Passau CS</P></td><td className="num">72–94 / 4,0–4,5</td><td><V k="ok" /></td><td>İlk yıl sonuna kadar A1 Almanca.</td></tr>
+              <tr><td><P k="rptu/actuarial-and-financial-mathematics">RPTU Actuarial</P></td><td className="num">80</td><td><V k="ok" /></td><td>Tam sınırda. İlk yıl içinde bir Almanca sınavı.</td></tr>
+              <tr><td><P k="ulm/finance">Ulm Finance</P></td><td className="num">72</td><td><V k="ok" /></td><td></td></tr>
+              <tr><td><P k="th-deggendorf/artificial-intelligence-and-data-science">TH Deggendorf AI &amp; DS</P></td><td className="num">72–94</td><td><V k="ok" /></td><td>Home Edition kabul edilmiyor; MOI de kabul edilmiyor.</td></tr>
+              <tr><td><P k="frankfurt-uas/general-informatics">Frankfurt UAS</P> (iki program)</td><td className="num">B2</td><td><V k="ok" /></td><td></td></tr>
+              <tr><td><P k="pisa/computer-science">Pisa CS</P></td><td className="num">72–94 (B2)</td><td><V k="ok" /></td><td>MOI kesinlikle kabul edilmiyor; TOEFL'ın burada işe yarıyor.</td></tr>
+              <tr><td><U id="sapienza" /> (5 program)</td><td className="num">80</td><td><V k="ok" /></td><td>Tam sınırda; MOI kabul edilmiyor.</td></tr>
+              <tr><td><P k="unibo/artificial-intelligence">UniBo AI</P></td><td className="num">80</td><td><V k="ok" /></td><td>Tam sınırda; MOI kabul edilmiyor.</td></tr>
+              <tr><td><U id="polito" /> (3 program)</td><td className="num">B2 (IELTS 5,5)</td><td><V k="?" /></td><td>TOEFL karşılığı PoliTo'nun dil merkezi tablosunda; atlasta yok. B2 olduğu için büyük ihtimalle yeter.</td></tr>
+              <tr><td><Em id="deai">DEAI</Em>, <Em id="ifros">IFROS</Em>, <Em id="cyberus">CYBERUS</Em></td><td className="num">72</td><td><V k="ok" /></td><td>CYBERUS kaydı 2025 kuralı.</td></tr>
+              <tr><td><Em id="maths-disc">MathS-DiSC</Em>, <Em id="cde">CDE</Em></td><td className="num">80 · B2</td><td><V k="ok" /></td><td></td></tr>
+              <tr><td><P k="hu-berlin/statistics">HU Berlin Statistics</P></td><td className="num">İngilizce B1</td><td><V k="no" /></td><td>İngilizce yeter, ama Almanca B1 zorunlu.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Yurt dışı: TOEFL yetmiyor, MOI ile olur</h3>
+        <p>Bu programların puan eşiğini geçemiyorsun, ama Özyeğin'den "eğitim dili İngilizce" yazısı (MOI) sınavın yerine geçiyor. Yazıyı Özyeğin Öğrenci İşleri'nden al.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program</th><th>TOEFL eşiği</th><th>MOI kuralı</th></tr></thead>
+            <tbody>
+              <tr><td><P k="fu-berlin/data-science">FU Berlin Data Science</P></td><td className="num">95 / 5</td><td>Tamamen İngilizce lisans C1 kanıtı sayılıyor.</td></tr>
+              <tr><td><P k="goethe/quantitative-finance-msq">Goethe MSQ</P></td><td className="num">93</td><td>En az bir yıl İngilizce eğitim yazıyla belgelenirse sınav gerekmez.</td></tr>
+              <tr><td><P k="heidelberg/scientific-computing">Heidelberg Scientific Computing</P></td><td className="num">90</td><td>Kısa bir kişisel beyan bile kabul.</td></tr>
+              <tr><td><P k="kit/computer-science">KIT CS</P>, <P k="kit/computational-and-data-science">CDS</P></td><td className="num">90</td><td>Diploma Supplement ya da transkriptte İngilizce yazmalı.</td></tr>
+              <tr><td><P k="konstanz/mathematical-finance">Konstanz Math. Finance</P></td><td className="num">4,5</td><td>Tamamen İngilizce lisans kabul.</td></tr>
+              <tr><td><P k="lmu/statistics-and-data-science">LMU Statistics &amp; DS</P></td><td className="num">B2</td><td>Resmî yazı kabul.</td></tr>
+              <tr><td><P k="mannheim/social-data-science">Mannheim Social Data Science</P></td><td className="num">90</td><td>Derslerin en az %50'si İngilizce olan lisans.</td></tr>
+              <tr><td><U id="tu-darmstadt" /> (CS, AI &amp; ML, IT Security)</td><td className="num">95 / 5–5,5</td><td>Resmî üniversite yazısı kabul.</td></tr>
+              <tr><td><P k="tum/mathematics-in-data-science">TUM Math. in DS</P>, <P k="tum/mathematical-finance-and-actuarial-science">MFAS</P>, <P k="tum/finance-and-information-management">FIM</P></td><td className="num">88</td><td>Lisansta en az 10–12 AKTS İngilizce ders ya da İngilizce bitirme tezi.</td></tr>
+              <tr><td><P k="wuerzburg/computer-science">Würzburg CS</P>, <P k="fau/data-science">FAU Data Science</P>, <P k="fau/artificial-intelligence">FAU AI</P></td><td className="num">C1 / B2</td><td>MOI kabul.</td></tr>
+              <tr><td><P k="tu-braunschweig/data-science">TU Braunschweig DS</P></td><td className="num">95</td><td>Otomatik değil; son üç yılda en az iki yıl tamamen İngilizce okuyanlar talep ederse muaf tutulabilir.</td></tr>
+              <tr><td><U id="polimi" /> (CSE, Mathematical Eng.)</td><td className="num">4,5 (eski 78)</td><td>Derslerin en az %75'i İngilizce ise Türkiye'den lisansa muafiyet. Yeni ölçekte 4,5 istediği için TOEFL'ın burada yetmiyor.</td></tr>
+              <tr><td><U id="trento" /> (2 program), <P k="unibo/quantitative-finance">UniBo Quant. Finance</P></td><td className="num">B2</td><td>Üniversite yazısı yeterli.</td></tr>
+              <tr><td><Em id="mir">MIR</Em>, <Em id="ipcv-ai">IPCV-AI</Em>, <Em id="smaccs">SMACCs</Em></td><td className="num">90</td><td>Resmî yazı kabul (SMACCs "genelde" diyor).</td></tr>
+              <tr><td><Em id="re-play">RE-PLAY</Em></td><td className="num">Her bölüm ≥ 4,0</td><td>Yazma 2,0 yüzünden TOEFL geçmiyor; son iki yılda İngilizce mezuniyet yazısı kabul.</td></tr>
+              <tr><td><Em id="neurodata">NeuroData</Em></td><td className="num">85</td><td>Muafiyet yazıyor, başvuru sayfası sınavı zorunlu diyor. Çelişkili, sor.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Yurt dışı: başvuramazsın</h3>
+        <p>Puan yetmiyor ve Türkiye'deki İngilizce lisansı kabul etmiyorlar.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program</th><th>Eşik</th><th>Ne lazım</th></tr></thead>
+            <tbody>
+              <tr className="qa-group"><td colSpan={3}>Genel 4,5 yetiyor (bölüm şartı yok ya da düşük)</td></tr>
+              <tr><td><U id="tuwien" /> (Logic &amp; AI, Data Science)</td><td className="num">4,5</td><td rowSpan={5}>Genel 4,5</td></tr>
+              <tr><td><U id="tu-berlin" /> (CS, ISM)</td><td className="num">4,5</td></tr>
+              <tr><td><U id="rwth" /> (Data Science, SSE, Media Informatics, HCIS)</td><td className="num">4,5</td></tr>
+              <tr><td><U id="padova" /> (CS, Computer Eng.)</td><td className="num">4,5</td></tr>
+              <tr><td><P k="tu-dresden/computational-modeling-and-simulation">TU Dresden CMS</P>, <Em id="imlex">IMLEX</Em>, <Em id="imaging">IMAGING</Em></td><td className="num">4,5</td></tr>
+              <tr><td><Em id="ediss">EDISS</Em>, <Em id="codas">CoDaS</Em>, <Em id="aiss">AISS</Em></td><td className="num">4,5 / 4,5 / 4</td><td>Genel puan ve yazma ≥ 4 (EDISS ve AISS'te her bölüm ≥ 4)</td></tr>
+              <tr className="qa-group"><td colSpan={3}>Her bölüm 4,5</td></tr>
+              <tr><td><P k="jku/artificial-intelligence">JKU AI</P>, <Em id="cybersure">CYBERSURE</Em></td><td className="num">4,5</td><td>Okuma ve yazma da ≥ 4,5 (JKU'da konuşma ≥ 4)</td></tr>
+              <tr className="qa-group"><td colSpan={3}>Genel 5 ya da üstü (C1)</td></tr>
+              <tr><td><U id="bonn" /> (3 program), <U id="freiburg" />, <U id="hannover" />, <U id="saarland" />, <U id="stuttgart" /> (CS, INFOTECH), <U id="tuebingen" /></td><td className="num">95 / 5</td><td>Genel 5</td></tr>
+              <tr><td><P k="tu-dresden/computer-science">TU Dresden CS</P></td><td className="num">5 (bölümler ≥ 4)</td><td>Genel 5, yazma ≥ 4</td></tr>
+              <tr><td><U id="wu" />, <U id="bochum" />, <P k="fau/international-information-systems">FAU IIS</P></td><td className="num">100 / 5</td><td>Genel 5</td></tr>
+              <tr><td><Em id="emai">EMAI</Em>, <Em id="cybermacs">CyberMACS</Em>, <Em id="emecs">EMECS</Em>, <Em id="multicom">MULTICOM</Em></td><td className="num">90–105</td><td>Bölüm ≥ 22 (EMAI) veya yazma ≥ 22; MULTICOM ~5,5</td></tr>
+              <tr className="qa-group"><td colSpan={3}>Dil dışı engel</td></tr>
+              <tr><td><P k="rwth/computer-science">RWTH CS</P>, <P k="stuttgart/artificial-intelligence-and-data-science">Stuttgart AI &amp; DS</P></td><td className="num">—</td><td>Almanca C1 zorunlu</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="hint">
+          TUM'un Informatics, DEA, Games Engineering, Information Systems ve Heilbronn programlarında atlasta dil eşiği yok; TUM'u zaten ücret yüzünden eledin.
+        </p>
+
+        <h3>Yazmayı yükseltirsen</h3>
+        <p>Diğer üç bölümün aynı kalsa bile, yalnızca yazma puanı genel puanı değiştiriyor:</p>
+        <ul>
+          <li><b>Yazma 3,0:</b> ortalama 4,125, genel yine 4,0. Hiçbir şey değişmez.</li>
+          <li><b>Yazma 3,5:</b> ortalama 4,25, genel <b>4,5</b>. Bilkent, TU Wien, TU Berlin, RWTH (dört İngilizce program), Padova, TU Dresden CMS, IMLEX ve IMAGING açılır; PoliMi ve Konstanz'a MOI'siz de girersin.</li>
+          <li><b>Yazma 4,0:</b> yukarıdakilere ek olarak EDISS, CoDaS ve AISS.</li>
+          <li><b>Boğaziçi, JKU, CYBERSURE</b> için okuma da 4,5 olmalı.</li>
+          <li><b>Genel 5</b> için ortalama en az 4,75 gerekir: ör. Okuma 5, Dinleme 5, Konuşma 5, Yazma 4. Bu, mevcut puanından büyük bir sıçrama.</li>
+        </ul>
+        <p>Tekrar girmeyi düşünüyorsan hedefi yazma ≥ 4 koy: genel 4,5'i garanti eder ve bölüm şartı 4 olan programları da açar.</p>
+
+        <h3>Özet</h3>
+        <ol>
+          <li><b>Türkiye:</b> ODTÜ, Koç, Sabancı, İTÜ, Özyeğin ve Hacettepe'nin düşük eşikli programları açık; sınav merkezinin devlet üniversitesi binası olması şartıyla.</li>
+          <li><b>Almanya:</b> Asıl yolun MOI. TOEFL'ın yalnızca Heidelberg, Mannheim, Kiel, Passau, RPTU, Ulm, Deggendorf ve Frankfurt UAS'ta işe yarıyor; Darmstadt, KIT, FU Berlin, LMU, Würzburg ve FAU'ya MOI ile girersin.</li>
+          <li><b>İtalya:</b> Pisa, Sapienza ve UniBo AI MOI kabul etmiyor; TOEFL 80'in burada asıl değeri var. PoliMi ve Trento'ya MOI ile.</li>
+          <li><b>Avusturya:</b> TU Wien, JKU ve WU'nun hiçbiri bu puanla olmuyor; MOI de kabul etmiyorlar.</li>
+          <li><b>Erasmus Mundus:</b> DEAI, IFROS, CYBERUS, MathS-DiSC ve CDE puanla; MIR, IPCV-AI, SMACCs ve RE-PLAY MOI ile.</li>
+        </ol>
+      </>
+    ),
+    unverified: [
+      "Program satırlarının tamamı okul kayıtlarındaki dil şartlarından; resmi sayfalar bugün yeniden açılmadı (kayıtların çoğu 30 Ekim – 16 Kasım 2026 arasında okundu).",
+      "TOBB ETÜ, Hacettepe ve GSÜ'nün yeni ölçekteki (1–6) TOEFL'ı nasıl çevireceği: ÖSYM'nin 11.03.2025 tablosu yalnızca 0–120 ölçeğini içeriyor (TOEFL 78–83 = YDS 65). Belgedeki 80'in kullanılacağı varsayıldı.",
+      "PoliTo'nun TOEFL için B2 eşiği: PoliTo dil merkezi tablosu atlasa girilmedi; 'büyük ihtimalle yeter' bir tahmin.",
+      "Bölüm alt sınırı yazmayan programların gerçekten bölüm şartı koymadığı: atlas kayıtları resmi sayfadan alındı, ama bazı okullar yazma puanını ayrıca değerlendirebilir.",
+      "NeuroData'da MOI'nin kabul edilip edilmediği: program sayfası ile başvuru sayfası çelişiyor.",
+    ],
+    sources: [
+      { label: "ETS – TOEFL iBT score scale update (1–6 ve 0–120 karşılık tablosu)", url: "https://toeflaccess.ets.org/help/en/articles/11758616-toefl-ibt-score-scale-update-what-you-need-to-know" },
+      { label: "ÖSYM – Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri, 11.03.2025 (Akdeniz Üniv. kopyası)", url: "https://webis.akdeniz.edu.tr/uploads/1053/content/esdegerlikdokuman_14032025.pdf" },
+    ],
+  },
   {
     id: "referans-kimden",
     title: "Referans kimden alınır, kimden alınmaz?",
