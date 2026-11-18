@@ -37,3 +37,8 @@ export function toeflBandRange(band: number): [number, number] {
 export function toeflAtLeast(required: number, score: number, scale: "old" | "new"): boolean {
   return scale === "old" ? required >= score : toeflBand(required) >= score;
 }
+
+/** Is a school's 0–120 requirement at most the given score (on either scale)? Same band placement as toeflAtLeast. */
+export function toeflAtMost(required: number, score: number, scale: "old" | "new"): boolean {
+  return scale === "old" ? required <= score : toeflBand(required) <= score;
+}

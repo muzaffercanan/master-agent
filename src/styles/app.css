@@ -137,6 +137,8 @@ textarea{width:100%;min-height:76px;resize:vertical;line-height:1.5}
 .fgroup-body[hidden]{display:none}
 .fgroup-body select,.fgroup-body input[type=number]{width:100%}
 .subfield{display:grid;gap:4px}
+.toefl-range{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.toefl-range input{min-width:0;width:100%}
 .chips{display:flex;flex-wrap:wrap;gap:5px}
 .chipbtn{display:inline-flex;align-items:center;gap:4px;font:inherit;font-size:.79rem;line-height:1.25;padding:3px 9px;border-radius:99px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink-2);cursor:pointer;transition:border-color .15s,background .15s,color .15s}
 .chipbtn:hover{border-color:var(--accent);color:var(--accent)}

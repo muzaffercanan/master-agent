@@ -25,7 +25,7 @@ import { fold, locative, norm } from "./text";
 import { matchesQuery } from "./filters";
 import { parseDataset } from "../data/dataset";
 import { fmtMoney } from "./money";
-import { toeflAtLeast, toeflBand, toeflBandRange } from "./toefl";
+import { toeflAtLeast, toeflAtMost, toeflBand, toeflBandRange } from "./toefl";
 import { examKind, examLabel } from "./exam";
 import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
@@ -914,9 +914,17 @@ describe("hidden list, sort orders, reminders", () => {
     // 80 sits in band 4, 95 in band 5
     expect(ids({ minToeflBand: 4 })).toEqual(["t80", "t95"]);
     expect(ids({ minToeflBand: 4.5 })).toEqual(["t95"]);
+    // requirement at most the score: 80 keeps 80 and below, drops 95
+    expect(ids({ maxToefl: 80 })).toEqual(["t80"]);
+    expect(ids({ maxToefl: 79 })).toEqual([]);
+    expect(ids({ maxToefl: 120 })).toEqual(["t80", "t95"]);
+    expect(ids({ maxToeflBand: 4 })).toEqual(["t80"]);
+    expect(ids({ maxToeflBand: 5 })).toEqual(["t80", "t95"]);
+    // both bounds together form a range
+    expect(ids({ minToefl: 80, maxToefl: 90 })).toEqual(["t80"]);
     expect(ids({ exam: ["gre"] })).toEqual(["t80"]);
     expect(ids({ exam: ["none"] })).toEqual(["blank", "none", "t95"]);
-    const f = { ...DEFAULT_FILTERS, exam: ["gre"], minToefl: 88, minToeflBand: 4.5 };
+    const f = { ...DEFAULT_FILTERS, exam: ["gre"], minToefl: 88, minToeflBand: 4.5, maxToefl: 100, maxToeflBand: 5 };
     expect(parseFilters(serializeFilters(f))).toEqual(f);
   });
 });
@@ -1170,6 +1178,10 @@ describe("toefl scales", () => {
     expect(toeflAtLeast(89, 90, "old")).toBe(false);
     expect(toeflAtLeast(72, 4, "new")).toBe(true);
     expect(toeflAtLeast(71, 4, "new")).toBe(false);
+    expect(toeflAtMost(80, 80, "old")).toBe(true);
+    expect(toeflAtMost(81, 80, "old")).toBe(false);
+    expect(toeflAtMost(85, 4, "new")).toBe(true);
+    expect(toeflAtMost(86, 4, "new")).toBe(false);
   });
 });
 
