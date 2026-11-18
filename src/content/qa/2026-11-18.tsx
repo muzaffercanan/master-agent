@@ -5,6 +5,10 @@
 // atlas records (school files and data/scholarships/*.json), read on the dates in their verifiedAt.
 // referans-matematik-hocalari: Özyeğin math staff page, Bilkent math faculty page and Edemen's Özyeğin
 // profile read on 18 Nov; exam facts from the ÖSYM and MEB documents in profil/belgeler/.
+// niyet-mektubu-brainstorm: the three career brainstorm transcripts in MUZO-BELGELER/yüksek lisans belgeler/
+// read in full on 18 Nov and checked against the CV, both transcripts, the ÖSYM and MEB documents, the
+// TOEFL score report (page rendered as an image; its text layer swaps the Writing/Speaking labels), the
+// existing Özyeğin statement draft and Emre Sefer's Özyeğin profile page (read on 18 Nov).
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
 import { P, U } from "./links";
@@ -151,12 +155,189 @@ Saygılarımla,
 Muzaffer Canan
 [Telefon]`;
 
+/** How a brainstorm note was checked against the user's own documents. */
+function B({ k }: { k: "belge" | "beyan" | "celiski" }) {
+  if (k === "belge") return <span className="pill kesin" title="Belgelerinle (CV, transkript, ÖSYM, MEB, TOEFL, bitirme raporu) karşılaştırıldı">belgede var</span>;
+  if (k === "beyan") return <span className="pill tahmin" title="Yalnızca kayıttaki anlatımın; elde belge yok">yalnızca anlatım</span>;
+  return <span className="pill na" title="Kayıttaki hâli belgelerinle çelişiyor; mektuba belgedeki hâlini yaz">belgeyle çelişiyor</span>;
+}
+
 /** Mail link for an instructor address. */
 function M({ e }: { e: string }) {
   return <a className="mono" href={`mailto:${e}`}>{e}</a>;
 }
 
 export const QA_2026_11_18: QaEntry[] = [
+  {
+    id: "niyet-mektubu-brainstorm",
+    title: "Niyet mektubu için brainstorm notları",
+    q: "Belge klasöründeki (MUZO-BELGELER/yüksek lisans belgeler) kariyer brainstorming'lerini çok dikkatli incele. Niyet mektubu yazarken kullanmanın avantaj olduğu notları liste halinde kaydet.",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-18",
+    checked: "2026-11-18",
+    short:
+      "Üç kayıttan niyet mektubunda işe yarayan 14 not çıktı. En güçlüleri şunlar: YKS derecesi ve tam burs, Emre Sefer'le bir yıl süren bitirme projesi, Dream Games case'i için 10 günde sıfırdan yaptığın oyun, en zorlandığın ders olan algoritmaya mezuniyetten sonra kendi başına dönmen ve finans ilginin projeden önce de var olması. Kayıttaki bazı cümleler belgelerinle çelişiyor. Notların ilk yıl değil, ikinci ve üçüncü yıl düştü. Bazı dersleri F veya W'den sonra tekrar aldın. İngilizcen TOEFL'de B2 çıktı. Eurtifact'in CV'deki başlangıç tarihi de kayıtlarla uyuşmuyor. Mektuba her zaman belgedeki hâli yaz.",
+    body: () => (
+      <>
+        <h3>Kayıtlar ve nasıl okudum</h3>
+        <p>
+          Üç dosya da TurboScribe ile yazıya dökülmüş ses kaydı (dosya tarihi 14 Haziran 2026). İçerikten Madlen'den sonra ve mezuniyetten hemen önce kaydedildikleri anlaşılıyor. Birinci kayıt 30. dakikada kesiliyor, devamı yazıya geçmemiş. Her cümleyi
+          CV'n, Türkçe ve İngilizce transkript, ÖSYM ve MEB belgeleri, TOEFL sonuç belgesi, bitirme raporu ve Özyeğin niyet mektubu taslağınla (<span className="mono">profil/basvuru/ozyegin-niyet-mektubu.md</span>) karşılaştırdım.
+          Döküm özel adları bozuyor. Mektupta bunların doğru hâlini kullan:
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Dökümde</th><th>Doğrusu</th></tr></thead>
+            <tbody>
+              <tr><td>"Meranfen Lisesi"</td><td>Meram Fen Lisesi, Konya</td></tr>
+              <tr><td>"YKSY"</td><td>YKS (2020)</td></tr>
+              <tr><td>"Madden", "Mudland"</td><td>Madlen</td></tr>
+              <tr><td>"Keyes"</td><td>case (şirketin verdiği ödev proje)</td></tr>
+              <tr><td>"Özge'yi tam burslu kazandı", "öz yayınlar"</td><td>Özyeğin, Özyeğinliler</td></tr>
+              <tr><td>"Otlu", "Otlu Tekno Kent"</td><td>ODTÜ, ODTÜ Teknokent</td></tr>
+              <tr><td>"Peak"</td><td>Peak Games</td></tr>
+              <tr><td>"Arkitekt", "Architect"</td><td>Bilinmiyor. Madlen'den sonra referansla hazırlandığın backend işi. Kayıtlarda Eurtifact adı hiç geçmiyor; bu şirket o olabilir.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Mektupta kullanılacak 14 not</h3>
+        <p>
+          Her maddede üç şey var: kayıtta ne dedin, belgede ne yazıyor, mektupta nasıl kullanırsın. Etiketlerin anlamı: <B k="belge" /> belgelerinle doğrulandı, <B k="beyan" /> yalnızca kendi anlatımın, <B k="celiski" /> kayıttaki hâli belgeyle uyuşmuyor.
+          İngilizce örnek cümleler yalnızca öneri. Mektubu kendi cümlelerinle yaz.
+        </p>
+        <ol>
+          <li>
+            <b>Giriş derecesi ve tam burs.</b> <B k="belge" /> Kayıtta "iki buçuk milyon kişi arasından 2.400'üncü, AYT'yi fullemiştim" diyorsun. ÖSYM belgesine göre Y-SAY başarı sıran 2.419. AYT'de Matematik 40/40, Fizik 14/14, Kimya 13/13, Biyoloji 13/13. Yerleştiğin program "Bilgisayar Mühendisliği (İngilizce) (Burslu)".
+            Lise: Meram Fen Lisesi, MEB diploma puanı 97,56. Aday sayısını CV'ndeki gibi "more than two million" diye yaz; kesin sayıya bakmadım.
+            <br /><span className="small">Kullanım: not ortalaması paragrafında, kapasiteni gösteren tek bir cümle. Açılış cümlesi yapma.</span>
+            <br /><i lang="en">"I entered Özyeğin on a full merit scholarship after ranking 2,419th among more than two million candidates in the national entrance exam, with all 80 mathematics and science questions correct."</i>
+          </li>
+          <li>
+            <b>İngilizce: bir yıl hazırlık ve sınav sonucu.</b> <B k="belge" /> Kayıtta "B2–C1 seviyesinde" diyorsun. Transkriptte 2020-21'de ENG B1 ve ENG B2 hazırlık kurları var. TOEFL iBT (14 Kasım 2026) sonucun: genel 4,0 (80), Okuma 4,0, Dinleme 4,5, Yazma 2,0, Konuşma 5,0, CEFR B2.
+            <br /><span className="small">Kullanım: mektupta dil düzeyini iddia etme, bunu sınav sonucu gösterir. Yazma puanın düşük olduğu için mektubun dili de dikkatle okunur: sade, kısa cümleler kur ve göndermeden önce birine okut. CV'ndeki "English — C1" yerine "B2 (TOEFL iBT 80)" yaz.</span>
+          </li>
+          <li>
+            <b>Work and Travel, ABD, 2025 yazı.</b> <B k="beyan" /> Kayıtta staj yerine Work and Travel'ı seçtiğini, İngilizcenin çok geliştiğini, çok sosyalleştiğini ve hayata dair çok şey öğrendiğini söylüyorsun. Bu deneyim CV'nde yok, klasörde de belgesi yok. TOEFL'de en yüksek puanın Konuşma'da (5,0); bu, anlattığınla uyumlu.
+            <br /><span className="small">Kullanım: yurt dışındaki programlarda, özellikle ülke değiştirmeyi gerektiren Erasmus Mundus'ta tek cümle: başka bir ülkede kendi başına yaşadın ve çalıştın. Mektupta anarsan CV'ne de ekle (yer, aylar, iş).</span>
+            <br /><i lang="en">"In summer 2025 I lived and worked in the United States on the Work and Travel program, my first experience of living on my own abroad."</i>
+          </li>
+          <li>
+            <b>Bitirme projesi: Emre Sefer'le bir yıl, finansta makine öğrenmesi.</b> <B k="belge" /> Kayıtta "bir sene boyunca ETF fiyat tahmini, biraz da duygu analizi" diyorsun. Transkriptte CS 401 B (2024-25 Bahar), CS 402 B+ (2025-26 Güz) ve aynı yıl CS 440 Finansta Makine Öğrenmesi B var. Bitirme raporu ve katkı özeti senin payını gösteriyor: emtia veri hattı, haber duygu topluluğu, walk-forward ve purged CV.
+            <br /><span className="small">Kullanım: mektubun merkezi. Özyeğin taslağın bunu iyi kullanıyor. Sayı yazarken hangisi olduğunu belirt: CV'ndeki Sharpe 0,89 standart backtest sonucu, 0,47 ise walk-forward (örneklem dışı). Mektupta 0,47 ve "27 dönemin 22'si kârlı" daha güvenilir okunur.</span>
+          </li>
+          <li>
+            <b>Danışmanının sektör geçmişi.</b> <Src k="resmi" /> Kayıtta "Goldman Sachs'ta, J.P. Morgan'da çalışmış bir hoca" diyorsun. Özyeğin profili de bunu yazıyor: 2015 sonundan sonra Goldman Sachs ve J.P. Morgan'da "quantitative strategist and applied ML researcher" olarak çalışmış. Doktorası Carnegie Mellon'dan.
+            <br /><span className="small">Kullanım: Özyeğin mektubunda "neden bu hoca" sorusunun gerekçesi. Yurt dışı mektuplarında projeyi kimin yönettiğini bir yan cümleyle söyle. Hocanın sana ne kattığını yazarken yalnızca gerçekten olanı yaz.</span>
+          </li>
+          <li>
+            <b>Finans ilgin bitirme projesinden ibaret değil.</b> <B k="beyan" /> Kayıtta üç şey anlatıyorsun. Yapı Kredi'nin backend mülakatında backend yerine finansla ilgilendiğini anlattın. Dubai merkezli bir nicel finans şirketinin mülakatına girdin ve matematik ile kod sorularında takıldın. Ayrıca "kendime en çok güvendiğim alan Quantitative Finance" diyorsun.
+            <br /><span className="small">Kullanım: nicel finans programlarında (<P k="goethe/quantitative-finance-msq">Goethe MSQ</P>, <P k="kiel/quantitative-finance">Kiel</P>, <P k="ulm/finance">Ulm</P>, <P k="konstanz/mathematical-finance">Konstanz</P>) "neden yüksek lisans" sorusunun cevabı: bir sektör mülakatı sana nicel temelindeki eksiği gösterdi. Şirketin adını ve reddedildiğini yazma; gördüğün eksiği yaz.</span>
+            <br /><i lang="en">"Interviewing for a quantitative role showed me that my project work had moved ahead of my mathematical foundations. I want a master's to close that gap."</i>
+          </li>
+          <li>
+            <b>Yeni bir alanı hızlı öğrenmek: 10 günde sıfırdan oyun.</b> <B k="beyan" /> Kayıtta, oyun geliştirme deneyimin yokken Dream Games'in case'i için Unity ile 10 günde bir oyun yaptığını ve case aşamasını geçtiğini anlatıyorsun. CV'ndeki "Boom Boom Cube" bu proje.
+            <br /><span className="small">Kullanım: bilgisayar bilimi ve yazılım programlarında öğrenme hızını gösteren bir cümle. Makine öğrenmesi ya da finans mektubunda oyunu ana hikâye yapma; yönün belirsizmiş gibi okunur.</span>
+          </li>
+          <li>
+            <b>Algoritmaya ve backend'e kendi başına dönmek.</b> <B k="beyan" /> Kayıtta Madlen'den sonra bir backend mülakatı için 30–40 gün çalıştığını anlatıyorsun: SQL'i sıfırdan öğrendin, LeetCode'da SQL ve veri yapıları/algoritma soruları çözdün, kodu elle yazdın, .NET, C# ve katmanlı mimari çalıştın. Bunu "yaptığım en sıkı çalışmalardan biri" diye anıyorsun. CV'ndeki .NET 8 projesi (Nomisma) bu döneme uyuyor.
+            Transkriptte CS 201 Veri Yapıları ve Algoritmalar beşinci denemede C- ile geçilmiş.
+            <br /><span className="small">Kullanım: zayıf notu tek başına bırakma, sonra ne yaptığını göster. Not paragrafının en güçlü cümlesi bu olabilir. Abartma; mülakatta sorulabilir.</span>
+            <br /><i lang="en">"Data structures and algorithms was the course I struggled with most. In 2026 I went back to it on my own and spent six weeks solving algorithm and SQL problems by hand."</i>
+          </li>
+          <li>
+            <b>Yapay zekâ araçlarının senin öğrenmeni nasıl etkilediğini fark etmek.</b> <B k="beyan" /> Kayıtta, iki yıl yapay zekâyı yoğun kullandıktan sonra canlı kodlama becerinin zayıfladığını fark ettiğini ve bilerek elle yazmaya döndüğünü söylüyorsun.
+            <br /><span className="small">Kullanım: yapay zekâ ve yazılım mühendisliği programlarında öz farkındalık örneği. Araştırma ilgine de giriş olabilir: bu araçlar ne zaman yardım eder, ne zaman zarar verir? "Artık kimse kod yazmıyor" gibi kesin hükümler yazma.</span>
+          </li>
+          <li>
+            <b>İşte öğrendiğin mühendislik alışkanlıkları.</b> <B k="belge" /> (CV) Kayıtta Madlen'de case'i ve CEO görüşmesini geçip işe alındığını, bir ayda frontend, backend ve Python modülleri yazdığını anlatıyorsun. Öğrendiklerinin çoğunu case'lerden ve işten öğrendiğini de söylüyorsun. Gözden geçirilmeden üretime giden bir değişikliğin iki gün hatalı kaldığını da orada gördün.
+            <br /><span className="small">Kullanım: test, sürüm kontrolü ve yeniden üretilebilirlik alışkanlıklarını anlatan paragraf (Özyeğin taslağındaki mühendislik paragrafı gibi). İşten çıkarıldığını mektupta anlatma. Mülakatta sorulursa kısa ve dürüst cevap ver: çalışma kısa sürdü; o hatadan sonra neyi farklı yaptığını söyle.</span>
+          </li>
+          <li>
+            <b>Genişlikten derinliğe.</b> <B k="beyan" /> Kayıtta frontend, backend, veri bilimi, makine öğrenmesi, oyun geliştirme ve oyunda product rolünü denediğini, ama hiçbirinde derinleşmediğini söylüyorsun. "Yeter ki bir şeye başlayayım, kendimi tamamen vermeye hazırım" diyorsun.
+            <br /><span className="small">Kullanım: "neden şimdi yüksek lisans" sorusunun dürüst cevabı: işte ve case'lerde geniş deneyim kazandın, şimdi tek bir alanda derinleşmek istiyorsun. Mektup kararsız görünmesin. Her program için tek bir yön seç ve o yönün geçmişteki izini göster. Finansta makine öğrenmesi için bu iz: bitirme projesi, CS 440 ve nicel finans mülakatı.</span>
+          </li>
+          <li>
+            <b>Not ortalaması: dürüst ve kısa.</b> <B k="celiski" /> Kayıtta "ilk 1–2 seneyi iyi değerlendirmedim", "sınavlarımın hepsini geçtim, derslerimin hepsini verdim" ve "son 2 yıl beni ben yapan süreçti" diyorsun. Transkript başka bir şey gösteriyor:
+            <ul>
+              <li>En iyi yılın ilk yıl: 2,97 · 2,93 · yaz okulu 4,00.</li>
+              <li>En düşük dönemler 2022-23 Bahar (1,63) ve 2023-24 Güz (1,55).</li>
+              <li>Birçok dersi F veya W'den sonra tekrar aldın. CS 201'i beşinci denemede geçtin.</li>
+              <li>Son iki yılın ilk üç döneminde ortalama 2,13 ile 2,83 arasında. Asıl yükseliş son tam dönemde: 2025-26 Güz, 3,00.</li>
+            </ul>
+            <span className="small">Kullanım: "ikinci ve üçüncü yılda notlarım düştü, bazı temel dersleri tekrarladım, en iyi dönemim son dönemdi" yaz. Özyeğin taslağın bunu doğru yazıyor. "Son iki yılda notlarım düzenli yükseldi" deme; transkript bunu göstermiyor. Son iki yılı notlarla değil, yönünü bulmanla anlat: proje, CS 440, iş. Kayıtta düşüşün nedeni olarak yalnızca "keyfime göre takıldığım bir dönem" var. Mektupta bahane arama, tek cümleyle kabul et.</span>
+          </li>
+          <li>
+            <b>Kariyer hedefi: programa uygun ve gerçekten inandığın bir hedef.</b> <B k="beyan" /> Kayıtta yüksek lisansın değerinden şüphe ediyorsun ("akademiyle piyasa çok farklı", "26 yaşında olacağım"). Bu şüphe doğal, ama mektuptaki hedef net olmalı.
+            <br /><span className="small">Kullanım: tezli ve araştırma programlarında (Özyeğin, <Link to="/soru-cevap?s=abd-hoca-maili">ABD doktora mailleri</Link>) hedefin doktora ya da araştırma olsun. Almanya ve İtalya'daki uygulamalı MSc'lerde nicel araştırma ya da makine öğrenmesi mühendisliği olabilir. Aynı okula iki farklı hedef yazma. Referans mektuplarındaki hedef de aynı olsun.</span>
+          </li>
+          <li>
+            <b>Burs gerekçesi.</b> <B k="beyan" /> Kayıtta ancak hem öğrenim ücreti hem yaşam masrafı karşılanırsa gidebileceğini ve aileden destek alamayacağını söylüyorsun. Kayıtta Almanya bloke hesabı "13.000 €" geçiyor; atlastaki 2026 tutarı yılda 11.904 € (ayda 992 €).
+            <br /><span className="small">Kullanım: burs mektubunda (Erasmus Mundus, DAAD, İtalya'daki bölgesel DSU bursları) ihtiyacını tek ve sade bir cümleyle söyle. Aile ve miras ayrıntısı yazma.</span>
+          </li>
+        </ol>
+
+        <h3>Mektuba yazma</h3>
+        <ul>
+          <li>Torpil ve tanıdık şikâyetleri; okul arkadaşların ve aileleri hakkındaki yorumlar; kişi adları.</li>
+          <li>Ailenin maddi durumu, ev ve araba satma planı, babanla ilgili konular (güvenlik soruşturması dahil).</li>
+          <li>Maaş beklentileri ve iş piyasasının kötülüğü. "İş bulamadığım için yüksek lisans" diye okunabilecek her cümle zarar verir; gerekçen akademik olmalı.</li>
+          <li>Ret listesi (Dream Games, Peak, Yapı Kredi, Singapur, Hollanda ve Dubai'deki şirketler) ve Madlen'den çıkarılman.</li>
+          <li>ML veya finans programına yazıyorsan oyun ve product yönelimin.</li>
+          <li>"Hiçbirinde kendimi tam özgüvenli hissetmiyorum" gibi iç ses cümleleri. Kayıtta dürüst olman iyi. Mektupta bunun yerine ne bildiğini ve ne öğrenmek istediğini yaz.</li>
+        </ul>
+
+        <h3>Başvurudan önce düzelt: CV ve belgeler aynı şeyi söylemeli</h3>
+        <p>
+          Kayıtta "CV'mi biraz şişirdim" diyorsun. Komisyon niyet mektubunu, CV'yi, transkripti ve referans mektuplarını yan yana okur. Sefer ve işverenin yalnızca gördüklerini yazar. Mektupta belgeyle desteklenemeyen hiçbir sayı ya da tarih olmamalı.
+        </p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Konu</th><th>CV veya kayıt</th><th>Belge veya öbür kaynak</th><th>Ne yapmalı</th></tr></thead>
+            <tbody>
+              <tr><td>Lise ortalaması</td><td>CV: 98,7 / 100</td><td>MEB diploma puanı 97,56</td><td>CV'yi 97,56 yap.</td></tr>
+              <tr><td>İngilizce</td><td>CV: C1 · kayıt: B2–C1</td><td>TOEFL: CEFR B2, Yazma 2,0</td><td>CV'ye "B2 (TOEFL iBT 80)" yaz.</td></tr>
+              <tr><td>Eurtifact</td><td>CV: "Mar 2026 – Present"</td><td>Kayıtlarda Madlen'den sonra iş aradığını, referansla girdiğin backend mülakatından ret aldığını ve "40.000 liraya her pozisyona razıyım" dediğini anlatıyorsun. Eurtifact adı hiç geçmiyor.</td><td>Mektupta, CV'de ve işveren referansında gerçek başlangıç tarihi olsun. Bu tarih sorulursa iş yerinin yazısıyla kanıtlanabilmeli.</td></tr>
+              <tr><td>Quick and Quality Coding</td><td>CV: Haziran 2024 – Mayıs 2025 (11 ay)</td><td>Kayıtta "3. sınıfın yazında Kayseri'de bir staj" ve "üniversitede uzun dönem bir yerde çalışmadım" diyorsun.</td><td>Süre gerçekse kalsın. Yalnızca yaz stajıysa tarihi düzelt.</td></tr>
+              <tr><td>Sharpe oranı</td><td>CV: 0,89</td><td>Rapor: 0,89 standart backtest, 0,47 walk-forward</td><td>Mektupta hangi sonuç olduğunu yaz.</td></tr>
+              <tr><td>Notlar</td><td>Kayıt: "hepsini geçtim", "ilk yıllar zayıftı"</td><td>Transkript: F/W tekrarları var; zayıf olan 2. ve 3. yıl</td><td>Mektupta transkriptteki hâli yaz.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Hangi programda hangi notlar</h3>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Program türü</th><th>Öne çıkacak notlar</th></tr></thead>
+            <tbody>
+              <tr><td>Özyeğin tezli YL, Emre Sefer'le (<P k="ozu/yapay-zeka">Yapay Zekâ</P>)</td><td>1, 4, 5, 8, 10, 12, 13</td></tr>
+              <tr><td>Almanya ve İtalya'da bilgisayar bilimi, veri bilimi, yapay zekâ</td><td>2, 4, 7, 8, 9, 10, 11, 12</td></tr>
+              <tr><td>Nicel finans ve matematiksel finans</td><td>1, 4, 6, 12, 13; matematik notlarından MATH 103 A</td></tr>
+              <tr><td>Erasmus Mundus ve burslu programlar</td><td>2, 3, 4, 11, 14</td></tr>
+              <tr><td>ABD doktora (hoca maili ve SOP)</td><td>4, 5, 12, 13</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="small">
+          Özyeğin taslağın şu an 1, 4, 10, 12 ve 13'ü kullanıyor ve belgelerle uyumlu. Ekleyebileceğin en güçlü cümle 8 (CS 201'den sonra algoritmaya kendi başına dönmen). Taslaktaki "since March 2026 I have worked as a software engineer" cümlesi, yukarıdaki Eurtifact sorusunun cevabına bağlı.
+          Dil şartları: <Link to="/soru-cevap?s=toefl-80-nereye">TOEFL 4,0 (80) ile nereye başvurabilirim?</Link> · Referanslar: <Link to="/soru-cevap?s=referans-matematik-hocalari">Matematik hocalarından referans</Link>
+        </p>
+      </>
+    ),
+    unverified: [
+      "Work and Travel (ABD, 2025 yazı): klasörde belgesi yok, CV'de de yok. Yer, tarih ve yaptığın iş bilinmiyor.",
+      "Dream Games case'ini geçmen, Yapı Kredi, Singapur (AI Multiple), Hollanda ve Dubai süreçleri ve 30–40 günlük çalışma: yalnızca kayıttaki anlatım; belge yok.",
+      "Eurtifact'e başlangıç tarihi: CV Mart 2026 diyor, kayıtlar o dönemde iş aradığını anlatıyor. Kayıtların tam tarihi bilinmiyor (dosya tarihi 14 Haziran 2026). Dökümdeki \"Arkitekt\"in hangi şirket olduğu da bilinmiyor.",
+      "Quick and Quality Coding'deki çalışma süresi: CV 11 ay diyor, kayıt bir yaz stajı anlatıyor.",
+      "2020 YKS aday sayısı: ÖSYM istatistiğine bakılmadı; \"more than two million\" yazıldı.",
+      "Birinci kayıt 30. dakikada kesiliyor; devamı yazıya dökülmemiş, okunamadı.",
+    ],
+    sources: [
+      { label: "Özyeğin Yapay Zekâ ve Veri Mühendisliği: Emre Sefer profili (18 Kasım 2026)", url: "https://ai.ozyegin.edu.tr/en/emresefer-0" },
+      { label: "ÖSYM 2020-YKS sonuç ve yerleştirme belgeleri, MEB lise mezuniyet belgesi (profil/belgeler/)", url: "https://sonuc.osym.gov.tr/BelgeKontrol.aspx" },
+      { label: "TOEFL iBT sonuç belgesi, 14 Kasım 2026 (profil/belgeler/)", url: "https://www.ets.org/toefl/test-takers/ibt/scores/get-scores.html" },
+    ],
+  },
   {
     id: "referans-matematik-hocalari",
     title: "Matematik hocalarından referans: taslaklar",

@@ -46,6 +46,16 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: Türkiye temsilciliğinin eski Merkblatt'ı "en az 1 yıl" diyordu; yeni Merkblatt'ta ve `tuerkei.diplo.de` öğrenci sayfasında kural yazmıyor (başvuru `digital.diplo.de/studium` üzerinden). Kullanıcının pasaportu 01.08.2027'de bitiyor, yani hangi kural olursa olsun 2027 kışı için yenilenmeli.
   - Şu an: `checklist.json` → `c-passport` genel uyarı.
   - Nereden: `digital.diplo.de/studium` başvuru ekranı veya Ankara/İstanbul temsilciliği.
+- [ ] **Kariyer brainstorm kayıtlarındaki deneyimler (18 Kasım 2026 incelemesi)**
+  - Ne: Work and Travel (ABD, 2025 yazı; yer, aylar, iş), Dream Games case'ini geçmek, Yapı Kredi / AI Multiple (Singapur) / Hollanda / Dubai süreçleri, Madlen'den sonraki 30–40 günlük SQL-algoritma-.NET çalışması.
+  - Neden: yalnızca kullanıcının sesli kayıt dökümündeki anlatımı; klasörde belge yok, Work and Travel CV'de de yok. Birinci dökümün 30. dakikadan sonrası yazıya geçmemiş.
+  - Şu an: Soru-Cevap `niyet-mektubu-brainstorm` bu maddeleri "yalnızca anlatım" etiketiyle veriyor.
+  - Nereden: kullanıcının kendisi (Work and Travel için sponsor/program belgesi).
+- [ ] **CV ile kayıtlar arasındaki tarih tutarsızlıkları**
+  - Ne: CV'de Eurtifact "Mar 2026 – Present"; brainstorm kayıtları (dosya tarihi 14 Haziran 2026, içerik Madlen sonrası) iş aradığını ve referanslı backend mülakatından ret aldığını anlatıyor, Eurtifact adı geçmiyor (dökümdeki "Arkitekt" o olabilir). CV'de Quick and Quality Coding Haziran 2024 – Mayıs 2025 (11 ay); kayıtta "3. sınıf yazında Kayseri'de staj".
+  - Neden: kayıtların gerçek tarihi ve iş başlangıç belgeleri yok; yalnızca kullanıcı cevaplayabilir.
+  - Şu an: Soru-Cevap `niyet-mektubu-brainstorm` → "Başvurudan önce düzelt"; Özyeğin taslağı (`profil/basvuru/ozyegin-niyet-mektubu.md`) "since March 2026" diyor; `referans-kimden` ve `ikinci-referans-hoca` cevapları Mart 2026'yı kullanıyor.
+  - Nereden: kullanıcı; SGK hizmet dökümü veya iş yeri yazısı.
 
 ## Okul / koordinatör / enstitüye e-posta veya takdir yetkisi
 
