@@ -3,6 +3,8 @@
 // recommendation page and the DAAD scholarship database entry for the study scholarship (50026200).
 // Oxford's referee page returned 403; its rule is from a search excerpt. Program rules come from the
 // atlas records (school files and data/scholarships/*.json), read on the dates in their verifiedAt.
+// referans-matematik-hocalari: Özyeğin math staff page, Bilkent math faculty page and Edemen's Özyeğin
+// profile read on 18 Nov; exam facts from the ÖSYM and MEB documents in profil/belgeler/.
 import { Link } from "react-router-dom";
 import type { QaEntry } from "./index";
 import { P, U } from "./links";
@@ -28,12 +30,238 @@ function V({ k }: { k: "ok" | "moi" | "no" | "?" }) {
   return <span className="pill na">Belirsiz</span>;
 }
 
+/** Shared paragraph on pre-university math results, checked against the ÖSYM and MEB documents. */
+const MATH_BG = `Matematik altyapım üniversiteden önce de güçlüydü. Konya Meram Fen Lisesi'nden mezun oldum. 2020 YKS'de AYT Matematik ve Fen testlerinin 80 sorusunun hepsini doğru yaptım (Matematik 40/40); sayısal puan türünde Türkiye sıralamam 2.419 oldu ve Özyeğin Bilgisayar Mühendisliği'ne tam bursla yerleştim.`;
+
+const MAIL_OZ = `Konu: Yüksek lisans başvurularım için referans mektubu ricası (MATH 104, 2021-22 Bahar)
+
+Sayın Doç. Dr. Mehmet Öz,
+
+Ben Muzaffer Canan. 2021-22 Bahar döneminde sizden MATH 104 Mühendislik için Yüksek Matematik II dersini (C şubesi) aldım ve B+ ile geçtim. Temmuz 2026'da Özyeğin Bilgisayar Mühendisliği'nden mezun oldum. Şu an yazılım mühendisi olarak çalışıyorum ve yapay zekâ, veri bilimi ve nicel finans alanlarında yüksek lisans başvurularına hazırlanıyorum (Özyeğin, Almanya, İtalya ve Erasmus Mundus programları).
+
+Başvurduğum programların çoğu matematik altyapısına ayrıca bakıyor. Bölüm derslerindeki notlarım matematik derslerimdeki kadar güçlü değil; bu yüzden matematik tarafımı görmüş bir hocamdan referans almak benim için çok önemli. Olasılık ve stokastik süreçler alanınız, finansta makine öğrenmesi üzerine yaptığım bitirme projesiyle de örtüşüyor.
+
+${MATH_BG}
+
+Kalabalık bir dersti; beni hatırlamamanız çok doğal. Uygun görürseniz 15 dakikalık bir görüşmede kendimi tanıtmak isterim. Mektup yazacak kadar tanımadığınızı düşünürseniz bunu da tamamen anlarım.
+
+Ekte CV'm ve transkriptim var. Mektuplar, portalların size e-postayla göndereceği bağlantıyla yükleniyor. İlk son tarihler Ocak 2027 başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim. Kabul ederseniz programları ve son tarihleri tek bir tabloda göndereceğim.
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+Muzaffer Canan
+[Telefon]`;
+
+const MAIL_SALDI = `Konu: Özyeğin'deki MATH 103 dersinizden bir öğrenciniz: referans mektubu ricası
+
+Sayın Doç. Dr. Naci Saldı,
+
+Ben Muzaffer Canan. 2021-22 Güz döneminde Özyeğin'de sizden MATH 103 Mühendislik için Yüksek Matematik I dersini (D şubesi) aldım ve A ile geçtim. Bilkent'e geçtiğinizi gördüm; yeni görevinizde başarılar dilerim.
+
+Temmuz 2026'da Özyeğin Bilgisayar Mühendisliği'nden mezun oldum. Şu an yazılım mühendisi olarak çalışıyorum ve yapay zekâ, veri bilimi ve nicel finans alanlarında yüksek lisans başvurularına hazırlanıyorum (Almanya, İtalya, Erasmus Mundus ve Türkiye). Pekiştirmeli öğrenme ve stokastik kontrol üzerine çalışmalarınız ilgilendiğim alana çok yakın.
+
+Başvurduğum programların çoğu matematik altyapısına ayrıca bakıyor. Bölüm derslerindeki notlarım matematik derslerimdeki kadar güçlü değil; bu yüzden matematik tarafımı görmüş bir hocamdan referans almak benim için çok önemli. Sizin dersiniz üniversitedeki ilk dönemimdi ve transkriptimdeki en yüksek notlardan biri.
+
+${MATH_BG}
+
+Aradan dört yıl geçti; beni hatırlamamanız çok doğal. Uygun görürseniz kısa bir çevrimiçi görüşmede kendimi tanıtmak isterim. Mektup yazacak kadar tanımadığınızı düşünürseniz bunu da tamamen anlarım.
+
+Ekte CV'm ve transkriptim var. Mektuplar, portalların size e-postayla göndereceği bağlantıyla yükleniyor. İlk son tarihler Ocak 2027 başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim.
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+Muzaffer Canan
+[Telefon]`;
+
+const MAIL_ERBAY = `Konu: Yüksek lisans başvurularım için referans mektubu ricası (MATH 212, 2022-23 Güz)
+
+Sayın Prof. Dr. Saadet Erbay,
+
+Ben Muzaffer Canan. 2022-23 Güz döneminde sizden MATH 212 Diferansiyel Denklemler dersini (B şubesi) aldım ve B ile geçtim. Temmuz 2026'da Özyeğin Bilgisayar Mühendisliği'nden mezun oldum. Şu an yazılım mühendisi olarak çalışıyorum ve yapay zekâ, veri bilimi ve nicel finans alanlarında yüksek lisans başvurularına hazırlanıyorum (Özyeğin, Almanya, İtalya ve Erasmus Mundus programları).
+
+Başvurduğum programların çoğu matematik altyapısına ayrıca bakıyor. Bölüm derslerindeki notlarım matematik derslerimdeki kadar güçlü değil; bu yüzden matematik tarafımı görmüş bir hocamdan referans almak benim için çok önemli.
+
+${MATH_BG}
+
+Kalabalık bir dersti; beni hatırlamamanız çok doğal. Uygun görürseniz 15 dakikalık bir görüşmede kendimi tanıtmak isterim. Mektup yazacak kadar tanımadığınızı düşünürseniz bunu da tamamen anlarım.
+
+Ekte CV'm ve transkriptim var. Mektuplar, portalların size e-postayla göndereceği bağlantıyla yükleniyor. İlk son tarihler Ocak 2027 başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim.
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+Muzaffer Canan
+[Telefon]`;
+
+const MAIL_EDEMEN = `Konu: Yüksek lisans başvurularım için referans mektubu ricası (MATH 217, 2022-23 Yaz)
+
+Sayın Dr. Öğr. Üyesi Çağatay Edemen,
+
+Ben Muzaffer Canan. 2022-23 yaz okulunda sizden MATH 217 Olasılık ve İstatistik dersini (A şubesi) aldım ve B ile geçtim. Bu dersi bahar döneminde geçememiştim; yazın sizin dersinizde tekrar alıp konuyu asıl orada oturttum. Olasılık ve istatistik, sonradan bitirme projemde (finansta makine öğrenmesi) en çok kullandığım konu oldu.
+
+Temmuz 2026'da Özyeğin Bilgisayar Mühendisliği'nden mezun oldum. Şu an yazılım mühendisi olarak çalışıyorum ve yapay zekâ, veri bilimi ve nicel finans alanlarında yüksek lisans başvurularına hazırlanıyorum (Özyeğin, Almanya, İtalya ve Erasmus Mundus programları). Bu programların çoğu matematik altyapısına ayrıca bakıyor; bu yüzden matematik tarafımı görmüş bir hocamdan referans almak benim için çok önemli.
+
+${MATH_BG}
+
+Beni hatırlamamanız çok doğal. Uygun görürseniz 15 dakikalık bir görüşmede kendimi tanıtmak isterim. Mektup yazacak kadar tanımadığınızı düşünürseniz bunu da tamamen anlarım.
+
+Ekte CV'm ve transkriptim var. Mektuplar, portalların size e-postayla göndereceği bağlantıyla yükleniyor. İlk son tarihler Ocak 2027 başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim.
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+Muzaffer Canan
+[Telefon]`;
+
+const MAIL_KIRAC = `Konu: Yüksek lisans başvurularım için referans mektubu ricası (CS 401/402 bitirme projesi)
+
+Furkan Hocam merhaba,
+
+Ben Muzaffer Canan. Bitirme projemi sizin CS 401 (2024-25 Bahar, B) ve CS 402 (2025-26 Güz, B+) derslerinizde, Emre Sefer Hoca'nın danışmanlığında yaptım. Olaylara dayalı finansal tahmin üzerine bir projeydi: teknik gösterge görsellerinden ViT ve ConvMixer modelleri, haber başlıklarından da FinBERT tabanlı bir topluluk modeli kurduk. Öneri, ara rapor, sunum ve demo sizin dersinizde değerlendirildi.
+
+Temmuz 2026'da mezun oldum. Şu an yazılım mühendisi olarak çalışıyorum ve yapay zekâ, veri bilimi ve nicel finans alanlarında yüksek lisans başvurularına hazırlanıyorum (Özyeğin, Almanya, İtalya ve Erasmus Mundus programları). Programların çoğu iki akademik referans istiyor; birini Emre Hoca'dan istedim. Projeyi farklı bir açıdan, sunum ve demo tarafından gördüğünüz için ikinci mektubu sizden rica etmek istiyorum.
+
+Bölüm derslerindeki notlarım matematik derslerimdeki kadar güçlü değil. ${MATH_BG}
+
+Projedeki katkılarımı özetleyen bir sayfalık notu, CV'mi, transkriptimi ve bitirme raporumuzu ekte paylaşıyorum. Mektuplar, portalların size e-postayla göndereceği bağlantıyla yükleniyor. İlk son tarihler Ocak 2027 başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim. Uygun görürseniz kısa bir görüşme de yapabiliriz. Güçlü bir mektup yazabileceğinizi düşünmüyorsanız bunu da tamamen anlarım.
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+Muzaffer Canan
+[Telefon]`;
+
+const MAIL_SOZER = `Konu: Yüksek lisans başvurularım için referans mektubu ricası (CS 320, 2023-24 Bahar)
+
+Sayın Prof. Dr. Hasan Sözer,
+
+Ben Muzaffer Canan. 2023-24 Bahar döneminde sizden CS 320 Yazılım Mühendisliği dersini aldım ve B ile geçtim. Dersin projesinde [ekip, proje konusu ve senin rolün: bir cümle] üzerinde çalıştım. Temmuz 2026'da mezun oldum; şu an Eurtifact'te backend ağırlıklı yazılım mühendisi olarak çalışıyorum (Python, FastAPI, PostgreSQL, Kubernetes) ve derste öğrendiklerimi her gün kullanıyorum.
+
+Yapay zekâ, veri bilimi ve yazılım alanlarında yüksek lisans başvurularına hazırlanıyorum (Özyeğin, Almanya, İtalya ve Erasmus Mundus programları). Programların çoğu iki akademik referans istiyor; birini bitirme projesi danışmanım Emre Sefer Hoca'dan istedim. İkinci mektubu, yazılım mühendisliği tarafımı görmüş bir hocam olarak sizden rica etmek istiyorum.
+
+Bölüm derslerindeki notlarım matematik derslerimdeki kadar güçlü değil. ${MATH_BG}
+
+Kalabalık bir dersti; beni hatırlamamanız çok doğal. Uygun görürseniz 15 dakikalık bir görüşmede kendimi tanıtmak isterim. Ekte CV'm ve transkriptim var. İlk son tarihler Ocak 2027 başında; mektubu [15 Aralık] civarına yetiştirebilirseniz çok rahat ederim. Mektup yazacak kadar tanımadığınızı düşünürseniz bunu da tamamen anlarım.
+
+Vakit ayırdığınız için teşekkür ederim.
+
+Saygılarımla,
+Muzaffer Canan
+[Telefon]`;
+
 /** Mail link for an instructor address. */
 function M({ e }: { e: string }) {
   return <a className="mono" href={`mailto:${e}`}>{e}</a>;
 }
 
 export const QA_2026_11_18: QaEntry[] = [
+  {
+    id: "referans-matematik-hocalari",
+    title: "Matematik hocalarından referans: taslaklar",
+    q: "CS notlarım düşük ve bölüm hocaları beni tanımıyor; şansımı artırmak için birden fazla hocaya yazmak istiyorum. Matematik notlarım genelde yüksekti; TEOG'da yüksek derece yapıp Meram Fen Lisesi'ni kazandım, YKS'de 80'de 80 yapıp Özyeğin'e tam bursla girdim. Bunu anlatıp matematiğimi göstermek için temel bilimlerden referans istemek istiyorum. Emre Sefer'e ve Reyhan Hoca'ya zaten yazdım. Her hoca için ayrı bir mail taslağı hazırla.",
+    topic: "Başvuru belgeleri",
+    asked: "2026-11-18",
+    checked: "2026-11-18",
+    short:
+      "Altı hoca için taslak hazır: dört matematik hocası (Mehmet Öz, Naci Saldı, Saadet Erbay, Çağatay Edemen) ve iki bölüm hocası (Furkan Kıraç, Hasan Sözer). Naci Saldı artık Bilkent'te; onun adresi değişti. Söylediklerinden ikisini belgelerine göre düzelttim: lise Meram Fen Lisesi (Konya), \"80'de 80\" AYT Matematik ve Fen'in toplamı. Matematik notların her derste yüksek değil: Doğrusal Cebir D. Taslaklar yalnızca belgelenen notları anıyor.",
+    body: () => (
+      <>
+        <h3>Önce belgelerle kontrol</h3>
+        <p>Söylediklerini ÖSYM sonuç belgesi, yerleştirme belgesi, MEB mezuniyet belgesi ve transkriptle karşılaştırdım.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Söylediğin</th><th>Belgede</th><th>Taslakta</th></tr></thead>
+            <tbody>
+              <tr><td>"Berenfer Lisesi"</td><td>Meram Fen Lisesi, Konya (19.06.2020 mezun, diploma puanı 97,56)</td><td>"Konya Meram Fen Lisesi"</td></tr>
+              <tr><td>"Türkiye'nin en iyi liselerinden"</td><td>Belgelerde böyle bir bilgi yok.</td><td>Yazılmadı. Okul adı yeterli.</td></tr>
+              <tr><td>TEOG'da yüksek derece</td><td>Belgelerde TEOG sonucu yok.</td><td>Yazılmadı (aşağıya bak).</td></tr>
+              <tr><td>YKS'de "80'de 80"</td><td>AYT Matematik 40 doğru 0 yanlış; Fizik 14, Kimya 13, Biyoloji 13, hepsi yanlışsız. Yani AYT sayısalın 80 sorusunun hepsi doğru. TYT Temel Matematik 34 doğru 5 yanlış.</td><td>"AYT Matematik ve Fen testlerinin 80 sorusunun hepsini doğru yaptım (Matematik 40/40)"</td></tr>
+              <tr><td>Sıralama</td><td>SAY başarı sırası 2.674; okul puanıyla Y-SAY 2.419.</td><td>"sayısal puan türünde Türkiye sıralamam 2.419"</td></tr>
+              <tr><td>Tam burs</td><td>Yerleştirme: "Bilgisayar Mühendisliği (İngilizce) (Burslu)", 6. tercih.</td><td>"tam bursla yerleştim"</td></tr>
+              <tr><td>Matematik notları genelde yüksek</td><td>MATH 103 A · MATH 104 B+ · MATH 212 B · MATH 217 B (ikinci denemede) · MATH 211 Doğrusal Cebir D (ikinci denemede) · CS 112 Ayrık Matematik C+</td><td>Her mailde yalnızca o hocanın dersi ve notu var.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><b>CV'nde lise ortalaman 98,7 / 100 yazıyor; MEB belgesinde diploma puanın 97,56.</b> Başvurudan önce CV'yi düzelt; komisyon iki belgeyi yan yana görür.</li>
+          <li><b>Doğrulanmış en güçlü kozun Doğrusal Cebir değil, Analiz (MATH 103 A).</b> Makine öğrenmesi programları doğrusal cebire ayrıca bakar ve D notu transkriptte görünür. Mektup bunu silemez. Bu yüzden taslaklarda "matematik notlarım hep yüksekti" gibi genel bir cümle yok.</li>
+          <li><b>TEOG'u yazmamanı öneririm.</b> Ortaokul sınavı yüksek lisans komisyonu için zayıf bir bilgi; YKS sonucu hem daha yeni hem belgeli. Yine de eklemek istersen puanını ya da yüzdeliğini belgeden alıp tek cümle ekle.</li>
+          <li><b>ÖSYM sonuç belgesini hocaya gönderme.</b> Belgede T.C. kimlik numaran yazıyor. Sınav sonucu CV'nde zaten var. Hoca isterse gönderirsin.</li>
+        </ul>
+
+        <h3>Kime yazmalı</h3>
+        <p>Kadroya 18 Kasım 2026'da baktım. Matematik bölümü bugün Mühendislik Fakültesi altında "Matematik Mühendisliği" adıyla duruyor.</p>
+        <div className="tbl-wrap">
+          <table className="qa-table">
+            <thead><tr><th>Hoca</th><th>Ders ve not</th><th>Bugün</th><th>E-posta</th><th>Değerlendirme</th></tr></thead>
+            <tbody>
+              <tr className="qa-group"><td colSpan={5}>Matematik</td></tr>
+              <tr><td>Doç. Dr. Mehmet Öz</td><td>MATH 104 B+ · 2021-22 Bahar</td><td>Özyeğin, olasılık ve stokastik süreçler <Src k="resmi" /></td><td className="mono">mehmet.oz@ozyegin.edu.tr</td><td><b>İlk sıra.</b> Hâlâ Özyeğin'de ve alanı finans ve makine öğrenmesine en yakın olan hoca.</td></tr>
+              <tr><td>Doç. Dr. Naci Saldı</td><td>MATH 103 A · 2021-22 Güz</td><td>Bilkent Matematik <Src k="resmi" /></td><td className="mono">naci.saldi@bilkent.edu.tr</td><td><b>En yüksek notun onun dersinde.</b> Alanı pekiştirmeli öğrenme ve stokastik kontrol. Eski Özyeğin adresine yazma.</td></tr>
+              <tr><td>Prof. Dr. Saadet Erbay</td><td>MATH 212 B · 2022-23 Güz</td><td>Özyeğin, uygulamalı matematik <Src k="resmi" /></td><td className="mono">saadet.erbay@ozyegin.edu.tr</td><td>Not orta. Profesör imzası ağırlık taşır, ama seni hatırlaması zor.</td></tr>
+              <tr><td>Dr. Öğr. Üyesi Çağatay Edemen</td><td>MATH 217 B · 2022-23 Yaz (baharda F)</td><td>Özyeğin, Elektrik-Elektronik Müh. <Src k="resmi" /></td><td className="mono">cagatay.edemen@ozyegin.edu.tr</td><td>Yaz okulu sınıfı genelde küçük olur; seni hatırlıyor olabilir. Tekrar alıp geçtiğin ders, taslakta bunu açıkça yazdım.</td></tr>
+              <tr className="qa-group"><td colSpan={5}>Bilgisayar Mühendisliği</td></tr>
+              <tr><td>Doç. Dr. Furkan Kıraç</td><td>CS 401 B · CS 402 B+ · CS 321 D+</td><td>Özyeğin (kadro sayfası, 16 Kasım)</td><td className="mono">furkan.kirac@ozyegin.edu.tr</td><td>Projeni değerlendirdi. İkinci akademik referans için hâlâ en güçlü aday.</td></tr>
+              <tr><td>Prof. Dr. Hasan Sözer</td><td>CS 320 B · 2023-24 Bahar</td><td>Özyeğin, bölüm başkanı (kadro sayfası, 16 Kasım)</td><td className="mono">hasan.sozer@ozyegin.edu.tr</td><td>Taslakta CS 320 projesini senin doldurman gereken bir boşluk var.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="small">
+          Taslak yazmadıklarım: Handan Borluk (bölüm başkanı; MATH 103/104 syllabuslarında adı var, ama SIS'e göre senin şubelerine girmedi), Can Deha Karıksız (MATH 211 D) ve Koray Düztaş (PHYS 101 B; fizik bu programlar için matematik kadar işe yaramaz). Bölüm hocaları için ayrıntılı değerlendirme: <Link to="/soru-cevap?s=ikinci-referans-hoca">Emre Sefer dışında kimden referans?</Link>
+        </p>
+
+        <h3>Çok hocaya yazmak: nasıl yapılır</h3>
+        <ul>
+          <li><b>Hepsine aynı gün yazabilirsin, ama her mail o hocaya özel olmalı.</b> Taslaklarda ders, dönem, şube ve not hocaya göre değişiyor. Bir hocanın adını başka bir hocanın mailinde unutmamak için göndermeden önce kontrol et.</li>
+          <li><b>Hocaya "hayır" deme yolu bırak.</b> Taslaklarda "mektup yazacak kadar tanımadığınızı düşünürseniz anlarım" cümlesi bunun için var. Zorla alınan bir mektup, mektup olmamasından kötü olabilir.</li>
+          <li><b>Hoca yalnızca kendi gördüğünü yazabilir.</b> YKS sonucunu mektuba geçirmesi beklenmez; o bilgi, hocanın seni neden ciddiye alması gerektiğini anlatmak için mailde. Mektubun değeri, "derste matematiği iyi kavradı" demesinden gelir.</li>
+          <li><b>Kabul eden hoca sayısı ihtiyacından fazla olursa programlara dağıt.</b> Çoğu program iki, bazıları üç mektup istiyor. İstenenden fazla mektup yükleme. Matematik hocasının mektubunu matematik ağırlıklı programlara ver: <P k="heidelberg/mmlds">Heidelberg MMLDS</P>, <P k="lmu/statistics-and-data-science">LMU Statistics &amp; DS</P>, <P k="tum/mathematics-in-data-science">TUM Math. in DS</P>, <P k="goethe/quantitative-finance-msq">Goethe MSQ</P>, <P k="kiel/quantitative-finance">Kiel Quant. Finance</P>, <P k="ulm/finance">Ulm Finance</P>, <P k="konstanz/mathematical-finance">Konstanz Math. Finance</P>, <Em id="maths-disc">MathS-DiSC</Em>. Bilgisayar ve yapay zekâ programlarında Sefer ve bir bölüm hocası öne geçsin.</li>
+          <li><b>Sefer'e yazdığın maile göre Özyeğin Yapay Zekâ başvurusu bu pazar kapanıyor.</b> Yeni hocalardan bu kadar kısa sürede mektup isteme. Taslaklardaki son tarih Ocak 2027'deki yurt dışı başvuruları için.</li>
+          <li><b>Ekler:</b> CV ve transkript (İngilizce). Kıraç'a ayrıca katkı özeti ve bitirme raporu; özetin "Prepared for" satırını değiştir.</li>
+        </ul>
+
+        <h3>Mehmet Öz</h3>
+        <p className="small">Alıcı: <span className="mono">mehmet.oz@ozyegin.edu.tr</span></p>
+        <pre className="qa-mail">{MAIL_OZ}</pre>
+
+        <h3>Naci Saldı</h3>
+        <p className="small">Alıcı: <span className="mono">naci.saldi@bilkent.edu.tr</span> (Bilkent Matematik kadro sayfası). Syllabustaki Özyeğin adresi artık geçerli olmayabilir.</p>
+        <pre className="qa-mail">{MAIL_SALDI}</pre>
+
+        <h3>Saadet Erbay</h3>
+        <p className="small">Alıcı: <span className="mono">saadet.erbay@ozyegin.edu.tr</span></p>
+        <pre className="qa-mail">{MAIL_ERBAY}</pre>
+
+        <h3>Çağatay Edemen</h3>
+        <p className="small">Alıcı: <span className="mono">cagatay.edemen@ozyegin.edu.tr</span> (Özyeğin profil sayfası)</p>
+        <pre className="qa-mail">{MAIL_EDEMEN}</pre>
+
+        <h3>Furkan Kıraç</h3>
+        <p className="small">Alıcı: <span className="mono">furkan.kirac@ozyegin.edu.tr</span></p>
+        <pre className="qa-mail">{MAIL_KIRAC}</pre>
+
+        <h3>Hasan Sözer</h3>
+        <p className="small">Alıcı: <span className="mono">hasan.sozer@ozyegin.edu.tr</span>. Göndermeden önce köşeli parantezdeki CS 320 projesini doldur.</p>
+        <pre className="qa-mail">{MAIL_SOZER}</pre>
+      </>
+    ),
+    unverified: [
+      "TEOG sonucu ve derecesi: belgelerinde yok; taslaklara yazılmadı.",
+      "Meram Fen Lisesi'nin \"Türkiye'nin en iyi liselerinden\" olduğu: resmi bir sıralamaya bakılmadı; taslaklara yazılmadı.",
+      "Mehmet Öz, Saadet Erbay, Furkan Kıraç ve Hasan Sözer'in e-postaları syllabuslardan; kişiler kadro sayfasında var, ama adresler profil sayfalarında tek tek açılmadı. Kıraç ve Sözer'in kadroda olduğu 16 Kasım'da okundu.",
+      "Hocaların seni hatırlayıp hatırlamadığı ve sınıf büyüklükleri belgelerden çıkmıyor.",
+      "Hasan Sözer'in bugün hâlâ bölüm başkanı olduğu 16 Kasım'daki kadro okumasına dayanıyor.",
+    ],
+    sources: [
+      { label: "Özyeğin Matematik Mühendisliği – Academic Staff (18 Kasım 2026)", url: "https://math.ozyegin.edu.tr/en/academic-staff" },
+      { label: "Bilkent Üniversitesi Matematik Bölümü – Faculty (Naci Saldı)", url: "https://math.bilkent.edu.tr/faculty.html" },
+      { label: "Özyeğin – Çağatay Edemen profil sayfası", url: "https://www.ozyegin.edu.tr/en/faculty/cagatayedemen" },
+      { label: "Özyeğin Bilgisayar Mühendisliği – Akademik Kadro (16 Kasım 2026)", url: "https://cs.ozyegin.edu.tr/tr/akademik-kadro" },
+      { label: "ÖSYM 2020-YKS sonuç ve yerleştirme belgeleri, MEB lise mezuniyet belgesi (profil/belgeler/)", url: "https://sonuc.osym.gov.tr/BelgeKontrol.aspx" },
+    ],
+  },
   {
     id: "ders-notlari-hocalar",
     title: "Derslerim: not, dönem, hoca ve e-posta",

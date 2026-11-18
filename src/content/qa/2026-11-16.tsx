@@ -228,7 +228,7 @@ export const QA_2026_11_16: QaEntry[] = [
           </table>
         </div>
         <p className="small">
-          Bölüm dışından iyi notların var: MATH 103 A (Naci Saldı), ECON 210 B+, MATH 217 B. Ama bunlar ilk yıllardaki kalabalık dersler ve bilgisayar bilimi programları için ağırlıkları düşük. CS 395 (Zafer Gürel, B-) ve CS 434 (Emre Kaplan, B-) hocaları bugünkü bölüm kadrosunda görünmüyor.
+          Bölüm dışından iyi notların var: MATH 103 A (Naci Saldı, şimdi Bilkent'te), ECON 210 B+, MATH 217 B. Ama bunlar ilk yıllardaki kalabalık dersler ve bilgisayar bilimi programları için ağırlıkları düşük. CS 395 (Zafer Gürel, B-) ve CS 434 (Emre Kaplan, B-) hocaları bugünkü bölüm kadrosunda görünmüyor.
         </p>
 
         <h3>Öneri</h3>
@@ -261,8 +261,7 @@ export const QA_2026_11_16: QaEntry[] = [
       "Furkan Kıraç'ın senin ekibinin sunumunu ve demosunu kendisinin izleyip izlemediği: CS 401/402 syllabusları yalnızca dersin hocası olduğunu ve notlandırmanın sunum ve demoyla yapıldığını yazıyor.",
       "Zafer Gürel (CS 395) ve Emre Kaplan (CS 434) bölüm kadrosunda görünmüyor; başka bir bölümde ya da yarı zamanlı olabilirler.",
       "Hocaların seni ne kadar tanıdığı ve CS 320 sınıfının büyüklüğü belgelerden çıkmıyor; bunu sen bilirsin.",
-      "Naci Saldı'nın bugünkü bölümüne ve unvanına bakılmadı.",
-    ],
+          ],
     sources: [
       { label: "Özyeğin Bilgisayar Mühendisliği – Akademik Kadro", url: "https://cs.ozyegin.edu.tr/tr/akademik-kadro" },
     ],

@@ -285,8 +285,9 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
 - [ ] **Zafer Gürel (CS 395) ve Emre Kaplan (CS 434) hâlâ Özyeğin'de mi**
   - Neden: Bilgisayar Mühendisliği kadro sayfasında yoklar; başka bölüm veya yarı zamanlı olabilirler.
   - Nereden: ozyegin.edu.tr personel araması.
-- [ ] **Naci Saldı'nın bugünkü bölümü ve unvanı**
+- [x] **Naci Saldı'nın bugünkü bölümü ve unvanı**
   - Neden: bakılmadı; MATH 103 hocası olarak yalnızca SIS syllabusunda geçiyor.
+  - 18 Kasım 2026: Bilkent Matematik kadro sayfasında Doç. Dr., e-posta naci.saldi@bilkent.edu.tr. Özyeğin Matematik Mühendisliği kadrosunda yok. Soru-Cevap `referans-matematik-hocalari` buna göre yazıldı.
 
 ## Parça 4: Aile desteği olmadan finansman (`aile-desteksiz-finansman`, 17 Kasım 2026)
 
@@ -462,3 +463,22 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: SIS'te dosya yüklenmemiş; hoca adı kaydedilmedi.
   - Şu an: tabloda "—".
   - Nereden: SIS şube ayrıntısı (kullanıcı giriş yapar).
+
+## Parça 8: Matematik hocalarından referans taslakları (`referans-matematik-hocalari`, 18 Kasım 2026)
+
+- [ ] **TEOG sonucu**
+  - Neden: Kullanıcının belgelerinde (`profil/belgeler/`) TEOG belgesi yok.
+  - Şu an: taslaklara yazılmadı; cevapta "yazmamanı öneririm" notu.
+  - Nereden: MEB e-Okul / TEOG sonuç belgesi (kullanıcıda).
+- [ ] **Meram Fen Lisesi'nin "Türkiye'nin en iyi liselerinden" olduğu**
+  - Neden: Resmi bir sıralama veya taban puan tablosuna bakılmadı.
+  - Şu an: taslaklarda yalnızca okul adı var.
+  - Nereden: MEB LGS/TEOG yerleştirme taban puanları.
+- [ ] **Mehmet Öz, Saadet Erbay, Furkan Kıraç ve Hasan Sözer'in e-posta adresleri**
+  - Neden: Kişiler kadro sayfalarında var (Matematik 18 Kasım, Bilgisayar 16 Kasım), ama adresler syllabuslardan; profil sayfaları tek tek açılmadı. Çağatay Edemen (Özyeğin profil sayfası) ve Naci Saldı (Bilkent kadro sayfası) doğrulandı.
+  - Şu an: Soru-Cevap `referans-matematik-hocalari` → "Kime yazmalı" tablosu ve "Alıcı" satırları.
+  - Nereden: ozyegin.edu.tr/en/faculty/<ad> profil sayfaları.
+- [ ] **CV'deki lise ortalaması**
+  - Neden: CV'de 98,7 / 100, MEB mezuniyet belgesinde ve ÖSYM belgesinde diploma puanı 97,56. Hangisinin doğru olduğu (ör. 98,7 başka bir ortalama mı) kullanıcıya soruldu.
+  - Şu an: Soru-Cevap `referans-matematik-hocalari` → "Önce belgelerle kontrol".
+  - Nereden: kullanıcının lise karnesi / e-Okul.
