@@ -151,6 +151,7 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: 13 Kasım 2026 kontrolünde `deai.ulb.ac.be/emundus/` hâlâ `System temporarily unavailable` dönüyor; burs sayısı ve puan ağırlıkları sitede yayımlanmıyor (referans yükleyicisi ve ULB TOEFL kodu `0550` doğrulandı).
   - Şu an: `erasmus-mundus.json` → `deai`.
   - Nereden: https://deai.ulb.ac.be/emundus/ ve deai_admissions@cs.ulb.ac.be.
+  - 19 Kasım 2026: 2026 ilk alımındaki "yaklaşık 3.000 başvuru / 25 burs" sayısının yalnızca DEAI'nin burs turuna ve yalnızca tam burslulara ait olduğu resmi duyurudan doğrulandı. 2027 burs sayısı hâlâ yok; ayrıntı `04` → Parça 9.
 - [ ] **EMAI: 5. dönem burs/muafiyeti, `30,21 €` ön kayıt ücretinin uygulanması ve `0208` ETS kodu**
   - Neden: EMAI sitesi başvuru ücreti olmadığını yazarken UPF genel ön kayıt sayfasında (`preinscripcio`) `30,21 €` yer alıyor; `0208` kodu genel UPF kılavuzundan geliyor; 5. dönemdeki kesin EM burs/ücret muafiyeti sayısı sitede yazmıyor.
   - Şu an: `erasmus-mundus.json` → `emai` ve Soru-Cevap `toefl-ucretsiz-rapor`.

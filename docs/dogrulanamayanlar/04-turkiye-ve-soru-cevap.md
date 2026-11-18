@@ -482,3 +482,26 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: CV'de 98,7 / 100, MEB mezuniyet belgesinde ve ÖSYM belgesinde diploma puanı 97,56. Hangisinin doğru olduğu (ör. 98,7 başka bir ortalama mı) kullanıcıya soruldu.
   - Şu an: Soru-Cevap `referans-matematik-hocalari` → "Önce belgelerle kontrol".
   - Nereden: kullanıcının lise karnesi / e-Okul.
+
+## Parça 9: DEAI'de 3.000 başvuru ve 25 burs (`deai-3000-basvuru-25-burs`, 19 Kasım 2026)
+
+- [ ] **DEAI kısmi burs ve ücretli kabul sayısı, sınıfın toplam büyüklüğü**
+  - Neden: Henüz yayımlanmadı. 7 Şubat 2026 duyurusu yalnızca "close to 3,000 applications" ve "25 scholarship holders" diyor.
+  - Şu an: Soru-Cevap `deai-3000-basvuru-25-burs` ve `erasmus-mundus.json` → `deai` → `funding` "Burs sayısı".
+  - Nereden: deai_admissions@cs.ulb.ac.be; ilk dönem başladıktan sonra DEAI haberleri.
+- [ ] **DEAI'nin AB sözleşmesindeki toplam burs sayısı ve ilk alımdaki 25'in kaçının hedef bölge ek bursu olduğu**
+  - Neden: EACEA 2025 çağrısı proje başına en fazla 50 + 20 ek burs öngörüyor (resmi sunum), ama DEAI'nin kendi sayısı yayımlanmadı. "2027'de daha az burs olabilir" cevapta `hesap` olarak duruyor.
+  - Şu an: Soru-Cevap `deai-3000-basvuru-25-burs` → "2027'de de 25 burs olur mu?".
+  - Nereden: Erasmus+ Project Results Platform'daki proje kaydı; DEAI'ye e-posta.
+- [ ] **DEAI kısmi bursunun kaynağı**
+  - Neden: Programme Guide EM bursunun "yalnızca tam" verilebileceğini yazıyor; kısmi bursun konsorsiyum ücret muafiyeti olduğu benim çıkarımım, sitede yazmıyor.
+  - Şu an: Soru-Cevap `deai-3000-basvuru-25-burs`, `hesap` etiketiyle.
+  - Nereden: deai_admissions@cs.ulb.ac.be.
+- [ ] **Birinci turda burs alamayan adayın ikinci tura yeniden başvurması gerekip gerekmediği**
+  - Neden: Ücretler sayfası burs alamayan seçilmiş adayların "davet edildiğini" yazıyor; kabul sayfası ikinci turu ayrı başvuru dönemi olarak gösteriyor.
+  - Şu an: Soru-Cevap `deai-3000-basvuru-25-burs` → "Senin için ne anlama geliyor" 2. madde.
+  - Nereden: deai_admissions@cs.ulb.ac.be.
+- [ ] **BDMA dönem başına burslu/ücretli sayıları (24+2, 25+15)**
+  - Neden: Yalnızca eski bir öğrencinin blog yazısı (üçüncü taraf).
+  - Şu an: Soru-Cevap `deai-3000-basvuru-25-burs`, `özet` etiketiyle.
+  - Nereden: BDMA/DEAI konsorsiyumu.
