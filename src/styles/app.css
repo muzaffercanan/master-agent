@@ -716,6 +716,16 @@ main.page:focus{outline:none}
 .unv-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 8px}
 .unv-lines{margin:0;padding-left:18px;font-size:.87rem;color:var(--ink-2);display:grid;gap:2px}
 
+/* ---------- full-text search (/ara) ---------- */
+.srch-toolbar input[type=search]{flex:1 1 260px;max-width:520px}
+.srch-help{text-align:left;display:grid;gap:6px}
+.srch-help p{margin:0}
+.srch-kinds{margin-top:-6px}
+.srch-list .rk{overflow-wrap:anywhere}
+.srch-hit{min-width:0;overflow-wrap:anywhere}
+.srch-snip{display:block;margin-top:3px;font-size:.84rem;line-height:1.5;color:var(--ink-2)}
+.srch-more{margin-top:10px;justify-self:start}
+
 /* grouped top navigation */
 .nav-grp{display:inline-flex;align-items:center;gap:2px}
 .nav-grp + .nav-grp{padding-left:6px;margin-left:4px;border-left:1px solid var(--line)}

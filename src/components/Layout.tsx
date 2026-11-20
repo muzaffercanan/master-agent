@@ -131,7 +131,7 @@ export function Layout() {
           </nav>
           <form className="searchbox" onSubmit={submit} role="search">
             <span className="ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg></span>
-            <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Program, hoca, okul, burs, soru ara…" aria-label="Atlasta ara" />
+            <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Atlasın tamamında ara…" aria-label="Atlasta ara" />
           </form>
           <Link className="iconbtn" to="/programlar?sl=1" title="Kısa listem" aria-label={`Kısa listem (${liveKeys(shortlist).length})`}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.9.85-4.25 4.15 1 5.9L12 17l-5.25 2.8 1-5.9L3.5 9.75l5.9-.85z" /></svg>
