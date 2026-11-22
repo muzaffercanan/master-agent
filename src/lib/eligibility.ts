@@ -69,6 +69,7 @@ export interface CheckItem {
   status: CheckStatus;
   need: string;
   detail?: string;
+  areaIndex?: number;
 }
 export interface CheckResult {
   overall: CheckStatus | "none";
@@ -245,12 +246,12 @@ export function checkRequirements(req: Requirements, p: Profile, country?: Count
     }
   }
 
-  for (const a of req.ects?.areas ?? []) {
+  (req.ects?.areas ?? []).forEach((a, idx) => {
     const mine = a.keys?.length ? ectsFor(a.keys, p.ects) : p.ects[a.area];
     const need = `${a.area}: ${a.min} ECTS`;
-    if (mine == null) items.push({ key: "ects", label: "Ders uyumu", status: "unknown", need, detail: a.keys?.length ? `Profilde şu alanlar boş: ${a.keys.map(k => AREA_LABEL[k].name).join(", ")}` : "Profilde bu alan yok" });
-    else items.push({ key: "ects", label: "Ders uyumu", status: mine >= a.min ? "ok" : mine >= a.min * 0.8 ? "near" : "fail", need, detail: `Senin: ${mine} (alan eşlemesi yaklaşık)` });
-  }
+    if (mine == null) items.push({ key: "ects", label: "Ders uyumu", status: "unknown", need, detail: a.keys?.length ? `Profilde şu alanlar boş: ${a.keys.map(k => AREA_LABEL[k].name).join(", ")}` : "Profilde bu alan yok", areaIndex: idx });
+    else items.push({ key: "ects", label: "Ders uyumu", status: mine >= a.min ? "ok" : mine >= a.min * 0.8 ? "near" : "fail", need, detail: `Senin: ${mine} (alan eşlemesi yaklaşık)`, areaIndex: idx });
+  });
 
   const unchecked: string[] = [];
   if (req.gpa && req.gpa.min == null && req.gpa.deMax == null && !req.gpa.none) unchecked.push("GNO");

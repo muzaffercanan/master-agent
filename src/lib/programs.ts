@@ -1,7 +1,7 @@
 // Flattens universities into program "views" with inherited intakes, requirements, costs and
 // scholarships resolved, so pages and filters work on one uniform shape.
 import type { Dataset } from "../data/dataset";
-import type { Costs, Country, FundedProgram, Funding, Intake, Program, Requirements, Round, Scholarship, Term, University } from "../schema";
+import type { Costs, Country, FundedProgram, Funding, Intake, Link, Program, Requirements, Round, Scholarship, Term, University } from "../schema";
 
 type Audience = Round["audience"];
 import { parseD } from "./dates";
@@ -195,4 +195,33 @@ export function nextDeadline(intakes: Intake[], T: Date, nonEU?: boolean): NextD
     }
   }
   return best;
+}
+
+/** Deduplicates links by URL, keeping the first occurrence. */
+export function dedupeLinks(links: Link[]): Link[] {
+  const seen = new Set<string>();
+  const out: Link[] = [];
+  for (const l of links) {
+    if (seen.has(l.url)) continue;
+    seen.add(l.url);
+    out.push(l);
+  }
+  return out;
+}
+
+const REQ_SOURCE_RE = /kabul|şart|koşul|dil|english|admission|requirement|uni-assist|başvuru|application|fpso|ordnung|zugang|bewerb|select|program/i;
+const DATE_SOURCE_RE = /tarih|son gün|takvim|deadline|date|çağrı|call|enrol|başvuru|application|bewerb|duyuru|ilan|term|frist/i;
+const COST_SOURCE_RE = /ücret|harç|katkı|burs|maddi|tuition|fee|beitrag|gebühr|gebuehr|cost|kosten|scholarship|funding|stipend|tasse|contribut|rückmeld|rueckmeld/i;
+
+/** Picks deduplicated sources per program detail panel, prioritizing program links before school links. */
+export function pickProgramSources(v: ProgramView): { req: Link[]; date: Link[]; cost: Link[]; all: Link[] } {
+  const ua = v.requirements.uniAssist?.source ? [{ label: "uni-assist üye listesi", url: v.requirements.uniAssist.source }] : [];
+  const pool = dedupeLinks([...v.program.sources, ...v.program.links, ...v.uni.sources, ...v.uni.links, ...ua]);
+  const match = (re: RegExp) => pool.filter(s => re.test(`${s.label} ${s.url}`)).slice(0, 4);
+  return {
+    req: match(REQ_SOURCE_RE),
+    date: match(DATE_SOURCE_RE),
+    cost: match(COST_SOURCE_RE),
+    all: dedupeLinks([...v.program.links, ...v.program.sources, ...v.uni.links, ...v.uni.sources]),
+  };
 }
