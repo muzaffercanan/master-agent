@@ -106,7 +106,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "C1 (01-2026 PDF, ≤ 2 yıl): IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeğinde ≥ 5), Cambridge C1/C2, Oxford Adv. C1, PTE Academic ≥ 76 veya telc B2/C1 ('very good') / C1 / C2. İngilizce lisans belgesi (MOI) kabul edilmiyor; yalnızca sayılan 19 İngilizce konuşulan ülkenin vatandaşı olup eğitimi orada tamamlayanlar muaf. Almanca gerekmiyor."
+          "note": "C1 (01-2026 PDF, ≤ 2 yıl): IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeğinde ≥ 5), Cambridge C1/C2, Oxford Adv. C1, PTE Academic ≥ 76 veya telc B2/C1 ('very good') / C1 / C2. İngilizce lisans belgesi (MOI) kabul edilmiyor; yalnızca sayılan 19 İngilizce konuşulan ülkenin vatandaşı olup eğitimi orada tamamlayanlar muaf. Almanca gerekmiyor.",
+          "pte": 76,
+          "cambridge": "C1 / C2"
         },
         "note": "C@MPUS'ta İngilizce seçeneği ve doğru başlangıç dönemini seçmek önemli (aynı adlı Almanca 'Informatik' programıyla karışıyor). Raporda 'açık kabul' denmişti; resmi sayfa niteliğe dayalı kabul ölçütleri tarif ediyor.",
         "portal": "C@MPUS",
@@ -192,7 +194,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "C1 (canlı /support/faq/ ve /application/requirements/ her ikisi de uyumlu; belge başvuru anında verilmeli): IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeğinde 5), Cambridge C1/C2, Oxford Adv. C1, PTE Academic ≥ 76 veya telc. İngilizce lisans belgesi (MOI) kabul edilmiyor (yalnızca 19 İngilizce konuşulan ülkede vatandaşlık + eğitim muafiyeti). IELTS Online veya One Skill Retake yazmıyor."
+          "note": "C1 (canlı /support/faq/ ve /application/requirements/ her ikisi de uyumlu; belge başvuru anında verilmeli): IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeğinde 5), Cambridge C1/C2, Oxford Adv. C1, PTE Academic ≥ 76 veya telc. İngilizce lisans belgesi (MOI) kabul edilmiyor (yalnızca 19 İngilizce konuşulan ülkede vatandaşlık + eğitim muafiyeti). IELTS Online veya One Skill Retake yazmıyor.",
+          "pte": 76,
+          "cambridge": "C1 / C2"
         },
         "interview": "Tek aşamalı seçme süreci (19 Ağustos 2024 ZO Ek 1, einstufig): 0–80 yetkinlik + 0–30 not puanı (2,5'in altındaki her 0,1 için 2 puan); > 74/110 alanlar uygun. Mülakat yapılmıyor (İngilizce sayfadaki 'two-stage' ifadesi yazım hatası; bağlayıcı Almanca yönetmelikte tek aşama var).",
         "note": "Bilgisayar bilimi, yazılım müh., elektrik müh. veya bilişim lisansı."

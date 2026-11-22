@@ -112,7 +112,9 @@
           "ielts": 7,
           "toefl": 100,
           "moiAccepted": false,
-          "note": "C1. IELTS en az 7.0 (her bölüm ≥ 6.0), TOEFL iBT en az 100 (her bölüm ≥ 20; Ocak 2026'dan itibaren yeni ölçekte 5.0, bölümler ≥ 4.0), Cambridge C1 (her bölüm en az B2), PTE Academic 78 (her bölüm ≥ 65), UNIcert III. Fakültenin Zugangsvoraussetzungen sayfasında yeniden okundu (5 Kasım 2026). MOI yalnızca AB, İngiltere, ABD, Kanada, Avustralya gibi sayılan ülkelerdeki lisanslar için geçerli; Türkiye listede yok."
+          "note": "C1. IELTS en az 7.0 (her bölüm ≥ 6.0), TOEFL iBT en az 100 (her bölüm ≥ 20; Ocak 2026'dan itibaren yeni ölçekte 5.0, bölümler ≥ 4.0), Cambridge C1 (her bölüm en az B2), PTE Academic 78 (her bölüm ≥ 65), UNIcert III. Fakültenin Zugangsvoraussetzungen sayfasında yeniden okundu (5 Kasım 2026). MOI yalnızca AB, İngiltere, ABD, Kanada, Avustralya gibi sayılan ülkelerdeki lisanslar için geçerli; Türkiye listede yok.",
+          "pte": 78,
+          "cambridge": "C1 (bölümler ≥ B2)"
         },
         "gre": {
           "policy": "recommended",
@@ -231,7 +233,9 @@
           "ielts": 6,
           "toefl": 80,
           "moiAccepted": false,
-          "note": "B2 (CMS Kabul Sayfası): TOEFL iBT ≥ 80 (yeni ölçek ≥ 4,5), IELTS ≥ 6,0, Cambridge B2, PTE Academic ≥ 60, UNIcert II. MOI muafiyeti yalnızca AB, BK, İrlanda, Norveç, İsviçre, Avustralya, Yeni Zelanda, Kanada (Quebec/NB hariç), ABD, Hong Kong ve Singapur lisansları için geçerli; Türkiye diplomasında kabul edilmiyor."
+          "note": "B2 (CMS Kabul Sayfası): TOEFL iBT ≥ 80 (yeni ölçek ≥ 4,5), IELTS ≥ 6,0, Cambridge B2, PTE Academic ≥ 60, UNIcert II. MOI muafiyeti yalnızca AB, BK, İrlanda, Norveç, İsviçre, Avustralya, Yeni Zelanda, Kanada (Quebec/NB hariç), ABD, Hong Kong ve Singapur lisansları için geçerli; Türkiye diplomasında kabul edilmiyor.",
+          "pte": 60,
+          "cambridge": "B2"
         },
         "gre": {
           "policy": "optional",

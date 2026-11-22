@@ -130,7 +130,8 @@
           "toefl": 80,
           "cambridge": "B2 First",
           "moiAccepted": false,
-          "note": "Program sayfası (4 Kasım 2026): B2 belgesi, 3 yıldan eski olmamalı. IELTS 5,5; TOEFL iBT 80; Cambridge First; PTE Academic 51; TOEIC ve Trinity ISE II de var. Yabancı üniversitelerin İngilizce yeterlik veya MOI yazıları kabul edilmiyor."
+          "note": "Program sayfası (4 Kasım 2026): B2 belgesi, 3 yıldan eski olmamalı. IELTS 5,5; TOEFL iBT 80; Cambridge First; PTE Academic 51; TOEIC ve Trinity ISE II de var. Yabancı üniversitelerin İngilizce yeterlik veya MOI yazıları kabul edilmiyor.",
+          "pte": 51
         },
         "ects": {
           "areas": [
