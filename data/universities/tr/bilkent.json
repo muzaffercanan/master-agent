@@ -254,6 +254,13 @@
       "min": 55,
       "greAccepted": false,
       "note": "MFBE başvuru şartları (16 Kasım 2026): Türkiye'de yerleşik T.C. vatandaşlarından ALES istenir; YL ve YL ile doktora SAY ≥ 55, lisansla doktora SAY ≥ 80. GRE (Quantitative ≥ 157) yalnızca yabancılar ile lisansını Türk üniversitesine kayıt olmadan yurt dışında bitiren T.C. vatandaşları için ALES yerine geçer. ALES ve GRE 5 yıl geçerli, Home Edition kabul edilmiyor. Puansız başvurulabilir, resmi puan en geç kayıtta verilir. Kural tezsiz Telekomünikasyon ve Ağlar dahil bütün MFBE programlarına uygulanıyor."
-    }
+    },
+    "portal": "STARS çevrimiçi başvuru sistemi",
+    "documents": [
+      "Niyet mektubu",
+      "2 referans mektubu",
+      "İngilizce belgesi (puansız başvurulabilir, en geç kayıtta)",
+      "ALES/GRE belgesi (puansız başvurulabilir, en geç kayıtta)"
+    ]
   }
 }

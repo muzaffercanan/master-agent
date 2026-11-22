@@ -369,7 +369,8 @@
           "ielts": 6.5,
           "toefl": 88,
           "moiAccepted": true,
-          "note": "FPSO § 36(1): TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 ECTS ya da notlandırılmış İngilizce bitirme tezi de yeterli. ETS doğrudan gönderse bile belge çevrimiçi forma yüklenmelidir (ETS kodu 7806)."
+          "note": "FPSO § 36(1): TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 ECTS ya da notlandırılmış İngilizce bitirme tezi de yeterli. ETS doğrudan gönderse bile belge çevrimiçi forma yüklenmelidir (ETS kodu 7806).",
+          "cambridge": "Cambridge Main Suite"
         },
         "gre": {
           "policy": "no",
@@ -471,7 +472,8 @@
           "ielts": 6.5,
           "toefl": 88,
           "moiAccepted": true,
-          "note": "FPSO § 36 Nr. 2: TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 Credits ya da İngilizce yazılmış bitirme tezi de yeterli. ETS doğrudan gönderse bile belge çevrimiçi forma yüklenmelidir (ETS kodu 7806)."
+          "note": "FPSO § 36 Nr. 2: TOEFL iBT ≥ 88, IELTS ≥ 6,5 veya Cambridge Main Suite; ayrıca lisansta İngilizce sınav modüllerinden en az 10 Credits ya da İngilizce yazılmış bitirme tezi de yeterli. ETS doğrudan gönderse bile belge çevrimiçi forma yüklenmelidir (ETS kodu 7806).",
+          "cambridge": "Cambridge Main Suite"
         },
         "interview": "İki aşamalı yetenek değerlendirmesi (Eignungsverfahren): 1. aşamada not, müfredat eşleşmesi ve yazılı belgeler (deneme, niyet mektubu) puanlanır; sınırdaki adaylar 2. aşamada mülakata çağrılır.",
         "documents": [
@@ -828,7 +830,10 @@
       "requirements": {
         "english": {
           "moiAccepted": true,
-          "note": "TUM'un kabul ettiği bir dil sınavı; ya da İngilizce öğretilmiş en az 12 ECTS (üniversiteden resmi MOI belgesiyle); ya da en az %53'lük dilimde GMAT; ya da İngilizce yazılmış lisans tezi. Duolingo kabul edilmiyor."
+          "note": "TUM'un kabul ettiği bir dil sınavı; ya da İngilizce öğretilmiş en az 12 ECTS (üniversiteden resmi MOI belgesiyle); ya da en az %53'lük dilimde GMAT; ya da İngilizce yazılmış lisans tezi. Duolingo kabul edilmiyor.",
+          "notAccepted": [
+            "duolingo"
+          ]
         },
         "gre": {
           "policy": "no",

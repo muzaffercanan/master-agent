@@ -80,10 +80,21 @@
         "english": {
           "note": "YDS/YÖKDİL 70 / TOEFL iBT 84 / DALF C1 (IELTS yok, İngilizce lisans muafiyeti yok, hazırlık yok; TOEFL devlet üniv. binası + tarih/yer şartı)",
           "yds": 70,
-          "toefl": 84
+          "toefl": 84,
+          "moiAccepted": false,
+          "notAccepted": [
+            "ielts"
+          ]
         },
-        "interview": "Sözlü bilim sınavı (güz 2026-27: 25–27 Ağustos 2026)."
-      }
+        "interview": "Sözlü bilim sınavı (güz 2026-27: 25–27 Ağustos 2026).",
+        "gpa": {
+          "none": true,
+          "scale": 4,
+          "note": "Bilgisayar Müh. YL'de asgari GNO şartı aranmaz; alan dışına 2 dönem bilimsel hazırlık."
+        },
+        "portal": "Galatasaray Üniversitesi FBE çevrimiçi başvuru sistemi"
+      },
+      "durationSemesters": 4
     }
   ]
 }

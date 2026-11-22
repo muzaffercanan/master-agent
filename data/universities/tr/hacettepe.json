@@ -129,8 +129,19 @@
         "english": {
           "yds": 70,
           "toefl": 84,
-          "note": "FBE 2026-27 güz yabancı dil ölçütleri: yüksek lisans ve doktora için YDS/KPDS/ÜDS 70, YÖKDİL 70 veya TOEFL iBT 84 (bütünleşik doktora 80 / 96). IELTS tabloda yok. İngilizce lisans mezuniyeti için yönetmelikte dil muafiyeti yok. YDS sonuçları 5 yıl geçerli."
-        }
+          "note": "FBE 2026-27 güz yabancı dil ölçütleri: yüksek lisans ve doktora için YDS/KPDS/ÜDS 70, YÖKDİL 70 veya TOEFL iBT 84 (bütünleşik doktora 80 / 96). IELTS tabloda yok. İngilizce lisans mezuniyeti için yönetmelikte dil muafiyeti yok. YDS sonuçları 5 yıl geçerli.",
+          "moiAccepted": false,
+          "notAccepted": [
+            "ielts"
+          ]
+        },
+        "portal": "Hacettepe online başvuru sistemi (bilsis.hacettepe.edu.tr)",
+        "documents": [
+          "Aday başvuru formu (mülakat/bilim sınavında teslim)",
+          "≤ 500 kelime İngilizce niyet mektubu",
+          "2 referans mektubu (kapalı zarfta, mülakat/bilim sınavında teslim)",
+          "Çalışılacak öğretim üyesinden kabul mektubu (bölüm SSS'si)"
+        ]
       }
     },
     {
@@ -169,7 +180,8 @@
           "yds": 55
         },
         "interview": "Tezli: mülakat %30 (ALES %50, yabancı dil %10, lisans notu %10). Tezsiz: mülakat %70, lisans notu %30."
-      }
+      },
+      "durationSemesters": 4
     },
     {
       "id": "sistem-muhendisligi",
@@ -277,7 +289,8 @@
           "yds": 70
         },
         "interview": "Tezli: mülakat %30 (ALES %50, yabancı dil %10, lisans notu %10). Tezsiz: mülakat %70, lisans notu %30."
-      }
+      },
+      "durationSemesters": 4
     },
     {
       "id": "yazilim-muhendisligi",

@@ -106,7 +106,8 @@
           "ielts": 6.5,
           "toefl": 95,
           "moiAccepted": true,
-          "note": "C1 (Ağustos 2024 Kabul Yönetmeliği § 2(3)): IELTS 6,5, TOEFL iBT 95, Cambridge CAE B / CPE C veya TU BS Dil Merkezi 2×B2 + 2×C1; sertifika en fazla 3 yıl geçerli. Yönetmelikte TOEFL alt bölüm barajı (24/22/25/24) geçmiyor — o satır yalnızca DAAD kaydındaydı. Son üç yıl içinde en az iki yıllık tamamen İngilizce bir program bitirenler talep ederse muaf tutulabilir (otomatik değil)."
+          "note": "C1 (Ağustos 2024 Kabul Yönetmeliği § 2(3)): IELTS 6,5, TOEFL iBT 95, Cambridge CAE B / CPE C veya TU BS Dil Merkezi 2×B2 + 2×C1; sertifika en fazla 3 yıl geçerli. Yönetmelikte TOEFL alt bölüm barajı (24/22/25/24) geçmiyor — o satır yalnızca DAAD kaydındaydı. Son üç yıl içinde en az iki yıllık tamamen İngilizce bir program bitirenler talep ederse muaf tutulabilir (otomatik değil).",
+          "cambridge": "CAE B / CPE C"
         },
         "ects": {
           "areas": [

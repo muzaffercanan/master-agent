@@ -109,7 +109,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": true,
-          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul)."
+          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul).",
+          "pte": 76,
+          "cambridge": "C1 Advanced (CAE)"
         },
         "portal": "TUCaN + ek formların posta/kurye ile gönderimi",
         "ects": {
@@ -195,7 +197,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": true,
-          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul)."
+          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul).",
+          "pte": 76,
+          "cambridge": "C1 Advanced (CAE)"
         },
         "portal": "TUCaN + ek formların posta/kurye ile gönderimi",
         "ects": {
@@ -280,7 +284,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": true,
-          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul)."
+          "note": "IELTS Academic ≥ 7,0, TOEFL iBT ≥ 95 (2026 ölçeği 5–5,5; Home Edition dahil), CAE, PTE ≥ 76, UNIcert III veya telc B2-C1 (C1). International Admission sayfası ve CS başvuru rehberi: lisansın İngilizce okunduğunu gösteren resmi üniversite yazısı kabul ediliyor (MOI kabul).",
+          "pte": 76,
+          "cambridge": "C1 Advanced (CAE)"
         },
         "portal": "TUCaN + ek formların posta/kurye ile gönderimi",
         "ects": {

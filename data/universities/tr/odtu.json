@@ -132,7 +132,8 @@
           "notAccepted": [
             "ielts",
             "yds"
-          ]
+          ],
+          "pte": 70
         },
         "note": "Mülakat yok; bölüm komisyonu dosyaya bakıp 'komisyon puanı' (%20) verir."
       }
@@ -181,7 +182,8 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "durationSemesters": 4
     },
     {
       "id": "yazilim-muhendisligi",
@@ -246,7 +248,8 @@
           "notAccepted": [
             "ielts",
             "yds"
-          ]
+          ],
+          "pte": 70
         },
         "interview": "ALES ve GNO sıralamasına göre mülakata çağrı; mülakat ve bilimsel değerlendirme puanın %25'i. Mülakata gelmeyen reddedilir."
       }
@@ -310,7 +313,8 @@
           "notAccepted": [
             "ielts",
             "yds"
-          ]
+          ],
+          "pte": 70
         }
       }
     },
@@ -352,10 +356,12 @@
           "notAccepted": [
             "ielts",
             "yds"
-          ]
+          ],
+          "pte": 70
         },
         "interview": "Ön elemeyi (ALES %50 + GNO %50) geçenlere çevrim içi mülakat (güz 2026-27 için 8 Nisan 2026)."
-      }
+      },
+      "durationSemesters": 4
     },
     {
       "id": "bilisim-sistemleri",
@@ -479,7 +485,8 @@
           "greAccepted": true,
           "note": "Enformatik Enstitüsü (16 Kasım 2026): tezsizler dahil bütün programlar geçerli ALES veya GRE sonucu ister; program eşiği enstitü sayfasında yazmıyor, başvuru sisteminde."
         }
-      }
+      },
+      "durationSemesters": 4
     },
     {
       "id": "bilissel-bilim",
@@ -667,7 +674,8 @@
           "minGreQ": 156,
           "note": "Elektrik-Elektronik ve Endüstri tezli YL: ALES SAY 80; EE'de ayrıca (ALES + GNO)/2 ≥ 75. GRE, FBE'nin ALES–GRE dönüşüm tablosuyla kabul edilir (80 = Q 156)."
         }
-      }
+      },
+      "durationSemesters": 4
     }
   ],
   "requirements": {
@@ -677,7 +685,15 @@
       "notAccepted": [
         "ielts",
         "yds"
-      ]
-    }
+      ],
+      "pte": 70
+    },
+    "portal": "ODTÜ çevrimiçi lisansüstü başvuru sistemi (OIBS)",
+    "portalUrl": "https://oibs2.metu.edu.tr/Ms_Phd_Applications/",
+    "documents": [
+      "2 referans mektubu (hakem bağlantısıyla, 48 saat aktif; aynı bölümden mezun YL adaylarından istenmez)",
+      "ALES/GRE sonuç belgesi (internet çıktısı veya fotokopi)",
+      "İngilizce sınav belgesi (ODTÜ EPE / TOEFL / PTE çıktısı)"
+    ]
   }
 }

@@ -118,7 +118,8 @@
         }
       },
       "scholarships": [],
-      "links": []
+      "links": [],
+      "durationSemesters": 4
     },
     {
       "id": "bilgisayar-bilimi-ve-muhendisligi",
@@ -247,8 +248,20 @@
     "english": {
       "note": "Fen Bilimleri Enstitüsü şart sayfası ve SSS (12–13 Kasım 2026): tezli YL için TOEFL iBT yeni ölçekte 4 (21 Ocak 2026 öncesi sınavlarda 80) veya YDS/e-YDS/YÖKDİL 80; İngilizce lisans mezuniyetine muafiyet yok. Türkiye'de alınan TOEFL devlet üniversitesindeki merkezde yapılmış olmalı; Home Edition kabul edilmiyor. Başvuruda fotokopi/PDF yüklenir, orijinaller kayıtta istenir; puansız başvurulabilir. Resmi SSS TOEFL/GMAT için 0163, GRE için 0668 kodunu yazsa da ETS dizininde 0163 Koç Üniversitesi, 0668 başka bir kurum görünmektedir; resmi GRE gönderimi öncesi enstitüye teyit önerilir.",
       "yds": 80,
-      "toefl": 80
+      "toefl": 80,
+      "moiAccepted": false,
+      "notAccepted": [
+        "ielts"
+      ]
     },
-    "interview": "Umut vadeden adaylar karar öncesi mülakata çağrılır."
+    "interview": "Umut vadeden adaylar karar öncesi mülakata çağrılır.",
+    "portal": "Koç Üniversitesi GSSE çevrimiçi başvuru sistemi",
+    "documents": [
+      "İngilizce niyet mektubu (SoP)",
+      "İngilizce CV",
+      "Transkriptler",
+      "2 referans mektubu (doktorada 3; hakemlere sistemden e-posta bağlantısı gider, aday yükleyemez)",
+      "ALES/GRE ve İngilizce belgesi (puansız başvurulabilir; başvuruda PDF, orijinaller kayıtta)"
+    ]
   }
 }

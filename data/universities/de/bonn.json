@@ -110,7 +110,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "C1. Avrupa dışında lise ve lisans okuyanlar için: IELTS Academic ≥ 7.0, TOEFL ≥ 95 (yeni ölçekte 5.0), CAE veya üstü, PTE ≥ 76, telc C1, UNIcert III … Sertifika dönem başına kadar geçerli olmalı. Lisansın İngilizce öğretildiğini gösteren belge yetmiyor."
+          "note": "C1. Avrupa dışında lise ve lisans okuyanlar için: IELTS Academic ≥ 7.0, TOEFL ≥ 95 (yeni ölçekte 5.0), CAE veya üstü, PTE ≥ 76, telc C1, UNIcert III … Sertifika dönem başına kadar geçerli olmalı. Lisansın İngilizce öğretildiğini gösteren belge yetmiyor.",
+          "pte": 76,
+          "cambridge": "C1 Advanced (CAE)"
         },
         "ects": {
           "areas": [
@@ -194,7 +196,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "C1. Avrupa dışında lise ve lisans okuyanlar için: IELTS Academic ≥ 7.0, TOEFL ≥ 95 (yeni ölçekte 5.0), CAE veya üstü, PTE ≥ 76, telc C1, UNIcert III … Sertifika dönem başına kadar geçerli olmalı. Lisansın İngilizce öğretildiğini gösteren belge yetmiyor."
+          "note": "C1. Avrupa dışında lise ve lisans okuyanlar için: IELTS Academic ≥ 7.0, TOEFL ≥ 95 (yeni ölçekte 5.0), CAE veya üstü, PTE ≥ 76, telc C1, UNIcert III … Sertifika dönem başına kadar geçerli olmalı. Lisansın İngilizce öğretildiğini gösteren belge yetmiyor.",
+          "pte": 76,
+          "cambridge": "C1 Advanced (CAE)"
         },
         "ects": {
           "areas": [
@@ -285,7 +289,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "C1. Avrupa dışında lise ve lisans okuyanlar için: IELTS Academic ≥ 7.0, TOEFL ≥ 95 (yeni ölçekte 5.0), CAE veya üstü, PTE ≥ 76, telc C1, UNIcert III … Sertifika dönem başına kadar geçerli olmalı. Lisansın İngilizce öğretildiğini gösteren belge yetmiyor."
+          "note": "C1. Avrupa dışında lise ve lisans okuyanlar için: IELTS Academic ≥ 7.0, TOEFL ≥ 95 (yeni ölçekte 5.0), CAE veya üstü, PTE ≥ 76, telc C1, UNIcert III … Sertifika dönem başına kadar geçerli olmalı. Lisansın İngilizce öğretildiğini gösteren belge yetmiyor.",
+          "pte": 76,
+          "cambridge": "C1 Advanced (CAE)"
         },
         "ects": {
           "areas": [

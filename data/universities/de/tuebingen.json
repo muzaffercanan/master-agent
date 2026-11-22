@@ -118,7 +118,8 @@
           "ielts": 7,
           "toefl": 100,
           "moiAccepted": false,
-          "note": "Yalnızca IELTS Academic ≥ 7.0, TOEFL iBT ≥ 100 (yeni ölçekte 5.0), CAE ≥ 180 ya da İngilizce konuşulan ülkeden lise diploması. İngilizce eğitim belgesi (MOI) kabul edilmiyor; sertifika son günden sonra eklenemiyor."
+          "note": "Yalnızca IELTS Academic ≥ 7.0, TOEFL iBT ≥ 100 (yeni ölçekte 5.0), CAE ≥ 180 ya da İngilizce konuşulan ülkeden lise diploması. İngilizce eğitim belgesi (MOI) kabul edilmiyor; sertifika son günden sonra eklenemiyor.",
+          "cambridge": "CAE ≥ 180"
         },
         "gre": {
           "policy": "optional",

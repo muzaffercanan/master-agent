@@ -157,7 +157,8 @@
         "english": {
           "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online kabul edilmez; yazma düşükse TWE Pass.",
           "toefl": 79,
-          "ielts": 6.5
+          "ielts": 6.5,
+          "cambridge": "CAE C"
         },
         "interview": "Yazılı sınav yok; ön değerlendirmeyi geçenler bölümde sözlü sınav / mülakata çağrılır (Şubat 2026 Bahar ilanı: 20 Ocak 2026; 2 referans, BÜ BM öğrenci/mezunlarından istenmez)."
       }
@@ -228,7 +229,8 @@
         "english": {
           "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online yok",
           "toefl": 79,
-          "ielts": 6.5
+          "ielts": 6.5,
+          "cambridge": "CAE C"
         },
         "note": "ALES aranmıyor"
       }
@@ -330,7 +332,8 @@
         "english": {
           "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online yok",
           "toefl": 79,
-          "ielts": 6.5
+          "ielts": 6.5,
+          "cambridge": "CAE C"
         }
       }
     },
@@ -370,7 +373,8 @@
         "english": {
           "note": "TOEFL iBT ≥ 4,5 (bölümler ≥ 4,5; eski 79) / IELTS Academic 6,5 (yazma 6,5) / BUEPT C / CAE C; Home Edition ve IELTS Online yok",
           "toefl": 79,
-          "ielts": 6.5
+          "ielts": 6.5,
+          "cambridge": "CAE C"
         }
       }
     },
@@ -433,7 +437,8 @@
           "minGreQ": 153,
           "note": "ALES EA 70 veya GRE Q 153. Güz 2026-27 ilanı (Boğaziçi aday sitesi arşivi, 16 Kasım 2026'da okundu); bahar 2026-27 koşulları henüz ilan edilmedi."
         }
-      }
+      },
+      "durationSemesters": 4
     },
     {
       "id": "finans-muhendisligi-tibbi-sistemler-ve-bilisim-m",
@@ -472,7 +477,14 @@
     "english": {
       "ielts": 6.5,
       "toefl": 79,
-      "note": "Lisansüstü başvuru belgeleri sayfası (10 Kasım 2026), bütün programlar için: IELTS Academic 6,5 ve yazma 6,5 (IELTS Online kabul edilmiyor); TOEFL iBT 12 Haziran 2026'dan itibaren yeni ölçekte genel 4,5 ve her bölüm 4,5 (eski ölçekte 79), Home Edition kabul edilmiyor; ya da BUEPT. Yazma puanı yetmezse YADYOK'un TWE sınavı. Puanlar 2 yıl geçerli."
-    }
+      "note": "Lisansüstü başvuru belgeleri sayfası (10 Kasım 2026), bütün programlar için: IELTS Academic 6,5 ve yazma 6,5 (IELTS Online kabul edilmiyor); TOEFL iBT 12 Haziran 2026'dan itibaren yeni ölçekte genel 4,5 ve her bölüm 4,5 (eski ölçekte 79), Home Edition kabul edilmiyor; ya da BUEPT. Yazma puanı yetmezse YADYOK'un TWE sınavı. Puanlar 2 yıl geçerli.",
+      "cambridge": "CAE C"
+    },
+    "portal": "Boğaziçi çevrimiçi başvuru sistemi (adaylar.bogazici.edu.tr)",
+    "documents": [
+      "En az 2 referans mektubu (hakem bağlantısıyla)",
+      "ALES/GRE belgesi (bazı programlar başvuruda, diğerleri en geç kayıtta ister)",
+      "İngilizce belgesi (bazı programlar başvuruda, diğerleri en geç kayıtta ister)"
+    ]
   }
 }

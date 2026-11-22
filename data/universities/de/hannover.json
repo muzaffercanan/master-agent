@@ -108,7 +108,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "CS Kabul Yönetmeliği (25 Mart 2024) § 2(4) gereği yalnızca LUH resmi listesi (02/2026) geçerli (≤ 2 yıl): IELTS Academic ≥ 7,0 (yüz yüze, dijital veya Academic Online kabul; One Skill Retake yazmıyor), TOEFL iBT ≥ 95 (Home Edition dahil; 2026 ölçeği 5,0–5,5; DI kodu 7211, Dept 99), CAE, PTE Academic ≥ 76 (online dahil), telc B2/C1 University, UNIcert III. İngilizce lisans belgesi (MOI) muafiyeti yok. Alternatif olarak Almanca C1 (DSH-2, TestDaF 4×4) yolu da açık."
+          "note": "CS Kabul Yönetmeliği (25 Mart 2024) § 2(4) gereği yalnızca LUH resmi listesi (02/2026) geçerli (≤ 2 yıl): IELTS Academic ≥ 7,0 (yüz yüze, dijital veya Academic Online kabul; One Skill Retake yazmıyor), TOEFL iBT ≥ 95 (Home Edition dahil; 2026 ölçeği 5,0–5,5; DI kodu 7211, Dept 99), CAE, PTE Academic ≥ 76 (online dahil), telc B2/C1 University, UNIcert III. İngilizce lisans belgesi (MOI) muafiyeti yok. Alternatif olarak Almanca C1 (DSH-2, TestDaF 4×4) yolu da açık.",
+          "pte": 76,
+          "cambridge": "C1 Advanced (CAE)"
         },
         "ects": {
           "areas": [

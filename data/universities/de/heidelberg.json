@@ -117,7 +117,8 @@
           "ielts": 5.5,
           "toefl": 72,
           "moiAccepted": true,
-          "note": "Güncel seçme yönetmeliği (20 Mart 2024 ZO § 2 Abs. 2 Nr. 5, MBl. 05.04.2024 s. 199; B2, ≤ 5 yıl): IELTS Academic ≥ 5,5, TOEFL iBT ≥ 72 (PBT ≥ 532), Cambridge ≥ 160, Abitur B2 veya tamamen İngilizce yürütülen bir lisans mezuniyeti (MOI kabul). Bölüm sayfası hâlâ Eylül 2024 öncesi listeyi (IELTS 6,5 / TOEFL 90) gösteriyor."
+          "note": "Güncel seçme yönetmeliği (20 Mart 2024 ZO § 2 Abs. 2 Nr. 5, MBl. 05.04.2024 s. 199; B2, ≤ 5 yıl): IELTS Academic ≥ 5,5, TOEFL iBT ≥ 72 (PBT ≥ 532), Cambridge ≥ 160, Abitur B2 veya tamamen İngilizce yürütülen bir lisans mezuniyeti (MOI kabul). Bölüm sayfası hâlâ Eylül 2024 öncesi listeyi (IELTS 6,5 / TOEFL 90) gösteriyor.",
+          "cambridge": "≥ 160"
         },
         "ects": {
           "areas": [

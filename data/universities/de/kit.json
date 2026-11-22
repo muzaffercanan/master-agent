@@ -138,7 +138,9 @@
           "ielts": 6.5,
           "toefl": 90,
           "moiAccepted": true,
-          "note": "B2. IELTS en az 6.5 ve hiçbir bölüm 5.5'in altında değil; TOEFL iBT 90 (kurumsal kod 0683); Cambridge B2 First/C1/C2, UNIcert II, PTE 58.5 de kabul. Lisans yalnızca İngilizce öğretildiyse ve bu Diploma Supplement, transkript veya diplomada açıkça yazıyorsa ayrı sınav gerekmiyor. Belge en geç kayıt sonunda verilmeli; KIT'e göre sınavların süresi dolmuş sayılmıyor."
+          "note": "B2. IELTS en az 6.5 ve hiçbir bölüm 5.5'in altında değil; TOEFL iBT 90 (kurumsal kod 0683); Cambridge B2 First/C1/C2, UNIcert II, PTE 58.5 de kabul. Lisans yalnızca İngilizce öğretildiyse ve bu Diploma Supplement, transkript veya diplomada açıkça yazıyorsa ayrı sınav gerekmiyor. Belge en geç kayıt sonunda verilmeli; KIT'e göre sınavların süresi dolmuş sayılmıyor.",
+          "pte": 58.5,
+          "cambridge": "B2 First / C1 / C2"
         },
         "ects": {
           "total": 180,
@@ -258,7 +260,9 @@
           "ielts": 6.5,
           "toefl": 90,
           "moiAccepted": true,
-          "note": "B2. IELTS en az 6.5 ve hiçbir bölüm 5.5'in altında değil; TOEFL iBT 90 (kurumsal kod 0683); Cambridge B2 First/C1/C2, UNIcert II, PTE 58.5 de kabul. Lisans yalnızca İngilizce öğretildiyse ve bu Diploma Supplement, transkript veya diplomada açıkça yazıyorsa ayrı sınav gerekmiyor (2026-AB-039 § 5 Abs. 1 Nr. 4 okul yönetiminin teyidiyle İngilizce ortaöğretim diplomasını da sayıyor). Belge en geç kayıt sonunda verilmeli; KIT'e göre sınavların süresi dolmuş sayılmıyor."
+          "note": "B2. IELTS en az 6.5 ve hiçbir bölüm 5.5'in altında değil; TOEFL iBT 90 (kurumsal kod 0683); Cambridge B2 First/C1/C2, UNIcert II, PTE 58.5 de kabul. Lisans yalnızca İngilizce öğretildiyse ve bu Diploma Supplement, transkript veya diplomada açıkça yazıyorsa ayrı sınav gerekmiyor (2026-AB-039 § 5 Abs. 1 Nr. 4 okul yönetiminin teyidiyle İngilizce ortaöğretim diplomasını da sayıyor). Belge en geç kayıt sonunda verilmeli; KIT'e göre sınavların süresi dolmuş sayılmıyor.",
+          "pte": 58.5,
+          "cambridge": "B2 First / C1 / C2"
         },
         "ects": {
           "total": 180,

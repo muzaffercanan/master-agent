@@ -133,7 +133,11 @@
         "english": {
           "note": "YDS/e-YDS/YÖKDİL 65, TOEFL iBT 78 (26.01.2026 sonrası *4), PTE 67, OTE 111/140, e-TEP 50 veya İTÜ YDY 65; IELTS tabloda yok. Senato kararları: TOEFL Home Edition kabul edilmez; TOEFL/PTE/OTE devlet üniversitesi binasında alınmalıdır. TOEFL 2 yıl, YDS 5 yıl geçerli. Başvuruda dil belgesi zorunlu değil (belgesiz kayıtlı YL öğrencisi belge vermeden ders alamaz). İlanda ETS kodu (7117) yer almaz; çıktı yükleyen aday ETS 'View Order Confirmation' ekran görüntüsünü ekler.",
           "yds": 65,
-          "toefl": 78
+          "toefl": 78,
+          "pte": 67,
+          "notAccepted": [
+            "ielts"
+          ]
         },
         "note": "GNO ≥2.75 → 80, 2.60–2.74 → 85; kabul mektubu zorunlu",
         "advisorLetter": "required"
@@ -188,7 +192,11 @@
         "english": {
           "note": "YDS/e-YDS/YÖKDİL 65, TOEFL iBT 78 (26.01.2026 sonrası *4), PTE 67, OTE 111/140, e-TEP 50 veya İTÜ YDY 65; IELTS tabloda yok. Senato kararları: TOEFL Home Edition kabul edilmez; TOEFL/PTE/OTE devlet üniversitesi binasında alınmalıdır. TOEFL 2 yıl, YDS 5 yıl geçerli. Başvuruda dil belgesi zorunlu değil (belgesiz kayıtlı YL öğrencisi belge vermeden ders alamaz). İlanda ETS kodu (7117) yer almaz; çıktı yükleyen aday ETS 'View Order Confirmation' ekran görüntüsünü ekler.",
           "yds": 65,
-          "toefl": 78
+          "toefl": 78,
+          "pte": 67,
+          "notAccepted": [
+            "ielts"
+          ]
         },
         "note": "GNO ≥2.75 → 83, 2.50–2.74 → 85",
         "advisorLetter": "recommended"
@@ -243,7 +251,11 @@
         "english": {
           "note": "YDS/e-YDS/YÖKDİL 65, TOEFL iBT 78 (26.01.2026 sonrası *4), PTE 67, OTE 111/140, e-TEP 50 veya İTÜ YDY 65; IELTS tabloda yok. Senato kararları: TOEFL Home Edition kabul edilmez; TOEFL/PTE/OTE devlet üniversitesi binasında alınmalıdır. TOEFL 2 yıl, YDS 5 yıl geçerli. Başvuruda dil belgesi zorunlu değil (belgesiz kayıtlı YL öğrencisi belge vermeden ders alamaz). İlanda ETS kodu (7117) yer almaz; çıktı yükleyen aday ETS 'View Order Confirmation' ekran görüntüsünü ekler.",
           "yds": 65,
-          "toefl": 78
+          "toefl": 78,
+          "pte": 67,
+          "notAccepted": [
+            "ielts"
+          ]
         },
         "note": "GNO ≥2.60 → 80, 2.50–2.59 → 85"
       }
@@ -341,7 +353,8 @@
           "greAccepted": true,
           "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
         }
-      }
+      },
+      "durationSemesters": 4
     },
     {
       "id": "bilgi-ve-haberlesme-muh-telekomunikasyon-uydu-ha",
@@ -468,7 +481,8 @@
           "greAccepted": true,
           "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
         }
-      }
+      },
+      "durationSemesters": 4
     },
     {
       "id": "endustri-isletme-muh-muhendislik-yonetimi-biyome",
@@ -500,10 +514,20 @@
           "greAccepted": true,
           "note": "İTÜ tezli programlarında ALES veya GRE zorunlu (13 Kasım 2026 kaydı). Program eşiği bahar 2026-27 ilanında sis.itu.edu.tr Kontenjanlar ve Şartlar sayfasında çıkacak; sayfa 16 Kasım'da kapalıydı."
         }
-      }
+      },
+      "durationSemesters": 4
     }
   ],
   "requirements": {
-    "interview": "Bütün programlarda kabul komisyonu mülakatı; tarihleri anabilim dalı belirler, enstitü sitesinde mülakat haftasından önce ilan edilir. Referans mektupları mülakatta da istenebilir."
+    "interview": "Bütün programlarda kabul komisyonu mülakatı; tarihleri anabilim dalı belirler, enstitü sitesinde mülakat haftasından önce ilan edilir. Referans mektupları mülakatta da istenebilir.",
+    "portal": "İTÜ çevrimiçi lisansüstü ön kayıt sistemi (sis.itu.edu.tr)",
+    "documents": [
+      "Transkript",
+      "CV",
+      "Niyet mektubu",
+      "Her tercih için en az 2 referans (biri akademik; hoca bağlantısıyla yüklenir, aday yükleyemez)",
+      "ALES veya GRE belgesi",
+      "İngilizce belgesi (başvuruda şart değil; TOEFL/PTE için ETS 'View Order Confirmation' + puan çıktısı)"
+    ]
   }
 }

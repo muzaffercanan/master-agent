@@ -221,6 +221,13 @@
     }
   ],
   "requirements": {
-    "interview": "Mülakat (2026-27 bahar: 25–27 Kasım 2026; 2026-27 güz: 13–14 Temmuz 2026). TOBB ETÜ Dil Sınavı yalnızca YL başvurularında geçerli (doktora programları hariç); TOEFL'ın yalnızca iBT türü kabul edilir."
+    "interview": "Mülakat (2026-27 bahar: 25–27 Kasım 2026; 2026-27 güz: 13–14 Temmuz 2026). TOBB ETÜ Dil Sınavı yalnızca YL başvurularında geçerli (doktora programları hariç); TOEFL'ın yalnızca iBT türü kabul edilir.",
+    "portal": "TOBB ETÜ FBE çevrimiçi başvuru sistemi (belgeler tek PDF olarak yüklenir)",
+    "documents": [
+      "Niyet mektubu",
+      "2 referans mektubu (TR/EN form sisteme yüklenebilir veya basvuru@etu.edu.tr adresine gönderilir)",
+      "ALES sonuç belgesi",
+      "İngilizce sınav belgesi (veya YL için TOBB ETÜ Dil Sınavı)"
+    ]
   }
 }

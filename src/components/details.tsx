@@ -5,11 +5,18 @@ import { worst, type CheckResult } from "../lib/eligibility";
 import type { CostSummary } from "../lib/cost";
 import { fmt, fmtRange } from "../lib/dates";
 import { fmtAmount, fmtMoney } from "../lib/money";
-import { GRE_LABEL, TERM_LABEL } from "../lib/text";
+import { GRE_LABEL, TERM_LABEL, splitNotePoints } from "../lib/text";
 import { UA_LABEL } from "../lib/apply";
 import { Countdown, EligBadge, StatusPill } from "./bits";
 
 const AUD: Record<string, string> = { all: "", eu: "AB vatandaşları", "non-eu": "AB dışı (Türk vatandaşları)", tr: "T.C. vatandaşları" };
+
+export function NoteText({ text, className = "req-note" }: { text?: string; className?: string }) {
+  const items = splitNotePoints(text);
+  if (!items.length) return null;
+  if (items.length === 1) return <p className={className}>{items[0]}</p>;
+  return <ul className="req-bullets">{items.map((x, i) => <li key={i}>{x}</li>)}</ul>;
+}
 
 export function IntakeList({ intakes, country }: { intakes: Intake[]; country: Country }) {
   if (!intakes.length) return <p className="muted small">Dönem ve tarih bilgisi henüz girilmedi.</p>;
@@ -34,7 +41,7 @@ export function IntakeList({ intakes, country }: { intakes: Intake[]; country: C
               ))}
             </div>
           )}
-          {i.note && <p className="small muted">{i.note}</p>}
+          <NoteText text={i.note} className="small muted" />
         </div>
       ))}
     </div>
@@ -42,7 +49,21 @@ export function IntakeList({ intakes, country }: { intakes: Intake[]; country: C
 }
 
 /** Requirements as a list; when a check result is passed, each row shows the applicant's status. */
-export function RequirementList({ req, check, unverified = [] }: { req: Requirements; check?: CheckResult; unverified?: string[] }) {
+export function RequirementList({
+  req,
+  check,
+  unverified = [],
+  country,
+  fixed = false,
+  hideDocuments = false,
+}: {
+  req: Requirements;
+  check?: CheckResult;
+  unverified?: string[];
+  country?: string;
+  fixed?: boolean;
+  hideDocuments?: boolean;
+}) {
   const unvSet = new Set(unverified.map(u => u.toLocaleLowerCase("tr")));
   const status = (key: string) => {
     const all = check?.items.filter(i => i.key === key) ?? [];
@@ -55,61 +76,142 @@ export function RequirementList({ req, check, unverified = [] }: { req: Requirem
   };
   const rows: [string, ReactNode, string?][] = [];
   if (req.gpa) {
-    const parts = [req.gpa.min != null ? `en az ${req.gpa.min}/${req.gpa.scale ?? 4}` : null, req.gpa.deMax != null ? `Alman notu en kötü ${req.gpa.deMax}` : null, req.gpa.none && !/^Asgari/.test(req.gpa.note ?? "") ? "asgari not yok" : null, req.gpa.note].filter(Boolean);
-    rows.push(["GNO", parts.join(" · "), "gpa"]);
+    const head = [
+      req.gpa.min != null ? `en az ${req.gpa.min}/${req.gpa.scale ?? 4}` : null,
+      req.gpa.deMax != null ? `Alman notu en kötü ${req.gpa.deMax}` : null,
+      req.gpa.none && !/^Asgari/.test(req.gpa.note ?? "") ? "Asgari sınır yok" : null,
+    ].filter(Boolean).join(" · ");
+    rows.push(["GNO", <>{head && <div className="req-main">{head}</div>}<NoteText text={req.gpa.note} /></>, "gpa"]);
+  } else if (fixed) {
+    rows.push(["GNO", <span className="req-empty">Kayıtlı değil</span>, "gpa"]);
   }
-  if (req.ales) {
-    const m = req.ales.min;
-    const t = req.ales.notRequired ? "Aranmıyor" : m == null ? (req.ales.required ? "gerekli, eşik bilinmiyor" : "") : typeof m === "number" ? `en az ${m}` : `GNO'ya göre: ${m.tiers.map(x => `GNO ≥ ${x.gpa} → ${x.ales}`).join(", ")}`;
-    const gre = req.ales.minGreQ != null ? `yerine GRE Quant ≥ ${req.ales.minGreQ}` : req.ales.greAccepted === true ? "yerine GRE de kabul (eşik bilinmiyor)" : req.ales.greAccepted === false ? "GRE yerine geçmez" : null;
-    rows.push(["ALES", [t, gre, req.ales.note].filter(Boolean).join(" · "), "ales"]);
-  }
+
   if (req.english) {
     const e = req.english;
-    const parts = [e.ielts != null ? `IELTS ${e.ielts}` : null, e.toefl != null ? `TOEFL iBT ${e.toefl}` : null, e.yds != null ? `YDS/YÖKDİL ${e.yds}` : null, e.yokdil != null ? `YÖKDİL ${e.yokdil}` : null, e.pte != null ? `PTE ${e.pte}` : null, e.duolingo != null ? `Duolingo ${e.duolingo}` : null, e.cambridge ? `Cambridge ${e.cambridge}` : null, e.moiAccepted ? "İngilizce eğitim belgesi kabul" : null, e.notAccepted?.length ? `${e.notAccepted.map(t => t.toUpperCase()).join(", ")} kabul edilmiyor` : null].filter(Boolean);
-    rows.push(["İngilizce", [parts.join(" / "), e.note].filter(Boolean).join(" · "), "english"]);
+    const head = [
+      e.ielts != null ? `IELTS ${e.ielts}` : null,
+      e.toefl != null ? `TOEFL iBT ${e.toefl}` : null,
+      e.yds != null ? `YDS/YÖKDİL ${e.yds}` : null,
+      e.yokdil != null ? `YÖKDİL ${e.yokdil}` : null,
+      e.pte != null ? `PTE ${e.pte}` : null,
+      e.duolingo != null ? `Duolingo ${e.duolingo}` : null,
+      e.cambridge ? `Cambridge ${e.cambridge}` : null,
+      e.moiAccepted ? "İngilizce eğitim belgesi kabul" : null,
+      e.notAccepted?.length ? `${e.notAccepted.map(t => t.toUpperCase()).join(", ")} kabul edilmiyor` : null,
+    ].filter(Boolean).join(" / ");
+    rows.push(["İngilizce", <>{head && <div className="req-main">{head}</div>}<NoteText text={e.note} /></>, "english"]);
+  } else if (fixed) {
+    rows.push(["İngilizce", <span className="req-empty">Kayıtlı değil</span>, "english"]);
   }
-  if (req.otherLanguage) rows.push(["Diğer dil", req.otherLanguage, "german"]);
-  if (req.gre) rows.push(["GRE", GRE_LABEL[req.gre.policy] + (req.gre.minQuant ? ` · Quant ≥ ${req.gre.minQuant}` : "") + (req.gre.minVerbal ? ` · Verbal ≥ ${req.gre.minVerbal}` : "") + (req.gre.minWriting ? ` · AW ≥ ${req.gre.minWriting}` : "") + (req.gre.note ? ` · ${req.gre.note}` : ""), "gre"]);
-  if (req.ects) rows.push(["Ders uyumu", [req.ects.total ? `toplam ${req.ects.total} ECTS` : null, ...req.ects.areas.map(a => `${a.area} ${a.min} ECTS`), req.ects.note].filter(Boolean).join(" · "), "ects"]);
-  if (req.advisorLetter) rows.push(["Danışman", req.advisorLetter === "required" ? "Öğretim üyesinden kabul mektubu zorunlu" : "Destek mektubu öneriliyor", "advisorLetter"]);
-  if (req.interview) rows.push(["Mülakat / sınav", req.interview, "interview"]);
-  if (req.workExperience) rows.push(["İş deneyimi", req.workExperience, "workExperience"]);
+
+  if (req.otherLanguage) rows.push(["Diğer dil", <NoteText text={req.otherLanguage} className="req-main" />, "german"]);
+
+  const renderAles = (a: NonNullable<Requirements["ales"]>) => {
+    const m = a.min;
+    const t = a.notRequired ? "Aranmıyor" : m == null ? (a.required ? "Gerekli, eşik bilinmiyor" : "") : typeof m === "number" ? `en az ${m}` : `GNO'ya göre: ${m.tiers.map(x => `GNO ≥ ${x.gpa} → ${x.ales}`).join(", ")}`;
+    const gre = a.minGreQ != null ? `yerine GRE Quant ≥ ${a.minGreQ}` : a.greAccepted === true ? "yerine GRE de kabul (eşik bilinmiyor)" : a.greAccepted === false ? "GRE yerine geçmez" : null;
+    const head = [t, gre].filter(Boolean).join(" · ");
+    return <>{head && <div className="req-main">{head}</div>}<NoteText text={a.note} /></>;
+  };
+  const renderGre = (g: NonNullable<Requirements["gre"]>) => {
+    const head = GRE_LABEL[g.policy] + (g.minQuant ? ` · Quant ≥ ${g.minQuant}` : "") + (g.minVerbal ? ` · Verbal ≥ ${g.minVerbal}` : "") + (g.minWriting ? ` · AW ≥ ${g.minWriting}` : "");
+    return <><div className="req-main">{head}</div><NoteText text={g.note} /></>;
+  };
+
+  if (country === "tr") {
+    if (req.ales) rows.push(["ALES / GRE", renderAles(req.ales), "ales"]);
+    else if (fixed) rows.push(["ALES / GRE", <span className="req-empty">Kayıtlı değil</span>, "ales"]);
+    if (req.gre) rows.push(["GRE", renderGre(req.gre), "gre"]);
+  } else {
+    if (req.gre) rows.push(["GRE", renderGre(req.gre), "gre"]);
+    else if (fixed) rows.push(["GRE", <span className="req-empty">İstenmiyor</span>, "gre"]);
+    if (req.ales) rows.push(["ALES", renderAles(req.ales), "ales"]);
+  }
+
+  if (req.ects) {
+    rows.push([
+      "Ders uyumu",
+      <>
+        {req.ects.total != null && <div className="req-main">Toplam en az {req.ects.total} ECTS</div>}
+        {req.ects.areas.length > 0 && (
+          <ul className="ects-list">
+            {req.ects.areas.map((a, idx) => {
+              const item = check?.items.find(i => i.key === "ects" && i.areaIndex === idx);
+              return (
+                <li key={`${a.area}-${idx}`}>
+                  <span className="ects-area">{a.area}</span>
+                  <span className="ects-min">{a.min} ECTS</span>
+                  {item && (
+                    <div className="ects-meta">
+                      <EligBadge s={item.status} short />
+                      {item.detail && <span>{item.detail}</span>}
+                    </div>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        )}
+        <NoteText text={req.ects.note} />
+      </>,
+      "ects",
+    ]);
+  } else if (fixed) {
+    rows.push(["Ders uyumu", <span className="req-empty">{country === "tr" ? "Alan bazlı ECTS şartı yok" : "Kayıtlı değil"}</span>, "ects"]);
+  }
+
+  if (req.advisorLetter) rows.push(["Danışman", <div className="req-main">{req.advisorLetter === "required" ? "Öğretim üyesinden kabul mektubu zorunlu" : "Destek mektubu öneriliyor"}</div>, "advisorLetter"]);
+
+  if (req.interview) rows.push(["Mülakat / sınav", <NoteText text={req.interview} className="req-main" />, "interview"]);
+  else if (fixed) rows.push(["Mülakat / sınav", <span className="req-empty">Kayıtlı değil</span>, "interview"]);
+
+  if (req.workExperience) rows.push(["İş deneyimi", <NoteText text={req.workExperience} className="req-main" />, "workExperience"]);
+
   if (req.portal || req.portalUrl)
     rows.push([
       "Başvuru yolu",
-      <>
+      <div className="req-main">
         {req.portal}
         {req.portalUrl && <>{req.portal ? " · " : ""}<a className="small" href={req.portalUrl} target="_blank" rel="noopener noreferrer">başvuru sayfası →</a></>}
-      </>,
+      </div>,
       "portal",
     ]);
+  else if (fixed) rows.push(["Başvuru yolu", <span className="req-empty">Kayıtlı değil</span>, "portal"]);
+
   if (req.uniAssist)
     rows.push([
       "uni-assist",
       <>
-        <b className={`ua-sign ${req.uniAssist.mode}`}>{req.uniAssist.mode === "no" ? "−" : "+"}</b> {UA_LABEL[req.uniAssist.mode]} {req.uniAssist.status === "tahmin" && <StatusPill k="tahmin" />}
-        {req.uniAssist.note && <span className="muted small"> · {req.uniAssist.note}</span>}
-        {req.uniAssist.source && <> · <a className="small" href={req.uniAssist.source} target="_blank" rel="noopener noreferrer">kaynak</a></>}
+        <div className="req-main">
+          <b className={`ua-sign ${req.uniAssist.mode}`}>{req.uniAssist.mode === "no" ? "−" : "+"}</b> {UA_LABEL[req.uniAssist.mode]} {req.uniAssist.status === "tahmin" && <StatusPill k="tahmin" />}
+          {req.uniAssist.source && <> · <a className="small" href={req.uniAssist.source} target="_blank" rel="noopener noreferrer">kaynak</a></>}
+        </div>
+        <NoteText text={req.uniAssist.note} />
       </>,
       "uniAssist",
     ]);
-  if (req.documents?.length) rows.push(["Belgeler", req.documents.join(" · "), "documents"]);
-  if (req.note) rows.push(["Not", req.note]);
+
+  if (!hideDocuments) {
+    if (req.documents?.length) rows.push(["Belgeler", <ul className="req-bullets">{req.documents.map((d, i) => <li key={i}>{d}</li>)}</ul>, "documents"]);
+    else if (fixed) rows.push(["Belgeler", <span className="req-empty">Kayıtlı değil</span>, "documents"]);
+  }
+
+  if (req.note) rows.push(["Not", <NoteText text={req.note} />]);
   if (!rows.length) return <p className="muted small">Bu program için şart verisi henüz girilmedi. Okul genel şartlarına bak.</p>;
   return (
-    <ul className="reqlist">
+    <ul className="reqlist req-rows">
       {rows.map(([k, v, key]) => {
         const s = key ? status(key) : undefined;
         const isUnv = (key && unvSet.has(key.toLocaleLowerCase("tr"))) || unvSet.has(k.toLocaleLowerCase("tr"));
+        const showDetail = !!s?.detail && !(key === "ects" && (req.ects?.areas.length ?? 0) > 0);
         return (
           <li key={k}>
             <span className="rk">{k}</span>
-            <span>
+            <div className="req-val">
               {v}
-              {isUnv && <> <span className="pill tahmin" title="Resmi kaynaktan henüz doğrulanmadı">doğrulanmadı</span></>}
-              {s?.detail && <span className="muted small"> — {s.detail}</span>}
-            </span>
+              {isUnv && <div><span className="pill tahmin" title="Resmi kaynaktan henüz doğrulanmadı">doğrulanmadı</span></div>}
+              {showDetail && <p className="req-check-detail">{s.detail}</p>}
+            </div>
             <span>{s && <EligBadge s={s.status} short />}</span>
           </li>
         );
@@ -144,7 +246,7 @@ export function CostBox({ cost, note, raw }: { cost: CostSummary; note?: string;
           <span className="num">{fmtMoney(raw.livingPerMonth)}</span>
         </div>
       )}
-      {note && <p className="small muted">{note}</p>}
+      <NoteText text={note} className="small muted" />
     </div>
   );
 }

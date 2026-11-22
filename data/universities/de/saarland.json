@@ -88,7 +88,7 @@
       ],
       "requirements": {
         "gpa": {
-          "min": 3.0,
+          "min": 3,
           "scale": 4,
           "note": "Başvuru rehberi: CGPA en az %75 veya 3,00/4 ve mezuniyet sınıfının ilk %10'u. Bu asgari şartlar kabulü garanti etmiyor."
         },
@@ -96,7 +96,9 @@
           "ielts": 7,
           "toefl": 95,
           "moiAccepted": false,
-          "note": "C1 seviyesi. SIC başvuru rehberinden doğrulandı: IELTS Academic 7,0, TOEFL iBT 95 (2026 ölçeği 5/6), TOEFL PBT 600, Cambridge CAE/CPE, PTE 76. Home Edition sürümleri ve süresi dolmuş belgeler kabul; genel MOI belgesi KABUL EDİLMİYOR (yalnızca Avustralya, Kanada, İrlanda, Yeni Zelanda, BK veya ABD'de yüz yüze tamamlanan dereceler muaf)."
+          "note": "C1 seviyesi. SIC başvuru rehberinden doğrulandı: IELTS Academic 7,0, TOEFL iBT 95 (2026 ölçeği 5/6), TOEFL PBT 600, Cambridge CAE/CPE, PTE 76. Home Edition sürümleri ve süresi dolmuş belgeler kabul; genel MOI belgesi KABUL EDİLMİYOR (yalnızca Avustralya, Kanada, İrlanda, Yeni Zelanda, BK veya ABD'de yüz yüze tamamlanan dereceler muaf).",
+          "pte": 76,
+          "cambridge": "CAE / CPE"
         },
         "documents": [
           "Kişisel beyan",
