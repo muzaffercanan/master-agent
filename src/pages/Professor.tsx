@@ -32,22 +32,20 @@ export function ProfessorPage() {
 
   return (
     <>
-      <div className="page-head">
+      <header className="page-head">
         <nav className="crumbs" aria-label="Konum">
           <Link to="/hocalar">Hocalar</Link>›<Link to={`/ulke/${country.code}`}><Flag c={country} /> {country.name}</Link>›<Link to={`/okul/${v.uni.id}`}>{v.uni.short}</Link>
         </nav>
-        <h1>{p.title} {p.name}</h1>
-        <p className="lede">
-          {v.uni.name} · {p.department}{p.lab ? ` · ${p.lab}` : ""}
-        </p>
-        <div className="btnrow">
-          <WorldRank r={v.uni.rankings.theWorld} />
-          {p.topics.map(t => <span key={t} className="chip">{PROF_TOPIC_LABEL[t] ?? t}</span>)}
-          {p.fields.map(f => <span key={f} className="chip">{data.fields[f]?.n.split(" / ")[0].split(":")[0] ?? f}</span>)}
+        <div className="head-title">
+          <h1>{p.title} {p.name}</h1>
           {p.status === "tahmin" && <StatusPill k="tahmin" />}
           <StaleBadge verifiedAt={v.verifiedAt} />
         </div>
-        <div className="btnrow" style={{ marginTop: 6 }}>
+        <p className="head-meta-line">
+          <span>{v.uni.name} · {p.department}{p.lab ? ` · ${p.lab}` : ""}</span>
+          {p.fields.length > 0 && <span>· {p.fields.map(f => data.fields[f]?.n.split(" / ")[0].split(":")[0] ?? f).join(", ")}</span>}
+        </p>
+        <div className="btnrow">
           {p.email ? (
             <>
               <button type="button" className={`btn primary${copied ? " on" : ""}`} onClick={copyEmail}>
@@ -56,14 +54,39 @@ export function ProfessorPage() {
               <a className="btn" href={`mailto:${p.email}`}>Mail uygulamasında aç ↗</a>
             </>
           ) : (
-            <span className="pill na">{p.emailNote ?? "Doğrudan e-posta adresi resmi sayfada yayımlanmamış"}</span>
+            <span className="small muted">{p.emailNote ?? "Doğrudan e-posta adresi resmi sayfada yayımlanmamış"}</span>
           )}
           <Link className="btn" to={`/hocalar?uni=${v.uni.id}`}>{v.uni.short} hocaları</Link>
+        </div>
+      </header>
+
+      <div className="dstrip" aria-label="Özet bilgiler">
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Kurum &amp; Sıra</span>
+          <span className="dstrip-v"><Flag c={country} /> {v.uni.short}</span>
+          <span className="dstrip-sub">
+            {v.uni.city}{v.uni.rankings.theWorld ? <> <WorldRank r={v.uni.rankings.theWorld} /></> : null}
+          </span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Alt uzmanlıklar</span>
+          <span className="dstrip-v">{p.topics.map(t => PROF_TOPIC_LABEL[t] ?? t).join(" · ") || "—"}</span>
+          <span className="dstrip-sub">{p.keywords.slice(0, 3).join(", ") || "Anahtar kelime yok"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">İlgili programlar</span>
+          <span className="dstrip-v">{linkedPrograms.length ? `${linkedPrograms.length} program` : "Doğrudan eşleşme yok"}</span>
+          <span className="dstrip-sub">{linkedPrograms.slice(0, 2).map(x => x.name).join(", ") || "Okul programlarına bak"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">İletişim</span>
+          <span className="dstrip-v">{p.email ?? "Resmi sayfada yok"}</span>
+          <span className="dstrip-sub">{p.emailNote ?? `Doğrulama: ${fmt(v.verifiedAt)}`}</span>
         </div>
       </div>
 
       <div className="detail">
-        <div style={{ display: "grid", gap: 16 }}>
+        <div className="stack">
           <div className="panel">
             <h3>Ne yapar?</h3>
             <p>{p.summary}</p>
@@ -103,7 +126,7 @@ export function ProfessorPage() {
           </div>
         </div>
 
-        <div style={{ display: "grid", gap: 16 }}>
+        <div className="stack">
           <div className="panel">
             <div className="panel-head">
               <h3>İlgili programlar ({linkedPrograms.length})</h3>

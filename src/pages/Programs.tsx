@@ -1,19 +1,23 @@
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { applyFilters, DEFAULT_FILTERS, derive, isHidden, matchesSchoolTier, parseFilters, serializeFilters, type Filters } from "../lib/filters";
-import { today } from "../lib/dates";
+import { countdown, fmtShort, today } from "../lib/dates";
 import { LANG_LABEL, LEVEL_LABEL, TERM_LABEL } from "../lib/text";
 import { countries, data, liveKeys, views } from "../state/data";
-import { EM_COUNTRY } from "../lib/programs";
-import { useStore } from "../state/store";
+import { EM_COUNTRY, programHref, schoolHref } from "../lib/programs";
+import { MAX_COMPARE, useStore } from "../state/store";
 import { countBy, FilterGroup, loadPresets, savePresetsToStorage, type FilterPreset } from "../components/Explorer";
-import { ProgramRow } from "../components/ProgramRow";
-import { Flag } from "../components/bits";
+import { costText, emFundingNote, ProgramRow, reqSummary } from "../components/ProgramRow";
+import { EligBadge, Flag, StarButton, TermTags, WorldRank } from "../components/bits";
+import { isProfileEmpty } from "../lib/eligibility";
 import { toeflBand, toeflBandRange } from "../lib/toefl";
 import { EXAM_KINDS, EXAM_LABEL, examKind, type ExamKind } from "../lib/exam";
 
 type ListKey = "country" | "city" | "uni" | "field" | "level" | "lang" | "term" | "exam";
+type ViewMode = "table" | "cards";
+type PopKey = "country" | "term" | "elig" | "cost" | null;
 
+const VIEW_KEY = "mla_prog_view";
 const PRESET_KEY = "mla_filter_presets";
 const BUILTIN_PRESETS: FilterPreset[] = [
   { id: "b-free-en", name: "Ücretsiz + İngilizce", query: "lang=en&free=1", builtin: true },
@@ -21,27 +25,74 @@ const BUILTIN_PRESETS: FilterPreset[] = [
   { id: "b-de-noreg", name: "Almanya (bölgesel ücretsiz)", query: "country=de&regional=no", builtin: true },
 ];
 
+const CHEV = (
+  <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M3 4.5l3 3 3-3" />
+  </svg>
+);
+
 export function ProgramsPage() {
   const [sp, setSp] = useSearchParams();
   const f = useMemo(() => parseFilters(sp), [sp]);
-  const { profile, shortlist, hidden } = useStore();
-  const [panelOpen, setPanelOpen] = useState(false);
+  const { profile, shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack, hidden } = useStore();
+  const [viewMode, setViewMode] = useState<ViewMode>(() => {
+    try {
+      return localStorage.getItem(VIEW_KEY) === "cards" ? "cards" : "table";
+    } catch {
+      return "table";
+    }
+  });
+  const [openPop, setOpenPop] = useState<PopKey>(null);
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [savingView, setSavingView] = useState(false);
+  const [viewName, setViewName] = useState("");
   const [presets, setPresets] = useState<FilterPreset[]>(() => loadPresets(PRESET_KEY));
+  const fbarRef = useRef<HTMLDivElement>(null);
   const T = useMemo(today, []);
   // the scale follows the URL when a score is set; the toggle only matters while the box is empty
   const [toeflPick, setToeflScale] = useState<"old" | "new">("old");
   const toeflScale = f.minToeflBand != null || f.maxToeflBand != null ? "new" : f.minToefl != null || f.maxToefl != null ? "old" : toeflPick;
 
+  const pickView = (m: ViewMode) => {
+    setViewMode(m);
+    try {
+      localStorage.setItem(VIEW_KEY, m);
+    } catch {
+      /* ignore */
+    }
+  };
+
+  useEffect(() => {
+    if (!openPop && !drawerOpen) return;
+    const onDown = (e: PointerEvent) => {
+      if (openPop && fbarRef.current && !fbarRef.current.contains(e.target as Node)) setOpenPop(null);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpenPop(null);
+        setDrawerOpen(false);
+      }
+    };
+    window.addEventListener("pointerdown", onDown);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("pointerdown", onDown);
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [openPop, drawerOpen]);
+
   const savePresets = (next: FilterPreset[]) => {
     setPresets(next);
     savePresetsToStorage(PRESET_KEY, next);
   };
-  const addPreset = () => {
+  const submitPreset = (e: FormEvent) => {
+    e.preventDefault();
     const qStr = serializeFilters(f).toString();
-    if (!qStr) return;
-    const name = window.prompt("Bu filtre görünümü için bir ad gir:");
-    if (!name || !name.trim()) return;
-    savePresets([...presets, { id: `p-${Date.now().toString(36)}`, name: name.trim(), query: qStr }]);
+    const trimmed = viewName.trim();
+    if (!qStr || !trimmed) return;
+    savePresets([...presets, { id: `p-${Date.now().toString(36)}`, name: trimmed, query: qStr }]);
+    setViewName("");
+    setSavingView(false);
   };
   const removePreset = (id: string) => savePresets(presets.filter(p => p.id !== id));
 
@@ -94,7 +145,6 @@ export function ProgramsPage() {
   const switchToefl = (k: "old" | "new") => {
     if (k === toeflScale) return;
     setToeflScale(k);
-    // an upper bound goes to the highest total in its band, so the same programs stay in
     if (k === "new") set({
       minToeflBand: f.minToefl != null ? toeflBand(f.minToefl) : null, minToefl: null,
       maxToeflBand: f.maxToefl != null ? toeflBand(f.maxToefl) : null, maxToefl: null,
@@ -134,209 +184,443 @@ export function ProgramsPage() {
   if (f.hid) active.push(["Gizlediklerim dahil", () => set({ hid: false })]);
   if (f.q) active.push([`“${f.q}”`, () => set({ q: "" })]);
 
+  const curQuery = serializeFilters(f).toString();
+  const countryBtnLabel = f.country.length
+    ? (f.country.length <= 2 ? `Ülke: ${f.country.map(c => countryOpts.find(x => x.code === c)?.name ?? c).join(", ")}` : `Ülke (${f.country.length})`)
+    : f.scope ? (f.scope === "tr" ? "Ülke: Türkiye" : "Ülke: Yurt dışı") : "Ülke";
+  const termParts = [...f.term.map(t => TERM_LABEL[t]), f.single ? "Tek dönem" : null, f.due != null ? `≤ ${f.due} gün` : null].filter(Boolean);
+  const termBtnLabel = termParts.length ? `Dönem: ${termParts.join(", ")}` : "Dönem";
+  const eligBtnLabel = f.elig === "ok" ? "Uygunluk: Uyanlar" : f.elig === "okNear" ? "Uygunluk: + Sınırda" : "Uygunluk";
+  const costBtnLabel = f.free ? "Ücret: Ücretsiz" : f.maxEur != null ? `Ücret: ≤ €${f.maxEur}` : f.regional === "no" ? "Bölgeselsiz" : f.regional === "yes" ? "Bölgesel ücretli" : f.schol ? "Ücret: Burslu" : "Ücret";
+  const advExtraCount = f.city.length + f.uni.length + f.field.length + f.level.length + f.lang.length + f.exam.length + (f.top ? 1 : 0) + (f.rank != null ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxToefl != null || f.maxToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0) + (f.sl ? 1 : 0) + (f.hid ? 1 : 0);
+
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Program gezgini</div>
-        <h1>Programlar</h1>
-        <p className="lede">Bütün ülkelerdeki programlar ve Erasmus Mundus ortak yüksek lisansları tek listede. Filtreler adres çubuğunda saklanır; linki kopyalarsan aynı görünüm açılır. Uygunluk etiketleri <Link to="/profil">profilindeki</Link> puanlara göre hesaplanır.</p>
-      </div>
-
-      <div className="explorer">
-        <aside className={`fpanel${panelOpen ? " open" : ""}`} aria-label="Filtreler">
-          <div className="fsearch">
-            <input type="search" value={f.q} placeholder="Program, okul, hoca…" aria-label="Listede ara" onChange={e => set({ q: e.target.value })} />
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>{f.sl ? "Kısa Listem" : "Programlar"}</h1>
+          <span className="head-count">
+            <b>{results.length}</b> / {views.length} program
+            {!f.hid && hiddenCount > 0 && <span className="muted"> · {hiddenCount} gizli</span>}
+          </span>
+        </div>
+        <div className="head-acts">
+          <div className="seg seg-desktop" role="group" aria-label="Liste görünümü">
+            <button type="button" aria-pressed={viewMode === "table"} onClick={() => pickView("table")}>Tablo</button>
+            <button type="button" aria-pressed={viewMode === "cards"} onClick={() => pickView("cards")}>Kart</button>
           </div>
-          {group(
-            "Kapsam",
-            <div className="chips">
-              {([["", "Tümü"], ["tr", "Türkiye"], ["abroad", "Yurt dışı"]] as const).map(([v, l]) => (
-                <button key={v} type="button" className="chipbtn" aria-pressed={f.scope === v} onClick={() => set({ scope: v, country: [], city: [], uni: [] })} disabled={v === "abroad" && !hasForeign}>{l}</button>
-              ))}
-            </div>,
-            undefined,
-            f.scope ? 1 : 0,
-          )}
-          {group(
-            "Ülke",
-            <>
-              {chips("country", countryOpts.filter(c => countryCounts.has(c.code)).map(c => [c.code, <><Flag c={c} /> {c.name}</>, countryCounts.get(c.code)]))}
-              {countryCounts.has(EM_COUNTRY.code) && <span className="hint">Erasmus Mundus: birkaç ülkede okunan ortak yüksek lisanslar ({emCount}). Ücret sütunu bursuz (kendi finansmanı) ücreti gösterir; burs bilgisi satırın altında.</span>}
-            </>,
-            f.country.length ? () => set({ country: [], city: [], uni: [] }) : undefined,
-            f.country.length,
-          )}
-          {group("Şehir / bölge", chips("city", [...cityCounts.entries()].sort((a, b) => a[0].localeCompare(b[0], "tr")).map(([c, n]) => [c, c, n])), f.city.length ? () => set({ city: [], uni: [] }) : undefined, f.city.length, false)}
-          {group(
-            "Okul",
-            <select value="" onChange={e => e.target.value && toggle("uni", e.target.value)}>
-              <option value="">Okul ekle…</option>
-              {unis.filter(u => !f.uni.includes(u.id)).map(u => <option key={u.id} value={u.id}>{u.short} ({uniCounts.get(u.id)})</option>)}
-            </select>,
-            undefined,
-            f.uni.length,
-          )}
-          {group(
-            "Okul düzeyi",
-            <>
-              {topUseful && <div className="chips">
-                <button type="button" className="chipbtn" aria-pressed={f.top} onClick={() => set({ top: !f.top })} disabled={!f.top && !topCount} title={topNames}>
-                  Seçkin Türk okulları<span className="n">{topCount}</span>
-                </button>
-              </div>}
-              {topUseful && <span className="hint">{topNames}</span>}
-              <span className="hint">THE dünya sırası</span>
-              <div className="chips">
-                {RANKS.map(r => (
-                  <button key={r} type="button" className="chipbtn" aria-pressed={f.rank === r} onClick={() => set({ rank: f.rank === r ? null : r })}>
-                    İlk {r}<span className="n">{scoped.filter(v => matchesSchoolTier(v.uni, false, r)).length}</span>
-                  </button>
-                ))}
-              </div>
-              {f.top && f.rank != null && <span className="hint">İkisi birden seçili: seçkin Türk okulları ve THE sırası ilk {f.rank} içinde olan okullar birlikte listelenir.</span>}
-            </>,
-            f.top || f.rank != null ? () => set({ top: false, rank: null }) : undefined,
-            (f.top ? 1 : 0) + (f.rank != null ? 1 : 0),
-          )}
-          {group("Alan", chips("field", Object.keys(data.fields).filter(k => fieldCounts.has(k)).map(k => [k, data.fields[k].n.split(" / ")[0].split(":")[0], fieldCounts.get(k)])), f.field.length ? () => set({ field: [] }) : undefined, f.field.length, false)}
-          {group("Derece", chips("level", (["master-thesis", "master-nonthesis", "phd"] as const).map(k => [k, LEVEL_LABEL[k]])), undefined, f.level.length)}
-          {group("Eğitim dili", chips("lang", [...new Set(views.flatMap(v => v.program.languages))].map(k => [k, LANG_LABEL[k]])), undefined, f.lang.length)}
-          {group(
-            "Başvuru dönemi",
-            <>
-              {chips("term", (["fall", "spring", "winter", "summer"] as const).filter(t => views.some(v => v.intakes.some(i => i.term === t))).map(t => [t, TERM_LABEL[t]]))}
-              <label className="check"><input type="checkbox" checked={f.single} onChange={e => set({ single: e.target.checked })} /> Yalnızca tek dönem alanlar</label>
-              <div className="chips">
-                {[30, 60, 90, 180].map(d => (
-                  <button key={d} type="button" className="chipbtn" aria-pressed={f.due === d} onClick={() => set({ due: f.due === d ? null : d })}>≤ {d} gün</button>
-                ))}
-              </div>
-              <span className="hint">Gün filtresi: son başvurusu bu süre içinde olanlar</span>
-            </>,
-            undefined,
-            f.term.length + (f.single ? 1 : 0) + (f.due != null ? 1 : 0),
-          )}
-          {group(
-            "Giriş sınavı",
-            <>
-              {chips("exam", EXAM_KINDS.filter(k => examCounts.has(k) || f.exam.includes(k)).map(k => [k, EXAM_LABEL[k], examCounts.get(k) ?? 0]))}
-              <span className="hint">
-                ALES veya GRE: ikisinden biri yeter. Yalnızca ALES: Türkiye'den mezun T.C. vatandaşından GRE kabul edilmiyor ya da kaydı yok. Bilinmiyor: Türkiye'de sınav kaydı olmayan programlar. Yurt dışında GRE kaydı yoksa sınav yok sayılır.
-              </span>
-            </>,
-            f.exam.length ? () => set({ exam: [] }) : undefined,
-            f.exam.length,
-          )}
-          {group(
-            "Şartlar",
-            <>
-              <div className="chips">
-                <button type="button" className="chipbtn" aria-pressed={f.elig === "ok"} onClick={() => set({ elig: f.elig === "ok" ? "" : "ok" })}>Profilime uyanlar</button>
-                <button type="button" className="chipbtn" aria-pressed={f.elig === "okNear"} onClick={() => set({ elig: f.elig === "okNear" ? "" : "okNear" })}>+ sınırda</button>
-              </div>
-              <label className="subfield"><span className="hint">IELTS şartı en fazla</span>{num("maxIelts", "örn. 6.5", 0.5)}</label>
-              <div className="subfield">
-                <span className="hint" id="toefl-l">TOEFL iBT şartı</span>
-                <div className="chips" role="group" aria-label="TOEFL ölçeği">
-                  {([["old", "Eski · 0–120"], ["new", "Yeni · 1–6"]] as const).map(([k, l]) => (
-                    <button key={k} type="button" className="chipbtn" aria-pressed={toeflScale === k} onClick={() => switchToefl(k)}>{l}</button>
-                  ))}
-                </div>
-                <div className="toefl-range">
-                  {(["min", "max"] as const).map(side => {
-                    const oldK = side === "min" ? "minToefl" : "maxToefl";
-                    const newK = side === "min" ? "minToeflBand" : "maxToeflBand";
-                    const k = toeflScale === "old" ? oldK : newK;
-                    const other = toeflScale === "old" ? newK : oldK;
-                    return (
-                      <label key={side} className="subfield">
-                        <span className="hint">{side === "min" ? "en az" : "en çok"}</span>
-                        <input type="number" step={toeflScale === "old" ? 1 : 0.5} min={toeflScale === "old" ? 0 : 1} max={toeflScale === "old" ? 120 : 6}
-                          placeholder={toeflScale === "old" ? (side === "min" ? "örn. 90" : "örn. 80") : (side === "min" ? "örn. 4.5" : "örn. 4")}
-                          value={f[k] ?? ""} onChange={e => set({ [k]: e.target.value === "" ? null : parseFloat(e.target.value), [other]: null } as Partial<Filters>)} />
-                      </label>
-                    );
-                  })}
-                </div>
-                <span className="hint">
-                  {[
-                    toeflScale === "new" && f.minToeflBand != null ? `En az ${f.minToeflBand} bandı ≈ eski ${toeflBandRange(f.minToeflBand).join("–")}.` : null,
-                    toeflScale === "new" && f.maxToeflBand != null ? `En çok ${f.maxToeflBand} bandı ≈ eski ${toeflBandRange(f.maxToeflBand).join("–")}.` : null,
-                  ].filter(Boolean).join(" ") || null}
-                  {" "}En çok: şartı bu puan veya altında olanlar, yani puanının yettikleri. TOEFL şartı kayıtlı olmayanlar çıkar. 1–6 bant çevirisi ETS tablosuyla yapılır.
-                </span>
-              </div>
-              <label className="subfield"><span className="hint">GNO şartı en fazla (4'lük)</span>{num("maxGpa", "örn. 2.75", 0.05)}</label>
-            </>,
-            undefined,
-            (f.elig ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxToefl != null || f.maxToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0),
-          )}
-          {group(
-            "Ücret ve burs",
-            <>
-              <label className="check"><input type="checkbox" checked={f.free} onChange={e => set({ free: e.target.checked })} /> Öğrenim ücreti yok</label>
-              <span className="hint">Dönem katkı payı veya bölgesel ücret yine olabilir; toplam için alttaki sınırı kullan.</span>
-              <label className="subfield"><span className="hint">Yıllık toplam en fazla (€, ücret + dönem + bölgesel)</span>{num("maxEur", "örn. 3000", 100)}</label>
-              <div className="chips">
-                <button type="button" className="chipbtn" aria-pressed={f.regional === "no"} onClick={() => set({ regional: f.regional === "no" ? "" : "no" })}>Bölgesel ücret yok</button>
-                <button type="button" className="chipbtn" aria-pressed={f.regional === "yes"} onClick={() => set({ regional: f.regional === "yes" ? "" : "yes" })}>var</button>
-              </div>
-              <label className="check"><input type="checkbox" checked={f.schol} onChange={e => set({ schol: e.target.checked })} /> Okul veya program bursu olan</label>
-            </>,
-            undefined,
-            (f.free ? 1 : 0) + (f.maxEur != null ? 1 : 0) + (f.regional ? 1 : 0) + (f.schol ? 1 : 0),
-          )}
-          {group("Liste", <><label className="check"><input type="checkbox" checked={f.sl} onChange={e => set({ sl: e.target.checked })} /> Yalnızca kısa listem ({liveKeys(shortlist).length})</label>
-            {hiddenCount > 0 && <label className="check"><input type="checkbox" checked={f.hid} onChange={e => set({ hid: e.target.checked })} /> Gizlediklerimi de göster ({hiddenCount})</label>}
-          </>, undefined, (f.sl ? 1 : 0) + (f.hid ? 1 : 0))}
-        </aside>
+          <label className="sr-only" htmlFor="sort">Sırala</label>
+          <select id="sort" value={f.sort} onChange={e => set({ sort: e.target.value as Filters["sort"] })} aria-label="Sırala">
+            <option value="deadline">Sırala: Son başvuru</option>
+            <option value="cost">Sırala: Yıllık maliyet</option>
+            <option value="uni">Sırala: Okul</option>
+            <option value="rank">Sırala: THE sırası</option>
+            <option value="elig">Sırala: Uygunluk</option>
+            <option value="name">Sırala: Program adı</option>
+          </select>
+        </div>
+      </header>
 
-        <section aria-label="Sonuçlar" style={{ padding: 0, border: 0 }}>
-          <div className="chips" style={{ marginBottom: 10 }} role="group" aria-label="Kayıtlı filtre görünümleri">
-            <span className="small muted" style={{ alignSelf: "center", marginRight: 4 }}>Görünümler:</span>
+      <div className="fbar" ref={fbarRef}>
+        <div className="fbar-row">
+          <div className="fbar-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-4-4" />
+            </svg>
+            <input type="search" value={f.q} placeholder="Program, okul, şehir…" aria-label="Listede ara" onChange={e => set({ q: e.target.value })} />
+          </div>
+
+          <div className="fpop">
+            <button type="button" className={`fpop-btn${f.country.length || f.scope ? " on" : ""}`} aria-expanded={openPop === "country"} onClick={() => setOpenPop(p => (p === "country" ? null : "country"))}>
+              {countryBtnLabel}{CHEV}
+            </button>
+            {openPop === "country" && (
+              <div className="fpop-menu" role="dialog" aria-label="Ülke ve kapsam">
+                <div className="subfield">
+                  <span className="hint">Kapsam</span>
+                  <div className="chips">
+                    {([["", "Tümü"], ["tr", "Türkiye"], ["abroad", "Yurt dışı"]] as const).map(([v, l]) => (
+                      <button key={v} type="button" className="chipbtn" aria-pressed={f.scope === v} onClick={() => set({ scope: v, country: [], city: [], uni: [] })} disabled={v === "abroad" && !hasForeign}>{l}</button>
+                    ))}
+                  </div>
+                </div>
+                <div className="subfield">
+                  <span className="hint">Ülke</span>
+                  {chips("country", countryOpts.filter(c => countryCounts.has(c.code)).map(c => [c.code, <><Flag c={c} /> {c.name}</>, countryCounts.get(c.code)]))}
+                  {countryCounts.has(EM_COUNTRY.code) && <span className="hint">Erasmus Mundus ({emCount}): bursuz ücret gösterilir.</span>}
+                </div>
+                {(f.country.length > 0 || f.scope) && (
+                  <button type="button" className="fclear" onClick={() => set({ scope: "", country: [], city: [], uni: [] })}>Temizle</button>
+                )}
+              </div>
+            )}
+          </div>
+
+          <div className="fpop">
+            <button type="button" className={`fpop-btn${termParts.length ? " on" : ""}`} aria-expanded={openPop === "term"} onClick={() => setOpenPop(p => (p === "term" ? null : "term"))}>
+              {termBtnLabel}{CHEV}
+            </button>
+            {openPop === "term" && (
+              <div className="fpop-menu" role="dialog" aria-label="Başvuru dönemi">
+                <div className="subfield">
+                  <span className="hint">Başvuru dönemi</span>
+                  {chips("term", (["fall", "spring", "winter", "summer"] as const).filter(t => views.some(v => v.intakes.some(i => i.term === t))).map(t => [t, TERM_LABEL[t]]))}
+                </div>
+                <label className="check"><input type="checkbox" checked={f.single} onChange={e => set({ single: e.target.checked })} /> Yalnızca tek dönem alanlar</label>
+                <div className="subfield">
+                  <span className="hint">Son başvuru süresi</span>
+                  <div className="chips">
+                    {[30, 60, 90, 180].map(d => (
+                      <button key={d} type="button" className="chipbtn" aria-pressed={f.due === d} onClick={() => set({ due: f.due === d ? null : d })}>≤ {d} gün</button>
+                    ))}
+                  </div>
+                </div>
+                {termParts.length > 0 && (
+                  <button type="button" className="fclear" onClick={() => set({ term: [], single: false, due: null })}>Temizle</button>
+                )}
+              </div>
+            )}
+          </div>
+
+          <div className="fpop">
+            <button type="button" className={`fpop-btn${f.elig ? " on" : ""}`} aria-expanded={openPop === "elig"} onClick={() => setOpenPop(p => (p === "elig" ? null : "elig"))}>
+              {eligBtnLabel}{CHEV}
+            </button>
+            {openPop === "elig" && (
+              <div className="fpop-menu" role="dialog" aria-label="Profil uygunluğu">
+                <div className="chips">
+                  <button type="button" className="chipbtn" aria-pressed={!f.elig} onClick={() => set({ elig: "" })}>Tümü</button>
+                  <button type="button" className="chipbtn" aria-pressed={f.elig === "ok"} onClick={() => set({ elig: f.elig === "ok" ? "" : "ok" })}>Profilime uyanlar</button>
+                  <button type="button" className="chipbtn" aria-pressed={f.elig === "okNear"} onClick={() => set({ elig: f.elig === "okNear" ? "" : "okNear" })}>Uyan + sınırda</button>
+                </div>
+                {isProfileEmpty(profile) && <span className="hint">Uygunluk için <Link to="/profil">profilini doldur</Link>.</span>}
+              </div>
+            )}
+          </div>
+
+          <div className="fpop">
+            <button type="button" className={`fpop-btn${f.free || f.maxEur != null || f.regional || f.schol ? " on" : ""}`} aria-expanded={openPop === "cost"} onClick={() => setOpenPop(p => (p === "cost" ? null : "cost"))}>
+              {costBtnLabel}{CHEV}
+            </button>
+            {openPop === "cost" && (
+              <div className="fpop-menu" role="dialog" aria-label="Ücret ve burs">
+                <label className="check"><input type="checkbox" checked={f.free} onChange={e => set({ free: e.target.checked })} /> Öğrenim ücreti yok</label>
+                <label className="subfield"><span className="hint">Yıllık toplam en fazla (€)</span>{num("maxEur", "örn. 3000", 100)}</label>
+                <div className="chips">
+                  <button type="button" className="chipbtn" aria-pressed={f.regional === "no"} onClick={() => set({ regional: f.regional === "no" ? "" : "no" })}>Bölgesel ücret yok</button>
+                  <button type="button" className="chipbtn" aria-pressed={f.regional === "yes"} onClick={() => set({ regional: f.regional === "yes" ? "" : "yes" })}>var</button>
+                </div>
+                <label className="check"><input type="checkbox" checked={f.schol} onChange={e => set({ schol: e.target.checked })} /> Okul veya program bursu olan</label>
+                {(f.free || f.maxEur != null || f.regional || f.schol) && (
+                  <button type="button" className="fclear" onClick={() => set({ free: false, maxEur: null, regional: "", schol: false })}>Temizle</button>
+                )}
+              </div>
+            )}
+          </div>
+
+          <button type="button" className={`fpop-btn${advExtraCount > 0 ? " on" : ""}`} onClick={() => { setOpenPop(null); setDrawerOpen(true); }} aria-expanded={drawerOpen}>
+            + Filtreler
+            {active.length > 0 && <span className="fcount">{active.length}</span>}
+          </button>
+
+          <div className="vtabs" role="group" aria-label="Kayıtlı filtre görünümleri">
+            <span className="vtab">
+              <button type="button" className="vtab-btn" aria-pressed={!curQuery} onClick={() => setSp(serializeFilters({ ...DEFAULT_FILTERS, sort: f.sort }), { replace: true, preventScrollReset: true })}>
+                Tümü
+              </button>
+            </span>
             {[...BUILTIN_PRESETS, ...presets].map(p => {
-              const cur = serializeFilters(f).toString();
-              const isOn = cur === p.query;
+              const isOn = curQuery === p.query;
               return (
-                <span key={p.id} className="chip" style={isOn ? { borderColor: "var(--accent)", background: "var(--accent-soft)", color: "var(--accent)" } : undefined}>
-                  <button type="button" style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", cursor: "pointer" }} onClick={() => setSp(new URLSearchParams(isOn ? "" : p.query), { replace: true, preventScrollReset: true })}>
+                <span key={p.id} className="vtab">
+                  <button type="button" className="vtab-btn" aria-pressed={isOn} onClick={() => setSp(new URLSearchParams(isOn ? "" : p.query), { replace: true, preventScrollReset: true })}>
                     {p.name}
                   </button>
-                  {!p.builtin && <button type="button" onClick={() => removePreset(p.id)} aria-label={`${p.name} görünümünü sil`}>×</button>}
+                  {!p.builtin && <button type="button" className="vtab-x" onClick={() => removePreset(p.id)} aria-label={`${p.name} görünümünü sil`}>×</button>}
                 </span>
               );
             })}
-            {active.length > 0 && <button type="button" className="btn sm" onClick={addPreset}>+ Bu görünümü kaydet</button>}
+            {active.length > 0 && !savingView && (
+              <button type="button" className="vtab-btn" onClick={() => setSavingView(true)}>+ Kaydet</button>
+            )}
+            {savingView && (
+              <form className="vsave-form" onSubmit={submitPreset}>
+                <input type="text" value={viewName} onChange={e => setViewName(e.target.value)} placeholder="Görünüm adı…" aria-label="Görünüm adı" autoFocus />
+                <button type="submit" className="btn sm primary">Kaydet</button>
+                <button type="button" className="btn sm ghost" onClick={() => { setSavingView(false); setViewName(""); }}>İptal</button>
+              </form>
+            )}
           </div>
-          <div className="results-bar">
-            <span className="count"><b>{results.length}</b> / {views.length} program{!f.hid && hiddenCount > 0 && <span className="muted"> · {hiddenCount} gizli</span>}</span>
-            <div className="btnrow">
-              <button type="button" className="btn sm fpanel-toggle" onClick={() => setPanelOpen(o => !o)} aria-expanded={panelOpen}>{panelOpen ? "Filtreleri gizle" : "Filtreler"}{active.length > 0 && <span className="fcount">{active.length}</span>}</button>
-              <label className="small muted" htmlFor="sort">Sırala</label>
-              <select id="sort" value={f.sort} onChange={e => set({ sort: e.target.value as Filters["sort"] })}>
-                <option value="deadline">Yaklaşan son başvuru</option>
-                <option value="cost">Yıllık maliyet</option>
-                <option value="uni">Okul</option>
-                <option value="rank">THE dünya sırası</option>
-                <option value="elig">Profilime uygunluk</option>
-                <option value="name">Program adı</option>
-              </select>
-              {active.length > 0 && <button type="button" className="btn sm" onClick={() => setSp(serializeFilters({ ...DEFAULT_FILTERS, sort: f.sort }))}>Filtreleri sıfırla</button>}
-            </div>
+        </div>
+
+        {active.length > 0 && (
+          <div className="activefilters">
+            {active.map(([t, rm]) => (
+              <span key={t} className="chip">{t}<button type="button" onClick={rm} aria-label={`${t} filtresini kaldır`}>×</button></span>
+            ))}
+            <button type="button" className="fclear" onClick={() => setSp(serializeFilters({ ...DEFAULT_FILTERS, sort: f.sort }), { replace: true, preventScrollReset: true })}>Sıfırla</button>
           </div>
-          {active.length > 0 && (
-            <div className="activefilters">
-              {active.map(([t, rm]) => (
-                <span key={t} className="chip">{t}<button type="button" onClick={rm} aria-label={`${t} filtresini kaldır`}>×</button></span>
-              ))}
-            </div>
-          )}
-          <div className="plist">
-            {results.map(d => <ProgramRow key={d.view.key} d={d} />)}
-            {!results.length && <div className="empty">Bu filtrelerle eşleşen program yok. Bir filtreyi kaldırmayı dene.</div>}
-          </div>
-        </section>
+        )}
       </div>
+
+      {viewMode === "table" ? (
+        <>
+          <div className="ptbl-wrap ptbl-hide-mobile">
+            <table className="ptbl">
+              <thead>
+                <tr>
+                  <th>Program &amp; Okul</th>
+                  <th>Dönem</th>
+                  <th>Son Başvuru</th>
+                  <th>Şartlar</th>
+                  <th>Maliyet</th>
+                  <th>Uygunluk</th>
+                  <th aria-label="İşlemler" />
+                </tr>
+              </thead>
+              <tbody>
+                {results.map(d => {
+                  const { view: v, next, check } = d;
+                  const sl = shortlist.includes(v.key);
+                  const inCmp = compare.includes(v.key);
+                  const reqBits = reqSummary(v, profile);
+                  const cd = next ? countdown(next.kind === "open" ? next.date : next.round.open, next.kind === "deadline" ? next.date : undefined, T) : null;
+                  const costSub = v.funded ? emFundingNote(d) : d.cost.hasRegionalFee ? "bölgesel dahil" : v.scholarships.length > 0 ? `${v.scholarships.length} burs` : null;
+                  return (
+                    <tr key={v.key} className={sl ? "sl" : undefined}>
+                      <td>
+                        <div className="pcell">
+                          <Link className="pname" to={programHref(v)}>{v.program.name}</Link>
+                          <span className="psub">
+                            <Flag c={v.country} /> <Link to={schoolHref(v)}>{v.uni.short}</Link>
+                            <WorldRank r={v.uni.rankings.theWorld} /> · {v.uni.city}
+                            {v.program.languages.length > 0 && ` · ${v.program.languages.map(l => LANG_LABEL[l]).join(", ")}`}
+                          </span>
+                        </div>
+                      </td>
+                      <td><TermTags intakes={v.intakes} labels={v.country.terms} /></td>
+                      <td className="dcell">
+                        {next ? (
+                          <>
+                            <span className="num">{fmtShort(next.date)}</span>
+                            {next.kind === "open" && <span className="muted small"> açılış</span>}
+                            {next.intake.status === "tahmin" && <span className="muted small"> <i>(tahmin)</i></span>}
+                            {cd && <span className={`dcell-sub${cd.soon && !cd.past ? " soon" : ""}`}>{cd.text}</span>}
+                          </>
+                        ) : (
+                          <span className="muted">—</span>
+                        )}
+                      </td>
+                      <td className="rcell" title={reqBits.length > 3 ? reqBits.join(" · ") : undefined}>
+                        {reqBits.length ? reqBits.slice(0, 3).join(" · ") : <span className="muted">—</span>}
+                      </td>
+                      <td>
+                        <span className="mcell">{costText(d)}</span>
+                        {costSub && <span className="mcell-sub">{costSub}</span>}
+                      </td>
+                      <td><EligBadge s={check.overall} short unchecked={check.unchecked} /></td>
+                      <td className="acell">
+                        <div className="acell-in">
+                          <StarButton on={sl} onClick={() => toggleShortlist(v.key)} />
+                          <button type="button" className={`btn sm${inCmp ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!inCmp && compare.length >= MAX_COMPARE} title={!inCmp && compare.length >= MAX_COMPARE ? `En fazla ${MAX_COMPARE} program` : inCmp ? "Karşılaştırmadan çıkar" : "Karşılaştırmaya ekle"}>
+                            {inCmp ? "Seçili" : "Kıyasla"}
+                          </button>
+                          {tracker[v.key] ? (
+                            <Link className="btn sm on" to="/takip" title={`Takipte: ${tracker[v.key].status}`}>Takipte</Link>
+                          ) : (
+                            <button type="button" className="btn sm" onClick={() => setTrack(v.key, { status: "araştırılıyor" })}>Takip</button>
+                          )}
+                        </div>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <div className="plist ptbl-cards-mobile">
+            {results.map(d => <ProgramRow key={d.view.key} d={d} />)}
+          </div>
+        </>
+      ) : (
+        <div className="plist">
+          {results.map(d => <ProgramRow key={d.view.key} d={d} />)}
+        </div>
+      )}
+
+      {!results.length && <div className="empty">Bu filtrelerle eşleşen program yok. Bir filtreyi kaldırmayı dene.</div>}
+
+      {drawerOpen && (
+        <div className="fdrawer-backdrop" onClick={e => { if (e.target === e.currentTarget) setDrawerOpen(false); }} role="presentation">
+          <aside className="fdrawer" role="dialog" aria-modal="true" aria-label="Tüm filtreler">
+            <div className="fdrawer-head">
+              <h2>Tüm filtreler</h2>
+              <div className="btnrow">
+                {active.length > 0 && (
+                  <button type="button" className="btn sm ghost" onClick={() => setSp(serializeFilters({ ...DEFAULT_FILTERS, sort: f.sort }), { replace: true, preventScrollReset: true })}>Sıfırla</button>
+                )}
+                <button type="button" className="iconbtn ghost" onClick={() => setDrawerOpen(false)} aria-label="Kapat">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg>
+                </button>
+              </div>
+            </div>
+
+            <div className="fdrawer-body">
+              <div className="fsearch">
+                <input type="search" value={f.q} placeholder="Program, okul, hoca…" aria-label="Listede ara" onChange={e => set({ q: e.target.value })} />
+              </div>
+              {group(
+                "Kapsam",
+                <div className="chips">
+                  {([["", "Tümü"], ["tr", "Türkiye"], ["abroad", "Yurt dışı"]] as const).map(([v, l]) => (
+                    <button key={v} type="button" className="chipbtn" aria-pressed={f.scope === v} onClick={() => set({ scope: v, country: [], city: [], uni: [] })} disabled={v === "abroad" && !hasForeign}>{l}</button>
+                  ))}
+                </div>,
+                undefined,
+                f.scope ? 1 : 0,
+              )}
+              {group(
+                "Ülke",
+                <>
+                  {chips("country", countryOpts.filter(c => countryCounts.has(c.code)).map(c => [c.code, <><Flag c={c} /> {c.name}</>, countryCounts.get(c.code)]))}
+                  {countryCounts.has(EM_COUNTRY.code) && <span className="hint">Erasmus Mundus: birkaç ülkede okunan ortak yüksek lisanslar ({emCount}). Ücret sütunu bursuz (kendi finansmanı) ücreti gösterir; burs bilgisi satırın altında.</span>}
+                </>,
+                f.country.length ? () => set({ country: [], city: [], uni: [] }) : undefined,
+                f.country.length,
+              )}
+              {group("Şehir / bölge", chips("city", [...cityCounts.entries()].sort((a, b) => a[0].localeCompare(b[0], "tr")).map(([c, n]) => [c, c, n])), f.city.length ? () => set({ city: [], uni: [] }) : undefined, f.city.length, false)}
+              {group(
+                "Okul",
+                <select value="" onChange={e => e.target.value && toggle("uni", e.target.value)}>
+                  <option value="">Okul ekle…</option>
+                  {unis.filter(u => !f.uni.includes(u.id)).map(u => <option key={u.id} value={u.id}>{u.short} ({uniCounts.get(u.id)})</option>)}
+                </select>,
+                f.uni.length ? () => set({ uni: [] }) : undefined,
+                f.uni.length,
+              )}
+              {group(
+                "Okul düzeyi",
+                <>
+                  {topUseful && <div className="chips">
+                    <button type="button" className="chipbtn" aria-pressed={f.top} onClick={() => set({ top: !f.top })} disabled={!f.top && !topCount} title={topNames}>
+                      Seçkin Türk okulları<span className="n">{topCount}</span>
+                    </button>
+                  </div>}
+                  {topUseful && <span className="hint">{topNames}</span>}
+                  <span className="hint">THE dünya sırası</span>
+                  <div className="chips">
+                    {RANKS.map(r => (
+                      <button key={r} type="button" className="chipbtn" aria-pressed={f.rank === r} onClick={() => set({ rank: f.rank === r ? null : r })}>
+                        İlk {r}<span className="n">{scoped.filter(v => matchesSchoolTier(v.uni, false, r)).length}</span>
+                      </button>
+                    ))}
+                  </div>
+                  {f.top && f.rank != null && <span className="hint">İkisi birden seçili: seçkin Türk okulları ve THE sırası ilk {f.rank} içinde olan okullar birlikte listelenir.</span>}
+                </>,
+                f.top || f.rank != null ? () => set({ top: false, rank: null }) : undefined,
+                (f.top ? 1 : 0) + (f.rank != null ? 1 : 0),
+              )}
+              {group("Alan", chips("field", Object.keys(data.fields).filter(k => fieldCounts.has(k)).map(k => [k, data.fields[k].n.split(" / ")[0].split(":")[0], fieldCounts.get(k)])), f.field.length ? () => set({ field: [] }) : undefined, f.field.length, false)}
+              {group("Derece", chips("level", (["master-thesis", "master-nonthesis", "phd"] as const).map(k => [k, LEVEL_LABEL[k]])), undefined, f.level.length)}
+              {group("Eğitim dili", chips("lang", [...new Set(views.flatMap(v => v.program.languages))].map(k => [k, LANG_LABEL[k]])), undefined, f.lang.length)}
+              {group(
+                "Başvuru dönemi",
+                <>
+                  {chips("term", (["fall", "spring", "winter", "summer"] as const).filter(t => views.some(v => v.intakes.some(i => i.term === t))).map(t => [t, TERM_LABEL[t]]))}
+                  <label className="check"><input type="checkbox" checked={f.single} onChange={e => set({ single: e.target.checked })} /> Yalnızca tek dönem alanlar</label>
+                  <div className="chips">
+                    {[30, 60, 90, 180].map(d => (
+                      <button key={d} type="button" className="chipbtn" aria-pressed={f.due === d} onClick={() => set({ due: f.due === d ? null : d })}>≤ {d} gün</button>
+                    ))}
+                  </div>
+                  <span className="hint">Gün filtresi: son başvurusu bu süre içinde olanlar</span>
+                </>,
+                undefined,
+                f.term.length + (f.single ? 1 : 0) + (f.due != null ? 1 : 0),
+              )}
+              {group(
+                "Giriş sınavı",
+                <>
+                  {chips("exam", EXAM_KINDS.filter(k => examCounts.has(k) || f.exam.includes(k)).map(k => [k, EXAM_LABEL[k], examCounts.get(k) ?? 0]))}
+                  <span className="hint">
+                    ALES veya GRE: ikisinden biri yeter. Yalnızca ALES: Türkiye'den mezun T.C. vatandaşından GRE kabul edilmiyor ya da kaydı yok. Bilinmiyor: Türkiye'de sınav kaydı olmayan programlar. Yurt dışında GRE kaydı yoksa sınav yok sayılır.
+                  </span>
+                </>,
+                f.exam.length ? () => set({ exam: [] }) : undefined,
+                f.exam.length,
+              )}
+              {group(
+                "Şartlar",
+                <>
+                  <div className="chips">
+                    <button type="button" className="chipbtn" aria-pressed={f.elig === "ok"} onClick={() => set({ elig: f.elig === "ok" ? "" : "ok" })}>Profilime uyanlar</button>
+                    <button type="button" className="chipbtn" aria-pressed={f.elig === "okNear"} onClick={() => set({ elig: f.elig === "okNear" ? "" : "okNear" })}>+ sınırda</button>
+                  </div>
+                  <label className="subfield"><span className="hint">IELTS şartı en fazla</span>{num("maxIelts", "örn. 6.5", 0.5)}</label>
+                  <div className="subfield">
+                    <span className="hint" id="toefl-l">TOEFL iBT şartı</span>
+                    <div className="chips" role="group" aria-label="TOEFL ölçeği">
+                      {([["old", "Eski · 0–120"], ["new", "Yeni · 1–6"]] as const).map(([k, l]) => (
+                        <button key={k} type="button" className="chipbtn" aria-pressed={toeflScale === k} onClick={() => switchToefl(k)}>{l}</button>
+                      ))}
+                    </div>
+                    <div className="toefl-range">
+                      {(["min", "max"] as const).map(side => {
+                        const oldK = side === "min" ? "minToefl" : "maxToefl";
+                        const newK = side === "min" ? "minToeflBand" : "maxToeflBand";
+                        const k = toeflScale === "old" ? oldK : newK;
+                        const other = toeflScale === "old" ? newK : oldK;
+                        return (
+                          <label key={side} className="subfield">
+                            <span className="hint">{side === "min" ? "en az" : "en çok"}</span>
+                            <input type="number" step={toeflScale === "old" ? 1 : 0.5} min={toeflScale === "old" ? 0 : 1} max={toeflScale === "old" ? 120 : 6}
+                              placeholder={toeflScale === "old" ? (side === "min" ? "örn. 90" : "örn. 80") : (side === "min" ? "örn. 4.5" : "örn. 4")}
+                              value={f[k] ?? ""} onChange={e => set({ [k]: e.target.value === "" ? null : parseFloat(e.target.value), [other]: null } as Partial<Filters>)} />
+                          </label>
+                        );
+                      })}
+                    </div>
+                    <span className="hint">
+                      {[
+                        toeflScale === "new" && f.minToeflBand != null ? `En az ${f.minToeflBand} bandı ≈ eski ${toeflBandRange(f.minToeflBand).join("–")}.` : null,
+                        toeflScale === "new" && f.maxToeflBand != null ? `En çok ${f.maxToeflBand} bandı ≈ eski ${toeflBandRange(f.maxToeflBand).join("–")}.` : null,
+                      ].filter(Boolean).join(" ") || null}
+                      {" "}En çok: şartı bu puan veya altında olanlar, yani puanının yettikleri. TOEFL şartı kayıtlı olmayanlar çıkar. 1–6 bant çevirisi ETS tablosuyla yapılır.
+                    </span>
+                  </div>
+                  <label className="subfield"><span className="hint">GNO şartı en fazla (4'lük)</span>{num("maxGpa", "örn. 2.75", 0.05)}</label>
+                </>,
+                undefined,
+                (f.elig ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxToefl != null || f.maxToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0),
+              )}
+              {group(
+                "Ücret ve burs",
+                <>
+                  <label className="check"><input type="checkbox" checked={f.free} onChange={e => set({ free: e.target.checked })} /> Öğrenim ücreti yok</label>
+                  <span className="hint">Dönem katkı payı veya bölgesel ücret yine olabilir; toplam için alttaki sınırı kullan.</span>
+                  <label className="subfield"><span className="hint">Yıllık toplam en fazla (€, ücret + dönem + bölgesel)</span>{num("maxEur", "örn. 3000", 100)}</label>
+                  <div className="chips">
+                    <button type="button" className="chipbtn" aria-pressed={f.regional === "no"} onClick={() => set({ regional: f.regional === "no" ? "" : "no" })}>Bölgesel ücret yok</button>
+                    <button type="button" className="chipbtn" aria-pressed={f.regional === "yes"} onClick={() => set({ regional: f.regional === "yes" ? "" : "yes" })}>var</button>
+                  </div>
+                  <label className="check"><input type="checkbox" checked={f.schol} onChange={e => set({ schol: e.target.checked })} /> Okul veya program bursu olan</label>
+                </>,
+                undefined,
+                (f.free ? 1 : 0) + (f.maxEur != null ? 1 : 0) + (f.regional ? 1 : 0) + (f.schol ? 1 : 0),
+              )}
+              {group("Liste", <><label className="check"><input type="checkbox" checked={f.sl} onChange={e => set({ sl: e.target.checked })} /> Yalnızca kısa listem ({liveKeys(shortlist).length})</label>
+                {hiddenCount > 0 && <label className="check"><input type="checkbox" checked={f.hid} onChange={e => set({ hid: e.target.checked })} /> Gizlediklerimi de göster ({hiddenCount})</label>}
+              </>, undefined, (f.sl ? 1 : 0) + (f.hid ? 1 : 0))}
+            </div>
+
+            <div className="fdrawer-foot">
+              <span className="small muted"><b className="num" style={{ color: "var(--ink)" }}>{results.length}</b> / {views.length} program</span>
+              <button type="button" className="btn sm primary" onClick={() => setDrawerOpen(false)}>{results.length} programı göster</button>
+            </div>
+          </aside>
+        </div>
+      )}
     </>
   );
 }

@@ -19,11 +19,13 @@ const fundingsIn = (code: string) => data.fundings.filter(f => f.turkish !== "no
 export function CountriesPage() {
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Ülke rehberleri</div>
-        <h1>Ülkeler</h1>
-        <p className="lede">Her ülkenin dönem sistemi, ücret kuralları, bölgesel ücretler, ulusal burslar ve not dönüşümü.</p>
-      </div>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Ülkeler</h1>
+          <span className="head-count"><b>{countries.length}</b> ülke rehberi</span>
+        </div>
+        <span className="hint">Dönem sistemi, ücret kuralları, bölgesel ücretler ve not dönüşümü</span>
+      </header>
       <div className="cards">
         {countries.map(c => {
           const unis = data.universities.filter(u => u.country === c.code);
@@ -51,19 +53,21 @@ export function CountryPage() {
 
   return (
     <>
-      <div className="page-head">
+      <header className="page-head">
         <nav className="crumbs"><Link to="/ulkeler">Ülkeler</Link></nav>
-        <h1><Flag c={c} /> {c.name}</h1>
+        <div className="head-title">
+          <h1><Flag c={c} /> {c.name}</h1>
+          <StaleBadge verifiedAt={c.verifiedAt} />
+        </div>
         <p className="lede">{c.summary}</p>
         <div className="btnrow">
           <Link className="btn primary" to={`/programlar?country=${c.code}`}>{unis.reduce((a, u) => a + u.programs.length, 0)} programı listele</Link>
           <Link className="btn" to={`/okullar?c=${c.code}`}>{unis.length} okul</Link>
-          <StaleBadge verifiedAt={c.verifiedAt} />
         </div>
-      </div>
+      </header>
 
       <div className="detail">
-        <div style={{ display: "grid", gap: 16 }}>
+        <div className="stack">
           {c.facts.length > 0 && (
             <div className="panel">
               <h3>Temel bilgiler</h3>
@@ -84,7 +88,7 @@ export function CountryPage() {
             </div>
           )}
         </div>
-        <div style={{ display: "grid", gap: 16 }}>
+        <div className="stack">
           <div className="panel">
             <h3>Dönemler</h3>
             <dl className="kvgrid">
@@ -140,8 +144,12 @@ export function CountryPage() {
           )}
         </div>
       </div>
-      {c.code === "tr" && <TurkeyGuide />}
-      {c.code === "de" && <GermanyGuide />}
+      {(c.code === "tr" || c.code === "de") && (
+        <div className="guide-prose">
+          {c.code === "tr" && <TurkeyGuide />}
+          {c.code === "de" && <GermanyGuide />}
+        </div>
+      )}
     </>
   );
 }

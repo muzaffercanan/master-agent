@@ -26,11 +26,11 @@ function useToc(key: string, version: string) {
   return { ref, toc };
 }
 
-/** Jump to a heading below the sticky top bar (hash links would clash with the hash router). */
+/** Jump to a heading below the sticky mobile header (hash links would clash with the hash router). */
 function jumpTo(id: string) {
   const h = document.getElementById(id);
   if (!h) return;
-  const bar = document.querySelector(".topbar")?.getBoundingClientRect().height ?? 0;
+  const bar = document.querySelector(".mobilebar")?.getBoundingClientRect().height ?? 0;
   window.scrollTo({ top: h.getBoundingClientRect().top + window.scrollY - bar - 12, behavior: "instant" });
 }
 
@@ -52,10 +52,15 @@ interface AnswerProps {
 function Answer({ e, original, topics, prev, next, onOpen, onBack, onDelete }: AnswerProps) {
   const { qa, saveQa, resetQa } = useStore();
   const [editing, setEditing] = useState<string | null>(null);
+  const [confirmMode, setConfirmMode] = useState<"reset" | "delete" | null>(null);
   const { ref, toc } = useToc(e.id, `${e.editedAt ?? ""}${editing === null ? "" : "e"}`);
   const bodyRef = useRef<HTMLDivElement>(null);
   const html = useMemo(() => (e.bodyHtml !== undefined ? sanitizeHtml(e.bodyHtml) : undefined), [e.bodyHtml]);
   const edited = isQaEdited(qa[e.id]);
+
+  useEffect(() => {
+    setConfirmMode(null);
+  }, [e.id]);
 
   if (editing !== null) {
     return (
@@ -90,13 +95,34 @@ function Answer({ e, original, topics, prev, next, onOpen, onBack, onDelete }: A
         <div className="qa-tools">
           <button type="button" className="btn sm" onClick={() => setEditing(bodyRef.current?.innerHTML ?? "")}>Düzenle</button>
           {edited && (
-            <button type="button" className="btn sm" title="Düzenlemeni sil, asıl cevabı göster" onClick={() => window.confirm("Düzenlemen silinip asıl cevap gösterilsin mi?") && resetQa(e.id)}>
+            <button type="button" className="btn sm" title="Düzenlemeni sil, asıl cevabı göster" onClick={() => setConfirmMode(m => (m === "reset" ? null : "reset"))}>
               Asıl cevaba dön
             </button>
           )}
-          <button type="button" className="btn sm danger" onClick={onDelete}>Sil</button>
+          <button type="button" className="btn sm danger" onClick={() => setConfirmMode(m => (m === "delete" ? null : "delete"))}>Sil</button>
         </div>
       </div>
+
+      {confirmMode === "reset" && (
+        <div className="confirm-bar info" role="alert">
+          <span>Düzenlemen silinip asıl cevap gösterilsin mi?</span>
+          <div className="btnrow">
+            <button type="button" className="btn sm primary" onClick={() => { resetQa(e.id); setConfirmMode(null); }}>Asıl cevaba dön</button>
+            <button type="button" className="btn sm" onClick={() => setConfirmMode(null)}>İptal</button>
+          </div>
+        </div>
+      )}
+
+      {confirmMode === "delete" && (
+        <div className="confirm-bar" role="alert">
+          <span>“{qaTitle(e)}” silinsin mi? Listenin altındaki “Silinenler”den geri alabilirsin.</span>
+          <div className="btnrow">
+            <button type="button" className="btn sm danger" onClick={() => { setConfirmMode(null); onDelete(); }}>Silmeyi onayla</button>
+            <button type="button" className="btn sm" onClick={() => setConfirmMode(null)}>İptal</button>
+          </div>
+        </div>
+      )}
+
       <h2 id="qa-title" className="qa-title">{qaTitle(e)}</h2>
 
       {e.revised && (
@@ -181,7 +207,6 @@ export function QAPage() {
     window.scrollTo(0, 0);
   };
   const remove = (e: Shown) => {
-    if (!window.confirm(`"${qaTitle(e)}" silinsin mi? Listenin altındaki "Silinenler" bölümünden geri alabilirsin.`)) return;
     const nextUp = at >= 0 ? (order[at + 1] ?? order[at - 1]) : undefined;
     deleteQa(e.id);
     setParams({ s: picked && nextUp ? nextUp.id : null });
@@ -189,10 +214,12 @@ export function QAPage() {
 
   return (
     <>
-      <header className="page-head">
-        <div className="eyebrow">Sorduğun sorular</div>
-        <h1>Soru-Cevap</h1>
-        <p className="lede">Sohbette sorduğun soruların araştırılmış cevapları. Her cevabın altında kaynaklar ve resmi kaynaktan teyit edilemeyenler ayrıca yazıyor. Cevapları düzenleyebilir ya da silebilirsin; değişiklikler yalnızca senin kopyanda tutulur.</p>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Soru-Cevap</h1>
+          <span className="head-count"><b>{all.length}</b> soru</span>
+        </div>
+        <span className="hint">Düzenlemeler yalnızca senin kopyanda tutulur</span>
       </header>
 
       {/* on narrow screens an opened answer replaces the list; "Bütün sorular" brings it back */}

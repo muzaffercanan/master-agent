@@ -1,13 +1,12 @@
 import { useMemo } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { countryByCode, data, profsByUni, uniById, views } from "../state/data";
-import { PROF_TOPIC_LABEL } from "../lib/text";
+import { PROF_TOPIC_LABEL, TYPE_LABEL, LANG_LABEL } from "../lib/text";
 import { useStore } from "../state/store";
 import { derive } from "../lib/filters";
 import { today, fmt } from "../lib/dates";
-import { TYPE_LABEL, LANG_LABEL } from "../lib/text";
 import { IntakeList, RequirementList, ScholarshipList } from "../components/details";
-import { ExtLinks, Flag, StaleBadge, WorldRank } from "../components/bits";
+import { ExtLinks, Flag, StaleBadge, TermTags, WorldRank } from "../components/bits";
 import { ProgramRow } from "../components/ProgramRow";
 import { NotFound } from "./NotFound";
 import { schoolHref } from "../lib/programs";
@@ -25,41 +24,71 @@ export function UniversityPage() {
     return em ? <Navigate to={schoolHref(em)} replace /> : <NotFound what="Okul" />;
   }
   const country = countryByCode.get(uni.country)!;
+  const profs = profsByUni.get(uni.id) ?? [];
+  const ranks = [
+    uni.rankings.theWorld ? `THE ${uni.rankings.theWorld.rank}` : null,
+    uni.rankings.qs ? `QS ${uni.rankings.qs}` : null,
+    uni.rankings.theCs ? `THE CS ${uni.rankings.theCs.rank}` : null,
+    uni.rankings.yok ? `YÖK ${uni.rankings.yok}` : null,
+  ].filter(Boolean);
 
   return (
     <>
-      <div className="page-head">
+      <header className="page-head">
         <nav className="crumbs" aria-label="Konum">
           <Link to="/okullar">Okullar</Link>›<Link to={`/ulke/${country.code}`}><Flag c={country} /> {country.name}</Link>›<span>{uni.city}</span>
         </nav>
-        <h1>{uni.name}</h1>
-        <div className="btnrow">
-          <span className="chip">{uni.city}{uni.region ? `, ${uni.region}` : ""}</span>
-          <span className="chip">{TYPE_LABEL[uni.type]}</span>
-          {uni.languages.map(l => <span key={l} className="chip">{LANG_LABEL[l]}</span>)}
-          <WorldRank r={uni.rankings.theWorld} />
-          {uni.rankings.note && <span className="pill na">{uni.rankings.note}</span>}
-          {uni.rankings.yok && <span className="pill kesin">YÖK {uni.rankings.yok}</span>}
-          {uni.rankings.csrankings && <span className="pill na">{uni.rankings.csrankings}</span>}
-          {uni.rankings.qs && <span className="pill na">QS {uni.rankings.qs}</span>}
-          {uni.rankings.theCs && <span className="pill na">THE CS {uni.rankings.theCs.year}: {uni.rankings.theCs.rank}</span>}
+        <div className="head-title">
+          <h1>{uni.name}</h1>
           <StaleBadge verifiedAt={uni.verifiedAt} />
         </div>
-        <div className="btnrow" style={{ marginTop: 6 }}>
+        <p className="head-meta-line">
+          <span>{uni.city}{uni.region ? `, ${uni.region}` : ""}</span>
+          <span>· {TYPE_LABEL[uni.type]}</span>
+          {uni.languages.length > 0 && <span>· {uni.languages.map(l => LANG_LABEL[l]).join(", ")}</span>}
+          {uni.rankings.theWorld && <WorldRank r={uni.rankings.theWorld} />}
+          {uni.rankings.csrankings && <span>· {uni.rankings.csrankings}</span>}
+          {uni.rankings.note && <span>· {uni.rankings.note}</span>}
+        </p>
+        <div className="btnrow">
           <button type="button" className={`btn${hidden.includes(`okul:${uni.id}`) ? " on" : ""}`} onClick={() => toggleHidden(`okul:${uni.id}`)} title="Gizlenen okulun programları listelerde ve Bugün sayfasında çıkmaz">
             {hidden.includes(`okul:${uni.id}`) ? "Okul gizlendi · geri al" : "Bu okulu listelerden gizle"}
           </button>
+          {profs.length > 0 && <Link className="btn" to={`/hocalar?uni=${uni.id}`}>Hocaları gör ({profs.length})</Link>}
+        </div>
+      </header>
+
+      <div className="dstrip" aria-label="Okul özeti">
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Konum &amp; Tür</span>
+          <span className="dstrip-v"><Flag c={country} /> {uni.city}</span>
+          <span className="dstrip-sub">{TYPE_LABEL[uni.type]}{uni.region && uni.region !== uni.city ? ` · ${uni.region}` : ""}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Programlar</span>
+          <span className="dstrip-v">{uni.programs.length} program</span>
+          <span className="dstrip-sub">{uni.languages.map(l => LANG_LABEL[l]).join(", ") || "—"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Sıralamalar</span>
+          <span className="dstrip-v">{ranks[0] ?? "Listede yok"}</span>
+          <span className="dstrip-sub">{ranks.slice(1).join(" · ") || uni.rankings.csrankings || "Diğer sıralama yok"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Alım dönemleri</span>
+          <span className="dstrip-v"><TermTags intakes={uni.intakes} labels={country.terms} /></span>
+          <span className="dstrip-sub">Doğrulama: {fmt(uni.verifiedAt)}</span>
         </div>
       </div>
 
       <div className="detail">
-        <div style={{ display: "grid", gap: 16 }}>
+        <div className="stack">
           <div className="panel">
             <h3>Programlar ({uni.programs.length})</h3>
             <div className="plist">{rows.map(d => <ProgramRow key={d.view.key} d={d} />)}</div>
           </div>
         </div>
-        <div style={{ display: "grid", gap: 16 }}>
+        <div className="stack">
           <div className="panel">
             <h3>Okul geneli takvim</h3>
             <IntakeList intakes={uni.intakes} country={country} />
@@ -76,18 +105,18 @@ export function UniversityPage() {
             {uni.fundingSummary && <p className="small">{uni.fundingSummary}</p>}
             <ScholarshipList items={uni.scholarships} />
           </div>
-          {(profsByUni.get(uni.id)?.length ?? 0) > 0 && (
+          {profs.length > 0 && (
             <div className="panel">
               <h3>Çalışılabilecek hocalar</h3>
               <ul className="people">
-                {profsByUni.get(uni.id)!.map(pv => (
+                {profs.map(pv => (
                   <li key={pv.key}>
                     <Link to={`/hoca/${pv.key}`}>{pv.prof.title} {pv.prof.name}</Link>
                     <span className="muted"> · {pv.prof.topics.slice(0, 2).map(t => PROF_TOPIC_LABEL[t] ?? t).join(", ")}</span>
                   </li>
                 ))}
               </ul>
-              <p className="small"><Link to={`/hocalar?uni=${uni.id}`}>Hocalar sekmesinde aç ({profsByUni.get(uni.id)!.length}) →</Link></p>
+              <p className="small"><Link to={`/hocalar?uni=${uni.id}`}>Hocalar sekmesinde aç ({profs.length}) →</Link></p>
             </div>
           )}
           {uni.people.length > 0 && (

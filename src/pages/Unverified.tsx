@@ -24,17 +24,16 @@ export function UnverifiedPage() {
 
   return (
     <>
-      <header className="page-head">
-        <div className="eyebrow">Veri güvenilirliği</div>
-        <h1>Doğrulanacaklar</h1>
-        <p className="lede">
-          Resmi kaynaktan teyit edilemeyen bilgiler. Atlasta bu konularda yazan şey tahmin, üçüncü taraf bilgisi ya da eksik olabilir; karar vermeden önce "Nereden" satırındaki kaynağa kendin bak. Liste <code>docs/dogrulanamayanlar/</code> altındaki dosyalardan okunur.
-        </p>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Doğrulanacaklar</h1>
+          <span className="head-count"><b>{list.length}</b> madde · açık {UNVERIFIED_OPEN} / {UNVERIFIED.length}</span>
+        </div>
+        <span className="hint">Kaynak: <code>docs/dogrulanamayanlar/</code></span>
       </header>
       <div className="toolbar">
         <input type="search" value={q} onChange={e => set("q", e.target.value)} placeholder="Okul, program veya konu ara…" aria-label="Doğrulanacaklarda ara" />
         <label className="check"><input type="checkbox" checked={withDone} onChange={e => set("hepsi", e.target.checked ? "1" : "")} /> Doğrulanmış olanları da göster</label>
-        <span className="small muted push"><b className="num">{list.length}</b> madde · açık {UNVERIFIED_OPEN} / {UNVERIFIED.length}</span>
       </div>
       {!list.length && <p className="empty">Aramana uyan madde yok.</p>}
       {sections.map(s => (

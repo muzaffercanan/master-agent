@@ -137,15 +137,16 @@ export function SearchPage() {
 
   return (
     <>
-      <header className="page-head">
-        <div className="eyebrow">Atlasın tamamında</div>
-        <h1>Arama</h1>
-        <p className="lede">Programların, okulların, bursların ve ülkelerin bütün alanlarında; Soru-Cevap cevaplarının metninde, Türkiye ve Almanya rehberlerinde, yapılacaklarda, rankinglerde, doğrulanacaklarda ve kendi notlarında arar.</p>
-        <div className="toolbar srch-toolbar">
-          <input type="search" autoFocus value={q} onChange={e => set({ q: e.target.value || null, n: null })} placeholder="Program, hoca, şehir, burs, sınav, not…" aria-label="Atlasta ara" />
-          {q.trim() && base && <span className="small muted push"><b className="num">{all.length}</b> sonuç</span>}
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Arama</h1>
+          {q.trim() && base && <span className="head-count"><b>{all.length}</b> sonuç</span>}
         </div>
+        <span className="hint">Program, hoca, okul, rehber, Soru-Cevap ve notlarda tam metin arar</span>
       </header>
+      <div className="toolbar srch-toolbar">
+        <input type="search" autoFocus value={q} onChange={e => set({ q: e.target.value || null, n: null })} placeholder="Program, hoca, şehir, burs, sınav, not…" aria-label="Atlasta ara" />
+      </div>
 
       {!q.trim() && (
         <div className="empty srch-help">

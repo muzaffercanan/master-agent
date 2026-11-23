@@ -1,9 +1,11 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
-import { Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigate } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
+import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from "react-router-dom";
 import { dataErrors } from "../data";
 import { useStore } from "../state/store";
 import { countryByCode, fundingById, liveKeys, profByKey, uniById, viewByKey, views } from "../state/data";
 import { isProfileEmpty } from "../lib/eligibility";
+import { UNVERIFIED_OPEN } from "../pages/Unverified";
+import { CommandPalette } from "./CommandPalette";
 
 const SUN = "M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.4 5.4l1.4 1.4M17.2 17.2l1.4 1.4M18.6 5.4l-1.4 1.4M6.8 17.2l-1.4 1.4";
 
@@ -59,6 +61,33 @@ function useTheme() {
   return { dark, toggle };
 }
 
+function Ico({ d }: { d: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d={d} />
+    </svg>
+  );
+}
+
+const ICONS = {
+  today: "M12 8v4l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
+  calendar: "M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z",
+  star: "M12 3.8l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8Z",
+  tracker: "M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v0a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2ZM9 14l2 2 4-4",
+  checklist: "M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18h1",
+  notes: "M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6ZM14 3v6h6M8 13h8M8 17h5",
+  compare: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5",
+  programs: "M4 6h16M4 12h16M4 18h10",
+  profs: "M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM21 21v-2a4 4 0 0 0-3-3.85M16 3.13a4 4 0 0 1 0 7.75",
+  unis: "M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M3 18h18M12 4 3 9h18l-9-5Z",
+  countries: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18",
+  scholarships: "M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H7",
+  rankings: "M4 20V14M10 20V6M16 20V10M22 20V4",
+  qa: "M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z",
+  unverified: "M12 9v4M12 17h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z",
+  profile: "M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z",
+};
+
 export function Layout() {
   const { shortlist, compare, tracker, profile, notes } = useStore();
   const [bandHidden, setBandHidden] = useState(() => {
@@ -68,6 +97,15 @@ export function Layout() {
       return false;
     }
   });
+  const [collapsed, setCollapsed] = useState(() => {
+    try {
+      return localStorage.getItem("mla_sidebar_collapsed") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [cmdOpen, setCmdOpen] = useState(false);
   const hideBand = () => {
     setBandHidden(true);
     try {
@@ -76,96 +114,201 @@ export function Layout() {
       /* ignore */
     }
   };
+  const toggleCollapse = () => {
+    const next = !collapsed;
+    setCollapsed(next);
+    try {
+      localStorage.setItem("mla_sidebar_collapsed", next ? "1" : "0");
+    } catch {
+      /* ignore */
+    }
+  };
   const { dark, toggle } = useTheme();
-  const nav = useNavigate();
   const loc = useLocation();
-  const [q, setQ] = useState("");
   const mainRef = useRef<HTMLElement>(null);
+  const isMac = typeof navigator !== "undefined" && /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
+  const kbdHint = isMac ? "⌘K" : "Ctrl K";
+
   // browser tab and history show which page this is
   useEffect(() => {
     const t = pageTitle(loc.pathname);
     document.title = t ? `${t} · Master Atlası` : "Master Atlası";
   }, [loc.pathname]);
 
-  const submit = (e: FormEvent) => {
-    e.preventDefault();
-    nav(q.trim() ? `/ara?q=${encodeURIComponent(q.trim())}` : "/programlar");
-  };
-  const n = (x: number) => (x ? <span className="n">{x}</span> : null);
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [loc.pathname, loc.search]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setCmdOpen(o => !o);
+      } else if (e.key === "Escape" && mobileOpen) {
+        setMobileOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mobileOpen]);
+
+  const sp = new URLSearchParams(loc.search);
+  const isShortlist = loc.pathname === "/programlar" && sp.get("sl") === "1";
+  const slCount = liveKeys(shortlist).length;
+  const trackCount = liveKeys(Object.keys(tracker)).length;
+  const noteCount = notes.filter(x => !x.deleted).length;
+  const n = (x: number) => (x > 0 ? <span className="sb-count">{x}</span> : null);
+  const profileSub = profile.gpa != null ? `GNO ${profile.gpa}` : "Profil boş";
 
   return (
     <>
       <button type="button" className="skip" onClick={() => mainRef.current?.focus()}>İçeriğe geç</button>
       <ScrollRestoration />
-      <div className="topbar">
-        <div className="wrap">
-          <Link to="/" className="brand"><span className="mark">MA</span><span className="full">Master Atlası</span></Link>
-          <nav className="mainnav" aria-label="Ana menü">
-            <span className="nav-grp" role="group" aria-label="Keşfet">
-              <span className="nav-lbl">Keşfet</span>
-              {/* detail pages keep their list's tab lit */}
-              <NavLink to="/programlar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/program/") ? "active" : "")}>Programlar</NavLink>
-              <NavLink to="/hocalar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/hoca/") ? "active" : "")}>Hocalar</NavLink>
-              <NavLink to="/okullar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/okul/") ? "active" : "")}>Okullar</NavLink>
-              <NavLink to="/ulkeler" className={({ isActive }) => (isActive || loc.pathname.startsWith("/ulke/") ? "active" : "")}>Ülkeler</NavLink>
-              {/* a scholarship's own page (/burs/:id) keeps this tab lit */}
-              <NavLink to="/burslar" className={({ isActive }) => (isActive || loc.pathname.startsWith("/burs/") ? "active" : "")}>Burslar</NavLink>
-              <NavLink to="/rankingler">Rankingler</NavLink>
-            </span>
-            <span className="nav-grp" role="group" aria-label="Planla">
-              <span className="nav-lbl">Planla</span>
-              <NavLink to="/" end>Bugün</NavLink>
-              <NavLink to="/takvim">Takvim</NavLink>
-              <NavLink to="/karsilastir">Karşılaştır{n(compare.length)}</NavLink>
-              <NavLink to="/takip">Takip{n(liveKeys(Object.keys(tracker)).length)}</NavLink>
-              <NavLink to="/yapilacaklar">Yapılacaklar</NavLink>
-              <NavLink to="/notlar">Notlar{n(notes.filter(x => !x.deleted).length)}</NavLink>
-            </span>
-            <span className="nav-grp" role="group" aria-label="Bilgi">
-              <span className="nav-lbl">Bilgi</span>
-              <NavLink to="/soru-cevap">Soru-Cevap</NavLink>
-            </span>
-            <span className="nav-grp" role="group" aria-label="Profil">
-              <NavLink to="/profil">Profil</NavLink>
-            </span>
+      <div className={`shell${collapsed ? " collapsed" : ""}`}>
+        {mobileOpen && <div className="drawer-backdrop" onClick={() => setMobileOpen(false)} aria-hidden="true" />}
+        <aside className={`sidebar${mobileOpen ? " open" : ""}`} aria-label="Kenar çubuğu">
+          <div className="sb-head">
+            <Link to="/" className="brand" title="Master Atlası">
+              <span className="mark">MA</span>
+              <span className="full">Master Atlası</span>
+            </Link>
+            <button type="button" className="iconbtn ghost sb-close" onClick={() => setMobileOpen(false)} aria-label="Menüyü kapat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg>
+            </button>
+          </div>
+
+          <div className="sb-cmd-wrap">
+            <button type="button" className="sb-cmd" onClick={() => setCmdOpen(true)} title={`Hızlı arama (${kbdHint})`} aria-label="Hızlı arama">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-4-4" />
+              </svg>
+              <span className="sb-cmd-lbl">Ara…</span>
+              <kbd>{kbdHint}</kbd>
+            </button>
+          </div>
+
+          <nav className="sb-nav" aria-label="Ana menü">
+            <div className="sb-group" role="group" aria-label="Çalışma Alanım">
+              <span className="sb-glabel">Çalışma Alanım</span>
+              <NavLink to="/" end className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Bugün">
+                <Ico d={ICONS.today} /><span className="sb-lbl">Bugün</span>
+              </NavLink>
+              <NavLink to="/programlar?sl=1" className={() => `sb-link${isShortlist ? " active" : ""}`} title="Kısa Listem">
+                <Ico d={ICONS.star} /><span className="sb-lbl">Kısa Listem</span>{n(slCount)}
+              </NavLink>
+              <NavLink to="/takip" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Takip">
+                <Ico d={ICONS.tracker} /><span className="sb-lbl">Takip</span>{n(trackCount)}
+              </NavLink>
+              <NavLink to="/yapilacaklar" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Yapılacaklar">
+                <Ico d={ICONS.checklist} /><span className="sb-lbl">Yapılacaklar</span>
+              </NavLink>
+              <NavLink to="/notlar" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Notlar">
+                <Ico d={ICONS.notes} /><span className="sb-lbl">Notlar</span>{n(noteCount)}
+              </NavLink>
+              <NavLink to="/karsilastir" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Karşılaştır">
+                <Ico d={ICONS.compare} /><span className="sb-lbl">Karşılaştır</span>{n(compare.length)}
+              </NavLink>
+              <NavLink to="/takvim" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Takvim">
+                <Ico d={ICONS.calendar} /><span className="sb-lbl">Takvim</span>
+              </NavLink>
+            </div>
+
+            <div className="sb-group" role="group" aria-label="Keşfet">
+              <span className="sb-glabel">Keşfet</span>
+              <NavLink to="/programlar" className={({ isActive }) => `sb-link${(isActive && !isShortlist) || loc.pathname.startsWith("/program/") ? " active" : ""}`} title="Programlar">
+                <Ico d={ICONS.programs} /><span className="sb-lbl">Programlar</span>
+              </NavLink>
+              <NavLink to="/hocalar" className={({ isActive }) => `sb-link${isActive || loc.pathname.startsWith("/hoca/") ? " active" : ""}`} title="Hocalar">
+                <Ico d={ICONS.profs} /><span className="sb-lbl">Hocalar</span>
+              </NavLink>
+              <NavLink to="/okullar" className={({ isActive }) => `sb-link${isActive || loc.pathname.startsWith("/okul/") ? " active" : ""}`} title="Okullar">
+                <Ico d={ICONS.unis} /><span className="sb-lbl">Okullar</span>
+              </NavLink>
+              <NavLink to="/ulkeler" className={({ isActive }) => `sb-link${isActive || loc.pathname.startsWith("/ulke/") ? " active" : ""}`} title="Ülkeler">
+                <Ico d={ICONS.countries} /><span className="sb-lbl">Ülkeler</span>
+              </NavLink>
+              <NavLink to="/burslar" className={({ isActive }) => `sb-link${isActive || loc.pathname.startsWith("/burs/") ? " active" : ""}`} title="Burslar">
+                <Ico d={ICONS.scholarships} /><span className="sb-lbl">Burslar</span>
+              </NavLink>
+              <NavLink to="/rankingler" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Rankingler">
+                <Ico d={ICONS.rankings} /><span className="sb-lbl">Rankingler</span>
+              </NavLink>
+            </div>
+
+            <div className="sb-group" role="group" aria-label="Kayıtlar">
+              <span className="sb-glabel">Kayıtlar</span>
+              <NavLink to="/soru-cevap" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Soru-Cevap">
+                <Ico d={ICONS.qa} /><span className="sb-lbl">Soru-Cevap</span>
+              </NavLink>
+              <NavLink to="/dogrulanacaklar" className={({ isActive }) => `sb-link${isActive ? " active" : ""}`} title="Doğrulanacaklar">
+                <Ico d={ICONS.unverified} /><span className="sb-lbl">Doğrulanacaklar</span>{n(UNVERIFIED_OPEN)}
+              </NavLink>
+            </div>
           </nav>
-          <form className="searchbox" onSubmit={submit} role="search">
-            <span className="ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg></span>
-            <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Atlasın tamamında ara…" aria-label="Atlasta ara" />
-          </form>
-          <Link className="iconbtn" to="/programlar?sl=1" title="Kısa listem" aria-label={`Kısa listem (${liveKeys(shortlist).length})`}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.9.85-4.25 4.15 1 5.9L12 17l-5.25 2.8 1-5.9L3.5 9.75l5.9-.85z" /></svg>
-            <span className="n">{liveKeys(shortlist).length}</span>
-          </Link>
-          <button className="iconbtn" type="button" onClick={toggle} aria-label={dark ? "Açık temaya geç" : "Koyu temaya geç"} title={dark ? "Açık temaya geç" : "Koyu temaya geç"}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
-              {dark ? <><circle cx="12" cy="12" r="4.2" /><path d={SUN} /></> : <path d="M20 14.2A8.4 8.4 0 019.8 4 8.4 8.4 0 1020 14.2z" />}
-            </svg>
-          </button>
+
+          <div className="sb-foot">
+            <NavLink to="/profil" className={({ isActive }) => `sb-prof${isActive ? " active" : ""}`} title={`Profil · ${profileSub}`}>
+              <Ico d={ICONS.profile} />
+              <span className="sb-prof-t">Profil <span className="sb-prof-sub">· {profileSub}</span></span>
+            </NavLink>
+            <button className="iconbtn ghost" type="button" onClick={toggle} aria-label={dark ? "Açık temaya geç" : "Koyu temaya geç"} title={dark ? "Açık temaya geç" : "Koyu temaya geç"}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+                {dark ? <><circle cx="12" cy="12" r="4.2" /><path d={SUN} /></> : <path d="M20 14.2A8.4 8.4 0 019.8 4 8.4 8.4 0 1020 14.2z" />}
+              </svg>
+            </button>
+            <button className="iconbtn ghost sb-collapse" type="button" onClick={toggleCollapse} aria-label={collapsed ? "Kenar çubuğunu genişlet" : "Kenar çubuğunu daralt"} title={collapsed ? "Genişlet" : "Daralt"}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                {collapsed ? <path d="M9 18l6-6-6-6" /> : <path d="M15 18l-6-6 6-6" />}
+              </svg>
+            </button>
+          </div>
+        </aside>
+
+        <div className="shell-main">
+          <header className="mobilebar">
+            <button type="button" className="iconbtn ghost" onClick={() => setMobileOpen(true)} aria-label="Menüyü aç" aria-expanded={mobileOpen}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+            </button>
+            <Link to="/" className="brand"><span className="mark">MA</span><span className="full">Master Atlası</span></Link>
+            <button type="button" className="iconbtn" onClick={() => setCmdOpen(true)} aria-label="Atlasta ara">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
+            </button>
+            <button className="iconbtn" type="button" onClick={toggle} aria-label={dark ? "Açık temaya geç" : "Koyu temaya geç"}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+                {dark ? <><circle cx="12" cy="12" r="4.2" /><path d={SUN} /></> : <path d="M20 14.2A8.4 8.4 0 019.8 4 8.4 8.4 0 1020 14.2z" />}
+              </svg>
+            </button>
+          </header>
+
+          {isProfileEmpty(profile) && !bandHidden && loc.pathname !== "/profil" && (
+            <div className="profile-band">
+              <div className="wrap">
+                <p>Profilin boş, bu yüzden programlarda <b>Eksik bilgi</b> görünüyor. GNO ve dil puanını gir; {views.length} programın hangisine uyduğunu gör.</p>
+                <div className="btnrow">
+                  <Link className="btn sm primary" to="/profil">Profili doldur</Link>
+                  <button type="button" className="btn sm ghost" onClick={hideBand}>Şimdilik gizle</button>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {dataErrors.length > 0 && (
+            <div className="data-errors" role="alert">
+              <div className="wrap">
+                <b>Veri doğrulama hataları ({dataErrors.length}).</b> Hatalı kayıtlar gösterilmiyor; düzeltmek için <code>npm run check</code> çalıştır.
+                <ul>{dataErrors.slice(0, 8).map(e => <li key={e}>{e}</li>)}</ul>
+              </div>
+            </div>
+          )}
+
+          <main className="wrap page" ref={mainRef} tabIndex={-1}>
+            <Outlet />
+          </main>
         </div>
       </div>
-      {isProfileEmpty(profile) && !bandHidden && loc.pathname !== "/profil" && (
-        <div className="profile-band">
-          <div className="wrap">
-            <p>Profilin boş, bu yüzden programlarda <b>Eksik bilgi</b> görünüyor. GNO ve dil puanını gir; {views.length} programın hangisine uyduğunu gör.</p>
-            <div className="btnrow">
-              <Link className="btn sm primary" to="/profil">Profili doldur</Link>
-              <button type="button" className="btn sm ghost" onClick={hideBand}>Şimdilik gizle</button>
-            </div>
-          </div>
-        </div>
-      )}
-      {dataErrors.length > 0 && (
-        <div className="data-errors" role="alert">
-          <div className="wrap">
-            <b>Veri doğrulama hataları ({dataErrors.length}).</b> Hatalı kayıtlar gösterilmiyor; düzeltmek için <code>npm run check</code> çalıştır.
-            <ul>{dataErrors.slice(0, 8).map(e => <li key={e}>{e}</li>)}</ul>
-          </div>
-        </div>
-      )}
-      <main className="wrap page" ref={mainRef} tabIndex={-1}>
-        <Outlet />
-      </main>
+
+      <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} />
     </>
   );
 }

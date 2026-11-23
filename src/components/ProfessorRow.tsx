@@ -4,20 +4,26 @@ import type { ProfessorView } from "../lib/professors";
 import { PROF_TOPIC_LABEL } from "../lib/text";
 import { Flag, StatusPill, WorldRank } from "./bits";
 
-export function ProfessorRow({ v }: { v: ProfessorView }) {
-  const { prof: p, uni, country, linkedPrograms } = v;
+export function ProfCopyBtn({ email, compact }: { email: string; compact?: boolean }) {
   const [copied, setCopied] = useState(false);
-
-  const copyEmail = async () => {
-    if (!p.email) return;
+  const copy = async () => {
     try {
-      await navigator.clipboard.writeText(p.email);
+      await navigator.clipboard.writeText(email);
       setCopied(true);
       setTimeout(() => setCopied(false), 1800);
     } catch {
       /* clipboard permission unavailable */
     }
   };
+  return (
+    <button type="button" className={`btn sm${copied ? " on" : ""}`} onClick={copy} title={`E-postayı kopyala: ${email}`}>
+      {copied ? "Kopyalandı ✓" : compact ? "Mail" : email}
+    </button>
+  );
+}
+
+export function ProfessorRow({ v }: { v: ProfessorView }) {
+  const { prof: p, uni, country, linkedPrograms } = v;
 
   return (
     <article className="prow">
@@ -37,11 +43,9 @@ export function ProfessorRow({ v }: { v: ProfessorView }) {
         <div className="acts">
           {p.status === "tahmin" && <StatusPill k="tahmin" />}
           {p.email ? (
-            <button type="button" className={`btn sm${copied ? " on" : ""}`} onClick={copyEmail} title={`E-postayı kopyala: ${p.email}`}>
-              {copied ? "Kopyalandı ✓" : p.email}
-            </button>
+            <ProfCopyBtn email={p.email} />
           ) : (
-            <span className="pill na" title={p.emailNote ?? "Doğrudan e-posta adresi resmi sayfada yer almıyor"}>E-posta sayfada yok</span>
+            <span className="small muted" title={p.emailNote ?? "Doğrudan e-posta adresi resmi sayfada yer almıyor"}>E-posta sayfada yok</span>
           )}
           <Link className="btn sm" to={`/hoca/${v.key}`}>Detay →</Link>
         </div>

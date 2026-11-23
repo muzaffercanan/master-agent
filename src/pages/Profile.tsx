@@ -12,14 +12,21 @@ function SyncLine({ s }: { s: NotesSync }) {
     <> · <span className="nsync warn">Bozuk dosya kenara alındı (<code>notes/{s.corrupt}</code>); tarayıcıdaki kopyadan devam edildi.</span></>
   ) : null;
   if (s.state === "loading") return <span className="nsync">Kayıt yeri kontrol ediliyor…{corruptNote}</span>;
-  if (s.state === "disk") return <span className="nsync disk" title="Proje klasöründe notes/kullanici.json; günlük yedekleri notes/yedek/">Diske de kaydediliyor: <code>notes/kullanici.json</code>{corruptNote}</span>;
+  if (s.state === "disk") return <span className="nsync disk" title="Proje klasöründe notes/kullanici.json; günlük yedekleri notes/yedek/">Diske kaydediliyor: <code>notes/kullanici.json</code>{corruptNote}</span>;
   if (s.state === "error") return <span className="nsync warn">Diske yazılamadı; bilgiler şimdilik yalnızca bu tarayıcıda. Sunucu açıkken kendiliğinden yeniden denenir.{corruptNote}</span>;
-  return <span className="nsync warn">Bilgiler yalnızca bu tarayıcıda. Diske de yazılması için uygulamayı <code>npm run dev</code> ile aç; ya da aşağıdan yedeğini indir.{corruptNote}</span>;
+  return <span className="nsync warn">Bilgiler yalnızca bu tarayıcıda. Diske de yazılması için <code>npm run dev</code> ile aç; ya da aşağıdan yedeğini indir.{corruptNote}</span>;
+}
+
+interface PendingBackup {
+  text: string;
+  lines: string[];
+  profileChanges: string[];
 }
 
 export function ProfilePage() {
   const { profile, setProfile, exportJson, importJson, userSync, shortlist, compare, hidden, toggleHidden, tracker, checklist, updated, notes } = useStore();
   const [msg, setMsg] = useState("");
+  const [pendingBackup, setPendingBackup] = useState<PendingBackup | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const flash = (m: string) => {
     setMsg(m);
@@ -55,12 +62,15 @@ export function ProfilePage() {
 
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Senin bilgilerin</div>
-        <h1>Profil</h1>
-        <p className="lede">Bu bilgiler her programdaki uygunluk etiketlerini hesaplar. Boş bıraktığın alanlar "eksik bilgi" olarak görünür.</p>
-        <SyncLine s={userSync} />
-      </div>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Profil</h1>
+          <SyncLine s={userSync} />
+        </div>
+        <div className="head-acts">
+          <Link className="btn sm primary" to="/programlar?elig=okNear">Bana uyan programları göster</Link>
+        </div>
+      </header>
 
       <div className="panel">
         <h3>Not ve sınavlar</h3>
@@ -110,7 +120,7 @@ export function ProfilePage() {
           </div>
           {num("workMonths", "İş deneyimi (ay)", { min: 0, max: 240, step: 1, hint: "Tam zamanlı eşdeğer iş veya staj süresi" })}
         </div>
-        <details style={{ marginTop: 8 }}>
+        <details>
           <summary className="small" style={{ cursor: "pointer" }}>Sınav tarihleri (geçerlilik kontrolü için — IELTS/TOEFL/PTE/Duolingo 2 yıl, ALES/YDS/YÖKDİL/GRE 5 yıl)</summary>
           <div className="formgrid" style={{ marginTop: 10 }}>
             {([
@@ -209,15 +219,12 @@ export function ProfilePage() {
                 const text = await f.text();
                 const b = summarizeBackup(text, { profile, shortlist, compare, hidden, tracker, checklist, updated, notes });
                 const d = b.diff!;
-                const line = (label: string, x: { incoming: number; added: number }) => `${label}: yedekte ${x.incoming}, eklenecek ${x.added}`;
-                const ok = window.confirm(
-                  [line("Kısa liste", d.shortlist), line("Takip", d.tracker), line("Yapılacak işareti", d.checklist), line("Not", d.notes)].join("\n") +
-                    `\nProfilde değişecek alanlar: ${b.profileChanges.length ? b.profileChanges.join(", ") : "yok"}\n\n` +
-                    "Yedek şu anki verinle birleştirilir: elindeki hiçbir kayıt silinmez; aynı alan iki tarafta da doluysa son değiştirilen kalır.\n\nDevam edilsin mi?",
-                );
-                if (!ok) return;
-                importJson(text);
-                flash("Yedek yüklendi.");
+                const line = (label: string, x: { incoming: number; added: number }) => `${label}: ${x.incoming} kayıt (${x.added} yeni)`;
+                setPendingBackup({
+                  text,
+                  lines: [line("Kısa liste", d.shortlist), line("Takip", d.tracker), line("Yapılacak", d.checklist), line("Not", d.notes)],
+                  profileChanges: b.profileChanges,
+                });
               } catch (err) {
                 flash((err as Error).message || "Dosya okunamadı.");
               }
@@ -225,6 +232,33 @@ export function ProfilePage() {
           />
           <Link className="btn primary" to="/programlar?elig=okNear">Bana uyan programları göster</Link>
         </div>
+        {pendingBackup && (
+          <div className="confirm-bar info" role="alert">
+            <div style={{ display: "grid", gap: 3 }}>
+              <b>Yedek birleştirme önizlemesi</b>
+              <span className="small">{pendingBackup.lines.join(" · ")}</span>
+              <span className="small">Profilde değişecek alanlar: {pendingBackup.profileChanges.length ? pendingBackup.profileChanges.join(", ") : "yok"} (mevcut kayıtlar silinmez, son değiştirilen kalır).</span>
+            </div>
+            <div className="btnrow">
+              <button
+                type="button"
+                className="btn sm primary"
+                onClick={() => {
+                  try {
+                    importJson(pendingBackup.text);
+                    flash("Yedek yüklendi.");
+                  } catch (err) {
+                    flash((err as Error).message || "Dosya okunamadı.");
+                  }
+                  setPendingBackup(null);
+                }}
+              >
+                Yedeği birleştir
+              </button>
+              <button type="button" className="btn sm" onClick={() => setPendingBackup(null)}>İptal</button>
+            </div>
+          </div>
+        )}
       </div>
       {msg && <div className="toast" role="status">{msg}</div>}
     </>

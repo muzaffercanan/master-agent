@@ -1,4 +1,5 @@
 // Small presentational pieces shared by every page.
+import { Fragment } from "react";
 import type { Intake, Money, Status } from "../schema";
 import type { CheckStatus } from "../lib/eligibility";
 import { countdown, daysBetween, fmt, parseD, today, urgency, windowProgress } from "../lib/dates";
@@ -42,11 +43,14 @@ export function TermTags({ intakes, labels }: { intakes: Intake[]; labels?: Reco
   const t = offeredTerms(intakes);
   const name = (x: string) => labels?.[x]?.name ?? TERM_LABEL[x] ?? x;
   if (!intakes.length) return <span className="muted small">Dönem bilgisi yok</span>;
+  const nodes = [
+    ...t.yes.map(x => <span key={"y" + x} className="term yes" title="Bu dönemde alım var">{name(x)}</span>),
+    ...t.unknown.map(x => <span key={"u" + x} className="term unknown" title="Bu dönemde alım olup olmadığı belirsiz">{name(x)}?</span>),
+    ...t.no.map(x => <span key={"n" + x} className="term no" title="Bu dönemde alım yok">{name(x)}</span>),
+  ];
   return (
     <span className="term-tags">
-      {t.yes.map(x => <span key={"y" + x} className="term yes" title="Bu dönemde alım var">{name(x)}</span>)}
-      {t.unknown.map(x => <span key={"u" + x} className="term unknown" title="Bu dönemde alım olup olmadığı belirsiz">{name(x)}?</span>)}
-      {t.no.map(x => <span key={"n" + x} className="term no" title="Bu dönemde alım yok">{name(x)}</span>)}
+      {nodes.map((node, i) => <Fragment key={node.key}>{i > 0 && <span className="term-sep" aria-hidden="true">·</span>}{node}</Fragment>)}
     </span>
   );
 }

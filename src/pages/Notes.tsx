@@ -35,7 +35,7 @@ function SyncLine({ s }: { s: NotesSync }) {
   if (s.state === "error") return <span className="nsync warn">Diske yazılamadı; notlar şimdilik yalnızca bu tarayıcıda. Sunucu açıkken kendiliğinden yeniden denenir.{corruptNote}</span>;
   return (
     <span className="nsync warn">
-      Notlar yalnızca bu tarayıcıda. Diske de yazılması için uygulamayı <code>npm run dev</code> ile aç; ya da <Link to="/profil">Profil → Yedeği indir</Link>.{corruptNote}
+      Notlar yalnızca bu tarayıcıda. Diske de yazılması için <code>npm run dev</code> ile aç; ya da <Link to="/profil">Profil → Yedeği indir</Link>.{corruptNote}
     </span>
   );
 }
@@ -68,7 +68,9 @@ export function LinkedNotes({ link }: { link: string }) {
 
 function Editor({ n, onDone }: { n: Note; onDone: () => void }) {
   const { updateNote, deleteNote } = useStore();
+  const [confirmDelete, setConfirmDelete] = useState(false);
   const l = n.link ? noteLink(n.link) : null;
+  const empty = !n.title.trim() && !n.body.trim();
   return (
     <div className="panel neditor">
       <input className="ntitle" type="text" value={n.title} placeholder="Başlık" aria-label="Not başlığı" onChange={e => updateNote(n.id, { title: e.target.value })} />
@@ -93,15 +95,26 @@ function Editor({ n, onDone }: { n: Note; onDone: () => void }) {
           type="button"
           className="btn sm danger"
           onClick={() => {
-            const empty = !n.title.trim() && !n.body.trim();
-            if (!empty && !window.confirm(`"${noteTitle(n)}" silinsin mi?`)) return;
-            deleteNote(n.id);
-            onDone();
+            if (empty) {
+              deleteNote(n.id);
+              onDone();
+            } else {
+              setConfirmDelete(true);
+            }
           }}
         >
           Notu sil
         </button>
       </div>
+      {confirmDelete && (
+        <div className="confirm-bar" role="alert">
+          <span>“{noteTitle(n)}” silinsin mi?</span>
+          <div className="btnrow">
+            <button type="button" className="btn sm danger" onClick={() => { deleteNote(n.id); onDone(); }}>Silmeyi onayla</button>
+            <button type="button" className="btn sm" onClick={() => setConfirmDelete(false)}>İptal</button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -133,18 +146,21 @@ export function NotesPage() {
 
   return (
     <>
-      <header className="page-head">
-        <div className="eyebrow">Kendi notların</div>
-        <h1>Notlar</h1>
-        <p className="lede">Aklına gelenleri buraya yaz; istersen bir programa veya okula bağla, o sayfada da görünür. Yazdıkça kaydedilir.</p>
-        <SyncLine s={notesSync} />
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Notlar</h1>
+          <span className="head-count"><b>{total}</b> not</span>
+        </div>
+        <div className="head-acts">
+          <SyncLine s={notesSync} />
+          <button type="button" className="btn sm primary" onClick={() => open(addNote())}>Yeni not</button>
+        </div>
       </header>
 
       <div className={`notes${sel ? " has-sel" : ""}`}>
         <aside className="panel nlist">
           <div className="nlist-head">
             <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Notlarda ara" aria-label="Notlarda ara" />
-            <button type="button" className="btn primary" onClick={() => open(addNote())}>Yeni not</button>
           </div>
           {list.length ? (
             <ul>
@@ -162,7 +178,7 @@ export function NotesPage() {
               })}
             </ul>
           ) : (
-            <p className="muted small nempty">{total ? "Aramana uyan not yok." : "Henüz notun yok. \"Yeni not\" ile başla."}</p>
+            <p className="muted small nempty">{total ? "Aramana uyan not yok." : "Henüz notun yok. “Yeni not” ile başla."}</p>
           )}
           <p className="hint nlist-foot">{total} not</p>
         </aside>
