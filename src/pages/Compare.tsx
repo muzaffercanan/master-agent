@@ -4,7 +4,7 @@ import { data, viewByKey } from "../state/data";
 import { MAX_COMPARE, useStore } from "../state/store";
 import { checkRequirements, minAles } from "../lib/eligibility";
 import { yearlyCost } from "../lib/cost";
-import { nextDeadline, offeredTerms } from "../lib/programs";
+import { nextDeadline, offeredTerms, programHref } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
 import { UA_LABEL } from "../lib/apply";
 import { fmtAmount, fmtMoney } from "../lib/money";
@@ -33,8 +33,10 @@ export function ComparePage() {
   if (!cols.length)
     return (
       <>
-        <div className="page-head"><h1>Karşılaştır</h1></div>
-        <div className="empty">Henüz program seçmedin. <Link to="/programlar">Programlar</Link> listesinde "Karşılaştır" düğmesiyle en fazla 4 program ekle.</div>
+        <header className="page-head-row">
+          <div className="head-title"><h1>Karşılaştır</h1></div>
+        </header>
+        <div className="empty">Henüz program seçmedin. <Link to="/programlar">Programlar</Link> listesinde “Kıyasla” düğmesiyle en fazla {MAX_COMPARE} program ekle.</div>
       </>
     );
 
@@ -58,11 +60,16 @@ export function ComparePage() {
 
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Yan yana</div>
-        <h1>Karşılaştır</h1>
-        <div className="btnrow"><button type="button" className="btn" onClick={clearCompare}>Listeyi temizle</button>{cols.length > 1 && <span className="hint">Renkli satırlar: programlar arasında farklı olanlar.</span>}</div>
-      </div>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Karşılaştır</h1>
+          <span className="head-count"><b>{cols.length}</b> / {MAX_COMPARE} program</span>
+        </div>
+        <div className="head-acts">
+          {cols.length > 1 && <span className="hint">Renkli satırlar farkları gösterir</span>}
+          <button type="button" className="btn sm" onClick={clearCompare}>Listeyi temizle</button>
+        </div>
+      </header>
       <div className="cmp">
         <table>
           <thead>
@@ -70,7 +77,7 @@ export function ComparePage() {
               <th />
               {cols.map(c => (
                 <th key={c.v.key} className="cmp-col">
-                  <Link to={`/program/${c.v.key}`}>{c.v.program.name}</Link>
+                  <Link to={programHref(c.v)}>{c.v.program.name}</Link>
                   <div className="small muted"><Flag c={c.v.country} /> {c.v.uni.short} · {c.v.uni.city}</div>
                   <button type="button" className="btn sm" style={{ marginTop: 6 }} onClick={() => toggleCompare(c.v.key)}>Çıkar</button>
                 </th>

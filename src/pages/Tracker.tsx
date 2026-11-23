@@ -1,8 +1,9 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { viewByKey } from "../state/data";
-import { TRACK_STATUSES, useStore, type TrackEntry } from "../state/store";
+import { TRACK_STATUSES, useStore, type TrackEntry, type TrackStatus } from "../state/store";
 import { docId, isDocDone } from "../lib/userdata";
-import { nextDeadline, type ProgramView } from "../lib/programs";
+import { nextDeadline, programHref, type ProgramView } from "../lib/programs";
 import { fmt, today } from "../lib/dates";
 import { Countdown, Flag } from "../components/bits";
 
@@ -28,7 +29,7 @@ function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
   return (
     <div className="panel trow">
       <div>
-        <Link to={`/program/${k}`}><b>{v.program.name}</b></Link>
+        <Link to={programHref(v)}><b>{v.program.name}</b></Link>
         <div className="small muted"><Flag c={v.country} /> {v.uni.short} · {v.uni.city}</div>
       </div>
       <div className="btnrow">
@@ -61,13 +62,11 @@ function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
           })}
         </div>
       </details>
-      <div className="formgrid" style={{ gridTemplateColumns: "1fr 1fr", gap: 8 }}>
-        <label className="subfield"><span className="hint">Başvuruyu gönderdiğim gün</span><input type="date" value={e.appliedAt ?? ""} onChange={x => setTrack(k, { appliedAt: x.target.value || undefined })} /></label>
+      <div className="tcard-grid">
+        <label className="subfield"><span className="hint">Başvuru tarihi</span><input type="date" value={e.appliedAt ?? ""} onChange={x => setTrack(k, { appliedAt: x.target.value || undefined })} /></label>
         <label className="subfield"><span className="hint">Sonuç tarihi</span><input type="date" value={e.resultAt ?? ""} onChange={x => setTrack(k, { resultAt: x.target.value || undefined })} /></label>
-      </div>
-      <div className="formgrid" style={{ gridTemplateColumns: "1fr 1fr", gap: 8 }}>
         <label className="subfield"><span className="hint">Ödenen ücret</span><input type="text" placeholder="örn. 75 €" value={e.paidFee ?? ""} onChange={x => setTrack(k, { paidFee: x.target.value || undefined })} /></label>
-        <label className="subfield"><span className="hint">Referanslar (kim, ne zaman)</span><input type="text" placeholder="örn. Prof. X (5 Kas)" value={e.refLetters ?? ""} onChange={x => setTrack(k, { refLetters: x.target.value || undefined })} /></label>
+        <label className="subfield"><span className="hint">Referanslar</span><input type="text" placeholder="örn. Prof. X (5 Kas)" value={e.refLetters ?? ""} onChange={x => setTrack(k, { refLetters: x.target.value || undefined })} /></label>
       </div>
       <textarea placeholder="Notlar (hocayla yazışma, mülakat tarihi…)" value={e.notes} onChange={x => setTrack(k, { notes: x.target.value })} />
       <div className="btnrow" style={{ justifyContent: "space-between" }}>
@@ -80,29 +79,47 @@ function TrackCard({ k, e }: { k: string; e: TrackEntry }) {
 
 export function TrackerPage() {
   const { tracker, removeTrack } = useStore();
+  const [statusFilter, setStatusFilter] = useState<TrackStatus | "">("");
   const entries = Object.entries(tracker).filter(([k]) => viewByKey.has(k));
   // programs deleted from the data keep their status and notes here instead of vanishing
   const orphans = Object.entries(tracker).filter(([k]) => !viewByKey.has(k));
+  const usedStatuses = TRACK_STATUSES.filter(s => entries.some(([, e]) => e.status === s));
+  const shownStatuses = statusFilter ? usedStatuses.filter(s => s === statusFilter) : usedStatuses;
+
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Başvuru süreci</div>
-        <h1>Takip</h1>
-        <p className="lede">Her program için durum, belge kontrol listesi ve notlar. Belge listesi programın şartlarından otomatik çıkarılır.</p>
-      </div>
-      {!entries.length && !orphans.length && <div className="empty">Takipte program yok. Bir programın sayfasında ya da listede "Takibe al" düğmesine bas.</div>}
-      {TRACK_STATUSES.map(s => {
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Takip</h1>
+          <span className="head-count"><b>{entries.length}</b> program</span>
+        </div>
+        {usedStatuses.length > 1 && (
+          <div className="chips" role="group" aria-label="Durum filtresi">
+            <button type="button" className="chipbtn" aria-pressed={!statusFilter} onClick={() => setStatusFilter("")}>Tümü <span className="n">{entries.length}</span></button>
+            {usedStatuses.map(s => (
+              <button key={s} type="button" className="chipbtn" aria-pressed={statusFilter === s} onClick={() => setStatusFilter(cur => (cur === s ? "" : s))}>
+                {s} <span className="n">{entries.filter(([, e]) => e.status === s).length}</span>
+              </button>
+            ))}
+          </div>
+        )}
+      </header>
+
+      {!entries.length && !orphans.length && <div className="empty">Takipte program yok. <Link to="/programlar">Programlar</Link> listesinde “Takip” düğmesine bas.</div>}
+
+      {shownStatuses.map(s => {
         const list = entries.filter(([, e]) => e.status === s);
         if (!list.length) return null;
         return (
-          <div key={s} style={{ display: "grid", gap: 10 }}>
+          <div key={s} className="tgroup">
             <div className="city-title"><h3 style={{ textTransform: "capitalize" }}>{s}</h3><span className="eyebrow">{list.length}</span></div>
             <div className="kanban">{list.map(([k, e]) => <TrackCard key={k} k={k} e={e} />)}</div>
           </div>
         );
       })}
+
       {orphans.length > 0 && (
-        <div style={{ display: "grid", gap: 10 }}>
+        <div className="tgroup">
           <div className="city-title"><h3>Atlastan kaldırılan programlar</h3><span className="eyebrow">{orphans.length}</span></div>
           <p className="hint">Bu programlar artık veride yok. Durumun ve notların silinmedi; işin bittiyse takipten çıkar.</p>
           <div className="kanban">

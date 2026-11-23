@@ -47,7 +47,7 @@ function UaCell({ e }: { e: RankingTable["entries"][number] }) {
 }
 
 /** countryOf is set in the all-countries view: each row then shows its flag. */
-function RankTable({ table, countryOf }: { table: RankingTable; countryOf?: Map<string, string> }) {
+function RankTable({ table, countryOf, scopeHint }: { table: RankingTable; countryOf?: Map<string, string>; scopeHint?: string }) {
   const [sp, setSp] = useSearchParams();
   const view = (VIEWS.some(([v]) => v === sp.get("v")) ? sp.get("v") : "all") as View;
   const q = sp.get("q") ?? "";
@@ -93,6 +93,7 @@ function RankTable({ table, countryOf }: { table: RankingTable; countryOf?: Map<
         <label className="check"><input type="checkbox" checked={atlas} onChange={e => set({ atlas: e.target.checked ? "1" : null })} /> Yalnızca atlastaki okullar</label>
         <span className="small muted push"><b className="num">{rows.length}</b> kurum</span>
       </div>
+      {scopeHint && <p className="hint">{scopeHint}</p>}
 
       {rows.length ? (
         <div className="tbl-wrap rk-wrap">
@@ -175,37 +176,24 @@ export function RankingsPage() {
   const merged = useMemo(() => mergeTables(ordered), [ordered.length]);
   if (!ordered.length) return <p className="empty">Henüz sıralama verisi yok.</p>;
   const table = picked ?? merged.table;
-  const country = picked ? countryByCode.get(picked.country) : undefined;
   const all = picked ? [picked] : ordered;
   const retrieved = [...new Set(all.flatMap(t => t.sources.map(s => s.retrievedAt)))].sort().at(-1)!;
-  const words = ["sıfır", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"];
-  const count = (k: "overall" | "cs") => {
-    const n = table.sources.filter(s => s.kind === k).length;
-    return words[n] ?? String(n);
-  };
   const listed = (t: RankingTable) => t.entries.filter(e => Object.keys(e.ranks).length).length;
-  const scope = picked ? (picked.scope ?? "Tabloda {n} kurum var.").replace("{n}", String(picked.entries.length)) : "";
+  const scope = picked ? (picked.scope ?? "Tabloda {n} kurum var.").replace("{n}", String(picked.entries.length)) : undefined;
   const pick = (code: string | null) => {
     const next = new URLSearchParams(sp);
     code ? next.set("c", code) : next.delete("c");
     next.delete("s");
     setSp(next, { replace: true, preventScrollReset: true });
   };
-  const names = ordered.map(t => countryByCode.get(t.country)?.name ?? t.country);
 
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Dünya sıralamaları</div>
-        <h1>Rankingler</h1>
-        <p className="lede">
-          {picked ? (
-            <>{country && <><Flag c={country} /> </>}{country?.name ?? picked.country} üniversitelerinin {table.sources.length} sıralamadaki yeri, yan yana: {count("overall")} genel, {count("cs")} bilgisayar bilimi listesi. {scope}</>
-          ) : (
-            <>{names.slice(0, -1).join(", ")} ve {names.at(-1)} üniversitelerinin {table.sources.length} sıralamadaki yeri, tek tabloda: {count("overall")} genel, {count("cs")} bilgisayar bilimi listesi. Hangi kurumların alındığı ülke seçilince yazıyor.</>
-          )}{" "}
-          Sayılar {fmt(retrieved)} tarihine kadar yayıncıların kendi sitelerinden alındı.
-        </p>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Rankingler</h1>
+          <span className="head-count"><b>{table.sources.length}</b> liste · {fmt(retrieved)}</span>
+        </div>
         {ordered.length > 1 && (
           <div className="chips" role="group" aria-label="Ülke">
             <button type="button" className="chipbtn" aria-pressed={!picked} onClick={() => pick(null)}>
@@ -221,9 +209,9 @@ export function RankingsPage() {
             })}
           </div>
         )}
-      </div>
+      </header>
 
-      <RankTable key={picked?.country ?? "all"} table={table} countryOf={picked ? undefined : merged.countryOf} />
+      <RankTable key={picked?.country ?? "all"} table={table} countryOf={picked ? undefined : merged.countryOf} scopeHint={scope} />
 
       <section className="rk-notes" aria-labelledby="rk-how">
         <div className="grid2">

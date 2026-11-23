@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { Fragment, useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { countries, data, views } from "../state/data";
 import { fold, TYPE_LABEL } from "../lib/text";
@@ -47,11 +47,16 @@ export function UniversitiesPage() {
 
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Okul okul</div>
-        <h1>Okullar</h1>
-        <p className="lede">Her satır bir okul; ülkeye göre gruplu, şehre göre sıralı. Okula tıkla: bütün programları, genel şartları, takvimi, ücret ve bursları tek sayfada.</p>
-      </div>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Okullar</h1>
+          <span className="head-count">
+            <b>{list.length}</b> / {data.universities.length} okul
+            {!showHidden && hiddenUnis > 0 && <span className="muted"> · {hiddenUnis} gizli</span>}
+          </span>
+        </div>
+      </header>
+
       <div className="toolbar">
         <div className="chips">
           <button type="button" className="chipbtn" aria-pressed={!c} onClick={() => set("c", "")}>Tümü <span className="n">{data.universities.length}</span></button>
@@ -77,27 +82,37 @@ export function UniversitiesPage() {
               </p>
             )}
             <ul className="unilist">
-              {inC.map(u => (
-                <li key={u.id}>
-                  <Link to={`/okul/${u.id}`} className="unirow">
-                    <span className="u-name">
-                      <b>{u.short}</b>
-                      <span className="sub">{u.name}</span>
-                    </span>
-                    <span className="u-city">{u.city}{u.region && u.region !== u.city && k.code !== "tr" ? <span className="sub">{u.region}</span> : null}</span>
-                    <span className="u-meta">
-                      <span className="chip">{TYPE_LABEL[u.type]}</span>
-                      <span className="chip">{u.programs.length} program</span>
-                      <WorldRank r={u.rankings.theWorld} />
-                      {u.rankings.yok && <span className="pill kesin">YÖK {u.rankings.yok}</span>}
-                      {u.rankings.theCs && <span className="pill na">THE CS {u.rankings.theCs.rank}</span>}
-                    </span>
-                    <span className="u-terms"><TermTags intakes={schoolIntakes(u)} labels={k.terms} /></span>
-                    {de && <span className="u-ua"><SchoolUa u={u} /></span>}
-                    <span className="u-stale"><StaleBadge verifiedAt={u.verifiedAt} /></span>
-                  </Link>
-                </li>
-              ))}
+              {inC.map(u => {
+                const metaParts = [
+                  <span key="t">{TYPE_LABEL[u.type]}</span>,
+                  <span key="p" className="num">{u.programs.length} program</span>,
+                  u.rankings.theWorld ? <WorldRank key="the" r={u.rankings.theWorld} /> : null,
+                  u.rankings.yok ? <span key="yok" className="num">YÖK {u.rankings.yok}</span> : null,
+                  u.rankings.theCs ? <span key="cs" className="num">THE CS {u.rankings.theCs.rank}</span> : null,
+                ].filter(Boolean);
+                return (
+                  <li key={u.id}>
+                    <Link to={`/okul/${u.id}`} className="unirow">
+                      <span className="u-name">
+                        <b>{u.short}</b>
+                        <span className="sub">{u.name}</span>
+                      </span>
+                      <span className="u-city">{u.city}{u.region && u.region !== u.city && k.code !== "tr" ? <span className="sub">{u.region}</span> : null}</span>
+                      <span className="u-meta">
+                        {metaParts.map((part, i) => (
+                          <Fragment key={i}>
+                            {i > 0 && <span className="sep" aria-hidden="true">·</span>}
+                            {part}
+                          </Fragment>
+                        ))}
+                      </span>
+                      <span className="u-terms"><TermTags intakes={schoolIntakes(u)} labels={k.terms} /></span>
+                      {de && <span className="u-ua"><SchoolUa u={u} /></span>}
+                      <span className="u-stale"><StaleBadge verifiedAt={u.verifiedAt} /></span>
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
           </section>
         );

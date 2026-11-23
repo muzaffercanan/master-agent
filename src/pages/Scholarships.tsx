@@ -119,18 +119,17 @@ export function ScholarshipsPage() {
 
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Burs ve finansman</div>
-        <h1>Burslar</h1>
-        <p className="lede">
-          {data.fundings.length} burs kaydı ve bunların altında {emPrograms} program. Her kayıt resmî kaynaktan kontrol edildi; kaynak ve tarih kayıt sayfasında. Bir tarih ilan edilmemişse <StatusPill k="tahmin" /> etiketi taşır.
-        </p>
-        <div className="btnrow">
-          <Link className="btn primary" to="/burslar/bloke-hesap">Bloke hesap ve geçim kanıtı</Link>
-          <Link className="btn" to="/burs/erasmus-mundus">Erasmus Mundus programları</Link>
-          <Link className="btn" to="/takvim?kind=scholarship">Burs takvimi</Link>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Burslar</h1>
+          <span className="head-count"><b>{shown.length}</b> / {data.fundings.length} burs · {emPrograms} alt program</span>
         </div>
-      </div>
+        <div className="head-acts">
+          <Link className="btn sm primary" to="/burslar/bloke-hesap">Bloke hesap ve geçim kanıtı</Link>
+          <Link className="btn sm" to="/burs/erasmus-mundus">Erasmus Mundus</Link>
+          <Link className="btn sm" to="/takvim?kind=scholarship">Burs takvimi</Link>
+        </div>
+      </header>
 
       <div className="toolbar fund-toolbar">
         <input type="search" value={ff.q} onChange={e => set({ q: e.target.value })} placeholder="Burs, kurum veya program ara…" aria-label="Burslarda ara" />
@@ -285,6 +284,7 @@ export function ScholarshipPage() {
   const { profile } = useStore();
   if (!f) return <NotFound what="Burs" />;
   const check = fundingCheck(f, profile);
+  const next = nextCall(f, today());
   const ownCalls = f.calls.map(call => ({ call }));
   const rows: [string, ReactNode][] = [
     ["Kim veriyor", f.provider],
@@ -299,15 +299,43 @@ export function ScholarshipPage() {
 
   return (
     <>
-      <div className="page-head">
+      <header className="page-head">
         <nav className="crumbs" aria-label="Konum"><Link to="/burslar">Burslar</Link>›<Link to={`/burslar?cat=${f.category}`}>{CATEGORY_LABEL[f.category].name}</Link></nav>
-        <h1>{f.name}</h1>
-        <p className="lede">{f.summary}</p>
-        <div className="btnrow">
-          <span className="chip">{LEVEL_LABEL[f.level]}</span>
-          <span className={`pill ${f.turkish === "yes" ? "ok" : f.turkish === "no" ? "bad" : "near"}`}>{TURKISH_LABEL[f.turkish]}</span>
-          <span className={`pill ${f.cs === "yes" ? "ok" : f.cs === "no" ? "bad" : "near"}`}>{CS_LABEL[f.cs]}</span>
+        <div className="head-title">
+          <h1>{f.name}</h1>
           <StaleBadge verifiedAt={f.verifiedAt} />
+        </div>
+        <p className="head-meta-line">
+          <span>{f.provider}</span>
+          <span>· {LEVEL_LABEL[f.level]}</span>
+          <span className={f.turkish === "no" ? "qa-no" : f.turkish === "conditional" ? "qa-maybe" : undefined}>· {TURKISH_LABEL[f.turkish]}</span>
+          <span className={f.cs === "no" ? "qa-no" : f.cs === "limited" ? "qa-maybe" : undefined}>· {CS_LABEL[f.cs]}</span>
+        </p>
+        <p className="lede">{f.summary}</p>
+      </header>
+
+      <div className="dstrip" aria-label="Burs özeti">
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Aylık destek</span>
+          <span className="dstrip-v"><Stipend f={f} /></span>
+          <span className="dstrip-sub">{f.extras[0] ?? f.stipendNote ?? "Yaşam desteği"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Öğrenim ücreti</span>
+          <span className="dstrip-v">{TUITION_LABEL[f.tuition]}</span>
+          <span className="dstrip-sub">{f.obligation ?? f.tuitionNote ?? "Karşılama durumu"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Bloke hesap</span>
+          <span className="dstrip-v"><span className={`ba ${BA_TONE[f.blockedAccount]}`}>{BLOCKED_LABEL[f.blockedAccount]}</span></span>
+          <span className="dstrip-sub">{hostsOf(f).length > 3 ? `${hostsOf(f).length} ülke` : hostsOf(f).map(countryName).join(", ")}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Sıradaki tarih</span>
+          <span className="dstrip-v">{next ? `${next.kind === "deadline" ? "Son gün" : "Açılış"} ${fmt(next.date)}` : "Tarih yok"}</span>
+          <span className="dstrip-sub">
+            {next ? <Countdown s={next.kind === "open" ? next.date : undefined} e={next.kind === "deadline" ? next.date : undefined} /> : (f.programs.length ? `${f.programs.length} alt program` : "İlan bekleniyor")}
+          </span>
         </div>
       </div>
 
@@ -363,7 +391,7 @@ export function ScholarshipPage() {
           <div className="panel">
             <h3>Bağlantılar ve kaynaklar</h3>
             <ExtLinks links={f.links} />
-            <span className="eyebrow" style={{ color: "var(--muted)" }}>Kaynaklar</span>
+            <span className="eyebrow">Kaynaklar</span>
             <ExtLinks links={f.sources} />
             <p className="hint">Son doğrulama: {fmt(f.verifiedAt)}</p>
           </div>
@@ -411,6 +439,7 @@ export function FundedProgramPage() {
   // joint masters of the degree schemes are also programs: shortlist, compare and track work on this key
   const key = `${f.id}/${p.id}`;
   const check = programCheck(p, profile);
+  const stipendSource = p.stipend ? p : f;
   // documents get their own list; the rest of the requirements stay in the profile check
   const { documents = [], ...req } = p.admission ?? {};
   const i = f.programs.indexOf(p);
@@ -425,24 +454,46 @@ export function FundedProgramPage() {
 
   return (
     <>
-      <div className="page-head">
+      <header className="page-head">
         <nav className="crumbs" aria-label="Konum"><Link to="/burslar">Burslar</Link>›<Link to={`/burs/${f.id}`}>{f.name}</Link>›<span>{p.short}</span></nav>
-        <div className="eyebrow">{p.short}</div>
-        <h1>{p.name}</h1>
+        <div className="head-title">
+          <h1>{p.name}</h1>
+          {d && <StaleBadge verifiedAt={d.verifiedAt} />}
+        </div>
+        <p className="head-meta-line">
+          <span><b>{p.short}</b></span>
+          <span>· <Hosts codes={p.countries} /></span>
+          <span>· {p.fields.map(fieldShort).join(", ")}</span>
+        </p>
         {d && <p className="lede">{d.about}</p>}
         <div className="btnrow">
-          <span className={`pill ${SCHOL_TONE[p.scholarships]}`}>{PROGRAM_SCHOL_LABEL[p.scholarships]}</span>
-          <span className="small"><Hosts codes={p.countries} /></span>
-          <span className="small muted">{p.fields.map(fieldShort).join(" · ")}</span>
-          {d && <StaleBadge verifiedAt={d.verifiedAt} />}
-          <a className="btn sm" href={p.link} target="_blank" rel="noopener noreferrer">Resmi site ↗</a>
+          {viewByKey.has(key) && <ProgramActions k={key} />}
+          {viewByKey.has(key) && <Link className="btn" to={`/programlar?country=${EM_COUNTRY.code}`}>Programlar listesinde gör</Link>}
+          <a className="btn" href={p.link} target="_blank" rel="noopener noreferrer">Resmi site ↗</a>
         </div>
-        {viewByKey.has(key) && (
-          <div className="btnrow" style={{ marginTop: 6 }}>
-            <ProgramActions k={key} />
-            <Link className="btn" to={`/programlar?country=${EM_COUNTRY.code}`}>Programlar listesinde gör</Link>
-          </div>
-        )}
+      </header>
+
+      <div className="dstrip" aria-label="Program özeti">
+        <div className="dstrip-cell">
+          <span className="dstrip-k">2027 bursu</span>
+          <span className="dstrip-v"><span className={`pill ${SCHOL_TONE[p.scholarships]}`}>{PROGRAM_SCHOL_LABEL[p.scholarships]}</span></span>
+          <span className="dstrip-sub">{p.countries.length} ülke konsorsiyumu</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Aylık burs</span>
+          <span className="dstrip-v"><Stipend f={stipendSource} /></span>
+          <span className="dstrip-sub">{d?.duration ?? "Ortak yüksek lisans"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Bursuz ücret</span>
+          <span className="dstrip-v">{p.selfFundedFee ? <FeeText m={p.selfFundedFee} /> : <span className="muted">Resmi sayfada yok</span>}</span>
+          <span className="dstrip-sub">{d?.degree ?? "Ortak / çoklu diploma"}</span>
+        </div>
+        <div className="dstrip-cell">
+          <span className="dstrip-k">Uygunluk</span>
+          <span className="dstrip-v">{check.overall !== "none" ? <EligBadge s={check.overall} /> : <span className="muted">Şart kaydı yok</span>}</span>
+          <span className="dstrip-sub">{p.admission ? "Profilinle karşılaştırıldı" : "Genel program şartları"}</span>
+        </div>
       </div>
 
       {p.note && <p className={`callout${p.scholarships === "yes" ? "" : " warn"}`}>{p.note}</p>}
@@ -576,13 +627,13 @@ export function BlockedAccountPage() {
 
   return (
     <>
-      <div className="page-head">
+      <header className="page-head">
         <nav className="crumbs" aria-label="Konum"><Link to="/burslar">Burslar</Link></nav>
         <h1>Bloke hesap ve geçim kanıtı</h1>
         <p className="lede">
           Öğrenci vizesi veya oturum izni için her ülke bir yıllık yaşam parasını göstermeni istiyor. Bu paranın bloke bir hesapta kilitli durması yalnızca Almanya'da kural. İtalya ve Avusturya'da para kendi adına açık, serbest bir hesapta durabilir. Yeterli bir burs her üç ülkede de bu kanıtın yerine geçebilir.
         </p>
-      </div>
+      </header>
 
       <div className="fundgrid">
         {withRule.map(c => {
@@ -602,7 +653,7 @@ export function BlockedAccountPage() {
                   );
                 })}
               </dl>
-              <span className="eyebrow" style={{ color: "var(--muted)" }}>Kabul edilen kanıtlar</span>
+              <span className="eyebrow">Kabul edilen kanıtlar</span>
               <ul className="steps">{p.accepted.map(a => <li key={a}>{a}</li>)}</ul>
               {p.note && <p className="small muted">{p.note}</p>}
               <ExtLinks links={[p.source]} />
@@ -623,7 +674,7 @@ export function BlockedAccountPage() {
             <span className="hint">Türk vatandaşına açık olanlar</span>
           </div>
           <FundList items={by("replaces")} T={T} />
-          <span className="eyebrow" style={{ color: "var(--muted)" }}>Kısmen karşılayanlar (farkı kendin gösterirsin)</span>
+          <span className="eyebrow">Kısmen karşılayanlar (farkı kendin gösterirsin)</span>
           <FundList items={by("partial")} T={T} />
         </div>
         <div className="panel">

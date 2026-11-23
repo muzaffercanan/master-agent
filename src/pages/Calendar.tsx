@@ -136,11 +136,19 @@ export function CalendarPage() {
 
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Bütün ülkeler tek akışta</div>
-        <h1>Takvim</h1>
-        <p className="lede">Sınavlar, burs çağrıları, başvuru dönemleri ve kısa listene göre hesaplanan yapılacaklar tarihleri. "Takvime aktar" ile görünen olayları telefonuna veya Google Takvim'e ekleyebilirsin; başvuru pencerelerinin son günü ayrıca işaretlenir ve 14 ile 3 gün öncesine hatırlatıcı eklenir.</p>
-      </div>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Takvim</h1>
+          <span className="head-count"><b>{events.length}</b> olay</span>
+        </div>
+        <div className="head-acts">
+          <div className="seg" role="group" aria-label="Görünüm">
+            <button type="button" aria-pressed={viewMode === "akis"} onClick={() => set("v", "")}>Akış</button>
+            <button type="button" aria-pressed={viewMode === "ay"} onClick={() => set("v", "ay")}>Ay görünümü</button>
+          </div>
+          <button type="button" className="btn sm primary" onClick={exportIcs} disabled={!events.length}>Takvime aktar (.ics)</button>
+        </div>
+      </header>
       <div className="toolbar">
         <div className="chips">
           <button type="button" className="chipbtn" aria-pressed={!c} onClick={() => set("c", "")}>Tüm ülkeler</button>
@@ -153,13 +161,8 @@ export function CalendarPage() {
           <button type="button" className="chipbtn" aria-pressed={kind === "general"} onClick={() => set("kind", "general")}>Sınavlar</button>
           {shortlist.length > 0 && <button type="button" className="chipbtn" aria-pressed={kind === "todo"} onClick={() => set("kind", "todo")}>Yapılacaklar</button>}
         </div>
-        <div className="chips" role="group" aria-label="Görünüm">
-          <button type="button" className="chipbtn" aria-pressed={viewMode === "akis"} onClick={() => set("v", "")}>Akış</button>
-          <button type="button" className="chipbtn" aria-pressed={viewMode === "ay"} onClick={() => set("v", "ay")}>Ay görünümü</button>
-        </div>
         <label className="check"><input type="checkbox" checked={mine} onChange={e => set("sl", e.target.checked ? "1" : "")} /> Yalnızca kısa listemdeki okullar</label>
         <label className="check"><input type="checkbox" checked={past} onChange={e => set("past", e.target.checked ? "1" : "")} /> Geçmişi göster</label>
-        <button type="button" className="btn primary push" onClick={exportIcs} disabled={!events.length}>Takvime aktar (.ics)</button>
       </div>
       {viewMode === "ay" ? <MonthGrid events={events} hidePast={!past} /> : <Timeline events={events} hidePast={!past} />}
     </>

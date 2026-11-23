@@ -136,13 +136,16 @@ export function ChecklistPage() {
 
   return (
     <>
-      <div className="page-head">
-        <div className="eyebrow">Başvuru süreci</div>
-        <h1>Yapılacaklar</h1>
-        <p className="lede">
-          Sınavlardan vizeye kadar bütün adımlar, aşama aşama. Her ülkenin kendi bölümü var; ortak adımlar en üstte. Mavi kutulardaki bilgiler kısa listenden ve profilinden hesaplanır. İşaretlerin yalnızca bu tarayıcıda saklanır.
-        </p>
-      </div>
+      <header className="page-head-row">
+        <div className="head-title">
+          <h1>Yapılacaklar</h1>
+          <Bar {...all} />
+        </div>
+        <div className="head-acts">
+          <button type="button" className="btn sm" onClick={() => blocks.replace(allKeys)}>Hepsini aç</button>
+          <button type="button" className="btn sm" onClick={() => blocks.replace([])}>Hepsini kapat</button>
+        </div>
+      </header>
 
       <div className="toolbar todo-toolbar">
         <div className="chips" role="group" aria-label="Bölüm">
@@ -156,12 +159,7 @@ export function ChecklistPage() {
             );
           })}
         </div>
-        <label className="check"><input type="checkbox" checked={hideDone} onChange={e => set("gizle", e.target.checked ? "1" : null)} /> Tamamlananları gizle</label>
-        <span className="btnrow todo-fold">
-          <button type="button" className="btn sm" onClick={() => blocks.replace(allKeys)}>Hepsini aç</button>
-          <button type="button" className="btn sm" onClick={() => blocks.replace([])}>Hepsini kapat</button>
-        </span>
-        <span className="push"><Bar {...all} /></span>
+        <label className="check push"><input type="checkbox" checked={hideDone} onChange={e => set("gizle", e.target.checked ? "1" : null)} /> Tamamlananları gizle</label>
       </div>
 
       {(isProfileEmpty(profile) || !shortlist.length) && (
