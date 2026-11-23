@@ -152,7 +152,9 @@
           "url": "https://www.ozyegin.edu.tr/tr/enstituler/yapay-zeka/lisansustu-programlar/yapay-zeka-tezli-yuksek-lisans"
         }
       ],
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-16",
+      "ects": 120,
+      "durationSemesters": 4
     },
     {
       "id": "veri-bilimi",
@@ -210,7 +212,10 @@
       "toefl": 66,
       "yds": 55,
       "moiAccepted": true,
-      "note": "Fen Bilimleri Enstitüsü başvuru sayfası (16 Kasım 2026): bir yükseköğretim kurumunun İngilizce programından, kayıt tarihinden önceki iki yıl içinde mezun olanlar İngilizce şartından muaf. Yalnızca yüksek lisans için; doktora adayları sınav sonucu verir. TOEFL Türkiye'de devlet üniversitesi binasında alınmış olmalı, Home Edition kabul edilmiyor; TOEFL ve ÖzÜ sınavı 2 yıl, YDS/YÖKDİL 5 yıl geçerli. Gerekirse ÖzÜ İngilizce sınavına (TRACE) alınabilirsin."
+      "note": "Fen Bilimleri Enstitüsü başvuru sayfası (16 Kasım 2026): bir yükseköğretim kurumunun İngilizce programından, kayıt tarihinden önceki iki yıl içinde mezun olanlar İngilizce şartından muaf. Yalnızca yüksek lisans için; doktora adayları sınav sonucu verir. TOEFL Türkiye'de devlet üniversitesi binasında alınmış olmalı, Home Edition kabul edilmiyor; TOEFL ve ÖzÜ sınavı 2 yıl, YDS/YÖKDİL 5 yıl geçerli. Gerekirse ÖzÜ İngilizce sınavına (TRACE) alınabilirsin.",
+      "notAccepted": [
+        "ielts"
+      ]
     },
     "interview": "Sözlü görüşmede başarılı olmak gerekiyor. Gerekirse ÖzÜ İngilizce sınavına (TRACE) da alınabilirsin.",
     "ales": {
@@ -222,6 +227,7 @@
       "none": true,
       "scale": 4,
       "note": "FBE ek koşullar tablosunda bu programlar için mezuniyet notu alt sınırı yok (Mimarlık 2,3 istiyor)."
-    }
+    },
+    "portal": "Özyeğin Üniversitesi FBE çevrimiçi başvuru sistemi"
   }
 }

@@ -120,7 +120,9 @@
           "ielts": 6,
           "toefl": 90,
           "moiAccepted": false,
-          "note": "İngilizce B2 (§ 3 Abs. 9 ÜPO, RWTH dil şartları belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; MyBest ve IELTS General kabul edilmiyor. Dipnot 3 uyarınca İngilizce bitirme tezi veya seminer çalışması sınav kurulu incelemesiyle yeterli sayılabilir (genel MOI belgesi değil); dil belgesi kayıtta istenir."
+          "note": "İngilizce B2 (§ 3 Abs. 9 ÜPO, RWTH dil şartları belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; MyBest ve IELTS General kabul edilmiyor. Dipnot 3 uyarınca İngilizce bitirme tezi veya seminer çalışması sınav kurulu incelemesiyle yeterli sayılabilir (genel MOI belgesi değil); dil belgesi kayıtta istenir.",
+          "pte": 60,
+          "cambridge": "B2 First (en az B) / C1 / C2"
         },
         "otherLanguage": "Almanca C1 zorunlu: zorunlu dersler ve birçok uygulama alanı yalnızca Almanca.",
         "ects": {
@@ -202,7 +204,9 @@
           "ielts": 6,
           "toefl": 90,
           "moiAccepted": false,
-          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Data Science SSS'si genel MOI belgesini açıkça reddediyor (resmi belgedeki Dipnot 3 yalnızca İngilizce bitirme tezi/seminer çalışmasının sınav kurulunca incelenebileceğini yazar; dil belgesi kayıtta istenir)."
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Data Science SSS'si genel MOI belgesini açıkça reddediyor (resmi belgedeki Dipnot 3 yalnızca İngilizce bitirme tezi/seminer çalışmasının sınav kurulunca incelenebileceğini yazar; dil belgesi kayıtta istenir).",
+          "pte": 60,
+          "cambridge": "B2 First (en az B) / C1 / C2"
         },
         "ects": {
           "areas": [],
@@ -279,7 +283,9 @@
           "ielts": 6,
           "toefl": 90,
           "moiAccepted": false,
-          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir."
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir.",
+          "pte": 60,
+          "cambridge": "B2 First (en az B) / C1 / C2"
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor (zorunlu değil)."
@@ -360,7 +366,9 @@
           "ielts": 6,
           "toefl": 90,
           "moiAccepted": false,
-          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir."
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir.",
+          "pte": 60,
+          "cambridge": "B2 First (en az B) / C1 / C2"
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor."
@@ -438,7 +446,9 @@
           "ielts": 6,
           "toefl": 90,
           "moiAccepted": false,
-          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir."
+          "note": "B2 düzeyi (§ 3 Abs. 9 ÜPO, RWTH dil belgesi): TOEFL iBT ≥ 90 veya yeni ölçek ≥ 4,5, IELTS ≥ 6,0, Cambridge B2 First (en az B) / C1 / C2, PTE 60, UNIcert II; alt bölüm sınırı yok. MyBest ve IELTS General kabul edilmez. Dil belgesi tablosunda bu programda Dipnot 3 yok; yalnızca BK, İrlanda, Avustralya, Yeni Zelanda, Kanada veya ABD diploması muaf (Türkiye'den MOI kabul edilmez). Belge kayıtta istenir.",
+          "pte": 60,
+          "cambridge": "B2 First (en az B) / C1 / C2"
         },
         "gpa": {
           "note": "Lisans ortalamasının en az %65 olması şiddetle öneriliyor."

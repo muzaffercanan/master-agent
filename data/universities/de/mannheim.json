@@ -135,7 +135,8 @@
           "ielts": 6,
           "toefl": 72,
           "moiAccepted": true,
-          "note": "İngilizce belgesi gerekli; 15 Ağustos / 15 Ocak'a kadar verilebilir. Resmi dil şartları sayfası (30 Ekim 2026): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli. Sınav yolu: TOEFL iBT 72, IELTS 6.0, FCE C, CAE, CPE; GRE de (GMAT 500 karşılığı) İngilizce belgesi sayılıyor."
+          "note": "İngilizce belgesi gerekli; 15 Ağustos / 15 Ocak'a kadar verilebilir. Resmi dil şartları sayfası (30 Ekim 2026): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli. Sınav yolu: TOEFL iBT 72, IELTS 6.0, FCE C, CAE, CPE; GRE de (GMAT 500 karşılığı) İngilizce belgesi sayılıyor.",
+          "cambridge": "FCE C / CAE / CPE"
         }
       },
       "costs": {
@@ -249,7 +250,8 @@
           "ielts": 6,
           "toefl": 72,
           "moiAccepted": true,
-          "note": "İngilizce belgesi gerekli (≤ 5 yıllık); 15 Ağustos / 15 Ocak'a kadar verilebilir. Seçme Yönetmeliği (27 Mart 2025 değişikliği, § 4 Abs. 1 Nr. 2) ve dil şartları sayfası: derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli (MOI kabul); sınav yolunda IELTS Academic 6,0, TOEFL iBT 72 (MyBest hariç), FCE C+ / CAE / CPE veya GMAT ≥ 500 / GRE eşdeğeri."
+          "note": "İngilizce belgesi gerekli (≤ 5 yıllık); 15 Ağustos / 15 Ocak'a kadar verilebilir. Seçme Yönetmeliği (27 Mart 2025 değişikliği, § 4 Abs. 1 Nr. 2) ve dil şartları sayfası: derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli (MOI kabul); sınav yolunda IELTS Academic 6,0, TOEFL iBT 72 (MyBest hariç), FCE C+ / CAE / CPE veya GMAT ≥ 500 / GRE eşdeğeri.",
+          "cambridge": "FCE C+ / CAE / CPE"
         }
       },
       "costs": {
@@ -350,7 +352,8 @@
           "ielts": 6.5,
           "toefl": 90,
           "moiAccepted": true,
-          "note": "Resmi Seçme Yönetmeliği (§ 4 Abs. 1 Nr. 3) ve dil şartları sayfası (≤ 5 yıllık; 15 Ağustos'a kadar verilebilir): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli (MOI kabul); sınav yolunda IELTS Academic 6,5, TOEFL iBT 90 (Home Edition dahil, MyBest hariç), FCE C+ / CAE / CPE veya GMAT ≥ 600 / GRE eşdeğeri."
+          "note": "Resmi Seçme Yönetmeliği (§ 4 Abs. 1 Nr. 3) ve dil şartları sayfası (≤ 5 yıllık; 15 Ağustos'a kadar verilebilir): derslerin ve sınavların en az %50'si İngilizce olan bir lisans yeterli (MOI kabul); sınav yolunda IELTS Academic 6,5, TOEFL iBT 90 (Home Edition dahil, MyBest hariç), FCE C+ / CAE / CPE veya GMAT ≥ 600 / GRE eşdeğeri.",
+          "cambridge": "FCE C+ / CAE / CPE"
         },
         "documents": [
           "5.000–10.000 kelimelik İngilizce akademik deneme / makale (sosyal veri bilimi alanıyla ilgili konu)",

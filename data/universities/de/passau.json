@@ -106,7 +106,12 @@
           "ielts": 6,
           "moiAccepted": true,
           "note": "B2 (Passau resmi dil tablosu ve M.Sc. CS SSS): IELTS 6,0–6,5, TOEFL iBT 72–94 (yeni ölçek 4,0–4,5, TOEFL@home dahil), TOEFL ITP ≥ 543 (Silver), PTE Academic 59–75 (Home dahil), Cambridge FCE A–C; belge başvuruda 2 yıldan eski olmamalı (Duolingo ve DAAD kabul edilmez). Lisans %100 İngilizceyse ve bu durum transkript, diploma veya üniversite yazısıyla belgelenirse MOI kabul edilir.",
-          "toefl": 72
+          "toefl": 72,
+          "pte": 59,
+          "cambridge": "FCE A–C",
+          "notAccepted": [
+            "duolingo"
+          ]
         },
         "ects": {
           "areas": [

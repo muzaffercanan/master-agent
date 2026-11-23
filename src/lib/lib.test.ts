@@ -11,7 +11,7 @@ import { memberSign, uniAssistSummary } from "./apply";
 import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
-import { audienceApplies, buildFundedViews, nextDeadline, programHref, schoolHref, singleTermOnly } from "./programs";
+import { audienceApplies, buildFundedViews, dedupeLinks, nextDeadline, pickProgramSources, programHref, schoolHref, singleTermOnly } from "./programs";
 import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
@@ -21,7 +21,7 @@ import { applyFilters, DEFAULT_FILTERS, derive, isHidden, matchesSchoolTier, par
 import { filterUnverified, parseUnverified } from "./unverified";
 import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
 import { buildCalendar, datedEntries, entryCountdown, scholarshipEvents } from "./calendar";
-import { fold, locative, norm } from "./text";
+import { fold, locative, norm, splitNotePoints } from "./text";
 import { matchesQuery } from "./filters";
 import { parseDataset } from "../data/dataset";
 import { fmtMoney } from "./money";
@@ -1237,5 +1237,103 @@ describe("entrance exam rule", () => {
     const item = c.items.find(i => i.key === "ales");
     expect(item?.status).toBe("unknown");
     expect(item?.need).toBe("ALES veya GRE (eşik bilinmiyor)");
+  });
+});
+
+describe("splitNotePoints", () => {
+  it("keeps single sentences intact and splits multi-condition paragraphs", () => {
+    expect(splitNotePoints("")).toEqual([]);
+    expect(splitNotePoints("Baharda da alım var.")).toEqual(["Baharda da alım var."]);
+    expect(splitNotePoints("İlk koşul burada geçerlidir.\nİkinci koşul yeni satırda.")).toEqual([
+      "İlk koşul burada geçerlidir.",
+      "İkinci koşul yeni satırda.",
+    ]);
+  });
+
+  it("protects abbreviations, CEFR prefixes, dates, and parentheticals", () => {
+    expect(splitNotePoints("C1. IELTS en az 7.0 (her bölüm ≥ 6.0) ve M.Sc. gereklidir. Türkiye listede yok.")).toEqual([
+      "C1. IELTS en az 7.0 (her bölüm ≥ 6.0) ve M.Sc. gereklidir.",
+      "Türkiye listede yok.",
+    ]);
+    expect(splitNotePoints("T.C. vatandaşları için başvuru 15. Ekim tarihinde kapanır. Yeni yönetmelik § 5 Abs. 1 Nr. 2 uyarındadır.")).toEqual([
+      "T.C. vatandaşları için başvuru 15. Ekim tarihinde kapanır.",
+      "Yeni yönetmelik § 5 Abs. 1 Nr. 2 uyarındadır.",
+    ]);
+    expect(splitNotePoints("Uzmanlıklar: teorik bilgisayar, yazılım müh. ve güvenlik … Geç geliş (WS 2026/27): 31 Ekim son gündür.")).toEqual([
+      "Uzmanlıklar: teorik bilgisayar, yazılım müh. ve güvenlik …",
+      "Geç geliş (WS 2026/27): 31 Ekim son gündür.",
+    ]);
+  });
+
+  it("splits long semicolon rule chains while keeping colon enumerations and lowercase continuations intact", () => {
+    expect(
+      splitNotePoints(
+        "TOEFL 'Best Score' ve Home Edition kabul edilmiyor; ETS raporu istenmiyor, puan sisteme yazılıp sonuç belgesi yükleniyor; Türkiye'de sınav devlet üniversitesi binasında olmalı.",
+      ),
+    ).toEqual([
+      "TOEFL 'Best Score' ve Home Edition kabul edilmiyor",
+      "ETS raporu istenmiyor, puan sisteme yazılıp sonuç belgesi yükleniyor",
+      "Türkiye'de sınav devlet üniversitesi binasında olmalı.",
+    ]);
+    expect(
+      splitNotePoints(
+        "Padova İngilizce sertifika listesi (B2 eşikleri): IELTS Academic veya General 6,0; TOEFL iBT 86; Cambridge 173; PTE Academic 65; Duolingo 115.",
+      ),
+    ).toEqual([
+      "Padova İngilizce sertifika listesi (B2 eşikleri): IELTS Academic veya General 6,0; TOEFL iBT 86; Cambridge 173; PTE Academic 65; Duolingo 115.",
+    ]);
+    expect(
+      splitNotePoints(
+        "Verbal 143 = 16. yüzdelik, 142 = 14. yüzdelik dilimdir; yani en az 143 puan gerekir ve bu sınır yıldan yıla değişebilir.",
+      ),
+    ).toEqual([
+      "Verbal 143 = 16. yüzdelik, 142 = 14. yüzdelik dilimdir; yani en az 143 puan gerekir ve bu sınır yıldan yıla değişebilir.",
+    ]);
+  });
+});
+
+describe("checkRequirements areaIndex & pickProgramSources", () => {
+  it("attaches 0-based areaIndex to each ects check item", () => {
+    const r = checkRequirements(
+      {
+        ects: {
+          areas: [
+            { area: "Sistemler", min: 20, keys: ["systems"] },
+            { area: "Teori", min: 10, keys: ["theory"] },
+          ],
+        },
+      },
+      { ...EMPTY_PROFILE, ects: { systems: 24 } },
+    );
+    const ectsItems = r.items.filter(i => i.key === "ects");
+    expect(ectsItems).toHaveLength(2);
+    expect(ectsItems.map(i => i.areaIndex)).toEqual([0, 1]);
+  });
+
+  it("dedupes links and includes program.links in panel source buckets", () => {
+    const dupUrl = "https://example.edu/admission";
+    const view = {
+      key: "uni/cs",
+      program: {
+        sources: [{ label: "Kabul şartları", url: dupUrl }],
+        links: [
+          { label: "Kabul şartları (link)", url: dupUrl },
+          { label: "Son günler ve takvim", url: "https://example.edu/dates" },
+        ],
+      },
+      uni: {
+        sources: [{ label: "TU dönem katkı payı", url: "https://example.edu/fees" }],
+        links: [{ label: "FU Berlin – Gebühren", url: "https://example.edu/gebuehren" }],
+      },
+      requirements: {
+        uniAssist: { mode: "full", status: "kesin", source: "https://uni-assist.example/list" },
+      },
+    } as unknown as ProgramView;
+    expect(dedupeLinks([{ label: "A", url: dupUrl }, { label: "B", url: dupUrl }])).toHaveLength(1);
+    const picked = pickProgramSources(view);
+    expect(picked.req.map(s => s.url)).toEqual([dupUrl, "https://uni-assist.example/list"]);
+    expect(picked.date.map(s => s.url)).toEqual(["https://example.edu/dates"]);
+    expect(picked.cost.map(s => s.url)).toEqual(["https://example.edu/fees", "https://example.edu/gebuehren"]);
+    expect(picked.all.map(s => s.url)).toEqual([dupUrl, "https://example.edu/dates", "https://example.edu/gebuehren", "https://example.edu/fees"]);
   });
 });

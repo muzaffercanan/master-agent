@@ -61,7 +61,7 @@
         }
       ],
       "requirements": {
-        "english": { "ielts": 6.5, "toefl": 88, "moiAccepted": false, "note": "B2. JKU resmi İngilizce yeterlik sayfası: TOEFL iBT (Home Edition dahil) Ocak 2026'ya kadar 88 (her bölüm ≥ 22), Ocak 2026'dan sonra 4,5 (okuma, dinleme, yazma ≥ 4,5, konuşma ≥ 4); IELTS Academic 6,5 (her bölüm ≥ 6,5); PTE Academic 70 (her bölüm ≥ 70); Cambridge FCE Pass Grade B / CAE Pass Grade C. Belge başvuruda en fazla 2 yıllık olmalı. İngilizce okunmuş en az 4 dönem yalnızca AB/AEA, İsviçre, BK, ABD, Avustralya, YZ veya Kanada'daysa sayılıyor." },
+        "english": { "ielts": 6.5, "toefl": 88, "pte": 70, "cambridge": "FCE B / CAE C", "moiAccepted": false, "note": "B2. JKU resmi İngilizce yeterlik sayfası: TOEFL iBT (Home Edition dahil) Ocak 2026'ya kadar 88 (her bölüm ≥ 22), Ocak 2026'dan sonra 4,5 (okuma, dinleme, yazma ≥ 4,5, konuşma ≥ 4); IELTS Academic 6,5 (her bölüm ≥ 6,5); PTE Academic 70 (her bölüm ≥ 70); Cambridge FCE Pass Grade B / CAE Pass Grade C. Belge başvuruda en fazla 2 yıllık olmalı. İngilizce okunmuş en az 4 dönem yalnızca AB/AEA, İsviçre, BK, ABD, Avustralya, YZ veya Kanada'daysa sayılıyor." },
         "ects": {
           "areas": [],
           "note": "Lisans, JKU Informatik (veya listelenen JKU lisansları) ile içerik ve kapsamca denk sayılırsa yalnızca 6 ECTS makine öğrenmesi gerekir; seçmelilerle tamamlanır. Denk sayılmazsa ilgili yapay zekâ ön bilgisiyle kabul edilip yüksek lisans sırasında ek 40 ECTS alınır. Mülakat veya giriş sınavı program sayfasında geçmiyor."

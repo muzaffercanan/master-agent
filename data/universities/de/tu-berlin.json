@@ -115,7 +115,8 @@
           "ielts": 6.5,
           "toefl": 86,
           "moiAccepted": false,
-          "note": "CEFR B2. Kabul edilen belgeler Fakülte IV İngilizce yeterlik tablosunda (Eylül 2024 sürümü): TOEFL iBT ve Home Edition ≥ 86 / yeni ölçekte ≥ 4,5 (MyBest Scores kabul edilmez), IELTS Academic ve IELTS Academic Online ≥ 6,5, Cambridge FCE B / CAE C, UNIcert II. Merkezi Master dil sayfası TOEFL için uni-assist kodu 2727 (doğrudan kurum kodu 6528) belirtir. İngilizce lisans yalnızca İngilizce konuşulan bir ülkede okunduysa geçerli; Türkiye'deki İngilizce lisans sayılmıyor. Belge başvuru anında hazır olmalı."
+          "note": "CEFR B2. Kabul edilen belgeler Fakülte IV İngilizce yeterlik tablosunda (Eylül 2024 sürümü): TOEFL iBT ve Home Edition ≥ 86 / yeni ölçekte ≥ 4,5 (MyBest Scores kabul edilmez), IELTS Academic ve IELTS Academic Online ≥ 6,5, Cambridge FCE B / CAE C, UNIcert II. Merkezi Master dil sayfası TOEFL için uni-assist kodu 2727 (doğrudan kurum kodu 6528) belirtir. İngilizce lisans yalnızca İngilizce konuşulan bir ülkede okunduysa geçerli; Türkiye'deki İngilizce lisans sayılmıyor. Belge başvuru anında hazır olmalı.",
+          "cambridge": "FCE B / CAE C"
         },
         "ects": {
           "areas": [
@@ -234,7 +235,8 @@
           "ielts": 6.5,
           "toefl": 86,
           "moiAccepted": false,
-          "note": "CEFR B2. Kabul edilen belgeler Fakülte IV İngilizce yeterlik tablosunda (Eylül 2024 sürümü): TOEFL iBT ve Home Edition ≥ 86 / yeni ölçekte ≥ 4,5 (MyBest Scores kabul edilmez), IELTS Academic ve IELTS Academic Online ≥ 6,5, Cambridge FCE B / CAE C, UNIcert II. Merkezi Master dil sayfası TOEFL için uni-assist kodu 2727 (doğrudan kurum kodu 6528) belirtir. İngilizce lisans yalnızca İngilizce konuşulan bir ülkede okunduysa geçerli; Türkiye'deki İngilizce lisans sayılmıyor. Belge başvuru anında hazır olmalı."
+          "note": "CEFR B2. Kabul edilen belgeler Fakülte IV İngilizce yeterlik tablosunda (Eylül 2024 sürümü): TOEFL iBT ve Home Edition ≥ 86 / yeni ölçekte ≥ 4,5 (MyBest Scores kabul edilmez), IELTS Academic ve IELTS Academic Online ≥ 6,5, Cambridge FCE B / CAE C, UNIcert II. Merkezi Master dil sayfası TOEFL için uni-assist kodu 2727 (doğrudan kurum kodu 6528) belirtir. İngilizce lisans yalnızca İngilizce konuşulan bir ülkede okunduysa geçerli; Türkiye'deki İngilizce lisans sayılmıyor. Belge başvuru anında hazır olmalı.",
+          "cambridge": "FCE B / CAE C"
         },
         "ects": {
           "areas": [

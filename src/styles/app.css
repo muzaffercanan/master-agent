@@ -415,19 +415,36 @@ a.card:hover::after{color:var(--accent);transform:translateX(2px)}
 .kvgrid dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
 
 .reqlist{list-style:none;margin:0;padding:0;display:grid}
-.reqlist li{display:grid;grid-template-columns:minmax(92px,124px) minmax(0,1fr) auto;gap:4px 16px;align-items:start;font-size:.88rem;padding:9px 0;border-top:1px solid var(--line)}
-.reqlist.prof-detail-hl li{grid-template-columns:minmax(90px,140px) minmax(0,1fr)}
-.reqlist li:first-child{border-top:0;padding-top:0}
-.reqlist li:last-child{padding-bottom:0}
+.reqlist > li{display:grid;grid-template-columns:minmax(92px,124px) minmax(0,1fr) auto;gap:4px 16px;align-items:start;font-size:.88rem;padding:9px 0;border-top:1px solid var(--line)}
+.reqlist.prof-detail-hl > li{grid-template-columns:minmax(90px,140px) minmax(0,1fr)}
+.reqlist > li:first-child{border-top:0;padding-top:0}
+.reqlist > li:last-child{padding-bottom:0}
 .reqlist .rk{color:var(--muted);font-size:.82rem;padding-top:1px}
-.reqlist.datelist li{grid-template-columns:minmax(120px,168px) minmax(0,1fr) auto}
+.reqlist.datelist > li{grid-template-columns:minmax(120px,168px) minmax(0,1fr) auto}
 .reqlist.datelist .rk{font-size:.8rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
 .reqlist.datelist .deadline{text-align:right}
 .reqlist .flag{margin-right:2px}
 @media (max-width:560px){
-  .reqlist li,.reqlist.datelist li{grid-template-columns:minmax(0,1fr) auto}
+  .reqlist > li,.reqlist.datelist > li{grid-template-columns:minmax(0,1fr) auto}
   .reqlist .rk{grid-column:1 / -1}
+  .reqlist.req-rows .rk{grid-column:1}
+  .reqlist.req-rows > li > .req-val{grid-column:1 / -1;grid-row:2}
+  .reqlist.req-rows > li > span:last-child{grid-column:2;grid-row:1;justify-self:end}
 }
+.req-val{display:grid;gap:5px;min-width:0}
+.req-main{margin:0;color:var(--ink);line-height:1.45}
+.req-empty{color:var(--muted);font-size:.84rem}
+.req-note{margin:0;font-size:.83rem;color:var(--ink-2);line-height:1.5}
+.req-check-detail{margin:0;font-size:.79rem;color:var(--muted);line-height:1.4}
+.req-bullets{margin:0;padding-left:17px;display:grid;gap:4px;font-size:.83rem;color:var(--ink-2);line-height:1.48}
+.req-bullets li::marker{color:var(--muted)}
+.intake .req-bullets,.costlines .req-bullets{font-size:.82rem;color:var(--muted);margin-top:2px}
+.ects-list{list-style:none;margin:2px 0;padding:0;display:grid;border-top:1px dashed var(--line)}
+.ects-list > li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--line);font-size:.84rem}
+.ects-area{color:var(--ink);line-height:1.4}
+.ects-min{font-size:.8rem;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ects-meta{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.78rem;color:var(--muted)}
+.ects-meta .elig{font-size:.75rem}
 
 .intakes{display:grid;gap:10px}
 .intake{border:1px solid var(--line);border-radius:var(--r-s);padding:10px 13px 11px;display:grid;gap:8px;background:var(--paper)}
@@ -527,7 +544,7 @@ section.country-group{padding:0;border:0;display:grid;grid-template-columns:minm
   .dside .dbar{width:72px}
 }
 
-.cockpit .stack:last-child .reqlist.datelist li{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+.cockpit .stack:last-child .reqlist.datelist > li{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
 .cockpit .stack:last-child .reqlist.datelist .rk{grid-column:1 / -1;font-size:.75rem;color:var(--muted);padding-top:0}
 /* ---------- scholarships ---------- */
 .fund-toolbar input[type=search]{flex:1 1 240px;max-width:360px}

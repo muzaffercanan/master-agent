@@ -9,8 +9,8 @@ import { buildCalendar } from "../lib/calendar";
 import { buildIcs, downloadText } from "../lib/ics";
 import { UA_LABEL } from "../lib/apply";
 import { fmtAmount } from "../lib/money";
-import { nextDeadline, programHref } from "../lib/programs";
-import { CostBox, IntakeList, RequirementList, ScholarshipList } from "../components/details";
+import { nextDeadline, pickProgramSources, programHref } from "../lib/programs";
+import { CostBox, IntakeList, NoteText, RequirementList, ScholarshipList } from "../components/details";
 import { Countdown, EligBadge, ExtLinks, Flag, StaleBadge } from "../components/bits";
 import { ProgramActions } from "../components/ProgramActions";
 import { NotFound } from "./NotFound";
@@ -36,11 +36,9 @@ export function ProgramPage() {
       `${v.uni.id}-${p.id}.ics`,
       buildIcs(events.map(e => ({ uid: e.uid, start: e.s, end: e.e, title: `${e.k === "tahmin" ? "[tahmin] " : ""}${e.t}`, description: e.d, url: typeof window !== "undefined" ? window.location.href : undefined, alarmDays: [14, 3] }))),
     );
-  const allSources = [...p.sources, ...v.uni.sources, ...(v.requirements.uniAssist?.source ? [{ label: "uni-assist üye listesi", url: v.requirements.uniAssist.source }] : [])];
-  const pickSources = (re: RegExp) => allSources.filter(s => re.test(`${s.label} ${s.url}`));
-  const reqSources = pickSources(/kabul|şart|dil|english|admission|requirement|uni-assist|başvuru|application|fpso|ordnung/i);
-  const dateSources = pickSources(/tarih|son gün|takvim|deadline|date|çağrı|call|enrol|başvuru/i);
-  const costSources = pickSources(/ücret|harç|burs|tuition|fee|beitrag|cost|scholarship|funding/i);
+  const { req: reqSources, date: dateSources, cost: costSources, all: allLinks } = pickProgramSources(v);
+  const { documents = [], ...reqWithoutDocs } = v.requirements;
+  const docsUnverified = p.unverified.some(u => /documents|belge/i.test(u));
   const profs = (profsByUni.get(v.uni.id) ?? []).filter(pv => pv.linkedPrograms.some(lp => lp.id === v.program.id));
 
   return (
@@ -116,10 +114,21 @@ export function ProgramPage() {
               <h3>Başvuru şartları</h3>
               <EligBadge s={check.overall} unchecked={check.unchecked} />
             </div>
-            <RequirementList req={v.requirements} check={check} unverified={p.unverified} />
+            <RequirementList req={reqWithoutDocs} check={check} unverified={p.unverified} country={v.country.code} fixed hideDocuments />
             {check.unchecked.length > 0 && <p className="hint">Profilinle karşılaştırılamayan şartlar (kayıtta yalnızca metin olarak var): {check.unchecked.join(", ")}. Bunlara kendin bak.</p>}
             {isProfileEmpty(profile) && <p className="hint">Uygunluk için <Link to="/profil">profilini</Link> doldur.</p>}
             {reqSources.length > 0 && <div className="panel-foot">Kaynak: {reqSources.map((s, i) => <span key={s.url}>{i > 0 && " · "}<a href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a></span>)}</div>}
+          </div>
+          <div className="panel">
+            <div className="panel-head">
+              <h3>İstenen belgeler</h3>
+              {docsUnverified && <span className="pill tahmin" title="Resmi kaynaktan henüz doğrulanmadı">doğrulanmadı</span>}
+            </div>
+            {documents.length > 0 ? (
+              <ul className="steps">{documents.map((d, i) => <li key={i}>{d}</li>)}</ul>
+            ) : (
+              <p className="muted small">Belge listesi henüz kayıtlı değil.</p>
+            )}
           </div>
           <div className="panel">
             <h3>Dönemler ve tarihler</h3>
@@ -131,7 +140,7 @@ export function ProgramPage() {
             <div className="panel">
               <h3>Notlar</h3>
               {p.quota && <p><b>Kontenjan:</b> {p.quota}</p>}
-              {p.notes && <p>{p.notes}</p>}
+              <NoteText text={p.notes} className="req-main" />
             </div>
           )}
         </div>
@@ -169,7 +178,7 @@ export function ProgramPage() {
           <LinkedNotes link={v.key} />
           <div className="panel">
             <h3>Bağlantılar</h3>
-            <ExtLinks links={[...p.links, ...p.sources, ...v.uni.links]} />
+            <ExtLinks links={allLinks} />
             <p className="hint">Son doğrulama: {fmt(p.verifiedAt ?? v.uni.verifiedAt)}{p.verifiedAt ? " (bu program)" : " (okul kaydı)"}</p>
           </div>
         </div>

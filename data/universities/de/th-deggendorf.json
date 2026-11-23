@@ -95,7 +95,8 @@
           "ielts": 5.5,
           "toefl": 72,
           "moiAccepted": false,
-          "note": "B2 (resmi dil tablosu, 04.11.2026): TOEFL iBT 72–94 (yalnızca Test Date Score; Home Edition, ITP, PBT, CBT ve MyBest kabul edilmiyor), IELTS Academic veya General her bölümde 5,5–6,5 (kâğıt veya doğrulanmış bilgisayarlı; Indicator yok), PTE Academic 59–75, telc B2, TOEIC Dinleme 400–485 / Okuma 385–450. Sertifika en fazla 2 yıllık olabilir; resmi başvuru sayfası MOI belgesini kabul etmiyor."
+          "note": "B2 (resmi dil tablosu, 04.11.2026): TOEFL iBT 72–94 (yalnızca Test Date Score; Home Edition, ITP, PBT, CBT ve MyBest kabul edilmiyor), IELTS Academic veya General her bölümde 5,5–6,5 (kâğıt veya doğrulanmış bilgisayarlı; Indicator yok), PTE Academic 59–75, telc B2, TOEIC Dinleme 400–485 / Okuma 385–450. Sertifika en fazla 2 yıllık olabilir; resmi başvuru sayfası MOI belgesini kabul etmiyor.",
+          "pte": 59
         },
         "interview": "Uygun bulunanlar e-postayla ücretli kabul sınavına çağrılır (yaz dönemi için Kasım'da, yedek tarih yok): matematik 25, yazılım geliştirme 25, yapay zekâ 20, veri bilimi 20 puan.",
         "note": "YZ, veri bilimi, bilgisayar bilimi veya yakın alanda lisans."
