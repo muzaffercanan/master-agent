@@ -140,8 +140,12 @@ export function CountryPage() {
           )}
         </div>
       </div>
-      {c.code === "tr" && <TurkeyGuide />}
-      {c.code === "de" && <GermanyGuide />}
+      {(c.code === "tr" || c.code === "de") && (
+        <div className="guide-prose">
+          {c.code === "tr" && <TurkeyGuide />}
+          {c.code === "de" && <GermanyGuide />}
+        </div>
+      )}
     </>
   );
 }

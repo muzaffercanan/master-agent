@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
+import type { Profile } from "../lib/eligibility";
 import type { Derived } from "../lib/filters";
 import { alesLabel } from "../lib/filters";
 import { fmt } from "../lib/dates";
 import { fmtAmount, fmtMoney } from "../lib/money";
 import { LANG_LABEL, LEVEL_LABEL } from "../lib/text";
-import { programHref, schoolHref } from "../lib/programs";
+import { programHref, schoolHref, type ProgramView } from "../lib/programs";
 import { PROGRAM_SCHOL_LABEL } from "../lib/scholarships";
 import { MAX_COMPARE, useStore } from "../state/store";
 import { Countdown, DeadlineBar, EligBadge, Flag, StarButton, TermTags, WorldRank } from "./bits";
@@ -17,21 +18,18 @@ export function costText(d: Derived): string {
 }
 
 /** Under the self-funded fee of a joint master: what the scholarship pays, or that the next intake has none. */
-function emFundingNote(d: Derived): string {
+export function emFundingNote(d: Derived): string {
   const s = d.view.funded?.program.scholarships;
   const st = d.view.scholarships[0]?.amount;
   if (s === "yes") return `bursuz ücret · bursla ücretsiz${st ? ` + ${fmtMoney(st)}` : ""}`;
   return s === "no" ? "bursuz ücret · 2027'de burs yok" : "bursuz ücret · 2027 bursu belirsiz";
 }
 
-export function ProgramRow({ d }: { d: Derived }) {
-  const { shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack, profile } = useStore();
-  const { view: v, next, check } = d;
-  const sl = shortlist.includes(v.key);
-  const inCmp = compare.includes(v.key);
+/** Short requirement summary list shared by both table and card program rows. */
+export function reqSummary(v: ProgramView, profile: Profile): string[] {
   const ales = alesLabel(v, profile.gpaScale === 4 ? profile.gpa : undefined);
   const r = v.requirements;
-  const reqBits = [
+  return [
     ales,
     r.gpa?.min != null ? `GNO ${r.gpa.min}` : null,
     r.gpa?.deMax != null ? `Not ≤ ${r.gpa.deMax}` : null,
@@ -40,7 +38,15 @@ export function ProgramRow({ d }: { d: Derived }) {
     r.english?.yds != null ? `YDS ${r.english.yds}` : null,
     r.gre?.policy === "required" ? "GRE zorunlu" : null,
     r.advisorLetter === "required" ? "Danışman mektubu" : null,
-  ].filter(Boolean);
+  ].filter((x): x is string => Boolean(x));
+}
+
+export function ProgramRow({ d }: { d: Derived }) {
+  const { shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack, profile } = useStore();
+  const { view: v, next, check } = d;
+  const sl = shortlist.includes(v.key);
+  const inCmp = compare.includes(v.key);
+  const reqBits = reqSummary(v, profile);
 
   return (
     <article className={`prow${sl ? " sl" : ""}`}>
