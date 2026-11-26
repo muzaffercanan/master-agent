@@ -3,7 +3,7 @@
 // everything else to notes/kullanici.json (the copy changed last wins).
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { EMPTY_PROFILE, type Profile } from "../lib/eligibility";
-import { mergeNotes, newNote, notesDiffer, type Note } from "../lib/notes";
+import { mergeNotes, newNote, nextIsoAfter, notesDiffer, restoreDeletedNote, softDeleteNote, type Note } from "../lib/notes";
 import { hasUserData, isNewer, MAX_COMPARE, mergeUser, parseBackup, pickUser, TRACK_STATUSES, type TrackEntry, type TrackStatus, type UserData } from "../lib/userdata";
 import { iso, today } from "../lib/dates";
 import type { QaEdit, QaEdits } from "../lib/qaedit";
@@ -33,6 +33,8 @@ export interface NotesSync {
   at?: string;
   /** filename moved aside as .bozuk when the disk JSON was unreadable */
   corrupt?: string;
+  /** true when localStorage.setItem threw (quota exceeded or blocked storage) */
+  storageError?: boolean;
 }
 
 const KEY = "mla_v2_user";
@@ -42,6 +44,7 @@ const USER_URL = "./__user";
 const nowIso = () => new Date().toISOString();
 const uid = () => (typeof crypto !== "undefined" && "randomUUID" in crypto ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`);
 const JSON_HEAD = { "Content-Type": "application/json" };
+const utf8Bytes = (s: string) => new TextEncoder().encode(s).length;
 
 /** Older saves lack newer fields; fill them in instead of dropping the save. */
 function normalize(s: Partial<UserState>): UserState {
@@ -82,6 +85,8 @@ interface Store extends UserState {
   addNote: (link?: string) => string;
   updateNote: (id: string, patch: Partial<Pick<Note, "title" | "body" | "link" | "pinned">>) => void;
   deleteNote: (id: string) => void;
+  restoreNote: (id: string) => void;
+  flushNotes: () => Promise<boolean>;
   exportJson: () => string;
   importJson: (text: string) => void;
 }
@@ -90,13 +95,15 @@ const Ctx = createContext<Store | null>(null);
 
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<UserState>(load);
+  const [storageError, setStorageError] = useState(false);
   const stateRef = useRef(state);
   stateRef.current = state;
   useEffect(() => {
     try {
       localStorage.setItem(KEY, JSON.stringify(state));
+      setStorageError(false);
     } catch {
-      /* storage unavailable: keep in memory */
+      setStorageError(true);
     }
   }, [state]);
 
@@ -128,18 +135,20 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const loaded = useRef(false);
   const lastSent = useRef("");
 
-  const pushNotes = useCallback(async (notes: Note[], keepalive = false) => {
+  const pushNotes = useCallback(async (notes: Note[], keepalive = false, force = false): Promise<boolean> => {
     const json = JSON.stringify({ notes });
-    if (json === lastSent.current) return;
+    if (!force && json === lastSent.current) return true;
     try {
-      const r = await fetch(NOTES_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive });
+      const r = await fetch(NOTES_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive: keepalive && utf8Bytes(json) < 60_000 });
       if (!r.ok) throw new Error(String(r.status));
       lastSent.current = json;
       const d = (await r.json()) as { notes: Note[]; corrupt?: string };
       setState(s => (notesDiffer(s.notes, d.notes) ? { ...s, notes: mergeNotes(s.notes, d.notes) } : s));
-      setNotesSync(x => ({ state: "disk", at: nowIso(), corrupt: d.corrupt ?? x.corrupt }));
+      setNotesSync({ state: "disk", at: nowIso(), corrupt: d.corrupt });
+      return true;
     } catch {
-      setNotesSync(x => ({ state: x.state === "disk" ? "error" : "local", at: x.at, corrupt: x.corrupt }));
+      setNotesSync(x => ({ state: x.state === "disk" || x.state === "error" ? "error" : "local", at: x.at, corrupt: x.corrupt }));
+      return false;
     }
   }, []);
 
@@ -155,7 +164,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     const json = JSON.stringify({ state: data });
     if (json === userSent.current) return;
     try {
-      const r = await fetch(USER_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive });
+      const r = await fetch(USER_URL, { method: "PUT", headers: JSON_HEAD, body: json, keepalive: keepalive && utf8Bytes(json) < 60_000 });
       if (!r.ok) throw new Error(String(r.status));
       userSent.current = json;
       const d = (await r.json()) as { state: UserData | null; corrupt?: string };
@@ -205,11 +214,17 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         .catch(() => alive && setUserSync(x => (x.state === "disk" ? { ...x, state: "error" } : { state: "local", corrupt: x.corrupt })));
     };
     pull();
-    const onShow = () => document.visibilityState === "visible" && pull();
-    document.addEventListener("visibilitychange", onShow);
+    const onVis = () => {
+      if (document.visibilityState === "visible") pull();
+      else if (document.visibilityState === "hidden") {
+        if (loaded.current) void pushNotes(stateRef.current.notes, true);
+        if (userLoaded.current) void pushUser(stateRef.current, true);
+      }
+    };
+    document.addEventListener("visibilitychange", onVis);
     return () => {
       alive = false;
-      document.removeEventListener("visibilitychange", onShow);
+      document.removeEventListener("visibilitychange", onVis);
     };
   }, [pushNotes, pushUser, mut]);
 
@@ -218,6 +233,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     const t = setTimeout(() => void pushNotes(state.notes), 600);
     return () => clearTimeout(t);
   }, [state.notes, pushNotes]);
+
+  useEffect(() => {
+    if (notesSync.state !== "error") return;
+    const t = setInterval(() => {
+      if (loaded.current) void pushNotes(stateRef.current.notes, false, true);
+    }, 5000);
+    return () => clearInterval(t);
+  }, [notesSync.state, pushNotes]);
 
   useEffect(() => {
     if (!userLoaded.current) return;
@@ -246,6 +269,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     },
     [mut],
   );
+
+  const notesSyncWithStorage = useMemo<NotesSync>(
+    () => (storageError ? { ...notesSync, storageError: true } : notesSync),
+    [notesSync, storageError],
+  );
+  const flushNotes = useCallback(() => pushNotes(stateRef.current.notes, false, true), [pushNotes]);
 
   const store = useMemo<Store>(
     () => ({
@@ -279,15 +308,17 @@ export function StoreProvider({ children }: { children: ReactNode }) {
           return { ...s, qa: { ...s.qa, [id]: { ...rest, updated: nowIso() } } };
         }),
       resetQa: id => mut(s => ({ ...s, qa: { ...s.qa, [id]: { updated: nowIso() } } })),
-      notesSync,
+      notesSync: notesSyncWithStorage,
       userSync,
       addNote: link => {
         const n = newNote(uid(), nowIso(), link);
         setState(s => ({ ...s, notes: [...s.notes, n] }));
         return n.id;
       },
-      updateNote: (id, patch) => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? { ...n, ...patch, updated: nowIso() } : n)) })),
-      deleteNote: id => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? { ...n, title: "", body: "", deleted: true, updated: nowIso() } : n)) })),
+      updateNote: (id, patch) => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? { ...n, ...patch, updated: nextIsoAfter(n.updated, nowIso()) } : n)) })),
+      deleteNote: id => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? softDeleteNote(n, nowIso()) : n)) })),
+      restoreNote: id => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? restoreDeletedNote(n, nowIso()) : n)) })),
+      flushNotes,
       exportJson: () => JSON.stringify({ version: 2, ...state }, null, 2),
       importJson: text => {
         const b = parseBackup(text); // throws a readable message when the file is not a backup
@@ -296,7 +327,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         mut(prev => ({ ...normalize(mergeUser(pickUser(prev), b) as Partial<UserState>), notes: mergeNotes(prev.notes, b.notes as Note[]) }));
       },
     }),
-    [state, setTrack, notesSync, userSync, mut],
+    [state, setTrack, notesSyncWithStorage, userSync, flushNotes, mut],
   );
   return <Ctx.Provider value={store}>{children}</Ctx.Provider>;
 }

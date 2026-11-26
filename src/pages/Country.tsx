@@ -12,6 +12,7 @@ import { NotFound } from "./NotFound";
 import { fmtMoney } from "../lib/money";
 import { hostsOf } from "../lib/scholarships";
 import { locative } from "../lib/text";
+import { LinkedNotes } from "./Notes";
 
 /** scholarships open to Turkish citizens that can be used for study in the country */
 const fundingsIn = (code: string) => data.fundings.filter(f => f.turkish !== "no" && hostsOf(f).includes(code)).length;
@@ -135,6 +136,7 @@ export function CountryPage() {
               <Link className="small" to="/burslar/bloke-hesap">Kabul edilen kanıtlar ve yerine geçen burslar →</Link>
             </div>
           )}
+          <LinkedNotes link={`ulke:${c.code}`} />
           {c.sources.length > 0 && (
             <div className="panel">
               <h3>Kaynaklar</h3>

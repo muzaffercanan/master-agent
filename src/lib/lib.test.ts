@@ -8,7 +8,8 @@ import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { applyQaEdits, cleanQaEdits, deletedQa, isQaEdited, mergeQaEdits, parseSourceLines, qaEditFromDraft, sourceLines, type QaEditable } from "./qaedit";
 import { memberSign, uniAssistSummary } from "./apply";
-import { mergeNotes, noteTitle, notesDiffer, notesMarkdown, visibleNotes, type Note } from "./notes";
+import { deletedNotes, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, restoreDeletedNote, softDeleteNote, visibleNotes, type Note } from "./notes";
+import { noteLink } from "../pages/Notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
 import { audienceApplies, buildFundedViews, dedupeLinks, nextDeadline, pickProgramSources, programHref, schoolHref, singleTermOnly } from "./programs";
@@ -597,6 +598,89 @@ describe("notes", () => {
     expect(noteTitle(n("a", "t", { title: "", body: "" }))).toBe("Başlıksız not");
     expect(notesMarkdown([n("a", "2026-10-28T10:00:00Z", { body: "x" }), n("b", "t", { deleted: true })])).toContain("## a");
   });
+  it("preserves content on soft delete, filters legacy empty tombstones, and restores cleanly", () => {
+    const orig: Note = { id: "n1", title: "Tübingen", body: "Not metni", link: "tuebingen/ml", pinned: true, created: "2026-10-30T10:00:00.000Z", updated: "2026-10-30T10:00:00.000Z" };
+    const del = softDeleteNote(orig, "2026-11-26T10:00:00.000Z");
+    expect(del.deleted).toBe(true);
+    expect(del.title).toBe("Tübingen");
+    expect(del.body).toBe("Not metni");
+    expect(del.link).toBe("tuebingen/ml");
+    expect(del.pinned).toBe(true);
+
+    const legacyEmpty: Note = { id: "old", title: "", body: "", link: "okul:ozu", pinned: true, created: "2026-10-28T00:00:00.000Z", updated: "2026-10-28T00:00:00.000Z", deleted: true };
+    expect(deletedNotes([del, legacyEmpty]).map(x => x.id)).toEqual(["n1"]);
+
+    const restored = restoreDeletedNote(del, "2026-11-26T10:05:00.000Z");
+    expect(restored.deleted).toBeUndefined();
+    expect(restored.title).toBe("Tübingen");
+    expect(restored.body).toBe("Not metni");
+    expect(notesDiffer([del], [restored])).toBe(true);
+    expect(mergeNotes([del], [restored])[0].deleted).toBeUndefined();
+
+    const sameMs = "2026-11-26T18:00:00.123Z";
+    const baseNote: Note = { id: "same", title: "Aynı ms", body: "İçerik", created: sameMs, updated: sameMs };
+    const delSame = softDeleteNote(baseNote, sameMs);
+    const resSame = restoreDeletedNote(delSame, sameMs);
+    expect(delSame.updated > baseNote.updated).toBe(true);
+    expect(resSame.updated > delSame.updated).toBe(true);
+    expect(resSame.deleted).toBeUndefined();
+    expect(mergeNotes([delSame], [resSame])[0].deleted).toBeUndefined();
+    expect(mergeNotes([resSame], [delSame])[0].deleted).toBeUndefined();
+    expect(nextIsoAfter("not-an-iso", "not-an-iso")).toBe("not-an-iso");
+  });
+  it("filters, sorts, and searches notes including link labels", () => {
+    const list: Note[] = [
+      { id: "a", title: "Zeta", body: "Mektup", link: "tuebingen/ml", created: "2026-10-01T10:00:00Z", updated: "2026-10-10T10:00:00Z" },
+      { id: "b", title: "Alfa", body: "Genel", pinned: true, created: "2026-10-05T10:00:00Z", updated: "2026-10-05T10:00:00Z" },
+      { id: "c", title: "Beta", body: "Ülke notu", link: "ulke:de", created: "2026-10-09T10:00:00Z", updated: "2026-10-09T10:00:00Z" },
+    ];
+    expect(visibleNotes(list, "", norm, { filter: "pinned" }).map(x => x.id)).toEqual(["b"]);
+    expect(visibleNotes(list, "", norm, { filter: "linked" }).map(x => x.id)).toEqual(["a", "c"]);
+    expect(visibleNotes(list, "", norm, { filter: "unlinked" }).map(x => x.id)).toEqual(["b"]);
+    expect(visibleNotes(list, "", norm, { sort: "title" }).map(x => x.id)).toEqual(["b", "c", "a"]);
+    expect(visibleNotes(list, "", norm, { sort: "created" }).map(x => x.id)).toEqual(["b", "c", "a"]);
+    expect(visibleNotes(list, "almanya", norm, { linkLabel: l => (l === "ulke:de" ? "Almanya" : l) }).map(x => x.id)).toEqual(["c"]);
+  });
+  it("strips markdown markers in snippets, computes stats, and parses preview blocks safely", () => {
+    expect(noteSnippet("*her bir mektup\n## Başlık\n- madde")).toBe("her bir mektup Başlık madde");
+    expect(noteStats({ body: "iki kelime\nüçüncü" })).toEqual({ words: 3, chars: 17 });
+    const blocks = parseNoteBlocks("# Başlık\n\n* madde 1\n- madde 2\n\n*italic* satır\n\n1.istanbulda\n2. almanyada\n\n2.0 ortalama https://example.com/a?x=1.");
+    expect(blocks).toEqual([
+      { kind: "heading", level: 1, text: "Başlık" },
+      { kind: "ul", items: ["madde 1", "madde 2"] },
+      { kind: "p", text: "*italic* satır" },
+      { kind: "ol", items: ["istanbulda", "almanyada"] },
+      { kind: "p", text: "2.0 ortalama https://example.com/a?x=1." },
+    ]);
+    expect(parseNoteInline("Bakınız https://example.com/a?x=1. ve `kod`")).toEqual([
+      { kind: "text", text: "Bakınız " },
+      { kind: "url", url: "https://example.com/a?x=1", label: "https://example.com/a?x=1" },
+      { kind: "text", text: ". ve " },
+      { kind: "code", text: "kod" },
+    ]);
+  });
+  it("resolves funded scheme subprograms including konrad-zuse-ai links", () => {
+    expect(noteLink("konrad-zuse-ai/eliza")).toEqual({ label: "Konrad Zuse · ELIZA", to: "/burs/konrad-zuse-ai/eliza" });
+    expect(noteLink("konrad-zuse-ai/relai")).toEqual({ label: "Konrad Zuse · relAI", to: "/burs/konrad-zuse-ai/relai" });
+    expect(noteLink("konrad-zuse-ai/secai")).toEqual({ label: "Konrad Zuse · SECAI", to: "/burs/konrad-zuse-ai/secai" });
+    expect(noteLink("erasmus-mundus/ediss")).toEqual({ label: "Erasmus Mundus · EDISS", to: "/burs/erasmus-mundus/ediss" });
+  });
+  it("keeps full compatibility with version-1 notlar.json fixtures including tombstones", () => {
+    const v1Fixture = {
+      version: 1,
+      saved: "2026-11-26T17:25:59.519Z",
+      notes: [
+        { id: "live1", title: "Sorularım", body: "1.istanbulda", created: "2026-10-28T00:57:06.320Z", updated: "2026-11-13T13:30:22.700Z" },
+        { id: "live2", title: "Tübingen", body: "2.0", link: "tuebingen/machine-learning", created: "2026-10-30T22:45:50.691Z", updated: "2026-10-30T22:47:09.906Z" },
+        { id: "tomb1", title: "", body: "", created: "2026-10-28T01:00:00.000Z", updated: "2026-10-28T01:00:00.000Z", deleted: true },
+        { id: "tomb2", title: "", body: "", link: "okul:ozu", created: "2026-10-28T02:00:00.000Z", updated: "2026-10-28T02:00:00.000Z", deleted: true },
+      ],
+    };
+    expect(visibleNotes(v1Fixture.notes, "", norm).map(x => x.id)).toEqual(["live1", "live2"]);
+    expect(deletedNotes(v1Fixture.notes)).toEqual([]);
+    const parsed = parseBackup(JSON.stringify({ profile: EMPTY_PROFILE, notes: v1Fixture.notes }));
+    expect(parsed.notes).toHaveLength(4);
+  });
 });
 
 describe("uni-assist summary", () => {
@@ -1001,6 +1085,55 @@ describe("notesPlugin disk sync, corrupt recovery and origin guards", () => {
       expect(putRes.code).toBe(200);
       expect((putRes.json.notes as Note[]).map(x => x.id)).toEqual(["n1"]);
       expect(String(putRes.json.corrupt ?? "")).toMatch(/^notlar\.json\.bozuk/);
+
+      const afterHeal = await call("/__notes", "GET");
+      expect(afterHeal.code).toBe(200);
+      expect(afterHeal.json.corrupt).toBeUndefined();
+      expect(fs.readFileSync(path.join(dir, "notlar.md"), "utf8")).toContain("## Deneme");
+      expect(fs.readdirSync(dir).some(f => f.endsWith(".tmp"))).toBe(false);
+    } finally {
+      cleanup();
+    }
+  });
+
+  it("quarantines malformed notlar.json structures where notes is not an array", async () => {
+    const { dir, call, cleanup } = mountTemp();
+    try {
+      fs.writeFileSync(path.join(dir, "notlar.json"), JSON.stringify({ notes: "bad" }), "utf8");
+      const getRes = await call("/__notes", "GET");
+      expect(getRes.code).toBe(200);
+      expect(getRes.json.notes).toEqual([]);
+      expect(String(getRes.json.corrupt ?? "")).toMatch(/^notlar\.json\.bozuk/);
+      expect(fs.readdirSync(dir).some(f => f.startsWith("notlar.json.bozuk"))).toBe(true);
+    } finally {
+      cleanup();
+    }
+  });
+
+  it("handles note entries missing title/body without HTTP 500 and quarantines non-note entries", async () => {
+    const { dir, call, cleanup } = mountTemp();
+    try {
+      fs.writeFileSync(
+        path.join(dir, "notlar.json"),
+        JSON.stringify({ version: 1, notes: [{ id: "bad-shape", updated: "2026-11-26T10:00:00.000Z" }] }),
+        "utf8",
+      );
+      const putRes = await call("/__notes", "PUT", {
+        notes: [{ id: "from-put", updated: "2026-11-26T10:05:00.000Z" }],
+      });
+      expect(putRes.code).toBe(200);
+      expect((putRes.json.notes as Note[]).map(x => x.id).sort()).toEqual(["bad-shape", "from-put"]);
+      expect(fs.readFileSync(path.join(dir, "notlar.md"), "utf8")).toContain("## Başlıksız not");
+
+      fs.writeFileSync(
+        path.join(dir, "notlar.json"),
+        JSON.stringify({ version: 1, notes: [null, { foo: "bar" }, { id: "ok", title: "Ok", body: "Metin", created: "2026-11-26T10:00:00.000Z", updated: "2026-11-26T10:00:00.000Z" }] }),
+        "utf8",
+      );
+      const getRes = await call("/__notes", "GET");
+      expect(getRes.code).toBe(200);
+      expect((getRes.json.notes as Note[]).map(x => x.id)).toEqual(["ok"]);
+      expect(String(getRes.json.corrupt ?? "")).toMatch(/^notlar\.json\.bozuk/);
     } finally {
       cleanup();
     }
