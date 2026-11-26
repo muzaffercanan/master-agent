@@ -8,7 +8,7 @@ import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { applyQaEdits, cleanQaEdits, deletedQa, isQaEdited, mergeQaEdits, parseSourceLines, qaEditFromDraft, sourceLines, type QaEditable } from "./qaedit";
 import { memberSign, uniAssistSummary } from "./apply";
-import { deletedNotes, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, restoreDeletedNote, softDeleteNote, visibleNotes, type Note } from "./notes";
+import { deletedNotes, filterLinkGroups, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, restoreDeletedNote, softDeleteNote, visibleNotes, type LinkGroup, type Note } from "./notes";
 import { noteLink } from "../pages/Notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
@@ -1468,5 +1468,39 @@ describe("checkRequirements areaIndex & pickProgramSources", () => {
     expect(picked.date.map(s => s.url)).toEqual(["https://example.edu/dates"]);
     expect(picked.cost.map(s => s.url)).toEqual(["https://example.edu/fees", "https://example.edu/gebuehren"]);
     expect(picked.all.map(s => s.url)).toEqual([dupUrl, "https://example.edu/dates", "https://example.edu/gebuehren", "https://example.edu/fees"]);
+  });
+});
+
+describe("filterLinkGroups", () => {
+  const sample: LinkGroup[] = [
+    {
+      id: "ulkeler",
+      label: "Ülkeler",
+      items: [
+        { value: "ulke:tr", label: "Türkiye", keywords: "tr ülke" },
+        { value: "ulke:de", label: "Almanya", keywords: "de ülke" },
+      ],
+    },
+    {
+      id: "uni:lmu",
+      label: "LMU",
+      items: [
+        { value: "okul:lmu", label: "LMU", tag: "Okulun geneli", keywords: "Ludwig-Maximilians-Universität München okul" },
+        { value: "lmu/ds", label: "Data Science", keywords: "Ludwig-Maximilians-Universität München program" },
+        { value: "hoca:lmu/bischl", label: "Prof. Dr. Bernd Bischl", tag: "Hoca", keywords: "München hoca" },
+      ],
+    },
+  ];
+
+  it("returns all groups unchanged for blank queries", () => {
+    expect(filterLinkGroups(sample, "   ", norm)).toBe(sample);
+  });
+
+  it("matches accent-insensitively across group labels, item labels, tags, and keywords", () => {
+    expect(filterLinkGroups(sample, "turkiye", norm).map(g => g.items.map(i => i.value))).toEqual([["ulke:tr"]]);
+    expect(filterLinkGroups(sample, "munchen data", norm).map(g => g.items.map(i => i.value))).toEqual([["lmu/ds"]]);
+    expect(filterLinkGroups(sample, "lmu hoca", norm).map(g => g.items.map(i => i.value))).toEqual([["hoca:lmu/bischl"]]);
+    expect(filterLinkGroups(sample, "ulkeler", norm).map(g => g.items.map(i => i.value))).toEqual([["ulke:tr", "ulke:de"]]);
+    expect(filterLinkGroups(sample, "olmayan-kayit", norm)).toEqual([]);
   });
 });

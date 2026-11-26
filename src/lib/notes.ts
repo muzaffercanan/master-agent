@@ -18,6 +18,35 @@ export interface Note {
 export type NoteFilter = "all" | "pinned" | "linked" | "unlinked";
 export type NoteSort = "updated" | "created" | "title";
 
+export interface LinkOption {
+  value: string;
+  label: string;
+  tag?: string;
+  keywords?: string;
+}
+
+export interface LinkGroup {
+  id: string;
+  label: string;
+  items: LinkOption[];
+}
+
+/** Accent-insensitive multi-word search over grouped note link targets (matches topic name, item label, tag, and keywords). */
+export function filterLinkGroups(groups: LinkGroup[], q: string, norm: (s: string) => string): LinkGroup[] {
+  const words = fold(norm, q).split(/\s+/).filter(Boolean);
+  if (!words.length) return groups;
+  const out: LinkGroup[] = [];
+  for (const g of groups) {
+    const gFold = fold(norm, g.label);
+    const items = g.items.filter(it => {
+      const hay = `${gFold} ${fold(norm, `${it.label} ${it.tag ?? ""} ${it.keywords ?? ""}`)}`;
+      return words.every(w => hay.includes(w));
+    });
+    if (items.length) out.push({ ...g, items });
+  }
+  return out;
+}
+
 export function newNote(id: string, now: string, link?: string): Note {
   return { id, title: "", body: "", link, created: now, updated: now };
 }
