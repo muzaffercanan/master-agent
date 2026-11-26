@@ -11,22 +11,57 @@ import { mergeNotes, notesMarkdown, type Note } from "../src/lib/notes";
 import { isNewer, pickUser, type UserData } from "../src/lib/userdata";
 import { iso, today } from "../src/lib/dates";
 
+function quarantine(file: string, onCorrupt?: (savedAs: string) => void): void {
+  const target = `${file}.bozuk-${Date.now()}`;
+  renameSync(file, target);
+  onCorrupt?.(basename(target));
+}
+
 /** Parsed file, or null when it is missing. A file that is not valid JSON is moved aside, never overwritten in place. */
 function readJson<T>(file: string, onCorrupt?: (savedAs: string) => void): T | null {
   if (!existsSync(file)) return null;
   try {
     return JSON.parse(readFileSync(file, "utf8")) as T;
   } catch {
-    const target = `${file}.bozuk-${Date.now()}`;
-    renameSync(file, target);
-    onCorrupt?.(basename(target));
+    quarantine(file, onCorrupt);
     return null;
   }
 }
 
+function sanitizeNote(raw: unknown): Note | null {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  const r = raw as Record<string, unknown>;
+  if (typeof r.id !== "string" || !r.id || typeof r.updated !== "string") return null;
+  const note: Note = {
+    ...(r as unknown as Note),
+    id: r.id,
+    title: typeof r.title === "string" ? r.title : "",
+    body: typeof r.body === "string" ? r.body : "",
+    created: typeof r.created === "string" ? r.created : r.updated,
+    updated: r.updated,
+  };
+  if (note.link !== undefined && typeof note.link !== "string") delete note.link;
+  if (note.pinned !== undefined && typeof note.pinned !== "boolean") delete note.pinned;
+  if (note.deleted !== undefined && typeof note.deleted !== "boolean") delete note.deleted;
+  return note;
+}
+
 function readNotes(file: string, onCorrupt?: (savedAs: string) => void): Note[] {
-  const s = readJson<{ notes?: Note[] }>(file, onCorrupt);
-  return Array.isArray(s?.notes) ? s.notes.filter(n => n && typeof n.id === "string" && typeof n.updated === "string") : [];
+  const s = readJson<{ notes?: unknown }>(file, onCorrupt);
+  if (s === null) return [];
+  if (!s || typeof s !== "object" || !Array.isArray(s.notes)) {
+    if (existsSync(file)) quarantine(file, onCorrupt);
+    return [];
+  }
+  const clean = s.notes.map(sanitizeNote).filter((n): n is Note => n !== null);
+  if (clean.length !== s.notes.length && existsSync(file)) quarantine(file, onCorrupt);
+  return clean;
+}
+
+function writeTextAtomic(file: string, content: string): void {
+  const tmp = `${file}.${process.pid}-${Date.now()}.tmp`;
+  writeFileSync(tmp, content, "utf8");
+  renameSync(tmp, file);
 }
 
 /** Writes through a temp file; the first write of each day keeps the previous file as a dated backup. */
@@ -35,9 +70,7 @@ function writeJson(dir: string, name: string, data: unknown): void {
   const file = join(dir, `${name}.json`);
   const backup = join(dir, "yedek", `${name}-${iso(today())}.json`);
   if (existsSync(file) && !existsSync(backup)) copyFileSync(file, backup);
-  const tmp = `${file}.${process.pid}-${Date.now()}.tmp`;
-  writeFileSync(tmp, JSON.stringify(data, null, 2) + "\n", "utf8");
-  renameSync(tmp, file);
+  writeTextAtomic(file, JSON.stringify(data, null, 2) + "\n");
 }
 
 function body(req: IncomingMessage): Promise<string> {
@@ -107,12 +140,15 @@ export function notesPlugin(folder = "notes"): Plugin {
   const notes = endpoint((method, sent) => {
     const diskNotes = readNotes(notesFile, c => (corruptNotes = c));
     if (method === "GET") return { code: 200, data: { notes: diskNotes, ...(corruptNotes ? { corrupt: corruptNotes } : {}) } };
-    const list = (sent as { notes?: Note[] }).notes;
-    if (!Array.isArray(list)) return { code: 400, data: { error: "notes missing" } };
+    const rawList = (sent as { notes?: unknown }).notes;
+    if (!Array.isArray(rawList)) return { code: 400, data: { error: "notes missing" } };
+    const list = rawList.map(sanitizeNote).filter((n): n is Note => n !== null);
     const merged = mergeNotes(diskNotes, list);
     writeJson(dir, "notlar", { version: 1, saved: new Date().toISOString(), notes: merged });
-    writeFileSync(join(dir, "notlar.md"), notesMarkdown(merged), "utf8");
-    return { code: 200, data: { notes: merged, ...(corruptNotes ? { corrupt: corruptNotes } : {}) } };
+    writeTextAtomic(join(dir, "notlar.md"), notesMarkdown(merged));
+    const reportCorrupt = corruptNotes;
+    corruptNotes = undefined;
+    return { code: 200, data: { notes: merged, ...(reportCorrupt ? { corrupt: reportCorrupt } : {}) } };
   });
 
   const user = endpoint((method, sent) => {

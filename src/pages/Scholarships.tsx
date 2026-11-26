@@ -16,6 +16,7 @@ import { RequirementList } from "../components/details";
 import { ProgramActions } from "../components/ProgramActions";
 import { EM_COUNTRY } from "../lib/programs";
 import { NotFound } from "./NotFound";
+import { LinkedNotes } from "./Notes";
 
 /** Study countries as names, with the SVG flag for the four researched countries. */
 function Hosts({ codes, max = 99 }: { codes: string[]; max?: number }) {
@@ -388,6 +389,7 @@ export function ScholarshipPage() {
             {f.blockedAccountNote && <p className="small">{f.blockedAccountNote}</p>}
             <Link className="small" to="/burslar/bloke-hesap">Ülkelere göre geçim kanıtı kuralları →</Link>
           </div>
+          <LinkedNotes link={`burs:${f.id}`} />
           <div className="panel">
             <h3>Bağlantılar ve kaynaklar</h3>
             <ExtLinks links={f.links} />
@@ -602,6 +604,7 @@ export function FundedProgramPage() {
               <ul className="steps">{d.unverified.map(s => <li key={s}>{s}</li>)}</ul>
             </div>
           )}
+          <LinkedNotes link={key} />
           <div className="panel">
             <h3>Kaynaklar</h3>
             <ExtLinks links={d ? d.sources : [{ label: "Program sayfası", url: p.link }]} />
