@@ -4,6 +4,7 @@ import { countries, countryByCode, data, fundingById, profByKey, profsByUni, uni
 import { useStore, type NotesSync } from "../state/store";
 import {
   deletedNotes,
+  filterLinkGroups,
   noteSnippet,
   noteStats,
   notesMarkdown,
@@ -11,6 +12,8 @@ import {
   parseNoteBlocks,
   parseNoteInline,
   visibleNotes,
+  type LinkGroup,
+  type LinkOption,
   type Note,
   type NoteFilter,
   type NoteSort,
@@ -167,6 +170,292 @@ function NotePreview({ body }: { body: string }) {
   );
 }
 
+const LINK_GROUPS: LinkGroup[] = [
+  {
+    id: "ulkeler",
+    label: "Ülkeler",
+    items: countries.map(c => ({ value: `ulke:${c.code}`, label: c.name, keywords: `${c.code} ülke` })),
+  },
+  {
+    id: "burslar",
+    label: "Burslar",
+    items: data.fundings.map(f => ({ value: `burs:${f.id}`, label: f.name, keywords: `${f.id} burs` })),
+  },
+  ...data.fundings
+    .filter(f => f.programs.length > 0)
+    .map(f => ({
+      id: `fon:${f.id}`,
+      label: f.id === "erasmus-mundus" ? "Erasmus Mundus" : f.name,
+      items: f.programs.map(p => ({
+        value: `${f.id}/${p.id}`,
+        label: p.name.startsWith(p.short) ? p.name : `${p.short} · ${p.name}`,
+        keywords: `${f.id} ${f.name} ${p.id} ${p.short}`,
+      })),
+    })),
+  ...data.universities.map(u => ({
+    id: `uni:${u.id}`,
+    label: u.short,
+    items: [
+      { value: `okul:${u.id}`, label: u.short, tag: "Okulun geneli", keywords: `${u.name} ${u.city} okul` },
+      ...u.programs.map(p => ({
+        value: `${u.id}/${p.id}`,
+        label: p.name,
+        keywords: `${u.name} ${u.short} ${u.city} ${p.id} program`,
+      })),
+      ...(profsByUni.get(u.id) ?? []).map(pv => ({
+        value: `hoca:${pv.key}`,
+        label: `${pv.prof.title} ${pv.prof.name}`,
+        tag: "Hoca",
+        keywords: `${u.name} ${u.short} ${u.city} hoca profesör`,
+      })),
+    ],
+  })),
+];
+
+const TOTAL_LINK_OPTIONS = LINK_GROUPS.reduce((sum, g) => sum + g.items.length, 0);
+
+function LinkPicker({ value, onChange }: { value?: string; onChange: (next?: string) => void }) {
+  const [open, setOpen] = useState(false);
+  const [q, setQ] = useState("");
+  const [activeIdx, setActiveIdx] = useState(0);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const btnRef = useRef<HTMLButtonElement>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
+
+  const resolved = value ? noteLink(value) : null;
+  const triggerLabel = resolved ? resolved.label : value ? `${value} (kaldırılmış kayıt)` : "Bağlantı yok";
+
+  const filtered = useMemo(() => filterLinkGroups(LINK_GROUPS, q, norm), [q]);
+  const showNone = !q.trim();
+  const orphanOpt: LinkOption | null = value && !resolved && showNone ? { value, label: `${value} (kaldırılmış kayıt)` } : null;
+
+  const flat = useMemo(() => {
+    const out: { value: string; label: string }[] = [];
+    if (showNone) out.push({ value: "", label: "Bağlantı yok" });
+    if (orphanOpt) out.push({ value: orphanOpt.value, label: orphanOpt.label });
+    for (const g of filtered) {
+      for (const it of g.items) out.push({ value: it.value, label: it.label });
+    }
+    return out;
+  }, [filtered, showNone, orphanOpt]);
+
+  const indexByValue = useMemo(() => {
+    const m = new Map<string, number>();
+    flat.forEach((it, i) => m.set(it.value, i));
+    return m;
+  }, [flat]);
+
+  const matchedCount = useMemo(() => filtered.reduce((sum, g) => sum + g.items.length, 0), [filtered]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent) => {
+      if (rootRef.current && !rootRef.current.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+        btnRef.current?.focus();
+      }
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+    searchRef.current?.focus();
+    const selEl = listRef.current?.querySelector<HTMLElement>('[aria-selected="true"]');
+    selEl?.scrollIntoView({ block: "nearest" });
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+    const activeEl = listRef.current?.querySelector<HTMLElement>('[data-active="true"]');
+    activeEl?.scrollIntoView({ block: "nearest" });
+  }, [activeIdx, open]);
+
+  const pick = (next: string) => {
+    onChange(next || undefined);
+    setOpen(false);
+    setQ("");
+    btnRef.current?.focus();
+  };
+
+  const toggle = () => {
+    if (open) {
+      setOpen(false);
+      return;
+    }
+    setQ("");
+    if (value && !resolved) {
+      setActiveIdx(1);
+    } else {
+      const currentIdx = value ? LINK_GROUPS.flatMap(g => g.items).findIndex(it => it.value === value) : -1;
+      setActiveIdx(currentIdx >= 0 ? currentIdx + 1 : 0);
+    }
+    setOpen(true);
+  };
+
+  const onSearchKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setActiveIdx(i => (flat.length ? (i + 1) % flat.length : 0));
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setActiveIdx(i => (flat.length ? (i - 1 + flat.length) % flat.length : 0));
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      const target = flat[activeIdx];
+      if (target) pick(target.value);
+    }
+  };
+
+  return (
+    <div className="nlpick" ref={rootRef}>
+      <button
+        ref={btnRef}
+        type="button"
+        className={`nlpick-btn${value ? "" : " empty"}`}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-label={value ? `Bağlı kayıt: ${triggerLabel}` : "Bağlı kayıt: Bağlantı yok"}
+        onClick={toggle}
+      >
+        <span className="nlpick-btn-lbl">{triggerLabel}</span>
+        <svg className="nlpick-chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M4 6l4 4 4-4" />
+        </svg>
+      </button>
+
+      {open && (
+        <div className="nlpick-menu" role="dialog" aria-label="Bağlı kayıt seç">
+          <div className="nlpick-head">
+            <div className="fbar-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-4-4" />
+              </svg>
+              <input
+                ref={searchRef}
+                type="search"
+                value={q}
+                onChange={e => {
+                  setQ(e.target.value);
+                  setActiveIdx(0);
+                }}
+                onKeyDown={onSearchKey}
+                placeholder="Ülke, burs, okul, program veya hoca ara…"
+                aria-label="Bağlantı ara"
+              />
+              {q && (
+                <button
+                  type="button"
+                  className="nsearch-clear"
+                  aria-label="Aramayı temizle"
+                  onClick={() => {
+                    setQ("");
+                    setActiveIdx(0);
+                    searchRef.current?.focus();
+                  }}
+                >
+                  ×
+                </button>
+              )}
+            </div>
+          </div>
+
+          <div className="nlpick-list" ref={listRef} role="listbox" aria-label="Bağlı kayıt seçenekleri">
+            {showNone && (
+              <div className="nlpick-none-wrap">
+                <button
+                  type="button"
+                  role="option"
+                  aria-selected={!value}
+                  data-active={activeIdx === 0 ? "true" : undefined}
+                  className={`nlpick-opt is-none${activeIdx === 0 ? " active" : ""}`}
+                  onMouseEnter={() => setActiveIdx(0)}
+                  onClick={() => pick("")}
+                >
+                  <span className="nlpick-opt-lbl">Bağlantı yok</span>
+                  {!value && <span className="nlpick-chk" aria-hidden="true">✓</span>}
+                </button>
+                {orphanOpt && (
+                  <button
+                    type="button"
+                    role="option"
+                    aria-selected={value === orphanOpt.value}
+                    data-active={activeIdx === 1 ? "true" : undefined}
+                    className={`nlpick-opt${activeIdx === 1 ? " active" : ""}`}
+                    onMouseEnter={() => setActiveIdx(1)}
+                    onClick={() => pick(orphanOpt.value)}
+                  >
+                    <span className="nlpick-opt-lbl">{orphanOpt.label}</span>
+                    {value === orphanOpt.value && <span className="nlpick-chk" aria-hidden="true">✓</span>}
+                  </button>
+                )}
+              </div>
+            )}
+
+            {filtered.length ? (
+              filtered.map(g => (
+                <section className="nlpick-grp" key={g.id} role="group" aria-label={g.label}>
+                  <div className="nlpick-grp-h">
+                    <span>{g.label}</span>
+                    <span className="nlpick-grp-c num">{g.items.length}</span>
+                  </div>
+                  <ul className="nlpick-items">
+                    {g.items.map(it => {
+                      const idx = indexByValue.get(it.value) ?? -1;
+                      const isSel = value === it.value;
+                      const isAct = idx === activeIdx;
+                      return (
+                        <li key={it.value}>
+                          <button
+                            type="button"
+                            role="option"
+                            aria-selected={isSel}
+                            data-active={isAct ? "true" : undefined}
+                            className={`nlpick-opt${isAct ? " active" : ""}`}
+                            onMouseEnter={() => setActiveIdx(idx)}
+                            onClick={() => pick(it.value)}
+                          >
+                            <span className="nlpick-opt-lbl">{it.label}</span>
+                            {(it.tag || isSel) && (
+                              <span className="nlpick-opt-end">
+                                {it.tag && <span className="nlpick-tag">{it.tag}</span>}
+                                {isSel && <span className="nlpick-chk" aria-hidden="true">✓</span>}
+                              </span>
+                            )}
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </section>
+              ))
+            ) : (
+              <p className="nlpick-empty">“{q.trim()}” ile eşleşen kayıt bulunamadı.</p>
+            )}
+          </div>
+
+          <div className="nlpick-foot">
+            <span className="num">
+              {q.trim() ? `${matchedCount} / ${TOTAL_LINK_OPTIONS} kayıt` : `${TOTAL_LINK_OPTIONS} kayıt`}
+            </span>
+            <span className="nlpick-keys">↑↓ seç · Enter onayla · Esc kapat</span>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 interface EditorProps {
   n: Note;
   onBack: () => void;
@@ -183,7 +472,6 @@ function Editor({ n, onBack, onDelete, onFlash }: EditorProps) {
   const hasText = !!(n.title.trim() || n.body.trim());
   const empty = !hasText && !n.link && !n.pinned;
   const stats = useMemo(() => noteStats(n), [n.body]);
-  const fundedGroups = useMemo(() => data.fundings.filter(f => f.programs.length > 0), []);
 
   useEffect(() => {
     setConfirmDelete(false);
@@ -245,32 +533,7 @@ function Editor({ n, onBack, onDelete, onFlash }: EditorProps) {
         </div>
 
         <div className="nmeta">
-          <select value={n.link ?? ""} onChange={e => updateNote(n.id, { link: e.target.value || undefined })} aria-label="Bağlı kayıt">
-            <option value="">Bağlantı yok</option>
-            {n.link && !l && <option value={n.link}>{n.link} (kaldırılmış kayıt)</option>}
-            <optgroup label="Ülkeler">
-              {countries.map(c => <option key={c.code} value={`ulke:${c.code}`}>{c.name}</option>)}
-            </optgroup>
-            <optgroup label="Burslar">
-              {data.fundings.map(f => <option key={f.id} value={`burs:${f.id}`}>{f.name}</option>)}
-            </optgroup>
-            {fundedGroups.map(f => (
-              <optgroup key={f.id} label={f.id === "erasmus-mundus" ? "Erasmus Mundus" : f.name}>
-                {f.programs.map(p => (
-                  <option key={`${f.id}/${p.id}`} value={`${f.id}/${p.id}`}>
-                    {p.name.startsWith(p.short) ? p.name : `${p.short} · ${p.name}`}
-                  </option>
-                ))}
-              </optgroup>
-            ))}
-            {data.universities.map(u => (
-              <optgroup key={u.id} label={u.short}>
-                <option value={`okul:${u.id}`}>{u.short} (okulun geneli)</option>
-                {u.programs.map(p => <option key={p.id} value={`${u.id}/${p.id}`}>{p.name}</option>)}
-                {(profsByUni.get(u.id) ?? []).map(pv => <option key={pv.key} value={`hoca:${pv.key}`}>{pv.prof.title} {pv.prof.name} (hoca)</option>)}
-              </optgroup>
-            ))}
-          </select>
+          <LinkPicker value={n.link} onChange={link => updateNote(n.id, { link })} />
           {l && <Link className="btn sm ghost" to={l.to}>Sayfaya git →</Link>}
           {n.link && !l && <span className="pill na">Kaldırılmış kayıt</span>}
         </div>
