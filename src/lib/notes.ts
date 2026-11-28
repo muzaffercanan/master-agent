@@ -8,6 +8,10 @@ export interface Note {
   /** program key "uni/prog", "okul:<uniId>", "hoca:<uni/id>", "ulke:<code>", or "burs:<id>" */
   link?: string;
   pinned?: boolean;
+  /** manual drag-and-drop sort position (smaller comes first) */
+  order?: number;
+  /** ISO timestamp of the last manual reorder (merged independently from content `updated`) */
+  orderUpdated?: string;
   /** ISO timestamps */
   created: string;
   updated: string;
@@ -16,7 +20,7 @@ export interface Note {
 }
 
 export type NoteFilter = "all" | "pinned" | "linked" | "unlinked";
-export type NoteSort = "updated" | "created" | "title";
+export type NoteSort = "updated" | "created" | "title" | "manual";
 
 export interface LinkOption {
   value: string;
@@ -79,12 +83,24 @@ export function deletedNotes(notes: Note[]): Note[] {
     .sort((a, b) => (b.updated ?? "").localeCompare(a.updated ?? ""));
 }
 
-/** Union by id; the later edit wins, and on a tie a deletion wins. */
+function mergeTwoNotes(cur: Note, n: Note): Note {
+  const nWinsContent = n.updated > cur.updated || (n.updated === cur.updated && !!n.deleted && !cur.deleted);
+  const base = nWinsContent ? n : cur;
+  const other = nWinsContent ? cur : n;
+  const baseOrd = base.orderUpdated ?? "";
+  const otherOrd = other.orderUpdated ?? "";
+  const otherWinsOrder =
+    other.order !== undefined && (otherOrd > baseOrd || (otherOrd === baseOrd && base.order === undefined));
+  if (!otherWinsOrder) return base;
+  return { ...base, order: other.order, ...(other.orderUpdated ? { orderUpdated: other.orderUpdated } : {}) };
+}
+
+/** Union by id; the later edit wins (deletion wins on a tie), and manual order merges independently by `orderUpdated`. */
 export function mergeNotes(a: Note[], b: Note[]): Note[] {
   const by = new Map<string, Note>();
   for (const n of [...a, ...b]) {
     const cur = by.get(n.id);
-    if (!cur || n.updated > cur.updated || (n.updated === cur.updated && n.deleted && !cur.deleted)) by.set(n.id, n);
+    by.set(n.id, cur ? mergeTwoNotes(cur, n) : n);
   }
   return [...by.values()];
 }
@@ -94,7 +110,14 @@ export function notesDiffer(base: Note[], incoming: Note[]): boolean {
   const m = new Map(base.map(n => [n.id, n]));
   return incoming.some(n => {
     const cur = m.get(n.id);
-    return cur == null || n.updated > cur.updated || (n.updated === cur.updated && !!n.deleted && !cur.deleted);
+    if (cur == null) return true;
+    if (n.updated > cur.updated || (n.updated === cur.updated && !!n.deleted && !cur.deleted)) return true;
+    if (n.order !== undefined) {
+      const curOrd = cur.orderUpdated ?? "";
+      const nOrd = n.orderUpdated ?? "";
+      if (nOrd > curOrd || (nOrd === curOrd && cur.order === undefined)) return true;
+    }
+    return false;
   });
 }
 
@@ -133,6 +156,56 @@ export interface VisibleNotesOpts {
   linkLabel?: (link: string) => string;
 }
 
+function compareNotes(x: Note, y: Note, sort: NoteSort): number {
+  const pinDiff = Number(!!y.pinned) - Number(!!x.pinned);
+  if (pinDiff) return pinDiff;
+  if (sort === "manual") {
+    const ax = x.order;
+    const ay = y.order;
+    if (ax !== undefined && ay !== undefined && ax !== ay) return ax - ay;
+    if (ax === undefined && ay !== undefined) return -1;
+    if (ax !== undefined && ay === undefined) return 1;
+    return (y.updated ?? "").localeCompare(x.updated ?? "");
+  }
+  if (sort === "created") return (y.created ?? "").localeCompare(x.created ?? "");
+  if (sort === "title") return noteTitle(x).localeCompare(noteTitle(y), "tr");
+  return (y.updated ?? "").localeCompare(x.updated ?? "");
+}
+
+/** Reorders `draggedId` before or after `targetId` within its pin group without altering content `updated` timestamps. */
+export function reorderNotesList(
+  notes: Note[],
+  draggedId: string,
+  targetId: string,
+  pos: "before" | "after",
+  currentSort: NoteSort,
+  now: string,
+): Note[] {
+  if (draggedId === targetId) return notes;
+  const dragged = notes.find(n => n.id === draggedId && !n.deleted);
+  const target = notes.find(n => n.id === targetId && !n.deleted);
+  if (!dragged || !target || !!dragged.pinned !== !!target.pinned) return notes;
+
+  const group = notes
+    .filter(n => !n.deleted && !!n.pinned === !!dragged.pinned)
+    .sort((x, y) => compareNotes(x, y, currentSort));
+  const oldIds = group.map(n => n.id);
+  const without = oldIds.filter(id => id !== draggedId);
+  const targetIdx = without.indexOf(targetId);
+  if (targetIdx < 0) return notes;
+  const insertAt = pos === "before" ? targetIdx : targetIdx + 1;
+  const nextIds = [...without.slice(0, insertAt), draggedId, ...without.slice(insertAt)];
+  if (nextIds.every((id, i) => id === oldIds[i])) return notes;
+
+  const rankById = new Map<string, number>();
+  nextIds.forEach((id, i) => rankById.set(id, i * 1000));
+  return notes.map(n => {
+    const nextOrder = rankById.get(n.id);
+    if (nextOrder === undefined || n.order === nextOrder) return n;
+    return { ...n, order: nextOrder, orderUpdated: nextIsoAfter(n.orderUpdated ?? "", now) };
+  });
+}
+
 /** Live notes matching filter & search words (accent-insensitive), pinned first, sorted by `opts.sort` (default: newest edit). */
 export function visibleNotes(notes: Note[], q: string, norm: (s: string) => string, opts: VisibleNotesOpts = {}): Note[] {
   const words = fold(norm, q).split(/\s+/).filter(Boolean);
@@ -152,13 +225,7 @@ export function visibleNotes(notes: Note[], q: string, norm: (s: string) => stri
       const hay = fold(norm, `${n.title ?? ""} ${n.body ?? ""} ${linkText}`);
       return words.every(w => hay.includes(w));
     })
-    .sort((x, y) => {
-      const pinDiff = Number(!!y.pinned) - Number(!!x.pinned);
-      if (pinDiff) return pinDiff;
-      if (sort === "created") return (y.created ?? "").localeCompare(x.created ?? "");
-      if (sort === "title") return noteTitle(x).localeCompare(noteTitle(y), "tr");
-      return (y.updated ?? "").localeCompare(x.updated ?? "");
-    });
+    .sort((x, y) => compareNotes(x, y, sort));
 }
 
 /** "2026-10-28 03:57" in the machine's local time. */
