@@ -719,10 +719,22 @@ details[open] > summary .todo-chev{transform:rotate(45deg)}
 .nlist-sort{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-left:2px}
 .nlist-sort select{min-height:27px;padding:2px 8px;font-size:.77rem;color:var(--ink-2)}
 .nlist ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.nitem-row{position:relative}
+.nitem-row.dragging{opacity:.42}
+.nitem-row.drop-before::before,.nitem-row.drop-after::after{content:"";position:absolute;left:2px;right:4px;height:2px;border-radius:99px;background:var(--accent);pointer-events:none;z-index:2}
+.nitem-row.drop-before::before{top:-2px}
+.nitem-row.drop-after::after{bottom:-2px}
 .nitem{display:grid;gap:3px;width:100%;text-align:left;font:inherit;border:0;border-left:2px solid transparent;background:none;border-radius:0 var(--r-s) var(--r-s) 0;padding:8px 10px;cursor:pointer;color:var(--ink-2);transition:background .12s,color .12s,border-color .12s}
 .nitem:hover{background:var(--sunk);color:var(--ink)}
 .nitem[aria-current="true"]{background:var(--accent-soft);border-left-color:var(--accent);color:var(--ink)}
-.nitem .nt{font-weight:500;font-size:.88rem;line-height:1.35;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nitem .nt-row{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}
+.nitem .nt{flex:1;min-width:0;font-weight:500;font-size:.88rem;line-height:1.35;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ngrip{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:14px;height:16px;color:var(--muted);opacity:0;cursor:grab;transition:opacity .12s,color .12s}
+.ngrip svg{width:10px;height:14px}
+.nlist.manual .ngrip{opacity:.45}
+.nitem:hover .ngrip,.nitem:focus-visible .ngrip{opacity:.85}
+.nitem:hover .ngrip:hover{color:var(--accent);opacity:1}
+.nitem-row.dragging .ngrip{cursor:grabbing}
 .nitem[aria-current="true"] .nt{font-weight:600}
 .nitem .ns{font-size:.79rem;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .nitem .nd{display:flex;align-items:center;gap:6px;font-size:.71rem;color:var(--muted);min-width:0;margin-top:1px}

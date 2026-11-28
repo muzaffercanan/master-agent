@@ -593,16 +593,39 @@ const FILTERS: { id: NoteFilter; label: string }[] = [
   { id: "unlinked", label: "Genel" },
 ];
 
+const SORT_KEY = "mla_notes_sort";
+const VALID_SORTS: NoteSort[] = ["updated", "created", "title", "manual"];
+
+function loadSort(): NoteSort {
+  try {
+    const raw = localStorage.getItem(SORT_KEY);
+    return VALID_SORTS.includes(raw as NoteSort) ? (raw as NoteSort) : "updated";
+  } catch {
+    return "updated";
+  }
+}
+
 export function NotesPage() {
-  const { notes, addNote, deleteNote, restoreNote, notesSync } = useStore();
+  const { notes, addNote, reorderNotes, deleteNote, restoreNote, notesSync } = useStore();
   const [sp, setSp] = useSearchParams();
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<NoteFilter>("all");
-  const [sort, setSort] = useState<NoteSort>("updated");
+  const [sort, setSortState] = useState<NoteSort>(loadSort);
+  const [dragId, setDragId] = useState<string | null>(null);
+  const [dropTarget, setDropTarget] = useState<{ id: string; pos: "before" | "after" } | null>(null);
   const [exportOpen, setExportOpen] = useState(false);
   const [toast, setToast] = useState<{ text: string; undoId?: string } | null>(null);
   const exportRef = useRef<HTMLDivElement>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout>>();
+
+  const setSort = useCallback((next: NoteSort) => {
+    setSortState(next);
+    try {
+      localStorage.setItem(SORT_KEY, next);
+    } catch {
+      /* ignore */
+    }
+  }, []);
 
   const showToast = useCallback((text: string, undoId?: string) => {
     clearTimeout(toastTimer.current);
@@ -681,16 +704,88 @@ export function NotesPage() {
 
   const pinnedList = filter !== "pinned" && list.some(n => n.pinned) && list.some(n => !n.pinned) ? list.filter(n => n.pinned) : null;
   const regularList = pinnedList ? list.filter(n => !n.pinned) : list;
+  const draggedNote = dragId ? notes.find(x => x.id === dragId && !x.deleted) : undefined;
 
-  const renderItem = (n: Note) => {
+  const commitReorder = (fromId: string, targetId: string, pos: "before" | "after") => {
+    reorderNotes(fromId, targetId, pos, sort);
+    if (sort !== "manual") {
+      setSort("manual");
+      showToast("Özel sıraya geçildi.");
+    }
+  };
+
+  const renderItem = (n: Note, groupItems: Note[]) => {
     const l = n.link ? noteLink(n.link) : null;
     const snip = noteSnippet(n.body, 90);
+    const isDragging = dragId === n.id;
+    const dropPos = dropTarget?.id === n.id ? dropTarget.pos : null;
+    const rowCls = `nitem-row${isDragging ? " dragging" : ""}${dropPos === "before" ? " drop-before" : dropPos === "after" ? " drop-after" : ""}`;
     return (
-      <li key={n.id}>
-        <button type="button" className="nitem" aria-current={n.id === current ? "true" : undefined} onClick={() => open(n.id)}>
-          <span className="nt">
-            {n.pinned && <span className="npin" aria-label="Sabit" title="Sabitlendi">●</span>}
-            {noteTitle(n)}
+      <li
+        key={n.id}
+        className={rowCls}
+        draggable
+        onDragStart={e => {
+          setDragId(n.id);
+          setDropTarget(null);
+          e.dataTransfer.effectAllowed = "move";
+          e.dataTransfer.setData("text/plain", n.id);
+        }}
+        onDragOver={e => {
+          if (!dragId || dragId === n.id || !draggedNote || !!draggedNote.pinned !== !!n.pinned) return;
+          e.preventDefault();
+          e.dataTransfer.dropEffect = "move";
+          const rect = e.currentTarget.getBoundingClientRect();
+          const pos: "before" | "after" = e.clientY < rect.top + rect.height / 2 ? "before" : "after";
+          setDropTarget(prev => (prev && prev.id === n.id && prev.pos === pos ? prev : { id: n.id, pos }));
+        }}
+        onDragLeave={e => {
+          if (!e.currentTarget.contains(e.relatedTarget as Node)) {
+            setDropTarget(prev => (prev?.id === n.id ? null : prev));
+          }
+        }}
+        onDrop={e => {
+          e.preventDefault();
+          const fromId = dragId ?? e.dataTransfer.getData("text/plain");
+          const pos = dropTarget?.id === n.id ? dropTarget.pos : "before";
+          if (fromId && fromId !== n.id && draggedNote && !!draggedNote.pinned === !!n.pinned) {
+            commitReorder(fromId, n.id, pos);
+          }
+          setDragId(null);
+          setDropTarget(null);
+        }}
+        onDragEnd={() => {
+          setDragId(null);
+          setDropTarget(null);
+        }}
+      >
+        <button
+          type="button"
+          className="nitem"
+          aria-current={n.id === current ? "true" : undefined}
+          onClick={() => open(n.id)}
+          onKeyDown={e => {
+            if (!e.altKey || (e.key !== "ArrowUp" && e.key !== "ArrowDown")) return;
+            const idx = groupItems.findIndex(x => x.id === n.id);
+            if (idx < 0) return;
+            const neighbor = e.key === "ArrowUp" ? groupItems[idx - 1] : groupItems[idx + 1];
+            if (!neighbor || !!neighbor.pinned !== !!n.pinned) return;
+            e.preventDefault();
+            commitReorder(n.id, neighbor.id, e.key === "ArrowUp" ? "before" : "after");
+          }}
+        >
+          <span className="nt-row">
+            <span className="nt">
+              {n.pinned && <span className="npin" aria-label="Sabit" title="Sabitlendi">●</span>}
+              {noteTitle(n)}
+            </span>
+            <span className="ngrip" aria-hidden="true" title="Sürükleyerek sırala (veya Alt + ↑/↓)">
+              <svg viewBox="0 0 12 16" fill="currentColor">
+                <circle cx="3.5" cy="3.5" r="1.2" /><circle cx="8.5" cy="3.5" r="1.2" />
+                <circle cx="3.5" cy="8" r="1.2" /><circle cx="8.5" cy="8" r="1.2" />
+                <circle cx="3.5" cy="12.5" r="1.2" /><circle cx="8.5" cy="12.5" r="1.2" />
+              </svg>
+            </span>
           </span>
           <span className={`ns${snip ? "" : " muted"}`}>{snip || "Boş not"}</span>
           <span className="nd">
@@ -758,7 +853,7 @@ export function NotesPage() {
       )}
 
       <div className={`notes${sel ? " has-sel" : ""}`}>
-        <aside className="nlist" aria-label="Not listesi">
+        <aside className={`nlist${sort === "manual" ? " manual" : ""}`} aria-label="Not listesi">
           <div className="fbar-search nlist-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
               <circle cx="11" cy="11" r="7" />
@@ -784,6 +879,7 @@ export function NotesPage() {
               <option value="updated">Son düzenleme</option>
               <option value="created">Oluşturma</option>
               <option value="title">Başlık (A–Z)</option>
+              <option value="manual">Özel sıra</option>
             </select>
           </div>
 
@@ -792,16 +888,16 @@ export function NotesPage() {
               <>
                 <section className="qa-group">
                   <h3 className="qa-group-h">Sabitlenenler</h3>
-                  <ul>{pinnedList.map(renderItem)}</ul>
+                  <ul>{pinnedList.map(n => renderItem(n, pinnedList))}</ul>
                 </section>
                 <section className="qa-group">
                   <h3 className="qa-group-h">Diğer notlar</h3>
-                  <ul>{regularList.map(renderItem)}</ul>
+                  <ul>{regularList.map(n => renderItem(n, regularList))}</ul>
                 </section>
               </>
             ) : (
               <section className="qa-group">
-                <ul>{regularList.map(renderItem)}</ul>
+                <ul>{regularList.map(n => renderItem(n, regularList))}</ul>
               </section>
             )
           ) : (

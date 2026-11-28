@@ -42,6 +42,8 @@ function sanitizeNote(raw: unknown): Note | null {
   };
   if (note.link !== undefined && typeof note.link !== "string") delete note.link;
   if (note.pinned !== undefined && typeof note.pinned !== "boolean") delete note.pinned;
+  if (note.order !== undefined && (typeof note.order !== "number" || !Number.isFinite(note.order))) delete note.order;
+  if (note.orderUpdated !== undefined && typeof note.orderUpdated !== "string") delete note.orderUpdated;
   if (note.deleted !== undefined && typeof note.deleted !== "boolean") delete note.deleted;
   return note;
 }

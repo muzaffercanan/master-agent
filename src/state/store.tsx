@@ -3,7 +3,7 @@
 // everything else to notes/kullanici.json (the copy changed last wins).
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { EMPTY_PROFILE, type Profile } from "../lib/eligibility";
-import { mergeNotes, newNote, nextIsoAfter, notesDiffer, restoreDeletedNote, softDeleteNote, type Note } from "../lib/notes";
+import { mergeNotes, newNote, nextIsoAfter, notesDiffer, reorderNotesList, restoreDeletedNote, softDeleteNote, type Note, type NoteSort } from "../lib/notes";
 import { hasUserData, isNewer, MAX_COMPARE, mergeUser, parseBackup, pickUser, TRACK_STATUSES, type TrackEntry, type TrackStatus, type UserData } from "../lib/userdata";
 import { iso, today } from "../lib/dates";
 import type { QaEdit, QaEdits } from "../lib/qaedit";
@@ -84,6 +84,7 @@ interface Store extends UserState {
   /** creates an empty note and returns its id */
   addNote: (link?: string) => string;
   updateNote: (id: string, patch: Partial<Pick<Note, "title" | "body" | "link" | "pinned">>) => void;
+  reorderNotes: (draggedId: string, targetId: string, pos: "before" | "after", currentSort: NoteSort) => void;
   deleteNote: (id: string) => void;
   restoreNote: (id: string) => void;
   flushNotes: () => Promise<boolean>;
@@ -316,6 +317,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         return n.id;
       },
       updateNote: (id, patch) => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? { ...n, ...patch, updated: nextIsoAfter(n.updated, nowIso()) } : n)) })),
+      reorderNotes: (draggedId, targetId, pos, currentSort) =>
+        setState(s => {
+          const next = reorderNotesList(s.notes, draggedId, targetId, pos, currentSort, nowIso());
+          return next === s.notes ? s : { ...s, notes: next };
+        }),
       deleteNote: id => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? softDeleteNote(n, nowIso()) : n)) })),
       restoreNote: id => setState(s => ({ ...s, notes: s.notes.map(n => (n.id === id ? restoreDeletedNote(n, nowIso()) : n)) })),
       flushNotes,

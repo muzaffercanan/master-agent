@@ -8,7 +8,7 @@ import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { applyQaEdits, cleanQaEdits, deletedQa, isQaEdited, mergeQaEdits, parseSourceLines, qaEditFromDraft, sourceLines, type QaEditable } from "./qaedit";
 import { memberSign, uniAssistSummary } from "./apply";
-import { deletedNotes, filterLinkGroups, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, restoreDeletedNote, softDeleteNote, visibleNotes, type LinkGroup, type Note } from "./notes";
+import { deletedNotes, filterLinkGroups, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, reorderNotesList, restoreDeletedNote, softDeleteNote, visibleNotes, type LinkGroup, type Note } from "./notes";
 import { noteLink } from "../pages/Notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
@@ -1502,5 +1502,46 @@ describe("filterLinkGroups", () => {
     expect(filterLinkGroups(sample, "lmu hoca", norm).map(g => g.items.map(i => i.value))).toEqual([["hoca:lmu/bischl"]]);
     expect(filterLinkGroups(sample, "ulkeler", norm).map(g => g.items.map(i => i.value))).toEqual([["ulke:tr", "ulke:de"]]);
     expect(filterLinkGroups(sample, "olmayan-kayit", norm)).toEqual([]);
+  });
+});
+
+describe("manual note drag-and-drop ordering", () => {
+  const mk = (id: string, title: string, updated: string, extra: Partial<Note> = {}): Note => ({
+    id,
+    title,
+    body: "",
+    created: updated,
+    updated,
+    ...extra,
+  });
+
+  it("reorders notes within the same pin group without altering content updated timestamps", () => {
+    const base: Note[] = [
+      mk("a", "A", "2026-11-10T10:00:00.000Z"),
+      mk("b", "B", "2026-11-09T10:00:00.000Z"),
+      mk("c", "C", "2026-11-08T10:00:00.000Z"),
+      mk("p", "Pinned", "2026-11-01T10:00:00.000Z", { pinned: true }),
+    ];
+    const moved = reorderNotesList(base, "c", "a", "before", "updated", "2026-11-28T19:00:00.000Z");
+    expect(visibleNotes(moved, "", norm, { sort: "manual" }).map(n => n.id)).toEqual(["p", "c", "a", "b"]);
+    // updated timestamps are untouched, so switching back to "updated" preserves original edit order
+    expect(visibleNotes(moved, "", norm, { sort: "updated" }).map(n => n.id)).toEqual(["p", "a", "b", "c"]);
+    expect(moved.find(n => n.id === "c")?.updated).toBe("2026-11-08T10:00:00.000Z");
+    // cross-pin-group drag is ignored
+    expect(reorderNotesList(moved, "c", "p", "before", "manual", "2026-11-28T19:01:00.000Z")).toBe(moved);
+    // newly created note without order appears at top of its group in manual sort
+    const withNew = [...moved, mk("d", "Yeni", "2026-11-28T19:02:00.000Z")];
+    expect(visibleNotes(withNew, "", norm, { sort: "manual" }).map(n => n.id)).toEqual(["p", "d", "c", "a", "b"]);
+  });
+
+  it("merges content edits and manual reorders independently without losing either", () => {
+    const edited = mk("a", "Yeni Başlık", "2026-11-28T19:05:00.000Z", { order: 2000, orderUpdated: "2026-11-28T19:00:00.000Z" });
+    const reordered = mk("a", "Eski Başlık", "2026-11-10T10:00:00.000Z", { order: 0, orderUpdated: "2026-11-28T19:06:00.000Z" });
+    expect(notesDiffer([edited], [reordered])).toBe(true);
+    const merged = mergeNotes([edited], [reordered]);
+    expect(merged[0].title).toBe("Yeni Başlık");
+    expect(merged[0].updated).toBe("2026-11-28T19:05:00.000Z");
+    expect(merged[0].order).toBe(0);
+    expect(merged[0].orderUpdated).toBe("2026-11-28T19:06:00.000Z");
   });
 });
