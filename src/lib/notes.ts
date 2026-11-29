@@ -308,6 +308,50 @@ export function parseNoteBlocks(body: string): NoteBlock[] {
 }
 
 const INLINE_RE = /(https?:\/\/[^\s<>]+|\*\*[^*\n]+\*\*|`[^`\n]+`)/g;
+const NUM_ITEM_RE = /^([ \t]*)(\d+)([.)])(?:([ \t]+)|(?=$|[^\d]))/;
+const LIST_BREAK_RE = /^(?:#{1,6}\s|\s*(?:[-•]|\*(?!\*))\s)/;
+
+/**
+ * Computes the next body and cursor position when pressing Shift+Enter inside a numbered note list.
+ * Supports "1. ", "1.", "1) ", indented items, multi-line items, and one blank line between items.
+ * Returns null if the cursor is not within a numbered list context (e.g. plain prose or decimals like "2.0").
+ */
+export function continueNumberedList(
+  body: string,
+  selectionStart: number,
+  selectionEnd: number,
+): { body: string; cursor: number } | null {
+  const before = body.slice(0, selectionStart);
+  const after = body.slice(selectionEnd);
+  const lines = before.split("\n");
+
+  let match: RegExpMatchArray | null = null;
+  let consecutiveBlanks = 0;
+  for (let i = lines.length - 1; i >= 0; i--) {
+    const line = lines[i];
+    if (line.trim() === "") {
+      consecutiveBlanks++;
+      if (consecutiveBlanks > 1) break;
+      continue;
+    }
+    consecutiveBlanks = 0;
+    const m = line.match(NUM_ITEM_RE);
+    if (m) {
+      match = m;
+      break;
+    }
+    if (LIST_BREAK_RE.test(line)) break;
+  }
+
+  if (!match) return null;
+
+  const [, indent, numStr, punct, rawSep] = match;
+  const nextNum = Number(numStr) + 1;
+  if (!Number.isSafeInteger(nextNum)) return null;
+  const sep = rawSep && rawSep.length > 0 ? rawSep : " ";
+  const insert = `\n${indent}${nextNum}${punct}${sep}`;
+  return { body: `${before}${insert}${after}`, cursor: selectionStart + insert.length };
+}
 
 /** Splits a single line/paragraph into text, clickable URLs, bold, and inline code tokens. */
 export function parseNoteInline(text: string): NoteInline[] {

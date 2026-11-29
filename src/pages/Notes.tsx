@@ -1,8 +1,9 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { countries, countryByCode, data, fundingById, profByKey, profsByUni, uniById, viewByKey } from "../state/data";
 import { useStore, type NotesSync } from "../state/store";
 import {
+  continueNumberedList,
   deletedNotes,
   filterLinkGroups,
   noteSnippet,
@@ -468,6 +469,7 @@ function Editor({ n, onBack, onDelete, onFlash }: EditorProps) {
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [mode, setMode] = useState<"edit" | "preview">("edit");
   const bodyRef = useRef<HTMLTextAreaElement>(null);
+  const pendingCursor = useRef<number | null>(null);
   const l = n.link ? noteLink(n.link) : null;
   const hasText = !!(n.title.trim() || n.body.trim());
   const empty = !hasText && !n.link && !n.pinned;
@@ -475,7 +477,16 @@ function Editor({ n, onBack, onDelete, onFlash }: EditorProps) {
 
   useEffect(() => {
     setConfirmDelete(false);
+    pendingCursor.current = null;
   }, [n.id]);
+
+  useLayoutEffect(() => {
+    const pos = pendingCursor.current;
+    const el = bodyRef.current;
+    if (pos === null || !el || mode !== "edit") return;
+    pendingCursor.current = null;
+    el.setSelectionRange(pos, pos);
+  }, [n.body, mode]);
 
   useEffect(() => {
     const el = bodyRef.current;
@@ -558,6 +569,15 @@ function Editor({ n, onBack, onDelete, onFlash }: EditorProps) {
             placeholder="Notunu yaz. Her harf kendiliğinden kaydedilir; bağlantılar Önizleme sekmesinde tıklanır hale gelir."
             aria-label="Not metni"
             onChange={e => updateNote(n.id, { body: e.target.value })}
+            onKeyDown={e => {
+              if (e.key !== "Enter" || !e.shiftKey || e.ctrlKey || e.metaKey || e.altKey || e.nativeEvent.isComposing) return;
+              const el = e.currentTarget;
+              const res = continueNumberedList(n.body, el.selectionStart, el.selectionEnd);
+              if (!res) return;
+              e.preventDefault();
+              pendingCursor.current = res.cursor;
+              updateNote(n.id, { body: res.body });
+            }}
           />
         ) : (
           <NotePreview body={n.body} />

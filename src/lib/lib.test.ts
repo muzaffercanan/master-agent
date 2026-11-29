@@ -8,7 +8,7 @@ import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { applyQaEdits, cleanQaEdits, deletedQa, isQaEdited, mergeQaEdits, parseSourceLines, qaEditFromDraft, sourceLines, type QaEditable } from "./qaedit";
 import { memberSign, uniAssistSummary } from "./apply";
-import { deletedNotes, filterLinkGroups, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, reorderNotesList, restoreDeletedNote, softDeleteNote, visibleNotes, type LinkGroup, type Note } from "./notes";
+import { continueNumberedList, deletedNotes, filterLinkGroups, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, reorderNotesList, restoreDeletedNote, softDeleteNote, visibleNotes, type LinkGroup, type Note } from "./notes";
 import { noteLink } from "../pages/Notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
@@ -1543,5 +1543,39 @@ describe("manual note drag-and-drop ordering", () => {
     expect(merged[0].updated).toBe("2026-11-28T19:05:00.000Z");
     expect(merged[0].order).toBe(0);
     expect(merged[0].orderUpdated).toBe("2026-11-28T19:06:00.000Z");
+  });
+});
+
+describe("continueNumberedList (Shift+Enter auto-increment)", () => {
+  it("increments numbered items with or without space, parenthesis, and indentation", () => {
+    expect(continueNumberedList("1. İlk madde", 12, 12)).toEqual({ body: "1. İlk madde\n2. ", cursor: 16 });
+    expect(continueNumberedList("1.istanbulda yüksek", 19, 19)).toEqual({ body: "1.istanbulda yüksek\n2. ", cursor: 23 });
+    expect(continueNumberedList("  4) Dördüncü", 13, 13)).toEqual({ body: "  4) Dördüncü\n  5) ", cursor: 19 });
+    expect(continueNumberedList("9. Dokuz", 8, 8)).toEqual({ body: "9. Dokuz\n10. ", cursor: 13 });
+  });
+
+  it("handles multi-line items, single blank line spacing, and mid-line cursor/selection", () => {
+    const multi = "1. Birinci satır\nikinci satır";
+    expect(continueNumberedList(multi, multi.length, multi.length)).toEqual({
+      body: `${multi}\n2. `,
+      cursor: multi.length + 4,
+    });
+    const spaced = "2. İkinci soru\n";
+    expect(continueNumberedList(spaced, spaced.length, spaced.length)).toEqual({
+      body: "2. İkinci soru\n\n3. ",
+      cursor: spaced.length + 4,
+    });
+    expect(continueNumberedList("1. Bir eski iki", 7, 12)).toEqual({
+      body: "1. Bir \n2. iki",
+      cursor: 11,
+    });
+  });
+
+  it("ignores plain prose, decimal numbers (like GPA 2.0), headings, bullets, and distant sections", () => {
+    expect(continueNumberedList("Düz metin notu", 14, 14)).toBeNull();
+    expect(continueNumberedList("2.0 ve iyi ortalama istiyor", 27, 27)).toBeNull();
+    expect(continueNumberedList("1. Bir\n# Yeni başlık\nMetin", 26, 26)).toBeNull();
+    expect(continueNumberedList("1. Bir\n- Madde", 14, 14)).toBeNull();
+    expect(continueNumberedList("1. Bir\n\n\nYeni bölüm", 19, 19)).toBeNull();
   });
 });
