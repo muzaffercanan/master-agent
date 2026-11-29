@@ -6,6 +6,7 @@ import { qaTitle } from "../lib/qa";
 import { applyQaEdits } from "../lib/qaedit";
 import { buildIndex, groupHits, highlight, KIND_LABEL, queryWords, search, type Indexed, type SearchDoc, type Segment } from "../lib/search";
 import { datasetDocs } from "../lib/searchdocs";
+import { fold } from "../lib/text";
 import { data, professorViews, views } from "../state/data";
 import { useStore } from "../state/store";
 import { Flag } from "./bits";
@@ -16,7 +17,8 @@ interface QuickItem {
   sub?: string;
   tag?: string;
   country?: string;
-  to: string;
+  to?: string;
+  action?: () => void;
 }
 
 const QUICK_NAV: QuickItem[] = [
@@ -52,7 +54,7 @@ function Marked({ segs }: { segs: Segment[] }) {
   return <>{segs.map((s, i) => (s.hit ? <mark key={i}>{s.t}</mark> : s.t))}</>;
 }
 
-export function CommandPalette({ open, onClose }: { open: boolean; onClose: () => void }) {
+export function CommandPalette({ open, onClose, onOpenTheme }: { open: boolean; onClose: () => void; onOpenTheme?: () => void }) {
   const nav = useNavigate();
   const { notes, qa } = useStore();
   const [q, setQ] = useState("");
@@ -105,8 +107,11 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
 
   const sections = useMemo(() => {
     if (!open) return [];
+    const themeItem: QuickItem | null = onOpenTheme
+      ? { id: "act:theme", title: "Tema değiştir", sub: "12 açık ve koyu görünüm arasında seç", tag: "Görünüm", action: onOpenTheme }
+      : null;
     if (!trimmed) {
-      return [{ label: "Hızlı Geçiş", items: QUICK_NAV }];
+      return [{ label: "Hızlı Geçiş", items: themeItem ? [...QUICK_NAV, themeItem] : QUICK_NAV }];
     }
     const hits = search([...base, ...live], dq);
     const groups = groupHits(hits);
@@ -128,6 +133,9 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
       });
       count += slice.length;
     }
+    if (themeItem && words.every(w => "tema gorunum renk koyu acik".includes(fold(w)))) {
+      out.push({ label: "Görünüm", items: [themeItem] });
+    }
     out.push({
       label: "Tam Metin",
       items: [{
@@ -139,7 +147,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
       }],
     });
     return out;
-  }, [open, trimmed, base, live, dq]);
+  }, [open, trimmed, base, live, dq, words, onOpenTheme]);
 
   const flat = useMemo(() => sections.flatMap(s => s.items), [sections]);
 
@@ -157,7 +165,8 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
 
   const choose = (item: QuickItem) => {
     onClose();
-    nav(item.to);
+    if (item.action) item.action();
+    else if (item.to) nav(item.to);
   };
 
   const onKeyDown = (e: React.KeyboardEvent) => {

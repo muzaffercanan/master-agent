@@ -28,6 +28,7 @@ import { parseDataset } from "../data/dataset";
 import { fmtMoney } from "./money";
 import { toeflAtLeast, toeflAtMost, toeflBand, toeflBandRange } from "./toefl";
 import { examKind, examLabel } from "./exam";
+import { getTheme, isThemeId, parseThemeChoice, resolveTheme, THEMES, THEME_IDS } from "./themes";
 import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
 
@@ -1577,5 +1578,99 @@ describe("continueNumberedList (Shift+Enter auto-increment)", () => {
     expect(continueNumberedList("1. Bir\n# Yeni başlık\nMetin", 26, 26)).toBeNull();
     expect(continueNumberedList("1. Bir\n- Madde", 14, 14)).toBeNull();
     expect(continueNumberedList("1. Bir\n\n\nYeni bölüm", 19, 19)).toBeNull();
+  });
+});
+
+function hexLuminance(hex: string): number {
+  const clean = hex.replace("#", "");
+  const [r, g, b] = [0, 2, 4].map(i => {
+    const c = parseInt(clean.slice(i, i + 2), 16) / 255;
+    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+function contrastRatio(fg: string, bg: string): number {
+  const l1 = hexLuminance(fg);
+  const l2 = hexLuminance(bg);
+  return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+}
+
+describe("themes", () => {
+  it("provides 2 classic themes plus 10 new themes (5 light, 5 dark)", () => {
+    expect(THEMES).toHaveLength(12);
+    expect(new Set(THEME_IDS).size).toBe(12);
+    expect(new Set(THEMES.map(t => t.name)).size).toBe(12);
+    expect(THEMES.filter(t => t.classic).map(t => t.id)).toEqual(["light", "dark"]);
+    const added = THEMES.filter(t => !t.classic);
+    expect(added).toHaveLength(10);
+    expect(added.filter(t => t.scheme === "light")).toHaveLength(5);
+    expect(added.filter(t => t.scheme === "dark")).toHaveLength(5);
+  });
+
+  it("resolves saved preferences and preserves backward compatibility", () => {
+    expect(isThemeId("light")).toBe(true);
+    expect(isThemeId("dark")).toBe(true);
+    expect(isThemeId("parchment")).toBe(true);
+    expect(isThemeId("unknown")).toBe(false);
+    expect(parseThemeChoice("dark")).toBe("dark");
+    expect(parseThemeChoice("midnight")).toBe("midnight");
+    expect(parseThemeChoice(null)).toBe("system");
+    expect(parseThemeChoice("bogus")).toBe("system");
+    expect(resolveTheme("system", false).id).toBe("light");
+    expect(resolveTheme("system", true).id).toBe("dark");
+    expect(resolveTheme("espresso", false).id).toBe("espresso");
+    expect(getTheme("plum").scheme).toBe("dark");
+  });
+
+  it("keeps base.css, index.html pre-paint script, and WCAG contrast >= 4.5:1 in sync", () => {
+    const rootDir = path.resolve(import.meta.dirname, "../..");
+    const baseCss = fs.readFileSync(path.join(rootDir, "src/styles/base.css"), "utf8");
+    const indexHtml = fs.readFileSync(path.join(rootDir, "index.html"), "utf8");
+
+    expect(baseCss).toContain(":root:not([data-theme]){");
+    for (const t of THEMES) {
+      expect(indexHtml).toContain(`${t.id}: "${t.themeColor}"`);
+      if (t.id !== "light") {
+        expect(baseCss).toContain(`:root[data-theme="${t.id}"]{`);
+      }
+    }
+
+    const extractVars = (selector: string): Record<string, string> => {
+      const start = baseCss.indexOf(selector);
+      expect(start).toBeGreaterThanOrEqual(0);
+      const bodyStart = baseCss.indexOf("{", start);
+      const bodyEnd = baseCss.indexOf("}", bodyStart);
+      const block = baseCss.slice(bodyStart + 1, bodyEnd);
+      const vars: Record<string, string> = {};
+      for (const m of block.matchAll(/(--[a-z0-9-]+)\s*:\s*(#[0-9a-fA-F]{6})\b/g)) {
+        vars[m[1]] = m[2];
+      }
+      return vars;
+    };
+
+    const textPairs: [string, string][] = [
+      ["--ink", "--bg"], ["--ink", "--paper"], ["--ink", "--rail"], ["--ink", "--sunk"], ["--ink", "--sunk-2"],
+      ["--ink-2", "--paper"], ["--ink-2", "--rail"], ["--ink-2", "--sunk"],
+      ["--muted", "--paper"], ["--muted", "--rail"], ["--muted", "--sunk"],
+      ["--accent", "--paper"], ["--accent", "--rail"], ["--accent", "--sunk"], ["--accent", "--accent-soft"], ["--accent-ink", "--accent"],
+      ["--copper", "--paper"], ["--copper", "--copper-soft"],
+      ["--ok", "--paper"], ["--ok", "--ok-soft"],
+      ["--warn", "--paper"], ["--warn", "--warn-soft"], ["--warn", "--sunk"],
+      ["--bad", "--paper"], ["--bad", "--bad-soft"],
+    ];
+
+    for (const t of THEMES) {
+      const vars = extractVars(t.id === "light" ? ":root{" : `:root[data-theme="${t.id}"]{`);
+      for (const [fg, bg] of textPairs) {
+        expect(vars[fg], `${t.id} missing ${fg}`).toBeTruthy();
+        expect(vars[bg], `${t.id} missing ${bg}`).toBeTruthy();
+        expect(contrastRatio(vars[fg], vars[bg]), `${t.id}: ${fg} on ${bg}`).toBeGreaterThanOrEqual(4.5);
+      }
+      // --star is graphical (star icon & shortlist rail); new themes also clear 4.5:1, classic clears 3:1 UI contrast
+      const minStar = t.classic ? 3.0 : 4.5;
+      expect(contrastRatio(vars["--star"], vars["--paper"]), `${t.id}: --star on --paper`).toBeGreaterThanOrEqual(minStar);
+      expect(contrastRatio(vars["--star"], vars["--sunk"]), `${t.id}: --star on --sunk`).toBeGreaterThanOrEqual(minStar);
+    }
   });
 });

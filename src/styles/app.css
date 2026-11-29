@@ -46,6 +46,7 @@
 .iconbtn:hover{border-color:var(--accent);color:var(--accent)}
 .iconbtn.ghost{border-color:transparent;background:transparent}
 .iconbtn.ghost:hover{background:var(--sunk);border-color:transparent;color:var(--ink)}
+.iconbtn.active{border-color:var(--accent-line);background:var(--accent-soft);color:var(--accent)}
 .iconbtn svg{width:15px;height:15px;display:block}
 .iconbtn .n{font-size:.74rem;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
 
@@ -997,8 +998,47 @@ main.page:focus{outline:none}
   .cal-ev{font-size:.65rem;padding:2px 3px}
 }
 
+/* ---------- theme picker ---------- */
+.theme-backdrop{position:fixed;inset:0;z-index:92;background:rgba(16,16,15,.26);display:grid;place-items:center;padding:16px;overflow-y:auto}
+.theme-dlg{width:min(680px,100%);max-height:min(86vh,720px);background:var(--paper);border:1px solid var(--line-2);border-radius:var(--r-l);box-shadow:var(--shadow-2);display:flex;flex-direction:column;overflow:hidden}
+.theme-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.theme-head-t{display:grid;gap:2px}
+.theme-head-t h2{font-size:1.05rem}
+.theme-head-acts{display:flex;align-items:center;gap:6px}
+.theme-body{flex:1 1 auto;overflow-y:auto;scrollbar-width:thin;padding:14px 16px;display:grid;gap:16px}
+.theme-sec{display:grid;gap:8px}
+.theme-sec-h{display:flex;align-items:center;justify-content:space-between;font-size:.76rem;font-weight:600;color:var(--muted)}
+.theme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.theme-card{display:grid;gap:8px;padding:8px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--bg);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .14s,background .14s}
+.theme-card:hover{border-color:var(--accent-line);background:var(--paper)}
+.theme-card.active{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.theme-swatch{height:46px;border-radius:var(--r-s);border:1px solid;display:grid;grid-template-columns:28% 1fr;overflow:hidden}
+.theme-sw-rail{padding:6px 5px;border-right:1px solid;display:grid;align-content:start;gap:4px}
+.theme-sw-rail span{height:3px;border-radius:2px;display:block}
+.theme-sw-rail span:first-child{width:80%}
+.theme-sw-rail span:nth-child(2){width:65%}
+.theme-sw-rail span:nth-child(3){width:52%}
+.theme-sw-main{padding:5px;display:grid}
+.theme-sw-card{border:1px solid;border-radius:3px;padding:5px 6px;display:grid;align-content:space-between;gap:4px}
+.theme-sw-line{height:4px;width:72%;border-radius:2px;display:block}
+.theme-sw-dots{display:flex;align-items:center;gap:4px}
+.theme-sw-pill{height:5px;width:18px;border-radius:99px}
+.theme-sw-dot{height:5px;width:5px;border-radius:50%}
+.theme-meta{display:grid;gap:2px;min-width:0}
+.theme-name-row{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}
+.theme-name{font-size:.83rem;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.theme-badge{font-size:.68rem;font-weight:600;line-height:1.2;padding:1px 6px;border-radius:4px;background:var(--accent);color:var(--accent-ink);white-space:nowrap}
+.theme-desc{font-size:.73rem;color:var(--muted);line-height:1.35}
+.theme-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 16px;border-top:1px solid var(--line);background:var(--rail)}
+@media (max-width:680px){
+  .theme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:440px){
+  .theme-grid{grid-template-columns:minmax(0,1fr)}
+}
+
 @media print{
-  .sidebar,.mobilebar,.drawer-backdrop,.profile-band,.skip,.acts,.btn,.fpanel,.fbar,.fdrawer-backdrop,.cmdk-backdrop,.toolbar{display:none!important}
+  .sidebar,.mobilebar,.drawer-backdrop,.profile-band,.skip,.acts,.btn,.fpanel,.fbar,.fdrawer-backdrop,.cmdk-backdrop,.theme-backdrop,.toolbar{display:none!important}
   .shell{grid-template-columns:minmax(0,1fr)}
   .wrap{max-width:none;padding:0}
   .cmp{overflow:visible}
