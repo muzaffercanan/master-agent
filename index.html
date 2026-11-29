@@ -9,7 +9,15 @@
 <meta name="description" content="Türkiye ve yurt dışı yüksek lisans programları: başvuru tarihleri, şartlar, ücretler ve burslar.">
 <script>
   // apply saved theme before first paint
-  try { var t = localStorage.getItem("mla_theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  try {
+    var m = { light: "#F5F5F3", dark: "#111110", parchment: "#EFE6D5", nordic: "#E9EFF6", sage: "#E7EFE9", terracotta: "#F3E9DF", lavender: "#EDE9F5", midnight: "#0B111A", espresso: "#120E0C", norddark: "#171B24", forest: "#0B120F", plum: "#100D16" };
+    var t = localStorage.getItem("mla_theme");
+    if (t && m[t]) {
+      document.documentElement.setAttribute("data-theme", t);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", m[t]);
+    }
+  } catch (e) {}
 </script>
 </head>
 <body>

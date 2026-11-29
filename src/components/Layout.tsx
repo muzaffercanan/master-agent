@@ -1,13 +1,13 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from "react-router-dom";
 import { dataErrors } from "../data";
 import { useStore } from "../state/store";
 import { countryByCode, fundingById, liveKeys, profByKey, uniById, viewByKey, views } from "../state/data";
 import { isProfileEmpty } from "../lib/eligibility";
+import { parseThemeChoice, resolveTheme, THEME_STORAGE_KEY, type ThemeChoice } from "../lib/themes";
 import { UNVERIFIED_OPEN } from "../pages/Unverified";
 import { CommandPalette } from "./CommandPalette";
-
-const SUN = "M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.4 5.4l1.4 1.4M17.2 17.2l1.4 1.4M18.6 5.4l-1.4 1.4M6.8 17.2l-1.4 1.4";
+import { ThemePicker } from "./ThemePicker";
 
 const TITLES: Record<string, string> = {
   "/": "Bugün", "/programlar": "Programlar", "/hocalar": "Hocalar", "/okullar": "Okullar", "/ulkeler": "Ülkeler", "/burslar": "Burslar", "/burslar/bloke-hesap": "Bloke hesap",
@@ -36,29 +36,62 @@ function pageTitle(path: string): string {
   return "";
 }
 
+function applyDomTheme(choice: ThemeChoice, systemDark: boolean) {
+  const active = resolveTheme(choice, systemDark);
+  if (choice === "system") document.documentElement.removeAttribute("data-theme");
+  else document.documentElement.setAttribute("data-theme", choice);
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", active.themeColor);
+}
+
 function useTheme() {
-  const media = window.matchMedia("(prefers-color-scheme: dark)");
-  const read = () => {
-    const a = document.documentElement.getAttribute("data-theme");
-    return a === "dark" || (a !== "light" && media.matches);
-  };
-  const [dark, setDark] = useState(read);
-  useEffect(() => {
-    const fn = () => setDark(read());
-    media.addEventListener("change", fn);
-    return () => media.removeEventListener("change", fn);
-  }, []);
-  const toggle = () => {
-    const next = dark ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
+  const [systemDark, setSystemDark] = useState(() => window.matchMedia("(prefers-color-scheme: dark)").matches);
+  const [choice, setChoice] = useState<ThemeChoice>(() => {
     try {
-      localStorage.setItem("mla_theme", next);
+      return parseThemeChoice(localStorage.getItem(THEME_STORAGE_KEY));
+    } catch {
+      return "system";
+    }
+  });
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    const onMedia = () => setSystemDark(media.matches);
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === THEME_STORAGE_KEY) setChoice(parseThemeChoice(e.newValue));
+    };
+    media.addEventListener("change", onMedia);
+    window.addEventListener("storage", onStorage);
+    return () => {
+      media.removeEventListener("change", onMedia);
+      window.removeEventListener("storage", onStorage);
+    };
+  }, []);
+  useEffect(() => {
+    applyDomTheme(choice, systemDark);
+  }, [choice, systemDark]);
+  const select = useCallback((next: ThemeChoice) => {
+    setChoice(next);
+    try {
+      if (next === "system") localStorage.removeItem(THEME_STORAGE_KEY);
+      else localStorage.setItem(THEME_STORAGE_KEY, next);
     } catch {
       /* ignore */
     }
-    setDark(!dark);
-  };
-  return { dark, toggle };
+  }, []);
+  const active = resolveTheme(choice, systemDark);
+  return { choice, active, systemDark, select };
+}
+
+function ThemeIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 21c.7 0 1.2-.55 1.2-1.2 0-.45-.18-.85-.48-1.18A1.8 1.8 0 0 1 14.25 15.5h2.25A4.5 4.5 0 0 0 21 11c0-4.42-4.03-8-9-8a9 9 0 0 0 0 18Z" />
+      <circle cx="8" cy="10.5" r=".95" fill="currentColor" stroke="none" />
+      <circle cx="11.5" cy="7.5" r=".95" fill="currentColor" stroke="none" />
+      <circle cx="15.8" cy="9.8" r=".95" fill="currentColor" stroke="none" />
+      <circle cx="8.6" cy="14.9" r="1.45" fill="var(--accent)" stroke="none" />
+    </svg>
+  );
 }
 
 function Ico({ d }: { d: string }) {
@@ -106,6 +139,8 @@ export function Layout() {
   });
   const [mobileOpen, setMobileOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
+  const [themeOpen, setThemeOpen] = useState(false);
+  const closeTheme = useCallback(() => setThemeOpen(false), []);
   const hideBand = () => {
     setBandHidden(true);
     try {
@@ -123,7 +158,7 @@ export function Layout() {
       /* ignore */
     }
   };
-  const { dark, toggle } = useTheme();
+  const { choice, active: activeTheme, systemDark, select: selectTheme } = useTheme();
   const loc = useLocation();
   const mainRef = useRef<HTMLElement>(null);
   const isMac = typeof navigator !== "undefined" && /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
@@ -252,10 +287,8 @@ export function Layout() {
               <Ico d={ICONS.profile} />
               <span className="sb-prof-t">Profil <span className="sb-prof-sub">· {profileSub}</span></span>
             </NavLink>
-            <button className="iconbtn ghost" type="button" onClick={toggle} aria-label={dark ? "Açık temaya geç" : "Koyu temaya geç"} title={dark ? "Açık temaya geç" : "Koyu temaya geç"}>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
-                {dark ? <><circle cx="12" cy="12" r="4.2" /><path d={SUN} /></> : <path d="M20 14.2A8.4 8.4 0 019.8 4 8.4 8.4 0 1020 14.2z" />}
-              </svg>
+            <button className={`iconbtn ghost${themeOpen ? " active" : ""}`} type="button" onClick={() => setThemeOpen(true)} aria-label={`Tema seç (etkin: ${activeTheme.name})`} aria-haspopup="dialog" aria-expanded={themeOpen} title={`Tema: ${activeTheme.name}`}>
+              <ThemeIcon />
             </button>
             <button className="iconbtn ghost sb-collapse" type="button" onClick={toggleCollapse} aria-label={collapsed ? "Kenar çubuğunu genişlet" : "Kenar çubuğunu daralt"} title={collapsed ? "Genişlet" : "Daralt"}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -274,10 +307,8 @@ export function Layout() {
             <button type="button" className="iconbtn" onClick={() => setCmdOpen(true)} aria-label="Atlasta ara">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
             </button>
-            <button className="iconbtn" type="button" onClick={toggle} aria-label={dark ? "Açık temaya geç" : "Koyu temaya geç"}>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
-                {dark ? <><circle cx="12" cy="12" r="4.2" /><path d={SUN} /></> : <path d="M20 14.2A8.4 8.4 0 019.8 4 8.4 8.4 0 1020 14.2z" />}
-              </svg>
+            <button className={`iconbtn${themeOpen ? " active" : ""}`} type="button" onClick={() => setThemeOpen(true)} aria-label={`Tema seç (etkin: ${activeTheme.name})`} aria-haspopup="dialog" aria-expanded={themeOpen} title={`Tema: ${activeTheme.name}`}>
+              <ThemeIcon />
             </button>
           </header>
 
@@ -308,7 +339,8 @@ export function Layout() {
         </div>
       </div>
 
-      <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} />
+      <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} onOpenTheme={() => setThemeOpen(true)} />
+      <ThemePicker open={themeOpen} choice={choice} active={activeTheme} systemDark={systemDark} onSelect={selectTheme} onClose={closeTheme} />
     </>
   );
 }
