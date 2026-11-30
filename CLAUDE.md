@@ -155,7 +155,7 @@ Güncel sayılar için `npm run check` çıktısına bak. Açık işler:
 - Bilinen küçük arayüz sorunları: detay sayfalarında üst menüde sekme seçili görünmüyor; mobilde uygunluk etiketi uzunsa "Takibe al" alt satıra iniyor; tema değişiminde 150 ms'lik geçiş; derleme 500 kB uyarısı veriyor.
 - Burslar (`/burslar`, 26 Ekim 2026): Erasmus Mundus programlarının çoğunun 2027 tarihleri Kasım–Aralık 2026'da yayımlanacak; çıkınca `programs[].calls`'a ekle. IYT, MAECI, Padova ve YLSY 2027 çağrıları henüz yok. Doğrulanamayanlar `docs/research-notes.md` → "Burslar ve geçim kanıtı".
 - Rankingler (`/rankingler`, 4 Kasım 2026): dört ülke, aynı 9 liste; "Hepsi" görünümü tabloları birleştirir (`mergeTables`), bu yüzden her `data/rankings/<kod>.json` aynı sıralama listesini aynı sırayla taşımalı (`check` denetler). Almanya, İtalya, Avusturya: en az bir listede ilk 500'e giren kurumlar. Türkiye: yalnızca atlastaki 10 okul (Galatasaray hiçbir listede yok). Sıralar yayımlandığı gibi metin olarak durur ("=143", "301–325"). THE CS ve QS CS 2026 baskısı; yenileri çıkınca dört dosyayı birlikte güncelle. CSRankings canlı veridir, değişir; Bologna, PoliTo, Napoli Federico II ve Milano Statale CSRankings'te yok.
-- Düşünülen ama yapılmayan: kırık bağlantıları otomatik tespit eden CI, GitHub Pages ile yayın.
+- Düşünülen ama yapılmayan: GitHub Pages ile yayın (CI kuruldu: `.github/workflows/ci.yml` ve `links.yml`).
 
 ## 8. Arayüz kuralları
 

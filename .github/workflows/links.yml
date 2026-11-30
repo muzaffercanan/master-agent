@@ -1,0 +1,79 @@
+name: Link Check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    name: Check external links
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check official links
+        run: |
+          set +e
+          npm run --silent links > links-report.txt 2>&1
+          status=$?
+          set -e
+
+          cat links-report.txt
+
+          if [ "$status" -ne 0 ] && ! grep -q "bağlantı kontrol edildi" links-report.txt; then
+            echo "::error title=Bağlantı kontrol betiği hatası::npm run links beklenmedik şekilde sonlandı (çıkış kodu: $status)"
+            exit "$status"
+          fi
+
+          headline=$(grep -m1 "bağlantı kontrol edildi" links-report.txt || head -n 1 links-report.txt)
+
+          {
+            echo "## Bağlantı Kontrolü (\`npm run links\`)"
+            echo ""
+            echo "$headline"
+            echo ""
+            echo "> **Not:** Boğaziçi, Koç, Özyeğin, PoliMi gibi bazı üniversite siteleri otomatik bot isteklerine HTTP 403/404 dönebilir (\`CLAUDE.md\` 6.4). Listelenen bağlantıları tarayıcıda doğrulayın."
+            if [ "$status" -ne 0 ]; then
+              echo ""
+              echo "<details open>"
+              echo "<summary>Sorunlu / erişilemeyen bağlantılar</summary>"
+              echo ""
+              echo '````text'
+              cat links-report.txt
+              echo '````'
+              echo ""
+              echo "</details>"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "$status" -ne 0 ]; then
+            echo "::warning title=Bağlantı kontrolü::$headline (bot engeli olasılığına karşı özeti inceleyin)"
+          fi
+
+      - name: Upload link check report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: links-report
+          path: links-report.txt
+          if-no-files-found: ignore
+          retention-days: 30

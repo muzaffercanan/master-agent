@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  verify:
+    name: Verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate dataset
+        run: npm run check
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Data completeness audit summary
+        run: |
+          audit_output=$(npm run --silent audit-data)
+          headline=$(printf '%s\n' "$audit_output" | head -n 1)
+          {
+            echo "## Veri Tamlık Taraması (\`audit-data\`)"
+            echo ""
+            echo "$headline"
+            echo ""
+            echo "<details>"
+            echo "<summary>Ayrıntılı liste</summary>"
+            echo ""
+            echo '````text'
+            printf '%s\n' "$audit_output"
+            echo '````'
+            echo ""
+            echo "</details>"
+          } >> "$GITHUB_STEP_SUMMARY"
