@@ -12,7 +12,7 @@ import { continueNumberedList, deletedNotes, filterLinkGroups, mergeNotes, nextI
 import { noteLink } from "../pages/Notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
 import { bavarian, checkRequirements, ectsFor, EMPTY_PROFILE, isProfileEmpty, minAles } from "./eligibility";
-import { audienceApplies, buildFundedViews, dedupeLinks, nextDeadline, pickProgramSources, programHref, schoolHref, singleTermOnly } from "./programs";
+import { audienceApplies, buildFundedViews, dedupeLinks, nextDeadline, pastDeadlines, pickProgramSources, programHref, schoolHref, singleTermOnly } from "./programs";
 import { yearlyCost } from "./cost";
 import { buildIcs } from "./ics";
 import { countdown, parseD, urgency, windowProgress } from "./dates";
@@ -29,6 +29,7 @@ import { fmtMoney } from "./money";
 import { toeflAtLeast, toeflAtMost, toeflBand, toeflBandRange } from "./toefl";
 import { examKind, examLabel } from "./exam";
 import { getTheme, isThemeId, parseThemeChoice, resolveTheme, THEMES, THEME_IDS } from "./themes";
+import { pastSummary } from "../components/ProgramRow";
 import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
 
@@ -106,6 +107,18 @@ describe("intakes", () => {
   ];
   it("next deadline skips past rounds and closed terms", () => {
     expect(nextDeadline(intakes, T)?.date).toBe("2027-05-31");
+    expect(pastDeadlines(intakes, T).map(p => p.date)).toEqual(["2026-07-15"]);
+  });
+  it("pastDeadlines orders most recent first, ignores open-only or today deadlines, and respects nonEU", () => {
+    const mixed: Intake[] = [
+      { term: "summer", cycle: "2027", offered: "yes", status: "kesin", rounds: [{ name: "1. dönem", open: "2026-10-01", deadline: "2026-11-01", audience: "all" }, { name: "2. dönem", open: "2026-12-15", deadline: "2027-01-15", audience: "eu" }] },
+      { term: "fall", cycle: "2027-28", offered: "yes", status: "tahmin", rounds: [{ name: "açık", open: "2026-10-01", audience: "all" }, { name: "bugün", deadline: "2026-12-01", audience: "all" }, { name: "erken", deadline: "2026-11-20", audience: "non-eu" }, { name: "ab-geçti", deadline: "2026-11-25", audience: "eu" }] },
+      { term: "winter", cycle: "2026-27", offered: "no", status: "kesin", rounds: [{ name: "kapalı", deadline: "2026-08-01", audience: "all" }] },
+    ];
+    const ref = parseD("2026-12-01");
+    expect(pastDeadlines(mixed, ref, true).map(p => p.date)).toEqual(["2026-11-20", "2026-11-01"]);
+    expect(pastDeadlines(mixed, ref, false).map(p => p.date)).toEqual(["2026-11-25", "2026-11-01"]);
+    expect(nextDeadline(mixed, ref, true)?.date).toBe("2026-12-01");
   });
   it("skips rounds meant for the other group of applicants", () => {
     const two: Intake[] = [{ term: "winter", cycle: "2027-28", offered: "yes", status: "kesin", rounds: [{ name: "AB", deadline: "2027-07-15", audience: "eu" }, { name: "AB dışı", deadline: "2027-05-31", audience: "non-eu" }, { name: "erken", deadline: "2027-08-01", audience: "all" }] }];
@@ -1672,5 +1685,66 @@ describe("themes", () => {
       expect(contrastRatio(vars["--star"], vars["--paper"]), `${t.id}: --star on --paper`).toBeGreaterThanOrEqual(minStar);
       expect(contrastRatio(vars["--star"], vars["--sunk"]), `${t.id}: --star on --sunk`).toBeGreaterThanOrEqual(minStar);
     }
+  });
+});
+
+describe("missed deadlines filter", () => {
+  const T = parseD("2026-12-01");
+  const fx: Fx = { date: "2026-10-23", source: "", perEUR: { EUR: 1 } };
+  const country = { code: "de", name: "Almanya", flag: "DE", currency: "EUR", terms: { summer: { name: "Yaz", starts: "Nis" }, winter: { name: "Kış", starts: "Eki" } }, summary: "", facts: [], regionalFees: [], scholarships: [], timeline: [], sources: [], verifiedAt: "2026-11-01" } as unknown as Country;
+  const mkView = (id: string, intakes: Intake[]) => ({
+    key: `${id}/cs`,
+    uni: { id, short: id, name: id, country: "de", city: "X", type: "state", topTier: false, languages: ["en"], rankings: {}, intakes: [], scholarships: [], people: [], links: [], sources: [], verifiedAt: "2026-11-01", programs: [] },
+    program: { id: "cs", name: id, degree: "M.Sc.", levels: ["master-thesis"], fields: ["core"], languages: ["en"], scholarships: [], links: [], sources: [], unverified: [] },
+    country,
+    intakes,
+    requirements: {},
+    costs: { tuition: { kind: "free" } },
+    scholarships: [],
+    nationalScholarships: [],
+  }) as unknown as ProgramView;
+
+  const viewsList = [
+    mkView("closed", [
+      { term: "summer", cycle: "2027", offered: "yes", status: "kesin", rounds: [{ name: "normal", deadline: "2026-11-15", audience: "all" }, { name: "AEA", deadline: "2027-01-15", audience: "eu" }] },
+    ]),
+    mkView("closedRecent", [
+      { term: "summer", cycle: "2027", offered: "yes", status: "kesin", rounds: [{ name: "1. tur", deadline: "2026-10-15", audience: "all" }, { name: "2. tur", deadline: "2026-11-25", audience: "all" }] },
+    ]),
+    mkView("partial", [
+      { term: "summer", cycle: "2027", offered: "yes", status: "kesin", rounds: [{ name: "normal", deadline: "2026-11-30", audience: "all" }] },
+      { term: "winter", cycle: "2027-28", offered: "yes", status: "tahmin", rounds: [{ name: "normal", deadline: "2027-05-31", audience: "all" }] },
+    ]),
+    mkView("openPastOnly", [
+      { term: "winter", cycle: "2027-28", offered: "yes", status: "tahmin", rounds: [{ name: "normal", open: "2026-10-01", audience: "all" }] },
+    ]),
+    mkView("upcomingOnly", [
+      { term: "winter", cycle: "2027-28", offered: "yes", status: "kesin", rounds: [{ name: "normal", deadline: "2027-03-15", audience: "all" }] },
+    ]),
+    mkView("noDates", []),
+  ];
+  const derived = derive(viewsList, { profile: { ...EMPTY_PROFILE, nonEU: true }, fx, T });
+
+  it("filters closed vs any missed deadlines and sorts appropriately", () => {
+    const run = (patch: Partial<typeof DEFAULT_FILTERS>) => applyFilters(derived, { ...DEFAULT_FILTERS, ...patch }, { shortlist: [], T }).map(d => d.view.uni.id);
+    expect(run({ missed: "closed" })).toEqual(["closedRecent", "closed"]);
+    expect(run({ missed: "any" })).toEqual(["partial", "closedRecent", "closed"]);
+    expect(run({ missed: "any", due: 200 })).toEqual(["partial"]);
+    expect(run({})).toEqual(["upcomingOnly", "partial", "closedRecent", "closed", "noDates", "openPastOnly"]);
+  });
+
+  it("round-trips missed filter through URL params", () => {
+    expect(serializeFilters({ ...DEFAULT_FILTERS, missed: "closed" }).toString()).toBe("missed=closed");
+    expect(parseFilters(new URLSearchParams("missed=any")).missed).toBe("any");
+    expect(parseFilters(new URLSearchParams("missed=bogus")).missed).toBe("");
+  });
+
+  it("formats pastSummary with daysAgo, term name, extra count, and multi-round title", () => {
+    const closedRecent = derived.find(d => d.view.uni.id === "closedRecent")!;
+    const sum = pastSummary(closedRecent, T)!;
+    expect(sum).toMatchObject({ date: "2026-11-25", term: "Yaz", daysAgo: 6, extra: 1, status: "kesin" });
+    expect(sum.title).toContain("Yaz 2027 (2. tur): 25 Kasım 2026");
+    expect(sum.title).toContain("Yaz 2027 (1. tur): 15 Ekim 2026");
+    expect(pastSummary(derived.find(d => d.view.uni.id === "noDates")!, T)).toBeNull();
   });
 });

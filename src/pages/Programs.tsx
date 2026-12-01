@@ -7,7 +7,7 @@ import { countries, data, liveKeys, views } from "../state/data";
 import { EM_COUNTRY, programHref, schoolHref } from "../lib/programs";
 import { MAX_COMPARE, useStore } from "../state/store";
 import { countBy, FilterGroup, loadPresets, savePresetsToStorage, type FilterPreset } from "../components/Explorer";
-import { costText, emFundingNote, ProgramRow, reqSummary } from "../components/ProgramRow";
+import { costText, emFundingNote, pastSummary, ProgramRow, reqSummary } from "../components/ProgramRow";
 import { EligBadge, Flag, StarButton, TermTags, WorldRank } from "../components/bits";
 import { isProfileEmpty } from "../lib/eligibility";
 import { toeflBand, toeflBandRange } from "../lib/toefl";
@@ -99,6 +99,9 @@ export function ProgramsPage() {
   const derived = useMemo(() => derive(views, { profile, fx: data.fx, T }), [profile, T]);
   const results = useMemo(() => applyFilters(derived, f, { shortlist, T, hidden }), [derived, f, shortlist, T, hidden]);
   const hiddenCount = useMemo(() => views.filter(v => isHidden(v, hidden)).length, [hidden]);
+  const visibleDerived = useMemo(() => (f.hid ? derived : derived.filter(d => !isHidden(d.view, hidden))), [derived, f.hid, hidden]);
+  const closedCount = useMemo(() => visibleDerived.filter(d => d.next == null && d.past.length > 0).length, [visibleDerived]);
+  const anyMissedCount = useMemo(() => visibleDerived.filter(d => d.past.length > 0).length, [visibleDerived]);
 
   const set = (patch: Partial<Filters>) => setSp(serializeFilters({ ...f, ...patch }), { replace: true, preventScrollReset: true });
   const toggle = (k: ListKey, v: string) => set({ [k]: f[k].includes(v) ? f[k].filter(x => x !== v) : [...f[k], v] } as Partial<Filters>);
@@ -130,6 +133,20 @@ export function ProgramsPage() {
         <button key={v} type="button" className="chipbtn" aria-pressed={f[k].includes(v)} onClick={() => toggle(k, v)}>
           {label}
           {n != null && <span className="n">{n}</span>}
+        </button>
+      ))}
+    </div>
+  );
+  const missedChips = (
+    <div className="chips">
+      {([
+        ["closed", "Tarihi tamamen geçen", closedCount],
+        ["any", "En az bir turu geçen", anyMissedCount],
+      ] as const).map(([v, l, n]) => (
+        <button key={v} type="button" className="chipbtn" aria-pressed={f.missed === v}
+          onClick={() => set({ missed: f.missed === v ? "" : v, ...(v === "closed" && f.missed !== v ? { due: null } : {}) })}>
+          {l}
+          <span className="n">{n}</span>
         </button>
       ))}
     </div>
@@ -167,6 +184,7 @@ export function ProgramsPage() {
   if (f.scope) active.push([f.scope === "tr" ? "Türkiye" : "Yurt dışı", () => set({ scope: "" })]);
   if (f.single) active.push(["Tek dönem alanlar", () => set({ single: false })]);
   if (f.due != null) active.push([`${f.due} gün içinde son başvuru`, () => set({ due: null })]);
+  if (f.missed) active.push([f.missed === "closed" ? "Tarihi tamamen geçenler" : "En az bir turu geçenler", () => set({ missed: "" })]);
   if (f.elig) active.push([f.elig === "ok" ? "Profilime uyanlar" : "Uyan + sınırda", () => set({ elig: "" })]);
   if (f.free) active.push(["Öğrenim ücreti yok", () => set({ free: false })]);
   if (f.maxEur != null) active.push([`≤ €${f.maxEur}/yıl`, () => set({ maxEur: null })]);
@@ -188,7 +206,7 @@ export function ProgramsPage() {
   const countryBtnLabel = f.country.length
     ? (f.country.length <= 2 ? `Ülke: ${f.country.map(c => countryOpts.find(x => x.code === c)?.name ?? c).join(", ")}` : `Ülke (${f.country.length})`)
     : f.scope ? (f.scope === "tr" ? "Ülke: Türkiye" : "Ülke: Yurt dışı") : "Ülke";
-  const termParts = [...f.term.map(t => TERM_LABEL[t]), f.single ? "Tek dönem" : null, f.due != null ? `≤ ${f.due} gün` : null].filter(Boolean);
+  const termParts = [...f.term.map(t => TERM_LABEL[t]), f.single ? "Tek dönem" : null, f.due != null ? `≤ ${f.due} gün` : null, f.missed === "closed" ? "Tamamen geçmiş" : f.missed === "any" ? "Turu geçmiş" : null].filter(Boolean);
   const termBtnLabel = termParts.length ? `Dönem: ${termParts.join(", ")}` : "Dönem";
   const eligBtnLabel = f.elig === "ok" ? "Uygunluk: Uyanlar" : f.elig === "okNear" ? "Uygunluk: + Sınırda" : "Uygunluk";
   const costBtnLabel = f.free ? "Ücret: Ücretsiz" : f.maxEur != null ? `Ücret: ≤ €${f.maxEur}` : f.regional === "no" ? "Bölgeselsiz" : f.regional === "yes" ? "Bölgesel ücretli" : f.schol ? "Ücret: Burslu" : "Ücret";
@@ -272,12 +290,16 @@ export function ProgramsPage() {
                   <span className="hint">Son başvuru süresi</span>
                   <div className="chips">
                     {[30, 60, 90, 180].map(d => (
-                      <button key={d} type="button" className="chipbtn" aria-pressed={f.due === d} onClick={() => set({ due: f.due === d ? null : d })}>≤ {d} gün</button>
+                      <button key={d} type="button" className="chipbtn" aria-pressed={f.due === d} onClick={() => set({ due: f.due === d ? null : d, ...(f.missed === "closed" ? { missed: "" } : {}) })}>≤ {d} gün</button>
                     ))}
                   </div>
                 </div>
+                <div className="subfield">
+                  <span className="hint">Kaçırılan tarihler</span>
+                  {missedChips}
+                </div>
                 {termParts.length > 0 && (
-                  <button type="button" className="fclear" onClick={() => set({ term: [], single: false, due: null })}>Temizle</button>
+                  <button type="button" className="fclear" onClick={() => set({ term: [], single: false, due: null, missed: "" })}>Temizle</button>
                 )}
               </div>
             )}
@@ -386,6 +408,7 @@ export function ProgramsPage() {
                   const inCmp = compare.includes(v.key);
                   const reqBits = reqSummary(v, profile);
                   const cd = next ? countdown(next.kind === "open" ? next.date : next.round.open, next.kind === "deadline" ? next.date : undefined, T) : null;
+                  const pastInfo = pastSummary(d, T);
                   const costSub = v.funded ? emFundingNote(d) : d.cost.hasRegionalFee ? "bölgesel dahil" : v.scholarships.length > 0 ? `${v.scholarships.length} burs` : null;
                   return (
                     <tr key={v.key} className={sl ? "sl" : undefined}>
@@ -400,13 +423,23 @@ export function ProgramsPage() {
                         </div>
                       </td>
                       <td><TermTags intakes={v.intakes} labels={v.country.terms} /></td>
-                      <td className="dcell">
+                      <td className="dcell" title={pastInfo && (!next || f.missed) ? pastInfo.title : undefined}>
                         {next ? (
                           <>
                             <span className="num">{fmtShort(next.date)}</span>
                             {next.kind === "open" && <span className="muted small"> açılış</span>}
                             {next.intake.status === "tahmin" && <span className="muted small"> <i>(tahmin)</i></span>}
                             {cd && <span className={`dcell-sub${cd.soon && !cd.past ? " soon" : ""}`}>{cd.text}</span>}
+                            {f.missed && pastInfo && (
+                              <span className="dcell-sub past">kaçan: {fmtShort(pastInfo.date)} · {pastInfo.term}{pastInfo.extra > 0 ? ` (+${pastInfo.extra})` : ""}</span>
+                            )}
+                          </>
+                        ) : pastInfo ? (
+                          <>
+                            <span className="num">{fmtShort(pastInfo.date)}</span>
+                            <span className="muted small"> · {pastInfo.term}</span>
+                            {pastInfo.status === "tahmin" && <span className="muted small"> <i>(tahmin)</i></span>}
+                            <span className="dcell-sub past">{pastInfo.daysAgo} gün önce geçti{pastInfo.extra > 0 ? ` (+${pastInfo.extra})` : ""}</span>
                           </>
                         ) : (
                           <span className="muted">—</span>
@@ -440,12 +473,12 @@ export function ProgramsPage() {
             </table>
           </div>
           <div className="plist ptbl-cards-mobile">
-            {results.map(d => <ProgramRow key={d.view.key} d={d} />)}
+            {results.map(d => <ProgramRow key={d.view.key} d={d} showMissed={f.missed !== ""} />)}
           </div>
         </>
       ) : (
         <div className="plist">
-          {results.map(d => <ProgramRow key={d.view.key} d={d} />)}
+          {results.map(d => <ProgramRow key={d.view.key} d={d} showMissed={f.missed !== ""} />)}
         </div>
       )}
 
@@ -531,13 +564,16 @@ export function ProgramsPage() {
                   <label className="check"><input type="checkbox" checked={f.single} onChange={e => set({ single: e.target.checked })} /> Yalnızca tek dönem alanlar</label>
                   <div className="chips">
                     {[30, 60, 90, 180].map(d => (
-                      <button key={d} type="button" className="chipbtn" aria-pressed={f.due === d} onClick={() => set({ due: f.due === d ? null : d })}>≤ {d} gün</button>
+                      <button key={d} type="button" className="chipbtn" aria-pressed={f.due === d} onClick={() => set({ due: f.due === d ? null : d, ...(f.missed === "closed" ? { missed: "" } : {}) })}>≤ {d} gün</button>
                     ))}
                   </div>
                   <span className="hint">Gün filtresi: son başvurusu bu süre içinde olanlar</span>
+                  <span className="hint">Kaçırılan tarihler</span>
+                  {missedChips}
+                  <span className="hint">Tamamen geçen: yaklaşan başka dönemi kalmayanlar. Turu geçen: erken turu kapanıp sonraki dönemi açık olabilenler.</span>
                 </>,
                 undefined,
-                f.term.length + (f.single ? 1 : 0) + (f.due != null ? 1 : 0),
+                f.term.length + (f.single ? 1 : 0) + (f.due != null ? 1 : 0) + (f.missed ? 1 : 0),
               )}
               {group(
                 "Giriş sınavı",
