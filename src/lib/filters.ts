@@ -2,7 +2,7 @@
 import type { Fx, University } from "../schema";
 import { bavarian, checkRequirements, type CheckResult, type Profile } from "./eligibility";
 import { yearlyCost, type CostSummary } from "./cost";
-import { nextDeadline, offeredTerms, singleTermOnly, type NextDate, type ProgramView } from "./programs";
+import { nextDeadline, offeredTerms, pastDeadlines, singleTermOnly, type NextDate, type PastDate, type ProgramView } from "./programs";
 import { daysBetween, parseD } from "./dates";
 import { fold } from "./text";
 import { rankPos } from "./rank";
@@ -20,6 +20,7 @@ export interface Filters {
   term: string[];
   single: boolean;
   due: number | null;
+  missed: "" | "closed" | "any";
   elig: "" | "ok" | "okNear";
   free: boolean;
   maxEur: number | null;
@@ -49,7 +50,7 @@ export interface Filters {
 }
 
 export const DEFAULT_FILTERS: Filters = {
-  scope: "", country: [], city: [], uni: [], field: [], level: [], lang: [], term: [], single: false, due: null, elig: "",
+  scope: "", country: [], city: [], uni: [], field: [], level: [], lang: [], term: [], single: false, due: null, missed: "", elig: "",
   free: false, maxEur: null, regional: "", schol: false, exam: [], maxIelts: null, minToefl: null, minToeflBand: null, maxToefl: null, maxToeflBand: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
 };
 
@@ -75,6 +76,8 @@ export function parseFilters(sp: URLSearchParams): Filters {
   }
   const scope = sp.get("scope");
   f.scope = scope === "tr" || scope === "abroad" ? scope : "";
+  const missed = sp.get("missed");
+  f.missed = missed === "closed" || missed === "any" ? missed : "";
   const elig = sp.get("elig");
   f.elig = elig === "ok" || elig === "okNear" ? elig : "";
   const reg = sp.get("regional");
@@ -91,6 +94,7 @@ export function serializeFilters(f: Filters): URLSearchParams {
   for (const k of BOOLS) if (f[k]) sp.set(k, "1");
   for (const k of NUMS) if (f[k] != null) sp.set(k, String(f[k]));
   if (f.scope) sp.set("scope", f.scope);
+  if (f.missed) sp.set("missed", f.missed);
   if (f.elig) sp.set("elig", f.elig);
   if (f.regional) sp.set("regional", f.regional);
   if (f.q) sp.set("q", f.q);
@@ -101,6 +105,7 @@ export function serializeFilters(f: Filters): URLSearchParams {
 export interface Derived {
   view: ProgramView;
   next: NextDate | null;
+  past: PastDate[];
   cost: CostSummary;
   check: CheckResult;
 }
@@ -109,6 +114,7 @@ export function derive(views: ProgramView[], ctx: { profile: Profile; fx: Fx; T:
   return views.map(view => ({
     view,
     next: nextDeadline(view.intakes, ctx.T, ctx.profile.nonEU),
+    past: pastDeadlines(view.intakes, ctx.T, ctx.profile.nonEU),
     cost: yearlyCost(view, ctx.fx, ctx.profile.nonEU),
     check: checkRequirements(view.requirements, ctx.profile, view.country),
   }));
@@ -141,7 +147,7 @@ const ELIG_ORDER: Record<CheckResult["overall"], number> = { ok: 0, near: 1, unk
 
 export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: string[]; T: Date; hidden?: string[] }): Derived[] {
   const hidden = ctx.hidden ?? [];
-  const out = items.filter(({ view: v, next, cost, check }) => {
+  const out = items.filter(({ view: v, next, past, cost, check }) => {
     if (!f.hid && hidden.length && isHidden(v, hidden)) return false;
     if (f.scope === "tr" && v.uni.country !== "tr") return false;
     if (f.scope === "abroad" && v.uni.country === "tr") return false;
@@ -159,6 +165,9 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     if (f.due != null) {
       if (!next || next.kind !== "deadline" || daysBetween(ctx.T, parseD(next.date)) > f.due) return false;
     }
+    const missedDates = past ?? [];
+    if (f.missed === "closed" && (next != null || !missedDates.length)) return false;
+    if (f.missed === "any" && !missedDates.length) return false;
     if (f.elig === "ok" && check.overall !== "ok") return false;
     if (f.elig === "okNear" && check.overall !== "ok" && check.overall !== "near") return false;
     if (f.free && !cost.tuitionFree) return false;
@@ -188,15 +197,17 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     return matchesQuery(v, f.q);
   });
   const byName = (a: Derived, b: Derived) => a.view.program.name.localeCompare(b.view.program.name, "tr");
+  const byLastPastDesc = (a: Derived, b: Derived) => (b.past?.[0]?.date ?? "").localeCompare(a.past?.[0]?.date ?? "");
+  const byNext = (a: Derived, b: Derived) => (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999") || (!a.next && !b.next ? byLastPastDesc(a, b) : 0);
   // THE world rank by its best position; schools outside the ranking go last
   const worldRank = (d: Derived) => (d.view.uni.rankings.theWorld ? rankPos(d.view.uni.rankings.theWorld.rank) : undefined) ?? Infinity;
   const sorters: Record<Filters["sort"], (a: Derived, b: Derived) => number> = {
-    deadline: (a, b) => (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999") || byName(a, b),
+    deadline: (a, b) => (f.missed ? byLastPastDesc(a, b) || byNext(a, b) : byNext(a, b)) || byName(a, b),
     cost: (a, b) => (a.cost.eurPerYear ?? Infinity) - (b.cost.eurPerYear ?? Infinity) || byName(a, b),
     name: byName,
     uni: (a, b) => a.view.uni.short.localeCompare(b.view.uni.short, "tr") || byName(a, b),
     rank: (a, b) => worldRank(a) - worldRank(b) || a.view.uni.short.localeCompare(b.view.uni.short, "tr") || byName(a, b),
-    elig: (a, b) => ELIG_ORDER[a.check.overall] - ELIG_ORDER[b.check.overall] || (a.next?.date ?? "9999").localeCompare(b.next?.date ?? "9999") || byName(a, b),
+    elig: (a, b) => ELIG_ORDER[a.check.overall] - ELIG_ORDER[b.check.overall] || byNext(a, b) || byName(a, b),
   };
   return out.sort(sorters[f.sort]);
 }

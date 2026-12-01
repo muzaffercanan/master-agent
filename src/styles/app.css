@@ -293,6 +293,7 @@ textarea{width:100%;min-height:76px;resize:vertical;line-height:1.5}
 .ptbl .dcell{white-space:nowrap;font-variant-numeric:tabular-nums}
 .ptbl .dcell-sub{display:block;font-size:.75rem;color:var(--muted);margin-top:1px}
 .ptbl .dcell-sub.soon{color:var(--bad);font-weight:600}
+.ptbl .dcell-sub.past{color:var(--warn);font-weight:500}
 .ptbl .rcell{min-width:155px;max-width:230px;color:var(--ink-2);font-size:.8rem;line-height:1.4}
 .ptbl .mcell{white-space:nowrap;font-weight:500;font-variant-numeric:tabular-nums}
 .ptbl .mcell-sub{display:block;font-size:.73rem;font-weight:400;color:var(--muted)}
@@ -352,6 +353,7 @@ textarea{width:100%;min-height:76px;resize:vertical;line-height:1.5}
 
 .deadline{font-size:.8rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
 .deadline.soon{color:var(--bad);font-weight:600}
+.deadline.past{color:var(--warn);font-weight:500}
 .dbar{display:block;height:3px;max-width:130px;border-radius:99px;background:var(--sunk);overflow:hidden;margin-top:3px}
 .dbar > i{display:block;height:100%;border-radius:inherit;background:var(--ok)}
 .dbar.near > i{background:var(--warn)}

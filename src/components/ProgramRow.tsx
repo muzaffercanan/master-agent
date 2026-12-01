@@ -2,9 +2,9 @@ import { Link } from "react-router-dom";
 import type { Profile } from "../lib/eligibility";
 import type { Derived } from "../lib/filters";
 import { alesLabel } from "../lib/filters";
-import { fmt } from "../lib/dates";
+import { daysBetween, fmt, parseD, today } from "../lib/dates";
 import { fmtAmount, fmtMoney } from "../lib/money";
-import { LANG_LABEL, LEVEL_LABEL } from "../lib/text";
+import { LANG_LABEL, LEVEL_LABEL, TERM_LABEL } from "../lib/text";
 import { programHref, schoolHref, type ProgramView } from "../lib/programs";
 import { PROGRAM_SCHOL_LABEL } from "../lib/scholarships";
 import { MAX_COMPARE, useStore } from "../state/store";
@@ -41,12 +41,30 @@ export function reqSummary(v: ProgramView, profile: Profile): string[] {
   ].filter((x): x is string => Boolean(x));
 }
 
-export function ProgramRow({ d }: { d: Derived }) {
+/** Summary of already-passed applicable deadlines, most recent first. */
+export function pastSummary(d: Derived, T: Date): { date: string; term: string; daysAgo: number; extra: number; status: "kesin" | "tahmin"; title: string } | null {
+  const past = d.past ?? [];
+  if (!past.length) return null;
+  const first = past[0];
+  const termName = (p: (typeof past)[number]) => d.view.country.terms[p.intake.term]?.name ?? TERM_LABEL[p.intake.term];
+  const title = past.map(p => `${termName(p)} ${p.intake.cycle}${p.round.name !== "normal" ? ` (${p.round.name})` : ""}: ${fmt(p.date)}`).join("\n");
+  return {
+    date: first.date,
+    term: termName(first),
+    daysAgo: daysBetween(parseD(first.date), T),
+    extra: past.length - 1,
+    status: first.intake.status,
+    title,
+  };
+}
+
+export function ProgramRow({ d, showMissed = false }: { d: Derived; showMissed?: boolean }) {
   const { shortlist, toggleShortlist, compare, toggleCompare, tracker, setTrack, profile } = useStore();
   const { view: v, next, check } = d;
   const sl = shortlist.includes(v.key);
   const inCmp = compare.includes(v.key);
   const reqBits = reqSummary(v, profile);
+  const pastInfo = pastSummary(d, today());
 
   return (
     <article className={`prow${sl ? " sl" : ""}`}>
@@ -82,8 +100,8 @@ export function ProgramRow({ d }: { d: Derived }) {
           <span className="k">Dönem</span>
           <TermTags intakes={v.intakes} labels={v.country.terms} />
         </div>
-        <div className="fact">
-          <span className="k">Sonraki tarih</span>
+        <div className="fact" title={pastInfo && (!next || showMissed) ? pastInfo.title : undefined}>
+          <span className="k">{!next && pastInfo ? "Son tarih" : "Sonraki tarih"}</span>
           {next ? (
             <>
               <span className="when">
@@ -92,6 +110,20 @@ export function ProgramRow({ d }: { d: Derived }) {
               </span>
               <Countdown s={next.kind === "open" ? next.date : next.round.open} e={next.kind === "deadline" ? next.date : undefined} />
               {next.kind === "deadline" && <DeadlineBar open={next.round.open} deadline={next.date} />}
+              {showMissed && pastInfo && (
+                <span className="deadline past">
+                  Kaçan: {fmt(pastInfo.date)} ({pastInfo.term} · {pastInfo.daysAgo} gün önce{pastInfo.extra > 0 ? `, +${pastInfo.extra}` : ""})
+                </span>
+              )}
+            </>
+          ) : pastInfo ? (
+            <>
+              <span className="when">
+                Son gün <span className="num">{fmt(pastInfo.date)}</span>
+                <span className="muted"> · {pastInfo.term}</span>
+                {pastInfo.status === "tahmin" && <span className="muted"> (tahmin)</span>}
+              </span>
+              <span className="deadline past">{pastInfo.daysAgo} gün önce geçti{pastInfo.extra > 0 ? ` (+${pastInfo.extra} önceki)` : ""}</span>
             </>
           ) : (
             <span className="muted">Yaklaşan tarih yok</span>

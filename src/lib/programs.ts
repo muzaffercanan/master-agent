@@ -170,9 +170,25 @@ export interface NextDate {
   round: Round;
 }
 
+export interface PastDate {
+  date: string;
+  intake: Intake;
+  round: Round;
+}
+
 /** Whether a round or fee meant for `a` concerns the applicant (Turkish citizens are the non-EU case). */
 export function audienceApplies(a: Audience, nonEU: boolean): boolean {
   return a === "all" || (nonEU ? a === "non-eu" || a === "tr" : a === "eu");
+}
+
+function* applicableRounds(intakes: Intake[], nonEU?: boolean): Generator<{ intake: Intake; round: Round }> {
+  for (const intake of intakes) {
+    if (intake.offered === "no") continue;
+    for (const round of intake.rounds) {
+      if (nonEU != null && !audienceApplies(round.audience, nonEU)) continue;
+      yield { intake, round };
+    }
+  }
 }
 
 /**
@@ -181,20 +197,25 @@ export function audienceApplies(a: Audience, nonEU: boolean): boolean {
  */
 export function nextDeadline(intakes: Intake[], T: Date, nonEU?: boolean): NextDate | null {
   let best: NextDate | null = null;
-  for (const intake of intakes) {
-    if (intake.offered === "no") continue;
-    for (const round of intake.rounds) {
-      if (nonEU != null && !audienceApplies(round.audience, nonEU)) continue;
-      const cand: NextDate | null = round.deadline
-        ? { date: round.deadline, kind: "deadline", intake, round }
-        : round.open
-          ? { date: round.open, kind: "open", intake, round }
-          : null;
-      if (!cand || parseD(cand.date) < T) continue;
-      if (!best || cand.date < best.date) best = cand;
-    }
+  for (const { intake, round } of applicableRounds(intakes, nonEU)) {
+    const cand: NextDate | null = round.deadline
+      ? { date: round.deadline, kind: "deadline", intake, round }
+      : round.open
+        ? { date: round.open, kind: "open", intake, round }
+        : null;
+    if (!cand || parseD(cand.date) < T) continue;
+    if (!best || cand.date < best.date) best = cand;
   }
   return best;
+}
+
+/** Applicable deadlines strictly before `T`, sorted most recently missed first. */
+export function pastDeadlines(intakes: Intake[], T: Date, nonEU?: boolean): PastDate[] {
+  const out: PastDate[] = [];
+  for (const { intake, round } of applicableRounds(intakes, nonEU)) {
+    if (round.deadline && parseD(round.deadline) < T) out.push({ date: round.deadline, intake, round });
+  }
+  return out.sort((a, b) => b.date.localeCompare(a.date));
 }
 
 /** Deduplicates links by URL, keeping the first occurrence. */
