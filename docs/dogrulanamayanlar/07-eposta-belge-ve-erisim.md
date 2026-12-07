@@ -47,7 +47,7 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Şu an: `checklist.json` → `c-passport` genel uyarı.
   - Nereden: `digital.diplo.de/studium` başvuru ekranı veya Ankara/İstanbul temsilciliği.
 - [ ] **Kariyer brainstorm kayıtlarındaki deneyimler (18 Kasım 2026 incelemesi)**
-  - Ne: Work and Travel (ABD, 2025 yazı; yer, aylar, iş), Dream Games case'ini geçmek, Yapı Kredi / AI Multiple (Singapur) / Hollanda / Dubai süreçleri, Madlen'den sonraki 30–40 günlük SQL-algoritma-.NET çalışması.
+  - Ne: Work and Travel (ABD, 2025 yazı; yer, aylar, iş), Dream Games case'ini geçmek, Yapı Kredi / AI Multiple (Singapur) / Hollanda / Dubai süreçleri, Madlen'den sonraki 30–40 günlük SQL-algoritma-.NET çalışması. 7 Aralık 2026 ekleme: birinci kayıtta AI Multiple veri analisti case'i için "YouTube'dan bilgi çeken bir uygulama" yaptığı geçiyor; içeriği (veri, analiz, çıktı) bilinmiyor, `profil/basvuru/niyet-mektubu/malzeme-bankasi.md` kullanıcıya sordu.
   - Neden: yalnızca kullanıcının sesli kayıt dökümündeki anlatımı; klasörde belge yok, Work and Travel CV'de de yok. Birinci dökümün 30. dakikadan sonrası yazıya geçmemiş.
   - Şu an: Soru-Cevap `niyet-mektubu-brainstorm` bu maddeleri "yalnızca anlatım" etiketiyle veriyor.
   - Nereden: kullanıcının kendisi (Work and Travel için sponsor/program belgesi).
