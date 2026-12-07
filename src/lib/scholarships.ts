@@ -6,13 +6,14 @@ import { parseD } from "./dates";
 import { convert } from "./money";
 import { fold } from "./text";
 
-export const CATEGORY_ORDER: FundingCategory[] = ["eu", "de", "it", "tr", "other"];
+export const CATEGORY_ORDER: FundingCategory[] = ["eu", "de", "it", "tr", "gulf", "other"];
 export const CATEGORY_LABEL: Record<FundingCategory, { name: string; desc: string }> = {
   eu: { name: "AB programları", desc: "Avrupa Birliği fonlu burslar; birden fazla ülkede geçerli." },
   de: { name: "Almanya", desc: "DAAD, Alman devleti ve Alman vakıflarının bursları." },
   it: { name: "İtalya", desc: "İtalyan devleti, bölgeler ve üniversitelerin bursları." },
   tr: { name: "Türkiye kaynaklı", desc: "Türk devleti ve vakıflarının yurt içi ve yurt dışı bursları." },
-  other: { name: "Diğer ülkeler", desc: "Kapsamdaki dört ülke dışında, Türk öğrencilere açık (ya da kapalı) bilinen burslar." },
+  gulf: { name: "Körfez", desc: "Katar, Suudi Arabistan ve BAE üniversitelerinin kendi bursları; programa başvuruyla birlikte değerlendirilir." },
+  other: { name: "Diğer ülkeler", desc: "Atlastaki ülkeler dışında, Türk öğrencilere açık (ya da kapalı) bilinen burslar." },
 };
 
 export const LEVEL_LABEL: Record<Funding["level"], string> = { full: "Tam burs", partial: "Kısmi burs", small: "Destek" };

@@ -300,7 +300,7 @@ export const Country = z.object({
 });
 
 /** Who runs a scholarship scheme; groups the scholarships page. */
-export const FundingCategory = z.enum(["eu", "de", "it", "tr", "other"]);
+export const FundingCategory = z.enum(["eu", "de", "it", "tr", "gulf", "other"]);
 /** Lowercase ISO 3166 code of a study country; may be outside the four researched countries. */
 export const CountryCode = z.string().regex(/^[a-z]{2}$/, "ülke kodu iki küçük harf olmalı");
 

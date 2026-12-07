@@ -1,0 +1,55 @@
+{
+  "id": "kaust-fellowship",
+  "name": "KAUST Fellowship",
+  "provider": "King Abdullah University of Science and Technology (KAUST)",
+  "category": "gulf",
+  "hostCountries": ["sa"],
+  "summary": "KAUST'a kabul edilen her yüksek lisans ve doktora öğrencisine otomatik verilir; ayrı başvuru yok. Öğrenim ücreti ve bench fee (yılda 35.000 USD'ye kadar), yüksek lisansta yılda 20.000 USD maaş, kampüste konut, sağlık sigortası, vize ve taşınma masrafı. KAUST'a göre toplam değeri yılda 70–80 bin USD.",
+  "level": "full",
+  "tuition": "covered",
+  "tuitionNote": "Öğrenim ücreti ve bench fee, yılda 35.000 USD'ye kadar.",
+  "stipend": { "amount": 20000, "currency": "USD", "per": "year" },
+  "stipendNote": "Aylık ödenir; doktorada yılda 25.000–30.000 USD. KAUST'a göre öğrencinin ortalama aylık harcaması 1.320 USD.",
+  "extras": [
+    "Konut (bekâra paylaşımlı; daha büyüğü ücretli)",
+    "Sağlık sigortası (kampüste yaşayan bakmakla yükümlü olunanlar dahil)",
+    "Vize, taşınma ve yol (ilk geliş ve mezuniyette dönüş)"
+  ],
+  "blockedAccount": "na",
+  "blockedAccountNote": "Bloke hesap Almanya'ya özgü bir şart; vize ve taşınma masrafı bursun içinde.",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "MS Computer Science ve MS Statistics dahil bütün KAUST yüksek lisansları.",
+  "requirements": {
+    "gpa": { "min": 3.0, "scale": 4, "note": "Asgari 3,0/4. KAUST'a göre kabul edilenlerin %90'ının GNO'su 3,3'ün, %75'inin 3,5'in üstünde." },
+    "english": {
+      "ielts": 7,
+      "toefl": 95,
+      "pte": 71,
+      "notAccepted": ["duolingo"],
+      "moiAccepted": false,
+      "note": "IELTS her bölüm en az 6,5. TOEFL iBT yeni ölçekte toplam 5, her bölüm en az 4,5. PTE her bölüm en az 67. MOI yazısı kabul edilmez."
+    }
+  },
+  "calls": [
+    { "cycle": "2027-28", "name": "Güz 2027 yüksek lisans başvurusu", "open": "2026-09-28", "deadline": "2027-01-03", "status": "kesin", "note": "Kararlar 25 Şubat 2027; bursun ayrıntıları kabul teklifinde yazar. Yüksek lisans yalnızca güzde başlar." }
+  ],
+  "howToApply": [
+    "KAUST başvuru portalından programa 3 Ocak 2027'ye kadar başvur; burs için ayrı başvuru yok.",
+    "Kabul edilirsen bursun ayrıntıları teklif mektubunda yazar."
+  ],
+  "notes": [
+    "Öğrenim ücreti, taşınma ya da geçim için başka bir kaynaktan burs alan öğrenci bunu bildirmeli; dışarıdan sponsorlu öğrenci KAUST Fellowship'i ayrıca alamaz.",
+    "İngilizce sınavının ücreti burs kapsamında değil."
+  ],
+  "links": [
+    { "label": "KAUST: ücret ve fellowship", "url": "https://admissions.kaust.edu.sa/fees-funding" }
+  ],
+  "sources": [
+    { "label": "KAUST: ücret ve fellowship", "url": "https://admissions.kaust.edu.sa/fees-funding" },
+    { "label": "KAUST: SSS (Fees and Funding)", "url": "https://admissions.kaust.edu.sa/info-and-contact/faqs" },
+    { "label": "KAUST: giriş şartları", "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements" },
+    { "label": "KAUST: başvuru takvimi 2026-2027", "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines" }
+  ],
+  "verifiedAt": "2026-12-07"
+}

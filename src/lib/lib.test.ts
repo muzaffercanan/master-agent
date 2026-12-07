@@ -393,6 +393,7 @@ describe("scholarships", () => {
     expect(serializeFundingFilters(ff).toString()).toBe("cat=it&host=it&ba=1&open=1");
     expect(parseFundingFilters(serializeFundingFilters(ff))).toEqual(ff);
     expect(parseFundingFilters(new URLSearchParams("cat=xx&host=Germany"))).toEqual(DEFAULT_FUNDING_FILTERS);
+    expect(parseFundingFilters(new URLSearchParams("cat=gulf&host=qa"))).toEqual({ ...DEFAULT_FUNDING_FILTERS, cat: "gulf", host: "qa" });
   });
   it("sorts schemes open to Turkish citizens and full scholarships first", () => {
     const a = { ...base, id: "a", name: "A", turkish: "no" as const, level: "full" as const };
