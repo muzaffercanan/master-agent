@@ -92,7 +92,7 @@
       "status": "kesin"
     }
   ],
-  "admissionsSummary": "Yüksek lisans (MS) ve MS/PhD yalnızca güz girişli; doktora hem bahar hem güz alır. Güz 2027 için MS alan bilgisayara yakın programlar: Computer Science, Electrical and Computer Engineering, Applied Mathematics and Computational Science, Statistics. MS 36 kredi; üç dönem ve bir yaz okulunda bitirilmesi bekleniyor. Değerlendirme bütüncül; araştırma ilgisi ve hoca uyumu önemli.",
+  "admissionsSummary": "Yüksek lisans (MS) ve MS/PhD yalnızca güz girişli; doktora hem bahar hem güz alır. Güz 2027 için MS alan bilgisayara yakın programlar: Computer Science, Electrical and Computer Engineering, Applied Mathematics and Computational Science, Statistics. MS 36 kredi: 12 zorunlu, 12 seçmeli, 12 araştırma ya da bitirme. Program rehberine göre tezli yol esas: dört dönem ve bir yaz okulu; tezsiz yol (üç dönem ve bir yaz) yalnızca istisnai durumlarda danışman ve program başkanı onayıyla. Değerlendirme bütüncül; araştırma ilgisi ve hoca uyumu önemli.",
   "fundingSummary": "KAUST Fellowship: ücret + bench fee (yılda 35.000 USD'ye kadar), YL'de yılda 20.000 USD maaş, konut, sağlık, taşınma. KAUST'a göre toplam değer yılda 70–80 bin USD.",
   "people": [],
   "links": [
@@ -133,6 +133,10 @@
     {
       "label": "THE World University Rankings 2027",
       "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    },
+    {
+      "label": "KAUST: Program Guide 2026-2027, MS Academic Policy (süre, tez)",
+      "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/academic-policies/academic-policies/ms-academic-policy"
     }
   ],
   "verifiedAt": "2026-12-07",
@@ -153,8 +157,8 @@
       "languages": [
         "en"
       ],
-      "durationSemesters": 3,
-      "notes": "36 kredi; üç dönem ve bir zorunlu yaz okulu. Tezli ve tezsiz yol var. MS/PhD yolu da Güz 2027 için açık. Öğrencilerin Shaheen ve IBEX GPU süper bilgisayarlarına erişimi var.",
+      "durationSemesters": 4,
+      "notes": "36 kredi: 12 kredi zorunlu (19 dersten dördü: makine öğrenmesi, pekiştirmeli öğrenme, sinir ağları, veri analitiği, güvenlik, kriptografi, ağlar, veritabanı, algoritma tasarımı, bilgisayar mimarisi, grafik, biyoinformatik…), 12 kredi seçmeli (bir CS, bir CEMSE, iki herhangi bir KAUST dersi; 200–300 düzeyi), 12 kredi araştırma ya da bitirme, iki dönem kredisiz seminer (CS 398) ve kış programı (WE 100). Tezli yol: en az 12 kredi tez (CS 297); başvuru üçüncü dönemin ilk haftasına kadar, CS bölümünün SSS'sine göre GNO en az 3,2. Tezsiz yol: 6 kredi yönlendirilmiş araştırma (CS 299) + yaz stajı ya da iki 300'lü ders. KAUST'un MS yönetmeliği tezli yolu esas sayıyor (dört dönem ve bir yaz okulu); tezsiz yol (üç dönem ve bir yaz) istisnai, danışman ve program başkanı onayı gerekir. Yaz dönemleri zorunlu. MS/PhD yolu da Güz 2027 için açık. Öğrencilerin Shaheen ve IBEX GPU süper bilgisayarlarına erişimi var.",
       "scholarships": [],
       "links": [
         {
@@ -163,43 +167,67 @@
         },
         {
           "label": "Program rehberi 2026-2027 (CS MS)",
-          "url": "https://registrar-programguide.kaust.edu.sa/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/computer-science-cs/computer-science-ms-program"
+          "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/computer-science-cs/computer-science-ms-program"
         }
       ],
       "sources": [
         {
           "label": "KAUST CS: aday öğrenciler",
           "url": "https://cs.kaust.edu.sa/study/prospective-students"
+        },
+        {
+          "label": "KAUST Program Guide 2026-2027: Computer Science MS Program",
+          "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/computer-science-cs/computer-science-ms-program"
+        },
+        {
+          "label": "KAUST Program Guide 2026-2027: MS Academic Policy",
+          "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/academic-policies/academic-policies/ms-academic-policy"
+        },
+        {
+          "label": "KAUST CS: mevcut öğrenciler SSS (tez için GNO 3,2, yaz dönemi)",
+          "url": "https://cs.kaust.edu.sa/study/current-students"
         }
       ],
-      "unverified": [
-        "Tezli/tezsiz kredi dağılımı: 2026-2027 program rehberi 7 Aralık 2026'da iki kez 503 verdi; yalnızca arama özeti okundu (tezsiz: 12 kredi bitirme, bunun 6'sı yönlendirilmiş araştırma; tezli: en az 12 kredi tez)."
-      ]
+      "unverified": []
     },
     {
       "id": "statistics",
       "name": "Statistics",
       "degree": "MS",
       "levels": [
-        "master"
+        "master-thesis",
+        "master-nonthesis"
       ],
       "fields": [
-        "data"
+        "data",
+        "ai"
       ],
       "languages": [
         "en"
       ],
-      "durationSemesters": 3,
-      "notes": "Güz 2027 için MS ve MS/PhD alıyor. KAUST'un genel MS kuralı: 36 kredi, üç dönem ve bir yaz okulu.",
+      "durationSemesters": 4,
+      "notes": "36 kredi: 12 kredi zorunlu (STAT 220 Probability and Statistics, STAT 230 Linear Models, STAT 240 Bayesian Statistics, AMCS 241 Stochastic Processes), 12 kredi seçmeli (optimizasyon, makine öğrenmesi, veri analitiği, veritabanı, algoritmalar…), 12 kredi araştırma ya da bitirme, iki dönem kredisiz seminer (STAT 398) ve kış programı. Data Science yolu seçenler CS 229 Machine Learning ve en az 6 kredi daha 200'lü CS dersi alır. Tezli yol en az 12 kredi tez (STAT 297); tezsiz yol 6 kredi yönlendirilmiş araştırma + yaz stajı ya da 200/300'lü dersler. Tezli yol esas: dört dönem ve bir yaz okulu; tezsiz yol istisnai. Güz 2027 için MS ve MS/PhD alıyor.",
       "scholarships": [],
       "links": [
         {
           "label": "KAUST: programlar listesi",
           "url": "https://admissions.kaust.edu.sa/study"
+        },
+        {
+          "label": "Program rehberi 2026-2027 (Statistics MS)",
+          "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/statistics-stat/statistics-m-sc-program"
         }
       ],
-      "unverified": [
-        "Programa özel ders ve tez yapısı okunmadı; yalnızca KAUST'un genel MS kuralı yazıldı."
+      "unverified": [],
+      "sources": [
+        {
+          "label": "KAUST Program Guide 2026-2027: Statistics MS Program",
+          "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/statistics-stat/statistics-m-sc-program"
+        },
+        {
+          "label": "KAUST Program Guide 2026-2027: MS Academic Policy",
+          "url": "https://kaust.smartcatalogiq.ca/en/2026-2027/program-guide/academic-policies/academic-policies/ms-academic-policy"
+        }
       ]
     }
   ]

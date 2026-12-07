@@ -29,7 +29,7 @@
       "offered": "unknown",
       "rounds": [],
       "status": "tahmin",
-      "note": "Bahar girişi için bilgi bulunamadı."
+      "note": "Lisansüstü kataloğu (2025-2026) başvuruların 'ilgili dönem (Fall ya da Spring)' için ilan edilen son güne kadar yapılacağını yazıyor; yani üniversite genelinde bahar girişi var. MSc Computer Science'ın baharda öğrenci alıp almadığı ve Bahar 2028 tarihleri yayımlanmadı."
     }
   ],
   "requirements": {
@@ -125,6 +125,10 @@
     {
       "label": "THE World University Rankings 2027",
       "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    },
+    {
+      "label": "Khalifa Graduate Catalog 2025-2026: başvuru usulü",
+      "url": "https://ku-ae.smartcatalogiq.com/en/2025-2026/graduate-catalog/graduate-admission-and-scholarships/application-procedure"
     }
   ],
   "verifiedAt": "2026-12-07",
@@ -144,7 +148,7 @@
         "en"
       ],
       "durationSemesters": 2,
-      "notes": "Tezli araştırma yüksek lisansı, en az 30 kredi: 12 kredi çekirdek (COSC 602 Software Engineering, 604 Artificial Intelligence, 607 Algorithm Design Techniques, 608 Distributed Systems and Cloud Computing, 630 Advanced Computer Networks, 632 Advanced Operating Systems arasından dört ders), 9 kredi seçmeli (ör. Machine Learning, Data Science and Generative AI, Deep Learning System Design), kredisiz ENGR 695 Seminar in Research Methods ve 9 kredi tez (COSC 699). Seçmeliler ve tez konusuyla isteğe bağlı Artificial Intelligence yoğunlaşması diplomaya yazılır. Tam zamanlı tipik plan güz, bahar ve yaz dönemi (yaklaşık 1 yıl); ücret sayfası da normal süreyi 1 yıl veriyor. Mezuniyet için GNO en az 3,0.",
+      "notes": "Tezli araştırma yüksek lisansı, 30 kredi: 12 kredi çekirdek (COSC 602 Software Engineering, 604 Artificial Intelligence, 607 Algorithm Design Techniques, 608 Distributed Systems and Cloud Computing, 630 Advanced Computer Networks, 632 Advanced Operating Systems arasından dört ders), 9 kredi seçmeli (ör. Machine Learning, Data Science and Generative AI, Deep Learning System Design), kredisiz Seminar in Research Methods ve en az 9 kredi tez (COSC 699). Seçmeliler ve tez konusuyla isteğe bağlı Artificial Intelligence yoğunlaşması diplomaya yazılır. Tez kredisine çekirdek derslerden en az 9 kredi bitince geçilir. Tam zamanlı tipik plan: güzde seminer + dört çekirdek ders, baharda üç seçmeli + tez, yazda tez (yaklaşık 1 yıl); ücret sayfası da normal süreyi 1 yıl veriyor. Dönemde 9–12 kredi, yazda en fazla 6 kredi. Mezuniyet için GNO en az 3,0.",
       "scholarships": [],
       "links": [
         {
@@ -156,10 +160,18 @@
         {
           "label": "Khalifa University: MSc Computer Science",
           "url": "https://www.ku.ac.ae/academics/graduate-programs/master-of-science-in-computer-science/"
+        },
+        {
+          "label": "Khalifa Graduate Catalog 2025-2026: MSc COSC yapı ve şartlar",
+          "url": "https://ku-ae.smartcatalogiq.com/en/2025-2026/graduate-catalog/college-of-computing-and-mathematical-sciences/master-of-science-in-computer-science/program-structure-and-requirements"
+        },
+        {
+          "label": "Khalifa Graduate Catalog 2025-2026: MSc COSC çalışma planı",
+          "url": "https://ku-ae.smartcatalogiq.com/en/2025-2026/graduate-catalog/college-of-computing-and-mathematical-sciences/master-of-science-in-computer-science/study-plan"
         }
       ],
       "unverified": [
-        "Program sayfası kendi içinde çelişiyor: yapı tablosu tezi 9 kredi sayıyor, tez açıklaması 'en az 12 kredi tez' diyor; tam zamanlı planda yapı listesinde olmayan bir 'Math Core course' geçiyor."
+        "Program sayfasındaki tez açıklaması 'en az 12 kredi tez' diyor; 2025-2026 lisansüstü kataloğu 9 kredi diyor ve burada kataloğa göre yazıldı. 2026-2027 kataloğu henüz yayımlanmadı."
       ]
     }
   ]

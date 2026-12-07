@@ -13,7 +13,7 @@
       "starts": "Ocak"
     }
   },
-  "summary": "Atlasta Doha Education City'deki Hamad Bin Khalifa University (HBKU) var; Qatar Foundation'ın araştırma üniversitesi. Bilgisayar alanındaki iki yüksek lisansı (Data Science and Engineering, Cybersecurity) İngilizce, 33 kredi ve iki yıl; ücret toplam 132.000 QAR. Bursla kabul edilen STEM yüksek lisans öğrencisinin ücretinin %75'i silinir; uluslararası öğrenciye 21 ay boyunca ayda 7.000 QAR maaş, haftada 10 saat araştırma asistanlığı karşılığında verilir. Burs garanti değil, konut parası öğrenciye ait. Güz 2027 için uluslararası adayların son günü 1 Şubat 2027. Asgari GNO 3,0/4. Qatar University'nin sitesi bu kontrolde açılamadı (güvenilmeyen sertifika), bu yüzden atlasa alınmadı.",
+  "summary": "Atlasta iki okul var. Hamad Bin Khalifa University (HBKU), Doha Education City'deki Qatar Foundation araştırma üniversitesi: bilgisayar alanında iki yüksek lisans (Data Science and Engineering, Cybersecurity), İngilizce, 33 kredi, iki yıl, toplam 132.000 QAR. Bursla kabul edilen STEM yüksek lisans öğrencisinin ücretinin %75'i silinir; uluslararası öğrenciye 21 ay boyunca ayda 7.000 QAR, haftada 10 saat araştırma asistanlığı karşılığında. Asgari GNO 3,0/4; Güz 2027 son günü 1 Şubat 2027. Qatar University (QU), devlet üniversitesi: MSc Computing (31 kredi, 68.200 QAR), asgari GNO 2,80/4, İngilizce eğitim yazısı sınavın yerine geçer; başvuru 1 Aralık 2026 – 28 Şubat 2027. QU'nun lisansüstü bursu bölüm önerisiyle verilir, ödenek tutarı yayımlanmadı. İki okulda da burs garanti değil.",
   "facts": [
     {
       "label": "Başvuru yolu",
@@ -32,7 +32,12 @@
     },
     {
       "label": "Şartlar",
-      "value": "Asgari GNO 3,0/4. IELTS 6,5 ya da TOEFL 79; HBKU yönetmeliğine göre diplomanın İngilizce eğitimle alındığını gösteren resmi üniversite yazısı muafiyet sağlayabilir (süreç teyit edilmeli). Yüksek lisans için GRE istenmez, güçlü puan başvuruyu destekler. İki referans mektubu (biri akademik), 300–500 kelimelik kişisel beyan, CV.",
+      "value": "Asgari GNO 3,0/4. IELTS 6,5 ya da TOEFL 79; HBKU yönetmeliğine göre diplomanın İngilizce eğitimle alındığını gösteren resmi üniversite yazısı muafiyet sağlayabilir (yönetmelik bunu programların çoğu için yazıyor; CSE için güncel süreç teyit edilmeli). Yüksek lisans için GRE istenmez, güçlü puan başvuruyu destekler. İki referans mektubu (biri akademik), 300–500 kelimelik kişisel beyan, CV.",
+      "status": "kesin"
+    },
+    {
+      "label": "Qatar University (QU)",
+      "value": "MSc Computing: asgari GNO 2,80/4; IELTS 6,0 / TOEFL 68 ya da üniversiteden 'eğitim dili İngilizce' yazısı; iki referans; fakülte mülakatı. Başvuru 1 Aralık 2026 – 28 Şubat 2027 (uluslararası adayın öğrenci vizesi başvurusu da bu pencerede), kararlar 2 Mayıs 2027. Ücret kredi başına 2.200 QAR; başvuru ücreti 350 QAR. Lisansüstü bursu: tam burs ücret muafiyeti + ödenek, kısmi burs yalnızca ücret muafiyeti; bölüm önerisiyle, liyakate göre.",
       "status": "kesin"
     }
   ],
@@ -55,6 +60,14 @@
     {
       "label": "HBKU: lisansüstü kabul yönetmeliği AC-G-01.V2 (PDF, 2017)",
       "url": "https://www.hbku.edu.qa/sites/default/files/academics/ac-g-01.v2.pdf"
+    },
+    {
+      "label": "HBKU: lisansüstü kabul yönetmeliği ve usulü AC-G-01.V03 (PDF, 2018)",
+      "url": "https://www.hbku.edu.qa/sites/default/files/ph/graduate_admission.pdf"
+    },
+    {
+      "label": "Qatar University: Graduate Admissions",
+      "url": "https://www.qu.edu.qa/en-us/students/admission/graduate"
     }
   ],
   "verifiedAt": "2026-12-07"

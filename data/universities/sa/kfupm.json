@@ -29,7 +29,7 @@
         }
       ],
       "status": "tahmin",
-      "note": "CGIS sayfası 'MS (Thesis-Based) and PhD: Open, 1 Kasım – 15 Aralık 2026' diyor ama hangi dönem için olduğunu yazmıyor; Güz 2027 olduğu varsayıldı. Karar 2–3 ay sürebiliyor."
+      "note": "CGIS sayfası 'MS (Thesis-Based) and PhD: Open, 1 Kasım – 15 Aralık 2026' diyor ama hangi dönem için olduğunu yazmıyor. Geçen yılın aynı penceresi (23 Kasım 2025 – 10 Ocak 2026) KFUPM Today'de 'Fall Intake 2026/27' diye duyurulmuştu; bu yüzden Güz 2027 olması çok olası, ama bu yılın duyurusu bulunamadı. Karar 2–3 ay sürebiliyor."
     },
     {
       "term": "spring",
@@ -104,6 +104,10 @@
     {
       "label": "THE World University Rankings 2027",
       "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    },
+    {
+      "label": "KFUPM Today: 'Fall Intake 2026/27 Graduate Admissions Are Open!' (23 Kasım 2025 – 10 Ocak 2026)",
+      "url": "https://today.kfupm.edu.sa/archive/2025/11/23/"
     }
   ],
   "verifiedAt": "2026-12-07",

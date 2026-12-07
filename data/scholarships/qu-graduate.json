@@ -1,0 +1,63 @@
+{
+  "id": "qu-graduate",
+  "name": "Qatar University lisansüstü bursu",
+  "provider": "Qatar University (QU)",
+  "category": "gulf",
+  "hostCountries": [
+    "qa"
+  ],
+  "summary": "İki tür: tam burs öğrenim ücretini tamamen siler ve ödenek verir; kısmi burs ücretin tamamını ya da bir kısmını siler, ödenek vermez. Ödenek tutarı yayımlanmadı. Ayrı başvuru yok: kesin kabul alan ve program mülakatını geçen adaylar arasından bölüm aday gösterir. Liyakate ve fona bağlı; kabul burs garantisi değil.",
+  "level": "partial",
+  "tuition": "varies",
+  "tuitionNote": "Tam bursta ücretin tamamı, kısmi bursta tamamı ya da bir kısmı silinir. Bursuz yüksek lisans ücreti kredi başına 2.200 QAR (MSc Computing 31 kredi, 68.200 QAR).",
+  "stipendNote": "Tam burs 'financial allowances' içeriyor; tutar QU'nun sayfasında yok.",
+  "blockedAccount": "na",
+  "blockedAccountNote": "Bloke hesap Almanya'ya özgü bir şart; oturum izni QU sponsorluğunda öğrenci vizesiyle.",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "MSc Computing (Computer Science / Computer Engineering) dahil, QU'nun bütün yüksek lisans ve doktora programları.",
+  "requirements": {
+    "gpa": {
+      "min": 2.8,
+      "scale": 4,
+      "note": "2,80 programa kabul şartı; burs için bölüm akademik başarıya, araştırma yeteneğine ve araştırma ilgisinin programla uyumuna bakar. Ayrı bir GNO eşiği yayımlanmadı."
+    },
+    "english": {
+      "ielts": 6,
+      "toefl": 68,
+      "moiAccepted": true,
+      "note": "Lisansın eğitim dili İngilizceyse üniversiteden resmi yazı sınavın yerine geçer."
+    }
+  },
+  "obligation": "Tam burs için tam zamanlı okumak gerekir.",
+  "calls": [
+    {
+      "cycle": "2027-28",
+      "name": "Güz 2027 lisansüstü başvurusu",
+      "open": "2026-12-01",
+      "deadline": "2027-02-28",
+      "status": "kesin",
+      "note": "Burs için ayrı başvuru yok; bölüm, lisansüstü başvuru üzerinden kesin kabul alanlar arasından aday gösterir. Kararlar 2 Mayıs 2027."
+    }
+  ],
+  "howToApply": [
+    "QU çevrimiçi lisansüstü başvurusundan programa 28 Şubat 2027'ye kadar başvur; öğrenci vizesi başvurusunu aynı pencerede yap.",
+    "Program mülakatına gir; burs adaylığı bölümün önerisiyle olur."
+  ],
+  "notes": [
+    "Kabul rekabetçi; yayımlanan şartları karşılamak kabul ya da burs garantisi değil."
+  ],
+  "links": [
+    {
+      "label": "QU: lisansüstü burslar",
+      "url": "https://www.qu.edu.qa/en-us/students/admission/graduate#graduate-scholarships"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Qatar University: Graduate Admissions → Graduate Scholarships, Application Timeline, Tuition Fees",
+      "url": "https://www.qu.edu.qa/en-us/students/admission/graduate"
+    }
+  ],
+  "verifiedAt": "2026-12-07"
+}

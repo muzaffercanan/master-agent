@@ -34,10 +34,10 @@
     {
       "term": "spring",
       "cycle": "2027-28",
-      "offered": "unknown",
+      "offered": "no",
       "rounds": [],
       "status": "tahmin",
-      "note": "HBKU'nun kabul takviminde (7 Aralık 2026) yalnızca güz döngüsü var: başvuru 1 Ekim 2026, son gün 1 Şubat 2027. Bahar girişi için tarih yok, 'alınmaz' da denmiyor."
+      "note": "Kabul takviminde (7 Aralık 2026) yalnızca güz döngüsü var (1 Ekim 2026 – 1 Şubat 2027). Yönetmeliğin 2018 güncellemesindeki (AC-G-01.V03) başvuru usulü de 'HBKU şu an her yılın yalnızca güz dönemi için başvuru alıyor' diyor. Bahar için güncel bir 'alınmaz' ifadesi yok; bu yüzden tahmin."
     }
   ],
   "requirements": {
@@ -48,7 +48,7 @@
     "english": {
       "ielts": 6.5,
       "toefl": 79,
-      "note": "HBKU'nun lisansüstü kabul yönetmeliği (AC-G-01.V2, 2017) diplomanın alındığı üniversiteden 'eğitim dili İngilizce' diyen resmi yazı getiren adayı IELTS/TOEFL şartından muaf tutuyor. CSE sayfası muafiyetin 'seçenek olduğu yerde' geçerli olduğunu ve süreci admissions.hbku.edu.qa'nın anlattığını yazıyor; o sayfa bulunamadı, başvurmadan önce teyit et. TOEFL kurum kodu 4981; IELTS sonucunu sınav merkezi gönderir.",
+      "note": "HBKU'nun lisansüstü kabul yönetmeliği (AC-G-01.V2, 2017; usul bölümü 2018'de güncellendi, V03) diplomanın alındığı üniversiteden 'eğitim dili İngilizce' diyen resmi yazı getiren adayı 'programların çoğunda' IELTS/TOEFL şartından muaf tutuyor; muafiyet dışı bırakılan yalnızca çeviri programları. HBKU muaf adaydan yine de sınav isteme hakkını saklı tutuyor. CSE sayfası süreci admissions.hbku.edu.qa'ya bırakıyor; o sayfa bulunamadı, başvurmadan önce teyit et. TOEFL kurum kodu 4981; IELTS sonucunu sınav merkezi gönderir.",
       "moiAccepted": true
     },
     "gre": {
@@ -140,6 +140,10 @@
     {
       "label": "HBKU: kabul takvimi (Important Dates)",
       "url": "https://www.hbku.edu.qa/en/admissions"
+    },
+    {
+      "label": "HBKU: lisansüstü kabul yönetmeliği ve usulü AC-G-01.V03 (PDF, 2018)",
+      "url": "https://www.hbku.edu.qa/sites/default/files/ph/graduate_admission.pdf"
     }
   ],
   "verifiedAt": "2026-12-07",

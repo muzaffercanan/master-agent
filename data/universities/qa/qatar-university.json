@@ -1,0 +1,162 @@
+{
+  "id": "qatar-university",
+  "country": "qa",
+  "name": "Qatar University",
+  "short": "QU",
+  "city": "Doha",
+  "type": "state",
+  "languages": [
+    "en"
+  ],
+  "rankings": {
+    "theWorld": {
+      "year": 2027,
+      "rank": "=222"
+    }
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        {
+          "name": "normal (uluslararası adaylar dahil)",
+          "open": "2026-12-01",
+          "deadline": "2027-02-28",
+          "audience": "all"
+        }
+      ],
+      "status": "kesin",
+      "note": "Uluslararası aday öğrenci vizesi başvurusunu da aynı pencerede, aynı belgelerle yapmalı; yapmayanın başvurusu değerlendirilmez. Asıl belgeler 21 Nisan 2027'ye kadar kabul ofisine; kararlar 2 Mayıs 2027; dersler 22 Ağustos 2027'de başlıyor."
+    },
+    {
+      "term": "spring",
+      "cycle": "2027-28",
+      "offered": "unknown",
+      "rounds": [],
+      "status": "tahmin",
+      "note": "QU'nun kabul sayfası genel kabulün güzde (ve 'bazı programlarda' baharda) yapıldığını yazıyor. MSc Computing'in baharda öğrenci alıp almadığı yazmıyor; bahar takvimi yayımlanmadı."
+    }
+  ],
+  "requirements": {
+    "gpa": {
+      "min": 2.8,
+      "scale": 4,
+      "note": "Yüksek lisans için QU geneli ve MSc Computing için asgari GNO 2,80/4. Seçim rekabetçi; şartı karşılamak kabul garantisi değil."
+    },
+    "english": {
+      "ielts": 6,
+      "toefl": 68,
+      "moiAccepted": true,
+      "note": "IELTS Academic 6,0 ya da TOEFL iBT 68, dönem başından önceki 2 yıl içinde. Lisansı İngilizce eğitim veren bir programdan alan aday sınav yerine üniversitesinden 'eğitim dili İngilizce' diyen resmi yazı verebilir; yazı mezun olunan program için verilmiş olmalı (QU SSS). TOEFL kurum kodu 8943."
+    },
+    "documents": [
+      "Çevrimiçi başvuru formu",
+      "Resmi mezuniyet belgesi (Graduation Statement)",
+      "Son ve resmi transkript (Arapça değilse İngilizce resmi çeviri)",
+      "TOEFL/IELTS sonucu ya da İngilizce eğitim yazısı",
+      "2 referans mektubu (lisans hocalarından ya da işverenden)",
+      "Katar'da alınmış sağlık raporu (uluslararası öğrenci için International Students sayfasına bak)",
+      "Pasaport kopyası",
+      "2 adet 4×6 cm beyaz fonlu vesikalık"
+    ],
+    "portal": "QU çevrimiçi lisansüstü başvurusu + uluslararası öğrenci vizesi başvurusu",
+    "portalKind": "direct",
+    "portalUrl": "https://www.qu.edu.qa/en-us/students/admission/apply",
+    "interview": "Mühendislik fakültesinin kabul kurulu mülakatı; kurul ek köprü dersi isteyebilir.",
+    "note": "Dönem başına en fazla iki programa başvurulabilir, yalnızca birine kabul edilir. Yurt dışındaki üniversite uluslararası akredite değilse transkript o ülkenin bakanlığı ve Katar büyükelçiliğince onaylanmalı."
+  },
+  "costs": {
+    "tuition": {
+      "kind": "paid",
+      "fee": {
+        "amount": 68200,
+        "currency": "QAR",
+        "per": "total"
+      },
+      "note": "Güz 2023'ten sonra kabul edilen yüksek lisans öğrencisi (MBA hariç) kredi başına 2.200 QAR öder; MSc Computing 31 kredi, toplam 68.200 QAR. Ücret her dönem başında (güz, bahar, yaz) ödenir; uluslararası öğrenci için ayrı tarife yayımlanmamış. Lisansüstü burs ücreti tamamen ya da kısmen siler."
+    },
+    "applicationFee": {
+      "amount": 350,
+      "currency": "QAR",
+      "per": "once"
+    },
+    "note": "Öğrenci vizesi aile vizesi hakkı vermez. Konut için Student Housing birimine yazılır; lisansüstü konut ücreti yayımlanmamış."
+  },
+  "scholarships": [
+    {
+      "name": "Qatar University lisansüstü bursu",
+      "provider": "Qatar University",
+      "coverage": "Tam burs: öğrenim ücretinin tamamı silinir ve ödenek (financial allowances) verilir. Kısmi burs: ücretin tamamı ya da bir kısmı silinir, ödenek yok. Ödenek tutarı yayımlanmadı. Yalnızca kesin (koşulsuz) kabul alıp program mülakatını geçenler arasından bölüm aday gösterir; tam burs için tam zamanlı okumak gerekir. Liyakate ve fona bağlı; kabul burs garantisi değil.",
+      "audience": "all",
+      "link": "https://www.qu.edu.qa/en-us/students/admission/graduate#graduate-scholarships",
+      "status": "kesin",
+      "ref": "qu-graduate"
+    }
+  ],
+  "admissionsSummary": "Katar'ın devlet üniversitesi. Güz 2027 için açık tek bilgisayar yüksek lisansı mühendislik fakültesinin MSc Computing programı (Computer Science ya da Computer Engineering odağı; tezli ya da projeli). Asgari GNO 2,80/4, IELTS 6,0 / TOEFL 68 ya da İngilizce eğitim yazısı, iki referans ve mülakat. Başvuru 1 Aralık 2026 – 28 Şubat 2027; uluslararası aday vize başvurusunu da aynı pencerede yapar.",
+  "fundingSummary": "Kredi başına 2.200 QAR (31 kredi, 68.200 QAR). Lisansüstü bursu bölüm önerisiyle verilir: tam burs ücret muafiyeti + ödenek, kısmi burs yalnızca ücret muafiyeti. Ödenek tutarı yayımlanmadı.",
+  "people": [],
+  "links": [
+    {
+      "label": "Lisansüstü kabul (şartlar, takvim, ücret, burs)",
+      "url": "https://www.qu.edu.qa/en-us/students/admission/graduate"
+    },
+    {
+      "label": "Uluslararası öğrenciler ve vize",
+      "url": "https://www.qu.edu.qa/en-us/students/international-students"
+    },
+    {
+      "label": "Başvuru",
+      "url": "https://www.qu.edu.qa/en-us/students/admission/apply"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Qatar University: Graduate Admissions (programlar, şartlar, takvim, ücretler, burslar, SSS)",
+      "url": "https://www.qu.edu.qa/en-us/students/admission/graduate"
+    },
+    {
+      "label": "THE: Qatar University profili (World University Rankings 2027)",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/qatar-university"
+    }
+  ],
+  "verifiedAt": "2026-12-07",
+  "programs": [
+    {
+      "id": "computing",
+      "name": "Computing (Computer Science / Computer Engineering)",
+      "degree": "MSc",
+      "levels": [
+        "master-thesis",
+        "master-nonthesis"
+      ],
+      "fields": [
+        "core"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "notes": "31 kredi, 2 yıl. Zorunlu 7 kredi: GENG 602 Applied Research Methodology, CMPT 671 Algorithm Design and Modeling, CMPT 609 Seminar in Computing (1 kredi). Odak alanından 12 kredi: Computer Science (Advanced Database, Advanced Software Engineering, Machine Learning, Distributed Systems and Cloud Computing, Information Retrieval…) ya da Computer Engineering (ağlar, kablosuz iletişim, mimari, görsel hesaplama, robotik). Tezli yol: 6 kredi serbest seçmeli + 6 kredi tez; projeli yol: 9 kredi serbest seçmeli + 3 kredi proje. Dersler genelde öğleden sonra ve akşam. Mezuniyet için GNO en az 3,0. Université Bretagne Sud (Fransa) ile siber güvenlikte çift diploma seçeneği var (aynı QU başvurusu, 31 kredi).",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası (yapı, dersler, çalışma planı)",
+          "url": "https://www.qu.edu.qa/en-us/Colleges/engineering/academics/computer/ms"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Qatar University CSE: M.Sc. in Computing",
+          "url": "https://www.qu.edu.qa/en-us/Colleges/engineering/academics/computer/ms"
+        },
+        {
+          "label": "Qatar University: Graduate Admissions → MSc Computing şartları",
+          "url": "https://www.qu.edu.qa/en-us/students/admission/graduate#programs-requirements-and-required-documents"
+        }
+      ]
+    }
+  ]
+}

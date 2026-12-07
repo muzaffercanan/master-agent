@@ -13,7 +13,7 @@
       "starts": "Ocak"
     }
   },
-  "summary": "Atlasta KAUST (Thuwal) ve KFUPM (Zahran) var. KAUST'ta kabul edilen öğrenci KAUST Fellowship alır: öğrenim ücreti ve bench fee (yılda 35.000 USD'ye kadar), yüksek lisansta yılda 20.000 USD maaş, konut, sağlık sigortası ve taşınma desteği. Ancak asgari GNO 3,0/4 ve kabul edilenlerin %90'ının GNO'su 3,3'ün üstünde. KAUST'ta yüksek lisans yalnızca güz girişli; Güz 2027 son günü 3 Ocak 2027. KFUPM'de tezli yüksek lisans ve doktora başvurusu 1 Kasım – 15 Aralık 2026; tam burs bütün doktora programlarına ve doktorası olmayan bazı yüksek lisanslara veriliyor (Bilgisayar Bilimi'nin doktorası var). KFUPM'nin ücretli proje tabanlı yüksek lisansları (Artificial Intelligence, Data Science & Analytics ve diğerleri) GNO 2,5 ile başvuru alıyor; yurt dışından başvurana %25, ilk başvuru döngüsünde ayrıca %25 indirim var.",
+  "summary": "Atlasta KAUST (Thuwal) ve KFUPM (Zahran) var. KAUST'ta kabul edilen öğrenci KAUST Fellowship alır: öğrenim ücreti ve bench fee (yılda 35.000 USD'ye kadar), yüksek lisansta yılda 20.000 USD maaş, konut, sağlık sigortası ve taşınma desteği. Ancak asgari GNO 3,0/4 ve kabul edilenlerin %90'ının GNO'su 3,3'ün üstünde. KAUST'ta yüksek lisans yalnızca güz girişli; 36 kredi, tezli yolda dört dönem ve bir yaz okulu; Güz 2027 son günü 3 Ocak 2027. KFUPM'de tezli yüksek lisans ve doktora başvurusu 1 Kasım – 15 Aralık 2026; tam burs bütün doktora programlarına ve doktorası olmayan bazı yüksek lisanslara veriliyor (Bilgisayar Bilimi'nin doktorası var). KFUPM'nin ücretli proje tabanlı yüksek lisansları (Artificial Intelligence, Data Science & Analytics ve diğerleri) GNO 2,5 ile başvuru alıyor; yurt dışından başvurana %25, ilk başvuru döngüsünde ayrıca %25 indirim var.",
   "facts": [
     {
       "label": "KAUST takvimi",
@@ -27,7 +27,7 @@
     },
     {
       "label": "KFUPM başvuru dönemleri",
-      "value": "Tezli yüksek lisans ve doktora: 1 Kasım – 15 Aralık 2026 (sayfa hangi döneme ait olduğunu yazmıyor). Proje tabanlı yüksek lisanslar, 2027-28 ilk döngü: 3 Ocak – 7 Şubat 2027 (ms.kfupm.edu.sa ve ücret hesaplayıcısı); CGIS ana sayfası bitişi 10 Şubat 2027 diye gösteriyor. Sonuçlar Nisan 2027'ye kadar.",
+      "value": "Tezli yüksek lisans ve doktora: 1 Kasım – 15 Aralık 2026 (sayfa dönemi yazmıyor; geçen yılın Kasım–Ocak penceresi 'Fall Intake 2026/27' diye duyurulmuştu, bu yüzden büyük olasılıkla Güz 2027). Proje tabanlı yüksek lisanslar, 2027-28 ilk döngü: 3 Ocak – 7 Şubat 2027 (ms.kfupm.edu.sa ve ücret hesaplayıcısı); CGIS ana sayfası bitişi 10 Şubat 2027 diye gösteriyor. Sonuçlar Nisan 2027'ye kadar.",
       "status": "tahmin"
     },
     {
@@ -76,6 +76,10 @@
     {
       "label": "KFUPM: proje tabanlı yüksek lisanslar",
       "url": "https://ms.kfupm.edu.sa/"
+    },
+    {
+      "label": "KFUPM Today: 'Fall Intake 2026/27 Graduate Admissions Are Open!'",
+      "url": "https://today.kfupm.edu.sa/archive/2025/11/23/"
     }
   ],
   "verifiedAt": "2026-12-07"
