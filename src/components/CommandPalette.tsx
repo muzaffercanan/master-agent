@@ -27,7 +27,7 @@ const QUICK_NAV: QuickItem[] = [
   { id: "nav:shortlist", title: "Kısa Listem", sub: "Yıldızladığın programlar", to: "/programlar?sl=1" },
   { id: "nav:profs", title: "Hocalar", sub: "Araştırma grupları ve öğretim üyeleri", to: "/hocalar" },
   { id: "nav:unis", title: "Okullar", sub: "Üniversite dizini ve genel şartlar", to: "/okullar" },
-  { id: "nav:countries", title: "Ülkeler", sub: "Türkiye, Almanya, İtalya, Avusturya rehberleri", to: "/ulkeler" },
+  { id: "nav:countries", title: "Ülkeler", sub: "Türkiye, Almanya, İtalya, Avusturya, Katar, Suudi Arabistan, BAE", to: "/ulkeler" },
   { id: "nav:scholarships", title: "Burslar", sub: "Burslar, Erasmus Mundus ve bloke hesap", to: "/burslar" },
   { id: "nav:rankings", title: "Rankingler", sub: "9 sıralamada karşılaştırmalı tablo", to: "/rankingler" },
   { id: "nav:calendar", title: "Takvim", sub: "Başvuru dönemleri, burslar ve .ics aktarımı", to: "/takvim" },

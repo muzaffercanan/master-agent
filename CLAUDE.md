@@ -13,7 +13,7 @@ Uygulama şunları yapabilmeli (kullanıcının istediği, bozulmamalı):
 - Şartlar liste halinde filtrelenebilmeli: başvuru tarihleri (her dönem ayrı ayrı ele alınmalı; yalnızca tek dönem alan programlar da belirtilmeli), başvuru koşulları (IELTS/TOEFL/YDS, GNO, ders/ECTS uyumu, GRE, ALES…), ücret var mı ve ne kadar, bölgesel/eyalet/şehir ücreti, burslar.
 - Kullanıcının profiline göre her yerde uygunluk etiketi çıkmalı.
 
-Kapsam: Türkiye, Almanya, İtalya, Avusturya. Yeni ülke eklenirse aynı şemayla eklenir.
+Kapsam: Türkiye, Almanya, İtalya, Avusturya; 7 Aralık 2026'dan beri Katar, Suudi Arabistan, Birleşik Arap Emirlikleri (`qa`, `sa`, `ae`). Yeni ülke eklenirse aynı şemayla eklenir.
 
 **Türkiye'de yalnızca şu 10 okul tutulur** (kullanıcının kararı, 28 Ekim 2026): Bilkent, ODTÜ, Hacettepe, TOBB ETÜ, Boğaziçi, Galatasaray, İTÜ, Koç, Özyeğin, Sabancı. Diğer Türk üniversitelerini ekleme; rehber metninde örnek olarak da anma.
 
@@ -45,7 +45,7 @@ Gerekli: Node.js 20+. Proje klasörü: `C:\Users\muzca\Desktop\muzo-genel\DEV\ma
 
 ```
 data/
-  countries/{tr,de,it,at}.json         ülke düzeyi bilgi, bölgesel ücretler, ulusal burslar, geçim kanıtı (proofOfFunds), takvim (sınavlar)
+  countries/{tr,de,it,at,qa,sa,ae}.json ülke düzeyi bilgi, bölgesel ücretler, ulusal burslar, geçim kanıtı (proofOfFunds), takvim (sınavlar)
   universities/{ülke}/{okul-id}.json   okul + programları (okul başına bir dosya)
   scholarships/{id}.json               burs kayıtları (Funding): kapsam, bloke hesap, çağrılar, alt programlar (Erasmus Mundus); alt programın `admission` + `detail` alanları /burs/:id/:prog ayrıntı sayfasını besler
   checklist.json                       /yapilacaklar: başvuru adımları (aşama, ülke veya iz [tracks: Erasmus Mundus = "em"], ipucu türü); ipuçları src/lib/checklist.ts'te kısa liste + profilden hesaplanır
@@ -155,6 +155,7 @@ Güncel sayılar için `npm run check` çıktısına bak. Açık işler:
 - Bilinen küçük arayüz sorunları: detay sayfalarında üst menüde sekme seçili görünmüyor; mobilde uygunluk etiketi uzunsa "Takibe al" alt satıra iniyor; tema değişiminde 150 ms'lik geçiş; derleme 500 kB uyarısı veriyor.
 - Burslar (`/burslar`, 26 Ekim 2026): Erasmus Mundus programlarının çoğunun 2027 tarihleri Kasım–Aralık 2026'da yayımlanacak; çıkınca `programs[].calls`'a ekle. IYT, MAECI, Padova ve YLSY 2027 çağrıları henüz yok. Doğrulanamayanlar `docs/research-notes.md` → "Burslar ve geçim kanıtı".
 - Rankingler (`/rankingler`, 4 Kasım 2026): dört ülke, aynı 9 liste; "Hepsi" görünümü tabloları birleştirir (`mergeTables`), bu yüzden her `data/rankings/<kod>.json` aynı sıralama listesini aynı sırayla taşımalı (`check` denetler). Almanya, İtalya, Avusturya: en az bir listede ilk 500'e giren kurumlar. Türkiye: yalnızca atlastaki 10 okul (Galatasaray hiçbir listede yok). Sıralar yayımlandığı gibi metin olarak durur ("=143", "301–325"). THE CS ve QS CS 2026 baskısı; yenileri çıkınca dört dosyayı birlikte güncelle. CSRankings canlı veridir, değişir; Bologna, PoliTo, Napoli Federico II ve Milano Statale CSRankings'te yok.
+- Körfez (7 Aralık 2026): HBKU (Katar), KAUST ve KFUPM (Suudi Arabistan), MBZUAI ve Khalifa (BAE); yalnızca bilgisayar/YZ/veri yüksek lisansları. Para birimleri QAR, SAR, AED dolara sabit; `fx.json`'da USD kuru × sabit oranla yazılır, USD güncellenince üçünü de güncelle. Bu ülkelerin `rankings` dosyası yok. Qatar University sitesi sertifika hatası verdiği için eklenmedi; AUS ve UAEU araştırılmadı. Khalifa yüksek lisans başvurusu açılınca tarihleri gir. Doğrulanamayanlar `docs/dogrulanamayanlar/09-korfez.md`.
 - Düşünülen ama yapılmayan: GitHub Pages ile yayın (CI kuruldu: `.github/workflows/ci.yml` ve `links.yml`).
 
 ## 8. Arayüz kuralları

@@ -102,7 +102,18 @@ const EU_STARS = Array.from({ length: 12 }, (_, k) => {
   return <circle key={k} cx={(15 + 6 * Math.sin(a)).toFixed(2)} cy={(10 - 6 * Math.cos(a)).toFixed(2)} r="1" fill="#FFCC00" />;
 });
 
+// Nine-point serrated edge between the white hoist and the maroon field of the Qatari flag.
+const QA_SERRATION = [
+  "0,0 8,0",
+  ...Array.from({ length: 9 }, (_, k) => `12,${(((k + 0.5) * 20) / 9).toFixed(2)} 8,${(((k + 1) * 20) / 9).toFixed(2)}`),
+  "0,20",
+].join(" ");
+
 const FLAGS: Record<string, JSX.Element> = {
+  qa: <><rect width="30" height="20" fill="#8A1538" /><polygon points={QA_SERRATION} fill="#fff" /></>,
+  // shahada drawn as a wavy stroke and the sword as a bar: the script is unreadable at this size
+  sa: <><rect width="30" height="20" fill="#006C35" /><polyline points="8,8.5 10,6.5 12,8.5 14,6.5 16,8.5 18,6.5 20,8.5 22,6.5" fill="none" stroke="#fff" strokeWidth="1.1" /><rect x="8" y="12.6" width="14" height="1.2" fill="#fff" /></>,
+  ae: <><rect width="30" height="20" fill="#000" /><rect width="30" height="13.33" fill="#fff" /><rect width="30" height="6.67" fill="#00732F" /><rect width="7.5" height="20" fill="#CE1126" /></>,
   eu: <><rect width="30" height="20" fill="#003399" />{EU_STARS}</>,
   tr: <><rect width="30" height="20" fill="#E30A17" /><circle cx="10" cy="10" r="5" fill="#fff" /><circle cx="11.25" cy="10" r="4" fill="#E30A17" /><polygon points={TR_STAR} fill="#fff" /></>,
   de: <><rect width="30" height="20" fill="#FFCE00" /><rect width="30" height="13.33" fill="#DD0000" /><rect width="30" height="6.67" fill="#000" /></>,

@@ -14,7 +14,7 @@ export const DateStr = z
 export const Status = z.enum(["kesin", "tahmin"]);
 /** fall/spring = Turkish güz/bahar, winter/summer = German-style Wintersemester/Sommersemester */
 export const Term = z.enum(["fall", "spring", "winter", "summer"]);
-export const Currency = z.enum(["EUR", "TRY", "USD", "CHF", "HUF", "SEK", "DKK", "GBP"]);
+export const Currency = z.enum(["EUR", "TRY", "USD", "CHF", "HUF", "SEK", "DKK", "GBP", "QAR", "SAR", "AED"]);
 export const Per = z.enum(["semester", "year", "month", "total", "once"]);
 /** Which applicants a rule or fee applies to */
 export const Audience = z.enum(["all", "eu", "non-eu", "tr"]);

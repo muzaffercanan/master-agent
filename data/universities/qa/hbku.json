@@ -1,0 +1,200 @@
+{
+  "id": "hbku",
+  "country": "qa",
+  "name": "Hamad Bin Khalifa University",
+  "short": "HBKU",
+  "city": "Doha",
+  "region": "Education City",
+  "type": "foundation",
+  "languages": [
+    "en"
+  ],
+  "rankings": {
+    "theWorld": {
+      "year": 2027,
+      "rank": "=126"
+    }
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        {
+          "name": "uluslararası adaylar",
+          "open": "2026-10-01",
+          "deadline": "2027-02-01",
+          "audience": "all"
+        }
+      ],
+      "status": "kesin",
+      "note": "Katarlı ve Katar'da yaşayan adaylar fon için 15 Mart 2027'ye kadar başvurabilir. Bir akademik yılda en fazla iki başvuru."
+    },
+    {
+      "term": "spring",
+      "cycle": "2027-28",
+      "offered": "unknown",
+      "rounds": [],
+      "status": "tahmin",
+      "note": "HBKU'nun takviminde bahar girişi için tarih yok."
+    }
+  ],
+  "requirements": {
+    "gpa": {
+      "min": 3.0,
+      "scale": 4
+    },
+    "english": {
+      "ielts": 6.5,
+      "toefl": 79,
+      "note": "Muafiyet koşulları admissions.hbku.edu.qa'da; bu kontrolde okunmadı. TOEFL kurum kodu 4981; IELTS sonucunu sınav merkezi gönderir."
+    },
+    "gre": {
+      "policy": "optional",
+      "note": "Yüksek lisans için zorunlu değil; güçlü puan başvuruyu güçlendirir. GRE kodu 7551."
+    },
+    "documents": [
+      "Bütün üniversitelerin transkriptleri (not sistemi açıklamasıyla; İngilizce ya da Arapça değilse resmi çeviri)",
+      "2 referans mektubu (biri akademik)",
+      "Kişisel beyan (300–500 kelime; araştırma ilgisi ve başarılar)",
+      "CV",
+      "Pasaport",
+      "Sınav sonuçları"
+    ],
+    "portal": "HBKU çevrimiçi başvuru (admissions.hbku.edu.qa)",
+    "portalKind": "direct",
+    "portalUrl": "https://admissions.hbku.edu.qa/",
+    "note": "Bütün belgeler PDF olmalı; listede olmayan ek belge atılır."
+  },
+  "costs": {
+    "tuition": {
+      "kind": "paid",
+      "fee": {
+        "amount": 132000,
+        "currency": "QAR",
+        "per": "total"
+      },
+      "note": "33 kredi × 4.000 QAR, 2 yıl. Burslu STEM YL öğrencisinin %75'i silinir. Kendi parasıyla okuyan öğrenci yalnızca maddi ihtiyaca göre kredi başına 2.000 QAR'lık indirimli ücrete başvurabilir."
+    },
+    "applicationFee": {
+      "amount": 250,
+      "currency": "QAR",
+      "per": "once"
+    }
+  },
+  "scholarships": [
+    {
+      "name": "HBKU lisansüstü bursu",
+      "provider": "Hamad Bin Khalifa University",
+      "coverage": "STEM yüksek lisansında öğrenim ücretinin %75'i silinir (öğrenciye kalan 33.000 QAR). Uluslararası yüksek lisans öğrencisine ayda 7.000 QAR, en fazla 21 ay; karşılığında danışmanla haftada 10 saat araştırma asistanlığı (toplam çalışma haftada en fazla 20 saat). Uluslararası öğrenciye bir geliş ve bir dönüş bileti. Konut ücreti öğrenciye ait. Fon durumuna bağlı; liyakat ya da ihtiyaca göre verilir, garanti değil.",
+      "amount": {
+        "amount": 7000,
+        "currency": "QAR",
+        "per": "month"
+      },
+      "audience": "all",
+      "link": "https://www.hbku.edu.qa/en/scholarship",
+      "status": "kesin"
+    }
+  ],
+  "admissionsSummary": "College of Science and Engineering'in bilgisayar yüksek lisansları: Data Science and Engineering ve Cybersecurity (ayrıca Integrated Circuits and Intelligent Systems Design ile sağlık bilişimi programları). Yüksek lisans için alan şartı: bilgisayar bilimi, bilişim sistemleri, mühendislik, matematik ya da ilgili alan. Programlar QCRI gibi HBKU araştırma enstitüleriyle birlikte yürütülüyor.",
+  "fundingSummary": "Burslu öğrenciye %75 ücret muafiyeti + ayda 7.000 QAR (21 ay, haftada 10 saat RA). Garanti değil; konut öğrenciye ait.",
+  "people": [],
+  "links": [
+    {
+      "label": "CSE lisansüstü kabul",
+      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements"
+    },
+    {
+      "label": "Burs yönergesi",
+      "url": "https://www.hbku.edu.qa/en/scholarship"
+    },
+    {
+      "label": "Öğrenim ücretleri",
+      "url": "https://www.hbku.edu.qa/en/tuition-fees"
+    }
+  ],
+  "sources": [
+    {
+      "label": "HBKU CSE: lisansüstü kabul, tarihler ve şartlar",
+      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements"
+    },
+    {
+      "label": "HBKU: öğrenim ücretleri",
+      "url": "https://www.hbku.edu.qa/en/tuition-fees"
+    },
+    {
+      "label": "HBKU: lisansüstü burs yönergesi",
+      "url": "https://www.hbku.edu.qa/en/scholarship"
+    },
+    {
+      "label": "THE World University Rankings 2027",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    }
+  ],
+  "verifiedAt": "2026-12-07",
+  "programs": [
+    {
+      "id": "data-science-engineering",
+      "name": "Data Science and Engineering",
+      "degree": "MS",
+      "levels": [
+        "master-thesis",
+        "master-nonthesis"
+      ],
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "notes": "33 kredi: 12 kredi zorunlu (uygulamalı istatistik, veri analitiği, araştırma yöntemleri, ileri veri yönetimi), 12 kredi seçmeli (makine öğrenmesi, derin öğrenme, bulut, biyoinformatik…), lisansüstü seminerler ve 9 kredi tez ya da endüstri projesi + seçmeli. Hızlandırılmış 1 yıllık formatı da var.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.hbku.edu.qa/en/cse/ms-data-science-engineering"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HBKU: MS Data Science and Engineering",
+          "url": "https://www.hbku.edu.qa/en/cse/ms-data-science-engineering"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "degree": "MS",
+      "levels": [
+        "master-thesis",
+        "master-nonthesis"
+      ],
+      "fields": [
+        "sec"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "notes": "33 kredi: 12 kredi zorunlu (Research Methods and Ethics, Applied Cryptography, Computer and Network Security, Security Risk Analysis), 12 kredi seçmeli (biri HBKU'nun herhangi bir programından), seminer ve 9 kredi: tez ya da 6 kredilik endüstri projesi + seçmeli. QCRI ile birlikte yürütülüyor. Hızlandırılmış 1 yıllık formatı da var.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.hbku.edu.qa/en/cse/ms-cybersecurity"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HBKU: MS Cybersecurity",
+          "url": "https://www.hbku.edu.qa/en/cse/ms-cybersecurity"
+        }
+      ]
+    }
+  ]
+}

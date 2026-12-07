@@ -1,0 +1,57 @@
+{
+  "code": "qa",
+  "name": "Katar",
+  "flag": "🇶🇦",
+  "currency": "QAR",
+  "terms": {
+    "fall": {
+      "name": "Güz (Fall)",
+      "starts": "Ağustos–Eylül"
+    },
+    "spring": {
+      "name": "Bahar (Spring)",
+      "starts": "Ocak"
+    }
+  },
+  "summary": "Atlasta Doha Education City'deki Hamad Bin Khalifa University (HBKU) var; Qatar Foundation'ın araştırma üniversitesi. Bilgisayar alanındaki iki yüksek lisansı (Data Science and Engineering, Cybersecurity) İngilizce, 33 kredi ve iki yıl; ücret toplam 132.000 QAR. Bursla kabul edilen STEM yüksek lisans öğrencisinin ücretinin %75'i silinir; uluslararası öğrenciye 21 ay boyunca ayda 7.000 QAR maaş, haftada 10 saat araştırma asistanlığı karşılığında verilir. Burs garanti değil, konut parası öğrenciye ait. Güz 2027 için uluslararası adayların son günü 1 Şubat 2027. Asgari GNO 3,0/4. Qatar University'nin sitesi bu kontrolde açılamadı (güvenilmeyen sertifika), bu yüzden atlasa alınmadı.",
+  "facts": [
+    {
+      "label": "Başvuru yolu",
+      "value": "HBKU'nun çevrimiçi başvuru sistemi (admissions.hbku.edu.qa). Bir akademik yılda en fazla iki başvuru. Bütün belgeler PDF olmalı; listede olmayan ek belge atılır. Başvuru ücreti 250 QAR, iade edilmez.",
+      "status": "kesin"
+    },
+    {
+      "label": "Takvim 2027/28",
+      "value": "Başvuru 1 Ekim 2026'da açıldı. Uluslararası adaylar için son gün 1 Şubat 2027; Katarlı ve Katar'da yaşayan adayların fon başvurusu için 15 Mart 2027.",
+      "status": "kesin"
+    },
+    {
+      "label": "Burs (HBKU)",
+      "value": "STEM yüksek lisanslarında burslu öğrencinin ücretinin %75'i silinir (kredi 4.000 QAR). Uluslararası yüksek lisans öğrencisine ayda 7.000 QAR (yılda 84.000 QAR), en fazla 21 ay; karşılığında danışmanla haftada 10 saat araştırma asistanlığı. Uluslararası öğrenciye bir geliş ve bir dönüş bileti. Konut ücreti maaştan ya da öğrencinin kendi parasından ödenir. Ödenek fon durumuna bağlı, liyakat ya da ihtiyaca göre verilir, garanti değildir.",
+      "status": "kesin"
+    },
+    {
+      "label": "Şartlar",
+      "value": "Asgari GNO 3,0/4. IELTS 6,5 ya da TOEFL 79. Yüksek lisans için GRE istenmez, güçlü puan başvuruyu destekler. İki referans mektubu (biri akademik), 300–500 kelimelik kişisel beyan, CV.",
+      "status": "kesin"
+    }
+  ],
+  "regionalFees": [],
+  "scholarships": [],
+  "timeline": [],
+  "sources": [
+    {
+      "label": "HBKU College of Science and Engineering: lisansüstü kabul, tarihler ve şartlar",
+      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements"
+    },
+    {
+      "label": "HBKU: öğrenim ücretleri",
+      "url": "https://www.hbku.edu.qa/en/tuition-fees"
+    },
+    {
+      "label": "HBKU: lisansüstü burs yönergesi",
+      "url": "https://www.hbku.edu.qa/en/scholarship"
+    }
+  ],
+  "verifiedAt": "2026-12-07"
+}

@@ -481,12 +481,20 @@ describe("fmtMoney", () => {
     expect(fmtMoney({ amount: 26.2, currency: "EUR", per: "semester" })).toBe("€26,20/dönem");
     expect(fmtMoney({ amount: 16500, currency: "TRY", per: "month" })).toBe("16.500 ₺/ay");
     expect(fmtMoney({ amount: 43700, currency: "HUF", per: "month" })).toBe("43.700 HUF/ay");
+    expect(fmtMoney({ amount: 7000, currency: "QAR", per: "month" })).toBe("7.000 QAR/ay");
+    expect(fmtMoney({ amount: 132000, currency: "QAR", per: "total" })).toBe("132.000 QAR toplam");
   });
 });
 
 describe("locative", () => {
   it("follows vowel harmony and hardening", () => {
     expect(["Türkiye", "Almanya", "İtalya", "Avusturya", "Macaristan", "Irak", "Mısır"].map(locative)).toEqual(["Türkiye'de", "Almanya'da", "İtalya'da", "Avusturya'da", "Macaristan'da", "Irak'ta", "Mısır'da"]);
+  });
+  it("adds the buffer n after a possessive compound name", () => {
+    expect(["Katar", "Suudi Arabistan", "Birleşik Arap Emirlikleri", "Birleşik Devletleri", "Ülkeleri"].map(locative)).toEqual(["Katar'da", "Suudi Arabistan'da", "Birleşik Arap Emirlikleri'nde", "Birleşik Devletleri'nde", "Ülkeleri'nde"]);
+  });
+  it("works for the term start months on the country page", () => {
+    expect(["Ocak", "Mart", "Nisan", "Ekim", "Haziran", "Ağustos–Eylül", "Şubat–Mart"].map(locative)).toEqual(["Ocak'ta", "Mart'ta", "Nisan'da", "Ekim'de", "Haziran'da", "Ağustos–Eylül'de", "Şubat–Mart'ta"]);
   });
 });
 

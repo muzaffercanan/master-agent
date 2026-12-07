@@ -1,0 +1,350 @@
+{
+  "id": "kfupm",
+  "country": "sa",
+  "name": "King Fahd University of Petroleum and Minerals",
+  "short": "KFUPM",
+  "city": "Zahran",
+  "region": "Doğu Bölgesi",
+  "type": "state",
+  "languages": [
+    "en"
+  ],
+  "rankings": {
+    "theWorld": {
+      "year": 2027,
+      "rank": "=176"
+    }
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        {
+          "name": "tezli YL ve doktora",
+          "open": "2026-11-01",
+          "deadline": "2026-12-15",
+          "audience": "all"
+        }
+      ],
+      "status": "tahmin",
+      "note": "CGIS sayfası 'MS (Thesis-Based) and PhD: Open, 1 Kasım – 15 Aralık 2026' diyor ama hangi dönem için olduğunu yazmıyor; Güz 2027 olduğu varsayıldı. Karar 2–3 ay sürebiliyor."
+    },
+    {
+      "term": "spring",
+      "cycle": "2027-28",
+      "offered": "unknown",
+      "rounds": [],
+      "status": "tahmin",
+      "note": "Bahar girişi için tarih bulunamadı."
+    }
+  ],
+  "requirements": {
+    "english": {
+      "toefl": 70,
+      "ielts": 6,
+      "duolingo": 105,
+      "note": "Tezli ve proje tabanlı yüksek lisans için. Doktora ve doğrudan doktora için TOEFL 80, IELTS 6,5, Duolingo 120. Muafiyet yalnızca KFUPM mezunlarına ve ABD, Kanada, BK, Avustralya, Yeni Zelanda mezunlarına. TOEFL kurum kodu 0868."
+    },
+    "portal": "KFUPM başvuru sitesi (apply.kfupm.edu.sa)",
+    "portalKind": "direct",
+    "portalUrl": "https://apply.kfupm.edu.sa/",
+    "interview": "Rekabetli programlarda mülakat istenebilir."
+  },
+  "costs": {
+    "tuition": {
+      "kind": "paid",
+      "note": "Burssuz (kendi parasıyla) tezli YL. İki resmi tablo farklı: CGIS sayfası Suudi olmayan öğrenciden dönem başına 7.500 SAR kayıt ücreti (ilk tez dönemine kadar; sonra 3.750 SAR) ve kredi başına 500 SAR yazıyor; uluslararası öğrenci sayfası ilk dönem 2.000 USD, sonraki dönemler 1.000 USD ve kredi başına 135 USD yazıyor. Toplam kredi sayısı okunmadığı için yıllık tutar hesaplanmadı."
+    }
+  },
+  "scholarships": [],
+  "admissionsSummary": "İki tür yüksek lisans var. Tezli (thesis-based) YL ve doktora araştırma odaklı; burs doktoraya ve doktorası olmayan bazı YL'lere veriliyor, KFUPM lisans mezunlarına doğrudan doktorayı öneriyor (GNO 3,0). Proje tabanlı (cohort) YL'ler ücretli, iş piyasasına yönelik; GNO 2,5 yetiyor, başvuru işlem ücreti 100 SAR + KDV. Proje tabanlı listede Artificial Intelligence, Cybersecurity, Data Science & Analytics, High Performance and Cloud Computing, Internet of Things and Embedded Systems, Computer Networks, Quantum Computing ve Visual and Spatial Computing de var.",
+  "fundingSummary": "Tam burs (ücretsiz eğitim, kategoriye göre maaş, kampüste ücretsiz konut, uluslararası öğrenciye uçak bileti, sağlık ve diş bakımı, sübvansiyonlu yemek) bütün doktora programlarına ve doktorası olmayan bazı yüksek lisanslara veriliyor. Atlastaki üç programın hiçbiri bu kapsamda görünmüyor: Bilgisayar Bilimi'nin doktorası var, proje tabanlı programlar ücretli. Bu yüzden burs kaydı programlara eklenmedi. Lisanstan doğrudan doktora (5 yıl, ilk 4 yılı burslu) GNO 3,0 ister. Proje tabanlı YL'lerde yurt dışından başvurana %25, ilk döngüde ayrıca %25 indirim üst üste uygulanır.",
+  "people": [],
+  "links": [
+    {
+      "label": "CGIS: başvuru pencereleri",
+      "url": "https://cgis.kfupm.edu.sa/"
+    },
+    {
+      "label": "CGIS: kabul şartları",
+      "url": "https://cgis.kfupm.edu.sa/admission/admissionrequirement"
+    },
+    {
+      "label": "Proje tabanlı yüksek lisanslar",
+      "url": "https://ms.kfupm.edu.sa/"
+    }
+  ],
+  "sources": [
+    {
+      "label": "KFUPM CGIS: başvuru pencereleri",
+      "url": "https://cgis.kfupm.edu.sa/"
+    },
+    {
+      "label": "KFUPM CGIS: kabul şartları",
+      "url": "https://cgis.kfupm.edu.sa/admission/admissionrequirement"
+    },
+    {
+      "label": "KFUPM CGIS: burs ve ücretler",
+      "url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship"
+    },
+    {
+      "label": "KFUPM: uluslararası öğrenci ücret ve bursları",
+      "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships"
+    },
+    {
+      "label": "KFUPM: uluslararası öğrenci olarak başvuru",
+      "url": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student"
+    },
+    {
+      "label": "KFUPM: proje tabanlı yüksek lisanslar ve indirimler",
+      "url": "https://ms.kfupm.edu.sa/tuition-discounts/"
+    },
+    {
+      "label": "THE World University Rankings 2027",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    }
+  ],
+  "verifiedAt": "2026-12-07",
+  "programs": [
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "degree": "MS (tezli)",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "core"
+      ],
+      "languages": [
+        "en"
+      ],
+      "requirements": {
+        "gpa": {
+          "min": 3.0,
+          "scale": 4,
+          "note": "Bölüm sayfası bütün MS CS adaylarından 3,0 istiyor. CGIS'in genel kuralı burssuz adaylar için 2,50 yazıyor; bölüm şartı daha sıkı olduğu için 3,0 esas alındı."
+        },
+        "ects": {
+          "areas": [],
+          "note": "Veri yapıları, bilgisayar mimarisi, algoritmalar, programlama dilleri, veritabanı, bilgisayar ağları ve işletim sistemlerinde güçlü altyapı istenir. Eksik alanı olan aday koşullu kabul edilebilir; eksik dersler KFUPM'de en az B ile tamamlanır."
+        },
+        "documents": [
+          "Niyet mektubu",
+          "Diploma ve transkriptler",
+          "En az 3 referans mektubu (CGIS genel sayfası 2 diyor)",
+          "Resmi IELTS/TOEFL sonucu"
+        ]
+      },
+      "notes": "Tezli araştırma yüksek lisansı. KFUPM burs sayfasına göre burs doktoraya ve doktorası olmayan bazı YL'lere veriliyor; Bilgisayar Bilimi'nin doktorası var, yani bu programda burssuz okumak (ücretli) beklenmeli ya da doğrudan doktora düşünülmeli.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program (KFUPM Bulletin)",
+          "url": "https://bulletin.kfupm.edu.sa/program?program_id=142&title=master-of-science-in-computer-science"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KFUPM Bulletin: MS Computer Science",
+          "url": "https://bulletin.kfupm.edu.sa/program?program_id=142&title=master-of-science-in-computer-science"
+        }
+      ],
+      "unverified": [
+        "Programın toplam kredisi ve süresi okunmadı (Bulletin'in 'Degree Plan' sekmesi)."
+      ]
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "degree": "MS (proje tabanlı)",
+      "levels": [
+        "master-nonthesis"
+      ],
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "intakes": [
+        {
+          "term": "fall",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "1. döngü (erken kayıt)",
+              "open": "2027-01-03",
+              "deadline": "2027-02-07",
+              "audience": "all"
+            }
+          ],
+          "status": "tahmin",
+          "note": "ms.kfupm.edu.sa ve ücret hesaplayıcısı 3 Ocak – 7 Şubat 2027 diyor; CGIS ana sayfası bitişi 10 Şubat 2027 gösteriyor. Erken tarih yazıldı. Sonuçlar Nisan 2027'ye kadar. 2. ve 3. döngünün tarihi belirsiz; hesaplayıcı 2. döngüde uluslararası öğrenci için ücret göstermiyor ('Not Applicable'). Ders planı güzde başlıyor."
+        },
+        {
+          "term": "spring",
+          "cycle": "2027-28",
+          "offered": "unknown",
+          "rounds": [],
+          "status": "tahmin",
+          "note": "Bahar girişi duyurulmadı."
+        }
+      ],
+      "requirements": {
+        "gpa": {
+          "min": 2.5,
+          "scale": 4
+        },
+        "ects": {
+          "areas": [],
+          "note": "Mühendislik, fen ya da bilişim sistemleri lisansı. Programlama ve veri yapılarında güçlü altyapı (transkriptle), kalkülüs ve lineer cebir temeli, ayrık matematik, olasılık ve istatistik temeli (transkriptle) istenir."
+        },
+        "documents": [
+          "Lisans transkripti ve diploma",
+          "2 referans mektubu (sistem üzerinden)",
+          "CV",
+          "Kimlik ya da pasaport",
+          "İngilizce sınav belgesi",
+          "Bir sayfalık niyet mektubu (kariyer ve araştırma hedefleri)",
+          "En fazla 2 dakikalık tanıtım videosu"
+        ]
+      },
+      "costs": {
+        "tuition": {
+          "kind": "paid",
+          "fee": {
+            "amount": 39375,
+            "currency": "SAR",
+            "per": "total"
+          },
+          "note": "Taban ücret 70.000 SAR. Yurt dışından başvuran uluslararası öğrenciye %25 'Destination KSA' indirimi ve 1. döngüde %25 erken kayıt indirimi üst üste uygulanır; KFUPM hesaplayıcısı 10.500 USD (39.375 SAR) gösteriyor."
+        },
+        "applicationFee": {
+          "amount": 100,
+          "currency": "SAR",
+          "per": "once"
+        },
+        "note": "Başvuru işlem ücretine KDV eklenir."
+      },
+      "notes": "Ders planı: Foundations of AI, Machine Learning, Deep Learning, Mathematics for Data Science, Fundamentals of Data Science, Computer Vision, Evolutionary Computation, NLP ve iki dönem proje (ICS 619). Bilgisayar Bilimleri bölümü yürütüyor. Standart 2 yıl ya da hızlandırılmış 1 yıl; yüz yüze.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Proje tabanlı programlar",
+          "url": "https://ms.kfupm.edu.sa/"
+        },
+        {
+          "label": "Ücret hesaplayıcısı (AI)",
+          "url": "https://ms.kfupm.edu.sa/fee-calculator?program_category=MX_Popular&program_name=Master%20of%20Science%20in%20Artificial%20Intelligence&year=2%20Years%20(Standard)%20or%201%20Year%20(Accelerated)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KFUPM: proje tabanlı yüksek lisanslar",
+          "url": "https://ms.kfupm.edu.sa/"
+        }
+      ]
+    },
+    {
+      "id": "data-science-analytics",
+      "name": "Data Science & Analytics",
+      "degree": "MS (proje tabanlı)",
+      "levels": [
+        "master-nonthesis"
+      ],
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "intakes": [
+        {
+          "term": "fall",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "1. döngü (erken kayıt)",
+              "open": "2027-01-03",
+              "deadline": "2027-02-07",
+              "audience": "all"
+            }
+          ],
+          "status": "tahmin",
+          "note": "ms.kfupm.edu.sa ve ücret hesaplayıcısı 3 Ocak – 7 Şubat 2027 diyor; CGIS ana sayfası bitişi 10 Şubat 2027 gösteriyor. Erken tarih yazıldı. Sonuçlar Nisan 2027'ye kadar. 2. ve 3. döngünün tarihi belirsiz; hesaplayıcı 2. döngüde uluslararası öğrenci için ücret göstermiyor ('Not Applicable'). Ders planı güzde başlıyor."
+        },
+        {
+          "term": "spring",
+          "cycle": "2027-28",
+          "offered": "unknown",
+          "rounds": [],
+          "status": "tahmin",
+          "note": "Bahar girişi duyurulmadı."
+        }
+      ],
+      "requirements": {
+        "gpa": {
+          "min": 2.5,
+          "scale": 4
+        },
+        "ects": {
+          "areas": [],
+          "note": "Matematik, istatistik, bilgisayar bilimi ya da ilgili alanda lisans. Matematik ve istatistik derslerinin çoğunda en az B; KFUPM'nin kalkülüs, lineer cebir ve programlama ön şartlarına denk dersler."
+        },
+        "documents": [
+          "Lisans transkripti ve diploma",
+          "2 referans mektubu (sistem üzerinden)",
+          "CV",
+          "Kimlik ya da pasaport",
+          "İngilizce sınav belgesi",
+          "Bir sayfalık niyet mektubu (kariyer ve araştırma hedefleri)",
+          "En fazla 2 dakikalık tanıtım videosu"
+        ]
+      },
+      "costs": {
+        "tuition": {
+          "kind": "paid",
+          "fee": {
+            "amount": 28125,
+            "currency": "SAR",
+            "per": "total"
+          },
+          "note": "Taban ücret 50.000 SAR. Uluslararası öğrenci, 1. döngü: KFUPM hesaplayıcısı 7.500 USD (28.125 SAR) gösteriyor (%25 + %25 indirim)."
+        },
+        "applicationFee": {
+          "amount": 100,
+          "currency": "SAR",
+          "per": "once"
+        },
+        "note": "Başvuru işlem ücretine KDV eklenir."
+      },
+      "notes": "Matematik bölümü yürütüyor. Ders planı: Mathematics for Data Science, Fundamentals of Data Science, Probability and Statistics for Data Science, Machine Learning, Deep Learning, Statistical Modeling, Forecasting Methods, Big Data Analytics ve iki dönem proje. 2 yıl, yüz yüze.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Proje tabanlı programlar",
+          "url": "https://ms.kfupm.edu.sa/"
+        },
+        {
+          "label": "Ücret hesaplayıcısı (DSA)",
+          "url": "https://ms.kfupm.edu.sa/fee-calculator?program_category=MX_Regular&program_name=Master%20of%20Science%20in%20Data%20Science%20&%20Analytics&year=2%20Years"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KFUPM: proje tabanlı yüksek lisanslar",
+          "url": "https://ms.kfupm.edu.sa/"
+        }
+      ]
+    }
+  ]
+}

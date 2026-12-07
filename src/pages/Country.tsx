@@ -96,7 +96,7 @@ export function CountryPage() {
               {Object.entries(c.terms).map(([k, t]) => (
                 <div key={k} style={{ display: "contents" }}>
                   <dt>{t.name}</dt>
-                  <dd>{t.starts}'de başlar</dd>
+                  <dd>{locative(t.starts)} başlar</dd>
                 </div>
               ))}
             </dl>

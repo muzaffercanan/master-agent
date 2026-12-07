@@ -1,0 +1,70 @@
+{
+  "code": "ae",
+  "name": "Birleşik Arap Emirlikleri",
+  "flag": "🇦🇪",
+  "currency": "AED",
+  "terms": {
+    "fall": {
+      "name": "Güz (Fall)",
+      "starts": "Ağustos–Eylül"
+    },
+    "spring": {
+      "name": "Bahar (Spring)",
+      "starts": "Ocak"
+    }
+  },
+  "summary": "Atlasta Abu Dabi'deki MBZUAI ve Khalifa University var. MBZUAI'nin araştırma yüksek lisanslarında (MSc Artificial Intelligence, Computer Science, Statistics and Data Science ve diğerleri) burslu öğrenci öğrenim ücreti ödemez, aylık maaş, yılda bir uçak bileti, sağlık sigortası ve oturum vizesi alır; burs akademik başarı ve araştırma uyumuna göre verilir. Güz 2027 son günü 15 Aralık 2026; çevrimiçi tarama sınavı zorunlu, bir döngüde tek programa başvurulur. Khalifa'da yüksek lisans ücreti kredi başına 5.000 AED (yıllık tahmini 155.000 AED); yüksek lisans bursu ücreti ve konutu karşılayabilir ama aylık maaş yalnızca doktorada. Khalifa'nın Güz 2027 yüksek lisans başvurusu henüz açılmadı. İki okulda da asgari GNO 3,0/4. BAE dışındaki diplomalar için BAE Eğitim Bakanlığı'nın tanıma belgesi istenir.",
+  "facts": [
+    {
+      "label": "MBZUAI takvimi",
+      "value": "Güz 2027: başvuru 7 Eylül 2026'da (MSc AI için 12 Ekim 2026'da) açıldı, son gün 15 Aralık 2026 saat 17.00 (BAE saati). Kararlar 31 Mart 2027'ye kadar, teklife yanıt 15 Nisan 2027. Dönem Ağustos 2027 ortasında başlar. Ücretli Master in Applied AI'nin son günü 28 Şubat 2027.",
+      "status": "kesin"
+    },
+    {
+      "label": "MBZUAI bursu",
+      "value": "Öğrenim ücreti alınmaz; aylık maaş, yılda bir gidiş-dönüş bileti, burs süresince sağlık sigortası, üniversite sponsorluğunda oturum vizesi ve Emirates ID. Maaş tablosunda uluslararası MSc öğrencisi için 15.500 AED yazıyor (tablo birimi yazmıyor; 'aylık maaş' başlığının altında). Başka bir burs alan öğrencinin MBZUAI maaşı genelde kesilir. Burslu öğrenci kampüste bulunmak zorunda.",
+      "status": "tahmin"
+    },
+    {
+      "label": "Khalifa University",
+      "value": "Yüksek lisans ücreti kredi başına 5.000 AED, yıllık tahmini 155.000 AED, normal süre 1 yıl. Yüksek lisans bursu tam ya da kısmi ücret, kitap, konut, sağlık sigortası, vize ve yol desteği içerebilir; aylık maaş listelenmiyor. Güz 2027 için şu an yalnızca doktora başvurusu açık (son gün 1 Şubat 2027); yüksek lisans adayları ilgi kaydı bırakabiliyor.",
+      "status": "kesin"
+    },
+    {
+      "label": "İngilizce",
+      "value": "MBZUAI: IELTS 6,5, TOEFL 90 (yeni ölçekte 4,5), PTE 60, Duolingo 120 (yalnızca diğer sınavlara erişim sınırlıysa); sınav test merkezinde olmalı. Programın tamamen İngilizce okutulduğunu gösteren resmi üniversite yazısıyla muafiyet istenebilir. Khalifa: TOEFL 91 (Home Edition kabul edilmez) ya da IELTS 6,5; İngilizce eğitim veren bir kurumdan mezun olan ve lisansa kabul edilirken IELTS 6,0 / TOEFL 79 almış olan aday muafiyet isteyebilir.",
+      "status": "kesin"
+    },
+    {
+      "label": "Diploma tanıma",
+      "value": "BAE dışında alınan diploma için BAE Eğitim Bakanlığı'nın Recognition of University Certificates belgesi gerekir. Khalifa bunu başvuruda istiyor; MBZUAI ilk dönem içinde istiyor. Süreç uzun; tasdik, noter ve çeviri işleri yola çıkmadan bitirilmeli.",
+      "status": "kesin"
+    }
+  ],
+  "regionalFees": [],
+  "scholarships": [],
+  "timeline": [],
+  "sources": [
+    {
+      "label": "MBZUAI: yüksek lisans kabulü, tarihler ve burs",
+      "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
+    },
+    {
+      "label": "MBZUAI: kabul SSS",
+      "url": "https://mbzuai.ac.ae/admissions-aid"
+    },
+    {
+      "label": "Khalifa University: lisansüstü kabul",
+      "url": "https://ku.ac.ae/postgraduate-admissions"
+    },
+    {
+      "label": "Khalifa University: lisansüstü burslar",
+      "url": "https://www.ku.ac.ae/scholarships-postgraduate"
+    },
+    {
+      "label": "Khalifa University: ücret ve ödeme",
+      "url": "https://ku.ac.ae/fee-and-payment-guidelines"
+    }
+  ],
+  "verifiedAt": "2026-12-07"
+}

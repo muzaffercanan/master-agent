@@ -1,0 +1,257 @@
+{
+  "id": "mbzuai",
+  "country": "ae",
+  "name": "Mohamed bin Zayed University of Artificial Intelligence",
+  "short": "MBZUAI",
+  "city": "Abu Dabi",
+  "region": "Masdar City",
+  "type": "state",
+  "languages": [
+    "en"
+  ],
+  "rankings": {
+    "note": "THE World University Rankings 2027 tablosunda yok (7 Aralık 2026'da bakıldı); yalnızca lisansüstü eğitim veren bir üniversite."
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        {
+          "name": "normal",
+          "open": "2026-09-07",
+          "deadline": "2026-12-15",
+          "audience": "all"
+        }
+      ],
+      "status": "kesin",
+      "note": "Son gün 15 Aralık 2026 saat 17.00 (BAE saati). Kararlar 31 Mart 2027'ye kadar, teklife yanıt 15 Nisan 2027. Güz dönemi Ağustos 2027 ortasında başlar. Bir döngüde yalnızca tek programa tek başvuru."
+    },
+    {
+      "term": "spring",
+      "cycle": "2027-28",
+      "offered": "no",
+      "rounds": [],
+      "status": "tahmin",
+      "note": "Resmi takvimde yalnızca güz girişi var; bahar girişi duyurulmuyor."
+    }
+  ],
+  "requirements": {
+    "gpa": {
+      "min": 3.0,
+      "scale": 4,
+      "note": "Genel kabul sayfası programa göre 3,0 ya da 3,5 diyor; MSc AI, Computer Science ve Statistics and Data Science sayfaları 3,0 yazıyor."
+    },
+    "english": {
+      "ielts": 6.5,
+      "toefl": 90,
+      "pte": 60,
+      "duolingo": 120,
+      "cambridge": "C1 Advanced 180 / C2 Proficiency 200",
+      "moiAccepted": true,
+      "note": "TOEFL 90 (yeni ölçekte 4,5). Sınav onaylı bir test merkezinde yapılmalı; Home Edition kabul edilmez. Duolingo yalnızca IELTS/TOEFL/PTE/Cambridge'e erişim sınırlıysa. Programın tamamen İngilizce okutulup değerlendirildiğini gösteren, akademik yetkilinin imzaladığı antetli üniversite yazısıyla koşullu muafiyet istenebilir; MOI yazısı başvuruda geçici kabul edilir, onaylanmazsa sınav belgesi istenir. Dil belgesi (ya da yazı) başvuruyla birlikte yüklenmeli; yoksa başvuru eksik sayılır."
+    },
+    "gre": {
+      "policy": "optional",
+      "note": "İsteğe bağlı; değerlendirmede artı sayılır."
+    },
+    "documents": [
+      "CV (akademik geçmiş, iş deneyimi, yayınlar, programlama becerileri)",
+      "Lisans transkripti ve diploması (ya da mezuniyet yazısı)",
+      "En az 2 referans (biri ders hocası ya da araştırma danışmanı, diğeri iş yöneticisi)",
+      "Niyet mektubu (500–1000 kelime, PDF)",
+      "İngilizce belgesi",
+      "Pasaport ve beyaz fonlu fotoğraf"
+    ],
+    "portal": "MBZUAI başvuru portalı",
+    "portalKind": "direct",
+    "portalUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+    "interview": "Başvurudan sonraki 10 gün içinde çevrimiçi tarama sınavına davet gelir; sınav zorunlu (matematik: lineer cebir, olasılık; programlama: algoritmalar, veri yapıları, OOP, Python, özyineleme). Adayların bir kısmı teknik mülakata çağrılır.",
+    "note": "Kabul edilirse ilk dönem içinde BAE Eğitim Bakanlığı'nın yurt dışı diploma tanıma belgesi (Certificate of Recognition) istenir."
+  },
+  "costs": {
+    "tuition": {
+      "kind": "varies",
+      "note": "Araştırma MSc'lerinde burslu öğrenci öğrenim ücreti ödemez; burs liyakate göre verilir. Bursuz MSc ücreti yayımlanmadı. Tek ücretli program Master in Applied AI: kredi 5.000 AED, 34 kredi, toplam 170.000 AED."
+    },
+    "applicationFee": {
+      "amount": 200,
+      "currency": "AED",
+      "per": "once"
+    },
+    "note": "Başvuru ücreti tarama sınavından sonra ödenir; sınavda %75 ve üstü alana ya da kayıt olana iade edilir."
+  },
+  "scholarships": [
+    {
+      "name": "MBZUAI MSc bursu",
+      "provider": "Mohamed bin Zayed University of Artificial Intelligence",
+      "coverage": "Öğrenim ücreti alınmaz; aylık maaş, yılda bir gidiş-dönüş uçak bileti, burs süresince sağlık sigortası, üniversite sponsorluğunda BAE oturum vizesi ve Emirates ID. Uluslararası MSc öğrencisi için maaş tablosunda 15.500 AED yazıyor (birim yazmıyor; 'aylık maaş' başlığının altında). Akademik başarı ve araştırma uyumuna göre verilir; burslu öğrenci kampüste bulunmak zorunda. Başka bir burs alan öğrencinin MBZUAI maaşı genelde kesilir.",
+      "amount": {
+        "amount": 15500,
+        "currency": "AED",
+        "per": "month"
+      },
+      "audience": "all",
+      "link": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+      "status": "tahmin"
+    }
+  ],
+  "admissionsSummary": "Yalnızca yapay zekâya ayrılmış bir araştırma üniversitesi. Araştırma yüksek lisansları: Artificial Intelligence (Machine Learning, Computer Vision, NLP yoğunlaşmaları), Computer Science, Robotics, Statistics and Data Science, Computational Biology. Hepsi 36 kredi, 2 yıl, tezli ve kampüste. STEM lisansı (bilgisayar, elektrik-bilgisayar mühendisliği, matematik, fizik…) ve asgari GNO 3,0 isteniyor. 2026-27 girişinde gelen lisansüstü öğrencilerin %43'ü dünyanın en iyi bilgisayar bilimi üniversitelerinden.",
+  "fundingSummary": "Araştırma MSc'lerinde burs: ücret yok, aylık maaş, yılda bir uçak bileti, sigorta, vize. Liyakate dayalı, garanti değil.",
+  "people": [],
+  "links": [
+    {
+      "label": "Yüksek lisans kabulü",
+      "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
+    },
+    {
+      "label": "Yüksek lisans programları",
+      "url": "https://mbzuai.ac.ae/academics/msc-programs"
+    },
+    {
+      "label": "Kabul SSS",
+      "url": "https://mbzuai.ac.ae/admissions-aid"
+    }
+  ],
+  "sources": [
+    {
+      "label": "MBZUAI: yüksek lisans kabulü, tarihler ve burs",
+      "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
+    },
+    {
+      "label": "MBZUAI: kabul SSS",
+      "url": "https://mbzuai.ac.ae/admissions-aid"
+    },
+    {
+      "label": "MBZUAI: yüksek lisans programları",
+      "url": "https://mbzuai.ac.ae/academics/msc-programs"
+    },
+    {
+      "label": "THE World University Rankings 2027",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    }
+  ],
+  "verifiedAt": "2026-12-07",
+  "programs": [
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "degree": "MSc (ML, Computer Vision, NLP yoğunlaşmaları)",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "ai",
+        "data"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "intakes": [
+        {
+          "term": "fall",
+          "cycle": "2027-28",
+          "offered": "yes",
+          "rounds": [
+            {
+              "name": "normal",
+              "open": "2026-10-12",
+              "deadline": "2026-12-15",
+              "audience": "all"
+            }
+          ],
+          "status": "kesin",
+          "note": "Bu programın portalı 12 Ekim 2026'da açıldı. Son gün 15 Aralık 2026 saat 17.00 (BAE saati). Kararlar 31 Mart 2027'ye kadar, teklife yanıt 15 Nisan 2027. Güz dönemi Ağustos 2027 ortasında başlar. Bir döngüde yalnızca tek programa tek başvuru."
+        },
+        {
+          "term": "spring",
+          "cycle": "2027-28",
+          "offered": "no",
+          "rounds": [],
+          "status": "tahmin",
+          "note": "Resmi takvimde yalnızca güz girişi var; bahar girişi duyurulmuyor."
+        }
+      ],
+      "notes": "36 kredi; ilk yıl ders, ikinci yıl araştırma (tez). Machine Learning, Computer Vision ve Natural Language Processing isteğe bağlı yoğunlaşma olarak seçilir; eski ayrı ML/CV/NLP yüksek lisansları bu programın içine alındı.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-artificial-intelligence"
+        },
+        {
+          "label": "ML yoğunlaşması",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-ai-machine-learning"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MBZUAI: MSc Artificial Intelligence",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-artificial-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "degree": "MSc",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "core",
+        "ai"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "notes": "36 kredi: 16 kredi zorunlu (Algorithms and Data Structures, Foundations of AI System Design, Machine Learning with Python, Introduction to Deep Learning, Probabilistic and Statistical Inference, Mathematical Foundations of AI), en az 8 kredi seçmeli, 2 kredi en fazla 6 haftalık staj, 2 kredi araştırma yöntemleri, 8 kredi tez (1 yıl). Araştırma odağı: verimli donanım, LLM eğitimi, uç bilişim, güvenli ve mahremiyeti koruyan sistemler.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-computer-science"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MBZUAI: MSc Computer Science",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-computer-science"
+        }
+      ]
+    },
+    {
+      "id": "statistics-data-science",
+      "name": "Statistics and Data Science",
+      "degree": "MSc",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "data",
+        "ai"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 4,
+      "notes": "36 kredi. Bölüm ilk MSc ve doktora öğrencilerini 2025'te aldı.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-statistics-data-science"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MBZUAI: MSc Statistics and Data Science",
+          "url": "https://mbzuai.ac.ae/academics/msc-programs/masters-in-statistics-data-science"
+        }
+      ]
+    }
+  ]
+}

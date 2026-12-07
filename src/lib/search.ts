@@ -144,6 +144,13 @@ const ALIASES = [
   ["italya", "italy", "italia"],
   ["avusturya", "austria", "osterreich"],
   ["turkiye", "turkey"],
+  ["katar", "qatar"],
+  ["suudi", "saudi"],
+  ["arabistan", "arabia"],
+  ["emirlikleri", "emirates"],
+  ["bae", "uae"],
+  ["dabi", "dhabi"],
+  ["zahran", "dhahran"],
 ];
 const ALIAS = new Map(ALIASES.flatMap(g => g.map(w => [w, g] as const)));
 /** The word and its other names. */

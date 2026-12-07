@@ -14,9 +14,9 @@ export function convert(amount: number, from: Currency, to: Currency, fx: Fx): n
   return (amount / a) * b;
 }
 
-const SYMBOL: Record<Currency, string> = { EUR: "€", TRY: "₺", USD: "$", CHF: "CHF ", HUF: "HUF", SEK: "SEK", DKK: "DKK", GBP: "£" };
+const SYMBOL: Record<Currency, string> = { EUR: "€", TRY: "₺", USD: "$", CHF: "CHF ", HUF: "HUF", SEK: "SEK", DKK: "DKK", GBP: "£", QAR: "QAR", SAR: "SAR", AED: "AED" };
 /** currencies written after the number, Turkish style: "43.700 HUF" */
-const SUFFIX = new Set<Currency>(["TRY", "HUF", "SEK", "DKK"]);
+const SUFFIX = new Set<Currency>(["TRY", "HUF", "SEK", "DKK", "QAR", "SAR", "AED"]);
 const PER_LABEL: Record<Money["per"], string> = { semester: "/dönem", year: "/yıl", month: "/ay", total: " toplam", once: "" };
 
 export function fmtAmount(amount: number, currency: Currency): string {

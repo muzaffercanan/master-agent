@@ -12,6 +12,7 @@ Resmi kaynaktan teyit edilemeyen her bilgi `docs/dogrulanamayanlar/` klasöründ
 - `docs/dogrulanamayanlar/06-tarih-bekleyenler.md` — İlan, yasa veya portal açılışı bekleyenler (zamanı gelince kontrol edilir)
 - `docs/dogrulanamayanlar/07-eposta-belge-ve-erisim.md` — E-posta, kullanıcının kendi belgeleri, CAPTCHA veya resmi kaynağı olmayanlar
 - `docs/dogrulanamayanlar/08-tamamlananlar.md` — Doğrulananlar (`[x]`) arşivi
+- `docs/dogrulanamayanlar/09-korfez.md` — Parça 9: Katar, Suudi Arabistan ve BAE okulları (7 Aralık 2026)
 
 **Nasıl kullanılır**
 

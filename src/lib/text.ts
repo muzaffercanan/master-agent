@@ -36,11 +36,15 @@ export const COUNTRY_NAME: Record<string, string> = {
   fi: "Finlandiya", se: "İsveç", no: "Norveç", dk: "Danimarka", ee: "Estonya", si: "Slovenya", hr: "Hırvatistan", hu: "Macaristan",
   cz: "Çekya", gr: "Yunanistan", mk: "Kuzey Makedonya", ie: "İrlanda", pl: "Polonya", gb: "Birleşik Krallık", ch: "İsviçre",
   il: "İsrail", jp: "Japonya", cn: "Çin", kr: "Güney Kore", us: "ABD", ca: "Kanada", ua: "Ukrayna", lu: "Lüksemburg",
+  qa: "Katar", sa: "Suudi Arabistan", ae: "Birleşik Arap Emirlikleri",
 };
 export const countryName = (code: string) => COUNTRY_NAME[code] ?? code.toUpperCase();
 
 /** Locative suffix by vowel harmony and consonant hardening: "Türkiye'de", "Almanya'da", "Mısır'da", "Irak'ta". */
 export function locative(name: string): string {
+  // a possessive compound ("Birleşik Arap Emirlikleri") takes the buffer n: "Emirlikleri'nde"
+  const poss = name.toLocaleLowerCase("tr").match(/l(e|a)r[iı]$/);
+  if (poss) return `${name}'n${poss[1] === "e" ? "de" : "da"}`;
   const vowels = name.toLocaleLowerCase("tr").match(/[aıoueiöü]/g);
   const front = vowels ? "eiöü".includes(vowels[vowels.length - 1]) : false;
   const hard = /[çfhkpsşt]$/i.test(name);

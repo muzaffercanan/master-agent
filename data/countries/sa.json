@@ -1,0 +1,82 @@
+{
+  "code": "sa",
+  "name": "Suudi Arabistan",
+  "flag": "🇸🇦",
+  "currency": "SAR",
+  "terms": {
+    "fall": {
+      "name": "Güz (Fall)",
+      "starts": "Ağustos–Eylül"
+    },
+    "spring": {
+      "name": "Bahar (Spring)",
+      "starts": "Ocak"
+    }
+  },
+  "summary": "Atlasta KAUST (Thuwal) ve KFUPM (Zahran) var. KAUST'ta kabul edilen öğrenci KAUST Fellowship alır: öğrenim ücreti ve bench fee (yılda 35.000 USD'ye kadar), yüksek lisansta yılda 20.000 USD maaş, konut, sağlık sigortası ve taşınma desteği. Ancak asgari GNO 3,0/4 ve kabul edilenlerin %90'ının GNO'su 3,3'ün üstünde. KAUST'ta yüksek lisans yalnızca güz girişli; Güz 2027 son günü 3 Ocak 2027. KFUPM'de tezli yüksek lisans ve doktora başvurusu 1 Kasım – 15 Aralık 2026; tam burs bütün doktora programlarına ve doktorası olmayan bazı yüksek lisanslara veriliyor (Bilgisayar Bilimi'nin doktorası var). KFUPM'nin ücretli proje tabanlı yüksek lisansları (Artificial Intelligence, Data Science & Analytics ve diğerleri) GNO 2,5 ile başvuru alıyor; yurt dışından başvurana %25, ilk başvuru döngüsünde ayrıca %25 indirim var.",
+  "facts": [
+    {
+      "label": "KAUST takvimi",
+      "value": "Güz 2027: başvuru 28 Eylül 2026 – 3 Ocak 2027, kararlar 25 Şubat 2027, dönem 29 Ağustos 2027'de başlar. Bahar 2027 girişi yalnızca doktora adaylarına açıktı. KAUST tarihlerin başvuru yoğunluğuna göre değişebileceğini yazıyor.",
+      "status": "kesin"
+    },
+    {
+      "label": "KAUST Fellowship",
+      "value": "Öğrenim ücreti ve bench fee (yılda 35.000 USD'ye kadar), yüksek lisansta yılda 20.000 USD maaş (doktorada 25.000–30.000 USD), konut (bekâra paylaşımlı), öğrenci ve kampüste yaşayan bakmakla yükümlü olduğu kişiler için sağlık sigortası, vize, taşınma ve yol masrafı. KAUST'a göre toplam değeri yılda 70–80 bin USD. Dışarıdan sponsorlu bazı öğrenciler alamayabilir.",
+      "status": "kesin"
+    },
+    {
+      "label": "KFUPM başvuru dönemleri",
+      "value": "Tezli yüksek lisans ve doktora: 1 Kasım – 15 Aralık 2026 (sayfa hangi döneme ait olduğunu yazmıyor). Proje tabanlı yüksek lisanslar, 2027-28 ilk döngü: 3 Ocak – 7 Şubat 2027 (ms.kfupm.edu.sa ve ücret hesaplayıcısı); CGIS ana sayfası bitişi 10 Şubat 2027 diye gösteriyor. Sonuçlar Nisan 2027'ye kadar.",
+      "status": "tahmin"
+    },
+    {
+      "label": "KFUPM bursu",
+      "value": "Tam burs: ücretsiz eğitim, kategoriye göre maaş, kampüste ücretsiz eşyalı konut, uluslararası öğrenciye uçak bileti, sağlık ve diş bakımı, sübvansiyonlu yemek. Bütün doktora programlarına ve doktorası olmayan bazı yüksek lisanslara veriliyor. Lisanstan doğrudan doktora (5 yıl, ilk 4 yılı burslu) GNO 3,0 ister.",
+      "status": "kesin"
+    },
+    {
+      "label": "İngilizce",
+      "value": "KAUST: IELTS 7 (her bölüm 6,5), TOEFL yeni ölçekte 5 (her bölüm 4,5), PTE 71; MOI yazısı ve Duolingo kabul edilmez. KFUPM yüksek lisans: TOEFL 70, IELTS 6,0, Duolingo 105; doktora: TOEFL 80, IELTS 6,5, Duolingo 120. İki okulda da Türkiye'deki İngilizce lisans muafiyet sağlamıyor.",
+      "status": "kesin"
+    }
+  ],
+  "regionalFees": [],
+  "scholarships": [],
+  "timeline": [],
+  "sources": [
+    {
+      "label": "KAUST: başvuru takvimi 2026-2027",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines"
+    },
+    {
+      "label": "KAUST: giriş şartları",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements"
+    },
+    {
+      "label": "KAUST: ücret ve fellowship",
+      "url": "https://admissions.kaust.edu.sa/fees-funding"
+    },
+    {
+      "label": "KFUPM CGIS: başvuru pencereleri",
+      "url": "https://cgis.kfupm.edu.sa/"
+    },
+    {
+      "label": "KFUPM CGIS: kabul şartları",
+      "url": "https://cgis.kfupm.edu.sa/admission/admissionrequirement"
+    },
+    {
+      "label": "KFUPM CGIS: burs ve kendi parasıyla okuyan öğrenci ücretleri",
+      "url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship"
+    },
+    {
+      "label": "KFUPM: uluslararası öğrenci ücret ve bursları",
+      "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships"
+    },
+    {
+      "label": "KFUPM: proje tabanlı yüksek lisanslar",
+      "url": "https://ms.kfupm.edu.sa/"
+    }
+  ],
+  "verifiedAt": "2026-12-07"
+}

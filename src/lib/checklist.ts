@@ -94,7 +94,7 @@ export interface HintCtx {
 
 const name = (v: ProgramView) => `${v.uni.short} ${v.program.name}`;
 const list = (vs: ProgramView[], max = 3) => vs.slice(0, max).map(name).join(", ") + (vs.length > max ? ` ve ${vs.length - max} program daha` : "");
-const COUNTRY_NAME: Record<string, string> = { tr: "Türkiye", de: "Almanya", it: "İtalya", at: "Avusturya" };
+const COUNTRY_NAME: Record<string, string> = { tr: "Türkiye", de: "Almanya", it: "İtalya", at: "Avusturya", qa: "Katar", sa: "Suudi Arabistan", ae: "Birleşik Arap Emirlikleri" };
 const where = (codes: string[]) => (codes.length === 1 ? `${COUNTRY_NAME[codes[0]] ?? codes[0]} ` : "");
 
 /** Best-known score vs. the highest bar among the programs; tone says whether the profile clears it. */

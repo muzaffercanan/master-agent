@@ -1,0 +1,166 @@
+{
+  "id": "khalifa",
+  "country": "ae",
+  "name": "Khalifa University of Science and Technology",
+  "short": "Khalifa",
+  "city": "Abu Dabi",
+  "type": "state",
+  "languages": [
+    "en"
+  ],
+  "rankings": {
+    "theWorld": {
+      "year": 2027,
+      "rank": "=235"
+    }
+  },
+  "intakes": [
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [],
+      "status": "tahmin",
+      "note": "Güz 2027 için şu an yalnızca doktora başvurusu açık (son gün 1 Şubat 2027). Yüksek lisans başvurusu henüz açılmadı; adaylar açılınca haber almak için ilgi kaydı bırakabiliyor."
+    },
+    {
+      "term": "spring",
+      "cycle": "2027-28",
+      "offered": "unknown",
+      "rounds": [],
+      "status": "tahmin",
+      "note": "Bahar girişi için bilgi bulunamadı."
+    }
+  ],
+  "requirements": {
+    "gpa": {
+      "min": 3.0,
+      "scale": 4
+    },
+    "english": {
+      "ielts": 6.5,
+      "toefl": 91,
+      "note": "TOEFL test merkezinde olmalı; Home Edition kabul edilmez. İngilizce eğitim veren bir kurumdan mezun olup lisansa kabul edilirken en az IELTS 6,0 ya da TOEFL 79 aldığını belgeleyen aday muafiyet isteyebilir (onaya bağlı). Muafiyet istense de belge başvuruya yüklenmeli."
+    },
+    "gre": {
+      "policy": "no",
+      "note": "Yüksek lisans için istenmez; yalnızca lisanstan doğrudan doktora başvurusunda GRE Quant en az 150."
+    },
+    "documents": [
+      "Lisans diplomasının onaylı kopyası",
+      "BAE Eğitim Bakanlığı denklik/tanıma belgesi (Recognition of University Certificates; süreç uzun, erken başlanmalı)",
+      "Not ölçeğini gösteren resmi transkript",
+      "İngilizce belgesi (TOEFL kodu 0960)",
+      "Ayrıntılı CV",
+      "Niyet mektubu (500–1000 kelime)",
+      "Beyaz fonlu vesikalık ve pasaport",
+      "En az 2 referans (çevrimiçi form)"
+    ],
+    "portal": "Khalifa University başvuru portalı",
+    "portalKind": "direct",
+    "portalUrl": "https://pgapply.ku.ac.ae/apply",
+    "interview": "Kabul mülakatı var."
+  },
+  "costs": {
+    "tuition": {
+      "kind": "paid",
+      "fee": {
+        "amount": 155000,
+        "currency": "AED",
+        "per": "year"
+      },
+      "note": "Kredi başına 5.000 AED; üniversitenin yıllık tahmini 155.000 AED, normal süre 1 yıl. Kredisiz derslere ek ücret çıkabilir. Burs tam ya da kısmi ücret karşılayabilir."
+    },
+    "applicationFee": {
+      "amount": 200,
+      "currency": "AED",
+      "per": "once"
+    },
+    "note": "Lisansüstü yurt: ayda 2.000 AED (Umm Al Lulu / Al Rawdah) ya da 3.000 AED (MI), dönemlik peşin; 2.000 AED depozito."
+  },
+  "scholarships": [
+    {
+      "name": "Khalifa University yüksek lisans bursu",
+      "provider": "Khalifa University",
+      "coverage": "Bursun türüne göre tam ya da kısmi öğrenim ücreti, ders kitapları, konut, sağlık sigortası, vize ve yurt dışında yaşayanlara BAE'ye gidiş-dönüş desteği. Yüksek lisans bursunda aylık maaş listelenmiyor (maaş yalnızca doktora burslarında). Başvuru formunda burs isteği işaretlenmeli.",
+      "audience": "all",
+      "link": "https://www.ku.ac.ae/scholarships-postgraduate",
+      "status": "kesin"
+    }
+  ],
+  "admissionsSummary": "Bilgisayara yakın yüksek lisanslar: Computer Science, Computational Data Science, Electrical and Computer Engineering, Robotics and Autonomous Systems. Tam ya da yarı zamanlı okunabilir. Asgari GNO 3,0/4, İngilizce belgesi, 2 referans, niyet mektubu ve mülakat.",
+  "fundingSummary": "YL bursu ücret, kitap, konut, sigorta ve yolu karşılayabilir; aylık maaş yok. Maaşlı burs doktorada.",
+  "people": [],
+  "links": [
+    {
+      "label": "Lisansüstü kabul",
+      "url": "https://ku.ac.ae/postgraduate-admissions"
+    },
+    {
+      "label": "Lisansüstü burslar",
+      "url": "https://www.ku.ac.ae/scholarships-postgraduate"
+    },
+    {
+      "label": "Ücret ve ödeme",
+      "url": "https://ku.ac.ae/fee-and-payment-guidelines"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Khalifa University: lisansüstü kabul ve şartlar",
+      "url": "https://ku.ac.ae/postgraduate-admissions"
+    },
+    {
+      "label": "Khalifa University: lisansüstü burslar",
+      "url": "https://www.ku.ac.ae/scholarships-postgraduate"
+    },
+    {
+      "label": "Khalifa University: ücret ve ödeme",
+      "url": "https://ku.ac.ae/fee-and-payment-guidelines"
+    },
+    {
+      "label": "Khalifa University: lisansüstü programlar",
+      "url": "https://www.ku.ac.ae/academics/graduate-programs"
+    },
+    {
+      "label": "THE World University Rankings 2027",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    }
+  ],
+  "verifiedAt": "2026-12-07",
+  "programs": [
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "degree": "MSc",
+      "levels": [
+        "master-thesis"
+      ],
+      "fields": [
+        "core",
+        "ai"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 2,
+      "notes": "Dersler ve tezden oluşan araştırma yüksek lisansı. Üniversitenin ücret sayfası yüksek lisansın normal süresini 1 yıl veriyor.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "Program sayfası",
+          "url": "https://www.ku.ac.ae/academics/graduate-programs/master-of-science-in-computer-science/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Khalifa University: MSc Computer Science",
+          "url": "https://www.ku.ac.ae/academics/graduate-programs/master-of-science-in-computer-science/"
+        }
+      ],
+      "unverified": [
+        "Programın kredi sayısı ve ders yapısı okunmadı (sayfanın 'Structure & Requirements' sekmesi metin olarak gelmedi)."
+      ]
+    }
+  ]
+}

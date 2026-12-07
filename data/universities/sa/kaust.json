@@ -1,0 +1,206 @@
+{
+  "id": "kaust",
+  "country": "sa",
+  "name": "King Abdullah University of Science and Technology",
+  "short": "KAUST",
+  "city": "Thuwal",
+  "region": "Mekke Bölgesi (Kızıldeniz kıyısı)",
+  "type": "private",
+  "languages": [
+    "en"
+  ],
+  "rankings": {
+    "note": "THE World University Rankings 2027'de 'Reporter': veri veriyor ama sıra almıyor (7 Aralık 2026'da THE tablosunda bakıldı)."
+  },
+  "intakes": [
+    {
+      "term": "spring",
+      "cycle": "2026-27",
+      "offered": "no",
+      "rounds": [],
+      "status": "kesin",
+      "note": "Bahar 2027 girişi yalnızca doktora adaylarına açıktı (1. tur son günü 27 Eylül 2026). Yüksek lisans yalnızca güzde başlar."
+    },
+    {
+      "term": "fall",
+      "cycle": "2027-28",
+      "offered": "yes",
+      "rounds": [
+        {
+          "name": "2. tur",
+          "open": "2026-09-28",
+          "deadline": "2027-01-03",
+          "audience": "all"
+        }
+      ],
+      "status": "kesin",
+      "note": "Kararlar 25 Şubat 2027, dönem 29 Ağustos 2027'de başlar. KAUST bu tarihlerin başvuru yoğunluğuna göre değişebileceğini yazıyor. Referans mektupları son günden sonraki 7 gün içinde gelmeli."
+    }
+  ],
+  "requirements": {
+    "gpa": {
+      "min": 3.0,
+      "scale": 4,
+      "note": "Asgari 3,0/4. KAUST'a göre kabul edilenlerin %90'ının GNO'su 3,3'ün, %75'inin 3,5'in üstünde."
+    },
+    "english": {
+      "ielts": 7,
+      "toefl": 95,
+      "pte": 71,
+      "cambridge": "C1 Advanced / C2 Proficiency 185 (her bölüm en az 176)",
+      "notAccepted": [
+        "duolingo"
+      ],
+      "moiAccepted": false,
+      "note": "IELTS her bölüm en az 6,5 (IELTS Online kabul). TOEFL iBT yeni ölçekte toplam 5, her bölüm en az 4,5 (Home Edition kabul, MyBest kabul edilmez); 95, ETS tablosunda 5 bandının alt sınırı. PTE her bölüm en az 67. Başvuru belgesiz yapılabilir ama kabulden sonra kayıttan önce şart; KAUST başvuruda göndermeyi öneriyor. MOI yazısı kabul edilmez; muafiyet yalnızca ABD, Kanada, BK, İrlanda, Avustralya ve Yeni Zelanda'da yüz yüze alınmış diplomalar için."
+    },
+    "gre": {
+      "policy": "optional",
+      "note": "GRE ya da PGAT isteğe bağlı; güçlü puan başvuruyu destekler. Puanlar 5 yıl geçerli."
+    },
+    "documents": [
+      "Bütün üniversitelerden resmi transkript (not ölçeğiyle; İngilizce değilse aslı ve onaylı çevirisi)",
+      "CV",
+      "Niyet mektubu (statement of purpose, yaklaşık 750 kelime)",
+      "3 referansın iletişim bilgisi (akademik ya da kurumsal e-posta; mektupları sistem ister)",
+      "Pasaportun fotoğraflı sayfası",
+      "İngilizce sınav belgesi (varsa)"
+    ],
+    "portal": "KAUST başvuru portalı",
+    "portalKind": "direct",
+    "portalUrl": "https://admissions.kaust.edu.sa/info-and-contact/apply",
+    "interview": "Mülakat daveti gelebilir; KAUST hızlı karar için davetlere çabuk yanıt vermeyi öneriyor."
+  },
+  "costs": {
+    "tuition": {
+      "kind": "covered",
+      "note": "KAUST Fellowship kabul edilen öğrencinin öğrenim ücretini ve bench fee'yi (yılda 35.000 USD'ye kadar) öder; ayrıca maaş ve konut verir."
+    }
+  },
+  "scholarships": [
+    {
+      "name": "KAUST Fellowship",
+      "provider": "KAUST",
+      "coverage": "Kabul edilen öğrenciye: öğrenim ücreti ve bench fee (yılda 35.000 USD'ye kadar), yüksek lisansta yılda 20.000 USD maaş, konut (bekâra paylaşımlı oda; daha büyüğü ücretli), öğrenci ve kampüste yaşayan bakmakla yükümlü olduğu kişiler için sağlık sigortası, vize, taşınma ve yol masrafı (ilk geliş ve mezuniyette dönüş). Dışarıdan sponsorlu bazı öğrenciler alamayabilir.",
+      "amount": {
+        "amount": 20000,
+        "currency": "USD",
+        "per": "year"
+      },
+      "audience": "all",
+      "link": "https://admissions.kaust.edu.sa/fees-funding",
+      "status": "kesin"
+    }
+  ],
+  "admissionsSummary": "Yüksek lisans (MS) ve MS/PhD yalnızca güz girişli; doktora hem bahar hem güz alır. Güz 2027 için MS alan bilgisayara yakın programlar: Computer Science, Electrical and Computer Engineering, Applied Mathematics and Computational Science, Statistics. MS 36 kredi; üç dönem ve bir yaz okulunda bitirilmesi bekleniyor. Değerlendirme bütüncül; araştırma ilgisi ve hoca uyumu önemli.",
+  "fundingSummary": "KAUST Fellowship: ücret + bench fee (yılda 35.000 USD'ye kadar), YL'de yılda 20.000 USD maaş, konut, sağlık, taşınma. KAUST'a göre toplam değer yılda 70–80 bin USD.",
+  "people": [],
+  "links": [
+    {
+      "label": "Başvuru takvimi",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines"
+    },
+    {
+      "label": "Giriş şartları",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements"
+    },
+    {
+      "label": "Ücret ve fellowship",
+      "url": "https://admissions.kaust.edu.sa/fees-funding"
+    }
+  ],
+  "sources": [
+    {
+      "label": "KAUST: başvuru takvimi 2026-2027",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines"
+    },
+    {
+      "label": "KAUST: giriş şartları (GNO, İngilizce, GRE, belgeler)",
+      "url": "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements"
+    },
+    {
+      "label": "KAUST: ücret ve fellowship",
+      "url": "https://admissions.kaust.edu.sa/fees-funding"
+    },
+    {
+      "label": "KAUST: programlar ve giriş dönemleri",
+      "url": "https://admissions.kaust.edu.sa/study"
+    },
+    {
+      "label": "KAUST: yüksek lisans genel derece şartları",
+      "url": "https://www.kaust.edu.sa/en/study/masters-program"
+    },
+    {
+      "label": "THE World University Rankings 2027",
+      "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    }
+  ],
+  "verifiedAt": "2026-12-07",
+  "programs": [
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "degree": "MS",
+      "levels": [
+        "master-thesis",
+        "master-nonthesis"
+      ],
+      "fields": [
+        "core",
+        "ai",
+        "data"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 3,
+      "notes": "36 kredi; üç dönem ve bir zorunlu yaz okulu. Tezli ve tezsiz yol var. MS/PhD yolu da Güz 2027 için açık. Öğrencilerin Shaheen ve IBEX GPU süper bilgisayarlarına erişimi var.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "CS programı: aday öğrenciler",
+          "url": "https://cs.kaust.edu.sa/study/prospective-students"
+        },
+        {
+          "label": "Program rehberi 2026-2027 (CS MS)",
+          "url": "https://registrar-programguide.kaust.edu.sa/2026-2027/program-guide/division-of-computer-electrical-and-mathematical-science-and-engineering-cemse/computer-science-cs/computer-science-ms-program"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KAUST CS: aday öğrenciler",
+          "url": "https://cs.kaust.edu.sa/study/prospective-students"
+        }
+      ],
+      "unverified": [
+        "Tezli/tezsiz kredi dağılımı: 2026-2027 program rehberi 7 Aralık 2026'da iki kez 503 verdi; yalnızca arama özeti okundu (tezsiz: 12 kredi bitirme, bunun 6'sı yönlendirilmiş araştırma; tezli: en az 12 kredi tez)."
+      ]
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "degree": "MS",
+      "levels": [
+        "master"
+      ],
+      "fields": [
+        "data"
+      ],
+      "languages": [
+        "en"
+      ],
+      "durationSemesters": 3,
+      "notes": "Güz 2027 için MS ve MS/PhD alıyor. KAUST'un genel MS kuralı: 36 kredi, üç dönem ve bir yaz okulu.",
+      "scholarships": [],
+      "links": [
+        {
+          "label": "KAUST: programlar listesi",
+          "url": "https://admissions.kaust.edu.sa/study"
+        }
+      ],
+      "unverified": [
+        "Programa özel ders ve tez yapısı okunmadı; yalnızca KAUST'un genel MS kuralı yazıldı."
+      ]
+    }
+  ]
+}
