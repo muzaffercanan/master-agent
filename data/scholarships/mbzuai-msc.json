@@ -3,13 +3,19 @@
   "name": "MBZUAI MSc bursu",
   "provider": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
   "category": "gulf",
-  "hostCountries": ["ae"],
-  "summary": "MBZUAI'nin araştırma yüksek lisanslarında (MSc Artificial Intelligence, Computer Science, Statistics and Data Science ve diğerleri) burslu öğrenci öğrenim ücreti ödemez; maaş, yılda bir gidiş-dönüş bilet, sağlık sigortası ve oturum vizesi alır. Burs akademik başarı ve araştırma uyumuna göre verilir; garanti değil. Sayfada ayrı bir burs başvurusu anlatılmıyor.",
+  "hostCountries": [
+    "ae"
+  ],
+  "summary": "MBZUAI'nin araştırma yüksek lisanslarında (MSc Artificial Intelligence, Computer Science, Statistics and Data Science ve diğerleri) burslu öğrenci öğrenim ücreti ödemez; ayda 15.500 AED maaş, yılda bir gidiş-dönüş bilet, sağlık sigortası ve oturum vizesi alır. Burs akademik başarı ve araştırma uyumuna göre verilir; garanti değil. Ayrı burs başvurusu yok: başvurusu tam olan aday kabul değerlendirmesinde fona da bakılır, karar kabulle birlikte bildirilir.",
   "level": "full",
   "tuition": "waived",
   "tuitionNote": "Burslu öğrenciden öğrenim ücreti alınmaz. Bursuz MSc ücreti yayımlanmadı; tek ücretli program Master in Applied AI (34 kredi, 170.000 AED) ve bursa dahil değil.",
-  "stipend": { "amount": 15500, "currency": "AED", "per": "month" },
-  "stipendNote": "Tabloda uluslararası MSc öğrencisi için 15.500 AED, BAE vatandaşı için 37.500 AED yazıyor. Tablo birim vermiyor; 'aylık maaş' başlığının altında olduğu için aylık varsayıldı (tahmin).",
+  "stipend": {
+    "amount": 15500,
+    "currency": "AED",
+    "per": "month"
+  },
+  "stipendNote": "Uluslararası MSc öğrencisine ayda 15.500 AED, BAE vatandaşına 37.500 AED (doktorada 17.500 / 43.500 AED). Burs programın normal süresi boyunca, akademik ilerleme şartıyla.",
   "extras": [
     "Yılda bir gidiş-dönüş uçak bileti",
     "Burs süresince sağlık sigortası",
@@ -21,7 +27,11 @@
   "cs": "yes",
   "csNote": "MSc Artificial Intelligence, Computer Science ve Statistics and Data Science dahil; ücretli Master in Applied AI dahil değil.",
   "requirements": {
-    "gpa": { "min": 3.0, "scale": 4, "note": "Genel kabul sayfası programa göre 3,0 ya da 3,5 diyor; MSc AI, Computer Science ve Statistics and Data Science sayfaları 3,0 yazıyor." },
+    "gpa": {
+      "min": 3.0,
+      "scale": 4,
+      "note": "Genel kabul sayfası programa göre 3,0 ya da 3,5 diyor; MSc AI, Computer Science ve Statistics and Data Science sayfaları 3,0 yazıyor."
+    },
     "english": {
       "ielts": 6.5,
       "toefl": 90,
@@ -33,22 +43,47 @@
   },
   "obligation": "Burs süresince kampüste bulunmak; kampüsten ayrılmak için onay almak gerekir.",
   "calls": [
-    { "cycle": "2027-28", "name": "Güz 2027 MSc başvurusu", "open": "2026-09-07", "deadline": "2026-12-15", "status": "kesin", "note": "Son gün 15 Aralık 2026 saat 17.00 (BAE). MSc AI portalı 12 Ekim 2026'da açıldı. Kararlar 31 Mart 2027'ye kadar." }
+    {
+      "cycle": "2027-28",
+      "name": "Güz 2027 MSc başvurusu",
+      "open": "2026-09-07",
+      "deadline": "2026-12-15",
+      "status": "kesin",
+      "note": "Son gün 15 Aralık 2026 saat 17.00 (BAE). MSc AI portalı 12 Ekim 2026'da açıldı. Kararlar 31 Mart 2027'ye kadar."
+    }
   ],
   "howToApply": [
-    "MBZUAI başvuru portalından tek bir MSc programına 15 Aralık 2026 saat 17.00'ye (BAE) kadar başvur; bir döngüde yalnızca bir başvuru yapılır.",
-    "Başvurudan sonraki 10 gün içinde gelen çevrimiçi tarama sınavına gir; sınav zorunlu."
+    "MBZUAI başvuru portalından tek bir MSc programına 15 Aralık 2026 saat 17.00'ye (BAE) kadar başvur; bir döngüde yalnızca bir başvuru yapılır. Burs için ayrı başvuru yok.",
+    "Başvurudan sonraki 10 gün içinde gelen çevrimiçi tarama sınavına gir; sınav zorunlu.",
+    "Fon kararı kabul kararıyla birlikte (31 Mart 2027'ye kadar) bildirilir."
   ],
   "notes": [
     "Başka bir burs ya da fellowship alan öğrenci bunu bildirmeli; dış fon normalde MBZUAI maaşının yerine geçer, üstüne eklenmez.",
     "MBZUAI'nin kabul SSS'si yüksek lisans fonunun programa, öğretim üyesi olanaklarına ve adayın niteliklerine bağlı olduğunu yazıyor."
   ],
   "links": [
-    { "label": "MBZUAI: yüksek lisans kabulü ve burs", "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions" }
+    {
+      "label": "MBZUAI: ücret, fon ve burslar",
+      "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships"
+    }
   ],
   "sources": [
-    { "label": "MBZUAI: yüksek lisans kabulü, tarihler ve burs", "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions" },
-    { "label": "MBZUAI: kabul SSS", "url": "https://mbzuai.ac.ae/admissions-aid" }
+    {
+      "label": "MBZUAI: ücret, fon ve burslar (Graduate sekmesi)",
+      "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships"
+    },
+    {
+      "label": "MBZUAI: ücret ve fon SSS",
+      "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships/faqs"
+    },
+    {
+      "label": "MBZUAI: yüksek lisans kabulü, tarihler ve burs",
+      "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
+    },
+    {
+      "label": "MBZUAI: kabul SSS",
+      "url": "https://mbzuai.ac.ae/admissions-aid"
+    }
   ],
   "verifiedAt": "2026-12-07"
 }

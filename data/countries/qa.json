@@ -32,7 +32,7 @@
     },
     {
       "label": "Şartlar",
-      "value": "Asgari GNO 3,0/4. IELTS 6,5 ya da TOEFL 79. Yüksek lisans için GRE istenmez, güçlü puan başvuruyu destekler. İki referans mektubu (biri akademik), 300–500 kelimelik kişisel beyan, CV.",
+      "value": "Asgari GNO 3,0/4. IELTS 6,5 ya da TOEFL 79; HBKU yönetmeliğine göre diplomanın İngilizce eğitimle alındığını gösteren resmi üniversite yazısı muafiyet sağlayabilir (süreç teyit edilmeli). Yüksek lisans için GRE istenmez, güçlü puan başvuruyu destekler. İki referans mektubu (biri akademik), 300–500 kelimelik kişisel beyan, CV.",
       "status": "kesin"
     }
   ],
@@ -51,6 +51,10 @@
     {
       "label": "HBKU: lisansüstü burs yönergesi",
       "url": "https://www.hbku.edu.qa/en/scholarship"
+    },
+    {
+      "label": "HBKU: lisansüstü kabul yönetmeliği AC-G-01.V2 (PDF, 2017)",
+      "url": "https://www.hbku.edu.qa/sites/default/files/academics/ac-g-01.v2.pdf"
     }
   ],
   "verifiedAt": "2026-12-07"

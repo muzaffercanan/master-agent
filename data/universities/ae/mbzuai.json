@@ -86,15 +86,15 @@
     {
       "name": "MBZUAI MSc bursu",
       "provider": "Mohamed bin Zayed University of Artificial Intelligence",
-      "coverage": "Öğrenim ücreti alınmaz; aylık maaş, yılda bir gidiş-dönüş uçak bileti, burs süresince sağlık sigortası, üniversite sponsorluğunda BAE oturum vizesi ve Emirates ID. Uluslararası MSc öğrencisi için maaş tablosunda 15.500 AED yazıyor (birim yazmıyor; 'aylık maaş' başlığının altında). Akademik başarı ve araştırma uyumuna göre verilir; burslu öğrenci kampüste bulunmak zorunda. Başka bir burs alan öğrencinin MBZUAI maaşı genelde kesilir.",
+      "coverage": "Öğrenim ücreti alınmaz; aylık maaş (uluslararası MSc öğrencisine ayda 15.500 AED, BAE vatandaşına 37.500 AED), yılda bir gidiş-dönüş uçak bileti, burs süresince sağlık sigortası, üniversite sponsorluğunda BAE oturum vizesi ve Emirates ID. Akademik başarı ve araştırma uyumuna göre verilir; ayrı burs başvurusu yok, fon kararı kabul kararıyla birlikte bildirilir. Burslu öğrenci kampüste bulunmak zorunda. Başka bir burs alan öğrencinin MBZUAI maaşı normalde kesilir.",
       "amount": {
         "amount": 15500,
         "currency": "AED",
         "per": "month"
       },
       "audience": "all",
-      "link": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
-      "status": "tahmin"
+      "link": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships",
+      "status": "kesin"
     }
   ],
   "admissionsSummary": "Yalnızca yapay zekâya ayrılmış bir araştırma üniversitesi. Araştırma yüksek lisansları: Artificial Intelligence (Machine Learning, Computer Vision, NLP yoğunlaşmaları), Computer Science, Robotics, Statistics and Data Science, Computational Biology. Hepsi 36 kredi, 2 yıl, tezli ve kampüste. STEM lisansı (bilgisayar, elektrik-bilgisayar mühendisliği, matematik, fizik…) ve asgari GNO 3,0 isteniyor. 2026-27 girişinde gelen lisansüstü öğrencilerin %43'ü dünyanın en iyi bilgisayar bilimi üniversitelerinden.",
@@ -118,6 +118,14 @@
     {
       "label": "MBZUAI: yüksek lisans kabulü, tarihler ve burs",
       "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
+    },
+    {
+      "label": "MBZUAI: ücret ve fon SSS",
+      "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships/faqs"
+    },
+    {
+      "label": "MBZUAI: ücret, fon ve burslar (Graduate sekmesi)",
+      "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships"
     },
     {
       "label": "MBZUAI: kabul SSS",

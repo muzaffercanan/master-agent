@@ -3,26 +3,49 @@
   "name": "HBKU lisansüstü bursu",
   "provider": "Hamad Bin Khalifa University (HBKU)",
   "category": "gulf",
-  "hostCountries": ["qa"],
+  "hostCountries": [
+    "qa"
+  ],
   "summary": "İki parçalı: STEM yüksek lisansında öğrenim ücretinin %75'i silinir, seçilen uluslararası yüksek lisans öğrencisine ayrıca ayda 7.000 QAR maaş verilir (en fazla 21 ay, karşılığında haftada 10 saat araştırma asistanlığı). Ayrı başvuru yok, kabulde değerlendirilir. Liyakat ya da ihtiyaca göre ve fona bağlı; kabul edilen herkese verilmez.",
   "level": "partial",
   "tuition": "partial",
   "tuitionNote": "STEM yüksek lisansında %75 muafiyet: kredi 4.000 QAR, 33 kredi (132.000 QAR), öğrenciye kalan 33.000 QAR. Kendi parasıyla okuyan öğrenci yalnızca maddi ihtiyaca göre kredi başına 2.000 QAR'lık indirimli ücrete başvurabilir.",
-  "stipend": { "amount": 7000, "currency": "QAR", "per": "month" },
+  "stipend": {
+    "amount": 7000,
+    "currency": "QAR",
+    "per": "month"
+  },
   "stipendNote": "Yılda 84.000 QAR, en fazla 21 ay. Konut maaştan ya da öğrencinin kendi parasından ödenir; yemek ayrıca verilmez.",
-  "extras": ["Bir geliş ve bir dönüş uçak bileti (uluslararası öğrenci)"],
+  "extras": [
+    "Bir geliş ve bir dönüş uçak bileti (uluslararası öğrenci)"
+  ],
   "blockedAccount": "na",
   "blockedAccountNote": "Bloke hesap Almanya'ya özgü bir şart.",
   "turkish": "yes",
   "cs": "yes",
   "csNote": "Data Science and Engineering ve Cybersecurity (College of Science and Engineering, STEM).",
   "requirements": {
-    "gpa": { "min": 3.0, "scale": 4 },
-    "english": { "ielts": 6.5, "toefl": 79 }
+    "gpa": {
+      "min": 3.0,
+      "scale": 4
+    },
+    "english": {
+      "ielts": 6.5,
+      "toefl": 79,
+      "moiAccepted": true,
+      "note": "Yönetmeliğe göre İngilizce eğitim belgesi muafiyet sağlayabilir; süreç teyit edilmeli."
+    }
   },
   "obligation": "Maaş alan öğrenci danışmanıyla haftada 10 saat araştırma asistanlığı yapar; toplam çalışma haftada en fazla 20 saat. Tam zamanlı çalışanlar ve tam zamanın %40'ından fazla çalışanlar maaş alamaz.",
   "calls": [
-    { "cycle": "2027-28", "name": "Güz 2027 başvurusu", "open": "2026-10-01", "deadline": "2027-02-01", "status": "kesin", "note": "Uluslararası adaylar için son gün. Burs çıkarsa e-postayla bildirilir." }
+    {
+      "cycle": "2027-28",
+      "name": "Güz 2027 başvurusu",
+      "open": "2026-10-01",
+      "deadline": "2027-02-01",
+      "status": "kesin",
+      "note": "Uluslararası adaylar için son gün. Burs çıkarsa e-postayla bildirilir."
+    }
   ],
   "howToApply": [
     "HBKU çevrimiçi başvuru sisteminden programa 1 Şubat 2027'ye kadar başvur; burs için ayrı başvuru yok.",
@@ -34,12 +57,24 @@
     "Maaş alan öğrenci asistanlığa ek olarak haftada 10 saate kadar ücretli öğretim asistanlığı (saati 50 QAR) ya da öğrenci işi yapabilir."
   ],
   "links": [
-    { "label": "HBKU: lisansüstü burs yönergesi", "url": "https://www.hbku.edu.qa/en/scholarship" }
+    {
+      "label": "HBKU: lisansüstü burs yönergesi",
+      "url": "https://www.hbku.edu.qa/en/scholarship"
+    }
   ],
   "sources": [
-    { "label": "HBKU: lisansüstü burs yönergesi ve SSS", "url": "https://www.hbku.edu.qa/en/scholarship" },
-    { "label": "HBKU: öğrenim ücretleri", "url": "https://www.hbku.edu.qa/en/tuition-fees" },
-    { "label": "HBKU CSE: lisansüstü kabul, tarihler ve şartlar", "url": "https://www.hbku.edu.qa/en/cse/admission-requirements" }
+    {
+      "label": "HBKU: lisansüstü burs yönergesi ve SSS",
+      "url": "https://www.hbku.edu.qa/en/scholarship"
+    },
+    {
+      "label": "HBKU: öğrenim ücretleri",
+      "url": "https://www.hbku.edu.qa/en/tuition-fees"
+    },
+    {
+      "label": "HBKU CSE: lisansüstü kabul, tarihler ve şartlar",
+      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements"
+    }
   ],
   "verifiedAt": "2026-12-07"
 }

@@ -144,7 +144,7 @@
         "en"
       ],
       "durationSemesters": 2,
-      "notes": "Dersler ve tezden oluşan araştırma yüksek lisansı. Üniversitenin ücret sayfası yüksek lisansın normal süresini 1 yıl veriyor.",
+      "notes": "Tezli araştırma yüksek lisansı, en az 30 kredi: 12 kredi çekirdek (COSC 602 Software Engineering, 604 Artificial Intelligence, 607 Algorithm Design Techniques, 608 Distributed Systems and Cloud Computing, 630 Advanced Computer Networks, 632 Advanced Operating Systems arasından dört ders), 9 kredi seçmeli (ör. Machine Learning, Data Science and Generative AI, Deep Learning System Design), kredisiz ENGR 695 Seminar in Research Methods ve 9 kredi tez (COSC 699). Seçmeliler ve tez konusuyla isteğe bağlı Artificial Intelligence yoğunlaşması diplomaya yazılır. Tam zamanlı tipik plan güz, bahar ve yaz dönemi (yaklaşık 1 yıl); ücret sayfası da normal süreyi 1 yıl veriyor. Mezuniyet için GNO en az 3,0.",
       "scholarships": [],
       "links": [
         {
@@ -159,7 +159,7 @@
         }
       ],
       "unverified": [
-        "Programın kredi sayısı ve ders yapısı okunmadı (sayfanın 'Structure & Requirements' sekmesi metin olarak gelmedi)."
+        "Program sayfası kendi içinde çelişiyor: yapı tablosu tezi 9 kredi sayıyor, tez açıklaması 'en az 12 kredi tez' diyor; tam zamanlı planda yapı listesinde olmayan bir 'Math Core course' geçiyor."
       ]
     }
   ]

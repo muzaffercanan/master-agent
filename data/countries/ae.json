@@ -22,8 +22,8 @@
     },
     {
       "label": "MBZUAI bursu",
-      "value": "Öğrenim ücreti alınmaz; aylık maaş, yılda bir gidiş-dönüş bileti, burs süresince sağlık sigortası, üniversite sponsorluğunda oturum vizesi ve Emirates ID. Maaş tablosunda uluslararası MSc öğrencisi için 15.500 AED yazıyor (tablo birimi yazmıyor; 'aylık maaş' başlığının altında). Başka bir burs alan öğrencinin MBZUAI maaşı genelde kesilir. Burslu öğrenci kampüste bulunmak zorunda.",
-      "status": "tahmin"
+      "value": "Öğrenim ücreti alınmaz; uluslararası MSc öğrencisine ayda 15.500 AED maaş (BAE vatandaşına 37.500 AED), yılda bir gidiş-dönüş bileti, burs süresince sağlık sigortası, üniversite sponsorluğunda oturum vizesi ve Emirates ID. Ayrı burs başvurusu yok; fon kararı kabul kararıyla birlikte gelir. Başka bir burs alan öğrencinin MBZUAI maaşı normalde kesilir. Burslu öğrenci kampüste bulunmak zorunda.",
+      "status": "kesin"
     },
     {
       "label": "Khalifa University",
@@ -48,6 +48,14 @@
     {
       "label": "MBZUAI: yüksek lisans kabulü, tarihler ve burs",
       "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
+    },
+    {
+      "label": "MBZUAI: ücret ve fon SSS",
+      "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships/faqs"
+    },
+    {
+      "label": "MBZUAI: ücret, fon ve burslar (Graduate sekmesi)",
+      "url": "https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships"
     },
     {
       "label": "MBZUAI: kabul SSS",

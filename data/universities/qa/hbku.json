@@ -37,7 +37,7 @@
       "offered": "unknown",
       "rounds": [],
       "status": "tahmin",
-      "note": "HBKU'nun takviminde bahar girişi için tarih yok."
+      "note": "HBKU'nun kabul takviminde (7 Aralık 2026) yalnızca güz döngüsü var: başvuru 1 Ekim 2026, son gün 1 Şubat 2027. Bahar girişi için tarih yok, 'alınmaz' da denmiyor."
     }
   ],
   "requirements": {
@@ -48,7 +48,8 @@
     "english": {
       "ielts": 6.5,
       "toefl": 79,
-      "note": "Muafiyet koşulları admissions.hbku.edu.qa'da; bu kontrolde okunmadı. TOEFL kurum kodu 4981; IELTS sonucunu sınav merkezi gönderir."
+      "note": "HBKU'nun lisansüstü kabul yönetmeliği (AC-G-01.V2, 2017) diplomanın alındığı üniversiteden 'eğitim dili İngilizce' diyen resmi yazı getiren adayı IELTS/TOEFL şartından muaf tutuyor. CSE sayfası muafiyetin 'seçenek olduğu yerde' geçerli olduğunu ve süreci admissions.hbku.edu.qa'nın anlattığını yazıyor; o sayfa bulunamadı, başvurmadan önce teyit et. TOEFL kurum kodu 4981; IELTS sonucunu sınav merkezi gönderir.",
+      "moiAccepted": true
     },
     "gre": {
       "policy": "optional",
@@ -131,6 +132,14 @@
     {
       "label": "THE World University Rankings 2027",
       "url": "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking"
+    },
+    {
+      "label": "HBKU: lisansüstü kabul yönetmeliği AC-G-01.V2 (PDF, 2017)",
+      "url": "https://www.hbku.edu.qa/sites/default/files/academics/ac-g-01.v2.pdf"
+    },
+    {
+      "label": "HBKU: kabul takvimi (Important Dates)",
+      "url": "https://www.hbku.edu.qa/en/admissions"
     }
   ],
   "verifiedAt": "2026-12-07",

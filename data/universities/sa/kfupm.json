@@ -55,7 +55,7 @@
   "costs": {
     "tuition": {
       "kind": "paid",
-      "note": "Burssuz (kendi parasıyla) tezli YL. İki resmi tablo farklı: CGIS sayfası Suudi olmayan öğrenciden dönem başına 7.500 SAR kayıt ücreti (ilk tez dönemine kadar; sonra 3.750 SAR) ve kredi başına 500 SAR yazıyor; uluslararası öğrenci sayfası ilk dönem 2.000 USD, sonraki dönemler 1.000 USD ve kredi başına 135 USD yazıyor. Toplam kredi sayısı okunmadığı için yıllık tutar hesaplanmadı."
+      "note": "Burssuz (kendi parasıyla) tezli YL. CGIS sayfası SAR, uluslararası öğrenci sayfası USD ile aynı tutarları veriyor: dönem başına 7.500 SAR (2.000 USD) kayıt ücreti, sonra 3.750 SAR (1.000 USD), kredi başına 500 SAR (sayfada 135 USD). Fark: CGIS düşük kayıt ücretini 2. tez döneminden, uluslararası sayfa 2. dönemden başlatıyor. 30 kredilik MS CS için kaba toplam yaklaşık 34.000–41.000 SAR (2 yıl; tez kredilerinin de kredi ücretine girdiği varsayımıyla, tahmin)."
     }
   },
   "scholarships": [],
@@ -138,7 +138,7 @@
           "Resmi IELTS/TOEFL sonucu"
         ]
       },
-      "notes": "Tezli araştırma yüksek lisansı. KFUPM burs sayfasına göre burs doktoraya ve doktorası olmayan bazı YL'lere veriliyor; Bilgisayar Bilimi'nin doktorası var, yani bu programda burssuz okumak (ücretli) beklenmeli ya da doğrudan doktora düşünülmeli.",
+      "notes": "Tezli araştırma yüksek lisansı, 30 kredi, 2 yıl (Bulletin ders planı): 24 kredi ders (zorunlu ICS 553 Design and Theory of Algorithms ve ICS 535 Design and Implementation of Programming Languages, ICS 500 Research Methods, iki alan seçmelisi, üç genel seçmeli), kredisiz seminer ve 6 kredi tez (ICS 610). Uluslararası öğrenci sayfasına göre tam burs bütün doktoralara ve doktora karşılığı olmayan seçili YL'lere veriliyor; Bilgisayar Bilimi'nin doktorası var. CGIS burs sayfası ise yüksek GNO'lu seçkin adayların tam burslu MS öğrencisi olarak da kabul edilebileceğini yazıyor. Burs çıkmazsa ücretli okunur ya da doğrudan doktora düşünülmeli.",
       "scholarships": [],
       "links": [
         {
@@ -152,9 +152,8 @@
           "url": "https://bulletin.kfupm.edu.sa/program?program_id=142&title=master-of-science-in-computer-science"
         }
       ],
-      "unverified": [
-        "Programın toplam kredisi ve süresi okunmadı (Bulletin'in 'Degree Plan' sekmesi)."
-      ]
+      "unverified": [],
+      "durationSemesters": 4
     },
     {
       "id": "artificial-intelligence",
