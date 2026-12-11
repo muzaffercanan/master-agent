@@ -7,6 +7,8 @@ export const UA_LABEL: Record<UniAssistMode, string> = {
   no: "Doğrudan okula (uni-assist yok)",
 };
 export const UA_SHORT: Record<UniAssistMode, string> = { vpd: "uni-assist VPD", full: "uni-assist", no: "Doğrudan" };
+/** Order of the application-route filter. */
+export const UA_MODES: UniAssistMode[] = ["vpd", "full", "no"];
 
 export interface UaSummary {
   /** "+" every program needs uni-assist, "−" none does, "±" it depends on the program, "?" no data */

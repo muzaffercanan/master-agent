@@ -1388,6 +1388,20 @@ describe("entrance exam rule", () => {
     expect(parseFilters(new URLSearchParams("noGre=1")).exam).toEqual(["none", "alesOrGre", "ales", "unknown"]);
     expect(serializeFilters(parseFilters(new URLSearchParams("noAles=1"))).toString()).toBe("exam=none");
   });
+  it("filters German programs by application route", () => {
+    const T = new Date("2026-12-12T00:00:00Z");
+    const mk = (id: string, country: string, mode?: string) =>
+      ({ view: { key: `${id}/p`, uni: { id, short: id, country, city: "X", rankings: {}, people: [], name: id }, program: { name: id, degree: "", fields: [], levels: [], languages: [] }, country: { name: id }, intakes: [], requirements: mode ? { uniAssist: { mode, status: "kesin" } } : {}, scholarships: [] }, next: null, cost: { eurPerYear: 0, free: true, tuitionFree: true, lines: [], hasRegionalFee: false }, check: { overall: "ok", items: [], unchecked: [] } }) as unknown as Parameters<typeof applyFilters>[0][number];
+    const xs = [mk("tum", "de", "vpd"), mk("kiel", "de", "full"), mk("kit", "de", "no"), mk("odtu", "tr")];
+    const ids = (apply: string[]) => applyFilters(xs, { ...DEFAULT_FILTERS, sort: "uni", apply }, { shortlist: [], T }).map(x => x.view.uni.id);
+    expect(ids([])).toHaveLength(4);
+    expect(ids(["vpd"])).toEqual(["tum"]);
+    expect(ids(["vpd", "full"])).toEqual(["kiel", "tum"]);
+    expect(ids(["no"])).toEqual(["kit"]);
+    const f = { ...DEFAULT_FILTERS, apply: ["vpd", "full"] };
+    expect(serializeFilters(f).get("apply")).toBe("vpd,full");
+    expect(parseFilters(serializeFilters(f))).toEqual(f);
+  });
   it("checks an ALES rule without a known threshold", () => {
     const c = checkRequirements({ ales: { required: true, greAccepted: true } }, { ...EMPTY_PROFILE, ales: 80 });
     const item = c.items.find(i => i.key === "ales");

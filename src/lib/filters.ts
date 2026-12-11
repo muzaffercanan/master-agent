@@ -28,6 +28,8 @@ export interface Filters {
   schol: boolean;
   /** entrance exam categories to keep (ExamKind values); empty = all */
   exam: string[];
+  /** application routes to keep (UniAssistMode values); only German programs have one, so any choice drops the rest */
+  apply: string[];
   maxIelts: number | null;
   /** programs whose TOEFL iBT requirement is at least this total (original 0–120 scale) */
   minToefl: number | null;
@@ -51,10 +53,10 @@ export interface Filters {
 
 export const DEFAULT_FILTERS: Filters = {
   scope: "", country: [], city: [], uni: [], field: [], level: [], lang: [], term: [], single: false, due: null, missed: "", elig: "",
-  free: false, maxEur: null, regional: "", schol: false, exam: [], maxIelts: null, minToefl: null, minToeflBand: null, maxToefl: null, maxToeflBand: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
+  free: false, maxEur: null, regional: "", schol: false, exam: [], apply: [], maxIelts: null, minToefl: null, minToeflBand: null, maxToefl: null, maxToeflBand: null, maxGpa: null, top: false, rank: null, sl: false, hid: false, q: "", sort: "deadline",
 };
 
-const LISTS = ["country", "city", "uni", "field", "level", "lang", "term", "exam"] as const;
+const LISTS = ["country", "city", "uni", "field", "level", "lang", "term", "exam", "apply"] as const;
 const BOOLS = ["single", "free", "schol", "top", "sl", "hid"] as const;
 const NUMS = ["due", "maxEur", "maxIelts", "minToefl", "minToeflBand", "maxToefl", "maxToeflBand", "maxGpa", "rank"] as const;
 
@@ -177,6 +179,7 @@ export function applyFilters(items: Derived[], f: Filters, ctx: { shortlist: str
     if (f.schol && !v.scholarships.length) return false;
     const r = v.requirements;
     if (f.exam.length && !f.exam.includes(examKind(r, v.uni.country))) return false;
+    if (f.apply.length && !(r.uniAssist && f.apply.includes(r.uniAssist.mode))) return false;
     if (f.maxIelts != null && ((r.english?.ielts != null && r.english.ielts > f.maxIelts) || r.english?.notAccepted?.includes("ielts"))) return false;
     for (const [score, scale, cmp] of [
       [f.minToefl, "old", toeflAtLeast], [f.minToeflBand, "new", toeflAtLeast],

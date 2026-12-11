@@ -11,9 +11,11 @@ import { costText, emFundingNote, pastSummary, ProgramRow, reqSummary } from "..
 import { EligBadge, Flag, StarButton, TermTags, WorldRank } from "../components/bits";
 import { isProfileEmpty } from "../lib/eligibility";
 import { toeflBand, toeflBandRange } from "../lib/toefl";
+import { UA_LABEL, UA_MODES, UA_SHORT } from "../lib/apply";
+import type { UniAssistMode } from "../schema";
 import { EXAM_KINDS, EXAM_LABEL, examKind, type ExamKind } from "../lib/exam";
 
-type ListKey = "country" | "city" | "uni" | "field" | "level" | "lang" | "term" | "exam";
+type ListKey = "country" | "city" | "uni" | "field" | "level" | "lang" | "term" | "exam" | "apply";
 type ViewMode = "table" | "cards";
 type PopKey = "country" | "term" | "elig" | "cost" | null;
 
@@ -116,6 +118,7 @@ export function ProgramsPage() {
   const uniCounts = countBy(inCity, v => [v.uni.id]);
   const fieldCounts = countBy(scoped, v => v.program.fields);
   const examCounts = countBy(inCountry, v => [examKind(v.requirements, v.uni.country)]);
+  const applyCounts = countBy(inCountry, v => (v.requirements.uniAssist ? [v.requirements.uniAssist.mode] : []));
   const unis = [...new Map(inCity.map(v => [v.uni.id, v.uni])).values()].sort((a, b) => a.short.localeCompare(b.short, "tr"));
   const hasForeign = views.some(v => v.uni.country !== "tr");
   const countryOpts = [...countries, EM_COUNTRY];
@@ -179,8 +182,9 @@ export function ProgramsPage() {
     : k === "uni" ? unis.find(u => u.id === v)?.short ?? data.universities.find(u => u.id === v)?.short ?? v
     : k === "field" ? data.fields[v]?.n.split(" / ")[0] ?? v
     : k === "level" ? LEVEL_LABEL[v] : k === "lang" ? LANG_LABEL[v] : k === "term" ? TERM_LABEL[v]
-    : k === "exam" ? `Sınav: ${EXAM_LABEL[v as ExamKind] ?? v}` : v;
-  for (const k of ["country", "city", "uni", "field", "level", "lang", "term", "exam"] as ListKey[]) for (const v of f[k]) active.push([label(k, v), () => toggle(k, v)]);
+    : k === "exam" ? `Sınav: ${EXAM_LABEL[v as ExamKind] ?? v}`
+    : k === "apply" ? `Başvuru: ${UA_SHORT[v as UniAssistMode] ?? v}` : v;
+  for (const k of ["country", "city", "uni", "field", "level", "lang", "term", "exam", "apply"] as ListKey[]) for (const v of f[k]) active.push([label(k, v), () => toggle(k, v)]);
   if (f.scope) active.push([f.scope === "tr" ? "Türkiye" : "Yurt dışı", () => set({ scope: "" })]);
   if (f.single) active.push(["Tek dönem alanlar", () => set({ single: false })]);
   if (f.due != null) active.push([`${f.due} gün içinde son başvuru`, () => set({ due: null })]);
@@ -210,7 +214,7 @@ export function ProgramsPage() {
   const termBtnLabel = termParts.length ? `Dönem: ${termParts.join(", ")}` : "Dönem";
   const eligBtnLabel = f.elig === "ok" ? "Uygunluk: Uyanlar" : f.elig === "okNear" ? "Uygunluk: + Sınırda" : "Uygunluk";
   const costBtnLabel = f.free ? "Ücret: Ücretsiz" : f.maxEur != null ? `Ücret: ≤ €${f.maxEur}` : f.regional === "no" ? "Bölgeselsiz" : f.regional === "yes" ? "Bölgesel ücretli" : f.schol ? "Ücret: Burslu" : "Ücret";
-  const advExtraCount = f.city.length + f.uni.length + f.field.length + f.level.length + f.lang.length + f.exam.length + (f.top ? 1 : 0) + (f.rank != null ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxToefl != null || f.maxToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0) + (f.sl ? 1 : 0) + (f.hid ? 1 : 0);
+  const advExtraCount = f.city.length + f.uni.length + f.field.length + f.level.length + f.lang.length + f.exam.length + f.apply.length + (f.top ? 1 : 0) + (f.rank != null ? 1 : 0) + (f.maxIelts != null ? 1 : 0) + (f.minToefl != null || f.minToeflBand != null ? 1 : 0) + (f.maxToefl != null || f.maxToeflBand != null ? 1 : 0) + (f.maxGpa != null ? 1 : 0) + (f.sl ? 1 : 0) + (f.hid ? 1 : 0);
 
   return (
     <>
@@ -585,6 +589,15 @@ export function ProgramsPage() {
                 </>,
                 f.exam.length ? () => set({ exam: [] }) : undefined,
                 f.exam.length,
+              )}
+              {(applyCounts.size > 0 || f.apply.length > 0) && group(
+                "Almanya başvuru yolu",
+                <>
+                  {chips("apply", UA_MODES.map(k => [k, UA_LABEL[k], applyCounts.get(k) ?? 0]))}
+                  <span className="hint">Türkiye'de alınmış lisans diplomasıyla başvuru için. Seçim yapınca yalnızca Alman programları listelenir.</span>
+                </>,
+                f.apply.length ? () => set({ apply: [] }) : undefined,
+                f.apply.length,
               )}
               {group(
                 "Şartlar",
