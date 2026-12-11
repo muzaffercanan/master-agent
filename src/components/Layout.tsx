@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from "react-router-dom";
 import { dataErrors } from "../data";
 import { useStore } from "../state/store";
@@ -82,6 +82,11 @@ function useTheme() {
   return { choice, active, systemDark, select };
 }
 
+/** Left edge of the page text, with any running slide included. */
+function textLeft(main: HTMLElement): number {
+  return main.getBoundingClientRect().left + parseFloat(getComputedStyle(main).paddingLeft);
+}
+
 function ThemeIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -154,6 +159,24 @@ export function Layout() {
       return false;
     }
   });
+  const mainRef = useRef<HTMLElement>(null);
+  const shellMainRef = useRef<HTMLDivElement>(null);
+  const slide = useRef<Animation | null>(null);
+  const slideFrom = useRef<number | null>(null);
+  const rememberLeft = useCallback(() => {
+    slideFrom.current = mainRef.current && textLeft(mainRef.current);
+  }, []);
+  // The page is laid out once at its new width and then slides there with a transform: animating the
+  // column width would lay out the long program table again on every frame. Timing matches --slide in app.css.
+  useLayoutEffect(() => {
+    const from = slideFrom.current;
+    slideFrom.current = null;
+    slide.current?.cancel();
+    const main = mainRef.current;
+    if (from === null || !main || window.matchMedia("(max-width:900px), (prefers-reduced-motion:reduce)").matches) return;
+    const dx = from - textLeft(main);
+    slide.current = shellMainRef.current?.animate([{ transform: `translateX(${dx}px)` }, { transform: "none" }], { duration: 280, easing: "cubic-bezier(.3,0,.1,1)" }) ?? null;
+  }, [closed, collapsed]);
   const closeBtnRef = useRef<HTMLButtonElement>(null);
   const openBtnRef = useRef<HTMLButtonElement>(null);
   const moveFocus = useRef(false);
@@ -170,6 +193,7 @@ export function Layout() {
     }
   };
   const toggleCollapse = () => {
+    rememberLeft();
     const next = !collapsed;
     setCollapsed(next);
     try {
@@ -181,8 +205,9 @@ export function Layout() {
   const toggleSidebar = useCallback(() => {
     // the pressed button disappears with the state it belongs to, so focus goes to its counterpart
     moveFocus.current = true;
+    rememberLeft();
     setClosed(c => !c);
-  }, []);
+  }, [rememberLeft]);
   useEffect(() => {
     try {
       localStorage.setItem("mla_sidebar_closed", closed ? "1" : "0");
@@ -192,11 +217,10 @@ export function Layout() {
     if (!moveFocus.current) return;
     moveFocus.current = false;
     const lost = document.activeElement;
-    if (!lost || lost === document.body || lost.closest(".sidebar, .sb-open")) (closed ? openBtnRef : closeBtnRef).current?.focus();
+    if (!lost || lost === document.body || lost.closest(".sidebar, .sb-open")) (closed ? openBtnRef : closeBtnRef).current?.focus({ preventScroll: true });
   }, [closed]);
   const { choice, active: activeTheme, systemDark, select: selectTheme } = useTheme();
   const loc = useLocation();
-  const mainRef = useRef<HTMLElement>(null);
   const isMac = typeof navigator !== "undefined" && /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
   const kbdHint = isMac ? "⌘K" : "Ctrl K";
   const sideHint = isMac ? "⌘B" : "Ctrl B";
@@ -350,7 +374,7 @@ export function Layout() {
           </div>
         </aside>
 
-        <div className="shell-main">
+        <div className="shell-main" ref={shellMainRef}>
           <header className="mobilebar">
             <button type="button" className="iconbtn ghost" onClick={() => setMobileOpen(true)} aria-label="Menüyü aç" aria-expanded={mobileOpen}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>

@@ -50,7 +50,9 @@
 .iconbtn svg{width:15px;height:15px;display:block}
 .iconbtn .n{font-size:.74rem;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
 
-.shell.collapsed .sb-head{flex-direction:column;gap:4px;justify-content:center;padding-inline:8px}
+/* icons keep their left offset instead of being centred, so they stay put while the width slides */
+.shell.collapsed .sb-head{flex-direction:column;align-items:flex-start;gap:4px;padding-inline:17px 8px}
+.shell.collapsed .sb-hide{margin-left:-4px}
 .shell.collapsed .brand .full,
 .shell.collapsed .sb-cmd-lbl,
 .shell.collapsed .sb-cmd kbd,
@@ -58,20 +60,26 @@
 .shell.collapsed .sb-lbl,
 .shell.collapsed .sb-count,
 .shell.collapsed .sb-prof-t{display:none}
-.shell.collapsed .sb-cmd{justify-content:center;padding:0}
-.shell.collapsed .sb-link,
-.shell.collapsed .sb-prof{justify-content:center;padding:6px 0}
+.shell.collapsed .sb-cmd{padding:0 0 0 11px}
+.shell.collapsed .sb-link{padding:6px 0 6px 11px}
+.shell.collapsed .sb-prof{padding:6px 0 6px 15px}
 .shell.collapsed .sb-link.active::before{left:2px}
-.shell.collapsed .sb-foot{flex-direction:column;gap:4px;padding:8px 6px}
+.shell.collapsed .sb-foot{flex-direction:column;align-items:flex-start;gap:4px;padding:8px 6px}
+.shell.collapsed .sb-foot .iconbtn{margin-left:6px}
 .shell.collapsed .sb-prof{width:100%}
 
 .sb-open{position:fixed;top:12px;left:12px;z-index:44}
 .sb-open svg,.sb-hide svg{width:17px;height:17px}
 /* fully closed: content takes the whole width; phones keep their own drawer */
 @media (min-width:901px){
-  .shell.closed{grid-template-columns:minmax(0,1fr)}
-  .shell.closed .sidebar{display:none}
+  /* only the sidebar moves here; Layout.tsx slides the page with the same timing */
+  .shell{--slide:.28s cubic-bezier(.3,0,.1,1);overflow-x:clip}
+  .sidebar{width:var(--sidebar-w);transition:transform var(--slide),width var(--slide),visibility 0s}
+  .shell.closed{grid-template-columns:0px minmax(0,1fr)}
+  .shell.closed .sidebar{transform:translateX(-100%);visibility:hidden;transition:transform var(--slide),width var(--slide),visibility 0s .28s}
+  .sb-open{animation:sb-open-in .16s ease .16s backwards}
 }
+@keyframes sb-open-in{from{opacity:0}}
 /* until the centred column leaves a free margin, keep text clear of the open button */
 @media (min-width:901px) and (max-width:1290px){
   .shell.closed .wrap{padding-left:max(var(--gutter),56px)}
@@ -94,11 +102,12 @@
   .shell.collapsed .sb-lbl,
   .shell.collapsed .sb-count,
   .shell.collapsed .sb-prof-t{display:initial}
-  .shell.collapsed .sb-head{flex-direction:row;gap:8px;justify-content:space-between;padding:13px 12px 10px}
-  .shell.collapsed .sb-cmd{justify-content:flex-start;padding:0 9px}
+  .shell.collapsed .sb-head{flex-direction:row;align-items:center;gap:8px;justify-content:space-between;padding:13px 12px 10px}
+  .shell.collapsed .sb-cmd{padding:0 9px}
   .shell.collapsed .sb-link,
-  .shell.collapsed .sb-prof{justify-content:flex-start;padding:6px 9px}
-  .shell.collapsed .sb-foot{flex-direction:row;padding:10px}
+  .shell.collapsed .sb-prof{padding:6px 9px}
+  .shell.collapsed .sb-foot .iconbtn{margin-left:0}
+  .shell.collapsed .sb-foot{flex-direction:row;align-items:center;padding:10px}
   .shell.collapsed .sb-prof{width:auto}
   .sb-collapse,.sb-hide,.sb-open{display:none}
   .sb-close{display:inline-flex}
@@ -1053,7 +1062,7 @@ main.page:focus{outline:none}
 
 @media print{
   .sidebar,.sb-open,.mobilebar,.drawer-backdrop,.profile-band,.skip,.acts,.btn,.fpanel,.fbar,.fdrawer-backdrop,.cmdk-backdrop,.theme-backdrop,.toolbar{display:none!important}
-  .shell{grid-template-columns:minmax(0,1fr)}
-  .wrap{max-width:none;padding:0}
+  .shell,.shell.closed{grid-template-columns:minmax(0,1fr)}
+  .wrap,.shell.closed .wrap{max-width:none;padding:0}
   .cmp{overflow:visible}
 }
