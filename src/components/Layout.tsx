@@ -94,6 +94,15 @@ function ThemeIcon() {
   );
 }
 
+function PanelIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3" y="4.5" width="18" height="15" rx="2" />
+      <path d="M9.5 4.5v15" />
+    </svg>
+  );
+}
+
 function Ico({ d }: { d: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -137,6 +146,17 @@ export function Layout() {
       return false;
     }
   });
+  // closed = the sidebar is gone entirely; collapsed = it stays as an icon rail
+  const [closed, setClosed] = useState(() => {
+    try {
+      return localStorage.getItem("mla_sidebar_closed") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+  const openBtnRef = useRef<HTMLButtonElement>(null);
+  const moveFocus = useRef(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [themeOpen, setThemeOpen] = useState(false);
@@ -158,11 +178,28 @@ export function Layout() {
       /* ignore */
     }
   };
+  const toggleSidebar = useCallback(() => {
+    // the pressed button disappears with the state it belongs to, so focus goes to its counterpart
+    moveFocus.current = true;
+    setClosed(c => !c);
+  }, []);
+  useEffect(() => {
+    try {
+      localStorage.setItem("mla_sidebar_closed", closed ? "1" : "0");
+    } catch {
+      /* ignore */
+    }
+    if (!moveFocus.current) return;
+    moveFocus.current = false;
+    const lost = document.activeElement;
+    if (!lost || lost === document.body || lost.closest(".sidebar, .sb-open")) (closed ? openBtnRef : closeBtnRef).current?.focus();
+  }, [closed]);
   const { choice, active: activeTheme, systemDark, select: selectTheme } = useTheme();
   const loc = useLocation();
   const mainRef = useRef<HTMLElement>(null);
   const isMac = typeof navigator !== "undefined" && /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent);
   const kbdHint = isMac ? "⌘K" : "Ctrl K";
+  const sideHint = isMac ? "⌘B" : "Ctrl B";
 
   // browser tab and history show which page this is
   useEffect(() => {
@@ -179,13 +216,20 @@ export function Layout() {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         setCmdOpen(o => !o);
+      } else if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === "b") {
+        // in text fields Ctrl+B belongs to the editor (bold)
+        const t = e.target;
+        if (e.defaultPrevented || (t instanceof HTMLElement && (t.isContentEditable || t.closest("input, textarea, select")))) return;
+        e.preventDefault();
+        if (window.matchMedia("(max-width:900px)").matches) setMobileOpen(o => !o);
+        else toggleSidebar();
       } else if (e.key === "Escape" && mobileOpen) {
         setMobileOpen(false);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [mobileOpen]);
+  }, [mobileOpen, toggleSidebar]);
 
   const sp = new URLSearchParams(loc.search);
   const isShortlist = loc.pathname === "/programlar" && sp.get("sl") === "1";
@@ -199,14 +243,22 @@ export function Layout() {
     <>
       <button type="button" className="skip" onClick={() => mainRef.current?.focus()}>İçeriğe geç</button>
       <ScrollRestoration />
-      <div className={`shell${collapsed ? " collapsed" : ""}`}>
+      <div className={`shell${collapsed ? " collapsed" : ""}${closed ? " closed" : ""}`}>
+        {closed && (
+          <button ref={openBtnRef} type="button" className="iconbtn sb-open" onClick={toggleSidebar} aria-label="Yan paneli aç" aria-controls="sidebar" aria-expanded={false} title={`Yan paneli aç (${sideHint})`}>
+            <PanelIcon />
+          </button>
+        )}
         {mobileOpen && <div className="drawer-backdrop" onClick={() => setMobileOpen(false)} aria-hidden="true" />}
-        <aside className={`sidebar${mobileOpen ? " open" : ""}`} aria-label="Kenar çubuğu">
+        <aside id="sidebar" className={`sidebar${mobileOpen ? " open" : ""}`} aria-label="Kenar çubuğu">
           <div className="sb-head">
             <Link to="/" className="brand" title="Master Atlası">
               <span className="mark">MA</span>
               <span className="full">Master Atlası</span>
             </Link>
+            <button ref={closeBtnRef} type="button" className="iconbtn ghost sb-hide" onClick={toggleSidebar} aria-label="Yan paneli kapat" aria-controls="sidebar" aria-expanded={true} title={`Yan paneli kapat (${sideHint})`}>
+              <PanelIcon />
+            </button>
             <button type="button" className="iconbtn ghost sb-close" onClick={() => setMobileOpen(false)} aria-label="Menüyü kapat">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg>
             </button>
@@ -290,7 +342,7 @@ export function Layout() {
             <button className={`iconbtn ghost${themeOpen ? " active" : ""}`} type="button" onClick={() => setThemeOpen(true)} aria-label={`Tema seç (etkin: ${activeTheme.name})`} aria-haspopup="dialog" aria-expanded={themeOpen} title={`Tema: ${activeTheme.name}`}>
               <ThemeIcon />
             </button>
-            <button className="iconbtn ghost sb-collapse" type="button" onClick={toggleCollapse} aria-label={collapsed ? "Kenar çubuğunu genişlet" : "Kenar çubuğunu daralt"} title={collapsed ? "Genişlet" : "Daralt"}>
+            <button className="iconbtn ghost sb-collapse" type="button" onClick={toggleCollapse} aria-label={collapsed ? "Yan paneli genişlet" : "Yan paneli simgelere daralt"} title={collapsed ? "Genişlet" : "Simgelere daralt"}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 {collapsed ? <path d="M9 18l6-6-6-6" /> : <path d="M15 18l-6-6 6-6" />}
               </svg>

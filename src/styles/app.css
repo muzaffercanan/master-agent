@@ -50,7 +50,7 @@
 .iconbtn svg{width:15px;height:15px;display:block}
 .iconbtn .n{font-size:.74rem;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
 
-.shell.collapsed .sb-head{justify-content:center;padding-inline:8px}
+.shell.collapsed .sb-head{flex-direction:column;gap:4px;justify-content:center;padding-inline:8px}
 .shell.collapsed .brand .full,
 .shell.collapsed .sb-cmd-lbl,
 .shell.collapsed .sb-cmd kbd,
@@ -60,10 +60,22 @@
 .shell.collapsed .sb-prof-t{display:none}
 .shell.collapsed .sb-cmd{justify-content:center;padding:0}
 .shell.collapsed .sb-link,
-.shell.collapsed .sb-prof{justify-content:center;padding:8px 0}
+.shell.collapsed .sb-prof{justify-content:center;padding:6px 0}
 .shell.collapsed .sb-link.active::before{left:2px}
 .shell.collapsed .sb-foot{flex-direction:column;gap:4px;padding:8px 6px}
 .shell.collapsed .sb-prof{width:100%}
+
+.sb-open{position:fixed;top:12px;left:12px;z-index:44}
+.sb-open svg,.sb-hide svg{width:17px;height:17px}
+/* fully closed: content takes the whole width; phones keep their own drawer */
+@media (min-width:901px){
+  .shell.closed{grid-template-columns:minmax(0,1fr)}
+  .shell.closed .sidebar{display:none}
+}
+/* until the centred column leaves a free margin, keep text clear of the open button */
+@media (min-width:901px) and (max-width:1290px){
+  .shell.closed .wrap{padding-left:max(var(--gutter),56px)}
+}
 
 .mobilebar{display:none}
 .drawer-backdrop{display:none}
@@ -82,13 +94,13 @@
   .shell.collapsed .sb-lbl,
   .shell.collapsed .sb-count,
   .shell.collapsed .sb-prof-t{display:initial}
-  .shell.collapsed .sb-head{justify-content:space-between;padding:13px 12px 10px}
+  .shell.collapsed .sb-head{flex-direction:row;gap:8px;justify-content:space-between;padding:13px 12px 10px}
   .shell.collapsed .sb-cmd{justify-content:flex-start;padding:0 9px}
   .shell.collapsed .sb-link,
   .shell.collapsed .sb-prof{justify-content:flex-start;padding:6px 9px}
   .shell.collapsed .sb-foot{flex-direction:row;padding:10px}
   .shell.collapsed .sb-prof{width:auto}
-  .sb-collapse{display:none}
+  .sb-collapse,.sb-hide,.sb-open{display:none}
   .sb-close{display:inline-flex}
   .drawer-backdrop{display:block;position:fixed;inset:0;z-index:55;background:rgba(16,16,15,.42)}
 }
@@ -1040,7 +1052,7 @@ main.page:focus{outline:none}
 }
 
 @media print{
-  .sidebar,.mobilebar,.drawer-backdrop,.profile-band,.skip,.acts,.btn,.fpanel,.fbar,.fdrawer-backdrop,.cmdk-backdrop,.theme-backdrop,.toolbar{display:none!important}
+  .sidebar,.sb-open,.mobilebar,.drawer-backdrop,.profile-band,.skip,.acts,.btn,.fpanel,.fbar,.fdrawer-backdrop,.cmdk-backdrop,.theme-backdrop,.toolbar{display:none!important}
   .shell{grid-template-columns:minmax(0,1fr)}
   .wrap{max-width:none;padding:0}
   .cmp{overflow:visible}
