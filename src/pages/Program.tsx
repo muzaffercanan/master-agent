@@ -12,7 +12,7 @@ import { fmtAmount } from "../lib/money";
 import { nextDeadline, pickProgramSources, programHref } from "../lib/programs";
 import { CostBox, IntakeList, NoteText, RequirementList, ScholarshipList } from "../components/details";
 import { Countdown, EligBadge, ExtLinks, Flag, StaleBadge } from "../components/bits";
-import { ProgramActions } from "../components/ProgramActions";
+import { ApplyButtons, ProgramActions } from "../components/ProgramActions";
 import { NotFound } from "./NotFound";
 import { LinkedNotes } from "./Notes";
 
@@ -60,6 +60,7 @@ export function ProgramPage() {
           {p.durationSemesters && <span>· {p.durationSemesters} dönem</span>}
         </p>
         <div className="btnrow">
+          <ApplyButtons req={v.requirements} />
           <ProgramActions k={v.key} />
           <button type="button" className="btn" onClick={exportIcs} disabled={!dated} title="Bu programın başvuru tarihlerini takvim dosyası olarak indir">Tarihleri takvime aktar</button>
           <button type="button" className={`btn${hidden.includes(v.key) ? " on" : ""}`} onClick={() => toggleHidden(v.key)} title="Gizlenen program listelerde ve Bugün sayfasında çıkmaz">{hidden.includes(v.key) ? "Gizlendi · geri al" : "Listelerden gizle"}</button>

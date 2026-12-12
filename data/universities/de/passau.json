@@ -135,6 +135,7 @@
         "portal": "Passau başvuru portalı (Türkiye mezunları doğrudan)",
         "portalKind": "direct",
         "portalUrl": "https://www.uni-passau.de/en/apply/application-methods",
+        "portalUrlKind": "info",
         "uniAssist": {
           "mode": "no",
           "status": "kesin",

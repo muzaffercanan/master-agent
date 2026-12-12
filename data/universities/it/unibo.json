@@ -79,6 +79,10 @@
     }
   ],
   "verifiedAt": "2026-11-13",
+  "requirements": {
+    "portalUrl": "https://studenti.unibo.it/sol/welcome.htm?siteLanguage=en",
+    "portalUrlKind": "portal"
+  },
   "programs": [
     {
       "id": "artificial-intelligence",

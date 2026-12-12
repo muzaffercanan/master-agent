@@ -64,7 +64,9 @@
           "İki akademik referans mektubu",
           "2 dakikalık motivasyon videosu (mektup yok)"
         ],
-        "portal": "Studyinfo.fi; her tur ayrı başvuru"
+        "portal": "Studyinfo.fi; her tur ayrı başvuru",
+        "portalUrl": "https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000001130",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Yazılım mühendisliğini veri bilimi ve yapay zekâyla birleştiren program. Hedef, veri hattı, veri mimarisi, DataOps ve makine öğrenmesi bileşenleri olan yazılım sistemlerini uçtan uca tasarlayabilen mühendis yetiştirmek. Birinci yıl herkes Finlandiya'da Åbo Akademi'de okur; ikinci yıl seçilen uzmanlığa göre İsveç, İspanya veya İtalya'da geçer.",
@@ -262,7 +264,9 @@
           "Önerilen: iki akademik referans mektubu ve ilgili derslerin ders tanımları",
           "Kendi finansmanıyla: Norveç vize kurallarına göre finansman belgesi"
         ],
-        "portal": "NTNU başvuru portalı (\"Login International Applicant\" → Erasmus Mundus Programmes)"
+        "portal": "NTNU başvuru portalı (\"Login International Applicant\" → Erasmus Mundus Programmes)",
+        "portalUrl": "https://fsweb.no/soknadsweb/login.jsf?inst=ntnu",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Eski SECCLO programının devamı olarak siber güvenlik ve güvence (assurance) üzerine iki yıllık program; NTNU koordinatörlüğünde yedi üniversite. Kriptografi, ağ güvenliği, adli bilişim, olay müdahalesi, sızma testi, tehdit modelleme, risk yönetimi, uyum ve denetim, bulut, OT ve IoT güvenliği işleniyor. Birinci yıl herkes Norveç'te; ikinci yıl altı ortak okuldan birinde uzmanlaşılır.",
@@ -374,7 +378,9 @@
           "Referans: kendi finansmanıyla 1, burs adayları 2 mektup (hakem portala kendisi yükler)",
           "Burs adayları için 1 dakikalık tanıtım videosu (kendi finansmanında istenmiyor)"
         ],
-        "portal": "UPF'nin genel yüksek lisans başvuru portalı"
+        "portal": "UPF'nin genel yüksek lisans başvuru portalı",
+        "portalUrl": "https://www.upf.edu/web/emai/access-admission",
+        "portalUrlKind": "info"
       },
       "detail": {
         "about": "Yapay zekâ üzerine iki yıllık program: makine öğrenmesini modern sembolik yapay zekâyla (akıl yürütme, planlama, bilgi temsili) birlikte işliyor. Herkes Barselona'da başlar, ikinci dönemi Roma, Nijmegen veya Ljubljana'da geçirir, ikinci yıl dört uzmanlıktan birinde tez yazar. Konsorsiyumda UCL Yapay Zekâ Merkezi ve 12 sanayi ortağı da var.",
@@ -465,7 +471,9 @@
           "CV, en fazla 2 sayfa; ek belge ekleme",
           "Kendi finansman planı (burs için başvursan da zorunlu)"
         ],
-        "portal": "DreamApply (Tallinn Üniversitesi)"
+        "portal": "DreamApply (Tallinn Üniversitesi)",
+        "portalUrl": "https://estonia.dreamapply.com/",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Yapay zekâ, veriyle karar verme ve katılımcı tasarımı sürdürülebilirlik sorunlarına uygulayan disiplinlerarası program. Ağırlık algoritmadan çok şehir, ulaşım, kamu hizmetleri ve vatandaş katılımı gibi gerçek müşteri projelerinde. Teknik bir yapay zekâ veya yazılım yüksek lisansı değil; Tampere diploması sosyal bilimler yüksek lisansı.",
@@ -556,7 +564,9 @@
           "İlgili derslerin ders tanımı bağlantıları",
           "İsteğe bağlı: en az bir referans mektubu, iş ve başarı belgeleri, yayınlar"
         ],
-        "portal": "Aalto Üniversitesi başvuru formu (bağlantı dönem açılınca sitede)"
+        "portal": "Studyinfo.fi üzerindeki Aalto Üniversitesi formu (2027 başvurusu)",
+        "portalUrl": "https://opintopolku.fi/hakemus/haku/1.2.246.562.29.00000000000000102618?lang=en",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "İletişim mühendisliği ile veri bilimini birleştiren program: kablosuz ve mobil ağlar, 5G/6G, Nesnelerin İnterneti, ağlarda yapay zekâ, ağ güvenliği ve dağıtık sistemler. Aalto koordinatörlüğünde Unite! avrupa üniversitesi ağının beş teknik üniversitesi yürütüyor. Bir yıl bir okulda, bir yıl başka bir ülkede okunur.",
@@ -651,7 +661,9 @@
           "Pasaport veya kimlik",
           "Motivasyon videosu, en fazla 2 dk ve 1 GB; iki soruyu yanıtlar"
         ],
-        "portal": "Studyinfo.fi (Doğu Finlandiya Üniversitesi)"
+        "portal": "Studyinfo.fi (Doğu Finlandiya Üniversitesi)",
+        "portalUrl": "https://opintopolku.fi/konfo/en/koulutus/1.2.246.562.13.00000000000000000777",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Görüntüleme, ışık ve genişletilmiş gerçeklik (AR, MR, VR) üzerine dört ülkeli program: fotonik ve optik, renk bilimi, hesaplamalı görüntüleme ve bilgisayarlı görü, gerçek zamanlı 3B görselleştirme, aydınlatma, robotik ve XR. İkinci yılın ilk dönemi Japonya'da geçer. 2025'ten beri tek yol var: herkes aynı dört durağı izler.",
@@ -749,7 +761,9 @@
           "İngilizce belgesi",
           "Her dosya 2 MB'tan küçük olmalı"
         ],
-        "portal": "Konsorsiyum portalı; kısa listeye girersen ayrıca Politecnico di Milano portalı"
+        "portal": "Konsorsiyum portalı; kısa listeye girersen ayrıca Politecnico di Milano portalı",
+        "portalUrl": "https://register.emjm-imaging.eu/",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Çok boyutlu görüntü ve video işleme üzerine program; ağırlık makine öğrenmesi ve derin öğrenmeyle görsel sinyal işlemede. Konular arasında görsel yapay zekâ, telepresence, artırılmış ve sanal gerçeklik, sürükleyici medya içeriği ve belge sınıflandırma var. Üç yol (track) var; her yol iki üniversiteyi kapsar.",
@@ -843,7 +857,9 @@
           "En fazla 90 saniyelik video",
           "Motivasyon ve referans mektubu ilke olarak istenmiyor"
         ],
-        "portal": "MULTICOM ön kayıt platformu (Murcia Üniversitesi)"
+        "portal": "MULTICOM ön kayıt platformu (Murcia Üniversitesi)",
+        "portalUrl": "https://apply.multicom-em.eu/",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "İnsan iletişiminin çok kipli (konuşma, jest, bakış, görüntü) verisini inceleyen dilbilim ağırlıklı bir veri bilimi programı. Laboratuvar ve derlem yöntemleri, istatistik, makine öğrenmesi ve çok kipli dil modelleri işleniyor. Hedef kitle güçlü dil, iletişim veya bilişsel bilim altyapısı olan adaylar; program bunlara nicel beceri kazandırmayı amaçlıyor. 2026'da ilk öğrencilerini aldı.",
@@ -931,7 +947,9 @@
           "Profesörlerden iki referans mektubu (antetli kâğıtta mavi mürekkepli imzalı; aday eCandidat'a yükler YA DA hakem başvuru numarasını yazarak mir-candidate@univ-tln.fr'ye gönderip aday not ekler)",
           "MIR çevrimiçi formu (yol tercih sırası) PDF olarak"
         ],
-        "portal": "eCandidat (Université de Toulon)"
+        "portal": "eCandidat (Université de Toulon)",
+        "portalUrl": "https://ecandidatworld.univ-tln.fr/eCandidatWORLD/",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Deniz ve denizcilik robotiği üzerine iki yıllık program: deniz bilimi, robotik ve kontrol, yapay zekâ ve denizcilik teknolojilerini birleştiriyor. Konular arasında su altı müdahale robotları, otonom deniz altı operasyonları, işbirlikli deniz robotları, makine öğrenmesi, derin ve pekiştirmeli öğrenme, deniz akustiği ve konumlandırma var. Birinci yıl Fransa'da; ikinci yıl İspanya, Norveç veya Portekiz'de.",
@@ -1021,7 +1039,9 @@
           "İkamet belgesi (son 12 ay içinde)",
           "İki referansın kurumsal e-posta adresleri (mektubu ve anketi kendileri gönderir)"
         ],
-        "portal": "IFROS sitesindeki başvuru formu (2027 için henüz açılmadı)"
+        "portal": "IFROS sitesindeki başvuru formu (2027 için henüz açılmadı)",
+        "portalUrl": "https://ifrosmaster.org/ifros-applicants",
+        "portalUrlKind": "info"
       },
       "detail": {
         "about": "Saha robotiği üzerine iki yıllık program: kara, deniz ve hava robotları için algı, konumlama, planlama, manipülasyon, makine öğrenmesi ve çoklu robot sistemleri. Çok yoğun programlama içeriyor (Python). İlk yıl Girona'da; üçüncü dönemde hava ve çoklu robot (Zagreb) ya da otonom kara araçları (Budapeşte) yönü seçilir.",
@@ -1116,7 +1136,9 @@
           "Motivasyon mektubu",
           "Burs türü seçimi (EMJM, hedef bölge, konsorsiyum bursu)"
         ],
-        "portal": "Verona Üniversitesi başvuru portalı (UniCandidate)"
+        "portal": "Verona Üniversitesi başvuru portalı (UniCandidate)",
+        "portalUrl": "https://www.unicandidate.com/mathematical-modelling-simulation-and-data-science-for-industrial-and-societal-challenges-2026-2028",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Matematiksel modelleme, simülasyon ve veri bilimi üzerine beş ülkeli program; dijital ve yeşil dönüşüm için sekiz uzmanlık yolu sunuyor. Fonksiyonel analiz, kısmi diferansiyel denklemler, sayısal yöntemler, optimizasyon, istatistiksel ve Bayesçi öğrenme, bilgisayar simülasyonu işleniyor. Ağırlık uygulamalı matematikte; yazılım mühendisliği programı değil.",
@@ -1203,7 +1225,9 @@
           "AB dışı adaylar: mali yeterlik belgesi (başvuru aşamasında)",
           "İki hakemin iletişim bilgisi zorunlu; referans mektubu isteğe bağlı PDF olarak yalnızca aday tarafından yüklenir (hakeme e-posta bağlantısı gitmez)"
         ],
-        "portal": "CDE çevrimiçi başvuru formu (iki aşamalı, el kitabıyla)"
+        "portal": "CDE çevrimiçi başvuru formu (iki aşamalı, el kitabıyla)",
+        "portalUrl": "https://master-cde.eu/admission/procedures-deadlines/application-step-1/",
+        "portalUrlKind": "info"
       },
       "detail": {
         "about": "Copernicus uydu verisini ve yer gözlemini (Earth Observation) coğrafi bilgi sistemleriyle (CBS) birleştiren program: uzaktan algılama, coğrafi veri bilimi, yer gözlemi için yapay zekâ (GeoAI), kartografya ve görselleştirme. Birinci yıl Salzburg'da; ikinci yıl veri bilimi ve yapay zekâ (Vannes) ya da görselleştirme ve web haritacılığı (Olomouc) uzmanlığı.",
@@ -1298,7 +1322,9 @@
           "İki referans (en az biri akademik); hakemler kendilerine verilen başvuru numarası ve bağlantıyla kapanıştan sonraki 15 gün içinde yükler",
           "Tüm ekler tek bir .zip dosyasında"
         ],
-        "portal": "SMACCs çevrimiçi başvuru platformu"
+        "portal": "SMACCs çevrimiçi başvuru platformu",
+        "portalUrl": "https://smaccs-apply.ihu.edu.gr/",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Akıllı şehirler ve topluluklar üzerine mühendislik programı: sürdürülebilir şehir planlama, enerji ve ulaşım; bilgi ve iletişim teknolojileri; binalarda enerji verimliliği; akıllı şebekeler. Konular enerji ağırlıklı; BİT uzmanlığı yalnızca Selanik dönemini seçenler için.",
@@ -1458,7 +1484,9 @@
           "Önerilen: sınıfın ilk %10'unda olduğunu gösteren resmi yazı",
           "Varsa siber güvenlik sertifikaları",
           "Mülakata çağrılırsan: 6.000–10.000 karakterlik motivasyon mektubu ve 2–3 referans mektubu"
-        ]
+        ],
+        "portalUrl": "https://www.service4mobility.com/europe/BewerbungServlet?identifier=VANNES04&kz_bew_pers=S&kz_bew_art=IN&aust_prog=ERASMUS_MUNDUS&sprache=en",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Siber güvenlik üzerine iki yıllık program (2022–2025 alımları). Ortak modüller: güvenli ileri programlama, kriptoloji, ağ ve işletim sistemi güvenliği, risk analizi, sızma testi. İki uzmanlık: IoT güvenliği (Brüksel) ve yazılım güvenliği (Lüksemburg). 2026'da ara verildi; 2027'de yeni adla dönmesi bekleniyor.",
@@ -1531,7 +1559,9 @@
           "Yaklaşık bir sayfalık motivasyon mektubu",
           "Profesör veya işverenden iki referans mektubu (elektronik gönderilir; adayın mı hakemin mi yüklediği yazmıyor)"
         ],
-        "note": "Şartlar son alıma (2024–25) ait."
+        "note": "Şartlar son alıma (2024–25) ait.",
+        "portalUrl": "https://emecs.eit.uni-kl.de/admission",
+        "portalUrlKind": "info"
       },
       "detail": {
         "about": "Gömülü hesaplama sistemleri üzerine iki yıllık program: gömülü donanım mimarileri, sistem yazılımı (işletim sistemleri), çip üstü sistem (SoC) tasarımı, güvenilirlik ve güvenlik, gömülü yapay zekâ. Her yıl farklı bir ortak üniversitede okunur. Şu an yeni öğrenci almıyor.",
@@ -1615,7 +1645,9 @@
           "Son 12 ayda alınmış ikamet belgesi",
           "Akademisyen veya kurumlardan iki referans mektubu"
         ],
-        "portal": "NeuroData çevrimiçi başvuru sistemi"
+        "portal": "NeuroData çevrimiçi başvuru sistemi",
+        "portalUrl": "https://admin.neurodata-master.org/user/create_applicant",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Nörobilim ile veri bilimini birleştiren program: beyin verisinin (sinyal, görüntüleme, davranış) makine öğrenmesi ve sinir ağlarıyla analizi. Herkes birinci yılı İsrail'de Bar-Ilan Üniversitesi'nde geçirir; ikinci yıl beş Avrupa ortağından birinde uzmanlaşıp tez yazar. Koordinatör Bar-Ilan.",
@@ -1707,7 +1739,9 @@
           "Varsa iş belgesi; bursuz başvurular için mali kaynak beyanı şablonu",
           "Yalnızca 2. aşamaya kalanlardan: 2 referans mektubu (hakeme eMundus kilitli tek seferlik bağlantı gönderir; aday yükleyemez) ve motivasyon videosu"
         ],
-        "portal": "eMundus (Université de Bordeaux — emundus-ipcv.u-bordeaux.fr)"
+        "portal": "eMundus (Université de Bordeaux — emundus-ipcv.u-bordeaux.fr)",
+        "portalUrl": "https://emundus-ipcv.u-bordeaux.fr/",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Görüntü işleme ve bilgisayarlı görüyle yapay zekâyı birleştiren 120 ECTS'lik iki yıllık program. Birinci dönem Budapeşte'de görüntü işleme temelleri ve derin öğrenme; ikinci dönem Madrid'de çoklu kamera ve bilgisayarla görü; üçüncü dönem Bordeaux'da gelişmiş bilgisayarlı görü, tıbbi görüntüleme ve açıklanabilir yapay zekâ; dördüncü dönem staj.",
@@ -1794,7 +1828,9 @@
           "İngilizce belgesi veya son 2 yıl %100 İngilizce eğitim yazısı",
           "İkamet belgesi (tercihen Ekim 2026 ve sonrası)"
         ],
-        "portal": "Lusófona Erasmus Mundus portalı (mundus.ulusofona.pt)"
+        "portal": "Lusófona Erasmus Mundus portalı (mundus.ulusofona.pt)",
+        "portalUrl": "https://mundus.ulusofona.pt/",
+        "portalUrlKind": "portal"
       },
       "detail": {
         "about": "Üç Avrupa oyun üniversitesinin yürüttüğü iki yıllık oyun tasarımı programı: kültürel çeşitlilik ve oyun, platformdan bağımsız yaratıcı oyun tasarımı, prototipleme, toplumsal bağlam ve canlı oynanabilir 'vertical slice' bitirme projesi. Her yarıyıl tüm sınıf birlikte şehir değiştirir.",

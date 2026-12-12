@@ -17,7 +17,8 @@
   "requirements": {
     "portal": "TH Deggendorf başvuru portalı",
     "portalKind": "direct",
-    "portalUrl": "https://www.th-deg.de/en/apply",
+    "portalUrl": "https://www3.primuss.de/cgi-bin/bew_anmeldung_v2/index.pl?FH=thd",
+    "portalUrlKind": "portal",
     "uniAssist": {
       "mode": "no",
       "status": "kesin",

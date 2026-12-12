@@ -53,7 +53,9 @@
     "gpa": {
       "note": "Asgari not yayımlanmıyor. AB dışı adaylar not ortalamasına (CGPA), lisans derslerinin hedef programa yakınlığına ve CV'deki ek eğitim veya iş deneyimine göre seçiliyor."
     },
-    "portal": "applymscenglish.unipi.it (başvuru başına 30 €, en fazla iki başvuru) → kabul mektubu → Universitaly ön kaydı → vize → kayıt"
+    "portal": "applymscenglish.unipi.it (başvuru başına 30 €, en fazla iki başvuru) → kabul mektubu → Universitaly ön kaydı → vize → kayıt",
+    "portalUrl": "https://applymscenglish.unipi.it/",
+    "portalUrlKind": "portal"
   },
   "costs": {
     "tuition": {

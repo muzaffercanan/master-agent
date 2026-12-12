@@ -63,6 +63,10 @@
     }
   ],
   "verifiedAt": "2026-11-13",
+  "requirements": {
+    "portalUrl": "https://bach.wu.ac.at/z/wu/mab",
+    "portalUrlKind": "portal"
+  },
   "programs": [
     {
       "id": "quantitative-finance",

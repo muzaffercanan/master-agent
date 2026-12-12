@@ -48,6 +48,10 @@
   ],
   "sources": [],
   "verifiedAt": "2026-11-16",
+  "requirements": {
+    "portalUrl": "https://basvuru.gsu.edu.tr/lisansustu/",
+    "portalUrlKind": "portal"
+  },
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",

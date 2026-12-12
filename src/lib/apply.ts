@@ -1,5 +1,5 @@
 // How an applicant with a Turkish degree reaches a German program: through uni-assist or directly.
-import type { UniAssist, UniAssistMode } from "../schema";
+import type { Requirements, UniAssist, UniAssistMode } from "../schema";
 
 export const UA_LABEL: Record<UniAssistMode, string> = {
   vpd: "uni-assist VPD, sonra okulun portalı",
@@ -9,6 +9,30 @@ export const UA_LABEL: Record<UniAssistMode, string> = {
 export const UA_SHORT: Record<UniAssistMode, string> = { vpd: "uni-assist VPD", full: "uni-assist", no: "Doğrudan" };
 /** Order of the application-route filter. */
 export const UA_MODES: UniAssistMode[] = ["vpd", "full", "no"];
+
+export const UNI_ASSIST_URL = "https://my.uni-assist.de/login";
+
+export interface ApplyLink {
+  label: string;
+  url: string;
+  /** the page only explains the application; it is not the application system */
+  info: boolean;
+}
+
+/** Where to apply: uni-assist first when it is involved, then the school, then any extra portal. Empty when no address is on record. */
+export function applyLinks(req: Pick<Requirements, "uniAssist" | "portalUrl" | "portalUrlKind" | "portalMore"> | undefined): ApplyLink[] {
+  if (!req) return [];
+  const mode = req.uniAssist?.mode;
+  const viaUniAssist = mode === "vpd" || mode === "full";
+  const out: ApplyLink[] = [];
+  if (viaUniAssist) out.push({ label: mode === "vpd" ? "uni-assist (VPD)" : "Başvuru portalı: uni-assist", url: UNI_ASSIST_URL, info: false });
+  if (req.portalUrl) {
+    const info = req.portalUrlKind !== "portal";
+    out.push({ label: info ? "Başvuru bilgileri" : viaUniAssist ? "Okulun portalı" : "Başvuru portalı", url: req.portalUrl, info });
+  }
+  for (const m of req.portalMore ?? []) out.push({ ...m, info: false });
+  return out;
+}
 
 export interface UaSummary {
   /** "+" every program needs uni-assist, "−" none does, "±" it depends on the program, "?" no data */

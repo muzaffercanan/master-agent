@@ -63,7 +63,8 @@
     ],
     "portal": "QU çevrimiçi lisansüstü başvurusu + uluslararası öğrenci vizesi başvurusu",
     "portalKind": "direct",
-    "portalUrl": "https://www.qu.edu.qa/en-us/students/admission/apply",
+    "portalUrl": "https://mybanner.qu.edu.qa/PROD/bwskalog.P_DispLoginNon",
+    "portalUrlKind": "portal",
     "interview": "Mühendislik fakültesinin kabul kurulu mülakatı; kurul ek köprü dersi isteyebilir.",
     "note": "Dönem başına en fazla iki programa başvurulabilir, yalnızca birine kabul edilir. Yurt dışındaki üniversite uluslararası akredite değilse transkript o ülkenin bakanlığı ve Katar büyükelçiliğince onaylanmalı."
   },

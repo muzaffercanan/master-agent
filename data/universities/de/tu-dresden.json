@@ -173,7 +173,13 @@
           "GRE (varsa)",
           "Başvuru formunda modüllerin alanlara atanması (ECTS ile) + modül tanımları; başvurudan sonra belge eklenemez"
         ],
-        "portal": "uni-assist (yabancı lise diploması) + fakültenin yetenek değerlendirmesi portalı (iki ayrı başvuru, aynı e-posta)"
+        "portal": "uni-assist (yabancı lise diploması) + fakültenin yetenek değerlendirmesi portalı (iki ayrı başvuru, aynı e-posta)",
+        "portalMore": [
+          {
+            "label": "Yetenek değerlendirmesi portalı",
+            "url": "https://tud.link/us5pne"
+          }
+        ]
       },
       "notes": "2025/26 kışında başlayan yeni İngilizce program (Almanca 'Informatik' kapanıyor). İki iz: Computer Science veya Distributed Systems Engineering. Uzmanlıklar: teorik bilgisayar ve sembolik YZ, yazılım müh. ve programlama dilleri, güvenli hesaplama, sistem mimarisi, siber-fiziksel sistemler … Geç geliş (WS 2026/27 karşılama sunumu): vize gecikirse dönemin ilk ayının sonuna kadar (kışta 31 Ekim) gelinebiliyor; sonrası kabul edilmiyor, kayıt silinip dönem katkı payı iadesi isteniyor ve bir sonraki döneme yeniden başvuruluyor.",
       "scholarships": [],
@@ -245,7 +251,13 @@
           "areas": [],
           "note": "Bilgi teknolojisi, matematik, doğa bilimleri, iktisat veya mühendislik lisansı ve bilgisayarlı modellemede özel yetkinlik; yetenek değerlendirmesi yönetmeliğine göre (ayrıntıya bakılmadı)."
         },
-        "portal": "1. adım CMS portalı (1 Nisan'da açılır) + 2. adım uni-assist (aynı e-posta)"
+        "portal": "1. adım CMS portalı (1 Nisan'da açılır) + 2. adım uni-assist (aynı e-posta)",
+        "portalMore": [
+          {
+            "label": "CMS portalı (1. adım)",
+            "url": "https://bildungsportal.sachsen.de/umfragen/limesurvey/index.php/392514?lang=en"
+          }
+        ]
       },
       "notes": "Veriden model öğrenme (veri bilimi, ML, çıkarım) ve simülasyon; yedi uygulama izinden biri seçiliyor. Fakültenin eski İngilizce Computational Logic ve Distributed Systems Engineering programları kapanıyor. Geç geliş (WS 2026/27 karşılama sunumu): vize gecikirse 31 Ekim'e kadar gelinebiliyor; sonrası için başlangıç iki dönem (bir yıl) erteleniyor ve yeniden başvuru gerekiyor.",
       "scholarships": [],

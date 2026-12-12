@@ -27,7 +27,9 @@
       "status": "kesin",
       "note": "uni-assist sayfası: Würzburg için VPD hazırlanır, başvuru WueStudy üzerinden yapılır.",
       "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/568/"
-    }
+    },
+    "portalUrl": "https://wuestudy.zv.uni-wuerzburg.de/",
+    "portalUrlKind": "portal"
   },
   "costs": {
     "tuition": {

@@ -24,6 +24,8 @@
   "requirements": {
     "portal": "Mannheim çevrimiçi başvuru portalı",
     "portalKind": "direct",
+    "portalUrl": "https://portal2.uni-mannheim.de/portal2/pages/cs/sys/portal/hisinoneStartPage.faces?page=Bewerbung",
+    "portalUrlKind": "portal",
     "uniAssist": {
       "mode": "no",
       "status": "kesin",

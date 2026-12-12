@@ -89,6 +89,10 @@
     }
   ],
   "verifiedAt": "2026-11-16",
+  "requirements": {
+    "portalUrl": "https://bilsis.hacettepe.edu.tr/oibs/ina_app/",
+    "portalUrlKind": "portal"
+  },
   "programs": [
     {
       "id": "bilgisayar-muhendisligi",

@@ -26,7 +26,9 @@
       "status": "tahmin",
       "note": "Saarland uni-assist üyesi (VPD). Üniversitenin uni-assist sayfası bunu ilk dönem (lisans) başvuruları için anlatıyor; yüksek lisanslar programa göre değişir.",
       "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/154/"
-    }
+    },
+    "portalUrl": "https://apply.cs.uni-saarland.de/",
+    "portalUrlKind": "portal"
   },
   "scholarships": [],
   "people": [],

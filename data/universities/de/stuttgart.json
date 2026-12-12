@@ -24,6 +24,8 @@
   "requirements": {
     "portal": "C@MPUS",
     "portalKind": "direct",
+    "portalUrl": "https://campus.uni-stuttgart.de/cusonline/webnav.ini",
+    "portalUrlKind": "portal",
     "uniAssist": {
       "mode": "no",
       "status": "kesin",

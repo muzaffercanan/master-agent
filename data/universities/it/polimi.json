@@ -53,6 +53,8 @@
   ],
   "requirements": {
     "portal": "PoliMi Online Services'ten başvuru → kabul → Universitaly ön kaydı → vize",
+    "portalUrl": "https://aunicalogin.polimi.it/aunicalogin/getservizio.xml?id_servizio=239&lang=EN",
+    "portalUrlKind": "portal",
     "documents": [
       "Transkript",
       "Diploma / mezuniyet belgesi",

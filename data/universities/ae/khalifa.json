@@ -59,6 +59,7 @@
     "portal": "Khalifa University başvuru portalı",
     "portalKind": "direct",
     "portalUrl": "https://pgapply.ku.ac.ae/apply",
+    "portalUrlKind": "portal",
     "interview": "Kabul mülakatı var."
   },
   "costs": {

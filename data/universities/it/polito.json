@@ -28,7 +28,9 @@
     "gpa": { "note": "Asgari GNO yayımlanmıyor; akademik kurul not ortalamasına ve müfredat uyumuna bakıyor." },
     "documents": ["Pasaport", "CV", "Lisans diploması veya mezuniyet tarihini gösteren resmi belge", "Resmi transkript", "Ders tanımları (syllabus)", "İngilizce belgesi", "İsteğe bağlı: GRE, referans veya niyet mektubu, staj ya da iş deneyimi belgesi (en fazla bir belge)"],
     "portal": "Apply@polito (50 € başvuru ücreti) → kabul → Universitaly ön kaydı → vize",
-    "note": "Belgeler antetli, kaşeli ve imzalı olmalı; İtalyanca, İngilizce, Fransızca veya İspanyolca değilse resmi çeviriyle tek dosyada yüklenir."
+    "note": "Belgeler antetli, kaşeli ve imzalı olmalı; İtalyanca, İngilizce, Fransızca veya İspanyolca değilse resmi çeviriyle tek dosyada yüklenir.",
+    "portalUrl": "https://didattica.polito.it/pls/portal30/sviluppo.pkg_apply.login?p_lang=EN",
+    "portalUrlKind": "portal"
   },
   "costs": {
     "tuition": {

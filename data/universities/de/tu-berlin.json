@@ -27,7 +27,15 @@
       "status": "kesin",
       "note": "uni-assist sayfası: TU Berlin için VPD hazırlanır, başvuru tuPORT üzerinden yapılır.",
       "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/hochschul-details/hochschule/58/"
-    }
+    },
+    "portalUrl": "https://bewerbung.tu-berlin.de/",
+    "portalUrlKind": "portal",
+    "portalMore": [
+      {
+        "label": "tuPORT (hesap açtıktan sonra)",
+        "url": "https://tuport.sap.tu-berlin.de/"
+      }
+    ]
   },
   "costs": {
     "tuition": {

@@ -68,7 +68,8 @@
     ],
     "portal": "KAUST başvuru portalı",
     "portalKind": "direct",
-    "portalUrl": "https://admissions.kaust.edu.sa/info-and-contact/apply",
+    "portalUrl": "https://apply.kaust.edu.sa/apply/",
+    "portalUrlKind": "portal",
     "interview": "Mülakat daveti gelebilir; KAUST hızlı karar için davetlere çabuk yanıt vermeyi öneriyor."
   },
   "costs": {

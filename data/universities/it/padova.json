@@ -100,7 +100,9 @@
       "durationSemesters": 4,
       "ects": 120,
       "requirements": {
-        "ects": { "areas": [], "note": "Bilgisayar bilimi, bilgi mühendisliği veya matematik, istatistik gibi ilgili bir alanda en az 3 yıllık lisans ve kanıtlanmış bilgisayar bilimi becerisi." }
+        "ects": { "areas": [], "note": "Bilgisayar bilimi, bilgi mühendisliği veya matematik, istatistik gibi ilgili bir alanda en az 3 yıllık lisans ve kanıtlanmış bilgisayar bilimi becerisi." },
+        "portalUrl": "https://apply.unipd.it/courses/course/63-computer-science",
+        "portalUrlKind": "portal"
       },
       "scholarships": [],
       "notes": "Matematik Bölümü'nün programı. Üç iz: Artificial Intelligence; Internet, Mobile and Security; Programming Languages, Systems and Algorithms. Kontenjansız, 1. tur 15 Kasım 2026.",
@@ -119,7 +121,9 @@
       "durationSemesters": 4,
       "ects": 120,
       "requirements": {
-        "ects": { "areas": [], "note": "Mühendislik veya matematik gibi ilgili bir alanda en az 3 yıllık lisans; bilgi mühendisliği, fizik ve matematik becerisi kanıtlanmalı. Bilgisayar bilimi lisansı için fizik dersleri belirleyici olabilir." }
+        "ects": { "areas": [], "note": "Mühendislik veya matematik gibi ilgili bir alanda en az 3 yıllık lisans; bilgi mühendisliği, fizik ve matematik becerisi kanıtlanmalı. Bilgisayar bilimi lisansı için fizik dersleri belirleyici olabilir." },
+        "portalUrl": "https://apply.unipd.it/courses/course/90-computer-engineering",
+        "portalUrlKind": "portal"
       },
       "scholarships": [],
       "notes": "Dört iz. Kontenjansız, 1. tur 15 Kasım 2026.",

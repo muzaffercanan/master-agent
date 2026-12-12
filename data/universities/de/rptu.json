@@ -159,7 +159,9 @@
           "source": "https://math.rptu.de/en/studies/study-programmes/msc/application-master"
         },
         "otherLanguage": "Başvuruda Almanca gerekmez, ama uluslararası öğrenciler ilk akademik yıl içinde bir Almanca sınavını geçmek zorunda (Ağustos ve Mart'ta kurs var).",
-        "portal": "E-posta: gradschool@math.rptu.de (tek PDF, 5 MB altı); 60 € ücret önceden"
+        "portal": "E-posta: gradschool@math.rptu.de (tek PDF, 5 MB altı); 60 € ücret önceden",
+        "portalUrl": "https://math.rptu.de/en/studies/study-programmes/msc/application-master",
+        "portalUrlKind": "info"
       },
       "costs": {
         "tuition": {

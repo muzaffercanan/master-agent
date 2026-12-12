@@ -28,7 +28,9 @@
     "english": { "ielts": 5.5, "toefl": 80, "cambridge": "B2 First", "moiAccepted": false, "note": "2026/27 şart belgesi: B2; IELTS 5,5, TOEFL iBT 80 (Home Edition ve IELTS evden sınav dahil), Cambridge B2 First, Trinity ISE II. Muafiyet yalnızca AB/AEA/Schengen, Avustralya, Kanada, Yeni Zelanda, Birleşik Krallık veya ABD'de İngilizce alınan dereceler, IB ve GCE için. Türkiye'deki İngilizce lisans muaf tutmuyor." },
     "gpa": { "min": 75, "scale": 100, "note": "2026/27 şart belgesi: programların çoğunda asgari not 75/100 (Data Science 80/100). Sapienza 4'lük notu nasıl çevirdiğini yayımlamıyor. Doğrusal hesapla 2,75/4 = 68,75/100, yani eşiğin altında; başvurmadan önce recruitment@uniroma1.it'e sormak gerekir." },
     "documents": ["Pasaport", "Lise ve üniversite diploması (en az 4 yıllık Lisans Diploması)", "Transkript", "İngilizce belgesi (IELTS 5,5 / TOEFL 80)", "CV (Avrupa formatında, Cybersecurity ve Data Science çağrılarında Google Form ile zorunlu)", "Ders ve SSD içerik öz beyanı (Cybersecurity Google Form şablonu) / 10 € uygunluk harcı dekontu (Data Science Google Form dahil)", "Referans mektubu (isteğe bağlı)"],
-    "portal": "MoveIn ön seçimi (başvuru başına 30 €, yılda en fazla iki program; vize gereken AB dışı adaylarda ön kabul + uygunluk başvurusu en geç 15 Eylül 2026) → ön kabul mektubu → Universitaly → vize → Sapienza kaydı"
+    "portal": "MoveIn ön seçimi (başvuru başına 30 €, yılda en fazla iki program; vize gereken AB dışı adaylarda ön kabul + uygunluk başvurusu en geç 15 Eylül 2026) → ön kabul mektubu → Universitaly → vize → Sapienza kaydı",
+    "portalUrl": "https://sapienza.gomovein.com/",
+    "portalUrlKind": "portal"
   },
   "costs": {
     "tuition": {

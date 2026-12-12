@@ -388,6 +388,8 @@
   "requirements": {
     "interview": "Tezli ve tezsiz programlarda adaylar yazılı sınava ve/veya mülakata çağrılabilir (İngilizce).",
     "portal": "Sabancı Üniversitesi FENS çevrimiçi başvuru sistemi",
+    "portalUrl": "https://admission.sabanciuniv.edu/",
+    "portalUrlKind": "portal",
     "documents": [
       "Niyet mektubu",
       "CV",

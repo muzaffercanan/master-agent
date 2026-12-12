@@ -6,7 +6,7 @@ import type { CostSummary } from "../lib/cost";
 import { fmt, fmtRange } from "../lib/dates";
 import { fmtAmount, fmtMoney } from "../lib/money";
 import { GRE_LABEL, TERM_LABEL, splitNotePoints } from "../lib/text";
-import { UA_LABEL } from "../lib/apply";
+import { applyLinks, UA_LABEL } from "../lib/apply";
 import { Countdown, EligBadge, StatusPill } from "./bits";
 
 const AUD: Record<string, string> = { all: "", eu: "AB vatandaşları", "non-eu": "AB dışı (Türk vatandaşları)", tr: "T.C. vatandaşları" };
@@ -167,12 +167,15 @@ export function RequirementList({
 
   if (req.workExperience) rows.push(["İş deneyimi", <NoteText text={req.workExperience} className="req-main" />, "workExperience"]);
 
-  if (req.portal || req.portalUrl)
+  const links = applyLinks(req);
+  if (req.portal || links.length)
     rows.push([
       "Başvuru yolu",
       <div className="req-main">
         {req.portal}
-        {req.portalUrl && <>{req.portal ? " · " : ""}<a className="small" href={req.portalUrl} target="_blank" rel="noopener noreferrer">başvuru sayfası →</a></>}
+        {links.map((l, i) => (
+          <span key={l.url}>{i > 0 || req.portal ? " · " : ""}<a className="small" href={l.url} target="_blank" rel="noopener noreferrer">{l.label} ↗</a></span>
+        ))}
       </div>,
       "portal",
     ]);

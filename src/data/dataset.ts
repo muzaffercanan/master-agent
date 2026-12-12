@@ -3,7 +3,7 @@
 import { z } from "zod";
 import { sourceMismatches } from "../lib/rank";
 import { Checklist, Country, CsrRow, Fields, Funding, Fx, ProfessorRoster, RankingTable, University } from "../schema";
-import type { Checklist as TChecklist, Country as TCountry, CsrRow as TCsrRow, Field, Funding as TFunding, FundingCall, Fx as TFx, Money, ProfessorRoster as TProfessorRoster, RankingTable as TRankingTable, University as TUniversity } from "../schema";
+import type { Checklist as TChecklist, Country as TCountry, CsrRow as TCsrRow, Field, Funding as TFunding, FundingCall, Fx as TFx, Money, ProfessorRoster as TProfessorRoster, RankingTable as TRankingTable, Requirements, University as TUniversity } from "../schema";
 
 export interface RawDataset {
   countries: { file: string; json: unknown }[];
@@ -89,6 +89,7 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
       checkMoney(`${where} → ${p.id}`, p.costs, fx, errors);
       checkAles(`${where} → ${p.id}`, p.requirements?.ales?.min, errors);
       checkOverride(`${where} → ${p.id}`, u, p, warnings);
+      checkPortal(`${where} → ${p.id}`, p.requirements, errors);
       // every German program must say whether uni-assist is involved (own value or the school's)
       if (u.country === "de" && !(p.requirements?.uniAssist ?? u.requirements?.uniAssist)) errors.push(`${where} → ${p.id}: uniAssist (vpd/full/no) eksik`);
       if (u.country !== "de" && p.requirements?.uniAssist) errors.push(`${where} → ${p.id}: uniAssist yalnızca Alman okulları için`);
@@ -105,6 +106,7 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
     }
     checkMoney(where, u.costs, fx, errors);
     checkAles(where, u.requirements?.ales?.min, errors);
+    checkPortal(where, u.requirements, errors);
   }
   for (const c of countries)
     for (const ev of c.timeline) {
@@ -125,6 +127,7 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
     checkAles(where, f.requirements?.ales?.min, errors);
     const progIds = new Set<string>();
     for (const p of f.programs) {
+      checkPortal(`scholarships/${f.id}.json → ${p.id}`, p.admission, errors);
       if (progIds.has(p.id)) errors.push(`${where}: program id "${p.id}" tekrar ediyor`);
       progIds.add(p.id);
       for (const k of p.fields) if (!(k in fields)) errors.push(`${where} → ${p.id}: bilinmeyen alan "${k}"`);
@@ -222,6 +225,11 @@ function checkOverride(where: string, u: TUniversity, p: TUniversity["programs"]
     const d = lost(u.requirements?.[k], p.requirements?.[k]).filter(x => x !== "note");
     if (d.length) warnings.push(`${where}: program "requirements.${k}" yazınca okulun şu alanları düşüyor: ${d.join(", ")}`);
   }
+}
+
+/** A link must say whether it opens the application system or only a page about it. */
+function checkPortal(where: string, r: Pick<Requirements, "portalUrl" | "portalUrlKind"> | undefined, errors: string[]) {
+  if (!!r?.portalUrl !== !!r?.portalUrlKind) errors.push(`${where}: portalUrl ile portalUrlKind (portal/info) birlikte yazılmalı`);
 }
 
 function checkCall(where: string, c: FundingCall, errors: string[]) {

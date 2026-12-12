@@ -27,7 +27,9 @@
       "status": "kesin",
       "note": "uni-assist'in üye listesinde yok (2 Kasım 2026); başvuru doğrudan okulun kendi portalından.",
       "source": "https://www.uni-assist.de/tools/uni-assist-hochschulen/"
-    }
+    },
+    "portalUrl": "https://application.uni-bonn.de",
+    "portalUrlKind": "portal"
   },
   "costs": {
     "tuition": {

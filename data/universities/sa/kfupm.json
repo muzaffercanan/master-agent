@@ -50,6 +50,7 @@
     "portal": "KFUPM başvuru sitesi (apply.kfupm.edu.sa)",
     "portalKind": "direct",
     "portalUrl": "https://apply.kfupm.edu.sa/",
+    "portalUrlKind": "portal",
     "interview": "Rekabetli programlarda mülakat istenebilir."
   },
   "costs": {

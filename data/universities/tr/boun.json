@@ -481,6 +481,8 @@
       "cambridge": "CAE C"
     },
     "portal": "Boğaziçi çevrimiçi başvuru sistemi (adaylar.bogazici.edu.tr)",
+    "portalUrl": "https://registration.bogazici.edu.tr/BUIS/BUISAPPS/GradApplication.aspx",
+    "portalUrlKind": "portal",
     "documents": [
       "En az 2 referans mektubu (hakem bağlantısıyla)",
       "ALES/GRE belgesi (bazı programlar başvuruda, diğerleri en geç kayıtta ister)",

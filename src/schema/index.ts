@@ -141,6 +141,10 @@ export const Requirements = z.object({
   portal: z.string().optional(),
   portalKind: z.enum(["direct", "uni-assist", "vpd", "universitaly", "email"]).optional(),
   portalUrl: z.string().url().optional(),
+  /** "portal" = the link opens the application system itself; "info" = only a page that explains how to apply */
+  portalUrlKind: z.enum(["portal", "info"]).optional(),
+  /** further application systems the applicant also has to use, besides uni-assist */
+  portalMore: z.array(z.object({ label: z.string(), url: z.string().url() })).optional(),
   /**
    * German schools only: the uni-assist step for an applicant with a Turkish bachelor's degree.
    * "vpd" = uni-assist preliminary review, then apply on the university portal; "full" = apply through

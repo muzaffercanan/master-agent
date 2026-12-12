@@ -7,7 +7,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { notesPlugin } from "../../scripts/notes-plugin";
 import { qaFilter, qaGroups, qaTitle, qaTopics } from "./qa";
 import { applyQaEdits, cleanQaEdits, deletedQa, isQaEdited, mergeQaEdits, parseSourceLines, qaEditFromDraft, sourceLines, type QaEditable } from "./qaedit";
-import { memberSign, uniAssistSummary } from "./apply";
+import { applyLinks, memberSign, UNI_ASSIST_URL, uniAssistSummary } from "./apply";
 import { continueNumberedList, deletedNotes, filterLinkGroups, mergeNotes, nextIsoAfter, noteSnippet, noteStats, noteTitle, notesDiffer, notesMarkdown, parseNoteBlocks, parseNoteInline, reorderNotesList, restoreDeletedNote, softDeleteNote, visibleNotes, type LinkGroup, type Note } from "./notes";
 import { noteLink } from "../pages/Notes";
 import { EMPTY_USER, hasUserData, isNewer, mergeUser, parseBackup, pickUser, summarizeBackup, userDiffer, docId, isDocDone, type UserData } from "./userdata";
@@ -703,6 +703,23 @@ describe("notes", () => {
     expect(deletedNotes(v1Fixture.notes)).toEqual([]);
     const parsed = parseBackup(JSON.stringify({ profile: EMPTY_PROFILE, notes: v1Fixture.notes }));
     expect(parsed.notes).toHaveLength(4);
+  });
+});
+
+describe("application links", () => {
+  const ua = (mode: "vpd" | "full" | "no") => ({ mode, status: "kesin" as const });
+  const url = "https://apply.example.org/";
+  it("puts uni-assist before the school portal", () => {
+    expect(applyLinks({ uniAssist: ua("vpd"), portalUrl: url, portalUrlKind: "portal" }).map(l => [l.label, l.url])).toEqual([["uni-assist (VPD)", UNI_ASSIST_URL], ["Okulun portalı", url]]);
+    expect(applyLinks({ uniAssist: ua("full"), portalMore: [{ label: "Ek portal", url }] }).map(l => l.url)).toEqual([UNI_ASSIST_URL, url]);
+  });
+  it("links directly when uni-assist is not involved", () => {
+    expect(applyLinks({ uniAssist: ua("no"), portalUrl: url, portalUrlKind: "portal" })).toEqual([{ label: "Başvuru portalı", url, info: false }]);
+  });
+  it("marks explanation pages and stays empty without an address", () => {
+    expect(applyLinks({ portalUrl: url, portalUrlKind: "info" })).toEqual([{ label: "Başvuru bilgileri", url, info: true }]);
+    expect(applyLinks({ uniAssist: ua("no") })).toEqual([]);
+    expect(applyLinks(undefined)).toEqual([]);
   });
 });
 

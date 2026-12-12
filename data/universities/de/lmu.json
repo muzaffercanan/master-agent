@@ -27,7 +27,9 @@
       "status": "kesin",
       "note": "LMU uni-assist üyesi (VPD) ama LMU'nun kendi sayfası yüksek lisans ve doktora başvurularını VPD'den muaf sayıyor: önce bölüme, sonra LMU başvuru portalına (International Office).",
       "source": "https://www.lmu.de/en/study/admissions/university-entrance-qualification/uni-assist/"
-    }
+    },
+    "portalUrl": "https://vm-138-246-232-197.cloud.mwn.de/master",
+    "portalUrlKind": "portal"
   },
   "costs": {
     "tuition": {
@@ -126,7 +128,13 @@
           "note": "Lisansta istatistik veya veri bilimi ana dal, yan dal ya da odak olmalı (180 ECTS; başvuruda en az 150 ECTS). 1. aşama puanı: not (5), istatistiksel öğrenme ve modelleme (6; giriş dersleri sayılmaz), istatistiğin matematiksel temelleri (5), istatistik yazılımı ve programlama (4). 18–20 doğrudan kabul, 10–17 ikinci aşama (iki haftalık yazılı test + 15 dk mülakat), 0–9 ret. Saf CS lisansıyla 'istatistik odağı' şartını karşılamak zor; transkriptte istatistik/ML derslerine bak."
         },
         "interview": "İkinci aşamada ev ödevi şeklinde yazılı test ve 15 dakikalık mülakat.",
-        "portal": "Bölüm portalı + LMU International Office başvurusu"
+        "portal": "Bölüm portalı + LMU International Office başvurusu",
+        "portalMore": [
+          {
+            "label": "LMU genel portalı (ikinci başvuru)",
+            "url": "https://campus.lmu.de/co/"
+          }
+        ]
       },
       "notes": "Odak alanları: Machine Learning, Biostatistics, Social Science and Data Science, Econometrics, Methodology and Modeling.",
       "scholarships": [],

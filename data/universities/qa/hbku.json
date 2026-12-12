@@ -65,7 +65,8 @@
     ],
     "portal": "HBKU çevrimiçi başvuru (admissions.hbku.edu.qa)",
     "portalKind": "direct",
-    "portalUrl": "https://admissions.hbku.edu.qa/",
+    "portalUrl": "https://hbkuqa.elluciancrmrecruit.com/Apply",
+    "portalUrlKind": "portal",
     "note": "Bütün belgeler PDF olmalı; listede olmayan ek belge atılır."
   },
   "costs": {

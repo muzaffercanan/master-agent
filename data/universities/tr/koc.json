@@ -256,6 +256,8 @@
     },
     "interview": "Umut vadeden adaylar karar öncesi mülakata çağrılır.",
     "portal": "Koç Üniversitesi GSSE çevrimiçi başvuru sistemi",
+    "portalUrl": "https://koc.dreamapply.com/courses/search/",
+    "portalUrlKind": "portal",
     "documents": [
       "İngilizce niyet mektubu (SoP)",
       "İngilizce CV",

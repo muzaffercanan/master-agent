@@ -228,6 +228,8 @@
       "scale": 4,
       "note": "FBE ek koşullar tablosunda bu programlar için mezuniyet notu alt sınırı yok (Mimarlık 2,3 istiyor)."
     },
-    "portal": "Özyeğin Üniversitesi FBE çevrimiçi başvuru sistemi"
+    "portal": "Özyeğin Üniversitesi FBE çevrimiçi başvuru sistemi",
+    "portalUrl": "https://apply.ozyegin.edu.tr/s/",
+    "portalUrlKind": "portal"
   }
 }

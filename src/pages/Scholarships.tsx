@@ -13,7 +13,7 @@ import { fmtAmount, fmtMoney, perYear, convert } from "../lib/money";
 import { countryName } from "../lib/text";
 import { Countdown, EligBadge, ExtLinks, Flag, StaleBadge, StatusPill } from "../components/bits";
 import { RequirementList } from "../components/details";
-import { ProgramActions } from "../components/ProgramActions";
+import { ApplyButtons, ProgramActions } from "../components/ProgramActions";
 import { EM_COUNTRY } from "../lib/programs";
 import { NotFound } from "./NotFound";
 import { LinkedNotes } from "./Notes";
@@ -469,6 +469,7 @@ export function FundedProgramPage() {
         </p>
         {d && <p className="lede">{d.about}</p>}
         <div className="btnrow">
+          <ApplyButtons req={p.admission} />
           {viewByKey.has(key) && <ProgramActions k={key} />}
           {viewByKey.has(key) && <Link className="btn" to={`/programlar?country=${EM_COUNTRY.code}`}>Programlar listesinde gör</Link>}
           <a className="btn" href={p.link} target="_blank" rel="noopener noreferrer">Resmi site ↗</a>

@@ -66,7 +66,8 @@
     ],
     "portal": "MBZUAI başvuru portalı",
     "portalKind": "direct",
-    "portalUrl": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+    "portalUrl": "https://apply.mbzuai.ac.ae/ApplicantPortal",
+    "portalUrlKind": "portal",
     "interview": "Başvurudan sonraki 10 gün içinde çevrimiçi tarama sınavına davet gelir; sınav zorunlu (matematik: lineer cebir, olasılık; programlama: algoritmalar, veri yapıları, OOP, Python, özyineleme). Adayların bir kısmı teknik mülakata çağrılır.",
     "note": "Kabul edilirse ilk dönem içinde BAE Eğitim Bakanlığı'nın yurt dışı diploma tanıma belgesi (Certificate of Recognition) istenir."
   },

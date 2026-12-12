@@ -286,3 +286,43 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Neden: `www.unitn.it/en` canlı kontrolde bot koruması/403 döndüğü için Elisa Ricci (`it/trento.json`) kaydında HTTP-200 veren resmi DISI fakülte portalı kullanıldı; `wu.ac.at/.../bgruen` ve `research.wu.ac.at` 404 / `polleres.net` bağlantı reddi (`at/wu.json`), `graphics.tu-bs.de` SSL sertifika zinciri uyarısı (`de/tu-braunschweig.json`), `web.itu.edu.tr` 500 ve `akademi.itu.edu.tr/cataltepe/` kaldırma (`tr/itu.json`) ile `user.ceng.metu.edu.tr/~seyda` 403 (`tr/odtu.json`) nedenleriyle yalnızca erişilebilir resmi dizin/yayın URL'leri tutuldu.
   - Şu an: `data/professors/{at,de,it,tr}/*.json` ilgili hocaların `unverified` alanları.
   - Nereden: İlgili okul portallarının tarayıcı üzerinden doğrudan ziyareti; ayrıca `tr/*` kayıtlarında yer alan 2026–2027 dönemi bireysel YL burslu kontenjan/kota soruları için doğrudan hocaya e-posta öncesi teyit.
+
+## Başvuru portalı bağlantıları (12 Aralık 2026)
+
+Adresler okulların kendi sayfalarındaki bağlantılardan alındı ve açılıp açılmadıkları denendi. Hiçbir portala giriş yapılmadı; içeride programın listelendiği görülmedi.
+
+- [ ] **Trento: başvuru portalının adresi**
+  - Ne: Artificial Intelligence Systems ve Computer Science için çevrim içi başvuru adresi.
+  - Neden: `corsi.unitn.it` ve `www.unitn.it` insan doğrulaması istiyor; arama sonucunda portal adresi çıkmadı.
+  - Şu an: `data/universities/it/trento.json`: AI Systems'te kabul sayfası (`info`), Computer Science'ta bağlantı yok.
+  - Nereden: doğrulamayı geçip programın "Admission and enrollment for non-Europeans" sayfası; çağrı Aralık 2026'da bekleniyor.
+- [ ] **DEAI: başvuru portalı açılmıyor**
+  - Ne: `deai.ulb.ac.be/emundus` adresinin çalıştığı. Burs turunun son günü 11 Ocak 2027.
+  - Neden: `deai.ulb.be` ve `deai.ulb.ac.be` 12 Aralık 2026'da yanıt vermedi (curl ve uygulama içi tarayıcı).
+  - Şu an: `data/scholarships/erasmus-mundus.json` → `deai`: bağlantı yok.
+  - Nereden: site açılınca başvuru sayfası; açılmazsa program sekreterliği.
+- [ ] **CyberMACS: site bakımda**
+  - Ne: `cybermacs.eu/apply` adresi.
+  - Neden: 12 Aralık 2026'da site "undergoing maintenance" gösteriyor, `/apply` 404 veriyor.
+  - Şu an: `erasmus-mundus.json` → `cybermacs`: bağlantı yok.
+  - Nereden: `https://cybermacs.eu/` açılınca.
+- [ ] **TOBB ETÜ: başvuru sistemi yanıt vermedi**
+  - Ne: `https://ubs.etu.edu.tr/ogrenci/Ogr0207/Default.aspx` adresinin açıldığı.
+  - Neden: bağlantı FBE'nin 2026-27 bahar duyurusunda var, ama sunucu 12 Aralık 2026'da bağlantıyı kapattı.
+  - Şu an: `data/universities/tr/tobb.json` → `portalUrl` (`portal`).
+  - Nereden: aynı adres, başvuru döneminde yeniden.
+- [ ] **Tübingen Machine Learning: alma bağlantısı**
+  - Ne: alma'daki başvuru formunun doğrudan adresi.
+  - Neden: kabul sayfası formu "Şubat 2027'den itibaren" diye veriyor; `alma.uni-tuebingen.de` 12 Aralık 2026'da yanıt vermedi.
+  - Şu an: `data/universities/de/tuebingen.json` → kabul sayfası (`info`).
+  - Nereden: Şubat 2027'de aynı sayfadaki bağlantı; açılırsa `portal` olarak yaz.
+- [ ] **RPTU: başvuru sayfası 502 verdi**
+  - Ne: `math.rptu.de/.../application-master` sayfasının güncel hali (başvuru e-postayla, portal yok).
+  - Neden: sunucu 12 Aralık 2026'da teknik hata gösterdi.
+  - Şu an: `data/universities/de/rptu.json` → aynı sayfa (`info`).
+  - Nereden: aynı adres, sonra yeniden.
+- [ ] **Portal yerine açıklama sayfası yazılanlar**
+  - Ne: Goethe MSQ, Passau Computer Science, EMAI, IFROS, CDE ve EMECS'in doğrudan portal adresi.
+  - Neden: resmi sayfalarında portala giden açık bir bağlantı bulunamadı (Goethe ve IFROS formu henüz açmamış, EMECS'in sayfası hâlâ 2024-25 alımını gösteriyor).
+  - Şu an: `goethe.json`, `passau.json`, `erasmus-mundus.json` → `portalUrlKind: "info"`.
+  - Nereden: başvuru dönemi açılınca aynı sayfalar.

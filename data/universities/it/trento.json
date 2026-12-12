@@ -139,7 +139,9 @@
         "ects": {
           "areas": [],
           "note": "Bilgi mühendisliği (L-8), endüstri mühendisliği (L-9) veya bilgisayar bilimi (L-31) lisansı doğrudan yeterli. Başka alanlarda kimya, fizik, matematik ve istatistikte en az 36 kredi ile bilgisayarda en az 12 kredi. Yabancı derecede içerik ders ders kontrol ediliyor: analiz, lineer cebir, ayrık matematik, olasılık ve istatistik, fizik (mekanik ve elektromanyetizma), programlama ve veri tabanı, algoritma ve veri yapıları."
-        }
+        },
+        "portalUrl": "https://corsi.unitn.it/en/artificial-intelligence-systems/enrollment/admission-non-europeans",
+        "portalUrlKind": "info"
       },
       "scholarships": [],
       "notes": "Şartlar 2026/27 DISI çağrısından; 2027/28 çağrısı muhtemelen Aralık 2026'da yayımlanacak.",

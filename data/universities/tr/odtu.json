@@ -690,6 +690,7 @@
     },
     "portal": "ODTÜ çevrimiçi lisansüstü başvuru sistemi (OIBS)",
     "portalUrl": "https://oibs2.metu.edu.tr/Ms_Phd_Applications/",
+    "portalUrlKind": "portal",
     "documents": [
       "2 referans mektubu (hakem bağlantısıyla, 48 saat aktif; aynı bölümden mezun YL adaylarından istenmez)",
       "ALES/GRE sonuç belgesi (internet çıktısı veya fotokopi)",
