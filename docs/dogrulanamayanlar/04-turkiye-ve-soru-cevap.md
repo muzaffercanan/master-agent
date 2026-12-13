@@ -301,11 +301,29 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: Finansopia'nın 26 Ekim 2026 haberinden; bankaların faiz sayfaları açılmadı. Taksitlerin KKDF + BSMV (%30) dahil olduğu, haberdeki taksitler yeniden hesaplanarak bulundu.
   - Şu an: Soru-Cevap `aile-desteksiz-finansman` → kredi tablosu, `hesap`.
   - Nereden: bankaların ihtiyaç kredisi hesaplama sayfaları; TCMB EVDS ağırlıklı ortalama tüketici kredisi faizi.
-- [ ] **KYK öğrenim kredisi: yurt dışında yüksek lisans**
-  - Ne: yönetmelik maddeleri (md. 5, 7/4, 8, 10, 18, 19, 22), yüksek lisans tutarı 8.000 TL/ay, yurt dışındakiler için 5 Aralık 2026 son günü; yurt dışındaki programın tanınmış olması gerekip gerekmediği; ilk ödemenin ne zaman yapıldığı.
-  - Neden: yönetmelik Lexpera kopyasından okundu (mevzuat.gov.tr açılmadı); tutar ve son gün haberlerden; GSB duyurusu okunmadı; tanınma şartı ve ödeme zamanı bulunamadı.
-  - Şu an: Soru-Cevap `aile-desteksiz-finansman` → "Faizsiz devlet kredisi", `özet`.
-  - Nereden: mevzuat.gov.tr (GSB Kredi Yönetmeliği, RG 03.11.2023/32358); kygm.gsb.gov.tr duyuruları; GSB çağrı merkezi.
+- [x] **KYK öğrenim kredisi: yurt dışında yüksek lisans** (14 Aralık 2026'da doğrulandı)
+  - Sonuç: yönetmelik mevzuat.gov.tr'den okundu (md. 5, 7/4, 8, 10, 18, 19, 22 doğru). Tutar **yanlıştı**: 8.000 TL yalnızca Türkiye için; KYGM'nin ülke tablosunda (PDF, 23 Temmuz 2026) yüksek lisans Almanya 20.690, Avusturya 20.840, İtalya 17.764 TL/ay. 5 Aralık 2026 son günü KYGM duyurularında var. Okul şartı: Özel Öğrenci Dosyası için okulun YÖK tarafından tanınması gerekiyor (MEB usul ve esasları md. 5).
+  - Güncellenen: `kyk-kredi.json`, `kyk-burs.json`, `tr.json`, Soru-Cevap `aile-desteksiz-finansman`.
+- [ ] **KYK: 2027 tutarları** (14 Aralık 2026)
+  - Ne: Ocak 2027'den itibaren ödenecek yüksek lisans burs/kredi tutarı, Türkiye ve ülkeler.
+  - Neden: henüz açıklanmadı; KYGM 18 Kasım 2026'da yalnızca "ocak ayından itibaren zamlı" dedi. Haberlerdeki tutarlar tahmin. Ülke tablosunun başlığı da "2025-2026 öğretim yılı"; 2026-27'de yurt dışına aynı tutarların ödendiği ayrıca yazmıyor (Türkiye satırı 2026 boyunca geçerli tutarla aynı).
+  - Şu an: `kyk-burs.json`, `kyk-kredi.json`, `tr.json` 2026 tutarlarını yazıyor, zam notuyla.
+  - Nereden: `kygm.gsb.gov.tr` duyuruları (Ocak 2027) ve SSS 15. maddedeki ülke tablosu.
+- [ ] **KYK: 2027-28 başvuru tarihi** (14 Aralık 2026)
+  - Ne: 11–15 Ekim 2027.
+  - Neden: ilan edilmedi; 2025 (13–17 Ekim) ve 2026 (12–16 Ekim) duyurularından kaydırıldı.
+  - Şu an: `kyk-burs.json`, `kyk-kredi.json` → `calls`, `tahmin`.
+  - Nereden: `kygm.gsb.gov.tr`, Ekim 2027 başı.
+- [ ] **KYK: TÜBİTAK 2210 ile birlikte KYK bursu alınabilir mi** (14 Aralık 2026)
+  - Ne: TÜBİTAK izin veriyor (2210-A 2026/2 duyurusu md. 6.6.6), KYK Burs Yönetmeliği md. 10/1-c ise 5102 sayılı Kanun'daki kamu kurumlarından burs alana burs vermiyor.
+  - Neden: TÜBİTAK'ın bu kurumlar arasında sayılıp sayılmadığı KYGM sayfalarında yazmıyor. KYK kredisi için yönetmelikte böyle bir engel yok.
+  - Şu an: `kyk-burs.json` → `notes`: güvenli olan kredi diye yazıyor.
+  - Nereden: ALO GSB 444 0 472 veya KYGM'ye e-Devlet dilekçesi.
+- [ ] **KYK: yüksek lisansta burs çıkma oranı ve yurt dışında ilk ödeme ayı** (14 Aralık 2026)
+  - Ne: kaç yüksek lisans öğrencisine burs, kaçına kredi verildiği; maaşlı çalışanın şansı; yurt dışındakilere ilk ödemenin ne zaman yapıldığı.
+  - Neden: KYGM kontenjanı ve puanlamayı yayımlamıyor; 18–22 Kasım ilk ödeme duyurusu yurt dışını ayrıca anmıyor.
+  - Şu an: `kyk-burs.json` → çalışanlarla ilgili not "yorum" diye işaretli.
+  - Nereden: ALO GSB 444 0 472.
 - [ ] **KfW Studienkredit ve BAföG: Türk öğrenciye kapalı mı**
   - Ne: KfW'nin Almanlara, 3 yıldır Almanya'da oturan AB vatandaşlarına ve aile üyelerine verildiği; BAföG'ün öğrenim amaçlı oturum izniyle gelene verilmediği.
   - Neden: KfW bilgi notunun arama özeti (PDF curl'de sertifika hatası verdi, KfW sayfası tarayıcıda içerik göstermedi); BAföG için üçüncü taraf kaynaklar.

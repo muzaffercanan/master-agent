@@ -9,7 +9,9 @@
 // 16 Nov 2026), Prodigy's 2026 Germany blog, the İş Bankası education-loan page, the AA report on
 // BDDK decision 11152, Finansopia's 26 Oct 2026 rate table (installments recomputed with 30% tax on
 // interest), the GSB credit regulation via Lexpera, the OeAD work leaflet (Apr 2025) and § 21 AufenthG.
-// KYK amounts, KfW, CHANCEN and Fintiba rules are from news or search excerpts only.
+// KfW, CHANCEN and Fintiba rules are from news or search excerpts only. The KYK section was redone on
+// 14 Dec 2026 from KYGM's own pages, its per-country amount table (PDF) and the regulation on mevzuat.gov.tr:
+// the first version gave the domestic 8,000 TL as the amount abroad, which was wrong.
 // The Özyeğin no-exam answer read in full: the FBE admissions page and its exam table image, the
 // 31 Aug 2022 consolidated graduate regulation (arts. 18/4 and 47) and the 2017 Official Gazette text,
 // the special-student page, the 2026-27 graduate fee page, the 2026-27 calendar PDF (multi-column,
@@ -300,7 +302,7 @@ export const QA_2026_11_17: QaEntry[] = [
     asked: "2026-11-17",
     checked: "2026-11-17",
     short:
-      "Bloke hesabın tamamını bankadan borçlanmak gerçekçi değil: 250.000 TL'yi aşan ihtiyaç kredisi en fazla 12 ay vadeyle veriliyor; 11.904 €'luk (≈ 663.000 TL) bir kredinin taksiti benim hesabımla ayda 70.000–75.000 TL. Yabancı kapılar da şu an kapalı: Prodigy yeni başvuru almıyor, KfW ve CHANCEN AB dışından yeni gelen öğrenciye kredi vermiyor. İşe yarayanlar: maaşından birikim; eksik 2.000 € civarındaysa 125.000 TL'ye kadar 36 ay vadeli küçük bir kredi (taksit ≈ 6.500–7.600 TL); KYK'nın yurt dışında okuyana da verdiği faizsiz öğrenim kredisi (yüksek lisansta ayda 8.000 TL, ama vizeden sonra gelir); ailenin parasını değil yalnızca birinin gelirini ya da imzasını isteyen yollar; parasız gidilen tam burslar. Aile desteği olmadan Güz 2027'de en zor ülke Almanya; daha az para isteyen İtalya ve Avusturya daha gerçekçi.",
+      "Bloke hesabın tamamını bankadan borçlanmak gerçekçi değil: 250.000 TL'yi aşan ihtiyaç kredisi en fazla 12 ay vadeyle veriliyor; 11.904 €'luk (≈ 663.000 TL) bir kredinin taksiti benim hesabımla ayda 70.000–75.000 TL. Yabancı kapılar da şu an kapalı: Prodigy yeni başvuru almıyor, KfW ve CHANCEN AB dışından yeni gelen öğrenciye kredi vermiyor. İşe yarayanlar: maaşından birikim; eksik 2.000 € civarındaysa 125.000 TL'ye kadar 36 ay vadeli küçük bir kredi (taksit ≈ 6.500–7.600 TL); KYK'nın yurt dışında okuyana da verdiği faizsiz öğrenim kredisi (yüksek lisansta Almanya'da ayda 20.690 TL, İtalya'da 17.764 TL; ama vizeden sonra gelir); ailenin parasını değil yalnızca birinin gelirini ya da imzasını isteyen yollar; parasız gidilen tam burslar. Aile desteği olmadan Güz 2027'de en zor ülke Almanya; daha az para isteyen İtalya ve Avusturya daha gerçekçi.",
     body: () => (
       <>
         <h3>Önce hedef: ne kadar para göstermen gerekiyor?</h3>
@@ -346,18 +348,19 @@ export const QA_2026_11_17: QaEntry[] = [
         </div>
         <ul>
           <li><b>Bloke hesabın tamamını krediyle doldurmayı önermem.</b> Taksit ayda 70.000 TL'yi aşıyor ve kredi çektiğin ay başlıyor, yani Almanya'ya gitmeden önceki aylarda da ödüyorsun. Bloke hesabın sana geri ödediği 992 € bile taksite (1.260–1.346 €) yetmiyor; yaşamak için ayrıca çalışman gerekir. İş hemen çıkmazsa hem kira hem taksit kalır.</li>
-          <li><b>Küçük kredi mantıklı olabilir.</b> 125.000 TL / 36 ay taksiti 6.500–7.600 TL; aşağıdaki KYK kredisi (ayda 8.000 TL) ya da ayda birkaç saatlik öğrenci işi bunu karşılar. Birikimin hedefe 2.000 € kadar yaklaştıysa açığı böyle kapatabilirsin.</li>
+          <li><b>Küçük kredi mantıklı olabilir.</b> 125.000 TL / 36 ay taksiti 6.500–7.600 TL; aşağıdaki KYK kredisi (Almanya'da ayda 20.690 TL) ya da ayda birkaç saatlik öğrenci işi bunu karşılar. Birikimin hedefe 2.000 € kadar yaklaştıysa açığı böyle kapatabilirsin.</li>
           <li><b>Zamanlama ve belge.</b> İtalya konsolosluğu son 6 ayın dökümüne ve paranın kaynağına bakıyor; son anda hesaba giren büyük para soru doğurabilir <Src k="resmi" />. Kredi yasal ve izlenebilir bir kaynak, ama konsolosluğun krediyle gösterilen parayı nasıl değerlendirdiği yazmıyor <Src k="yok" />. Kredi sözleşmesini ve dekontu dosyaya koy. Almanya'da bloke hesap sağlayıcısı Fintiba, "yüksek riskli" ülkelerden gelen ve profiline göre bazı başka başvuranlardan paranın kaynağını belgelemesini istiyor <Src k="ozet" />; kredi sözleşmesi bu belge olur.</li>
           <li><b>Yapma:</b> kredi kartından nakit avans ve kayıt dışı borç; birden çok krediyi üst üste yığmak; borç parayı birikim gibi göstermek.</li>
         </ul>
 
         <h3>Faizsiz devlet kredisi: KYK yurt dışında da veriyor</h3>
         <ul>
-          <li><b>Kural:</b> Gençlik ve Spor Bakanlığı Kredi Yönetmeliği (Resmî Gazete 3 Kasım 2023, 32358) lisansüstü öğrencileri de kapsıyor. Yurt dışında okuyanların öğrencilik durumu her yıl teyit ediliyor (md. 7/4). Türkiye'de oturan bir kefilin noterden kefaletname vermesi gerekiyor; vermezsen ödeme yapılmıyor (md. 10). Yüksek lisans için yaş sınırı 35 <Src k="ozet" />.</li>
-          <li><b>Faiz yok:</b> borç, aldığın tutar kadar (md. 18). Geri ödeme okulla ilişiğin kesildikten iki yıl sonra başlıyor ve kredi aldığın ay sayısı kadar sürüyor (md. 19). Ertelersen yılda %10 (ya da daha düşükse TÜFE) ekleniyor (md. 22) <Src k="ozet" />.</li>
-          <li><b>Tutar:</b> Ocak 2026'dan beri yüksek lisansta ayda 8.000 TL (≈ 144 €; 12 ayda 96.000 TL ≈ 1.724 €) <Src k="ozet" />.</li>
-          <li><b>Takvim:</b> başvuru her yıl Ekim'de e-Devlet'ten. 2026/27'de yurt dışındakiler taahhütnameyi ve kefaletnameyi 5 Aralık 2026'ya kadar tamamlıyor <Src k="ozet" />.</li>
-          <li><b>Sınırı:</b> kaç kişiye ve ne kadar verileceğini Bakanlık her yıl belirliyor (md. 5); başvuran herkese verileceği yazmıyor. Para ancak okula kaydolduktan sonra, yani vizeden sonra geliyor. Bloke hesap ya da İtalya'daki para kanıtı için işe yaramaz; oradaki aylık bütçeye ya da küçük bir banka kredisinin taksitine yarar.</li>
+          <li><b>Kural:</b> Gençlik ve Spor Bakanlığı Kredi Yönetmeliği (Resmî Gazete 3 Kasım 2023, 32358) lisansüstü öğrencileri de kapsıyor; 35 yaşını doldurmamış olmak gerekiyor. Yurt dışında okuyanların öğrencilik durumu her yıl teyit ediliyor (md. 7/4). Türkiye'de oturan bir kefilin noterden kefaletname vermesi gerekiyor; vermezsen ödeme yapılmıyor (md. 10) <Src k="resmi" />.</li>
+          <li><b>Faiz yok:</b> borç, aldığın tutar kadar (md. 18). Geri ödeme okulla ilişiğin kesildikten iki yıl sonra başlıyor ve kredi aldığın ay sayısı kadar sürüyor (md. 19). Çalışmıyorsan erteleyebilirsin: ilk yıl eksiz, sonra yılda %10 (ya da daha düşükse TÜFE) ekleniyor (md. 22) <Src k="resmi" />.</li>
+          <li><b>Tutar ülkeye göre değişiyor (14 Aralık 2026'da düzeltildi):</b> yüksek lisansta ayda Almanya 20.690 TL (≈ 371 €), Avusturya 20.840 TL (≈ 374 €), İtalya 17.764 TL (≈ 319 €); Türkiye'de 8.000 TL. Bu cevabın ilk hali yurt dışı için de 8.000 TL yazıyordu, yanlıştı. Bunlar 2026 tutarları; Ocak 2027'den itibaren zamlı ödenecek <Src k="resmi" />.</li>
+          <li><b>Takvim:</b> başvuru yılda bir kez, e-Devlet'ten; 2026'da 12–16 Ekim'di. Yurt dışındakiler tanıma fişini 30 Kasım'a, taahhütname ve kefaletnameyi 5 Aralık 2026'ya kadar tamamladı <Src k="resmi" />.</li>
+          <li><b>Okul şartı:</b> istenen Özel Öğrenci Tanıma Fişi'ni eğitim ataşeliği ya da konsolosluk veriyor; bunun için okulun YÖK tarafından tanınması gerekiyor <Src k="resmi" />.</li>
+          <li><b>Sınırı:</b> kaç kişiye ve ne kadar verileceğini Bakanlık her yıl belirliyor (md. 5). Para ancak okula kaydolduktan sonra, yani vizeden sonra geliyor. Bloke hesap ya da İtalya'daki para kanıtı için işe yaramaz; oradaki aylık bütçeye ya da küçük bir banka kredisinin taksitine yarar. Ayrıntı: <Link to="/burs/kyk-kredi">KYK öğrenim kredisi</Link>. KYK'nın geri ödemesiz bursu yurt dışında yalnızca öncelikli öğrencilere veriliyor.</li>
           <li>Kefil para vermiyor, imza atıyor; ama sen ödemezsen borç ona kalır.</li>
         </ul>
 
@@ -434,7 +437,7 @@ export const QA_2026_11_17: QaEntry[] = [
     unverified: [
       "BDDK vade sınırları AA'nın 14 Şubat 2025 haberinden ve 2026 tarihli rehberlerden; BDDK'nın 11152 sayılı karar metni açılmadı. Eğitim kredileri için bir vade istisnası bulunamadı.",
       "Kredi faizleri Finansopia'nın 26 Ekim 2026 haberinden (12 ay, 500.000 TL); bankaların kendi faiz sayfaları açılmadı. 24 ve 36 ay vadede aynı faiz varsayıldı.",
-      "KYK Kredi Yönetmeliği maddeleri Lexpera'daki kopyadan okundu; mevzuat.gov.tr'deki metin açılmadı. Yüksek lisans kredisinin 8.000 TL olduğu ve yurt dışındakiler için 5 Aralık 2026 son günü haberlerden; GSB'nin kendi duyurusu okunmadı. Yurt dışındaki programın tanınmış olması gerekip gerekmediği ve ilk ödemenin ne zaman yapıldığı bulunamadı.",
+      "KYK'nın Ocak 2027'den sonraki tutarları açıklanmadı. Yurt dışındakilere ilk ödemenin hangi ay yapıldığı GSB sayfalarında yazmıyor.",
       "KfW Studienkredit şartları KfW bilgi notunun arama özetinden; PDF indirilemedi, KfW sayfası tarayıcıda içerik vermedi.",
       "BAföG'ün öğrenim amaçlı oturum izniyle gelene verilmediği üçüncü taraf kaynaklardan; BAföG § 8 okunmadı.",
       "CHANCEN eG'nin AB dışı vatandaşlara finansman vermediği arama özetinden; ilgili sayfa 404 verdi.",
@@ -450,9 +453,10 @@ export const QA_2026_11_17: QaEntry[] = [
       { label: "AA: BDDK ihtiyaç kredisi limitlerini güncelledi (14 Şubat 2025)", url: "https://www.aa.com.tr/tr/ekonomi/bddk-ihtiyac-kredisi-limitlerinde-guncelleme-yapti/3482257" },
       { label: "Finansopia: 500 bin TL kredinin geri ödemesi (26 Ekim 2026)", url: "https://www.finansopia.com/ekonomi/500-bin-tl-kredinin-geri-odemesi-ne-kadar-oldu/" },
       { label: "İş Bankası: Eğitim Kredisi", url: "https://www.isbank.com.tr/TR/bireysel/krediler/ihtiyac-kredileri/egitim-kredisi/Sayfalar/egitim-kredisi.aspx" },
-      { label: "Lexpera: Gençlik ve Spor Bakanlığı Kredi Yönetmeliği (RG 03.11.2023, 32358)", url: "https://www.lexpera.com.tr/mevzuat/yonetmelikler/genclik-ve-spor-bakanligi-kredi-yonetmeligi-1" },
-      { label: "Alomaliye: GSB burs sonuçları, yurt dışındakiler için 5 Aralık (6 Kasım 2026)", url: "https://www.alomaliye.com/2026/11/06/gsb-burs-sonuclari-aciklandi-onay-icin-son-gun-11-kasim/" },
-      { label: "Ekonomist: 2026 KYK burs ve kredi tutarları", url: "https://www.ekonomist.com.tr/egitim/2026-kyk-burs-ve-kredileri-ne-kadar-oldu-zamli-kyk-bursu-ne-zaman-yatacak--69651" },
+      { label: "GSB Kredi Yönetmeliği (mevzuat.gov.tr)", url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40391&MevzuatTur=7&MevzuatTertip=5" },
+      { label: "KYGM: 2026-27 burs/kredi sonuçları (6 Kasım 2026)", url: "https://kygm.gsb.gov.tr/HaberDetaylari/1/305251/burs-kredi-sonuclari-aciklandi.aspx" },
+      { label: "KYGM: ülkelere göre aylık burs/kredi tutarları (PDF, Temmuz 2026)", url: "https://kygm.gsb.gov.tr/Public/Edit/images/KYGM/012014/YURT%20DISI%20UCRETLER%202026.pdf" },
+      { label: "KYGM: yurt dışında okuyanlar için genel bilgiler", url: "https://kygm.gsb.gov.tr/Sayfalar/2442/2390/YurtDisiOgrenciGenelBilgiler" },
       { label: "GSB KYGM: yurt dışı öğrencileri için başarı belgesi formu (PDF)", url: "https://kygm.gsb.gov.tr/Public/Edit/images/KYK/EHizmetler/Yurt_Disi_Ogrencileri_İcin_Basari_Belgesi.pdf" },
       { label: "KfW: Studienkredit (174) bilgi notu (PDF)", url: "https://kfw.de/PDF/Download-Center/Förderprogramme-(Inlandsförderung)/PDF-Dokumente/6000002590_M_174_Studienkredit.PDF" },
       { label: "CHANCEN eG: öğrenim ücreti finansmanı", url: "https://chancen-eg.de/en/tuition-fees" },

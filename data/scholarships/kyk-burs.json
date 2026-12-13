@@ -1,0 +1,113 @@
+{
+  "id": "kyk-burs",
+  "name": "KYK bursu (geri ödemesiz)",
+  "provider": "Gençlik ve Spor Bakanlığı, Kredi ve Yurtlar Genel Müdürlüğü",
+  "category": "tr",
+  "hostCountries": [
+    "tr"
+  ],
+  "hostNote": "Yurt dışında yalnızca öncelikli öğrencilere verilir (şehit ve gazi yakını, %40 ve üzeri engelli, anne ve babası vefat etmiş, devlet korumasında büyümüş, Darüşşafaka mezunu, milli sporcu, AYT'de ilk 100). Diğerleri yurt dışında KYK kredisine başvurur.",
+  "summary": "Türkiye'de yüksek lisans yapana normal öğrenim süresi boyunca aylık, geri ödemesiz para. Burs ve kredi için tek başvuru yapılır; hangisinin verileceğine Bakanlık aile geliri ve bütçeye göre karar verir. Burs sayısı her yıl sınırlı; Bakanlığa göre burs çıkmayan ama durumu uygun olanlara kredi veriliyor. İkisi aynı anda alınamaz.",
+  "level": "small",
+  "tuition": "not-covered",
+  "tuitionNote": "Öğrenim ücretine karışmaz. Vakıf üniversitesinde ücret için okulun kendi bursuna bak.",
+  "stipend": {
+    "amount": 8000,
+    "currency": "TRY",
+    "per": "month"
+  },
+  "stipendNote": "2026 boyunca geçerli yüksek lisans tutarı (lisans 4.000 TL, doktora 12.000 TL). Bakanlık Ocak 2027'den itibaren zamlı ödeneceğini duyurdu; yeni tutar 14 Aralık 2026'da açıklanmamıştı.",
+  "extras": [
+    "İlk ödeme ekim ayını da kapsar"
+  ],
+  "blockedAccount": "na",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "Alan ayrımı yok.",
+  "requirements": {
+    "note": "Örgün bir yüksek lisans programına kayıtlı T.C. vatandaşı olmak. GNO, ALES veya dil şartı yok. Daha önce yüksek lisans bitirmiş ya da yüksek lisansta KYK bursu veya kredisi almış olmamak (lisansta almış olmak engel değil), okulda yıl kaybetmemiş olmak, kamu kurumundan burs almıyor olmak. Açık ve uzaktan öğretim, özel öğrenci ve ek sürede okuyanlar alamaz."
+  },
+  "ageMax": 34,
+  "obligation": "Zorunlu hizmet ve geri ödeme yok. Her yıl en az 2,00/4,00 ortalama gerekir; tutmazsa burs kesilir, yerine kredi verilebilir ve bir daha bursa dönmez.",
+  "calls": [
+    {
+      "cycle": "2026-27",
+      "open": "2026-10-12",
+      "deadline": "2026-10-16",
+      "status": "kesin",
+      "note": "Sonuçlar 6 Kasım'da açıklandı, taahhütname onayı 11 Kasım'da bitti. İlk ödemeler 18–22 Kasım'da yapıldı."
+    },
+    {
+      "cycle": "2027-28",
+      "open": "2027-10-11",
+      "deadline": "2027-10-15",
+      "status": "tahmin",
+      "note": "Tarih ilan edilmedi. 2025'te 13–17 Ekim, 2026'da 12–16 Ekim'di (ikisi de pazartesiden cumaya 5 gün); 2027 için aynı haftaya denk gelen günler yazıldı."
+    }
+  ],
+  "howToApply": [
+    "Önce yüksek lisansa kaydol; başvuru yılda bir kez, ekimde, e-Devlet üzerinden.",
+    "e-Devlet'teki (YÖKSİS) öğrenim bilgini başvurudan önce kontrol et; hatalıysa başvuru geçersiz sayılır, düzeltmeyi öğrenci işleri yapar.",
+    "Sonuç çıkınca e-Devlet'ten taahhütnameyi onayla. 2026'da bunun için yalnızca 6 gün vardı; onaylamayana ödeme yapılmaz.",
+    "Çıkmazsa sonuçtan sonra 30 gün içinde itiraz edebilirsin (yönetmelik md. 12)."
+  ],
+  "notes": [
+    "Bahar döneminde başlayan, başvuru için sonraki ekimi bekler; kalan normal öğrenim süresi kadar ödenir.",
+    "Son yılın ödemesi haziranda biter.",
+    "TÜBİTAK 2210 ile birlikte: TÜBİTAK kendi bursiyerinin KYK bursu da almasına izin veriyor (2210-A 2026/2 duyurusu, md. 6.6.6). KYK Burs Yönetmeliği ise kamu kurumundan burs alana burs vermiyor (md. 10/1-c). Bu yüzden TÜBİTAK bursuyla yan yana güvenli olan KYK kredisi.",
+    "Özel sektörde çalışmak yönetmelikte engel olarak sayılmıyor; ama gelir ve SGK kayıtları değerlendirmeye girdiği için maaşlı birine burs çıkma ihtimali düşük olabilir (bu bir yorum, resmi puanlama yayımlanmıyor)."
+  ],
+  "links": [
+    {
+      "label": "GSB: burs/kredi başvuru sayfası (e-Devlet)",
+      "url": "https://www.gsb.gov.tr/Featured/Burs"
+    },
+    {
+      "label": "KYGM: burs ve kredi genel bilgiler (kimler alabilir, alamaz)",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2441/2390/GenelBilgiler"
+    },
+    {
+      "label": "KYGM: kredi ve burs, sıkça sorulan sorular",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2446/3200/sikca-sorulan-sorular-kredi-burs.aspx"
+    }
+  ],
+  "sources": [
+    {
+      "label": "KYGM: burs ve kredi genel bilgiler (kimler alabilir, alamaz)",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2441/2390/GenelBilgiler"
+    },
+    {
+      "label": "KYGM: kredi ve burs, sıkça sorulan sorular",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2446/3200/sikca-sorulan-sorular-kredi-burs.aspx"
+    },
+    {
+      "label": "GSB Burs Yönetmeliği (RG 03.11.2023, 32358)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40390&MevzuatTur=7&MevzuatTertip=5"
+    },
+    {
+      "label": "5102 sayılı Burs, Kredi Verilmesine İlişkin Kanun (PDF)",
+      "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5102.pdf"
+    },
+    {
+      "label": "KYGM: 2026-27 başvuruları başladı (12 Ekim 2026)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/303638/burs-kredi-basvurulari-basladi.aspx"
+    },
+    {
+      "label": "KYGM: 2026-27 sonuçları açıklandı (6 Kasım 2026)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/305251/burs-kredi-sonuclari-aciklandi.aspx"
+    },
+    {
+      "label": "KYGM: ilk ödemeler ve 2026 tutarları (18 Kasım 2026)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/305583/ilk-kez-burs-kredi-alacak-ogrencilerin-odemeleri-basladi.aspx"
+    },
+    {
+      "label": "KYGM: 2025-26 başvuruları (geçen yılın tarihleri)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/293430/burs-kredi-basvurulari-basladi.aspx"
+    },
+    {
+      "label": "TÜBİTAK 2210-A 2026/2 çağrı duyurusu, madde 6.6.6 (PDF)",
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/2210-A_Cagri_Duyurusu_2026-2_v1.pdf"
+    }
+  ],
+  "verifiedAt": "2026-12-14"
+}

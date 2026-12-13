@@ -80,6 +80,34 @@
       "audience": "tr",
       "status": "kesin",
       "ref": "tubitak-2210"
+    },
+    {
+      "name": "KYK bursu",
+      "provider": "Gençlik ve Spor Bakanlığı",
+      "coverage": "Geri ödemesiz, normal öğrenim süresince; gelir ve bütçeye göre sınırlı sayıda. Başvuru her yıl ekimde, e-Devlet'ten. Ocak 2027'den itibaren zamlı.",
+      "amount": {
+        "amount": 8000,
+        "currency": "TRY",
+        "per": "month"
+      },
+      "audience": "tr",
+      "link": "https://kygm.gsb.gov.tr/Sayfalar/2441/2390/GenelBilgiler",
+      "status": "kesin",
+      "ref": "kyk-burs"
+    },
+    {
+      "name": "KYK öğrenim kredisi",
+      "provider": "Gençlik ve Spor Bakanlığı",
+      "coverage": "Burs çıkmayana verilen faizsiz borç; geri ödeme okuldan ayrıldıktan iki yıl sonra başlar. Aynı başvuru, ikisi birlikte alınmaz.",
+      "amount": {
+        "amount": 8000,
+        "currency": "TRY",
+        "per": "month"
+      },
+      "audience": "tr",
+      "link": "https://kygm.gsb.gov.tr/Sayfalar/2441/2390/GenelBilgiler",
+      "status": "kesin",
+      "ref": "kyk-kredi"
     }
   ],
   "timeline": [

@@ -1,0 +1,150 @@
+{
+  "id": "kyk-kredi",
+  "name": "KYK öğrenim kredisi (geri ödemeli)",
+  "provider": "Gençlik ve Spor Bakanlığı, Kredi ve Yurtlar Genel Müdürlüğü",
+  "category": "tr",
+  "hostCountries": [
+    "tr",
+    "de",
+    "it",
+    "at",
+    "qa",
+    "sa",
+    "ae",
+    "fr",
+    "nl",
+    "be",
+    "es",
+    "se",
+    "fi",
+    "dk",
+    "hu",
+    "gb",
+    "ch",
+    "us"
+  ],
+  "hostNote": "Türkiye'de ve yurt dışında. Resmi tabloda bütün ülkeler var; burada atlasta geçenler yazılı.",
+  "summary": "Burs değil, devletten borç: yüksek lisansın normal süresi boyunca her ay ödenir, faizi yoktur, aldığın tutar kadar geri ödersin. Geri ödeme okuldan ayrıldıktan iki yıl sonra başlar. Yurt dışında okuyana da verilir ve tutar ülkeye göre artar: Türkiye'de ayda 8.000 TL, Almanya'da 20.690 TL. Para okula kaydolduktan sonra geldiği için vize ve bloke hesap aşamasında işe yaramaz.",
+  "level": "small",
+  "tuition": "not-covered",
+  "tuitionNote": "Öğrenim ücreti için ayrı bir kredi verilmiyor (katkı kredisi kaldırıldı).",
+  "stipend": {
+    "amount": 8000,
+    "currency": "TRY",
+    "per": "month"
+  },
+  "stipendNote": "8.000 TL Türkiye'de okuyan içindir. Yurt dışında yüksek lisans, ayda: Almanya 20.690 TL (≈ 371 €), Avusturya 20.840 TL (≈ 374 €), İtalya 17.764 TL (≈ 319 €), BAE 17.174 TL (≈ 308 €), Suudi Arabistan 14.292 TL (≈ 257 €), Katar 10.786 TL (≈ 194 €), Fransa 19.774 TL, Hollanda 21.748 TL, Belçika 20.644 TL, İspanya 16.840 TL, İsveç 21.814 TL, Finlandiya 22.474 TL, Danimarka 24.106 TL, Macaristan 13.112 TL, İngiltere 22.564 TL, İsviçre 29.252 TL, ABD 27.200 TL. 2026 tutarları; euro karşılıkları 1 € = 55,70 TL ile. Ocak 2027'den itibaren zamlı ödenecek, yeni tutarlar 14 Aralık 2026'da açıklanmamıştı.",
+  "extras": [
+    "Türkiye tutarı; yurt dışında daha yüksek (Almanya 20.690 TL, İtalya 17.764 TL)",
+    "Faizsiz: borç, aldığın tutar kadar",
+    "İlk ödeme ekim ayını da kapsar"
+  ],
+  "blockedAccount": "no",
+  "blockedAccountNote": "Başvuru ancak kayıttan sonra, ekimde yapılıyor; Türkiye'de para kasımda gelmeye başlıyor, yurt dışında kefaletname tamamlanmadan ödenmiyor. Vize için gereken bloke hesabı veya geçim kanıtını karşılamaz, oradaki aylık bütçeye destek olur.",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "Alan ayrımı yok.",
+  "requirements": {
+    "note": "Örgün bir yüksek lisans programına kayıtlı T.C. vatandaşı olmak. GNO, ALES veya dil şartı yok. Daha önce yüksek lisansta KYK bursu veya kredisi almış olmamak (lisansta almış olmak engel değil). Açık ve uzaktan öğretim, özel öğrenci ve ek sürede okuyanlar alamaz. Yurt dışında: okulun YÖK tarafından tanınıyor olması, Türkiye'de oturan bir kefil; 1416/YLSY bursu alanlar, Erasmus değişimiyle gidenler, dil veya hazırlık kursuna gidenler ve sabıka kaydı olanlar (taksirli suçlar hariç) alamaz."
+  },
+  "ageMax": 34,
+  "obligation": "Zorunlu hizmet yok, ama borç: okulla ilişiğin kesildikten iki yıl sonra başlar, kredi aldığın ay sayısı kadar aylık taksitle ödenir. Örnek: 21 ay boyunca 8.000 TL alan 168.000 TL borçlanır, 21 taksitte 8.000 TL öder.",
+  "calls": [
+    {
+      "cycle": "2026-27",
+      "open": "2026-10-12",
+      "deadline": "2026-10-16",
+      "status": "kesin",
+      "note": "Sonuçlar 6 Kasım'da açıklandı. Türkiye'de taahhütname onayı 11 Kasım'da; yurt dışında belge yükleme 30 Kasım'da, taahhütname ve noter kefaletnamesi 5 Aralık 2026'da bitti."
+    },
+    {
+      "cycle": "2027-28",
+      "open": "2027-10-11",
+      "deadline": "2027-10-15",
+      "status": "tahmin",
+      "note": "Tarih ilan edilmedi. 2025'te 13–17 Ekim, 2026'da 12–16 Ekim'di (ikisi de pazartesiden cumaya 5 gün); 2027 için aynı haftaya denk gelen günler yazıldı. Güz 2027'de başlayan bu dönemde başvurur."
+    }
+  ],
+  "howToApply": [
+    "Önce okula kaydol; başvuru yılda bir kez, ekimde, e-Devlet üzerinden. Burs ile aynı başvurudur, ayrı form yok.",
+    "Sonuç çıkınca e-Devlet'ten taahhütnameyi onayla; onaylamayana ödeme yapılmaz.",
+    "Yurt dışındaysan: e-Devlet'ten okulun YÖK tanıma belgesini al, bulunduğun yerdeki eğitim ataşeliğinde veya konsoloslukta Özel Öğrenci Dosyası açtır ve Özel Öğrenci Tanıma Fişi'ni kredibursbelgeislem.gsb.gov.tr'ye yükle. Berlin Ataşeliği 2023'te şahsen başvuru istiyordu.",
+    "Yurt dışındaysan: Türkiye'de oturan bir kefil, Türkiye'deki bir noterde kefaletname düzenletir. Bu olmadan ödeme başlamaz."
+  ],
+  "notes": [
+    "Kayıttan sonra başvuru penceresi 5 gün. Almanya'da kış dönemi ekimde başladığı için belgeleri (pasaport, Anmeldung, öğrenci belgesi, okul tanıma belgesi) önceden hazırla.",
+    "Geri ödeme başlayınca çalışmadığın SGK'dan teyit edilirse en fazla üç kez erteleyebilirsin: ilk yıl eksiz, sonraki yıllarda yılda %10 (TÜFE daha düşükse o oran) eklenir. Askerlik süresince eksiz ertelenir. Geciken taksite 6183 sayılı Kanun'a göre gecikme zammı işler.",
+    "Lisansta KYK kredisi aldıysan o borç ayrı yürür: mezuniyetten iki yıl sonra başlar. Yönetmelikte yüksek lisans yapıyor olmak tek başına bir erteleme sebebi değil.",
+    "TÜBİTAK 2210 ile birlikte alınabilir (2210-A 2026/2 duyurusu, md. 6.6.6).",
+    "Sonradan öncelikli öğrenci durumuna giren, kredisini bursa çevirtebilir."
+  ],
+  "links": [
+    {
+      "label": "GSB: burs/kredi başvuru sayfası (e-Devlet)",
+      "url": "https://www.gsb.gov.tr/Featured/Burs"
+    },
+    {
+      "label": "KYGM: yurt dışında okuyanlar için genel bilgiler",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2442/2390/YurtDisiOgrenciGenelBilgiler"
+    },
+    {
+      "label": "KYGM: ülkelere göre aylık burs/kredi tutarları (PDF, Temmuz 2026)",
+      "url": "https://kygm.gsb.gov.tr/Public/Edit/images/KYGM/012014/YURT%20DISI%20UCRETLER%202026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GSB Kredi Yönetmeliği (RG 03.11.2023, 32358; değişiklik 02.01.2025)",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40391&MevzuatTur=7&MevzuatTertip=5"
+    },
+    {
+      "label": "KYGM: burs ve kredi genel bilgiler (kimler alabilir, alamaz)",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2441/2390/GenelBilgiler"
+    },
+    {
+      "label": "KYGM: kredi ve burs, sıkça sorulan sorular",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2446/3200/sikca-sorulan-sorular-kredi-burs.aspx"
+    },
+    {
+      "label": "KYGM: yurt dışında okuyanlar için genel bilgiler",
+      "url": "https://kygm.gsb.gov.tr/Sayfalar/2442/2390/YurtDisiOgrenciGenelBilgiler"
+    },
+    {
+      "label": "KYGM: ülkelere göre aylık burs/kredi tutarları (PDF, Temmuz 2026)",
+      "url": "https://kygm.gsb.gov.tr/Public/Edit/images/KYGM/012014/YURT%20DISI%20UCRETLER%202026.pdf"
+    },
+    {
+      "label": "KYGM: 2026-27 başvuruları başladı (12 Ekim 2026)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/303638/burs-kredi-basvurulari-basladi.aspx"
+    },
+    {
+      "label": "KYGM: 2026-27 sonuçları açıklandı (6 Kasım 2026)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/305251/burs-kredi-sonuclari-aciklandi.aspx"
+    },
+    {
+      "label": "KYGM: ilk ödemeler ve 2026 tutarları (18 Kasım 2026)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/305583/ilk-kez-burs-kredi-alacak-ogrencilerin-odemeleri-basladi.aspx"
+    },
+    {
+      "label": "KYGM: yurt dışındakiler için belge yükleme süresi (25 Kasım 2026)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/305707/yurt-disi-ogrencilerinin-dikkatine.aspx"
+    },
+    {
+      "label": "KYGM: 2025-26 başvuruları (geçen yılın tarihleri)",
+      "url": "https://kygm.gsb.gov.tr/HaberDetaylari/1/293430/burs-kredi-basvurulari-basladi.aspx"
+    },
+    {
+      "label": "MEB: yurt dışında özel öğrencilik usul ve esasları (YÖK tanıma şartı, md. 5)",
+      "url": "https://baku.meb.gov.tr/www/icerik_goruntule.php?KNO=212&slug=yurt-disinda-yuksekogrenim-gorecek-ozel-ogrencilerin-is-ve-islemlerine-iliskin-usul-ve-esaslar"
+    },
+    {
+      "label": "Berlin Eğitim Ataşeliği: KYK için öğrenci tanıma belgesi (PDF, 2023)",
+      "url": "https://berlin.meb.gov.tr/meb_iys_dosyalar/2023_10/16111215_KYK_icin_genel_bilgi.pdf"
+    },
+    {
+      "label": "TÜBİTAK 2210-A 2026/2 çağrı duyurusu, madde 6.6.6 (PDF)",
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/2210-A_Cagri_Duyurusu_2026-2_v1.pdf"
+    }
+  ],
+  "verifiedAt": "2026-12-14"
+}
