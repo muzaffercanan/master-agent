@@ -17,10 +17,11 @@
   "cs": "yes",
   "csNote": "Tıp ve sahne sanatları dışında tüm alanlar.",
   "requirements": {
-    "gpa": { "min": 3.0, "scale": 4, "note": "TEV başvuru rehberi: 4 üzerinden en az 3,00; 0,01 puanlık esneklik bile yok." },
-    "english": { "moiAccepted": true, "note": "Program İngilizceyse ve lisansın %100 İngilizceyse, üniversite kabul ediyorsa ayrıca dil belgesi gerekmez." },
-    "note": "T.C. vatandaşı olmak ve lisansı Türkiye'de (KKTC hariç) bitirmiş olmak. Yurt dışında yüksek lisansa başlamış olanlar ve bahar/yaz başlangıçlı programlar başvuramaz; burs güz (Almanya'da kış dönemi) başlangıcı içindir."
+    "gpa": { "min": 3.0, "scale": 4, "note": "TEV-DAAD duyurusu (2027 alımı): 4 üzerinden en az 3,0 veya 100 üzerinden en az 76,5. TEV rehberi: 0,01 puanlık esneklik bile yok." },
+    "english": { "moiAccepted": true, "note": "TOEFL iBT 79 (yeni ölçekte 4), IELTS Academic 6,5, TOEIC 800 veya PTE Academic 58. Program İngilizceyse ve lisansın %100 İngilizceyse, üniversite kabul ediyorsa ayrıca dil belgesi gerekmez." },
+    "note": "T.C. vatandaşı olmak, 1 Ocak itibarıyla 35 yaşın altında olmak ve lisansı Türkiye'de (KKTC hariç) bitirmiş olmak. Yurt dışında yüksek lisansa başlamış olanlar ve bahar/yaz başlangıçlı programlar başvuramaz; burs güz (Almanya'da kış dönemi) başlangıcı içindir."
   },
+  "ageMax": 34,
   "obligation": "DAAD'a göre TEV'in payı vakfa geri ödenir. TEV rehberine göre mezuniyetten sonra iki yıla kadar yurt dışında kalabilir, ardından Türkiye'ye dönüp burs süresinin en az iki katı kadar Türkiye'de kalırsan geri ödeme yükümlülüğü olmaz.",
   "calls": [
     { "cycle": "2027-28", "open": "2026-10-12", "deadline": "2027-02-08", "status": "kesin", "note": "TEV sayfalarından biri kapanışı 12:00, diğeri 17:00 diyor; 12:00'yi esas al. Kabul mektubu başvuruda zorunlu değil, sonra e-postayla gönderilebilir." }
@@ -32,18 +33,21 @@
     "Asil veya yedek listeye girersen kabul mektubunu TEV'e ilet."
   ],
   "notes": [
+    "Her yıl yaklaşık 45 yeni bursiyer seçiliyor; toplam destek 2 yıl için ortalama 25.000 €.",
     "DAAD veritabanında Türkiye'den lisans mezunlarına açık diğer DAAD yüksek lisans bursları yalnızca mimarlık, güzel sanatlar/tasarım/film, müzik, sahne sanatları ve kamu politikası (Helmut-Schmidt) alanında. Genel 'tüm alanlar için yüksek lisans bursu' Türkiye için açık değil.",
-    "GNO'n 3,00'ün altındaysa TEV bursları kapalı; DAAD'ın yapay zekâ okulları (ELIZA, relAI, SECAI) ve Deutschlandstipendium'a bak."
+    "GNO'n 3,00'ün altındaysa TEV bursları kapalı; DAAD fonlu yapay zekâ okullarından ELIZA ve relAI'ye (SECAI de Alman notuyla 1,7 istiyor) ve Deutschlandstipendium'a bak."
   ],
   "links": [
+    { "label": "TEV-DAAD duyurusu ve başvuru koşulları", "url": "https://www.tev.org.tr/burs/tr/28/daad-almanya-burslari" },
     { "label": "TEV yurt dışı bursları ve tarihler", "url": "https://www.tev.org.tr/burs/tr/15/Genel-Bilgiler" },
     { "label": "TEV yurt dışı başvuru rehberi (PDF)", "url": "https://www.tev.org.tr/uploads/files/Yurt-Disi-Burslar-Basvuru-Rehberi.pdf" },
     { "label": "DAAD burs veritabanı kaydı", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=14&subjectGrps=&daad=1&intention=1&q=&page=1&detail=50016578" }
   ],
   "sources": [
+    { "label": "TEV-DAAD duyurusu: 2027 alımı, GNO, yaş, dil", "url": "https://www.tev.org.tr/burs/tr/28/daad-almanya-burslari" },
     { "label": "DAAD: DAAD-TEV Master's degree scholarships", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?status=3&origin=14&subjectGrps=&daad=1&intention=1&q=&page=1&detail=50016578" },
     { "label": "TEV: 2026–2027 döneminde açılacak burslar", "url": "https://www.tev.org.tr/burs/tr/25/yurt-disi-burs-basvurulari-genel-bilgiler" },
     { "label": "TEV başvuru rehberi: GNO ve geri ödeme", "url": "https://www.tev.org.tr/uploads/files/Yurt-Disi-Burslar-Basvuru-Rehberi.pdf" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-12-14"
 }

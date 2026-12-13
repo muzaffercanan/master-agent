@@ -100,9 +100,14 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Şu an: `avicenna.json` → `1 Mart – 15 Nisan 2027` (`tahmin`).
   - Nereden: `avicenna-studienwerk.de/bewerbung/das-bewerbungsverfahren/`.
 - [ ] **relAI: 2027 yüksek lisans burs çağrısı tarihleri**
-  - Neden: `zuseschoolrelai.de/application/` sayfası şu an yalnızca Aralık 2026 doktora çağrısını gösteriyor; yüksek lisans çağrıları ilkbahar/yaz döneminde açılıyor.
-  - Şu an: `konrad-zuse-ai.json` → `relai.calls` (`tahmin`).
+  - Neden: `zuseschoolrelai.de/application/` sayfası şu an yalnızca doktora çağrısını gösteriyor (14 Aralık 2026 kontrolü: son gün 19 Ocak 2027; yüksek lisans 2026 çağrısı kapalı); yüksek lisans çağrıları ilkbahar/yaz döneminde açılıyor.
+  - Şu an: `konrad-zuse-ai.json` → `relai.calls` (`tahmin`); Soru-Cevap `daad-burslari-2027`.
   - Nereden: `zuseschoolrelai.de/application/`.
+- [ ] **ELIZA ve SECAI: 2027 yüksek lisans bursunda dönem, not çevrimi ve başvuru yolu**
+  - Ne: ELIZA'nın 25 Nisan 2027 kesiminin güz 2027'yi kapsadığı; ELIZA'nın fiili not beklentisi; SECAI'nin 1,7 eşiği için Türkiye notunu hangi tabloyla çevirdiği; SECAI başvurusunun form mu e-posta mı olduğu.
+  - Neden: ELIZA sayfası yalnızca "respective semester" diyor ve not eşiği yazmıyor. SECAI sayfasında form var ama çağrı kapalı; DAAD kaydı e-posta adresi veriyor (14 Aralık 2026).
+  - Şu an: `konrad-zuse-ai.json` → `eliza`, `secai`; Soru-Cevap `daad-burslari-2027`.
+  - Nereden: `info@eliza.school`, `secai-office@tu-dresden.de`; SECAI çağrısı 1 Nisan 2027'de açılınca `secai.org/students/scholarships`.
 - [ ] **Heinrich Böll: 1 Mart 2027 sonrası yabancı diploma / Erststudium kuralı**
   - Neden: `boell.de` duyurusu 1 Mart 2027'den itibaren yalnızca `Erststudium` fonlanacağını belirtiyor, ancak 1 Eylül 2026 çağrı PDF'i yurtdışından gelen Master adaylarına başvurunun açık olduğunu yazıyor; Mart 2027 son başvurusunun yabancı lisans üstü Master için nasıl uygulanacağı yeni çağrı metninde kesinleşecek.
   - Şu an: `heinrich-boell.json` → `calls` (`tahmin`) ve not.

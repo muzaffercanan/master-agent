@@ -9,7 +9,7 @@
   "tuition": "not-covered",
   "tuitionNote": "Okul ücretini ödemez. Dresden, Leipzig ve Darmstadt devlet üniversiteleri ücretsiz; relAI'nin bulunduğu TUM ise AB dışı öğrenciden ücret alıyor.",
   "stipend": { "amount": 934, "currency": "EUR", "per": "month" },
-  "stipendNote": "SECAI tutarı 934 €/ay (gelirin 603 €'yu aşan kısmı burstan düşülür). relAI yüksek lisans bursu 934 €/ay (+ eş/çocuk ödenekleri, azami normal öğrenim süresi / 2 yıl). ELIZA DAAD oranlarını uygular.",
+  "stipendNote": "SECAI tutarı 934 €/ay (gelirin 603 €'yu aşan kısmı burstan düşülür). relAI yüksek lisans bursu 934 €/ay (+ eş/çocuk ödenekleri, azami normal öğrenim süresi / 2 yıl). ELIZA DAAD oranlarını uygular (DAAD'ın Zuse okulları sayfası: ayda en fazla 992 €).",
   "extras": ["Araştırma grubuna katılım ve tez danışmanlığı", "Aile ödeneği (koşula bağlı)", "Taşınma yardımı (ELIZA)"],
   "blockedAccount": "partial",
   "blockedAccountNote": "Alman kamu fonlu burs olduğu için geçim kanıtı sayılır; ancak SECAI'nin 934 €'su 992 €'nun 58 € altında, aradaki fark için ek kanıt gerekebilir. Burs genelde kabulden sonra verildiğinden vize zamanlamasını okula sor.",
@@ -23,7 +23,7 @@
     "ELIZA'da araştırma odaklı yüksek lisans bursu doktoraya hızlı geçiş amaçlıdır; bir ELIZA araştırmacısının grubuna katılırsın."
   ],
   "notes": [
-    "Üçü de mükemmeliyet bursudur: lisans notları belirleyicidir. GNO'n sınırdaysa araştırma deneyimi veya güçlü projelerle telafi etmen gerekir."
+    "Üçü de mükemmeliyet bursudur: lisans notları belirleyicidir. SECAI açık bir eşik koyuyor: Alman notuyla 1,7 veya daha iyi (Bavyera formülüyle yaklaşık 3,30/4). ELIZA ve relAI sayı yayımlamıyor ama 'olağanüstü' ve 'çok iyi' aday arıyor."
   ],
   "programs": [
     {
@@ -32,7 +32,7 @@
       "short": "ELIZA",
       "fields": ["ai"],
       "countries": ["de"],
-      "partners": "TU Darmstadt koordinatörlüğünde ELIZA ağındaki Alman üniversiteleri ve araştırma kurumları.",
+      "partners": "TU Darmstadt koordinatörlüğünde; Berlin, Darmstadt, Freiburg, Heidelberg, Münih, Saarbrücken ve Tübingen.",
       "scholarships": "yes",
       "calls": [
         { "cycle": "2027-28", "deadline": "2027-04-25", "status": "kesin", "note": "Her yıl 25 Nisan ve 25 Ekim kesim tarihleri; karar ilgili dönem için verilir. 25 Ekim 2026 kesimi yeni geçti." }
@@ -64,10 +64,10 @@
       "partners": "TU Dresden (Computer Science, Nanoelectronic Systems, CMS) ve Leipzig Üniversitesi (Data Science, Bioinformatics, Medical Informatics).",
       "scholarships": "yes",
       "calls": [
-        { "cycle": "2027-28", "deadline": "2027-06-30", "status": "kesin", "note": "Genel son gün her yıl 30 Haziran; olağanüstü başvurular daha erken seçilebilir. Başvuru e-postayla secai-office@tu-dresden.de." }
+        { "cycle": "2027-28", "open": "2027-04-01", "deadline": "2027-06-30", "status": "kesin", "note": "Genel son gün her yıl 30 Haziran; çağrı 1 Nisan'da açılıyor. 19 Mayıs'a kadar başvuran erken seçime de girebilir (zorunlu değil). SECAI sitesi çevrim içi form, DAAD kaydı ise secai-office@tu-dresden.de adresini gösteriyor; çağrı açılınca siteye bak." }
       ],
       "stipend": { "amount": 934, "currency": "EUR", "per": "month" },
-      "requirements": "Bu programlardan birinde okuyan veya kabul alacak, lisansı çok iyi derecede bitirmiş öğrenci. 24 aya kadar, yılda 20 burs.",
+      "requirements": "Bu programlardan birinde okuyan veya kabul alacak, lisansı çok iyi derecede bitirmiş öğrenci: Alman notuna çevrilmiş ortalama 1,7 veya daha iyi (yalnızca olumsuz kişisel koşullarda istisna). 24 aya kadar, yılda 20 burs.",
       "link": "https://secai.org/students/scholarship_programs"
     }
   ],
@@ -81,5 +81,5 @@
     { "label": "relAI başvuru sayfası", "url": "https://zuseschoolrelai.de/application/" },
     { "label": "relAI Scholarship & Association (934 €/ay)", "url": "https://zuseschoolrelai.de/scholarship-association/" }
   ],
-  "verifiedAt": "2026-11-13"
+  "verifiedAt": "2026-12-14"
 }

@@ -759,7 +759,7 @@ export const QA_2026_11_18: QaEntry[] = [
               <tr><td><Em id="ediss">EDISS</Em></td><td>İki akademik referans</td><td>İki hoca.</td><td><Src k="kayit" /></td></tr>
               <tr><td><Em id="mir">MIR</Em></td><td>Profesörlerden iki mektup; antetli, imzalı</td><td>İki hoca.</td><td><Src k="kayit" /></td></tr>
               <tr><td><Link to="/burs/avicenna">Avicenna</Link></td><td>İki akademik referans</td><td>İki hoca.</td><td><Src k="kayit" /></td></tr>
-              <tr><td>DAAD Study Scholarship (atlasta yok)</td><td>Bir güncel mektup, üniversite hocasından, DAAD formunda</td><td>DAAD'ın kendi bursunda işveren mektubu geçmiyor.</td><td><Src k="resmi" /></td></tr>
+              <tr><td>DAAD Study Scholarship (Türkiye'ye açık değil)</td><td>Bir güncel mektup, üniversite hocasından, DAAD formunda</td><td>DAAD'ın kendi bursunda işveren mektubu geçmiyor.</td><td><Src k="resmi" /></td></tr>
               <tr className="qa-group"><td colSpan={4}>En az biri akademik</td></tr>
               <tr><td><U id="itu" /></td><td>En az 2 referans, biri akademik</td><td>İkincisi yöneticin olabilir.</td><td><Src k="kayit" /></td></tr>
               <tr><td><U id="saarland" /></td><td>2 değerlendirme formu, en az biri akademik</td><td>İkincisi yöneticin olabilir. Ama GNO alt sınırı 3,00.</td><td><Src k="kayit" /></td></tr>

@@ -76,7 +76,7 @@
     {
       "name": "DAAD Konrad Zuse yapay zekâ okulları",
       "provider": "ELIZA, relAI, SECAI (DAAD fonu)",
-      "coverage": "Yapay zekâ yüksek lisansı yapanlara yaşam bursu (SECAI 934 €/ay; ELIZA DAAD oranları). Okula ayrıca başvurulur.",
+      "coverage": "Yapay zekâ yüksek lisansı yapanlara yaşam bursu (SECAI 934 €/ay, Alman notuyla 1,7 veya daha iyi ister; ELIZA DAAD oranları). Okula ayrıca başvurulur.",
       "amount": { "amount": 934, "currency": "EUR", "per": "month" },
       "audience": "all",
       "status": "kesin",
