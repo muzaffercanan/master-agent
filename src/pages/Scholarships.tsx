@@ -44,6 +44,7 @@ function Stipend({ f }: { f: { stipend?: Funding["stipend"] } }) {
   return (
     <span>
       <b className="num">{fmtMoney(f.stipend)}</b>
+      {f.stipend.per === "once" && <span className="muted small"> bir kez</span>}
       {eur != null && <span className="muted small num"> ≈ {fmtAmount(Math.round(eur), "EUR")}/ay</span>}
     </span>
   );
@@ -317,7 +318,7 @@ export function ScholarshipPage() {
 
       <div className="dstrip" aria-label="Burs özeti">
         <div className="dstrip-cell">
-          <span className="dstrip-k">Aylık destek</span>
+          <span className="dstrip-k">{f.stipend?.per === "once" ? "Destek" : "Aylık destek"}</span>
           <span className="dstrip-v"><Stipend f={f} /></span>
           <span className="dstrip-sub">{f.extras[0] ?? f.stipendNote ?? "Yaşam desteği"}</span>
         </div>
@@ -333,7 +334,7 @@ export function ScholarshipPage() {
         </div>
         <div className="dstrip-cell">
           <span className="dstrip-k">Sıradaki tarih</span>
-          <span className="dstrip-v">{next ? `${next.kind === "deadline" ? "Son gün" : "Açılış"} ${fmt(next.date)}` : "Tarih yok"}</span>
+          <span className="dstrip-v">{next ? `${next.kind === "deadline" ? "Son gün" : "Açılış"} ${fmt(next.date)}` : "Tarih yok"}{next?.call.status === "tahmin" && <> <StatusPill k="tahmin" /></>}</span>
           <span className="dstrip-sub">
             {next ? <Countdown s={next.kind === "open" ? next.date : undefined} e={next.kind === "deadline" ? next.date : undefined} /> : (f.programs.length ? `${f.programs.length} alt program` : "İlan bekleniyor")}
           </span>

@@ -1,0 +1,58 @@
+{
+  "id": "mext",
+  "name": "MEXT: Japonya Hükümeti Araştırma (Yüksek Lisans–Doktora) Bursu",
+  "provider": "Japonya Eğitim Bakanlığı (MEXT); Türkiye'de Japonya Ankara Büyükelçiliği",
+  "category": "other",
+  "hostCountries": ["jp"],
+  "summary": "Japonya'da yüksek lisans veya doktora için okul ücreti, sınav ve kayıt ücreti, gidiş-dönüş uçak bileti ve aylık 144.000 yen veren tam burs. Türkiye'den yılda yaklaşık 10 kişi seçilir. Mezuniyet notu 100 üzerinden 75'in altında olanın başvurusu kabul edilmez; 2,75/4 YÖK tablosunda 70,83'tür.",
+  "level": "full",
+  "tuition": "covered",
+  "tuitionNote": "Giriş sınavı, kayıt ve öğrenim ücretleri alınmaz. Yüksek lisansa kabul edilmezsen giriş sınavı ücretini sen ödersin.",
+  "stipend": { "amount": 144000, "currency": "JPY", "per": "month" },
+  "stipendNote": "2027 mali yılı: yüksek lisansta ayda 144.000, hazırlık ve araştırma öğrencisiyken 143.000, doktorada 145.000 yen. Bazı bölgelerde ayda 2.000–3.000 yen eklenir.",
+  "extras": ["Gidiş ve dönüş uçak bileti (ekonomi)", "Gerekirse 6 ay Japonca hazırlık", "Doktoraya geçişte uzatma imkânı"],
+  "blockedAccount": "na",
+  "blockedAccountNote": "Bloke hesap Almanya'ya özgü bir şart. Japonya'ya 'Student' vizesiyle gitmek zorunlu; vize büyükelçilikten alınır.",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "Lisans alanında veya ona yakın bir alanda araştırma planı gerekir; bilgisayar mühendisliği uygun.",
+  "ageMax": 34,
+  "requirements": {
+    "gpa": { "min": 2.93, "scale": 4, "note": "Resmî şart 75/100. 4'lük not için üniversitenin kaşeli 100'lük karşılık belgesi istenir; alınamazsa YÖK tablosu kullanılır. Buradaki 2,93, YÖK tablosunda 75'i geçen en düşük nottur (75,03). 2,75 ise 70,83 eder." },
+    "english": { "note": "Sınav belgesi alt sınırı yok; büyükelçilik Ankara'da İngilizce ve Japonca yazılı sınav yapar, yüksek olan not sayılır. İkisine de girmek zorunlu." },
+    "documents": [
+      "Çalışma alanı ve araştırma planı",
+      "Okuldan 1 referans; çalışıyorsan işyerinden 1 referans daha",
+      "Diploma ve transkript (100'lük karşılığıyla)",
+      "MEXT sağlık formu",
+      "Taahhütname"
+    ],
+    "interview": "Yazılı sınavı geçenlere Ankara'da İngilizce veya Japonca mülakat.",
+    "note": "T.C. vatandaşı olmak; 2027 bursu için 2 Nisan 1992 veya sonrasında doğmuş olmak. Diploma almayı hedeflemek zorunlu, yalnızca araştırma için başvurulamaz. Bursun adı gidiş yılını gösterir: 2027 baharında 2028 bursuna başvurulur."
+  },
+  "obligation": "Zorunlu hizmet yok. Burs süresince Japon hükümetinden veya başka bir kurumdan ikinci bir burs alınamaz. Sahte beyan veya kural ihlalinde burs geri istenebilir.",
+  "calls": [
+    { "cycle": "2028-29", "name": "2028 bursu, büyükelçilik yolu", "open": "2027-04-27", "deadline": "2027-05-19", "status": "tahmin", "note": "2027 bursunun takvimi bir yıl kaydırıldı: 27 Nisan – 19 Mayıs 2026 (23:59). 2028 duyurusu henüz yok. Burs Nisan veya Eylül/Ekim 2028'de başlar, yani güz 2027 için geç." }
+  ],
+  "howToApply": [
+    "Nisan sonunda büyükelçilik sayfasından o yılın formlarını indir; eski yılın formu kabul edilmez.",
+    "Dosyayı tek PDF, taahhütnameyi ayrı PDF olarak e-postayla gönder (toplam en çok 9 MB).",
+    "2026 takvimi: ön eleme 17 Haziran, yazılı sınav 24 Haziran, mülakat 10 Temmuz (hepsi Ankara'da), ilk aşama sonucu 14 Temmuz.",
+    "İlk aşamayı geçersen bir Japon üniversitesinden kabul mektubu al (2026'da son gün 24 Eylül). Kesin sonuç ertesi yıl Mart'ta gelir."
+  ],
+  "notes": [
+    "Not şartında tek açık kapı Özyeğin'in kaşeli 100'lük karşılık belgesi: büyükelçilik önce okulun kendi ölçeğine bakıyor. Öğrenci İşleri'ne 2,75'in 100'lük karşılığını sor; 75'in altındaysa başvuru elenir.",
+    "Japon üniversiteleri de MEXT'e doğrudan aday gösterebiliyor (üniversite yolu). Şartlar ve tarihler okula göre değişir; burada araştırılmadı."
+  ],
+  "links": [
+    { "label": "Japonya Büyükelçiliği: Araştırma Bursu (Türkçe)", "url": "https://www.tr.emb-japan.go.jp/itpr_tr/00_000086.html" },
+    { "label": "Study in Japan: form ve kılavuzlar", "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html" }
+  ],
+  "sources": [
+    { "label": "Japonya Büyükelçiliği: 2027 Araştırma Bursu duyurusu (takvim, 75/100 şartı, kontenjan, tutar)", "url": "https://www.tr.emb-japan.go.jp/itpr_tr/00_000086.html" },
+    { "label": "Japonya Büyükelçiliği: MEXT sık sorulan sorular (not ölçeği, YÖK tablosu)", "url": "https://www.tr.emb-japan.go.jp/itpr_tr/00_000083.html" },
+    { "label": "MEXT: 2027 Research Students başvuru kılavuzu (PDF)", "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf" },
+    { "label": "YÖK 4'lükten 100'lüğe çevrim tablosu (Atatürk Üniversitesi kopyası, PDF)", "url": "https://birimler.atauni.edu.tr/ogrenci-isleri-daire-baskanligi/wp-content/uploads/sites/18/2025/10/YOK_Cevirim-Tablosu_4-LUKTEN-100-LUGE.pdf" }
+  ],
+  "verifiedAt": "2026-12-14"
+}

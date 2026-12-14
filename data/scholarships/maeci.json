@@ -4,7 +4,7 @@
   "provider": "İtalya Dışişleri ve Uluslararası İşbirliği Bakanlığı (MAECI)",
   "category": "it",
   "hostCountries": ["it"],
-  "summary": "İtalya'daki devlet veya tanınmış kurumlarda yüksek lisans (laurea magistrale) için 9 aylık, yenilenebilir burs: toplam 10.800 €, üç taksitte. Seçim vatandaşlığa göre ülke ülke yapılır. Öğrenim ücretini burs değil, bazı üniversiteler kendi kararıyla muaf tutar.",
+  "summary": "İtalya'daki devlet veya tanınmış kurumlarda yüksek lisans (laurea magistrale) için 9 aylık, yenilenebilir burs: toplam 10.800 €, üç taksitte. Seçim vatandaşlığa göre ülke ülke yapılır; Türkiye 2026–27 uygun ülkeler listesindeydi. Öğrenim ücretini burs değil, bazı üniversiteler kendi kararıyla muaf tutar.",
   "level": "partial",
   "tuition": "varies",
   "tuitionNote": "Bazı üniversiteler MAECI bursiyerlerini harçtan muaf tutar; MAECI harcı geri ödemez. Bölgesel vergi her durumda öğrenciye ait.",
@@ -13,22 +13,26 @@
   "extras": [],
   "blockedAccount": "replaces",
   "blockedAccountNote": "İtalya'da bloke hesap yok; burs 10.179,85 €/yıl geçim kanıtı eşiğini aşıyor. Taksitler İtalyan banka hesabına ödenir.",
-  "turkish": "conditional",
+  "turkish": "yes",
   "cs": "yes",
   "csNote": "Alan kısıtı yok; İngilizce programlarda İngilizce belgesi istenir.",
   "ageMax": 28,
   "requirements": {
+    "english": { "moiAccepted": true, "note": "İngilizce programlarda B2 belgesi. Lisansın tamamı İngilizceyse bunu yazan okul belgesi yeter. Belge başvuruda yoksa, sıralamaya girdikten sonra yüklenebilir (2026'da 1 Temmuz'a kadar)." },
+    "interview": "Dosya değerlendirmesini geçenlerle İtalya'nın Türkiye'deki temsilciliği mülakat yapar.",
     "note": "Yüksek lisans için başvuru son günü itibarıyla en fazla 28 yaş (2026–27'de 27 Mart 1997 ve sonrası doğumlular). İtalyanca programlarda İtalyanca B2. Son 5 yılda MAECI araştırma bursu almamış olmak; birinci sınıfa kayıt."
   },
   "calls": [
-    { "cycle": "2027-28", "status": "tahmin", "note": "2026–27 çağrısının son günü 26 Mart 2026'ydı; 2027–28 çağrısı benzer dönemde beklenir, tarih yayımlanmadı." }
+    { "cycle": "2027-28", "deadline": "2027-03-26", "status": "tahmin", "note": "2026–27 çağrısının son günü (26 Mart 2026, 14:00 İtalya saati) bir yıl kaydırıldı. Tarih her yıl oynuyor: 2025–26'da son gün 16 Mayıs 2025'ti. 2027–28 çağrısı yayımlanmadı." }
   ],
   "howToApply": [
     "Study in Italy portalından (studyinitaly.esteri.it) çevrim içi başvuru.",
     "Ayrıca seçtiğin üniversiteye ve Universitaly ön kaydına başvur."
   ],
   "notes": [
-    "Uygun ülke listesi her yıl Study in Italy portalında yayımlanıyor; portal 4 Kasım 2026'da yalnızca 'çağrı kapandı' yazıyor ve listeyi göstermiyor. Marmara Üniversitesi'nin Mart 2026 duyurusu 2026–27 çağrısının Türk öğrencilere açık olduğunu yazıyor; bu ikincil bir kaynak.",
+    "Uygun ülke listesi her yıl yenilenir. Bakanlığın 2026–27 listesinde 'TURCHIA / TURKEY' var; 2027–28 listesi çağrıyla birlikte çıkacak.",
+    "Bölgesel DSU bursu dahil başka hiçbir İtalyan devlet veya kamu bursuyla birlikte alınamaz. Erasmus+ ile birlikte alınabilir, ama İtalya dışında geçen dönemde burs ödenmez.",
+    "Bursun yenilenmesi için başvuru sırasında en az 15 CFU toplamış olanlara öncelik verilir.",
     "Harcı burs ödemez; bazı okullar MAECI bursiyerini ayrıca muaf tutabilir, okulun ücret yönetmeliğinden kontrol et."
   ],
   "links": [
@@ -36,7 +40,9 @@
   ],
   "sources": [
     { "label": "MAECI 2026–2027 burs çağrısı (İtalyanca, PDF)", "url": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ITA.pdf" },
-    { "label": "Marmara Üniversitesi duyurusu: İtalyan Hükümeti bursları 2026–2027 (ikincil)", "url": "https://ce-eng.marmara.edu.tr/en/notice/italian-government-scholarships-academic-year-2026-2027" }
+    { "label": "MAECI 2026–2027 burs çağrısı (İngilizce, PDF)", "url": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf" },
+    { "label": "MAECI 2026–2027 uygun ülkeler listesi: Türkiye dahil (PDF)", "url": "https://www.esteri.it/wp-content/uploads/2026/03/Elenco-dei-paesi-ammissibili-List-of-eligible-countries.pdf" },
+    { "label": "MAECI burs sayfası: çağrılar ve listeler", "url": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-12-14"
 }

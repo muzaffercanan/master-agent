@@ -26,11 +26,11 @@
     "note": "Yüksek lisansa kayıt için geçerli lisans diploması (mezun olmuş olmalısın; son sınıf öğrencisi başvuramaz). Seçtiğin programa üniversitenin kendi ön başvurusunu da yapmalısın. Yaş sınırı her çağrıda ayrıca belirtilir."
   },
   "calls": [
-    { "cycle": "2027-28", "status": "tahmin", "note": "Resmî site 'yeni başvuru 2027'de açılıyor' diyor; tarih yok. 2026–27 çağrısında başvuru 20 Nisan – 11 Mayıs 2026 18:00 arasındaydı ve burs 1 Ekim 2026'da başlıyordu; 2027 çağrısı da büyük olasılıkla Nisan–Mayıs'ta." }
+    { "cycle": "2027-28", "open": "2027-04-20", "deadline": "2027-05-11", "status": "tahmin", "note": "2026–27 çağrısı bir yıl kaydırıldı: 20 Nisan – 11 Mayıs 2026 18:00 (İtalya saati), burs 1 Ekim'de başlıyordu. Resmî site 14 Aralık 2026'da hâlâ 2026–27 çağrısını gösteriyor; yeni tarih yok." }
   ],
   "howToApply": [
     "IYT kurs listesinden bir program seç ve üniversiteye IYT adayı olduğunu belirterek ön başvuru yap.",
-    "IYT portalına ayrıca başvur: transkript (not ortalamalı), İngilizce belgesi, İtalyanca belgesi veya taahhüdü, en fazla 1 sayfa CV.",
+    "IYT portalına ayrıca başvur: transkript (not ortalamalı), İngilizce belgesi, İtalyanca belgesi veya taahhüdü, en fazla 1 sayfa CV, pasaport ve en çok 59 saniyelik tanıtım videosu (İtalyanca çekmek artı puan).",
     "Belgeler İngilizce, Fransızca veya İspanyolca olmalı; değilse yeminli çeviri."
   ],
   "notes": [
@@ -51,5 +51,5 @@
     { "label": "IYT 'Current call' sayfası: 2026 başvuru penceresi ve yaş sınırı", "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call" },
     { "label": "IYT üniversite listesi", "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/universities" }
   ],
-  "verifiedAt": "2026-11-04"
+  "verifiedAt": "2026-12-14"
 }

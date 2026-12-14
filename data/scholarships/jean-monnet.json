@@ -23,7 +23,8 @@
   },
   "obligation": "Programı başarıyla bitiremeyen veya sözleşme yükümlülüklerini yerine getirmeyen bursiyerden bursun tamamı veya bir kısmı geri istenir.",
   "calls": [
-    { "cycle": "2027-28", "open": "2026-08-27", "deadline": "2026-10-27", "status": "kesin", "note": "Başvuru belgeleri kapalı zarfla posta/kargo ya da elden Ankara'daki Merkezi Finans ve İhale Birimi'ne. Elden teslim 27 Ekim 2026 saat 17:00'ye kadar; postada gönderim tarihi esas. Yaklaşık 170 burs." }
+    { "cycle": "2027-28", "open": "2026-08-27", "deadline": "2026-10-27", "status": "kesin", "note": "Başvuru belgeleri kapalı zarfla posta/kargo ya da elden Ankara'daki Merkezi Finans ve İhale Birimi'ne. Elden teslim 27 Ekim 2026 saat 17:00'ye kadar; postada gönderim tarihi esas. Yaklaşık 170 burs." },
+    { "cycle": "2028-29", "open": "2027-08-27", "deadline": "2027-10-27", "status": "tahmin", "note": "Önceki çağrının tarihleri bir yıl kaydırıldı; duyuru henüz yok." }
   ],
   "howToApply": [
     "Duyurudaki AB müktesebat fasıllarından birini seç; başvurudan sonra değiştirilemez.",
@@ -34,7 +35,7 @@
   "notes": [
     "Süre en az 3, en fazla 12 ay. İki yıllık bir yüksek lisansın yalnızca 12 ayı desteklenir; kalanını sen karşılarsın ama 12 aydan uzun programlar hiç desteklenmez.",
     "Daha önce Jean Monnet sözleşmesi imzalayanlar ve AB fonlu bir bursla lisansüstü derece almış olanlar başvuramaz.",
-    "2027–28 son günü 27 Ekim 2026; bu yılın başvurusu için çok geç olabilir. Bir sonraki çağrı yine Ağustos–Ekim döneminde beklenir."
+    "2027–28 çağrısı 27 Ekim 2026'da kapandı. Bir sonraki çağrı yine Ağustos–Ekim 2027'de beklenir ve 2028–29'da başlayan programlar içindir."
   ],
   "links": [
     { "label": "AB Türkiye Delegasyonu duyurusu", "url": "https://www.eeas.europa.eu/delegations/turkiye/jean-monnet-burs-programi-2027-2028-akademik-yili-basvurulari-basladi_tr" },
@@ -43,5 +44,5 @@
   "sources": [
     { "label": "2027–2028 Jean Monnet duyuru metni (Türkçe, PDF)", "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/Duyuru-Metni-2027-2028-Akademik-Yili_Turkce.pdf" }
   ],
-  "verifiedAt": "2026-10-26"
+  "verifiedAt": "2026-12-14"
 }

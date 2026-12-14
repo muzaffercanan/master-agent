@@ -79,10 +79,14 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Neden: 2026/27 ücret bildirimi B grubu için 2.990 € yazıyor; apply.unipd.it'teki 2027/28 CS ve Computer Engineering sayfaları 2.950 € yazıyor. 2027/28 bildirimi yayımlanmadı.
   - Şu an: `padova.json` → 2.990 € ve not.
   - Nereden: Padova 2027/28 ücret bildirimi (genelde Temmuz'da).
-- [ ] **MAECI 2026/27 uygun ülke listesinde Türkiye ve 2027/28 çağrısı**
-  - Neden: Study in Italy portalı çağrı kapandığı için listeyi göstermiyor; Marmara Üniversitesi duyurusu Türk öğrencilerin dahil olduğunu yazıyor (ikincil). (26 Ekim ve 4 Kasım kayıtları birleştirildi.)
-  - Şu an: `maeci.json` → `turkish: conditional`; `it.json` → MAECI kaydı `tahmin`.
-  - Nereden: 2027/28 çağrısı yayımlanınca studyinitaly.esteri.it; İtalya'nın Ankara Büyükelçiliği.
+- [ ] **MAECI 2027/28 çağrısı: tarih ve uygun ülkeler listesi**
+  - Neden: 2027/28 çağrısı yayımlanmadı. Türkiye'nin 2026/27 listesinde olduğu 14 Aralık 2026'da bakanlığın PDF listesinden doğrulandı ("TURCHIA / TURKEY"); liste her yıl yenileniyor. Son gün de yıldan yıla oynuyor (16 Mayıs 2025, 26 Mart 2026).
+  - Şu an: `maeci.json` → `turkish: yes`, son gün `2027-03-26` (`tahmin`); `it.json` → MAECI kaydı `kesin`.
+  - Nereden: `esteri.it` → "Borse di studio per cittadini stranieri" sayfası (Şubat–Mart 2027); `studyinitaly.esteri.it`.
+- [ ] **Invest Your Talent 2027/28, Chevening 2028/29 ve Jean Monnet 2028/29 çağrı tarihleri**
+  - Neden: 14 Aralık 2026'da üçünün de yeni çağrısı yayımlanmamıştı; önceki çağrının tarihleri bir yıl kaydırıldı.
+  - Şu an: `invest-your-talent.json` (20 Nisan – 11 Mayıs 2027), `chevening.json` (4 Ağustos – 6 Ekim 2027), `jean-monnet.json` (27 Ağustos – 27 Ekim 2027) → hepsi `tahmin`.
+  - Nereden: `investyourtalentapplication.esteri.it`, `chevening.org`, `ab.gov.tr` ve AB Türkiye Delegasyonu (`eeas.europa.eu`).
 - [ ] **Erasmus Mundus: 2027 tam başvuru tarihi olmayan beş program (IFROS, CYBERUS, EMECS, MIR, CyberMACS)**
   - Neden: 13 Kasım 2026 kontrolünde IFROS "2027–2029 başvuruları henüz açılmadı", CYBERUS 2026 alımını durdurup 2027'de yeni adla döneceğini, EMECS son olarak 2024/25 alımını, MIR "No important dates"i, CyberMACS ise Kasım 2026 sonunda ilan yayımlayacağını yazıyor. (MATHS-DISC 2027–28 Zaman Çizelgesi PDF'inden çözülerek bu listeden çıkarıldı.)
   - Şu an: `erasmus-mundus.json` → bu programlarda `calls` boş.
@@ -116,3 +120,26 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Neden: pek çok okul henüz 2027-28 güz çağrısını resmen ilan etmedi.
   - Şu an: ilgili JSON'larda `status: "tahmin"`.
   - Nereden: yıl boyunca ilanlar çıktıkça güncellenir.
+
+## Tarih bekleyenler: Güney Kore, Japonya, ABD ve Hollanda bursları (14 Aralık 2026)
+
+- [ ] **GKS (Kore) 2027 lisansüstü çağrısı: tarih, kontenjan ve ücret tavanı**
+  - Neden: 2027 kılavuzu Şubat 2027'de beklenir. Tarih, Türkiye kontenjanı (2026'da 11 büyükelçilik + 7 üniversite) ve GNO alt sınırı (2,64/4) 2026 kılavuzundan. Ankara Büyükelçiliği'nin kendi 2026 duyurusu bulunamadı; 5 milyon KRW ücret tavanının dönemlik mi yıllık mı olduğu kılavuzda yazmıyor.
+  - Şu an: `gks.json` → 12–25 Şubat 2027 (`tahmin`), `tuitionNote`.
+  - Nereden: `studyinkorea.go.kr` → GKS duyuruları; Kore Cumhuriyeti Ankara Büyükelçiliği.
+- [ ] **MEXT (Japonya) 2028 çağrısı, Özyeğin'in 100'lük not karşılığı ve üniversite tavsiyesi yolu**
+  - Neden: 2028 duyurusu Nisan 2027'de beklenir. 75/100 şartına karşı 2,75/4 YÖK tablosunda 70,83 eder; Özyeğin'in resmi karşılığı bulunamadı. Büyükelçiliğin "Başvuru Dosyası Hazırlama Rehberi" PDF'i `curl`'e 403 verdi, okunmadı. Üniversite tavsiyesiyle başvuru yolu araştırılmadı.
+  - Şu an: `mext.json` → 27 Nisan – 19 Mayıs 2027 (`tahmin`), GNO 2,93/4.
+  - Nereden: `tr.emb-japan.go.jp` burs sayfası (tarayıcıyla); Özyeğin Öğrenci İşleri; üniversitelerin kendi MEXT sayfaları.
+- [ ] **Fulbright Türkiye 2028–29 yüksek lisans çağrısı**
+  - Neden: çağrı yayımlanmadı. `fulbright.org.tr` 14 Aralık 2026'da 404 verdi; şartlar web.archive.org'daki 2 Aralık 2026 kopyasından okundu.
+  - Şu an: `fulbright-tr.json` → 10 Nisan 2027 (`tahmin`).
+  - Nereden: `fulbright.org.tr` yeniden açılınca.
+- [ ] **NL Scholarship (Hollanda): not çevrimi, VU Computer Science ve kesin ücretler**
+  - Neden: TU/e ve Twente'nin 7,5/10 şartına karşı 4'lük sistemde kaç istediği yazmıyor (Maastricht 3/4 diyor); VU ile UvA'nın ortak Computer Science programının VU bursuna girip girmediği yazmıyor. TU/e, Groningen, VU ve Radboud'un AB dışı bilgisayar yüksek lisansı ücretleri ayrıca okunmadı; uygulamalı bilim okulları taranmadı.
+  - Şu an: `nl-scholarship.json` → `programs[]`, `notes`.
+  - Nereden: okulların burs ve kabul ofisleri; `studyinnl.org`.
+- [ ] **Kore, Japonya ve Hollanda öğrenci vizesinde geçim kanıtı**
+  - Neden: burs sahibinin ayrıca banka hesabı gösterip göstermeyeceği Kore ve Japonya için bakılmadı; Hollanda IND'nin 2027 tutarı yayımlanmadı.
+  - Şu an: `gks.json`, `mext.json`, `nl-scholarship.json` → `blockedAccountNote`.
+  - Nereden: Kore ve Japonya'nın Ankara temsilcilikleri; `ind.nl` gelir şartı sayfası (Ocak 2027).

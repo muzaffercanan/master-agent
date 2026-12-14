@@ -1,0 +1,145 @@
+{
+  "id": "nl-scholarship",
+  "name": "NL Scholarship (eski adı Holland Scholarship)",
+  "provider": "Hollanda Eğitim, Kültür ve Bilim Bakanlığı ile katılan üniversiteler",
+  "category": "other",
+  "hostCountries": ["nl"],
+  "hostNote": "2027–28'de katılan araştırma üniversiteleri: Eindhoven, Groningen, Maastricht, Radboud, Twente, Utrecht, VU Amsterdam, Wageningen ve iki ilahiyat üniversitesi. Delft, Amsterdam Üniversitesi (UvA), Leiden ve Tilburg listede yok.",
+  "summary": "AB dışından gelen öğrenciye Hollanda'da yüksek lisansın ilk yılında bir kez verilen 5.000 € destek. Okul ücretini karşılamaz: bilgisayar yüksek lisansı AB dışı öğrenciye Twente'de yılda 22.320 €, Utrecht'te 26.100 €. Başvuru merkezi değil, her üniversiteye ayrı yapılır; 2027–28 başvuruları açık ve son günler 1 Ocak ile 1 Mayıs arasında değişiyor.",
+  "level": "small",
+  "tuition": "not-covered",
+  "tuitionNote": "2027–28 AB dışı yıllık ücret örnekleri: Twente Computer Science 22.320 €, Utrecht Computing Science ve Artificial Intelligence 26.100 €. Ücreti düşüren ayrı burslar var: Radboud Scholarship ücreti 2.771 €'ya indirir, VU Fellowship ücretin tamamını siler.",
+  "stipend": { "amount": 5000, "currency": "EUR", "per": "once" },
+  "stipendNote": "Yalnızca ilk yıl, bir kez. Utrecht 5.000, 10.000 veya 15.000 € verebiliyor; TU Eindhoven bunu kendi bursunun içinde yılda 7.500 € olarak iki yıl ödüyor.",
+  "extras": [],
+  "blockedAccount": "no",
+  "blockedAccountNote": "Hollanda öğrenci oturumu için IND 2026'da ayda 1.130,77 € geçim kanıtı istiyor; 5.000 € bunu ve okul ücretini karşılamaz. TU Eindhoven burs alanların da ayrıca mali yeterlilik göstermesi gerektiğini yazıyor.",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "Katılan üniversitelerin hepsinde bilgisayar programı bursa dahil değil; aşağıdaki tabloda bilgisayar ve yapay zekâ programı olanlar var.",
+  "requirements": {
+    "note": "AB/AEA dışı vatandaşlık, Hollanda'da daha önce diploma almamış olmak ve katılan bir üniversitede tam zamanlı programa başvurmak. Not şartını her üniversite kendisi koyar."
+  },
+  "calls": [],
+  "howToApply": [
+    "Önce üniversitenin yüksek lisans programına başvur; çoğu okul burs için en az şartlı kabul istiyor.",
+    "Bursu üniversitenin kendi sayfasındaki yoldan iste (kimi başvuru formunda kutucuk, kimi ayrı form).",
+    "Motivasyon metnini burs için ayrı yaz; Utrecht ayrıca masrafın kalanını nasıl ödeyeceğini gösteren mali plan istiyor."
+  ],
+  "notes": [
+    "Aile desteği ve birikim olmadan bu bursla Hollanda mümkün değil: yalnızca okul ücreti bursun dört-beş katı.",
+    "Maastricht katılıyor (UM NL-High Potential: okul ücreti + ayda 1.550 €, 18 tam burs) ama 2027–28 listesinde bilgisayar veya veri bilimi programı yok; program dosyasının son günü de 10 Aralık 2026'ydı.",
+    "Wageningen de katılıyor: GNO en az %80, burs başvurusu 1 Mayıs 2027'den önce. Tarım, gıda ve çevre odaklı olduğu için tabloya eklenmedi.",
+    "Meslek yüksekokulu türü (applied sciences) okullar da listede; onların tarihlerine bakılmadı."
+  ],
+  "programs": [
+    {
+      "id": "tu-eindhoven",
+      "name": "TU/e Scholarship for Excellence: Shaping the Future of Microchip Innovation",
+      "short": "TU Eindhoven",
+      "fields": ["core", "ai", "data", "sec"],
+      "countries": ["nl"],
+      "partners": "Eindhoven. Computer Science and Engineering, Data Science and Artificial Intelligence, Artificial Intelligence and Engineering Systems, Embedded Systems ve mühendislik programları.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "deadline": "2027-01-01", "status": "kesin", "note": "Eksiksiz yüksek lisans başvurusu 1 Ocak 2027 23:59'a (Hollanda saati) kadar verilmeli; burs isteği aynı formda. Sonuç Mart 2027 sonunda." }
+      ],
+      "stipend": { "amount": 7500, "currency": "EUR", "per": "year" },
+      "requirements": "GNO en az 7,5/10. İki yıl, yılda 7.500 €; ikinci yıl için ilk yılda 45 ECTS. AB dışına yaklaşık 15 burs var, başvuranların yaklaşık %2'si alıyor. NL Scholarship'e ayrıca başvurulmuyor, bu bursun içinde.",
+      "admission": { "gpa": { "min": 3.0, "scale": 4, "note": "Okul 7,5/10 yazıyor. 3,00 orantıyla bulundu (Maastricht aynı eşiği '4 üzerinden 3' diye açıklıyor); TU/e'nin kendi çevirisi farklı olabilir." } },
+      "note": "GNO 7,5/10 istiyor; başvuru ücreti 100 €.",
+      "link": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation"
+    },
+    {
+      "id": "radboud",
+      "name": "NL Scholarship + Radboud Scholarship Programme",
+      "short": "Radboud",
+      "fields": ["core", "ai", "data", "sec"],
+      "countries": ["nl"],
+      "partners": "Nijmegen. İngilizce yüksek lisansların hepsi (ortak programlar hariç); Computing Science'ın bağlı olduğu Fen Fakültesi'ne 10 burs.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "deadline": "2027-01-31", "status": "kesin", "note": "OSIRIS başvurusu 31 Ocak 2027 23:59'a kadar; belgeler ve başvuru ücreti 14 Şubat 2027'ye kadar tamamlanmalı. Sonuç Nisan ortası." }
+      ],
+      "requirements": "Sayısal not eşiği yayımlanmamış; akademik başarı, önceki üniversitenin sıralaması ve motivasyon puanlanıyor. İki referans ve CV gerekir. 2027–28'de toplam 32 burs.",
+      "note": "Tabloda ücrete en çok dokunan seçenek: Radboud Scholarship öğrenim ücretini 2.771 €'ya indiriyor, vize ve sağlık sigortasını da ödüyor; NL Scholarship'in 5.000 €'su buna eklenebiliyor. Yaşam gideri sende.",
+      "link": "https://www.ru.nl/en/education/scholarships/nl-scholarship-for-prospective-students"
+    },
+    {
+      "id": "groningen",
+      "name": "NL Scholarship, University of Groningen",
+      "short": "Groningen",
+      "fields": ["core", "ai"],
+      "countries": ["nl"],
+      "partners": "Groningen. Listede Computing Science ve Artificial Intelligence var.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "deadline": "2027-02-01", "status": "kesin", "note": "23:59 (Hollanda saati). Forma kabul mektubu (şartlı olabilir) eklemek zorunlu, bu yüzden programa çok önce başvurmalısın. Sonuç 15 Mart'a kadar." }
+      ],
+      "requirements": "Sayısal not eşiği yayımlanmamış ('excellent academic performance'). Motivasyon mektubu, transkript ve kabul mektubu.",
+      "link": "https://www.rug.nl/education/master/international-students/financial-matters/holland-scholarship/"
+    },
+    {
+      "id": "utrecht",
+      "name": "NL Scholarship, Utrecht University",
+      "short": "Utrecht",
+      "fields": ["core", "ai"],
+      "countries": ["nl"],
+      "partners": "Utrecht. Computing Science ve Artificial Intelligence sayfaları NL Scholarship'i sayıyor; bütün programlar katılmıyor.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "deadline": "2027-02-01", "status": "kesin", "note": "Sayfa '1 Şubat 23:59'dan önce' diyor. 27 Ocak'tan sonra verilen başvuruda eksik belge tamamlanamıyor. Sonuç Nisan ortası." }
+      ],
+      "selfFundedFee": { "amount": 26100, "currency": "EUR", "per": "year" },
+      "requirements": "5.000, 10.000 veya 15.000 €. Sayısal not eşiği yayımlanmamış. Motivasyon ve programın tamamını nasıl ödeyeceğini gösteren mali plan değerlendiriliyor.",
+      "link": "https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/nl-scholarship"
+    },
+    {
+      "id": "vu-amsterdam",
+      "name": "VU Fellowship Programme + NL Scholarship",
+      "short": "VU Amsterdam",
+      "fields": ["ai"],
+      "countries": ["nl"],
+      "partners": "Amsterdam. Artificial Intelligence dahil İngilizce tam zamanlı programlar. Computer Science, UvA ile ortak diploma olduğu için kapsamda olup olmadığını okula sor.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "open": "2026-11-01", "deadline": "2027-02-01", "status": "kesin", "note": "23:59 (Hollanda saati). Burs formundan önce programa en az şartlı kabul almış olmak gerekiyor; okulun program başvurusu için önerdiği tarih 1 Aralık 2026'ydı. Sonuç Mart ortası." }
+      ],
+      "requirements": "Lisans ortalaması Hollanda notuyla en az 8 (okul 'nadir verilen, çok yüksek not' diyor; çeviriyi kendileri yapıyor). Fellowship okul ücretini siler, yaşam gideri vermez. Yılda 20–25 NL Scholarship var ve yalnızca fellowship kazananlara veriliyor.",
+      "link": "https://vu.nl/en/education/more-about/incoming-master-scholarships"
+    },
+    {
+      "id": "twente",
+      "name": "NL Scholarship, University of Twente",
+      "short": "Twente",
+      "fields": ["core", "is", "robo", "comp"],
+      "countries": ["nl"],
+      "partners": "Enschede. Computer Science, Business Information Technology, Interaction Technology, Embedded Systems, Robotics, Applied Mathematics.",
+      "scholarships": "yes",
+      "calls": [
+        { "cycle": "2027-28", "open": "2026-10-15", "deadline": "2027-04-01", "status": "kesin", "note": "16:00'da kapanıyor (Hollanda saati). Önce programdan en az şartlı kabul gerekiyor; değerlendirme 8 haftayı bulabiliyor. Sonuç Mayıs başı." }
+      ],
+      "selfFundedFee": { "amount": 22320, "currency": "EUR", "per": "year" },
+      "requirements": "Ortalama en az 7,5/10; sayfa bunu 'sınıfının en iyi %5–10'u' diye açıklıyor. Türkiye uygun ülkeler listesinde.",
+      "admission": { "gpa": { "min": 3.0, "scale": 4, "note": "Okul 7,5/10 yazıyor. 3,00 orantıyla bulundu (Maastricht aynı eşiği '4 üzerinden 3' diye açıklıyor); Twente'nin kendi çevirisi farklı olabilir." } },
+      "link": "https://www.utwente.nl/en/education/scholarship-finder/nl-scholarship-university-of-twente/"
+    }
+  ],
+  "links": [
+    { "label": "Study in NL: NL Scholarship ve katılan okullar", "url": "https://www.studyinnl.org/finances/nl-scholarship" },
+    { "label": "Radboud Scholarship Programme", "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme" }
+  ],
+  "sources": [
+    { "label": "Study in NL: 2027–28 tutar, şartlar ve katılan üniversiteler", "url": "https://www.studyinnl.org/finances/nl-scholarship" },
+    { "label": "TU/e: Scholarship for Excellence 2027–28", "url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants/tue-scholarship-for-excellence-shaping-the-future-of-microchip-innovation" },
+    { "label": "Radboud: NL Scholarship 2027–28", "url": "https://www.ru.nl/en/education/scholarships/nl-scholarship-for-prospective-students" },
+    { "label": "Radboud: Radboud Scholarship Programme 2027–28", "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme" },
+    { "label": "Groningen: NL Scholarship'e dahil programlar", "url": "https://www.rug.nl/education/master/international-students/financial-matters/holland-scholarship/programmes-applicable-for-holland-scholarship" },
+    { "label": "Utrecht: Computing Science ücretleri ve bursları", "url": "https://www.uu.nl/en/masters/computing-science/tuition-fees-and-financial-support" },
+    { "label": "VU Amsterdam: VUFP ve NL Scholarship", "url": "https://vu.nl/en/education/more-about/incoming-master-scholarships" },
+    { "label": "Twente: Computer Science AB dışı ücret", "url": "https://www.utwente.nl/en/education/master/programmes/computer-science/tuition-fees/" },
+    { "label": "Maastricht: UM NL-High Potential bursu", "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high" },
+    { "label": "IND: 2026 öğrenci geçim tutarı", "url": "https://ind.nl/en/required-amounts-income-requirements" }
+  ],
+  "verifiedAt": "2026-12-14"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "fulbright-tr",
+  "name": "Fulbright Yüksek Lisans Bursu (Türkiye)",
+  "provider": "Türkiye Fulbright Eğitim Komisyonu",
+  "category": "other",
+  "hostCountries": ["us"],
+  "summary": "ABD'de en fazla iki akademik yıl yüksek lisans için yılda 60.000 dolara kadar burs: okul ücreti, yaşam gideri, kitap, yerleşme ve uçak bileti bu tutarın içinde, sağlık sigortası ayrıca ödenir. Lisans ortalaması en az 3,00/4 olmalı. Başvuru, programın başlamasından yaklaşık bir buçuk yıl önce yapılır.",
+  "level": "full",
+  "tuition": "partial",
+  "tuitionNote": "Yıllık 60.000 $ tavanı okul ücretini ve yaşam giderini birlikte kapsar; aşan kısmı sen ödersin.",
+  "stipendNote": "Aylık yaşam gideri gidilen şehre göre bir çizelgeden belirlenir. Tavanın içinde 1.000 $ kitap, 350 $ yerleşme ve 2.000 $ gidiş-dönüş uçak bileti var.",
+  "extras": ["Sağlık sigortası (tavana ek olarak)", "Gidiş-dönüş seyahat desteği", "Üniversite başvurularında destek (IIE aracılığıyla)"],
+  "blockedAccount": "na",
+  "blockedAccountNote": "Bloke hesap Almanya'ya özgü bir şart. J-1 vize evrakını Komisyon gönderir; masraf yıllık tavanı aşarsa farkı senin karşılaman gerekir.",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "Klinik alanlar dışında her alan; bölüm kontenjanı yok.",
+  "requirements": {
+    "gpa": { "min": 3.0, "scale": 4, "note": "Mezuniyet ortalaması 4 üzerinden en az 3,00 veya 100 üzerinden en az 76,66. Transkriptte iki ölçek de varsa 4'lük esas alınır." },
+    "english": { "ielts": 6, "toefl": 75, "pte": 60, "note": "ODTÜ İYS 75 veya Boğaziçi BÜYES C de geçer, ama yalnızca burs başvurusunda; aday gösterilirsen TOEFL veya IELTS gerekir. Belge son başvuru gününde geçerli olmalı (2 yıl)." },
+    "gre": { "policy": "optional", "note": "Başvuruda istenmez; aday gösterilirsen alanına göre girmen gerekebilir." },
+    "documents": ["Çevrim içi başvuru formu ve kompozisyonlar", "3 İngilizce referans mektubu", "Diploma ve transkript (e-Devlet barkodlu olur)", "İngilizce CV", "İngilizce sınav belgesi"],
+    "workExperience": "Yalnızca MBA, finans, pazarlama, lojistik ve mühendislik yönetimi gibi işletme alanlarında en az 1 yıl tam zamanlı iş.",
+    "interview": "Mülakatlar Haziran'dan itibaren.",
+    "note": "T.C. vatandaşı olmak; ABD vatandaşı veya Green Card sahibi olmamak; başvuru ve seçim sırasında ABD'de yaşamamak. Üst yaş sınırı yok, ABD'den kabul almış olmak gerekmez."
+  },
+  "obligation": "Zorunlu hizmet yok. J-1 vizesi kuralı gereği mezuniyetten sonra Türkiye'ye dönüp iki yıl kalman gerekir.",
+  "calls": [
+    { "cycle": "2028-29", "deadline": "2027-04-10", "status": "tahmin", "note": "2027–28 çağrısının son günü 10 Nisan 2026'ydı (23:59), bir yıl kaydırıldı. 2028–29 duyurusu henüz yok; bu çağrı güz 2028'de başlayanlar için." }
+  ],
+  "howToApply": [
+    "Komisyonun sitesindeki çevrim içi formda 'Master's' derecesini ve doğru akademik yılı seç.",
+    "Üç referans mektubu dahil bütün belgeler son günden önce sistemde olmalı; eksik dosya değerlendirilmez.",
+    "Seçilirsen ABD üniversitelerine IIE üzerinden ve kendin başvurursun; hangi okula gideceğin ertesi yıl Nisan'dan itibaren belli olur."
+  ],
+  "notes": [
+    "2,75 GNO ile başvurulamaz; alt sınır 3,00. Komisyonun doktora bursu daha da yüksek not istiyor: 3,50/4.",
+    "Güz 2027 için geç: o dönemin çağrısı 10 Nisan 2026'da kapandı.",
+    "Komisyonun sitesi 14 Aralık 2026'da hata (404) veriyordu; şartlar sayfanın 2 Aralık 2026 tarihli arşiv kopyasından okundu."
+  ],
+  "links": [
+    { "label": "Fulbright Türkiye: Yüksek Lisans Bursu", "url": "https://www.fulbright.org.tr/burs/3/Y%C3%BCksek-Lisans-Bursu" },
+    { "label": "Aynı sayfanın 2 Aralık 2026 arşiv kopyası", "url": "https://web.archive.org/web/20261202145407/https://www.fulbright.org.tr/burs/3/Y%C3%BCksek-Lisans-Bursu" }
+  ],
+  "sources": [
+    { "label": "Fulbright Türkiye: Yüksek Lisans Bursu sayfası, 2 Aralık 2026 arşiv kopyası (tutar, not, dil, takvim, J-1)", "url": "https://web.archive.org/web/20261202145407/https://www.fulbright.org.tr/burs/3/Y%C3%BCksek-Lisans-Bursu" },
+    { "label": "Fulbright Türkiye 2027–28 bilgi sunumu (Çankaya Üniversitesi kopyası, PDF)", "url": "https://mtb.cankaya.edu.tr/wp-content/uploads/sites/4/2026/03/Master-PhD-Sunum-2027-2028.pdf" }
+  ],
+  "verifiedAt": "2026-12-14"
+}

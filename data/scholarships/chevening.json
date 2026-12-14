@@ -19,9 +19,10 @@
   },
   "obligation": "Burs bitince en az iki yıl Türkiye'ye dönüş.",
   "calls": [
-    { "cycle": "2027-28", "status": "kesin", "note": "2027–28 başvuruları Ağustos 2026'da açıldı, Ekim 2026'da kapandı. Bir sonraki tur Ağustos 2027'de beklenir." }
+    { "cycle": "2027-28", "open": "2026-08-04", "deadline": "2026-10-06", "status": "kesin", "note": "Türkiye için 6 Ekim 2026, 11:00 UTC'de kapandı. Seçilenlerin koşulsuz kabulü 8 Temmuz 2027'ye kadar vermesi gerekiyor." },
+    { "cycle": "2028-29", "open": "2027-08-04", "deadline": "2027-10-06", "status": "tahmin", "note": "2026 takvimi bir yıl kaydırıldı; tarih ilan edilmedi." }
   ],
-  "howToApply": ["Chevening sitesinden başvur; Chevening değerlendirmesinden sonra uygun adaylar TEV başvurusuna yönlendirilir."],
+  "howToApply": ["Türkiye'den adaylara dört öncelikli alan öneriliyor: büyüme ve refah, iklim, güvenlik ve istikrar, kapsayıcı toplumlar. Programını ve motivasyonunu buna bağla.", "Chevening sitesinden başvur; Chevening değerlendirmesinden sonra uygun adaylar TEV başvurusuna yönlendirilir."],
   "notes": [
     "Temmuz 2026'da mezun olan biri iki yıl iş deneyimi ve iki yıllık mezuniyet şartı nedeniyle en erken Ağustos–Ekim 2028 turuna (2029–30 öğretim yılı) başvurabilir.",
     "TEV sayfasına göre Chevening–TEV ortak bursunda her yıl 3 yeni bursiyer seçilir; GNO ≥ 3,00/4 (76,5/100) ve TOEFL iBT 4 (eski 79) / IELTS Academic 6,5 / TOEIC 800 / PTE Academic 58 istenir."
@@ -32,11 +33,12 @@
     { "label": "Chevening-TEV Türkiye duyurusu", "url": "https://www.tev.org.tr/burs/tr/37/chevening-tev-birlesik-krallik-yuksek-lisans-bursu" }
   ],
   "sources": [
+    { "label": "Birleşik Krallık Ankara Büyükelçiliği: 2027/2028 Türkiye başvuruları (4 Ağustos 2026; tarih, iş deneyimi, kimler başvuramaz)", "url": "https://www.gov.uk/government/news/applications-for-20272028-chevening-turkiye-awards-are-now-open.tr" },
     { "label": "Chevening eligibility criteria", "url": "https://www.chevening.org/resource-hub/guidance/eligibility/" },
     { "label": "Chevening application timeline", "url": "https://www.chevening.org/scholarships/application-timeline/" },
     { "label": "TEV: Chevening-TEV Birleşik Krallık Yüksek Lisans Bursu", "url": "https://www.tev.org.tr/burs/tr/37/chevening-tev-birlesik-krallik-yuksek-lisans-bursu" },
     { "label": "GOV.UK: Student visa – Money you need", "url": "https://www.gov.uk/student-visa/money" },
     { "label": "GOV.UK: Financial evidence guidance (31 Dec 2025)", "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants" }
   ],
-  "verifiedAt": "2026-11-13"
+  "verifiedAt": "2026-12-14"
 }

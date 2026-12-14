@@ -1,0 +1,59 @@
+{
+  "id": "gks",
+  "name": "GKS: Kore Hükümeti Lisansüstü Bursu (Global Korea Scholarship)",
+  "provider": "Güney Kore Eğitim Bakanlığı, NIIED; Türkiye'de Kore Cumhuriyeti Ankara Büyükelçiliği",
+  "category": "other",
+  "hostCountries": ["kr"],
+  "hostNote": "2026'da 76 üniversite: A grubu 35 (KAIST, POSTECH, Seul Ulusal, Yonsei, Korea University, UNIST, GIST, DGIST…), B grubu 41 (Pusan, Kyungpook, Chonnam, Chungnam ulusal üniversiteleri, KOREATECH…).",
+  "summary": "Güney Kore'de yüksek lisans için uçak bileti, okul ücreti, Korece kursu ve aylık harçlık veren tam burs. Toplam 3 yıl sürer: 1 yıl Korece hazırlık, 2 yıl program. Türkiye'ye 2026'da büyükelçilik yolundan 11, üniversite yolundan 7 kontenjan ayrıldı. Not şartı 4 üzerinden en az 2,64.",
+  "level": "full",
+  "tuition": "covered",
+  "tuitionNote": "Okul ücretinin 5 milyon KRW'ye kadar olan kısmını burs öder, kayıt (admission) ücretini üniversite üstlenir. Kılavuz bu tavanın dönemlik mi yıllık mı olduğunu yazmıyor.",
+  "stipend": { "amount": 1380000, "currency": "KRW", "per": "month" },
+  "stipendNote": "Yüksek lisans yıllarında yılda 16.560.000 KRW (ayda 1.380.000). Korece hazırlık yılında yılda 14.400.000 KRW (ayda 1.200.000). Tutar bütçeye göre değişebilir.",
+  "extras": ["Gidiş uçak bileti (ekonomi)", "Korece kursu: yılda 5,2 milyon KRW", "Kayıt ücreti (üniversite öder)"],
+  "blockedAccount": "na",
+  "blockedAccountNote": "Bloke hesap Almanya'ya özgü bir şart. Kore öğrenci vizesi için NIIED davet mektubu verir. Ülke içi yol ve seyahat sigortası masrafı sende.",
+  "turkish": "yes",
+  "cs": "yes",
+  "csNote": "Anlaşmalı üniversitelerin bütün alanları açık (gece, kısa süreli ve çevrim içi programlar hariç). Fen ve mühendislik bölümüne başvurana %5 ek puan verilir.",
+  "ageMax": 39,
+  "requirements": {
+    "gpa": { "min": 2.64, "scale": 4, "note": "Şartlardan biri yeter: 100 üzerinden en az 80, sınıfın ilk %20'si ya da en az 2,64/4,0 (2,80/4,3; 2,91/4,5; 3,23/5,0). Kılavuzun kendi tablosu 2,72–2,80/4,0'ı 81 puan sayıyor." },
+    "english": { "note": "Alt sınır yok; sınav sonucu isteğe bağlı ama puan getirir: TOEFL iBT 72+ veya IELTS 6,0+ dil puanının %70'i, TOEFL 95+ veya IELTS 7,0+ %80'i." },
+    "otherLanguage": "Başvuruda Korece şart değil. Yüksek lisansa geçmek için hazırlık yılının sonunda TOPIK 3 gerekir; bazı bölümler TOPIK 4 ister. TOPIK 3 ve üstü başvuruda %10 ek puan getirir, TOPIK 5–6 olan hazırlık yılını atlar.",
+    "documents": [
+      "Kişisel beyan ve çalışma planı (formlar sistemde doldurulur)",
+      "1 referans mektubu",
+      "Diploma ve transkript (apostilli veya konsolosluk onaylı)",
+      "Kendinin ve ebeveynlerinin vatandaşlık ve aile bağı belgesi (apostilli veya konsolosluk onaylı)"
+    ],
+    "note": "Lisans diploması; 2026'da 1 Eylül 1986'dan sonra doğmuş olmak. Sen veya ebeveynlerin Kore vatandaşı olmamalı, Kore'de lise ya da üniversite okumamış olmalısın.",
+    "interview": "Büyükelçilik veya üniversite aşamasında sözlü mülakat olabilir."
+  },
+  "obligation": "Zorunlu hizmet yok. Kayıttan sonraki ilk 3 ayda bursu bırakan aldığı paranın tamamını geri öder. Kesin sonuçtan sonra hakkından vazgeçen 3 yıl yeniden başvuramaz.",
+  "calls": [
+    { "cycle": "2027-28", "name": "Büyükelçilik yolu", "open": "2027-02-12", "deadline": "2027-02-25", "status": "tahmin", "note": "2026 takviminin kaydırılmış hâli: 12 Şubat 11:00 – 25 Şubat 2026 18:00 (Kore saati; Türkiye'de 12:00). 2027 kılavuzu henüz yok; Şubat başında Study in Korea → GKS Notice sayfasında çıkması beklenir." },
+    { "cycle": "2027-28", "name": "Üniversite yolu", "status": "tahmin", "note": "Her üniversite kendi son gününü belirler; 2026'da Şubat–Nisan arasıydı. Büyükelçilik yolunda ilk turu geçemeyen buraya yeniden başvurabilir." }
+  ],
+  "howToApply": [
+    "Diploma, transkript ve aile belgelerinin apostilini Ocak ayında yaptır; başvuru penceresi yalnızca iki hafta.",
+    "Büyükelçilik yolu: studyinkorea.go.kr üzerinden çevrim içi başvur. En çok 3 üniversite seç; en az biri B grubundan olmalı.",
+    "Üniversite yolu: tek üniversite ve tek bölüm seç, dosyayı okula posta ile ya da elden ver.",
+    "Aynı yıl iki yola birden başvurulmaz; yalnızca büyükelçilik ilk turunda elenen üniversite yoluna geçebilir.",
+    "2026 takvimi: ilk tur sonucu 17 Mart, NIIED sonucu Mayıs başı, üniversite sonucu Haziran başı, kesin sonuç Haziran sonu."
+  ],
+  "notes": [
+    "Not şartını 2,75 ile karşılayan az sayıdaki tam burstan biri. Yine de sıralama rekabetçi: 2026'da dünyada 2.000, Türkiye'ye 18 kontenjan vardı.",
+    "Türkiye'nin üniversite yolu kontenjanı 2 genel + 5 R-GKS. R-GKS yalnızca B grubu üniversitelerde geçerli; bu üniversitelerin fen ve mühendislik bölümlerine başvuranlar değerlendirmede tercih ediliyor.",
+    "Yalnızca A grubunun en rekabetçi okullarını seçme: kılavuz, ikinci turu geçip üç üniversiteden de ret alan adaylar olduğunu yazıyor (2024'te 86 kişi)."
+  ],
+  "links": [
+    { "label": "Study in Korea: GKS bursları ve duyurular", "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab4" },
+    { "label": "2026 GKS lisansüstü kılavuzu (İngilizce, PDF)", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf" }
+  ],
+  "sources": [
+    { "label": "NIIED: 2026 GKS lisansüstü başvuru kılavuzu (İtalya Dışişleri'nin yayımladığı kopya, PDF): kontenjan, not, yaş, takvim, burs kalemleri", "url": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf" }
+  ],
+  "verifiedAt": "2026-12-14"
+}

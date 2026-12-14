@@ -63,11 +63,11 @@
     {
       "name": "İtalyan Hükümeti (MAECI) bursu",
       "provider": "İtalya Dışişleri ve Uluslararası İşbirliği Bakanlığı",
-      "coverage": "Laurea magistrale için 9 ayda 10.800 €. Harcı burs değil, bazı üniversiteler kendi kararıyla siler. 2026/27 son günü 26 Mart 2026'ydı; 2027/28 çağrısı yayımlanmadı. Türkiye'nin uygun ülkeler listesinde olduğu resmi listeden doğrulanamadı.",
+      "coverage": "Laurea magistrale için 9 ayda 10.800 €. Harcı burs değil, bazı üniversiteler kendi kararıyla siler. 2026/27 son günü 26 Mart 2026'ydı ve Türkiye resmi uygun ülkeler listesindeydi; 2027/28 çağrısı ve listesi yayımlanmadı.",
       "amount": { "amount": 10800, "currency": "EUR", "per": "year" },
       "audience": "non-eu",
       "link": "https://studyinitaly.esteri.it/",
-      "status": "tahmin",
+      "status": "kesin",
       "ref": "maeci"
     }
   ],
