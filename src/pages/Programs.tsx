@@ -6,7 +6,7 @@ import { LANG_LABEL, LEVEL_LABEL, TERM_LABEL } from "../lib/text";
 import { countries, data, liveKeys, views } from "../state/data";
 import { EM_COUNTRY, programHref, schoolHref } from "../lib/programs";
 import { MAX_COMPARE, useStore } from "../state/store";
-import { countBy, FilterGroup, loadPresets, savePresetsToStorage, type FilterPreset } from "../components/Explorer";
+import { countBy, FilterGroup, loadPresets, savePresetsToStorage, useNarrow, type FilterPreset } from "../components/Explorer";
 import { costText, emFundingNote, pastSummary, ProgramRow, reqSummary } from "../components/ProgramRow";
 import { EligBadge, Flag, StarButton, TermTags, WorldRank } from "../components/bits";
 import { isProfileEmpty } from "../lib/eligibility";
@@ -44,6 +44,7 @@ export function ProgramsPage() {
       return "table";
     }
   });
+  const narrow = useNarrow();
   const [openPop, setOpenPop] = useState<PopKey>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [savingView, setSavingView] = useState(false);
@@ -227,10 +228,10 @@ export function ProgramsPage() {
           </span>
         </div>
         <div className="head-acts">
-          <div className="seg seg-desktop" role="group" aria-label="Liste görünümü">
+          {!narrow && <div className="seg" role="group" aria-label="Liste görünümü">
             <button type="button" aria-pressed={viewMode === "table"} onClick={() => pickView("table")}>Tablo</button>
             <button type="button" aria-pressed={viewMode === "cards"} onClick={() => pickView("cards")}>Kart</button>
-          </div>
+          </div>}
           <label className="sr-only" htmlFor="sort">Sırala</label>
           <select id="sort" value={f.sort} onChange={e => set({ sort: e.target.value as Filters["sort"] })} aria-label="Sırala">
             <option value="deadline">Sırala: Son başvuru</option>
@@ -390,96 +391,91 @@ export function ProgramsPage() {
         )}
       </div>
 
-      {viewMode === "table" ? (
-        <>
-          <div className="ptbl-wrap ptbl-hide-mobile">
-            <table className="ptbl">
-              <thead>
-                <tr>
-                  <th>Program &amp; Okul</th>
-                  <th>Dönem</th>
-                  <th>Son Başvuru</th>
-                  <th>Şartlar</th>
-                  <th>Maliyet</th>
-                  <th>Uygunluk</th>
-                  <th aria-label="İşlemler" />
-                </tr>
-              </thead>
-              <tbody>
-                {results.map(d => {
-                  const { view: v, next, check } = d;
-                  const sl = shortlist.includes(v.key);
-                  const inCmp = compare.includes(v.key);
-                  const reqBits = reqSummary(v, profile);
-                  const cd = next ? countdown(next.kind === "open" ? next.date : next.round.open, next.kind === "deadline" ? next.date : undefined, T) : null;
-                  const pastInfo = pastSummary(d, T);
-                  const costSub = v.funded ? emFundingNote(d) : d.cost.hasRegionalFee ? "bölgesel dahil" : v.scholarships.length > 0 ? `${v.scholarships.length} burs` : null;
-                  return (
-                    <tr key={v.key} className={sl ? "sl" : undefined}>
-                      <td>
-                        <div className="pcell">
-                          <Link className="pname" to={programHref(v)}>{v.program.name}</Link>
-                          <span className="psub">
-                            <Flag c={v.country} /> <Link to={schoolHref(v)}>{v.uni.short}</Link>
-                            <WorldRank r={v.uni.rankings.theWorld} /> · {v.uni.city}
-                            {v.program.languages.length > 0 && ` · ${v.program.languages.map(l => LANG_LABEL[l]).join(", ")}`}
-                          </span>
-                        </div>
-                      </td>
-                      <td><TermTags intakes={v.intakes} labels={v.country.terms} /></td>
-                      <td className="dcell" title={pastInfo && (!next || f.missed) ? pastInfo.title : undefined}>
-                        {next ? (
-                          <>
-                            <span className="num">{fmtShort(next.date)}</span>
-                            {next.kind === "open" && <span className="muted small"> açılış</span>}
-                            {next.intake.status === "tahmin" && <span className="muted small"> <i>(tahmin)</i></span>}
-                            {cd && <span className={`dcell-sub${cd.soon && !cd.past ? " soon" : ""}`}>{cd.text}</span>}
-                            {f.missed && pastInfo && (
-                              <span className="dcell-sub past">kaçan: {fmtShort(pastInfo.date)} · {pastInfo.term}{pastInfo.extra > 0 ? ` (+${pastInfo.extra})` : ""}</span>
-                            )}
-                          </>
-                        ) : pastInfo ? (
-                          <>
-                            <span className="num">{fmtShort(pastInfo.date)}</span>
-                            <span className="muted small"> · {pastInfo.term}</span>
-                            {pastInfo.status === "tahmin" && <span className="muted small"> <i>(tahmin)</i></span>}
-                            <span className="dcell-sub past">{pastInfo.daysAgo} gün önce geçti{pastInfo.extra > 0 ? ` (+${pastInfo.extra})` : ""}</span>
-                          </>
-                        ) : (
-                          <span className="muted">—</span>
-                        )}
-                      </td>
-                      <td className="rcell" title={reqBits.length > 3 ? reqBits.join(" · ") : undefined}>
-                        {reqBits.length ? reqBits.slice(0, 3).join(" · ") : <span className="muted">—</span>}
-                      </td>
-                      <td>
-                        <span className="mcell">{costText(d)}</span>
-                        {costSub && <span className="mcell-sub">{costSub}</span>}
-                      </td>
-                      <td><EligBadge s={check.overall} short unchecked={check.unchecked} /></td>
-                      <td className="acell">
-                        <div className="acell-in">
-                          <StarButton on={sl} onClick={() => toggleShortlist(v.key)} />
-                          <button type="button" className={`btn sm${inCmp ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!inCmp && compare.length >= MAX_COMPARE} title={!inCmp && compare.length >= MAX_COMPARE ? `En fazla ${MAX_COMPARE} program` : inCmp ? "Karşılaştırmadan çıkar" : "Karşılaştırmaya ekle"}>
-                            {inCmp ? "Seçili" : "Kıyasla"}
-                          </button>
-                          {tracker[v.key] ? (
-                            <Link className="btn sm on" to="/takip" title={`Takipte: ${tracker[v.key].status}`}>Takipte</Link>
-                          ) : (
-                            <button type="button" className="btn sm" onClick={() => setTrack(v.key, { status: "araştırılıyor" })}>Takip</button>
+      {viewMode === "table" && !narrow ? (
+        <div className="ptbl-wrap">
+          <table className="ptbl">
+            <thead>
+              <tr>
+                <th>Program &amp; Okul</th>
+                <th>Dönem</th>
+                <th>Son Başvuru</th>
+                <th>Şartlar</th>
+                <th>Maliyet</th>
+                <th>Uygunluk</th>
+                <th aria-label="İşlemler" />
+              </tr>
+            </thead>
+            <tbody>
+              {results.map(d => {
+                const { view: v, next, check } = d;
+                const sl = shortlist.includes(v.key);
+                const inCmp = compare.includes(v.key);
+                const reqBits = reqSummary(v, profile);
+                const cd = next ? countdown(next.kind === "open" ? next.date : next.round.open, next.kind === "deadline" ? next.date : undefined, T) : null;
+                const pastInfo = pastSummary(d, T);
+                const costSub = v.funded ? emFundingNote(d) : d.cost.hasRegionalFee ? "bölgesel dahil" : v.scholarships.length > 0 ? `${v.scholarships.length} burs` : null;
+                return (
+                  <tr key={v.key} className={sl ? "sl" : undefined}>
+                    <td>
+                      <div className="pcell">
+                        <Link className="pname" to={programHref(v)}>{v.program.name}</Link>
+                        <span className="psub">
+                          <Flag c={v.country} /> <Link to={schoolHref(v)}>{v.uni.short}</Link>
+                          <WorldRank r={v.uni.rankings.theWorld} /> · {v.uni.city}
+                          {v.program.languages.length > 0 && ` · ${v.program.languages.map(l => LANG_LABEL[l]).join(", ")}`}
+                        </span>
+                      </div>
+                    </td>
+                    <td><TermTags intakes={v.intakes} labels={v.country.terms} /></td>
+                    <td className="dcell" title={pastInfo && (!next || f.missed) ? pastInfo.title : undefined}>
+                      {next ? (
+                        <>
+                          <span className="num">{fmtShort(next.date)}</span>
+                          {next.kind === "open" && <span className="muted small"> açılış</span>}
+                          {next.intake.status === "tahmin" && <span className="muted small"> <i>(tahmin)</i></span>}
+                          {cd && <span className={`dcell-sub${cd.soon && !cd.past ? " soon" : ""}`}>{cd.text}</span>}
+                          {f.missed && pastInfo && (
+                            <span className="dcell-sub past">kaçan: {fmtShort(pastInfo.date)} · {pastInfo.term}{pastInfo.extra > 0 ? ` (+${pastInfo.extra})` : ""}</span>
                           )}
-                        </div>
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-          <div className="plist ptbl-cards-mobile">
-            {results.map(d => <ProgramRow key={d.view.key} d={d} showMissed={f.missed !== ""} />)}
-          </div>
-        </>
+                        </>
+                      ) : pastInfo ? (
+                        <>
+                          <span className="num">{fmtShort(pastInfo.date)}</span>
+                          <span className="muted small"> · {pastInfo.term}</span>
+                          {pastInfo.status === "tahmin" && <span className="muted small"> <i>(tahmin)</i></span>}
+                          <span className="dcell-sub past">{pastInfo.daysAgo} gün önce geçti{pastInfo.extra > 0 ? ` (+${pastInfo.extra})` : ""}</span>
+                        </>
+                      ) : (
+                        <span className="muted">—</span>
+                      )}
+                    </td>
+                    <td className="rcell" title={reqBits.length > 3 ? reqBits.join(" · ") : undefined}>
+                      {reqBits.length ? reqBits.slice(0, 3).join(" · ") : <span className="muted">—</span>}
+                    </td>
+                    <td>
+                      <span className="mcell">{costText(d)}</span>
+                      {costSub && <span className="mcell-sub">{costSub}</span>}
+                    </td>
+                    <td><EligBadge s={check.overall} short unchecked={check.unchecked} /></td>
+                    <td className="acell">
+                      <div className="acell-in">
+                        <StarButton on={sl} onClick={() => toggleShortlist(v.key)} />
+                        <button type="button" className={`btn sm${inCmp ? " on" : ""}`} onClick={() => toggleCompare(v.key)} disabled={!inCmp && compare.length >= MAX_COMPARE} title={!inCmp && compare.length >= MAX_COMPARE ? `En fazla ${MAX_COMPARE} program` : inCmp ? "Karşılaştırmadan çıkar" : "Karşılaştırmaya ekle"}>
+                          {inCmp ? "Seçili" : "Kıyasla"}
+                        </button>
+                        {tracker[v.key] ? (
+                          <Link className="btn sm on" to="/takip" title={`Takipte: ${tracker[v.key].status}`}>Takipte</Link>
+                        ) : (
+                          <button type="button" className="btn sm" onClick={() => setTrack(v.key, { status: "araştırılıyor" })}>Takip</button>
+                        )}
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
       ) : (
         <div className="plist">
           {results.map(d => <ProgramRow key={d.view.key} d={d} showMissed={f.missed !== ""} />)}

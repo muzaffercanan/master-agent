@@ -1,4 +1,4 @@
-import { useId, useState, type ReactNode } from "react";
+import { useId, useState, useSyncExternalStore, type ReactNode } from "react";
 
 export interface FilterPreset {
   id: string;
@@ -24,6 +24,17 @@ export function savePresetsToStorage(key: string, next: FilterPreset[]): void {
   } catch {
     /* ignore */
   }
+}
+
+const NARROW = window.matchMedia("(max-width:760px)");
+const onNarrowChange = (cb: () => void) => {
+  NARROW.addEventListener("change", cb);
+  return () => NARROW.removeEventListener("change", cb);
+};
+
+/** Phone width: the list pages always show cards there. Pick the view with this, don't render both and hide one in CSS. */
+export function useNarrow(): boolean {
+  return useSyncExternalStore(onNarrowChange, () => NARROW.matches);
 }
 
 export function countBy<T>(list: T[], pick: (item: T) => string[]): Map<string, number> {

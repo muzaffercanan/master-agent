@@ -327,12 +327,6 @@ textarea{width:100%;min-height:76px;resize:vertical;line-height:1.5}
 .ptbl .prof-focus{min-width:140px;max-width:205px;color:var(--ink-2);font-size:.8rem;line-height:1.4}
 .ptbl .prof-work{min-width:200px;max-width:340px;color:var(--ink-2);font-size:.81rem;line-height:1.42}
 .ptbl .prof-work b{color:var(--ink);font-weight:500}
-.ptbl-hide-mobile{display:block}
-.ptbl-cards-mobile{display:none}
-@media (max-width:760px){
-  .ptbl-hide-mobile,.seg-desktop{display:none}
-  .ptbl-cards-mobile{display:grid}
-}
 
 /* ---------- program & professor card rows ---------- */
 .plist{display:grid;gap:8px}

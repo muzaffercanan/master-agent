@@ -6,7 +6,7 @@ import { PROF_TOPIC_LABEL } from "../lib/text";
 import type { ProfessorTopic } from "../schema";
 import { countries, data, professorViews, viewByKey } from "../state/data";
 import { useStore } from "../state/store";
-import { countBy, FilterGroup, loadPresets, savePresetsToStorage, type FilterPreset } from "../components/Explorer";
+import { countBy, FilterGroup, loadPresets, savePresetsToStorage, useNarrow, type FilterPreset } from "../components/Explorer";
 import { ProfCopyBtn, ProfessorRow } from "../components/ProfessorRow";
 import { Flag, StatusPill, WorldRank } from "../components/bits";
 
@@ -40,6 +40,7 @@ export function ProfessorsPage() {
       return "table";
     }
   });
+  const narrow = useNarrow();
   const [openPop, setOpenPop] = useState<PopKey>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [savingView, setSavingView] = useState(false);
@@ -177,10 +178,10 @@ export function ProfessorsPage() {
           </span>
         </div>
         <div className="head-acts">
-          <div className="seg seg-desktop" role="group" aria-label="Liste görünümü">
+          {!narrow && <div className="seg" role="group" aria-label="Liste görünümü">
             <button type="button" aria-pressed={viewMode === "table"} onClick={() => pickView("table")}>Tablo</button>
             <button type="button" aria-pressed={viewMode === "cards"} onClick={() => pickView("cards")}>Kart</button>
-          </div>
+          </div>}
           <label className="sr-only" htmlFor="prof-sort">Sırala</label>
           <select id="prof-sort" value={f.sort} onChange={e => set({ sort: e.target.value as ProfFilters["sort"] })} aria-label="Sırala">
             <option value="rank">Sırala: THE sırası</option>
@@ -325,60 +326,55 @@ export function ProfessorsPage() {
         )}
       </div>
 
-      {viewMode === "table" ? (
-        <>
-          <div className="ptbl-wrap ptbl-hide-mobile">
-            <table className="ptbl">
-              <thead>
-                <tr>
-                  <th>Hoca &amp; Kurum</th>
-                  <th>Odak</th>
-                  <th>Güncel Çalışma &amp; Kanca</th>
-                  <th style={{ textAlign: "right" }}>İletişim</th>
-                </tr>
-              </thead>
-              <tbody>
-                {results.map(v => {
-                  const { prof: p, uni, country, linkedPrograms } = v;
-                  return (
-                    <tr key={v.key}>
-                      <td>
-                        <div className="pcell">
-                          <span style={{ display: "inline-flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
-                            <Link className="pname" to={`/hoca/${v.key}`}>{p.title} {p.name}</Link>
-                            {p.status === "tahmin" && <StatusPill k="tahmin" />}
-                          </span>
-                          <span className="psub">
-                            <Flag c={country} /> <Link to={`/okul/${uni.id}`}>{uni.short}</Link>
-                            <WorldRank r={uni.rankings.theWorld} /> · {uni.city}
-                            {p.lab ? ` · ${p.lab}` : ` · ${p.department}`}
-                          </span>
-                        </div>
-                      </td>
-                      <td className="prof-focus">
-                        <div>{p.topics.map(t => PROF_TOPIC_LABEL[t] ?? t).join(" · ")}</div>
-                        {linkedPrograms.length > 0 && <span className="hint">{linkedPrograms.length} ilgili program</span>}
-                      </td>
-                      <td className="prof-work">
-                        <div><b>Güncel:</b> {p.recentWork[0]}</div>
-                        <div className="muted">{p.mailHook}</div>
-                      </td>
-                      <td className="acell">
-                        <div className="acell-in">
-                          {p.email ? <ProfCopyBtn email={p.email} compact /> : <span className="hint">E-posta yok</span>}
-                          <Link className="btn sm" to={`/hoca/${v.key}`}>Detay</Link>
-                        </div>
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-          <div className="plist ptbl-cards-mobile">
-            {results.map(v => <ProfessorRow key={v.key} v={v} />)}
-          </div>
-        </>
+      {viewMode === "table" && !narrow ? (
+        <div className="ptbl-wrap">
+          <table className="ptbl">
+            <thead>
+              <tr>
+                <th>Hoca &amp; Kurum</th>
+                <th>Odak</th>
+                <th>Güncel Çalışma &amp; Kanca</th>
+                <th style={{ textAlign: "right" }}>İletişim</th>
+              </tr>
+            </thead>
+            <tbody>
+              {results.map(v => {
+                const { prof: p, uni, country, linkedPrograms } = v;
+                return (
+                  <tr key={v.key}>
+                    <td>
+                      <div className="pcell">
+                        <span style={{ display: "inline-flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
+                          <Link className="pname" to={`/hoca/${v.key}`}>{p.title} {p.name}</Link>
+                          {p.status === "tahmin" && <StatusPill k="tahmin" />}
+                        </span>
+                        <span className="psub">
+                          <Flag c={country} /> <Link to={`/okul/${uni.id}`}>{uni.short}</Link>
+                          <WorldRank r={uni.rankings.theWorld} /> · {uni.city}
+                          {p.lab ? ` · ${p.lab}` : ` · ${p.department}`}
+                        </span>
+                      </div>
+                    </td>
+                    <td className="prof-focus">
+                      <div>{p.topics.map(t => PROF_TOPIC_LABEL[t] ?? t).join(" · ")}</div>
+                      {linkedPrograms.length > 0 && <span className="hint">{linkedPrograms.length} ilgili program</span>}
+                    </td>
+                    <td className="prof-work">
+                      <div><b>Güncel:</b> {p.recentWork[0]}</div>
+                      <div className="muted">{p.mailHook}</div>
+                    </td>
+                    <td className="acell">
+                      <div className="acell-in">
+                        {p.email ? <ProfCopyBtn email={p.email} compact /> : <span className="hint">E-posta yok</span>}
+                        <Link className="btn sm" to={`/hoca/${v.key}`}>Detay</Link>
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
       ) : (
         <div className="plist">
           {results.map(v => <ProfessorRow key={v.key} v={v} />)}
