@@ -52,6 +52,11 @@
   - Neden: MBZUAI yayımlamıyor; ücret sayfası ve SSS yalnızca ücretli Master in Applied AI'nin ücretini veriyor (kredi 5.000 AED, toplam 170.000 AED). 7 Aralık 2026'da yeniden arandı; üçüncü taraf sitelerdeki rakamlar (90.000 AED, yılda 45.000 USD) MAAI'ye ait ve birbirini tutmuyor.
   - Şu an: `mbzuai.json` → `costs.tuition` `varies`; arayüzde "Değişken / burslu".
   - Nereden: MBZUAI admissions ekibine e-posta.
+- [ ] **MBZUAI MSc Human-Computer Interaction: tarama sınavı zorunlu mu, konuları ne** (15 Aralık 2026)
+  - Ne: HCI program sayfası, profili güçlü adayın tarama sınavından çekilebileceğini yazıyor ve konuları istatistik, Python, uygulamalı YZ olarak veriyor. Diğer bütün MSc sayfaları (AI, CS, Statistics, Robotics, Computational Biology) sınavı zorunlu diyor.
+  - Neden: HCI sayfasının bu bölümü Master in Applied AI'nin kalıbına benziyor; aynı sayfa programı bir yerde "MSc in Artificial Intelligence with a concentration in HCI" diye anıyor. Sayfa hatası olabilir; başka resmi kaynak yok.
+  - Şu an: `mbzuai.json` → `human-computer-interaction` → `requirements.interview` sayfanın yazdığını veriyor; `unverified` alanında uyarı var.
+  - Nereden: student.recruitment@mbzuai.ac.ae; başvuru portalındaki tarama sınavı bilgi makalesi.
 - [ ] **Khalifa University MSc Computer Science: Güz 2027 başvuru tarihleri**
   - Ne: Yüksek lisans başvurusunun açılış ve kapanış tarihleri.
   - Neden: 7 Aralık 2026'da iki kez bakıldı: yalnızca doktora başvurusu açık (son gün 1 Şubat 2027); yüksek lisans adayları ilgi kaydı bırakabiliyor. Üçüncü taraf siteler Mart 2027 diyor; doğrulanmadı.
