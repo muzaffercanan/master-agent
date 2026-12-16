@@ -143,3 +143,11 @@ Henüz yayımlanmadığı, portalı açılmadığı veya yasası çıkmadığı 
   - Neden: burs sahibinin ayrıca banka hesabı gösterip göstermeyeceği Kore ve Japonya için bakılmadı; Hollanda IND'nin 2027 tutarı yayımlanmadı.
   - Şu an: `gks.json`, `mext.json`, `nl-scholarship.json` → `blockedAccountNote`.
   - Nereden: Kore ve Japonya'nın Ankara temsilcilikleri; `ind.nl` gelir şartı sayfası (Ocak 2027).
+
+## Studyportals Scholarship (17 Aralık 2026)
+
+- [ ] **Studyportals Scholarship: burs sayısı, şartlı kabul ve başvurunun açılış tarihi**
+  - Ne: Kaç burs verileceği ("sayı her yıl değişir"), şartlı (conditional) kabul mektubunun yetip yetmediği, 2027 turunun ne zaman açıldığı ve sonuç sonrası belge teslim son günü.
+  - Neden: Burs sayfası ve şartlar bunları yazmıyor; yalnızca 1 Haziran 2027 son gün ve 1 Ağustos 2027 sonuç tarihi var. Sayfa Studyportals'ın kendisinin, yani bursun sahibi; ayrı bir resmi kaynak yok.
+  - Şu an: `studyportals.json` → `calls[0]` (`kesin`), `notes`, `howToApply`.
+  - Nereden: Mastersportal'da hesap açıp başvuru adımlarına girince ya da Studyportals'a e-postayla sorarak.
