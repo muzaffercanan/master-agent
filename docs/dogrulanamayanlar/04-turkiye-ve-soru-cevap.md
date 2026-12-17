@@ -523,3 +523,22 @@ Pilotun ayrıntılı raporu `profil/abd-pilot/rapor.md`'de (git dışı). Aşağ
   - Neden: Yalnızca eski bir öğrencinin blog yazısı (üçüncü taraf).
   - Şu an: Soru-Cevap `deai-3000-basvuru-25-burs`, `özet` etiketiyle.
   - Nereden: BDMA/DEAI konsorsiyumu.
+
+## Parça 10: KIT, Darmstadt ve Aachen'ın karar zamanı (`karlsruhe-darmstadt-aachen`, 14 Aralık 2026)
+
+- [ ] **KIT yüksek lisans başvurularının karar süresi**
+  - Neden: KIT'in başvuru, kayıt ve SSS sayfalarında, 2025-AB-060 ve 2026-AB-046 yönetmeliklerinde süre yazmıyor. Üçüncü taraf: Y-Axis "3–5 hafta" (sayfa okundu), "4–8 hafta" (yalnızca arama özeti).
+  - Şu an: Soru-Cevap `karlsruhe-darmstadt-aachen` → tablo, KIT satırları.
+  - Nereden: KIT International Students Office veya admissions@informatik.kit.edu.
+- [ ] **KIT'te yeri kabul etme süresi (gün)**
+  - Neden: 2025-AB-060 § 6 Abs. 4 yalnızca "kabul mektubunda süre konur" diyor.
+  - Şu an: Soru-Cevap `karlsruhe-darmstadt-aachen` → "Bahar kabulünü bekletebilir misin?".
+  - Nereden: kabul mektubu; International Students Office.
+- [ ] **RWTH'de cevabın kesin zamanı**
+  - Neden: Data Science ve SSE sayfaları yalnızca "genelde Mayıs'tan önce değil" diyor.
+  - Şu an: Soru-Cevap `karlsruhe-darmstadt-aachen` → tablo.
+  - Nereden: RWTH International Office.
+- [ ] **Almanya'da bir üniversiteden ötekine geçince oturum izninde ne gerektiği (Darmstadt/Karlsruhe → Aachen)**
+  - Neden: Bu soru için araştırılmadı.
+  - Şu an: Soru-Cevap `karlsruhe-darmstadt-aachen` → "Doğrulanamayanlar".
+  - Nereden: Darmstadt, Karlsruhe ve StädteRegion Aachen yabancılar daireleri; AufenthG § 16b.

@@ -205,8 +205,19 @@ Web aramasıyla veya halka açık resmi belgelerden tek başına çözülemeyen;
   - Nereden: Saarbrücken Graduate School of CS ofisi ve Türkiye'deki Alman temsilciliği.
 - [ ] **YLSY bursiyerlerinde Almanya vizesi ("vermittelt" aracılık şartı)**
   - Neden: `auswaertiges-amt.de` Finansman SSS'si (08) menşe ülke kamu bursunu yalnızca DAAD veya başka bir Alman burs kuruluşu yerleştirmeye aracılık ettiyse (`vermittelt`) bloke hesap yerine sayıyor; MEB/YLSY ödenekleri `1.840 €/ay` eşiğin üstünde olsa da Türkiye temsilciliklerinin pratikte hangi ek belgeyi istediği resmi olarak yayımlanmıyor.
+  - 14 Aralık 2026'da yeniden bakıldı: temsilciliğin "Eğitim Amaçlı İkametler" sayfası yalnızca bloke hesap ve taahhütnameyi sayıyor, MEB'in Almanya rehberi ile bursiyer el kitabı da vizede geçim kanıtından söz etmiyor. Madde açık.
   - Şu an: `ylsy.json` → `blockedAccount: unknown`, `blockedAccountNote`.
   - Nereden: MEB YLSY / Almanya temsilciliği.
+- [ ] **YLSY 2026 bursiyerleri için kefalet tutarları ve dil kursu puanları** (14 Aralık 2026)
+  - Ne: 2026 çağrısında yerleşenlere uygulanacak kefalet tutarı ve kefil şartları, yurt dışı dil kursu için asgari puan.
+  - Neden: 2026 kılavuzu bunları duyuruya bırakıyor; belge teslim duyurusu 1 Nisan 2027'de yayımlanacak. Eldeki belgeler 2025 çağrısının (Haziran ve Eylül 2026).
+  - Şu an: `ylsy.json` → `notes`, hangi çağrıya ait olduğu yazılı.
+  - Nereden: yyegm.meb.gov.tr duyuruları, 1 Nisan 2027.
+- [ ] **YLSY 2026'da sözlüye çağrı alt puanları ve olası süre uzatımı** (14 Aralık 2026)
+  - Ne: 2026 gruplarında sözlüye çağrılan en düşük başvuru puanı; 22 Aralık son gününün uzatılıp uzatılmayacağı (geçen yıl uzatılmıştı).
+  - Neden: henüz yayımlanmadı; çağrılanlar 28 Aralık 2026'da açıklanacak.
+  - Şu an: `ylsy.json` → `notes` 2025 puanlarını yazıyor; `calls` 22 Aralık `kesin`.
+  - Nereden: yyegm.meb.gov.tr duyuruları.
 - [ ] **Erasmus Mundus sonrası iş arama: ortak derece (joint degree) ve tam metin teyidi (IT, NO, ES, LU, EL, SI)**
   - Neden: İtalya (`TUI mad. 39-bis.1` on Normattiva), Norveç (`udi.no`) ve İspanya (`RD 1155/2024 mad. 190.10`) ulusal metinleri derecenin o ülkede alınmış/tamamlanmış olmasını arıyor; Erasmus Mundus ortak diplomasının Questura/UDI/Extranjería pratiğinde nasıl sayıldığı resmi metinde açık değil. Ayrıca Lüksemburg (`Guichet.lu`), Yunanistan (`Yasa 5038/2023 mad. 119`) ve Slovenya (`ZTuj-2 mad. 44b`) için arama süresindeki çalışma izni kapsamı yalnızca resmi/mevzuat özetinden alındı, tam metin ayrıca teyit edilmedi.
   - Şu an: Soru-Cevap `erasmus-mundus-sonrasi-is`.
@@ -326,3 +337,24 @@ Adresler okulların kendi sayfalarındaki bağlantılardan alındı ve açılıp
   - Neden: resmi sayfalarında portala giden açık bir bağlantı bulunamadı (Goethe ve IFROS formu henüz açmamış, EMECS'in sayfası hâlâ 2024-25 alımını gösteriyor).
   - Şu an: `goethe.json`, `passau.json`, `erasmus-mundus.json` → `portalUrlKind: "info"`.
   - Nereden: başvuru dönemi açılınca aynı sayfalar.
+
+## KIT Computational and Data Science başvurusu (16 Aralık 2026)
+
+- [ ] **CS 401 + CS 402 takım projesi KIT'te "Bachelor's thesis" yerine sayılır mı**
+  - Neden: KIT'in CDS formu ve rehberi (sle.kit.edu, 16 Aralık 2026'da okundu) capstone projesini tezin alternatifi olarak anıyor, ama kararı kabul kurulu veriyor; proje takım işi ve 8 AKTS.
+  - Şu an: `data/universities/de/kit.json` → CDS `ects.note`; `profil/ders-uyumu.md` → KIT CDS.
+  - **16 Aralık 2026:** Kullanıcı CS 401/402'yi bitirme tezi sayıyor; KIT formunda asıl "Bachelor's Thesis" bölümüne yazıldı (`profil/basvuru/kit-cds/`), 51 sayfalık rapor ders tanımı PDF'ine eklendi. Kararı yine KIT verir.
+  - Nereden: KIT'in başvuru sonucu veya student@intl.kit.edu.
+- [ ] **SIS syllabusları KIT'te "module handbook" yerine geçer mi**
+  - Neden: Rehber, modül el kitabı yoksa "aynı ayrıntıyı veren başka resmi belge" istiyor; Özyeğin'in syllabuslarının bu sayılıp sayılmadığı yazmıyor.
+  - Şu an: `profil/syllabus/`.
+  - Nereden: student@intl.kit.edu veya Özyeğin Öğrenci İşleri'nden onaylı ders içerikleri.
+- [ ] **KIT 4 yıllık Türk lisansını 240 AKTS mi, 180'e ölçekli mi sayar**
+  - Neden: Rehber, bazı 4 yıllık yabancı lisansların 180 AKTS'ye ölçeklendiğini yazıyor (örnek Hindistan). Transkriptte kredi türü AKTS ve toplam 240; Türkiye için ayrıca yazılı bir kural bulunamadı. 180'e ölçeklenirse temel matematik 22 → 16,5 ve uygulamalı matematik 12 → 9 olur, şart karşılanmaz.
+  - Şu an: `profil/ders-uyumu.md` → KIT CDS (240 üzerinden sayıldı).
+  - Nereden: student@intl.kit.edu.
+- [ ] **KIT, Türkçe HZB belgeleri (lise mezuniyet belgesi, ÖSYM YKS sonuç ve yerleştirme) için yeminli tercüme istiyor mu**
+  - Neden: Başvuru portalının HZB adımı belge istiyor ama dil şartını o sayfada görmedim; KIT'in uluslararası başvuru sayfasına bu soru için bakılmadı.
+  - Şu an: `profil/basvuru/kit-cds/Canan_KIT_HZB_school_leaving_and_university_entrance.pdf` (üç belge de yalnızca Türkçe).
+  - Nereden: KIT başvuru portalının HZB adımındaki açıklama, sle.kit.edu uluslararası başvuru sayfası veya student@intl.kit.edu.
+  - **16 Aralık 2026 (kısmen çözüldü):** KIT International Students Office SSS'si (intl.kit.edu/istudies/7392.php): belge Almanca veya İngilizce değilse yeminli tercümanın çevirisi isteniyor, başvuruda çevirinin taraması yüklenir, aslı kayıtta gösterilir; noter onayı gerekmez. Yüksek lisans belge listesi (aynı SSS ve 9074.php) lise diplomasını saymıyor. Portalın HZB adımı ise lise belgesini yüksek lisansta yalnızca istatistik için istiyor ve yabancı diplomada ders-not dökümü ile final notunu, varsa giriş sınavını istiyor; çeviri şartını orada ayrıca yazmıyor. Açık kalan: KIT'in istatistik amaçlı HZB belgesinde çeviri eksikliğini eksik başvuru sayıp saymayacağı.

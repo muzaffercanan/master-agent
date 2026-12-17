@@ -205,7 +205,7 @@ export const QA_2026_11_04: QaEntry[] = [
               <tr><td><P k="hannover/computer-science">Hannover CS</P>, <P k="fau/data-science">FAU Data Science</P></td><td>{yes}</td><td className="num">30 Kasım</td><td>Bulunamadı. FAU'nun başka bir programı (ACES) ertelemeyi açıkça reddediyor.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="passau/computer-science">Passau CS</P>, <P k="freiburg/computer-science">Freiburg CS</P></td><td>{yes}</td><td className="num">15 Aralık</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="kit/computer-science">KIT CS</P>, <P k="kit/computational-and-data-science">KIT CDS</P></td><td>{yes}</td><td className="num">15 Ocak</td><td>Ertelenemiyor (KIT SSS): sonraki dönem için yeni başvuru gerekiyor.</td><td><Src k="resmi" /></td></tr>
-              <tr><td><P k="tu-darmstadt/computer-science">TU Darmstadt</P> (CS, AI&amp;ML, IT Security)</td><td>{yes}</td><td className="num">15 Ocak</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
+              <tr><td><P k="tu-darmstadt/computer-science">TU Darmstadt</P> (CS, AI&amp;ML, IT Security)</td><td>{yes}</td><td className="num">15 Ocak</td><td>Kabul yalnızca o dönem için geçerli, uzatılmıyor; yeniden başvururken eski kabul mektubunu eklemek işlemi hızlandırabilir. Vize gecikirse dönem başladıktan sonra gelinebiliyor (14 Aralık 2026'da okundu).</td><td><Src k="resmi" /></td></tr>
               <tr><td><P k="tu-berlin/computer-science">TU Berlin CS</P>, <P k="tu-berlin/information-systems-management">ISM</P></td><td>{yes}</td><td className="num">28 Şubat / 15 Ocak</td><td>Bulunamadı.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="wuerzburg/computer-science">Würzburg CS</P>, <P k="bonn/computer-science">Bonn CS</P>, <P k="bonn/cyber-security">Bonn Cyber Security</P></td><td>{maybe("Evet, ama dar")}</td><td className="num">31 Ekim / 1 Kasım</td><td>Bulunamadı. Son gün kış döneminin hemen başında; vizenin gecikeceği belli olursa hemen başvur.</td><td><Src k="yok" /></td></tr>
               <tr><td><P k="rwth/computer-science">RWTH CS</P>, <P k="rwth/data-science">RWTH Data Science</P></td><td>{maybe("Evet, ama erken")}</td><td className="num">1 Eylül</td><td>Bulunamadı. AB dışı yaz son günü kış başlamadan önce; vize belirsizse yedek olarak önceden başvur.</td><td><Src k="yok" /></td></tr>
@@ -245,7 +245,7 @@ export const QA_2026_11_04: QaEntry[] = [
       </>
     ),
     unverified: [
-      "Atlastaki Alman okullarının çoğu (Mannheim, Saarland, TU Berlin, TU Darmstadt, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe, Deggendorf) için yazılı bir erteleme veya geç geliş kuralı bulunamadı.",
+      "Atlastaki Alman okullarının çoğu (Mannheim, Saarland, TU Berlin, RWTH, Stuttgart, Passau, Freiburg, LMU, Hannover, Würzburg, Bonn, Heidelberg, Braunschweig, Tübingen, FU Berlin, Bochum, Goethe, Deggendorf) için yazılı bir erteleme veya geç geliş kuralı bulunamadı.",
       "digital.diplo.de finansman biçimlerinin birleştirilmesine izin verse de kısmi bloke hesap ile düşük boniteli bir taahhütnamenin (Verpflichtungserklärung) birlikte kabul edilip edilmeyeceği temsilcilik sayfasında açıkça yazmıyor.",
       "İlk dönemde izin (Urlaubssemester) alınıp alınamayacağına dair bir okul kuralı okunmadı.",
       "Vizesi gecikip bir sonraki döneme yeni kabul alan adayın mevcut vize başvurusunu yeni kabul mektubuyla güncelleyip güncelleyemeyeceği bilinmiyor.",
@@ -267,6 +267,7 @@ export const QA_2026_11_04: QaEntry[] = [
       { label: "Konsolosluk Hizmet Portalı – FAQ", url: "https://digital.diplo.de/faq" },
       { label: "FAU ACES – FAQ (erteleme mümkün değil)", url: "https://aces.study.fau.eu/prospective-students/faq" },
       { label: "Frankfurt UAS – Verspätete Einreise (geç geliş ve erteleme)", url: "https://www.frankfurt-university.de/internationale-zulassung/verspaetete-einreise" },
+      { label: "TU Darmstadt Informatik – Application & Admissions Guide (geç geliş ve erteleme)", url: "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/bewerbung_1/bewerbung_2.en.jsp" },
       { label: "KIT International – FAQ (kabul erteleme yok)", url: "https://www.intl.kit.edu/istudies/7392.php" },
       { label: "TU Wien – Master's programmes, other (inter)national bachelor's degree", url: "https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree" },
       { label: "JKU – Master Başvuru ve Kayıt Rehberi", url: "https://www.jku.at/en/degree-programs/prospective-students/register-to-enroll/masters-degree-programs/" },
