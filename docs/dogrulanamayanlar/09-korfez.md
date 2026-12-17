@@ -39,10 +39,15 @@
   - Neden: İki tablonun tutarları aynı (SAR ve USD), yalnızca kural farklı: CGIS burs sayfası 2. tez döneminden, uluslararası öğrenci sayfası 2. dönemden itibaren diyor. Tez kredilerinin kredi başına ücrete (500 SAR / 135 USD) girip girmediği yazmıyor.
   - Şu an: `kfupm.json` → `costs.tuition` `paid`, tutar boş; not "kaba toplam 34.000–41.000 SAR (tahmin)".
   - Nereden: d-cgs@kfupm.edu.sa'ya e-posta.
+- [ ] **KFUPM başvuru formundaki "Scholarship" seçeneklerinin anlamı** (12 Aralık 2026)
+  - Ne: Formda zorunlu alan; seçenekler Self Sponsored, Educational Sector Sponsored, Non Educational Sector Sponsored, Self Sponsored (International). KFUPM'ün tam bursu listede yok; kendi parasıyla seçeneğinin burs değerlendirmesini etkileyip etkilemediği bilinmiyor.
+  - Neden: CGIS burs ve kabul sayfaları ile uluslararası ücret sayfası bu seçenekleri tanımlamıyor, burs başvurusunun nasıl yapıldığını da yazmıyor.
+  - Şu an: uygulamada yazmıyor; kullanıcıya sohbette "Self Sponsored (International)" yorum olarak önerildi.
+  - Nereden: d-cgs@kfupm.edu.sa'ya e-posta.
 - [ ] **KFUPM tam burslu yüksek lisansın aylık maaşı ve hangi YL'lere verildiği**
   - Ne: Tam burslu YL öğrencisinin aylık maaşı (bir broşürde 2.500 SAR geçiyor) ve burs verilen yüksek lisansların listesi.
-  - Neden: İki resmi sayfa da "kategoriye göre maaş" diyor, tutar vermiyor; burslu MS listesi yok.
-  - Şu an: maaş veriye girilmedi; `kfupm.json` → `scholarships: []`, MS CS notunda iki ifade de var; `sa.json` → "KFUPM bursu".
+  - Neden: İki resmi sayfa da "kategoriye göre maaş" diyor, tutar vermiyor; adıyla yazılmış burslu MS listesi yok. Yeni kanıt (12 Aralık 2026): resmi CGIS broşürü (tarihsiz) YL 2.500, doktora 5.000 SAR yazıyor ve bursu doktorası olmayan YL'lerle sınırlıyor; broşürün listelerinde bunlar Applied Statistics, Architectural Engineering, Architecture, Environmental Science. Güncelliği ve bu dördünün bu yıl burslu olup olmadığı teyitsiz.
+  - Şu an: tutar ve liste yalnızca `kfupm.json` → `fundingSummary` içinde, broşüre atıfla; `scholarships: []`, MS CS notunda iki ifade de var; `sa.json` → "KFUPM bursu".
   - Nereden: d-cgs@kfupm.edu.sa'ya e-posta.
 
 ## Birleşik Arap Emirlikleri

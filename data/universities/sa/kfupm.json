@@ -61,7 +61,7 @@
   },
   "scholarships": [],
   "admissionsSummary": "İki tür yüksek lisans var. Tezli (thesis-based) YL ve doktora araştırma odaklı; burs doktoraya ve doktorası olmayan bazı YL'lere veriliyor, KFUPM lisans mezunlarına doğrudan doktorayı öneriyor (GNO 3,0). Proje tabanlı (cohort) YL'ler ücretli, iş piyasasına yönelik; GNO 2,5 yetiyor, başvuru işlem ücreti 100 SAR + KDV. Proje tabanlı listede Artificial Intelligence, Cybersecurity, Data Science & Analytics, High Performance and Cloud Computing, Internet of Things and Embedded Systems, Computer Networks, Quantum Computing ve Visual and Spatial Computing de var.",
-  "fundingSummary": "Tam burs (ücretsiz eğitim, kategoriye göre maaş, kampüste ücretsiz konut, uluslararası öğrenciye uçak bileti, sağlık ve diş bakımı, sübvansiyonlu yemek) bütün doktora programlarına ve doktorası olmayan bazı yüksek lisanslara veriliyor. Atlastaki üç programın hiçbiri bu kapsamda görünmüyor: Bilgisayar Bilimi'nin doktorası var, proje tabanlı programlar ücretli. Bu yüzden burs kaydı programlara eklenmedi. Lisanstan doğrudan doktora (5 yıl, ilk 4 yılı burslu) GNO 3,0 ister. Proje tabanlı YL'lerde yurt dışından başvurana %25, ilk döngüde ayrıca %25 indirim üst üste uygulanır.",
+  "fundingSummary": "Tam burs (ücretsiz eğitim, maaş: tarihsiz resmi broşürde YL 2.500 SAR, doktora 5.000 SAR; kampüste ücretsiz konut, uluslararası öğrenciye uçak bileti, sağlık ve diş bakımı, sübvansiyonlu yemek) bütün doktora programlarına ve doktorası olmayan bazı yüksek lisanslara veriliyor (broşürdeki listelere göre doktorası olmayan tezli YL'ler: Applied Statistics, Architectural Engineering, Architecture, Environmental Science). Tezli YL'de burslu aday için GNO alt sınırı 3,0, burssuz için 2,5. Atlastaki üç programın hiçbiri bu kapsamda görünmüyor: Bilgisayar Bilimi'nin doktorası var, proje tabanlı programlar ücretli. Bu yüzden burs kaydı programlara eklenmedi. Lisanstan doğrudan doktora (5 yıl, ilk 4 yılı burslu) GNO 3,0 ister. Proje tabanlı YL'lerde yurt dışından başvurana %25, ilk döngüde ayrıca %25 indirim üst üste uygulanır.",
   "people": [],
   "links": [
     {
@@ -93,6 +93,14 @@
     {
       "label": "KFUPM: uluslararası öğrenci ücret ve bursları",
       "url": "https://kfupm.edu.sa/study/international-students/fees-and-scholarships"
+    },
+    {
+      "label": "KFUPM: tezli YL ve doktora, burslu ve burssuz GNO sınırı",
+      "url": "https://www.kfupm.edu.sa/study/master-of-science-thesis-based-phd"
+    },
+    {
+      "label": "KFUPM CGIS broşürü: program listeleri, burs kapsamı ve maaş (tarihsiz)",
+      "url": "https://mediacenter.kfupm.edu.sa/documents/111/College_of_Graduate__Interdisciplinary_Studies.pdf"
     },
     {
       "label": "KFUPM: uluslararası öğrenci olarak başvuru",
