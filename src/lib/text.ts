@@ -35,7 +35,7 @@ export const COUNTRY_NAME: Record<string, string> = {
   tr: "Türkiye", de: "Almanya", it: "İtalya", at: "Avusturya", fr: "Fransa", es: "İspanya", pt: "Portekiz", nl: "Hollanda", be: "Belçika",
   fi: "Finlandiya", se: "İsveç", no: "Norveç", dk: "Danimarka", ee: "Estonya", si: "Slovenya", hr: "Hırvatistan", hu: "Macaristan",
   cz: "Çekya", gr: "Yunanistan", mk: "Kuzey Makedonya", ie: "İrlanda", pl: "Polonya", gb: "Birleşik Krallık", ch: "İsviçre",
-  il: "İsrail", jp: "Japonya", cn: "Çin", kr: "Güney Kore", us: "ABD", ca: "Kanada", ua: "Ukrayna", lu: "Lüksemburg",
+  il: "İsrail", jp: "Japonya", cn: "Çin", kr: "Güney Kore", us: "ABD", ca: "Kanada", ua: "Ukrayna", lu: "Lüksemburg", au: "Avustralya", sg: "Singapur",
   qa: "Katar", sa: "Suudi Arabistan", ae: "Birleşik Arap Emirlikleri",
 };
 export const countryName = (code: string) => COUNTRY_NAME[code] ?? code.toUpperCase();

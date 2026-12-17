@@ -125,6 +125,11 @@ export function parseDataset(raw: RawDataset): { dataset: Dataset; errors: strin
     for (const c of f.calls) checkCall(where, c, errors);
     checkCurrency(where, [f.stipend], fx, errors);
     checkAles(where, f.requirements?.ales?.min, errors);
+    const quotaCodes = new Set<string>();
+    for (const q of f.quotas?.rows ?? []) {
+      if (quotaCodes.has(q.code)) errors.push(`${where}: kontenjan kodu "${q.code}" tekrar ediyor`);
+      quotaCodes.add(q.code);
+    }
     const progIds = new Set<string>();
     for (const p of f.programs) {
       checkPortal(`scholarships/${f.id}.json → ${p.id}`, p.admission, errors);

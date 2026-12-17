@@ -1,6 +1,6 @@
 // Scholarship records: labels, the next application date, URL filters and eligibility, kept out
 // of the pages so the list, the detail page and the calendar agree.
-import type { FundedProgram, Funding, FundingCall, FundingCategory, Fx, Money } from "../schema";
+import type { FundedProgram, Funding, FundingCall, FundingCategory, Fx, Money, QuotaLevel, QuotaRow } from "../schema";
 import { checkRequirements, type CheckResult, type Profile } from "./eligibility";
 import { parseD } from "./dates";
 import { convert } from "./money";
@@ -58,6 +58,17 @@ export function nextCall(f: Funding, T: Date): NextCall | null {
   }
   return best;
 }
+
+export const QUOTA_LEVELS: QuotaLevel[] = ["msc", "msc-phd", "phd"];
+export const QUOTA_LEVEL_LABEL: Record<QuotaLevel, string> = { msc: "Yalnız yüksek lisans", "msc-phd": "Yüksek lisans + doktora", phd: "Yalnız doktora" };
+
+/** Quota lines matching a degree level and a study country ("" = any). */
+export function filterQuotas(rows: QuotaRow[], level: QuotaLevel | "", country: string): QuotaRow[] {
+  return rows.filter(r => (!level || r.level === level) && (!country || r.countries.includes(country)));
+}
+
+/** People the lines take together; one line can hold more than one place. */
+export const quotaSum = (rows: QuotaRow[]) => rows.reduce((s, r) => s + r.n, 0);
 
 /** Study countries of the scheme and of all its programs. */
 export function hostsOf(f: Funding): string[] {

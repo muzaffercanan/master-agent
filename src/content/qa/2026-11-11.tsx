@@ -372,7 +372,7 @@ export const QA_2026_11_11: QaEntry[] = [
               </tr>
               <tr>
                 <td><Link to="/burs/ylsy">YLSY</Link> (MEB)</td>
-                <td>GNO en az 2,50; ALES en az 75. ABD dahil birçok ülke; bilişim kontenjanlarının çoğu yüksek lisans + doktora.</td>
+                <td>GNO en az 2,50; ALES en az 75. ABD dahil birçok ülke; 2026'da bilişim kontenjanlarının çoğu yalnız doktora.</td>
                 <td>Okul ücreti ve aylık burs devletten. Mecburi hizmet okuduğun sürenin iki katı.</td>
                 <td><Src k="kayit" /></td>
               </tr>
@@ -380,7 +380,7 @@ export const QA_2026_11_11: QaEntry[] = [
           </table>
         </div>
         <ul>
-          <li>YLSY'nin 2026 çağrısı henüz çıkmadı; 2025 çağrısında başvurular 19–30 Aralık 2025'teydi.</li>
+          <li>YLSY'nin 2026 çağrısı açık (14 Aralık 2026'da güncellendi): son gün 22 Aralık 2026. Üniversite kontenjanlarının neredeyse hepsi bu yıl yalnız doktora.</li>
           <li>ALES'in yoksa: ÖSYM 2026 Yılı Sınav Takvimi'ne göre 2026-ALES/3 <b>29 Kasım 2026</b>'da (sonuçlar <b>17 Aralık 2026</b>); başvurusu 7–15 Ekim (geç başvuru 21 Ekim) 2026'da kapandı <Src k="resmi" />. Bir sonraki ALES 2027 takviminde.</li>
           <li>2213-A ve YLSY birlikte kullanılamıyor; YLSY'li öğrenci 2213-A'ya başvuramaz.</li>
         </ul>
@@ -503,7 +503,7 @@ export const QA_2026_11_11: QaEntry[] = [
 
         <h3>5. Devlet bursları: GNO'n yetiyor</h3>
         <ul>
-          <li><Link to="/burs/ylsy">YLSY</Link>: GNO 2,50 ve ALES 75. Yüksek lisans ve doktora; Almanya, İtalya, Avusturya ve ABD dahil. Mecburi hizmet okuduğun sürenin iki katı. 2026 çağrısı bekleniyor (2025'te başvurular 19–30 Aralık'taydı).</li>
+          <li><Link to="/burs/ylsy">YLSY</Link>: GNO 2,50 ve ALES 75. Yüksek lisans ve doktora; Almanya, İtalya, Avusturya ve ABD dahil. Mecburi hizmet okuduğun sürenin iki katı. 2026 çağrısı açık, son gün 22 Aralık 2026 (14 Aralık 2026'da güncellendi).</li>
           <li>TÜBİTAK 2213-A: yalnızca doktora, en fazla 2 yıl destek. Ayrıntılar <Link to="/soru-cevap?s=abd-dogrudan-doktora">ABD'de doğrudan doktora</Link> cevabında.</li>
           <li>İkisi için de ALES en az 75 lazım. ÖSYM 2026 takvimine göre 2026-ALES/3 29 Kasım'da (sonuçlar 17 Aralık 2026) ve başvurusu Ekim'de kapandı; puanın yoksa 2027'nin ilk ALES'ini hedefle.</li>
         </ul>
@@ -528,7 +528,7 @@ export const QA_2026_11_11: QaEntry[] = [
         <h3>Önümüzdeki aylar için sıralama</h3>
         <ul>
           <li><b>Hemen:</b> babanla taahhütname (Almanya) ve kefalet beyanı (Avusturya) için gelirinin yetip yetmediğini konuş. Bu, en çok kapı açan tek adım.</li>
-          <li><b>Aralık 2026 – Ocak 2027:</b> YLSY çağrısını izle; ISTA (8 Ocak), Stipendium Hungaricum (15 Ocak) ve Erasmus Mundus başvuruları.</li>
+          <li><b>Aralık 2026 – Ocak 2027:</b> YLSY (son gün 22 Aralık); ISTA (8 Ocak), Stipendium Hungaricum (15 Ocak) ve Erasmus Mundus başvuruları.</li>
           <li><b>2027 ilkbahar:</b> ALES; Türkiye'de tezli yüksek lisans ilanları; Almanya ve Avusturya yaz/kış başvuruları.</li>
           <li><b>2027 yaz:</b> İtalya DSU başvurusu.</li>
         </ul>

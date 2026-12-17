@@ -392,7 +392,7 @@ export const QA_2026_11_17: QaEntry[] = [
         <h3>Parasız gidilen burslar</h3>
         <ul>
           <li><Link to="/burs/erasmus-mundus">Erasmus Mundus</Link>: ücret ve geçim; bloke hesabın yerini tutuyor. Atlastaki programların ilk son günleri 4–5 Ocak 2027.</li>
-          <li><Link to="/burs/ylsy">YLSY</Link>: GNO 2,50 ve ALES 75; mecburi hizmet var. Çağrı Aralık'ta bekleniyor.</li>
+          <li><Link to="/burs/ylsy">YLSY</Link>: GNO 2,50 ve ALES 75; mecburi hizmet var. 2026 çağrısı açık, son gün 22 Aralık 2026 (14 Aralık 2026'da güncellendi).</li>
           <li><Link to="/burs/stipendium-hungaricum">Stipendium Hungaricum</Link> (Macaristan): son gün büyük ihtimalle 15 Ocak 2027.</li>
           <li><Link to="/burs/invest-your-talent">Invest Your Talent in Italy</Link> (Nisan–Mayıs 2027 bekleniyor) ve <Link to="/burs/maeci">MAECI</Link> (Mart 2027 bekleniyor): verilmiş burs İtalya vizesinde para kanıtı yerine geçiyor.</li>
           <li><Link to="/burs/dsu-italy">İtalya DSU</Link>: senin senaryonda avantajlı. Ailenin gelir ve varlığı düşükse burs en yüksek kademeden çıkar (Bologna'da şehir dışı öğrenciye 7.171,11 €, ISEE ≤ 16.666,67 €) <Src k="resmi" />. Ama sonuç vizeden sonra kesinleşiyor; vizede 10.179,85 €'yu yine göstermen gerekiyor. Trento'da AB dışı yeni gelenlere kapalı.</li>

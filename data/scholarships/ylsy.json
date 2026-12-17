@@ -3,14 +3,43 @@
   "name": "YLSY / 1416 Bursları (MEB resmî burslu yurt dışı lisansüstü)",
   "provider": "Millî Eğitim Bakanlığı, Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü",
   "category": "tr",
-  "hostCountries": ["de", "jp", "cn", "fr", "nl", "ch", "kr", "it", "se", "es", "ca", "be", "at", "us", "gb"],
-  "hostNote": "Her kontenjan için izin verilen ülkeler tabloda yazar. 2025 tablosunda en sık geçen ülke Almanya, ardından Japonya, Çin, Fransa ve Hollanda; İtalya ve Avusturya da var.",
-  "summary": "Devlet, üniversiteler ve kamu kurumları adına yurt dışında yüksek lisans ve doktora yaptırır: okul ücreti ve aylık burs devletten. Karşılığında yurt dışında okuduğun sürenin iki katı kadar o kurumda zorunlu hizmet yaparsın. 2025 tablosunda bilgisayar ve bilişim, büyük veri, büyük dil modelleri, kuantum hesaplama, yapay zekâ ve siber güvenlik kontenjanları var; çoğu 'yüksek lisans ve doktora' birlikte.",
+  "hostCountries": [
+    "jp",
+    "kr",
+    "de",
+    "cn",
+    "nl",
+    "ca",
+    "fr",
+    "us",
+    "gb",
+    "ch",
+    "it",
+    "es",
+    "ie",
+    "fi",
+    "at",
+    "ee",
+    "au",
+    "sg",
+    "dk",
+    "pt",
+    "no",
+    "se"
+  ],
+  "hostNote": "Her kontenjan için izin verilen ülkeler tabloda yazar, sonradan değişmez. Liste, 2026 tablosunda Bilgisayar Mühendisliği mezununa açık kontenjanların ülkeleridir. Yalnız yüksek lisans kontenjanlarında en sık Almanya geçiyor.",
+  "summary": "Devlet, üniversiteler ve kamu kurumları adına yurt dışında yüksek lisans ve doktora yaptırır: okul ücreti ve aylık burs devletten. Karşılığında yurt dışında okuduğun sürenin iki katı kadar o kurumda zorunlu hizmet yaparsın. 2026 çağrısı açık: son gün 22 Aralık 2026, toplam 509 kontenjan. Bilgisayar Mühendisliği mezunu 113'üne başvurabilir, ama 72'si yalnız doktora; yüksek lisans yaptıranlar 41 kişilik ve neredeyse hepsi kamu kurumu veya Milli Savunma Üniversitesi adına.",
   "level": "full",
   "tuition": "covered",
   "tuitionNote": "Okul ücretleri (Md. 15) ve aylık burs Bakanlık veya ilgili kurumca karşılanır; yurt içi hazırlık/dil öğreniminde lisansüstü aylık burs 8.000 TL (Md. 6/1). Yurt dışı aylık tutarlar 30 Eylül 2026 Resmî Gazete Tebliği'nde (1 Ekim 2026'dan geçerli).",
+  "stipend": {
+    "amount": 1840,
+    "currency": "EUR",
+    "per": "month"
+  },
   "stipendNote": "Ek-1 II Numaralı Cetvel (Lisansüstü, 1 Ekim 2026): Almanya 1.840 €/ay, Fransa 1.840 €/ay, Hollanda 1.790 €/ay, Avusturya 1.770 €/ay, İtalya 1.500 €/ay, Belçika 1.490 €/ay, Finlandiya 1.470 €/ay, İspanya 1.440 €/ay, Macaristan 1.320 €/ay, Polonya 1.170 €/ay, İngiltere 1.520 GBP/ay, ABD 2.240 USD/ay, İsviçre 3.130 CHF/ay, Danimarka 13.060 DKK/ay, İsveç 13.930 SEK/ay, Norveç 13.840 NOK/ay, Kanada 2.130 CAD/ay, Japonya 252.000 JPY/ay. Ayrıca Md. 7(7) uyarınca her ay aylık bursun +1/12'si kitap-kırtasiye ek ödeneği olarak verilir.",
   "extras": [
+    "Tutar ülkeye göre değişir; burada yazan Almanya'nınki",
     "Her ay +1/12 kitap ve kırtasiye ek ödeneği (Md. 7/7)",
     "Gidiş-dönüş ekonomi bileti (Md. 5)",
     "Zorunlu sağlık sigortası desteği (yılda azami 2 aylık burs kadar, Md. 10/1)",
@@ -22,33 +51,250 @@
   "blockedAccountNote": "Ödenek tutarları hedef ülkelerin geçim eşiklerini aşar (Almanya 1.840 € > 992 €, Avusturya 1.770 €, İtalya 1.500 €, İngiltere 1.520 £, Fransa 1.840 €, Macaristan 1.320 €, Danimarka 13.060 DKK); Birleşik Krallık'ta ulusal hükümet mali sponsorluğu banka hesabının yerine geçer. Almanya Dışişleri ise menşe ülke kamu bursunu DAAD veya bir Alman kurumu yerleştirmeye aracılık ettiyse geçim kanıtı sayıyor; YLSY bursiyerlerinde Almanya vizesi pratiğini Bakanlığa ve elçiliğe sor.",
   "turkish": "yes",
   "cs": "yes",
-  "csNote": "Kontenjanlar üniversitelerin ve kurumların ihtiyacına göre; her yıl tablo değişir.",
+  "csNote": "2026 tablosunda Bilgisayar Mühendisliği (alan kodu 3124) mezununa açık 106 satır, 113 kişilik kontenjan var: yapay zekâ, siber güvenlik, büyük veri ve bulut, veri bilimi, uzay ve savunma. Hepsi aşağıdaki tabloda. Tablo her yıl değişir.",
   "requirements": {
-    "gpa": { "min": 2.5, "scale": 4, "note": "4 üzerinden en az 2,50 (100 üzerinden 65)." },
-    "ales": { "min": 75, "note": "Tercih edilen alanın puan türünde (bilişim kontenjanları EA/SAY) en az 75." },
-    "note": "T.C. vatandaşı, dört yıllık lisans mezunu (yalnızca lisans diplomasıyla başvurulur). 2025 çağrısında YL için 1995 ve sonrası doğumlu olmak. Erkekler için askerlikle ilişik olmamak. Yerleştirme puanı = ALES %40 + sözlü sınav %40 + GNO %20; 70 ve üzeri başarılı."
+    "gpa": {
+      "min": 2.5,
+      "scale": 4,
+      "note": "4 üzerinden en az 2,50 veya 100 üzerinden en az 65."
+    },
+    "ales": {
+      "min": 75,
+      "note": "Puan türü bilişimde EA veya SAY; 2022–2026 sonuçları geçerli. 75 yalnızca başvuru eşiği; sözlüye çağrılmak için genelde daha yükseği gerekiyor (Dikkat bölümü)."
+    },
+    "note": "T.C. vatandaşı, dört yıllık lisans mezunu (başvuru yalnızca lisans diplomasıyla). Yüksek lisans kontenjanlarında 1996 ve sonrası, yalnız doktora kontenjanlarında 1993 ve sonrası doğumlu olmak. Erkekler için askerlikle ilişik olmamak (tecil edilebiliyorsa sorun yok). Kınamadan ağır disiplin cezası almamış olmak. Başvuruda yabancı dil puanı istenmiyor."
   },
-  "obligation": "Yurt dışında okunan sürenin iki katı (yurt içinde okunan sürenin bir katı) kadar, adına okunan üniversite veya kamu kurumunda zorunlu hizmet. Bitirmeyen veya hizmet etmeyen, yapılan ödemeleri geri öder.",
+  "ageMax": 30,
+  "obligation": "Yurt dışında okunan sürenin iki katı zorunlu hizmet. Bitirmeyen veya hizmet etmeyen, ödemeleri faiziyle geri öder.",
   "calls": [
-    { "cycle": "2027-28", "status": "tahmin", "note": "2025 çağrısı: başvuru 19–30 Aralık 2025, REBUS üzerinden. Sonraki çağrının tarihi yayımlanmadı; yyegm.meb.gov.tr'yi izle." }
+    {
+      "cycle": "2027-28",
+      "name": "2026 çağrısı",
+      "open": "2026-12-02",
+      "deadline": "2026-12-22",
+      "status": "kesin",
+      "note": "Ödeme 22 Aralık saat 16.00'da, başvuru 17.00'de kapanır. Ücret 800 TL. Geçen yıl süre son gün uzatılmıştı (30 Aralık'tan 9 Ocak'a); bu yıl uzatma duyurusu yok, güvenme."
+    },
+    {
+      "cycle": "2028-29",
+      "name": "2027 çağrısı",
+      "status": "tahmin",
+      "note": "Henüz ilan yok. Son iki çağrı 19 Aralık 2025 ve 2 Aralık 2026'da açıldı; bir sonraki büyük olasılıkla Aralık 2027'de."
+    }
   ],
   "howToApply": [
-    "Kılavuz ve kontenjan tablosu yyegm.meb.gov.tr'de yayımlanınca alanını ve kurumu seç.",
-    "REBUS (Resmî Burslu Öğrenci Sistemi) üzerinden başvur, ücreti öde.",
-    "Sözlü sınava gir; yerleştirilince yurt dışında kabul alma süresi başlar."
+    "rebus.meb.gov.tr'ye gir, kişisel bilgileri kaydet, ALES ve mezuniyet bilgilerinin ÖSYM ile YÖKSİS'ten doğru geldiğini kontrol et. Mezuniyet görünmüyorsa üniversiten YÖKSİS'e işletmeli.",
+    "800 TL başvuru ücretini odeme.meb.gov.tr'den veya Ziraat, Vakıfbank, Halkbank üzerinden öde.",
+    "Lisans alanına açık öğrenim gruplarından en fazla 30 tercih yap. Bu tercih kurum değil grup tercihidir; yalnızca tek bir gruptan sözlüye çağrılırsın.",
+    "28 Aralık 2026: sözlüye çağrılanlar açıklanır (kontenjanın en fazla 3 katı). 8 Ocak 2027: sınav giriş belgeleri.",
+    "25 Ocak – 5 Şubat 2027: sözlü sınav, Ankara Başkent Öğretmenevi. Sonuç 15 Şubat, itiraz 16–22 Şubat.",
+    "2–14 Mart 2027: yerleştirme puanı 70 ve üzeri olanlar kurum ve alan tercihi yapar. Yerleştirme 17 Mart, ek yerleştirme 23–30 Mart.",
+    "1 Nisan 2027: belge teslim duyurusu. Noterden yüklenme ve kefalet senedi, iki kefil, sağlık kurulu raporu, askerlik belgesi, adli sicil kaydı.",
+    "Bursiyer olunca üniversiteden kabulü kendin alırsın: 1 yıl süre var, zorunlu hâllerde 6 ay uzatılabilir. Dil puanın yetmiyorsa önce yurt içinde 12 aya kadar dil kursu."
   ],
   "notes": [
-    "Zorunlu hizmet ciddi bir taahhüt: örneğin 2 yıllık yüksek lisans için 4 yıl. Akademisyen olmak istiyorsan en avantajlı yol.",
-    "En küçük ve en büyük yerleştirme puanları her yıl yayımlanıyor; tercih yaparken bak."
+    "Sözlüye çağrı puanı = ALES × 0,4 + 100'lük lisans notu × 0,2. GNO 2,75, YÖK tablosunda 70,83 eder ve 14,17 puan getirir; ALES 75 ile toplam 44,17, ALES 90 ile 50,17 olur.",
+    "2025'te bilişim gruplarında sözlüye çağrılan en düşük puanlar: MSB siber güvenlik 49,39, MEB siber güvenlik 49,72, Sanayi Bakanlığı bulut bilişim 50,44, Milli Savunma Üniversitesi yapay zekâ ve büyük veri 50,57, MSB robotik ve makine öğrenmesi 52,91, MSB yapay zekâ 53,49. GNO 2,75 ile bunlar yaklaşık ALES 88, 89, 91, 91, 97 ve 98 demek. YÖK'ün üniversite gruplarında sınır daha düşüktü (bulut bilişim 46,55, doğal dil işleme 46,67, siber güvenlik ve yapay zekâ 48,19; ALES 81–85), ama bu gruplar 2026'da yalnız doktora. 2026'nın grupları farklı, sınır da değişir.",
+    "Yerleştirme puanı = ALES × 0,4 + sözlü × 0,4 + lisans notu × 0,2; en az 70 gerekir.",
+    "2025'te 5.664 kişi başvurdu: 2.219'u sözlüye çağrıldı, 1.509'u girdi, 855'i 70'i geçti, 575'i yerleşti, 506'sı bursiyer oldu. O yıl 811 kontenjan vardı; 2026'da 509'a indi.",
+    "Kontenjanda yazan öğrenim seviyesi bağlayıcı. 'Yüksek lisans' yazıyorsa doktoraya izin yok; 'yüksek lisans ve doktora' yazıyorsa doktorayı bitirmek zorunlu; 'sadece doktora' yazıyorsa yüksek lisans yapamazsın ve lisanstan doğrudan doktora kabulü bulmak sana kalır.",
+    "Üniversite, THE, ARWU (Shanghai) veya QS'in alan sıralamasında son üç yılda ilk %60'lık dilimde olmalı (BOTAŞ için %30). Tez yazılmayan PGDip veya PGCert gibi programlar yüksek lisans sayılmaz.",
+    "Zorunlu hizmet ciddi bir taahhüt: yurt dışında 2 yıllık yüksek lisans için 4 yıl; yurt içinde burs alınan süre ayrıca bir kat eklenir. Adına okuduğun kurum sonradan değiştirilemez. Geri ödeme aynı döviz üzerinden, yasal faiziyledir ve iki kefil imza atar. Kefalet tutarı 2025 çağrısında AB ülkeleri için yüksek lisansta 50.000 €, yüksek lisans ve doktorada 135.000 €; ABD için 80.000 ve 205.000 $.",
+    "Yerleşip belgelerini teslim etmeyen 3 yıl başvuramaz. Daha önce 1416 bursu almış olan bir daha başvuramaz.",
+    "Yurt dışında dil kursuna gitmek için IELTS 5.0 veya TOEFL iBT 44 (yeni ölçekte 3/6), Almancada B2 isteniyor; sınav son iki yıl içinde alınmış olmalı (Eylül 2026 duyurusu). Üniversitenin kendi dil şartı ayrıca geçerli."
   ],
+  "quotas": {
+    "cycle": "2026",
+    "degree": "Bilgisayar Mühendisliği (alan kodu 3124)",
+    "total": 509,
+    "note": "Yalnızca bu lisans koduna açık satırlar. Kod, REBUS'ta seçeceğin öğrenim alanının kodu; ilk aşamada alan değil, altındaki öğrenim grubu tercih edilir. 3 Aralık 2026'daki tablo güncellemesi bu satırları değiştirmedi. Başka bir lisans adıyla (Yazılım Mühendisliği, Bilgisayar Bilimleri…) mezun olana açık satırlar farklıdır.",
+    "rows": [
+      {"code": "20261011", "body": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", "area": "Yapay Zekâ Teknolojileri", "group": "ÇŞB- YAPAY ZEKÂ", "n": 1, "level": "msc", "countries": ["de", "nl"], "post": "Mühendis/İstatistikçi"},
+      {"code": "20261021", "body": "Enerji ve Tabii Kaynaklar Bakanlığı", "area": "Siber Güvenlik", "group": "ETKB- SİBER GÜVENLİK VE YAPAY ZEKÂ", "n": 1, "level": "msc", "countries": ["cn", "jp", "kr"], "post": "Enerji ve Tabii Kaynaklar Uzman Yardımcısı"},
+      {"code": "20261022", "body": "Enerji ve Tabii Kaynaklar Bakanlığı", "area": "Yapay Zekâ Teknolojileri", "group": "ETKB- SİBER GÜVENLİK VE YAPAY ZEKÂ", "n": 1, "level": "msc", "countries": ["cn", "jp", "kr"], "post": "Enerji ve Tabii Kaynaklar Uzman Yardımcısı"},
+      {"code": "20261026", "body": "Eti Maden İşletmeleri Genel Müdürlüğü", "area": "Yapay Zekâ Destekli Temel Bilimler", "group": "ETİ- YAPAY ZEKÂ DESTEKLİ BİLİMLER", "n": 1, "level": "msc", "countries": ["gb"], "post": "Mühendis"},
+      {"code": "20261028", "body": "Karayolları Genel Müdürlüğü", "area": "Büyük Veri ve Bulut Bilişim", "group": "KYGM- BÜYÜK VERİ VE BULUT BİLİŞİM", "n": 1, "level": "msc", "countries": ["gb"], "post": "Mühendis"},
+      {"code": "20261034", "body": "Maden ve Petrol İşleri Genel Müdürlüğü", "area": "Büyük Veri ve Bulut Bilişim", "group": "MAPEG- BÜYÜK VERİ", "n": 1, "level": "msc", "countries": ["cn", "jp", "kr"], "post": "Mühendis"},
+      {"code": "20261037", "body": "Millî Eğitim Bakanlığı", "area": "Büyük Veri ve Bulut Bilişim", "group": "MEB- BÜYÜK VERİ VE BULUT BİLİŞİM", "n": 1, "level": "msc", "countries": ["de"], "post": "Mühendis"},
+      {"code": "20261041", "body": "Milli Savunma Bakanlığı", "area": "Yapay Zekâ Teknolojileri", "group": "MSB- YAPAY ZEKÂ TEKNOLOJİLERİ", "n": 1, "level": "msc", "countries": ["de", "ee"], "post": "Mühendis"},
+      {"code": "20261045", "body": "Milli Savunma Bakanlığı", "area": "Siber Güvenlik ve Kriptografi Teknolojileri", "group": "MSB- SİBER GÜVENLİK VE KRİPTOGRAFİ", "n": 1, "level": "msc", "countries": ["de", "ee", "fr"], "post": "Mühendis"},
+      {"code": "20261046", "body": "Milli Savunma Bakanlığı", "area": "Yeni Nesil Haberleşme Teknolojileri", "group": "MSB- YENİ NESİL HABERLEŞME", "n": 1, "level": "msc", "countries": ["gb"], "post": "Mühendis"},
+      {"code": "20261047", "body": "Milli Savunma Bakanlığı", "area": "Otonom ve İnsansız Sistemler", "group": "MSB- OTONOM VE İNSANSIZ SİSTEMLER", "n": 1, "level": "msc", "countries": ["de", "fr"], "post": "Mühendis"},
+      {"code": "20261048", "body": "Milli Savunma Bakanlığı", "area": "Uzay ve Havacılık Teknolojileri", "group": "MSB- UZAY VE HAVACILIK", "n": 1, "level": "msc", "countries": ["us"], "post": "Mühendis"},
+      {"code": "20261050", "body": "Milli Savunma Bakanlığı", "area": "Yapay Zekâ Teknolojileri", "group": "MSB- HAVACILIKTA YAPAY ZEKÂ TEKNOLOJİLERİ", "n": 1, "level": "msc", "countries": ["us"], "post": "Mühendis"},
+      {"code": "20261055", "body": "Sanayi ve Teknoloji Bakanlığı", "area": "Yapay Zekâ Teknolojileri", "group": "STB- YAPAY ZEKÂ", "n": 1, "level": "msc", "countries": ["gb"], "post": "Mühendis"},
+      {"code": "20261056", "body": "Sanayi ve Teknoloji Bakanlığı", "area": "Siber Güvenlik", "group": "STB- SİBER GÜVENLİK", "n": 1, "level": "msc", "countries": ["de"], "post": "Mühendis"},
+      {"code": "20261057", "body": "Sanayi ve Teknoloji Bakanlığı", "area": "Açık Kaynak Çözümleri", "group": "STB- AÇIK KAYNAK", "n": 1, "level": "msc", "countries": ["de", "fi"], "post": "Mühendis"},
+      {"code": "20261061", "body": "Savunma Sanayii Başkanlığı", "area": "Elektronik Harp", "group": "SSB- ELEKTRONİK HARP", "n": 1, "level": "msc", "countries": ["dk", "fi", "fr"], "post": "Mühendis"},
+      {"code": "20261063", "body": "Savunma Sanayii Başkanlığı", "area": "İleri Kuantum Teknolojileri", "group": "SSB- İLERİ KUANTUM", "n": 1, "level": "msc", "countries": ["cn"], "post": "Mühendis"},
+      {"code": "20261064", "body": "Savunma Sanayii Başkanlığı", "area": "Yapay Zekâ ve Otonom Sistemler", "group": "SSB- YAPAY ZEKÂ VE OTONOM", "n": 1, "level": "msc", "countries": ["de", "ch"], "post": "Mühendis"},
+      {"code": "20261065", "body": "Savunma Sanayii Başkanlığı", "area": "Yüksek Güçlü Mikrodalga Teknolojileri", "group": "SSB- MİKRODALGA TEKNOLOJİLERİ", "n": 1, "level": "msc", "countries": ["de", "nl", "ch"], "post": "Mühendis"},
+      {"code": "20261073", "body": "Tapu ve Kadastro Genel Müdürlüğü", "area": "Yapay Zekâ Teknolojileri", "group": "TAPU- YAPAY ZEKÂ TEKNOLOJİLERİ", "n": 1, "level": "msc", "countries": ["at", "nl", "ch"], "post": "Mühendis"},
+      {"code": "20261080", "body": "Türkiye Elektrik Dağıtım Anonim Şirketi Genel Müdürlüğü (TEDAŞ)", "area": "Siber Güvenlik", "group": "TEDAŞ- SİBER GÜVENLİK", "n": 1, "level": "msc", "countries": ["de", "ch"], "post": "Mühendis"},
+      {"code": "20261096", "body": "Türkiye Uzay Ajansı Başkanlığı", "area": "Uzay Aracı Modelleme ve Simülasyon Teknolojileri", "group": "TUA- UZAY ARACI MODELLEME VE SİMÜLASYONU", "n": 1, "level": "msc", "countries": ["de", "fr", "it"], "post": "Mühendis"},
+      {"code": "20263384", "body": "Jandarma ve Sahil Güvenlik Akademisi", "area": "İstihbarat Çalışmaları", "group": "JSGA- GÜVENLİK YÖNETİMİ VE KAMU DÜZENİ", "n": 1, "level": "msc", "countries": ["gb", "it", "fr"], "post": "Öğretim Elemanı"},
+      {"code": "20263385", "body": "Jandarma ve Sahil Güvenlik Akademisi", "area": "Yapay Zekâ ve Toplum", "group": "JSGA- DİJİTAL TOPLUM VE TEKNOLOJİ POLİTİKALARI", "n": 1, "level": "msc", "countries": ["fr", "de", "es"], "post": "Öğretim Elemanı"},
+      {"code": "20263386", "body": "Jandarma ve Sahil Güvenlik Akademisi", "area": "Siber Suçlar", "group": "JSGA- SİBER SUÇLARLA MÜCADELE VE DİJİTAL ADLİ BİLİMLER", "n": 1, "level": "msc", "countries": ["nl", "pt", "gb"], "post": "Öğretim Elemanı"},
+      {"code": "20261035", "body": "Millî Eğitim Bakanlığı", "area": "Yapay Zekâ ve Makine Öğrenmesi", "group": "MEB- MAKİNE ÖĞRENMESİ", "n": 1, "level": "msc-phd", "countries": ["gb"], "post": "Millî Eğitim Uzmanı"},
+      {"code": "20261036", "body": "Millî Eğitim Bakanlığı", "area": "Veri Analitiği ve İstatistik", "group": "MEB- VERİ ANALİTİĞİ VE İSTATİSTİK", "n": 1, "level": "msc-phd", "countries": ["gb"], "post": "Millî Eğitim Uzmanı"},
+      {"code": "20261038", "body": "Millî Eğitim Bakanlığı", "area": "Siber Güvenlik", "group": "MEB- SİBER GÜVENLİK", "n": 1, "level": "msc-phd", "countries": ["de", "ch"], "post": "Millî Eğitim Uzmanı"},
+      {"code": "20263369", "body": "Milli Savunma Üniversitesi", "area": "Uydu ve Uzay Aracı Tasarımı", "group": "MSÜ- UZAY SİSTEMLERİ VE İLERİ UYDU MÜHENDİSLİĞİ", "n": 2, "level": "msc-phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263375", "body": "Milli Savunma Üniversitesi", "area": "Bilgi Sistemleri Altyapı Teknolojileri", "group": "MSÜ- BİLİŞİM ALTYAPILARI, BULUT TEKNOLOJİLERİ VE AKILLI SİSTEMLER", "n": 2, "level": "msc-phd", "countries": ["jp", "kr", "de"], "post": "Öğretim Elemanı"},
+      {"code": "20263376", "body": "Milli Savunma Üniversitesi", "area": "Yapay Zekâ ve Büyük Veri", "group": "MSÜ- HESAPLAMALI ZEKÂ VE VERİ ODAKLI SİSTEMLER", "n": 3, "level": "msc-phd", "countries": ["jp", "kr", "ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263377", "body": "Milli Savunma Üniversitesi", "area": "Füze Sistemleri ve Uzay Teknolojileri", "group": "MSÜ- STRATEJİK UÇUŞ SİSTEMLERİ VE UZAY MÜHENDİSLİĞİ", "n": 2, "level": "msc-phd", "countries": ["fr", "ca", "nl"], "post": "Öğretim Elemanı"},
+      {"code": "20263381", "body": "Milli Savunma Üniversitesi", "area": "Siber Savunma", "group": "MSÜ- SİBER GÜVENLİK VE DİJİTAL SAVUNMA TEKNOLOJİLERİ", "n": 3, "level": "msc-phd", "countries": ["jp", "kr", "fr"], "post": "Öğretim Elemanı"},
+      {"code": "20261095", "body": "Türkiye Sağlık Enstitüleri Başkanlığı", "area": "Biyoteknoloji, Biyomalzeme Bilimi, Klinik Araştırmalar ve İlaç Geliştirme", "group": "TÜSEB- BİYOTEKNOLOJİ VE BİYOMALZEMELER", "n": 1, "level": "phd", "countries": ["us"], "post": "Ar-Ge Uzmanı"},
+      {"code": "20263085", "body": "İstanbul Teknik Üniversitesi", "area": "Yapay Zekâ, Dijital Ekonomi ve Teknolojik Dönüşüm Politikaları", "group": "YÖK- HESAPLAMALI SOSYAL BİLİMLER VE DİJİTAL DÖNÜŞÜM POLİTİKALARI", "n": 1, "level": "phd", "countries": ["de", "au", "ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263086", "body": "İstanbul Üniversitesi", "area": "Hesaplamalı Sosyal Bilimler", "group": "YÖK- HESAPLAMALI SOSYAL BİLİMLER VE DİJİTAL DÖNÜŞÜM POLİTİKALARI", "n": 1, "level": "phd", "countries": ["ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263087", "body": "Ankara Üniversitesi", "area": "Hesaplamalı Sosyal Bilimler", "group": "YÖK- HESAPLAMALI SOSYAL BİLİMLER VE DİJİTAL DÖNÜŞÜM POLİTİKALARI", "n": 1, "level": "phd", "countries": ["ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263094", "body": "İzmir Kâtip Çelebi Üniversitesi", "area": "Veri Yönetişimi", "group": "YÖK- VERİ YÖNETİŞİMİ VE DİJİTAL POLİTİKALAR", "n": 1, "level": "phd", "countries": ["at"], "post": "Öğretim Elemanı"},
+      {"code": "20263095", "body": "İzmir Bakırçay Üniversitesi", "area": "Veri Bilimi", "group": "YÖK- VERİ YÖNETİŞİMİ VE DİJİTAL POLİTİKALAR", "n": 1, "level": "phd", "countries": ["cn"], "post": "Öğretim Elemanı"},
+      {"code": "20263096", "body": "Osmaniye Korkut Ata Üniversitesi", "area": "Veri Bilimi", "group": "YÖK- VERİ YÖNETİŞİMİ VE DİJİTAL POLİTİKALAR", "n": 1, "level": "phd", "countries": ["cn"], "post": "Öğretim Elemanı"},
+      {"code": "20263100", "body": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi", "area": "Dijital Mahremiyet/Gizlilik", "group": "YÖK- DİJİTAL MAHREMİYET VE VERİ GİZLİLİĞİ", "n": 1, "level": "phd", "countries": ["nl", "ie", "es"], "post": "Öğretim Elemanı"},
+      {"code": "20263181", "body": "Çankırı Karatekin Üniversitesi", "area": "Açık Kaynak Çözümleri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["nl"], "post": "Öğretim Elemanı"},
+      {"code": "20263182", "body": "Çankırı Karatekin Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263183", "body": "Çankırı Karatekin Üniversitesi", "area": "Büyük Veri ve Bulut Bilişim", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263184", "body": "İstanbul Teknik Üniversitesi", "area": "Kuantum Hesaplama", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263185", "body": "Kırıkkale Üniversitesi", "area": "Veri Bilimi", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["nl"], "post": "Öğretim Elemanı"},
+      {"code": "20263186", "body": "Pamukkale Üniversitesi", "area": "Otonom, Bağlantılı, Elektrikli ve Paylaşımlı Araçlar (ACES)", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de", "nl", "it"], "post": "Öğretim Elemanı"},
+      {"code": "20263187", "body": "Süleyman Demirel Üniversitesi", "area": "Yapay Zekâ Destekli Temel Bilimler", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de"], "post": "Öğretim Elemanı"},
+      {"code": "20263188", "body": "Muş Alparslan Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn"], "post": "Öğretim Elemanı"},
+      {"code": "20263189", "body": "Erzincan Binali Yıldırım Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de"], "post": "Öğretim Elemanı"},
+      {"code": "20263190", "body": "Erzincan Binali Yıldırım Üniversitesi", "area": "Doğal Dil İşleme ve Metin Madenciliği", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de"], "post": "Öğretim Elemanı"},
+      {"code": "20263191", "body": "Munzur Üniversitesi", "area": "Yapay Zekâ Destekli Temel Bilimler", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263192", "body": "Atatürk Üniversitesi", "area": "Yapay Zekâ ve Veri Bilimi", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["fr", "es", "it"], "post": "Öğretim Elemanı"},
+      {"code": "20263193", "body": "Fırat Üniversitesi", "area": "Açık Kaynak Çözümleri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263194", "body": "Sakarya Üniversitesi", "area": "Büyük Veri ve Bulut Bilişim", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["gb"], "post": "Öğretim Elemanı"},
+      {"code": "20263195", "body": "Malatya Turgut Özal Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263196", "body": "Balıkesir Üniversitesi", "area": "Büyük Dil Modelleri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263197", "body": "Trabzon Üniversitesi", "area": "Modelleme ve Simülasyon Teknolojileri", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263198", "body": "Sivas Cumhuriyet Üniversitesi", "area": "Doğal Dil İşleme ve Metin Madenciliği", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de", "nl", "ie"], "post": "Öğretim Elemanı"},
+      {"code": "20263199", "body": "Sivas Cumhuriyet Üniversitesi", "area": "Büyük Veri ve Bulut Bilişim", "group": "YÖK- YAPAY ZEKÂ, VERİ BİLİMİ VE İLERİ BİLİŞİM SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de", "nl", "ie"], "post": "Öğretim Elemanı"},
+      {"code": "20263200", "body": "Gümüşhane Üniversitesi", "area": "Blokzincir ve Finans Teknolojileri", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263201", "body": "Kırşehir Ahi Evran Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263202", "body": "Muğla Sıtkı Koçman Üniversitesi", "area": "Veri Bilimi", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["ca", "no", "fi"], "post": "Öğretim Elemanı"},
+      {"code": "20263203", "body": "Anadolu Üniversitesi", "area": "Siber Güvenlik ve Kriptografi", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263204", "body": "Kocaeli Üniversitesi", "area": "Siber Güvenlik ve Kriptografi Teknolojileri", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263205", "body": "Yıldız Teknik Üniversitesi", "area": "Siber Güvenlik", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263206", "body": "Muğla Sıtkı Koçman Üniversitesi", "area": "Siber Güvenlik", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["nl", "de", "ie"], "post": "Öğretim Elemanı"},
+      {"code": "20263207", "body": "Marmara Üniversitesi", "area": "Siber Savunma", "group": "YÖK- SİBER GÜVENLİK, YAPAY ZEKÂ VE GÜVENİLİR DİJİTAL SİSTEMLER", "n": 1, "level": "phd", "countries": ["de", "ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263208", "body": "Atatürk Üniversitesi", "area": "Yeni Nesil Haberleşme Teknolojileri", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263209", "body": "İstanbul Medeniyet Üniversitesi", "area": "Yeni Nesil Haberleşme Teknolojileri", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263210", "body": "Trabzon Üniversitesi", "area": "Doğal Dil İşleme ve Metin Madenciliği", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263211", "body": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["de", "nl", "ch"], "post": "Öğretim Elemanı"},
+      {"code": "20263212", "body": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi", "area": "Siber Güvenlik", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["de", "au", "ch"], "post": "Öğretim Elemanı"},
+      {"code": "20263213", "body": "Harran Üniversitesi", "area": "Büyük Veri ve Bulut Bilişim", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263214", "body": "Karamanoğlu Mehmetbey Üniversitesi", "area": "Nesnelerin İnterneti", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263215", "body": "Kahramanmaraş Sütçü İmam Üniversitesi", "area": "Nesnelerin İnterneti", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263216", "body": "Abdullah Gül Üniversitesi", "area": "Nöro-Sembolik Yapay Zekâ", "group": "YÖK- AKILLI HABERLEŞME VE GÜVENLİ DİJİTAL ALTYAPILAR", "n": 1, "level": "phd", "countries": ["at", "nl", "ch"], "post": "Öğretim Elemanı"},
+      {"code": "20263217", "body": "Anadolu Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263218", "body": "Artvin Çoruh Üniversitesi", "area": "Yapay Zekâ Destekli Teknolojiler", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263219", "body": "Kütahya Dumlupınar Üniversitesi", "area": "Veri Bilimi", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["nl", "es", "it"], "post": "Öğretim Elemanı"},
+      {"code": "20263220", "body": "Türk-Japon Bilim ve Teknoloji Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["jp"], "post": "Öğretim Elemanı"},
+      {"code": "20263221", "body": "Bilecik Şeyh Edebali Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["ca", "de"], "post": "Öğretim Elemanı"},
+      {"code": "20263222", "body": "Manisa Celal Bayar Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["ca", "de"], "post": "Öğretim Elemanı"},
+      {"code": "20263223", "body": "Yozgat Bozok Üniversitesi", "area": "Yapay Zekâ Teknolojileri", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["ca", "de"], "post": "Öğretim Elemanı"},
+      {"code": "20263224", "body": "Eskişehir Teknik Üniversitesi", "area": "Enerji Sektörü İhtiyaçlarına Yönelik Siber Güvenlik Çözümleri", "group": "YÖK- MAKİNE ÖĞRENMESİ VE İLERİ HESAPLAMA SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263225", "body": "Sağlık Bilimleri Üniversitesi", "area": "Tıbbi Robotik Sistemler ve Akıllı Tedavi Teknolojileri", "group": "YÖK- AKILLI SAĞLIK SİSTEMLERİ, ROBOTİK VE İLERİ BİYOMEDİKAL TEKNOLOJİLER", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263226", "body": "Hacettepe Üniversitesi", "area": "Yapay Zekâ Destekli Tanı Sistemleri", "group": "YÖK- AKILLI SAĞLIK SİSTEMLERİ, ROBOTİK VE İLERİ BİYOMEDİKAL TEKNOLOJİLER", "n": 1, "level": "phd", "countries": ["gb"], "post": "Öğretim Elemanı"},
+      {"code": "20263227", "body": "Afyonkarahisar Sağlık Bilimleri Üniversitesi", "area": "Mobil Sağlık Teknolojileri", "group": "YÖK- AKILLI SAĞLIK SİSTEMLERİ, ROBOTİK VE İLERİ BİYOMEDİKAL TEKNOLOJİLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263228", "body": "Hacettepe Üniversitesi", "area": "İnsan-Robot Etkileşimi", "group": "YÖK- AKILLI SAĞLIK SİSTEMLERİ, ROBOTİK VE İLERİ BİYOMEDİKAL TEKNOLOJİLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263229", "body": "Abdullah Gül Üniversitesi", "area": "Yapay Zekâ Destekli Temel Bilimler ve Nanomalzeme Teknolojisi", "group": "YÖK- AKILLI SAĞLIK SİSTEMLERİ, ROBOTİK VE İLERİ BİYOMEDİKAL TEKNOLOJİLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263230", "body": "Yıldız Teknik Üniversitesi", "area": "Tıbbi Robotik Sistemler ve Akıllı Tedavi Teknolojileri", "group": "YÖK- AKILLI SAĞLIK SİSTEMLERİ, ROBOTİK VE İLERİ BİYOMEDİKAL TEKNOLOJİLER", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263236", "body": "Erzurum Teknik Üniversitesi", "area": "Modelleme ve Simülasyon Teknolojileri", "group": "YÖK- AKILLI ENDÜSTRİYEL SİSTEMLER VE DİJİTAL DÖNÜŞÜM", "n": 1, "level": "phd", "countries": ["nl", "se", "ch"], "post": "Öğretim Elemanı"},
+      {"code": "20263237", "body": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi", "area": "İmalat Sektöründe Dijital İkiz Çözümleri", "group": "YÖK- AKILLI ENDÜSTRİYEL SİSTEMLER VE DİJİTAL DÖNÜŞÜM", "n": 1, "level": "phd", "countries": ["de", "nl", "ca"], "post": "Öğretim Elemanı"},
+      {"code": "20263238", "body": "Tarsus Üniversitesi", "area": "İmalat Sektöründe Dijital İkiz Çözümleri", "group": "YÖK- AKILLI ENDÜSTRİYEL SİSTEMLER VE DİJİTAL DÖNÜŞÜM", "n": 1, "level": "phd", "countries": ["kr", "jp", "sg"], "post": "Öğretim Elemanı"},
+      {"code": "20263239", "body": "İstanbul Üniversitesi", "area": "Dijital ve Akıllı Lojistik Sistemleri", "group": "YÖK- DİJİTAL VE AKILLI LOJİSTİK SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "sg"], "post": "Öğretim Elemanı"},
+      {"code": "20263244", "body": "Fırat Üniversitesi", "area": "Hava Araçlarına Yönelik Motor Teknolojileri", "group": "YÖK- İLERİ HAVACILIK MOTORLARI VE TAHRİK SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263245", "body": "Erciyes Üniversitesi", "area": "Hava Araçlarına Yönelik Motor Teknolojileri", "group": "YÖK- İLERİ HAVACILIK MOTORLARI VE TAHRİK SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263246", "body": "Sivas Bilim ve Teknoloji Üniversitesi", "area": "Hava Araçlarına Yönelik Motor Teknolojileri", "group": "YÖK- İLERİ HAVACILIK MOTORLARI VE TAHRİK SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263247", "body": "Eskişehir Teknik Üniversitesi", "area": "Hava Araçlarına Yönelik Motor Teknolojileri", "group": "YÖK- İLERİ HAVACILIK MOTORLARI VE TAHRİK SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de", "nl", "fr"], "post": "Öğretim Elemanı"},
+      {"code": "20263248", "body": "Samsun Üniversitesi", "area": "Hava Araçlarına Yönelik Motor Teknolojileri", "group": "YÖK- İLERİ HAVACILIK MOTORLARI VE TAHRİK SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["de", "nl", "fr"], "post": "Öğretim Elemanı"},
+      {"code": "20263249", "body": "Eskişehir Osmangazi Üniversitesi", "area": "Hava Araçlarına Yönelik Motor Teknolojileri", "group": "YÖK- İLERİ HAVACILIK MOTORLARI VE TAHRİK SİSTEMLERİ", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263253", "body": "Necmettin Erbakan Üniversitesi", "area": "Uydu Teknolojileri", "group": "YÖK- UYDU SİSTEMLERİ VE UZAY TABANLI VERİ TEKNOLOJİLERİ", "n": 1, "level": "phd", "countries": ["cn", "jp", "kr"], "post": "Öğretim Elemanı"},
+      {"code": "20263254", "body": "Dokuz Eylül Üniversitesi", "area": "Uydu Teknolojileri", "group": "YÖK- UYDU SİSTEMLERİ VE UZAY TABANLI VERİ TEKNOLOJİLERİ", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263255", "body": "Erciyes Üniversitesi", "area": "Mikro/Nano/Opto-Elektromekanik Sistemler", "group": "YÖK- UYDU SİSTEMLERİ VE UZAY TABANLI VERİ TEKNOLOJİLERİ", "n": 1, "level": "phd", "countries": ["us"], "post": "Öğretim Elemanı"},
+      {"code": "20263368", "body": "Türk-Japon Bilim ve Teknoloji Üniversitesi", "area": "İklim Değişikliği ve Biyoçeşitlilik", "group": "YÖK- İKLİM DEĞİŞİKLİĞİ VE BİYOÇEŞİTLİLİĞİN KORUNMASI", "n": 1, "level": "phd", "countries": ["jp", "kr", "ch"], "post": "Öğretim Elemanı"}
+    ],
+    "sources": [
+      {
+        "label": "Tablo 1: yükseköğretim kurumları (PDF, 2 Aralık 2026)",
+        "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b0fe6eab1651178502668_Tablo_1_Y%C3%BCksek%C3%B6%C4%9Fretim_Kurumlar%C4%B1_Tercih_Tablosu.pdf"
+      },
+      {
+        "label": "Tablo 2: kamu kurum ve kuruluşları (PDF)",
+        "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b0fe6ec6b15f690630377_Tablo_2_Kamu_Kurum_ve_Kurulu%C5%9Flar%C4%B1_Tercih_Tablosu.pdf"
+      },
+      {
+        "label": "Tablo 3: lisans alan kodları (PDF)",
+        "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b0edcad7e226470322720_Tablo_3_Mezun_Olunan_Lisans_Alan_Kodlar%C4%B1.pdf"
+      },
+      {
+        "label": "3 Aralık 2026 tablo güncellemesi",
+        "url": "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-tercih-tablosu-guncelleme/icerik/1207/tr"
+      }
+    ],
+    "verifiedAt": "2026-12-14"
+  },
   "links": [
-    { "label": "MEB YYEGM", "url": "https://yyegm.meb.gov.tr/" },
-    { "label": "2025 üniversiteler tercih tablosu (PDF)", "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_03/69c119cd5bac3269258470_Tablo_%C3%9Cniversite.pdf" }
+    {
+      "label": "REBUS: başvuru sistemi",
+      "url": "https://rebus.meb.gov.tr/"
+    },
+    {
+      "label": "2026 çağrısı duyurusu ve ekleri",
+      "url": "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205"
+    },
+    {
+      "label": "MEB YYEGM duyuruları",
+      "url": "https://yyegm.meb.gov.tr/www/duyurular/kategori/2"
+    },
+    {
+      "label": "Bursiyer el kitabı (PDF)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2025_11/12153015_146libursiyerelkitabi.pdf"
+    }
   ],
   "sources": [
-    { "label": "Resmî Gazete Sayı 33386 (30 Eylül 2026): 1416 Ödemeler Tebliği", "url": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260930-3.htm" },
-    { "label": "Ek-1 Yurt Dışı Aylık Burs Cetvelleri (PDF, 30 Eylül 2026)", "url": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260930-3-1.pdf" },
-    { "label": "2025 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu (PDF)", "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_03/69c119b708337527740171_K%C4%B1lavuz_2025.pdf" }
+    {
+      "label": "2026 Yılı 1416 Bursları Başvuru ve Tercih Kılavuzu (PDF)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b103275b531c017413311_2026_Y%C4%B1l%C4%B1_1416_Burslar%C4%B1_Ba%C5%9Fvuru_ve_Tercih_K%C4%B1lavuzu.pdf"
+    },
+    {
+      "label": "Tablo 4: 4'lük notların 100'lük karşılıkları (PDF)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_12/6b0edcaddaaae167008300_Tablo_4_4l%C3%BCk_Sistemdeki_Notlar%C4%B1n_100l%C3%BCk_Sistemdeki_Kar%C5%9F%C4%B1l%C4%B1klar%C4%B1.pdf"
+    },
+    {
+      "label": "2025 çağrısı: gruplara göre en küçük ve en büyük başvuru puanları (PDF)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_03/69c119ef6df3d063784648_2025_eb-ek.pdf"
+    },
+    {
+      "label": "2025 Yılı 1416 Bursları Değerlendirme Raporu (PDF)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_11/6b09668e3717c767966437_1416_Burslar%C4%B1_2025_Raporu_v2808_v3.pdf"
+    },
+    {
+      "label": "2025 başvuru süresi uzatımı duyurusu",
+      "url": "https://yyegm.meb.gov.tr/www/2025-yili-1416-burslari-basvuru-islemleri-sure-uzatimi/icerik/1109/tr"
+    },
+    {
+      "label": "Kefillerin durumu ve kefalet miktarları (PDF, Haziran 2026)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_06/6a27381ea6d85425980823_EK-2_Kefillerin_Durumu_ve_%C3%9Clkelere_G%C3%B6re_Kefalet_Miktarlar%C4%B1.pdf"
+    },
+    {
+      "label": "Bursiyerler için önemli süreler (PDF)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2024_08/23144917_sureler.pdf"
+    },
+    {
+      "label": "Yurt dışı dil kursu duyurusu (PDF, Eylül 2026)",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_09/6a9aca0fc0566303728266_2024_VE_2025_Y%C4%B1l%C4%B1_1416_Bursiyerlerine_yonelikI_Yurt_D%C4%B1s%C4%B1_Dil_Kursu_Duyurusu.pdf"
+    },
+    {
+      "label": "Resmî Gazete Sayı 33386 (30 Eylül 2026): 1416 Ödemeler Tebliği",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260930-3.htm"
+    },
+    {
+      "label": "Ek-1 Yurt Dışı Aylık Burs Cetvelleri (PDF, 30 Eylül 2026)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260930-3-1.pdf"
+    }
   ],
-  "verifiedAt": "2026-11-13"
+  "verifiedAt": "2026-12-14"
 }

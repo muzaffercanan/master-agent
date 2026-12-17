@@ -372,6 +372,38 @@ export const FundedProgram = z.object({
   detail: ProgramDetail.optional(),
 });
 
+/** Degree a quota asks for: msc = master's only, msc-phd = a doctorate with an optional master's first, phd = doctorate only. */
+export const QuotaLevel = z.enum(["msc", "msc-phd", "phd"]);
+
+/** One line of an official quota table: a field studied abroad on behalf of one institution. */
+export const QuotaRow = z.object({
+  /** the table's own field code, e.g. "20261037" */
+  code: z.string().regex(/^\d+$/),
+  body: z.string(),
+  area: z.string(),
+  /** application group; applicants rank groups, not single fields */
+  group: z.string(),
+  /** quota of this line */
+  n: z.number().int().positive(),
+  level: QuotaLevel,
+  countries: z.array(CountryCode).min(1),
+  /** post the graduate is appointed to */
+  post: z.string(),
+});
+
+/** The quotas of one call that accept one bachelor's degree (YLSY / 1416). */
+export const QuotaTable = z.object({
+  cycle: z.string(),
+  /** the bachelor's degree the rows were filtered for, with its code in the table */
+  degree: z.string(),
+  /** quota of the whole call, all degrees */
+  total: z.number().int().positive(),
+  note: z.string().optional(),
+  rows: z.array(QuotaRow).min(1),
+  sources: z.array(Link).min(1),
+  verifiedAt: DateStr,
+});
+
 export const Funding = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: z.string(),
@@ -404,6 +436,7 @@ export const Funding = z.object({
   howToApply: z.array(z.string()).default([]),
   notes: z.array(z.string()).default([]),
   programs: z.array(FundedProgram).default([]),
+  quotas: QuotaTable.optional(),
   links: z.array(Link).default([]),
   sources: z.array(Link).min(1),
   verifiedAt: DateStr,
@@ -575,6 +608,9 @@ export type FundedProgram = z.infer<typeof FundedProgram>;
 export type ProgramDetail = z.infer<typeof ProgramDetail>;
 export type Fact = z.infer<typeof Fact>;
 export type Funding = z.infer<typeof Funding>;
+export type QuotaLevel = z.infer<typeof QuotaLevel>;
+export type QuotaRow = z.infer<typeof QuotaRow>;
+export type QuotaTable = z.infer<typeof QuotaTable>;
 export type Field = z.infer<typeof Field>;
 export type Fx = z.infer<typeof Fx>;
 export type CsrRow = z.infer<typeof CsrRow>;

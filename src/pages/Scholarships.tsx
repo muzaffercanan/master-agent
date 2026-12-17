@@ -2,10 +2,10 @@ import { useMemo, useState, type MouseEvent, type ReactNode } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { countries, countryByCode, data, fundingById, viewByKey } from "../state/data";
 import { useStore } from "../state/store";
-import type { Fact, FundedProgram, Funding, FundingCall, Money } from "../schema";
+import type { Fact, FundedProgram, Funding, FundingCall, Money, QuotaLevel, QuotaTable } from "../schema";
 import {
-  BLOCKED_LABEL, CATEGORY_LABEL, CATEGORY_ORDER, CS_LABEL, DEFAULT_FUNDING_FILTERS, LEVEL_LABEL, PROGRAM_SCHOL_LABEL, TUITION_LABEL, TURKISH_LABEL,
-  eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings, type FundingFilters,
+  BLOCKED_LABEL, CATEGORY_LABEL, CATEGORY_ORDER, CS_LABEL, DEFAULT_FUNDING_FILTERS, LEVEL_LABEL, PROGRAM_SCHOL_LABEL, QUOTA_LEVELS, QUOTA_LEVEL_LABEL, TUITION_LABEL, TURKISH_LABEL,
+  eurPerMonth, filterQuotas, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, quotaSum, serializeFundingFilters, sortFundings, type FundingFilters,
 } from "../lib/scholarships";
 import { isProfileEmpty } from "../lib/eligibility";
 import { fmt, fmtRange, today } from "../lib/dates";
@@ -280,6 +280,60 @@ function ProgramTable({ f }: { f: Funding }) {
   );
 }
 
+/** Official quota lines of one call that accept a computer-engineering degree; opens on the master's-only lines. */
+function QuotaPanel({ t }: { t: QuotaTable }) {
+  const [level, setLevel] = useState<QuotaLevel | "">("msc");
+  const [country, setCountry] = useState("");
+  const rows = filterQuotas(t.rows, level, country);
+  const hosts = [...new Set(t.rows.flatMap(r => r.countries))].sort((a, b) => countryName(a).localeCompare(countryName(b), "tr"));
+  return (
+    <div className="panel">
+      <div className="panel-head">
+        <h3>{t.cycle} kontenjanları: {t.degree}</h3>
+        <span className="hint num">{quotaSum(t.rows)} / {t.total} kontenjan</span>
+      </div>
+      <div className="btnrow">
+        <div className="chips" role="group" aria-label="Öğrenim seviyesi">
+          {QUOTA_LEVELS.map(l => (
+            <button key={l} type="button" className="chipbtn" aria-pressed={level === l} onClick={() => setLevel(l)}>{QUOTA_LEVEL_LABEL[l]} ({quotaSum(filterQuotas(t.rows, l, country))})</button>
+          ))}
+          <button type="button" className="chipbtn" aria-pressed={!level} onClick={() => setLevel("")}>Hepsi ({quotaSum(filterQuotas(t.rows, "", country))})</button>
+        </div>
+        <select value={country} onChange={e => setCountry(e.target.value)} aria-label="Öğrenim ülkesi">
+          <option value="">Tüm ülkeler</option>
+          {hosts.map(c => <option key={c} value={c}>{countryName(c)}</option>)}
+        </select>
+      </div>
+      {rows.length > 0 ? (
+        <div className="tbl-wrap">
+          <table className="ptable">
+            <thead>
+              <tr><th>Öğrenim alanı</th><th>Kimin adına</th><th>Ülkeler</th><th>Seviye</th><th>Kontenjan</th><th>Kod</th></tr>
+            </thead>
+            <tbody>
+              {rows.map(r => (
+                <tr key={r.code}>
+                  <td><b>{r.area}</b><span className="sub">{r.group}</span></td>
+                  <td>{r.body}<span className="sub">Görev: {r.post}</span></td>
+                  <td><Hosts codes={r.countries} /></td>
+                  <td>{QUOTA_LEVEL_LABEL[r.level]}</td>
+                  <td className="num">{r.n}</td>
+                  <td className="num">{r.code}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <p className="muted small">Bu seçime uyan kontenjan yok.</p>
+      )}
+      {t.note && <p className="hint">{t.note}</p>}
+      <ExtLinks links={t.sources} />
+      <p className="hint">Son doğrulama: {fmt(t.verifiedAt)}</p>
+    </div>
+  );
+}
+
 export function ScholarshipPage() {
   const { id } = useParams();
   const f = id ? fundingById.get(id) : undefined;
@@ -400,6 +454,7 @@ export function ScholarshipPage() {
           </div>
         </div>
       </div>
+      {f.quotas && <QuotaPanel t={f.quotas} />}
       {f.programs.length > 0 && <ProgramTable f={f} />}
     </>
   );

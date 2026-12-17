@@ -20,7 +20,7 @@ import { checklistHint, firstOpenPhase, itemTargetDate, progress, sectionOf, whe
 import { median, mergeTables, rankingRows, rankTier, rankValue, sortRankingRows, sourceMismatches } from "./rank";
 import { applyFilters, DEFAULT_FILTERS, derive, isHidden, matchesSchoolTier, parseFilters, serializeFilters } from "./filters";
 import { filterUnverified, parseUnverified } from "./unverified";
-import { DEFAULT_FUNDING_FILTERS, eurPerMonth, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, serializeFundingFilters, sortFundings } from "./scholarships";
+import { DEFAULT_FUNDING_FILTERS, eurPerMonth, filterQuotas, fundingCheck, hostsOf, matchFunding, nextCall, parseFundingFilters, programCheck, programPath, quotaSum, serializeFundingFilters, sortFundings } from "./scholarships";
 import { buildCalendar, datedEntries, entryCountdown, scholarshipEvents } from "./calendar";
 import { fold, locative, norm, splitNotePoints } from "./text";
 import { matchesQuery } from "./filters";
@@ -30,7 +30,7 @@ import { toeflAtLeast, toeflAtMost, toeflBand, toeflBandRange } from "./toefl";
 import { examKind, examLabel } from "./exam";
 import { getTheme, isThemeId, parseThemeChoice, resolveTheme, THEMES, THEME_IDS } from "./themes";
 import { pastSummary } from "../components/ProgramRow";
-import type { ChecklistItem, Country, Funding, Fx, Intake, RankingTable } from "../schema";
+import type { ChecklistItem, Country, Funding, Fx, Intake, QuotaRow, RankingTable } from "../schema";
 import type { ProgramView } from "./programs";
 
 const ituTiers = { default: 80, tiers: [{ gpa: 2.75, ales: 80 }, { gpa: 2.6, ales: 85 }] };
@@ -364,6 +364,14 @@ describe("scholarships", () => {
     expect(n?.program?.id).toBe("c");
     expect(nextCall({ ...em, programs: em.programs.slice(0, 2) }, T)?.date).toBe("2027-01-12");
     expect(nextCall(base, T)).toBeNull();
+  });
+  it("filters quota lines by level and country and sums their places", () => {
+    const q = (code: string, level: QuotaRow["level"], countries: string[], n = 1): QuotaRow => ({ code, body: "MEB", area: "Siber Güvenlik", group: "G", n, level, countries, post: "Mühendis" });
+    const rows = [q("1", "msc", ["de", "nl"]), q("2", "msc-phd", ["de"], 3), q("3", "phd", ["us"])];
+    expect(filterQuotas(rows, "", "").length).toBe(3);
+    expect(filterQuotas(rows, "", "de").map(r => r.code)).toEqual(["1", "2"]);
+    expect(filterQuotas(rows, "msc", "us")).toEqual([]);
+    expect(quotaSum(filterQuotas(rows, "", "de"))).toBe(4);
   });
   it("collects the study countries of all programs", () => {
     expect(hostsOf(em).sort()).toEqual(["fi", "it", "no", "se"]);
